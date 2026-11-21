@@ -121,7 +121,9 @@ def scan(path, paper):
             continue
         # Top-level paper parts share the left margin. Scheme romans sometimes
         # share that margin too, so (i) is a roman only immediately before (ii).
-        marker = re.match(r'^\(\s*([a-z]+)\s*\)\s*(?:\(\s*([ivx]+)\s*\))?', t)
+        # A marker is one letter or a roman numeral: a bracketed word wrapped to a line start ("(metropoles) in
+        # relation to inequality.", the 2022 deferred scheme's 1(g)) is the point's own text, not a part.
+        marker = re.match(r'^\(\s*([a-z]|[ivx]+)\s*\)\s*(?:\(\s*([ivx]+)\s*\))?', t)
         if marker and section != 'C':
             token = marker[1]
             is_roman = len(token) > 1 or (paper and x > 75)
@@ -162,6 +164,10 @@ def scan(path, paper):
     return {'pages': len(doc), 'units': units, 'sources': sources}
 
 
+# The deferred sittings reviewed in politics_reviewed.py (REVIEWED keyed (year, level, 'deferred')).
+DEFERRED_REVIEWED = {(2022, 'higher')}
+
+
 def inventory():
     data = subprocess.check_output([
         'node', '--input-type=module', '-e',
@@ -170,17 +176,20 @@ def inventory():
     ], cwd=ROOT, text=True)
     manifest = []
     for entry in json.loads(data):
-        # Reviewed window only: June sittings (the deferred sitting reuses year and level).
-        if entry.get('sitting') or entry['year'] < 2010:
+        # Reviewed window: June sittings from 2010, and the SEC's deferred sittings with a review of their own
+        # (politics_reviewed.DEFERRED_REVIEWED), each an edition of its own after June's.
+        deferred = entry.get('sitting') == 'deferred'
+        if (entry.get('sitting') and not (deferred and (entry['year'], entry['level']) in DEFERRED_REVIEWED)) \
+                or entry['year'] < 2010:
             continue
         if entry['lang'] != 'ev':
             continue
         level = 'hl' if entry['level'] == 'higher' else 'ol'
         for paper in entry['papers']:
             item = {'year': entry['year'], 'level': entry['level'], 'lang': entry['lang'],
-                    'label': paper['label'], 'paperFileid': paper['doc']['f']}
+                    'label': paper['label'], 'paperFileid': paper['doc']['f'], **({'sitting': 'deferred'} if deferred else {})}
             for kind, key in [('papers', 'doc'), ('schemes', 'scheme')]:
-                path = SOURCE / kind / f'{entry["year"]}-{level}{"-paper" if kind == "papers" else ""}.pdf'
+                path = SOURCE / kind / f'{entry["year"]}-{level}{"-deferred" if deferred else ""}{"-paper" if kind == "papers" else ""}.pdf'
                 assert path.exists(), f'Missing indexed {kind}: {path}'
                 raw = path.read_bytes()
                 assert raw.startswith(b'%PDF'), path
@@ -236,6 +245,15 @@ def essay_criteria(path):
             wording = clean(' '.join(text for baseline, _, text in cell if baseline < mark_baseline - 2))
             notation = clean(' '.join(text for baseline, _, text in cell if abs(baseline - mark_baseline) <= 2))
             match = re.fullmatch(r'(\d+)\s*(?:[-–]\s*(\d+))?', notation)
+            if not match and not notation:
+                # The 2022 deferred scheme prints one cell's range a line above its row's marks (Cohesion/Weak "0 – 4"
+                # at baseline 530.6 against "20 marks" at 542.1): take the cell's own last line that is a range alone.
+                ranges = [(baseline, text) for baseline, _, text in cell if re.fullmatch(r'\d+\s*(?:[-–]\s*\d+)?', text)]
+                if ranges:
+                    notation = ranges[-1][1]
+                    wording = clean(' '.join(text for baseline, _, text in cell
+                                             if baseline < mark_baseline - 2 and (baseline, text) != ranges[-1]))
+                    match = re.fullmatch(r'(\d+)\s*(?:[-–]\s*(\d+))?', notation)
             assert match, f'{path}: bad {names[index]}/{label} mark range {notation!r}'
             low, high = int(match[1]), int(match[2] or match[1])
             assert wording, f'{path}: empty essay descriptor'

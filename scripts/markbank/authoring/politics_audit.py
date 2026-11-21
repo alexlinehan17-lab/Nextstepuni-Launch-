@@ -39,6 +39,15 @@ PRINTED = {
  (2026,'ordinary'): ('t', {'d':3}, {'2':'e','3':'e','4':'d'}, '5 6 7 8 9 10'),
 }
 
+# The SEC's 2022 Higher deferred sitting (deferred lane): its own printed boundaries, keyed with its sitting.
+PRINTED[2022, 'higher', 'deferred'] = ('o', {}, {'2': 'g'}, '3(a) 3(b) 4 5 6 7')
+
+
+def identity_of(src):
+    """A source's key: (year, level), and a deferred sitting's (year, level, 'deferred')."""
+    return (src['year'], src['level']) + (('deferred',) if src.get('sitting') == 'deferred' else ())
+
+
 def printed_keys(identity):
     end, romans, data, essays = PRINTED[identity]
     result = []
@@ -60,21 +69,22 @@ def raw_selection_pages(sources):
             signals = [{'signal': m.group(), 'context': raw[max(0,m.start()-90):m.end()+130]}
                        for m in SIGNAL.finditer(raw)]
             if signals:
-                result.append({'year': src['year'], 'level': src['level'], 'page': number,
+                result.append({'year': src['year'], 'level': src['level'],
+                               **({'sitting': 'deferred'} if src.get('sitting') == 'deferred' else {}), 'page': number,
                                'sha256': hashlib.sha256(raw.encode()).hexdigest(), 'signals': signals})
     return result
 
 
 def verify(drafts):
     sources = [d['source'] for d in drafts]
-    assert set(PRINTED) == {(s['year'],s['level']) for s in sources}, 'Indexed corpus changed'
+    assert set(PRINTED) == {identity_of(s) for s in sources}, 'Indexed corpus changed'
     reviewed = json.loads(LEDGER.read_text())['pages']
     actual = raw_selection_pages(sources)
-    expected = [{k:r[k] for k in ('year','level','page','sha256','signals')} for r in reviewed]
+    expected = [{k:r[k] for k in ('year','level','sitting','page','sha256','signals') if k in r} for r in reviewed]
     assert actual == expected, 'Unclassified or stale raw-paper selection directive; review the PDF and ledger'
     assert all(r['reason'].strip() and r['disposition'] in ['administration','source-content','reviewed-tasks'] for r in reviewed)
     for draft in drafts:
-        src = draft['source']; identity = (src['year'],src['level'])
+        src = draft['source']; identity = identity_of(src)
         for kind in ['papers','schemes']:
             assert hashlib.sha256((ROOT/src[kind]['path']).read_bytes()).hexdigest() == src[kind]['sha256'], 'Source changed'
         keys = []

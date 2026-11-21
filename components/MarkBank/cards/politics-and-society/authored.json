@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "cardCount": 623,
+  "cardCount": 654,
   "cards": [
     {
       "id": "politics-2018-hl-q1-a-thinker",
@@ -39452,6 +39452,4810 @@
           13
         ],
         "schemeFileid": "LC568ALP000EV.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-a",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "A",
+      "questionRef": "2022 HL Q1(a) — Deferred sitting",
+      "topicId": "politics-and-society-0-9",
+      "conceptId": "politics-and-society-0-9",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Describe one advantage and one disadvantage of citizen journalism in a modern democracy.",
+      "stem": "",
+      "totalMarks": 5,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 4. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q1(a) — Deferred sitting",
+        "pages": [
+          3
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Complete response",
+            "maxMarks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "One advantage and disadvantage of citizen journalism in modern democracy.\n3 marks + 2 marks\nResponses may make reference to:\n•\nCan improve and enlarge the varieties of news being disseminated.\n•\nCan amplify the voices of the minority which can be silenced by mass media/traditional media.\n•\nThose involved are usually unpaid, untrained and often are involved accidentally by being ‘in\nthe right place at the right time’.\n•\nCan lack credibility and/or lead to the spread of misinformation/fake news.\n•\nCan promote or lead to the spread of “clickbait”.\nVery good description\n3M\nGood description\n2M\nGood description\n2M\nFair description\n1M\nFair description\n1M\nNote: If the first point is awarded 2M or less, mark the second point out of 3M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          4
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-b",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "A",
+      "questionRef": "2022 HL Q1(b) — Deferred sitting",
+      "topicId": "politics-and-society-0-9",
+      "conceptId": "politics-and-society-0-9",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Comment on this statistic from the UN Sustainable Development Goals Report 2021, in the context of freedom of the press in the world today.",
+      "stem": "",
+      "totalMarks": 5,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 4. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q1(b) — Deferred sitting",
+        "pages": [
+          3
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Complete response",
+            "maxMarks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Comment on the UN SDG statistic in the context of freedom of the press in the world\ntoday.\nResponses may make reference to:\n•Any valid/relevant comment in relation to statistic given\nVery good comment\n4 ‐ 5M\nGood comment\n2 ‐ 3M\nFair comment\n0 ‐ 1M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          4
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-c",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "A",
+      "questionRef": "2022 HL Q1(c) — Deferred sitting",
+      "topicId": "politics-and-society-0-5",
+      "conceptId": "politics-and-society-0-5",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Explain the purpose of a programme for government.",
+      "stem": "",
+      "totalMarks": 5,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 4, 5. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q1(c) — Deferred sitting",
+        "pages": [
+          3
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Complete response",
+            "maxMarks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Explain the purpose of the programme for government.\nResponses may make reference to:\n•Sets out the policies the government aims to implement during the life of the government.\n• It includes policies for areas such as healthcare, the economy, transport, climate change,\nhousing, immigration, education, and more.\n• The Programme for Government also outlines how the Government will function.\n• In a coalition, the programme for government is negotiated by the ruling parties.\nExplanation: Very good explanation\n4 ‐ 5M\nGood explanation\n2 ‐ 3M\nFair explanation\n0 ‐ 1M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          4,
+          5
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-d",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "A",
+      "questionRef": "2022 HL Q1(d) — Deferred sitting",
+      "topicId": "politics-and-society-0-5",
+      "conceptId": "politics-and-society-0-5",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Describe one advantage and one disadvantage of a coalition government.",
+      "stem": "",
+      "totalMarks": 5,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 5. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q1(d) — Deferred sitting",
+        "pages": [
+          4
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Complete response",
+            "maxMarks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "One advantage and disadvantage of a coalition government.\n3 marks + 2 marks\nResponses may make reference to:\n• Coalition governments can represent a broader spectrum of people and a wider range of\nviews.\n• Opportunities for supporters from many parties represented in government.\n• Policies are more likely to be debated with various points of view considered before\nimplementation.\n• They can be unstable and become stagnant due to dissenting viewpoints.\n• They can be less democratic as smaller parties can have more influence than they have\nachieved proportionally.\nVery good description 3M\nGood description\n2M\nGood description\n2M\nFair description\n1M\nFair description\n1M\nNote: If the first point is awarded 2M or less, mark the second point out of 3M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          5
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-e",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "A",
+      "questionRef": "2022 HL Q1(e) — Deferred sitting",
+      "topicId": "politics-and-society-0-6",
+      "conceptId": "politics-and-society-0-6",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Helen McEntee was the first Minister in the history of the State to take maternity leave to have a baby. Was this the removal of the final barrier to women entering the world of politics? Explain your answer.",
+      "stem": "",
+      "totalMarks": 5,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 5. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q1(e) — Deferred sitting",
+        "pages": [
+          4
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Complete response",
+            "maxMarks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Helen McEntee’s maternity leave‐was this the removal of the final barrier of women\nentering the world of politics.\nResponses may make reference to:\n• No, there still exist many barriers such as disparities in care work within the home (Lynch ‐\nAffective Inequality)\n• No, there is still a lack of representation of women in politics at local and national level.\n• No, there is still an imbalance with regards to elected women to Dáil Éireann.\n• Yes‐it was a significant step in creating equality for women to enter politics.\nExplanation: Very good explanation\n4 ‐ 5M\nGood explanation\n2 ‐ 3M\nFair explanation\n0 ‐ 1M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          5
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-f",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "A",
+      "questionRef": "2022 HL Q1(f) — Deferred sitting",
+      "topicId": "politics-and-society-2-9",
+      "conceptId": "politics-and-society-2-9",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Draw one conclusion from UNESCO’s 2021 The World in 2030 report which surveyed over 15,000 respondents about global challenges and solutions by the year 2030.",
+      "stem": "",
+      "totalMarks": 5,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 6. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q1(f) — Deferred sitting",
+        "pages": [
+          4
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Complete response",
+            "maxMarks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Conclusion regarding UNESCO’s 2021 The World in 2030 Report.\nResponses may make reference to:\n• High degree of respondents feel that international co‐operation is important to achieve global\nchallenges and solutions (95%).\n• Very few respondents (25%) are confident/very confident in the world to address challenges.\n• A large majority of respondents (75%) are somewhat or not confident in the word to address\nchallenges.\nVery good conclusion 4 ‐ 5M\nGood conclusion\n2 ‐ 3M\nFair conclusion\n0 ‐ 1M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable. A misprint in the scheme: its third point says respondents are “not confident in the word to address challenges”. “Word” should read “world”.",
+        "schemePages": [
+          6
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-g",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "A",
+      "questionRef": "2022 HL Q1(g) — Deferred sitting",
+      "topicId": "politics-and-society-3-4",
+      "conceptId": "politics-and-society-3-4",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "What does this data tells us about equality/inequality in the world today?",
+      "stem": "",
+      "totalMarks": 5,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 6. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q1(g) — Deferred sitting",
+        "pages": [
+          5
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Complete response",
+            "maxMarks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "What does this data tell us about equality/inequality in the world today.\nResponses may make reference to:\n• That rich countries have access to vital goods and services such as vaccines before poorer\ncountries.\n• Gunder‐Frank would contend that poorer countries (satellites) are exploited by richer countries\n(metropoles) in relation to inequality.\n• Poorer countries will suffer during times of crises due to their inability to access vital goods and\nservices.\n• The existence of disparity regarding vaccines between the Global North and the Global South.\nVery good description\n4‐5M\nGood description\n2‐3M\nFair description\n0‐1M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          6
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-h",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "A",
+      "questionRef": "2022 HL Q1(h) — Deferred sitting",
+      "topicId": "politics-and-society-0-7",
+      "conceptId": "politics-and-society-0-7",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Explain the word ‘tokenism’ in the context of young people's participation in decision-making processes.",
+      "stem": "",
+      "totalMarks": 5,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 6. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q1(h) — Deferred sitting",
+        "pages": [
+          5
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Complete response",
+            "maxMarks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Explain the word tokenism in the context of young people’s participation.\nResponses may make reference to:\n• Linking to a model of youth participation (Hart/Lundy).\n• Explanation uses a relevant example.\nVery good explanation\n4 ‐ 5M\nGood explanation\n2 ‐ 3M\nFair explanation\n0 ‐ 1M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          6
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-i",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "A",
+      "questionRef": "2022 HL Q1(i) — Deferred sitting",
+      "topicId": "politics-and-society-0-12",
+      "conceptId": "politics-and-society-0-12",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Describe two duties of a Member of the European Parliament (MEP).",
+      "stem": "",
+      "totalMarks": 5,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 7. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q1(i) — Deferred sitting",
+        "pages": [
+          5
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Complete response",
+            "maxMarks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Describe two duties of a Member of the European Parliament (MEP).\n3 marks + 2 marks\nResponses may make reference to:\n• MEP’s are elected representatives in the EU.\n• MEP’s listen to people with local and national concerns, interest groups and businesses.\n• MEP’s can question and lobby the Commission and the Council of Ministers.\n• MEP’s have the power to approve, amend or reject nearly all EU legislation.\n• MEP’s hold the EU Commission to account and can force it to resign.\n• European Parliament decides on the EU budget and influences how EU money is spent.\n• MEPs pass laws that affect many aspects of the lives of EU citizens.\n• MEP’s work mainly in committees, such as‐laws, health, employment\n• No single European Parliamentary Party has ever held an outright majority. That means that\nwhen it comes to passing EU laws, it requires negotiations, compromise and coalition‐building.\nVery good description\n3M\nGood description\n2M\nGood description\n2M\nFair description\n1M\nFair description\n1M\nNote: If the first point is awarded 2M or less, mark the second point out of 3M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          7
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-j",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "A",
+      "questionRef": "2022 HL Q1(j) — Deferred sitting",
+      "topicId": "politics-and-society-2-4",
+      "conceptId": "politics-and-society-2-4",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Name two state bodies for human rights on the island of Ireland and describe their roles and functions.",
+      "stem": "",
+      "totalMarks": 5,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 7. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q1(j) — Deferred sitting",
+        "pages": [
+          6
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "First state body",
+            "maxMarks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ],
+            "guidance": []
+          },
+          {
+            "id": "criterion-2",
+            "label": "Second state body",
+            "maxMarks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ],
+            "guidance": []
+          },
+          {
+            "id": "criterion-3",
+            "label": "Roles and functions",
+            "maxMarks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Two state bodies for human rights and describe their role and function.\n3 marks + 2 marks\nResponses may make reference to:\n• Irish Human Rights and Equality Commission (IHREC)\n• Northern Ireland Human Rights Commission (NIHRC)\n• Ombudsman for Children Office (ROI)\n• Northern Irish Commissioner for Children and Young People (NICCY)\nNaming of State Body‐1 mark\nDescription of State Body as below\nDescription\n2M\nDescription\n1M\nNote: If the first point is awarded 1M or less, mark the second point out of 2M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          7
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-k",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "A",
+      "questionRef": "2022 HL Q1(k) — Deferred sitting",
+      "topicId": "politics-and-society-0-8",
+      "conceptId": "politics-and-society-0-8",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Describe two features of non-democratically governed countries.",
+      "stem": "",
+      "totalMarks": 5,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 8. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q1(k) — Deferred sitting",
+        "pages": [
+          6
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Complete response",
+            "maxMarks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Describe two features of non‐democratically governed countries.\n3 marks + 2 marks\nVery good description\n3M\nGood description\n2M\nGood description\n2M\nFair description\n1M\nFair description\n1M\nNote: If the first point is awarded 2M or less, mark the second point out of 3M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          8
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-l",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "A",
+      "questionRef": "2022 HL Q1(l) — Deferred sitting",
+      "topicId": "politics-and-society-3-5",
+      "conceptId": "politics-and-society-3-5",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Describe one benefit and one criticism of the World Trade Organisation’s role in the world.",
+      "stem": "",
+      "totalMarks": 5,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 8. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q1(l) — Deferred sitting",
+        "pages": [
+          6
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Complete response",
+            "maxMarks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "One benefit and one criticism of the World Trade Organisation\n3 marks + 2 marks\nResponses may make reference to:\n• Deals with trade disputes.\n• Helps trade flow smoothly.\n• Promote free trade through organising negotiations.\n• Assists Less Economically Developed Countries (LEDC’s) in benefiting from global trade.\nVery good description\n3M\nGood description\n2M\nGood description\n2M\nFair description\n1M\nFair description\n1M\nNote: If the first point is awarded 2M or less, mark the second point out of 3M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable. The scheme’s suggested points are all benefits of the WTO; it gives no example criticism. The criticism is marked with the same description grid.",
+        "schemePages": [
+          8
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-m",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "A",
+      "questionRef": "2022 HL Q1(m) — Deferred sitting",
+      "topicId": "politics-and-society-1-9",
+      "conceptId": "politics-and-society-1-9",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Are opinion polls a credible source of information? Explain your answer.",
+      "stem": "",
+      "totalMarks": 5,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 8. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q1(m) — Deferred sitting",
+        "pages": [
+          6
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Complete response",
+            "maxMarks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Are opinion polls a credible source of information.\nVery good explanation\n4 ‐ 5M\nGood explanation\n2 ‐ 3M\nFair explanation\n0 ‐ 1M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          8
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-n-theory",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "A",
+      "questionRef": "2022 HL Q1(n) — Theory — Deferred sitting",
+      "topicId": "politics-and-society-3-4",
+      "conceptId": "politics-and-society-3-4",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Outline the theory presented in this cartoon.",
+      "stem": "",
+      "totalMarks": 3,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 8, 9. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q1(n) — Theory — Deferred sitting",
+        "pages": [
+          7
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [
+          "Theory"
+        ],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Outline of theory",
+            "maxMarks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Outline the theory presented in this cartoon.\nResponses may make reference to:\n• Us versus them.\n• The Clash of Civilisations.\n• Orientalism.\n• Clashing scales.\nVery good description\n3M\nGood description\n2M\nFair description\n1M\nKey thinker: Samuel Huntington (or any other relevant thinker)"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          8,
+          9
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-n-thinker",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "A",
+      "questionRef": "2022 HL Q1(n) — Key thinker — Deferred sitting",
+      "topicId": "politics-and-society-3-4",
+      "conceptId": "politics-and-society-3-4",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Which key thinker would you most associate with this theory?",
+      "stem": "",
+      "totalMarks": 2,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 8, 9. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q1(n) — Key thinker — Deferred sitting",
+        "pages": [
+          7
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [
+          "Key thinker"
+        ],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Key thinker",
+            "maxMarks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Outline the theory presented in this cartoon.\nResponses may make reference to:\n• Us versus them.\n• The Clash of Civilisations.\n• Orientalism.\n• Clashing scales.\nVery good description\n3M\nGood description\n2M\nFair description\n1M\nKey thinker: Samuel Huntington (or any other relevant thinker)"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          8,
+          9
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-o",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "A",
+      "questionRef": "2022 HL Q1(o) — Deferred sitting",
+      "topicId": "politics-and-society-0-7",
+      "conceptId": "politics-and-society-0-7",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Name and describe a model of youth participation, outside of the school environment, used by organisations or governments to capture the voice of young people in decision-making processes.",
+      "stem": "",
+      "totalMarks": 5,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 9. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q1(o) — Deferred sitting",
+        "pages": [
+          7
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Name",
+            "maxMarks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "guidance": []
+          },
+          {
+            "id": "criterion-2",
+            "label": "Description",
+            "maxMarks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Name (2M) and description (3M) of a model of youth participation\nResponses may make reference to:\n• Hart's Ladder\n• Shier's Pathways to Participation\n• Lundy Model of Participation\nModel Identified 2M\nDescription must match the model named:\nVery good description\n3M\nGood description\n2M\nFair description\n1M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          9
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-a",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "B",
+      "questionRef": "2022 HL Q2(a) — Deferred sitting",
+      "topicId": "politics-and-society-2-7",
+      "conceptId": "politics-and-society-2-7",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Drawing on the evidence in Document A, what conclusions can you draw about global attitudes towards refugees?",
+      "stem": "",
+      "totalMarks": 10,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 10. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Documents and original question",
+        "title": "2022 HL Q2(a) — Deferred sitting",
+        "pages": [
+          8,
+          9,
+          10
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Complete response",
+            "maxMarks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "What conclusions can you draw about global attitudes towards refugees (Doc A)\nResponses may make reference to:\n• The majority of people in countries surveyed support the principle of seeking refuge from war\nand persecution (70% on average).\n• There is very little support (14%) for allowing refugees into their countries in practice following\nthe pandemic.\n• There is very little support (14%) for governments spending more money on refugees due to\neconomic hardship as a result of the pandemic.\nVery good comment 8 ‐ 10M\nGood comment\n4 ‐ 7M\nFair comment\n0 ‐ 3M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          10
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-b-positive",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "B",
+      "questionRef": "2022 HL Q2(b) — Positive aspect — Deferred sitting",
+      "topicId": "politics-and-society-1-9",
+      "conceptId": "politics-and-society-1-9",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Critique the use of ‘local sources’ to gather evidence in Document B.",
+      "stem": "",
+      "totalMarks": 5,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 10. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Documents and original question",
+        "title": "2022 HL Q2(b) — Positive aspect — Deferred sitting",
+        "pages": [
+          8,
+          9,
+          10
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [
+          "Positive aspect"
+        ],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Positive aspect",
+            "maxMarks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Critique the use of ‘local sources’ to gather evidence in Document B.\nResponses may make reference to:\n• Can provide on the ground first‐hand experience of those involved in the data.\n• Provides in‐depth context of those directly affected by the issues raised in the data.\n• Provides a voice to minorities who may not break into mainstream media.\n• The data is open to bias and selectivity.\n• Certain omissions may have occurred as a result of the use of local sources.\n• Data is limited, provides a snapshot of evidence rather than a large quantitative study.\nOne positive aspect\nVery good critique\n4 ‐ 5M\nGood critique\n2 ‐ 3M\nFair critique\n0 ‐ 1M\nOne negative aspect\nVery good critique\n4 ‐ 5M\nGood critique\n2 ‐ 3M\nFair explanation\n0 ‐ 1M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable. A misprint in the scheme: the lowest band of the negative-aspect grid is labelled “Fair explanation”, where the positive-aspect grid says “Fair critique”. Both bands are worth 0–1 marks.",
+        "schemePages": [
+          10
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-b-negative",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "B",
+      "questionRef": "2022 HL Q2(b) — Negative aspect — Deferred sitting",
+      "topicId": "politics-and-society-1-9",
+      "conceptId": "politics-and-society-1-9",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Critique the use of ‘local sources’ to gather evidence in Document B.",
+      "stem": "",
+      "totalMarks": 5,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 10. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Documents and original question",
+        "title": "2022 HL Q2(b) — Negative aspect — Deferred sitting",
+        "pages": [
+          8,
+          9,
+          10
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [
+          "Negative aspect"
+        ],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Negative aspect",
+            "maxMarks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Critique the use of ‘local sources’ to gather evidence in Document B.\nResponses may make reference to:\n• Can provide on the ground first‐hand experience of those involved in the data.\n• Provides in‐depth context of those directly affected by the issues raised in the data.\n• Provides a voice to minorities who may not break into mainstream media.\n• The data is open to bias and selectivity.\n• Certain omissions may have occurred as a result of the use of local sources.\n• Data is limited, provides a snapshot of evidence rather than a large quantitative study.\nOne positive aspect\nVery good critique\n4 ‐ 5M\nGood critique\n2 ‐ 3M\nFair critique\n0 ‐ 1M\nOne negative aspect\nVery good critique\n4 ‐ 5M\nGood critique\n2 ‐ 3M\nFair explanation\n0 ‐ 1M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable. A misprint in the scheme: the lowest band of the negative-aspect grid is labelled “Fair explanation”, where the positive-aspect grid says “Fair critique”. Both bands are worth 0–1 marks.",
+        "schemePages": [
+          10
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-c",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "B",
+      "questionRef": "2022 HL Q2(c) — Deferred sitting",
+      "topicId": "politics-and-society-2-7",
+      "conceptId": "politics-and-society-2-7",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Describe the relationship between the evidence presented in both documents.",
+      "stem": "",
+      "totalMarks": 20,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 11. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Documents and original question",
+        "title": "2022 HL Q2(c) — Deferred sitting",
+        "pages": [
+          8,
+          9,
+          10
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Complete response",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Describe the relationship between the evidence presented in both documents\nVery good description\n16 ‐ 20M\nclear, accurate, insightful evaluation\nGood description\n11 ‐ 15M\nrelevant but lacking insight\nFair description\n6 ‐ 10M\nlimited, lacking clarity\nWeak description\n0 ‐ 5M\ncontradictory or confused conclusion."
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          11
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-d-advantage",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "B",
+      "questionRef": "2022 HL Q2(d) — Advantage — Deferred sitting",
+      "topicId": "politics-and-society-1-9",
+      "conceptId": "politics-and-society-1-9",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Give one advantage and one disadvantage of the methodology used in Document A.",
+      "stem": "",
+      "totalMarks": 10,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 11. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Documents and original question",
+        "title": "2022 HL Q2(d) — Advantage — Deferred sitting",
+        "pages": [
+          8,
+          9,
+          11
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [
+          "Advantage"
+        ],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Advantage",
+            "maxMarks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Give one advantage and one disadvantage of methodology used in Document A.\nOne advantage\nVery good\n8 ‐ 10M\nGood\n4 ‐ 7M\nFair\n0 ‐ 3M\nOne disadvantage\nVery good\n8 ‐ 10M\nGood\n4 ‐ 7M\nFair\n0 ‐ 3M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          11
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-d-disadvantage",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "B",
+      "questionRef": "2022 HL Q2(d) — Disadvantage — Deferred sitting",
+      "topicId": "politics-and-society-1-9",
+      "conceptId": "politics-and-society-1-9",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Give one advantage and one disadvantage of the methodology used in Document A.",
+      "stem": "",
+      "totalMarks": 10,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 11. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Documents and original question",
+        "title": "2022 HL Q2(d) — Disadvantage — Deferred sitting",
+        "pages": [
+          8,
+          9,
+          11
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [
+          "Disadvantage"
+        ],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Disadvantage",
+            "maxMarks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Give one advantage and one disadvantage of methodology used in Document A.\nOne advantage\nVery good\n8 ‐ 10M\nGood\n4 ‐ 7M\nFair\n0 ‐ 3M\nOne disadvantage\nVery good\n8 ‐ 10M\nGood\n4 ‐ 7M\nFair\n0 ‐ 3M"
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          11
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-e",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "B",
+      "questionRef": "2022 HL Q2(e) — Deferred sitting",
+      "topicId": "politics-and-society-1-9",
+      "conceptId": "politics-and-society-1-9",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Describe how the data in either Document A or Document B might be misused.",
+      "stem": "",
+      "totalMarks": 20,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 11. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Documents and original question",
+        "title": "2022 HL Q2(e) — Deferred sitting",
+        "pages": [
+          8,
+          9,
+          11
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Complete response",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Describe how the data in either Document A or Document B might be misused.\nVery good\n16 ‐ 20M\nindependent, insightful comment\nGood\n11 ‐ 15M\nrelevant comment but lacking insight\nFair\n6 ‐ 10M\nlimited, lacking clarity\nWeak\n0 ‐ 5M\ncontradictory or confused."
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          11
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-f",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "B",
+      "questionRef": "2022 HL Q2(f) — Deferred sitting",
+      "topicId": "politics-and-society-1-9",
+      "conceptId": "politics-and-society-1-9",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Evaluate the importance of the data in both documents to policy and decision-makers.",
+      "stem": "",
+      "totalMarks": 20,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 12. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Documents and original question",
+        "title": "2022 HL Q2(f) — Deferred sitting",
+        "pages": [
+          8,
+          9,
+          11
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Complete response",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Evaluate the importance of the data in both documents to policy and decision makers.\nResponses may make reference to:\n• Allows policy and decision‐makers to develop policies to target specific issues.\n• Identify resources and supports\n• Helps to focus the discussion on finding solutions\n• Explanation includes an actual example plus description\nVery good answer\n16 ‐ 20M\nindependent, insightful conclusions\nGood answer\n11 ‐ 15M\nrelevant conclusions but lacking insight\nFair answer\n6 ‐ 10M\nlimited, lacking clarity\nWeak answer\n0 ‐ 5M\ncontradictory or confused."
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          12
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-g",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "B",
+      "questionRef": "2022 HL Q2(g) — Deferred sitting",
+      "topicId": "politics-and-society-2-7",
+      "conceptId": "politics-and-society-2-7",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Drawing on the evidence from both documents discuss the global refugee crisis as an issue for both individuals and nations.",
+      "stem": "",
+      "totalMarks": 50,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 12. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Documents and original question",
+        "title": "2022 HL Q2(g) — Deferred sitting",
+        "pages": [
+          8,
+          9,
+          12
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "criterion-1",
+            "label": "Discussion",
+            "maxMarks": 30,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "guidance": []
+          },
+          {
+            "id": "criterion-2",
+            "label": "Use of documents",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": []
+          }
+        ],
+        "schemeGuidance": [
+          "Discuss the global refugee crisis as an issue for both individuals and nations\nDiscussion\nVery Good\n24 ‐ 30M\nfocused, insightful\nGood\n17 ‐ 23M\ncoherent, relevant\nFair\n9 ‐ 16M\nlimited, flawed\nWeak\n0 ‐ 8M\nconfused, inaccurate.\nUse of documents\nVery Good\n16 ‐ 20M\ncomprehensive use of documents\nGood\n11 ‐ 15M\nbasic use of documents\nFair\n6 ‐ 10M\nlimited use of documents\nWeak\n0 ‐ 5M\nuse of documents is vague or inaccurate."
+        ],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          12
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q3-a",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "C",
+      "questionRef": "2022 HL Q3(a) — Deferred sitting",
+      "topicId": "politics-and-society-0-6",
+      "conceptId": "politics-and-society-0-6",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Has capitalism created a society of ‘haves’ and ‘have nots’ in Modern Day Ireland?\nJustify your answer.\n[Your answer should include contemporary examples and evidence to support your argument.\nYou should also refer to the ideas of two theorists at least one of whom must be named on your course.]",
+      "stem": "",
+      "totalMarks": 100,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 14, 15. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q3(a) — Deferred sitting",
+        "pages": [
+          14
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "introduction",
+            "label": "Introduction",
+            "maxMarks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  9,
+                  10
+                ],
+                "guidance": "Directly addresses, clarifies and contextualises the issue."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  7,
+                  8
+                ],
+                "guidance": "Directly addresses and contextualises the issue."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  5,
+                  6
+                ],
+                "guidance": "Issue is reasonably addressed with limited contextualisation."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  3,
+                  4
+                ],
+                "guidance": "Issue is vaguely addressed with no contextualisation."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2
+                ],
+                "guidance": "Issue is vaguely or completely misunderstood."
+              }
+            ]
+          },
+          {
+            "id": "knowledge",
+            "label": "Knowledge",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Clear and critical understanding. Extensive knowledge of the issue."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "A very good logical essay based on a comprehensive knowledge and understanding of the issue. No significant omissions or errors."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "A reasonable essay based on a basic knowledge but limited understanding of the issue. Contains minor omissions and errors."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "A confused essay based on a vague understanding of the issue. Contains major omissions and errors."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "A weak essay showing little or no knowledge of the issue. Information may be incorrect or contradictory."
+              }
+            ]
+          },
+          {
+            "id": "evidence",
+            "label": "Evidence",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Identifies and interrogates convincingly a broad range of relevant, authoritative and credible sources of evidence."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "Identifies and interrogates a sufficient range of relevant, authoritative and credible evidence."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "Identifies and interrogates a limited range of evidence with an over reliance on unsubstantiated data."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Evidence presented is simplistic or confused. Evidence is only vaguely relevant to the topic."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "Little or no evidence presented / evidence is not relevant to the issue."
+              }
+            ]
+          },
+          {
+            "id": "analysis",
+            "label": "Analysis and Synthesis",
+            "maxMarks": 15,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  13,
+                  14,
+                  15
+                ],
+                "guidance": "An excellent argument based on a critical and perceptive analysis of the evidence."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  10,
+                  11,
+                  12
+                ],
+                "guidance": "A very good argument based on a critical and perceptive analysis of the evidence."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "A good argument based on a basic analysis of the evidence."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  4,
+                  5,
+                  6
+                ],
+                "guidance": "Argument is flawed with limited evidence of analysis / superficial analysis with significant inaccuracies."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "guidance": "Argument is poorly constructed, confused or illogical. Analysis is poor."
+              }
+            ]
+          },
+          {
+            "id": "evaluation",
+            "label": "Evaluation",
+            "maxMarks": 15,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  13,
+                  14,
+                  15
+                ],
+                "guidance": "Comprehensively integrates comparative / alternative perspectives. Draws insightful, independent conclusions & confidently justifies own position."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  10,
+                  11,
+                  12
+                ],
+                "guidance": "Very good integration of comparative /alternative perspectives into the argument. Draws very good independent conclusions & clearly justifies own position."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Good integration of comparative / alternate viewpoints in to the argument. Draws independent conclusions & justifies own position"
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  4,
+                  5,
+                  6
+                ],
+                "guidance": "Limited comparative / alternative perspectives and viewpoints. Limited independent conclusions & justification of own position"
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "guidance": "No comparative perspectives or viewpoints. No independent conclusions or justification of own position"
+              }
+            ]
+          },
+          {
+            "id": "cohesion",
+            "label": "Cohesion",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Organisation and management of views and opinions is excellent. Excellent focus and clarity throughout. Excellent construction."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "Organisation and management of views and opinion is very good. Very good focus and clarity throughout. Very good construction."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "Organisation and management of ideas is basic. Reasonable construction"
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Organisation and management of ideas is limited and confused Poor construction."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "Essay lacks structure, organisation, coherence, focus, context and clarity."
+              }
+            ]
+          }
+        ],
+        "schemeGuidance": [],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          14,
+          15
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q3-b",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "C",
+      "questionRef": "2022 HL Q3(b) — Deferred sitting",
+      "topicId": "politics-and-society-2-10",
+      "conceptId": "politics-and-society-2-10",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Is homelessness a social, economic and cultural problem that highlights the growing inequalities of Irish society?\n[Your answer should include contemporary examples and evidence to support your argument. You should also refer to the ideas of two theorists at least one of whom must be named on your course.]",
+      "stem": "",
+      "totalMarks": 100,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 14, 15. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q3(b) — Deferred sitting",
+        "pages": [
+          14
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "introduction",
+            "label": "Introduction",
+            "maxMarks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  9,
+                  10
+                ],
+                "guidance": "Directly addresses, clarifies and contextualises the issue."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  7,
+                  8
+                ],
+                "guidance": "Directly addresses and contextualises the issue."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  5,
+                  6
+                ],
+                "guidance": "Issue is reasonably addressed with limited contextualisation."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  3,
+                  4
+                ],
+                "guidance": "Issue is vaguely addressed with no contextualisation."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2
+                ],
+                "guidance": "Issue is vaguely or completely misunderstood."
+              }
+            ]
+          },
+          {
+            "id": "knowledge",
+            "label": "Knowledge",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Clear and critical understanding. Extensive knowledge of the issue."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "A very good logical essay based on a comprehensive knowledge and understanding of the issue. No significant omissions or errors."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "A reasonable essay based on a basic knowledge but limited understanding of the issue. Contains minor omissions and errors."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "A confused essay based on a vague understanding of the issue. Contains major omissions and errors."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "A weak essay showing little or no knowledge of the issue. Information may be incorrect or contradictory."
+              }
+            ]
+          },
+          {
+            "id": "evidence",
+            "label": "Evidence",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Identifies and interrogates convincingly a broad range of relevant, authoritative and credible sources of evidence."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "Identifies and interrogates a sufficient range of relevant, authoritative and credible evidence."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "Identifies and interrogates a limited range of evidence with an over reliance on unsubstantiated data."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Evidence presented is simplistic or confused. Evidence is only vaguely relevant to the topic."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "Little or no evidence presented / evidence is not relevant to the issue."
+              }
+            ]
+          },
+          {
+            "id": "analysis",
+            "label": "Analysis and Synthesis",
+            "maxMarks": 15,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  13,
+                  14,
+                  15
+                ],
+                "guidance": "An excellent argument based on a critical and perceptive analysis of the evidence."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  10,
+                  11,
+                  12
+                ],
+                "guidance": "A very good argument based on a critical and perceptive analysis of the evidence."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "A good argument based on a basic analysis of the evidence."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  4,
+                  5,
+                  6
+                ],
+                "guidance": "Argument is flawed with limited evidence of analysis / superficial analysis with significant inaccuracies."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "guidance": "Argument is poorly constructed, confused or illogical. Analysis is poor."
+              }
+            ]
+          },
+          {
+            "id": "evaluation",
+            "label": "Evaluation",
+            "maxMarks": 15,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  13,
+                  14,
+                  15
+                ],
+                "guidance": "Comprehensively integrates comparative / alternative perspectives. Draws insightful, independent conclusions & confidently justifies own position."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  10,
+                  11,
+                  12
+                ],
+                "guidance": "Very good integration of comparative /alternative perspectives into the argument. Draws very good independent conclusions & clearly justifies own position."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Good integration of comparative / alternate viewpoints in to the argument. Draws independent conclusions & justifies own position"
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  4,
+                  5,
+                  6
+                ],
+                "guidance": "Limited comparative / alternative perspectives and viewpoints. Limited independent conclusions & justification of own position"
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "guidance": "No comparative perspectives or viewpoints. No independent conclusions or justification of own position"
+              }
+            ]
+          },
+          {
+            "id": "cohesion",
+            "label": "Cohesion",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Organisation and management of views and opinions is excellent. Excellent focus and clarity throughout. Excellent construction."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "Organisation and management of views and opinion is very good. Very good focus and clarity throughout. Very good construction."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "Organisation and management of ideas is basic. Reasonable construction"
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Organisation and management of ideas is limited and confused Poor construction."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "Essay lacks structure, organisation, coherence, focus, context and clarity."
+              }
+            ]
+          }
+        ],
+        "schemeGuidance": [],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          14,
+          15
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q4",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "C",
+      "questionRef": "2022 HL Q4 — Deferred sitting",
+      "topicId": "politics-and-society-0-9",
+      "conceptId": "politics-and-society-0-9",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Discuss the power of those who control the media in a democratic society.\n[Your answer should include contemporary examples and evidence to support your argument.\nYou should also refer to the ideas of two theorists at least one of whom must be named on your course.]",
+      "stem": "",
+      "totalMarks": 100,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 14, 15. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q4 — Deferred sitting",
+        "pages": [
+          14
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "introduction",
+            "label": "Introduction",
+            "maxMarks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  9,
+                  10
+                ],
+                "guidance": "Directly addresses, clarifies and contextualises the issue."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  7,
+                  8
+                ],
+                "guidance": "Directly addresses and contextualises the issue."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  5,
+                  6
+                ],
+                "guidance": "Issue is reasonably addressed with limited contextualisation."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  3,
+                  4
+                ],
+                "guidance": "Issue is vaguely addressed with no contextualisation."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2
+                ],
+                "guidance": "Issue is vaguely or completely misunderstood."
+              }
+            ]
+          },
+          {
+            "id": "knowledge",
+            "label": "Knowledge",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Clear and critical understanding. Extensive knowledge of the issue."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "A very good logical essay based on a comprehensive knowledge and understanding of the issue. No significant omissions or errors."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "A reasonable essay based on a basic knowledge but limited understanding of the issue. Contains minor omissions and errors."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "A confused essay based on a vague understanding of the issue. Contains major omissions and errors."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "A weak essay showing little or no knowledge of the issue. Information may be incorrect or contradictory."
+              }
+            ]
+          },
+          {
+            "id": "evidence",
+            "label": "Evidence",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Identifies and interrogates convincingly a broad range of relevant, authoritative and credible sources of evidence."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "Identifies and interrogates a sufficient range of relevant, authoritative and credible evidence."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "Identifies and interrogates a limited range of evidence with an over reliance on unsubstantiated data."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Evidence presented is simplistic or confused. Evidence is only vaguely relevant to the topic."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "Little or no evidence presented / evidence is not relevant to the issue."
+              }
+            ]
+          },
+          {
+            "id": "analysis",
+            "label": "Analysis and Synthesis",
+            "maxMarks": 15,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  13,
+                  14,
+                  15
+                ],
+                "guidance": "An excellent argument based on a critical and perceptive analysis of the evidence."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  10,
+                  11,
+                  12
+                ],
+                "guidance": "A very good argument based on a critical and perceptive analysis of the evidence."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "A good argument based on a basic analysis of the evidence."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  4,
+                  5,
+                  6
+                ],
+                "guidance": "Argument is flawed with limited evidence of analysis / superficial analysis with significant inaccuracies."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "guidance": "Argument is poorly constructed, confused or illogical. Analysis is poor."
+              }
+            ]
+          },
+          {
+            "id": "evaluation",
+            "label": "Evaluation",
+            "maxMarks": 15,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  13,
+                  14,
+                  15
+                ],
+                "guidance": "Comprehensively integrates comparative / alternative perspectives. Draws insightful, independent conclusions & confidently justifies own position."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  10,
+                  11,
+                  12
+                ],
+                "guidance": "Very good integration of comparative /alternative perspectives into the argument. Draws very good independent conclusions & clearly justifies own position."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Good integration of comparative / alternate viewpoints in to the argument. Draws independent conclusions & justifies own position"
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  4,
+                  5,
+                  6
+                ],
+                "guidance": "Limited comparative / alternative perspectives and viewpoints. Limited independent conclusions & justification of own position"
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "guidance": "No comparative perspectives or viewpoints. No independent conclusions or justification of own position"
+              }
+            ]
+          },
+          {
+            "id": "cohesion",
+            "label": "Cohesion",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Organisation and management of views and opinions is excellent. Excellent focus and clarity throughout. Excellent construction."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "Organisation and management of views and opinion is very good. Very good focus and clarity throughout. Very good construction."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "Organisation and management of ideas is basic. Reasonable construction"
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Organisation and management of ideas is limited and confused Poor construction."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "Essay lacks structure, organisation, coherence, focus, context and clarity."
+              }
+            ]
+          }
+        ],
+        "schemeGuidance": [],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          14,
+          15
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q5",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "C",
+      "questionRef": "2022 HL Q5 — Deferred sitting",
+      "topicId": "politics-and-society-3-7",
+      "conceptId": "politics-and-society-3-7",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "Essential changes to fight the climate crisis need to take place individually, locally, regionally, nationally and globally. Discuss.\n[Your answer should include contemporary examples and evidence to support your argument. You should also refer to the ideas of at least two theorists, one of whom must be named on your course and/or refer to two or more relevant international agreements/organisations (e.g. United Nations Sustainable Development Goals, Paris Climate Agreement 2016, the World Bank, etc.]",
+      "stem": "",
+      "totalMarks": 100,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 14, 15. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q5 — Deferred sitting",
+        "pages": [
+          15
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "introduction",
+            "label": "Introduction",
+            "maxMarks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  9,
+                  10
+                ],
+                "guidance": "Directly addresses, clarifies and contextualises the issue."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  7,
+                  8
+                ],
+                "guidance": "Directly addresses and contextualises the issue."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  5,
+                  6
+                ],
+                "guidance": "Issue is reasonably addressed with limited contextualisation."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  3,
+                  4
+                ],
+                "guidance": "Issue is vaguely addressed with no contextualisation."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2
+                ],
+                "guidance": "Issue is vaguely or completely misunderstood."
+              }
+            ]
+          },
+          {
+            "id": "knowledge",
+            "label": "Knowledge",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Clear and critical understanding. Extensive knowledge of the issue."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "A very good logical essay based on a comprehensive knowledge and understanding of the issue. No significant omissions or errors."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "A reasonable essay based on a basic knowledge but limited understanding of the issue. Contains minor omissions and errors."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "A confused essay based on a vague understanding of the issue. Contains major omissions and errors."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "A weak essay showing little or no knowledge of the issue. Information may be incorrect or contradictory."
+              }
+            ]
+          },
+          {
+            "id": "evidence",
+            "label": "Evidence",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Identifies and interrogates convincingly a broad range of relevant, authoritative and credible sources of evidence."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "Identifies and interrogates a sufficient range of relevant, authoritative and credible evidence."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "Identifies and interrogates a limited range of evidence with an over reliance on unsubstantiated data."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Evidence presented is simplistic or confused. Evidence is only vaguely relevant to the topic."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "Little or no evidence presented / evidence is not relevant to the issue."
+              }
+            ]
+          },
+          {
+            "id": "analysis",
+            "label": "Analysis and Synthesis",
+            "maxMarks": 15,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  13,
+                  14,
+                  15
+                ],
+                "guidance": "An excellent argument based on a critical and perceptive analysis of the evidence."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  10,
+                  11,
+                  12
+                ],
+                "guidance": "A very good argument based on a critical and perceptive analysis of the evidence."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "A good argument based on a basic analysis of the evidence."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  4,
+                  5,
+                  6
+                ],
+                "guidance": "Argument is flawed with limited evidence of analysis / superficial analysis with significant inaccuracies."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "guidance": "Argument is poorly constructed, confused or illogical. Analysis is poor."
+              }
+            ]
+          },
+          {
+            "id": "evaluation",
+            "label": "Evaluation",
+            "maxMarks": 15,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  13,
+                  14,
+                  15
+                ],
+                "guidance": "Comprehensively integrates comparative / alternative perspectives. Draws insightful, independent conclusions & confidently justifies own position."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  10,
+                  11,
+                  12
+                ],
+                "guidance": "Very good integration of comparative /alternative perspectives into the argument. Draws very good independent conclusions & clearly justifies own position."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Good integration of comparative / alternate viewpoints in to the argument. Draws independent conclusions & justifies own position"
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  4,
+                  5,
+                  6
+                ],
+                "guidance": "Limited comparative / alternative perspectives and viewpoints. Limited independent conclusions & justification of own position"
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "guidance": "No comparative perspectives or viewpoints. No independent conclusions or justification of own position"
+              }
+            ]
+          },
+          {
+            "id": "cohesion",
+            "label": "Cohesion",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Organisation and management of views and opinions is excellent. Excellent focus and clarity throughout. Excellent construction."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "Organisation and management of views and opinion is very good. Very good focus and clarity throughout. Very good construction."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "Organisation and management of ideas is basic. Reasonable construction"
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Organisation and management of ideas is limited and confused Poor construction."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "Essay lacks structure, organisation, coherence, focus, context and clarity."
+              }
+            ]
+          }
+        ],
+        "schemeGuidance": [],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          14,
+          15
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q6",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "C",
+      "questionRef": "2022 HL Q6 — Deferred sitting",
+      "topicId": "politics-and-society-0-8",
+      "conceptId": "politics-and-society-0-8",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "The Freedom in the World Report, 2021 describes Ireland as ‘a stable democracy in which political rights and civil liberties are respected and defended.’\n\nDo you agree or disagree with this statement?\n\n[Your answer should include contemporary examples and evidence to support your argument. You should also refer to the ideas of two theorists at least one of whom must be named on your course.]",
+      "stem": "",
+      "totalMarks": 100,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 14, 15. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q6 — Deferred sitting",
+        "pages": [
+          15
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "introduction",
+            "label": "Introduction",
+            "maxMarks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  9,
+                  10
+                ],
+                "guidance": "Directly addresses, clarifies and contextualises the issue."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  7,
+                  8
+                ],
+                "guidance": "Directly addresses and contextualises the issue."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  5,
+                  6
+                ],
+                "guidance": "Issue is reasonably addressed with limited contextualisation."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  3,
+                  4
+                ],
+                "guidance": "Issue is vaguely addressed with no contextualisation."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2
+                ],
+                "guidance": "Issue is vaguely or completely misunderstood."
+              }
+            ]
+          },
+          {
+            "id": "knowledge",
+            "label": "Knowledge",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Clear and critical understanding. Extensive knowledge of the issue."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "A very good logical essay based on a comprehensive knowledge and understanding of the issue. No significant omissions or errors."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "A reasonable essay based on a basic knowledge but limited understanding of the issue. Contains minor omissions and errors."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "A confused essay based on a vague understanding of the issue. Contains major omissions and errors."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "A weak essay showing little or no knowledge of the issue. Information may be incorrect or contradictory."
+              }
+            ]
+          },
+          {
+            "id": "evidence",
+            "label": "Evidence",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Identifies and interrogates convincingly a broad range of relevant, authoritative and credible sources of evidence."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "Identifies and interrogates a sufficient range of relevant, authoritative and credible evidence."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "Identifies and interrogates a limited range of evidence with an over reliance on unsubstantiated data."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Evidence presented is simplistic or confused. Evidence is only vaguely relevant to the topic."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "Little or no evidence presented / evidence is not relevant to the issue."
+              }
+            ]
+          },
+          {
+            "id": "analysis",
+            "label": "Analysis and Synthesis",
+            "maxMarks": 15,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  13,
+                  14,
+                  15
+                ],
+                "guidance": "An excellent argument based on a critical and perceptive analysis of the evidence."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  10,
+                  11,
+                  12
+                ],
+                "guidance": "A very good argument based on a critical and perceptive analysis of the evidence."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "A good argument based on a basic analysis of the evidence."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  4,
+                  5,
+                  6
+                ],
+                "guidance": "Argument is flawed with limited evidence of analysis / superficial analysis with significant inaccuracies."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "guidance": "Argument is poorly constructed, confused or illogical. Analysis is poor."
+              }
+            ]
+          },
+          {
+            "id": "evaluation",
+            "label": "Evaluation",
+            "maxMarks": 15,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  13,
+                  14,
+                  15
+                ],
+                "guidance": "Comprehensively integrates comparative / alternative perspectives. Draws insightful, independent conclusions & confidently justifies own position."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  10,
+                  11,
+                  12
+                ],
+                "guidance": "Very good integration of comparative /alternative perspectives into the argument. Draws very good independent conclusions & clearly justifies own position."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Good integration of comparative / alternate viewpoints in to the argument. Draws independent conclusions & justifies own position"
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  4,
+                  5,
+                  6
+                ],
+                "guidance": "Limited comparative / alternative perspectives and viewpoints. Limited independent conclusions & justification of own position"
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "guidance": "No comparative perspectives or viewpoints. No independent conclusions or justification of own position"
+              }
+            ]
+          },
+          {
+            "id": "cohesion",
+            "label": "Cohesion",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Organisation and management of views and opinions is excellent. Excellent focus and clarity throughout. Excellent construction."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "Organisation and management of views and opinion is very good. Very good focus and clarity throughout. Very good construction."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "Organisation and management of ideas is basic. Reasonable construction"
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Organisation and management of ideas is limited and confused Poor construction."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "Essay lacks structure, organisation, coherence, focus, context and clarity."
+              }
+            ]
+          }
+        ],
+        "schemeGuidance": [],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          14,
+          15
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q7",
+      "subjectId": "politics-and-society",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "section": "C",
+      "questionRef": "2022 HL Q7 — Deferred sitting",
+      "topicId": "politics-and-society-3-5",
+      "conceptId": "politics-and-society-3-5",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "questionText": "To what extent has the sovereignty of the nation-state been undermined by globalisation?\n[Your answer should include contemporary examples and evidence from a local or global context to support your argument. You should also refer to the ideas of two theorists at least one of whom must be named on your course.]",
+      "stem": "",
+      "totalMarks": 100,
+      "specVersion": "politics-and-society:current",
+      "schemeCitation": "SEC Politics and Society 2022, Higher Level marking scheme, deferred examination, pp. 14, 15. © State Examinations Commission.",
+      "sourceMaterial": {
+        "kind": "source-data",
+        "label": "Original question and graphics",
+        "title": "2022 HL Q7 — Deferred sitting",
+        "pages": [
+          15
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Read the original examination pages, including any documents, charts, quotations and illustrations used by this question."
+      },
+      "qa": {
+        "gates": [
+          "paper-scheme-visual-review",
+          "wording-order-alignment",
+          "published-tariff"
+        ],
+        "humanReviewedBy": "Claude visual PDF review (deferred lane); no human sign-off claimed",
+        "humanReviewedAt": "2026-11-21"
+      },
+      "rubric": {
+        "system": "politics",
+        "taskRequirements": [],
+        "criteria": [
+          {
+            "id": "introduction",
+            "label": "Introduction",
+            "maxMarks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  9,
+                  10
+                ],
+                "guidance": "Directly addresses, clarifies and contextualises the issue."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  7,
+                  8
+                ],
+                "guidance": "Directly addresses and contextualises the issue."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  5,
+                  6
+                ],
+                "guidance": "Issue is reasonably addressed with limited contextualisation."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  3,
+                  4
+                ],
+                "guidance": "Issue is vaguely addressed with no contextualisation."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2
+                ],
+                "guidance": "Issue is vaguely or completely misunderstood."
+              }
+            ]
+          },
+          {
+            "id": "knowledge",
+            "label": "Knowledge",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Clear and critical understanding. Extensive knowledge of the issue."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "A very good logical essay based on a comprehensive knowledge and understanding of the issue. No significant omissions or errors."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "A reasonable essay based on a basic knowledge but limited understanding of the issue. Contains minor omissions and errors."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "A confused essay based on a vague understanding of the issue. Contains major omissions and errors."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "A weak essay showing little or no knowledge of the issue. Information may be incorrect or contradictory."
+              }
+            ]
+          },
+          {
+            "id": "evidence",
+            "label": "Evidence",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Identifies and interrogates convincingly a broad range of relevant, authoritative and credible sources of evidence."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "Identifies and interrogates a sufficient range of relevant, authoritative and credible evidence."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "Identifies and interrogates a limited range of evidence with an over reliance on unsubstantiated data."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Evidence presented is simplistic or confused. Evidence is only vaguely relevant to the topic."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "Little or no evidence presented / evidence is not relevant to the issue."
+              }
+            ]
+          },
+          {
+            "id": "analysis",
+            "label": "Analysis and Synthesis",
+            "maxMarks": 15,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  13,
+                  14,
+                  15
+                ],
+                "guidance": "An excellent argument based on a critical and perceptive analysis of the evidence."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  10,
+                  11,
+                  12
+                ],
+                "guidance": "A very good argument based on a critical and perceptive analysis of the evidence."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "A good argument based on a basic analysis of the evidence."
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  4,
+                  5,
+                  6
+                ],
+                "guidance": "Argument is flawed with limited evidence of analysis / superficial analysis with significant inaccuracies."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "guidance": "Argument is poorly constructed, confused or illogical. Analysis is poor."
+              }
+            ]
+          },
+          {
+            "id": "evaluation",
+            "label": "Evaluation",
+            "maxMarks": 15,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  13,
+                  14,
+                  15
+                ],
+                "guidance": "Comprehensively integrates comparative / alternative perspectives. Draws insightful, independent conclusions & confidently justifies own position."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  10,
+                  11,
+                  12
+                ],
+                "guidance": "Very good integration of comparative /alternative perspectives into the argument. Draws very good independent conclusions & clearly justifies own position."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Good integration of comparative / alternate viewpoints in to the argument. Draws independent conclusions & justifies own position"
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  4,
+                  5,
+                  6
+                ],
+                "guidance": "Limited comparative / alternative perspectives and viewpoints. Limited independent conclusions & justification of own position"
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "guidance": "No comparative perspectives or viewpoints. No independent conclusions or justification of own position"
+              }
+            ]
+          },
+          {
+            "id": "cohesion",
+            "label": "Cohesion",
+            "maxMarks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "guidance": [],
+            "bands": [
+              {
+                "label": "Excellent",
+                "marks": [
+                  18,
+                  19,
+                  20
+                ],
+                "guidance": "Organisation and management of views and opinions is excellent. Excellent focus and clarity throughout. Excellent construction."
+              },
+              {
+                "label": "Very good",
+                "marks": [
+                  14,
+                  15,
+                  16,
+                  17
+                ],
+                "guidance": "Organisation and management of views and opinion is very good. Very good focus and clarity throughout. Very good construction."
+              },
+              {
+                "label": "Good",
+                "marks": [
+                  10,
+                  11,
+                  12,
+                  13
+                ],
+                "guidance": "Organisation and management of ideas is basic. Reasonable construction"
+              },
+              {
+                "label": "Fair",
+                "marks": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "guidance": "Organisation and management of ideas is limited and confused Poor construction."
+              },
+              {
+                "label": "Weak",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "guidance": "Essay lacks structure, organisation, coherence, focus, context and clarity."
+              }
+            ]
+          }
+        ],
+        "schemeGuidance": [],
+        "markingGuideNote": "The published suggestions and examples are not exhaustive. Compare your response with the scheme and apply its stated allocations and quality descriptors. Other valid responses remain creditable.",
+        "schemePages": [
+          14,
+          15
+        ],
+        "schemeFileid": "LC568ALP000EV-deferred.pdf"
       }
     },
     {

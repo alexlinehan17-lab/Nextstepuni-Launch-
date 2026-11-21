@@ -309,6 +309,14 @@ for _cid, _fig in PAPER_FIGURES.items():
 for _cid, _fig in PRINTS.items():
     _ids[_cid]['questionFigureKey'] = FIG + _fig
 
+# The paper prints Q1's manganese ion with a raised "x+" (Mnˣ⁺, x = 3 or 4); the text layer gives it as "Mn^x+". The
+# card writes it raised, as the paper prints it, with the deck's superscript letters (ˣ, as 2024 HL Q10(b)(iii) sets
+# its raised X).
+for _c in _ids.values():
+    for _k in ('stem', 'questionText'):
+        if _c.get(_k):
+            _c[_k] = _c[_k].replace('Mn^x+', 'Mnˣ⁺')
+
 
 # Each card's syllabus topic and concept, filed by two independent readers against the June filings in
 # authored/chemistry.json: 129 of 132 agreed; the three they split on follow June's majority for that kind of ask

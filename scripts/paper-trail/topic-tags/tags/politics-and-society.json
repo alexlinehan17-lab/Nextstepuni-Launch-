@@ -471,5 +471,46 @@
     "secondary": "politics-and-society-1-11"
    }
   ]
+ },
+ {
+  "subjectId": "politics-and-society",
+  "level": "higher",
+  "lang": "ev",
+  "year": 2022,
+  "fileid": "LC568ALP000EV-deferred.pdf",
+  "paperKey": "single",
+  "q": [
+   {
+    "n": "1",
+    "primary": "politics-and-society-0-9",
+    "secondary": "politics-and-society-0-5"
+   },
+   {
+    "n": "2",
+    "primary": "politics-and-society-2-7",
+    "secondary": "politics-and-society-1-9"
+   },
+   {
+    "n": "3",
+    "primary": "politics-and-society-0-6",
+    "secondary": "politics-and-society-2-10"
+   },
+   {
+    "n": "4",
+    "primary": "politics-and-society-0-9"
+   },
+   {
+    "n": "5",
+    "primary": "politics-and-society-3-7"
+   },
+   {
+    "n": "6",
+    "primary": "politics-and-society-0-8"
+   },
+   {
+    "n": "7",
+    "primary": "politics-and-society-3-5"
+   }
+  ]
  }
 ]

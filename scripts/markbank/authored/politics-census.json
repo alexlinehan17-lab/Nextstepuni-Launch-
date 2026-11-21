@@ -1,8 +1,8 @@
 {
   "v": 1,
-  "method": "Pinned after the visual 17-paper/17-scheme census in politics_reviewed.py and independently handwritten printed boundary inventory in politics_audit.py. Do not regenerate to make coverage pass. 2026-10-12: choose-N and choose-one tasks are one card each (choice is not a route); the 498 per-option and per-combination entries were folded into their 34 printed tasks in place. 2026-10-12 (later): 2021 OL Q1(f) is one card per syllabus topic of its printed options (civil service; NGOs or statutory bodies).",
+  "method": "Pinned after the visual 17-paper/17-scheme census in politics_reviewed.py and independently handwritten printed boundary inventory in politics_audit.py. Do not regenerate to make coverage pass. 2026-10-12: choose-N and choose-one tasks are one card each (choice is not a route); the 498 per-option and per-combination entries were folded into their 34 printed tasks in place. 2026-10-12 (later): 2021 OL Q1(f) is one card per syllabus topic of its printed options (civil service; NGOs or statutory bodies). 2026-11-21: the 2022 Higher deferred sitting (its own paper, keyed Deferred) entered after its visual 28-page paper / 20-page scheme census in politics_reviewed.py (31 tasks: A 16, B 9, C 6).",
   "expectedCards": {
-    "total": 623
+    "total": 654
   },
   "papers": [
     {
@@ -1230,6 +1230,138 @@
         {
           "cardId": "politics-2022-hl-q7",
           "questionRef": "2022 HL Q7"
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "level": "higher",
+      "sitting": "deferred",
+      "expectedCards": 31,
+      "cards": [
+        {
+          "cardId": "politics-2022-hl-deferred-q1-a",
+          "questionRef": "2022 HL Q1(a) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q1-b",
+          "questionRef": "2022 HL Q1(b) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q1-c",
+          "questionRef": "2022 HL Q1(c) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q1-d",
+          "questionRef": "2022 HL Q1(d) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q1-e",
+          "questionRef": "2022 HL Q1(e) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q1-f",
+          "questionRef": "2022 HL Q1(f) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q1-g",
+          "questionRef": "2022 HL Q1(g) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q1-h",
+          "questionRef": "2022 HL Q1(h) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q1-i",
+          "questionRef": "2022 HL Q1(i) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q1-j",
+          "questionRef": "2022 HL Q1(j) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q1-k",
+          "questionRef": "2022 HL Q1(k) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q1-l",
+          "questionRef": "2022 HL Q1(l) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q1-m",
+          "questionRef": "2022 HL Q1(m) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q1-n-theory",
+          "questionRef": "2022 HL Q1(n) — Theory — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q1-n-thinker",
+          "questionRef": "2022 HL Q1(n) — Key thinker — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q1-o",
+          "questionRef": "2022 HL Q1(o) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q2-a",
+          "questionRef": "2022 HL Q2(a) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q2-b-positive",
+          "questionRef": "2022 HL Q2(b) — Positive aspect — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q2-b-negative",
+          "questionRef": "2022 HL Q2(b) — Negative aspect — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q2-c",
+          "questionRef": "2022 HL Q2(c) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q2-d-advantage",
+          "questionRef": "2022 HL Q2(d) — Advantage — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q2-d-disadvantage",
+          "questionRef": "2022 HL Q2(d) — Disadvantage — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q2-e",
+          "questionRef": "2022 HL Q2(e) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q2-f",
+          "questionRef": "2022 HL Q2(f) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q2-g",
+          "questionRef": "2022 HL Q2(g) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q3-a",
+          "questionRef": "2022 HL Q3(a) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q3-b",
+          "questionRef": "2022 HL Q3(b) — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q4",
+          "questionRef": "2022 HL Q4 — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q5",
+          "questionRef": "2022 HL Q5 — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q6",
+          "questionRef": "2022 HL Q6 — Deferred sitting"
+        },
+        {
+          "cardId": "politics-2022-hl-deferred-q7",
+          "questionRef": "2022 HL Q7 — Deferred sitting"
         }
       ]
     },

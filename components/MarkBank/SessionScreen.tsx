@@ -763,6 +763,12 @@ const printedLines = (text?: string) => (text?.includes('\n') ? 'pre-line' as co
  *  bullet a line. Only the space before each bullet changes. */
 const bulletLines = (text: string) => text.replace(/ • /g, '\n• ');
 
+/** A printed ask the scheme neither answers nor prices (Chemistry 2022 OL deferred Q11(d)A's glass ask): an unprinted
+ *  row with no marks on a fixed-tariff card. An ordered split's rows carry no marks of their own (their marks come from
+ *  the order), so its unprinted row (Biology 2010 OL Q11(c)(vii)) is not this. */
+const unpricedRow = (card: SecCard, row: MarkRow) => card.kind === 'question' && card.tariffModel?.kind === 'fixed'
+  && !!row.unprinted && (row.marks === null || row.marks === undefined);
+
 const MarkRowView: React.FC<{
   row: MarkRow;
   id: string;
@@ -788,7 +794,9 @@ const MarkRowView: React.FC<{
    *  (Japanese, Russian): a control per answer records the condition. */
   answerLanguageRule?: SecCard['answerLanguageRule'];
   languageClaims?: Record<string, RowClaim>;
-}> = ({ row, id, index, claim, showMarks, blocked, blockedReason, reduced, picks, onClaim, onPick, takenElsewhere, wholeResponse, partClaims, keepLines, answerLanguageRule, languageClaims }) => {
+  /** An unprinted row with no marks on a fixed-tariff card (unpricedRow): shown, never claimed. */
+  unpriced?: boolean;
+}> = ({ row, id, index, claim, showMarks, blocked, blockedReason, reduced, picks, onClaim, onPick, takenElsewhere, wholeResponse, partClaims, keepLines, answerLanguageRule, languageClaims, unpriced }) => {
   const claimed = claim !== 'no';
   const marks = rowMarks(row);
   const canSynonym = !row.exactTermRequired && (row.openList || row.kind === 'alt');
@@ -800,6 +808,19 @@ const MarkRowView: React.FC<{
       <span>{languageCreditCondition(answerLanguageRule)} · {answerLanguageRule.otherLanguageMultiplier === 0 ? 'no credit' : 'half credit'}</span>
     </label>
   );
+
+  if (unpriced) {
+    // A printed ask the scheme neither answers nor prices, where the card's other asks already reach the printed total
+    // (CARD-STANDARD 10i, 20 Nov: "an unpriced row with the R4 line, never 0"): the line, no marks, nothing to claim.
+    // Even neutral rule, no accent.
+    return (
+      <section aria-label={`Marking criterion ${index + 1}`} style={{ padding: '16px 0', borderBottom: `1px solid ${HAIRLINE_2}` }}>
+        <p style={{ margin: 0, color: INK, font: `600 14px/1.5 ${SANS}` }}>{row.verbatim}</p>
+        <p style={{ margin: '4px 0 0', color: MUTED, font: `400 12px/1.5 ${SANS}` }}>No marks in the scheme · nothing to claim</p>
+        {row.contextNote ? <p style={{ margin: '6px 0 0', color: MUTED, font: `400 12px/1.5 ${SANS}`, whiteSpace: printedLines(row.contextNote) }}>{row.contextNote}</p> : null}
+      </section>
+    );
+  }
 
   if (row.permittedMarks && row.parts) {
     // "Design feature 1 (2 for point, 4 for discussion)": each named component
@@ -2693,6 +2714,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         if (r.route && route && r.route !== route) return false;
         // An anyN group is partially claimable, so it is never simply "unclaimed".
         if (r.kind === 'anyN') return false;
+        // A row the scheme does not price has nothing to claim (unpricedRow).
+        if (unpricedRow(assessmentCard, r)) return false;
         if (r.parts) return partsMarksClaimed(r, rowId(r, i), rowClaims) === 0;
         return (rowClaims[rowId(r, i)] ?? 'no') === 'no';
       })
@@ -3513,7 +3536,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                           )}
                           {routeHead && <RouteHeading head={routeHead} taken={routeTaken} onSelectAll={claimRoute} />}
                           <MarkRowView
-                            row={row} id={id} index={i}
+                            row={row} id={id} index={i} unpriced={unpricedRow(assessmentCard, row)}
                             wholeResponse={wholeResponseAssessment}
                             keepLines={assessmentCard.subjectId === 'history'}
                             claim={claimOf(id)}
@@ -3785,6 +3808,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                 <MotionDiv key="grades" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.18 }}>
                   <p id="mark-bank-grade-guidance" style={{ margin: '0 0 9px', font: `400 12px/1.45 ${SANS}`, color: INK_2 }}>
                     {isNoSchemeCard(assessmentCard) || unpricedSection
+                      // An Accounting task its deferred scheme sets out no solution for has no grid to place on.
+                      || (isRubricCard(assessmentCard) && assessmentCard.rubric.system === 'accounting' && !!assessmentCard.rubric.unprintedAnswer)
                       ? <>Nothing on this card can be scored, so there is no suggestion. Choose how it went yourself.</>
                       : mathematicsCard
                       ? !schemeInteracted

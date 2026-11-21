@@ -188,7 +188,9 @@ def make_audit(max_options, max_option_chars=MAX_OPTION_CHARS):
             rowsum = sum(
                 (sum(r['group']['perOptionSteps'][:r['group']['claimMax']])
                  if r.get('group', {}).get('perOptionSteps') else r['marks'])
-                for r in c['rows'])
+                # An unprinted row with no marks (a printed ask the scheme neither answers nor prices, CARD-STANDARD 10i,
+                # 20 Nov) adds nothing: the card's other rows reach the tariff on their own.
+                for r in c['rows'] if not (r.get('unprinted') and r.get('marks') is None))
             if rowsum != c['totalMarks']:
                 problems.append(f"{c['id']}: rows sum to {rowsum}, tariff is {c['totalMarks']}")
             if tm['kind'] == 'bestNofParts':

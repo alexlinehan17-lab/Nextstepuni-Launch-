@@ -139,7 +139,7 @@
   },
   "chemistry": {
     "cards": 3655,
-    "contentHash": "4568d7443ae4904f",
+    "contentHash": "6fb9f20a36e0f684",
     "coveragePct": 100.0,
     "covered": 3800,
     "excluded": 0,
@@ -663,19 +663,19 @@
     "refsHash": "c7cc349f46545b73"
   },
   "politics-and-society": {
-    "cards": 623,
-    "contentHash": "f946d3de64a000fe",
+    "cards": 654,
+    "contentHash": "00d1d0a32a40f1a1",
     "coveragePct": 100.0,
-    "covered": 623,
+    "covered": 654,
     "excluded": 0,
-    "leaves": 623,
+    "leaves": 654,
     "open": 0,
     "orphans": 0,
     "papers": {
-      "count": 17,
-      "hash": "6c53167dc5584a52"
+      "count": 18,
+      "hash": "c632368393d0b212"
     },
-    "refsHash": "38694d71adeb29ca"
+    "refsHash": "cdf3acd70d0fe312"
   },
   "portuguese": {
     "cards": 744,

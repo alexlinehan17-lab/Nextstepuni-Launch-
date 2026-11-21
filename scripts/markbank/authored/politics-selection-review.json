@@ -3166,6 +3166,421 @@
     },
     {
       "year": 2022,
+      "level": "higher",
+      "sitting": "deferred",
+      "page": 2,
+      "sha256": "bd5d1f59885a99678d1fd07cee0002feb21aee665c728e22cabf33d94a512971",
+      "signals": [
+        {
+          "signal": "Answer ten",
+          "context": "ions There are three sections in this examination paper. Section A Short Answer Questions Answer ten out of 15 questions 50 marks Section B Data-based Questions Answer all questions 150 marks Section C Discursive Essays Answer one"
+        },
+        {
+          "signal": "Answer one",
+          "context": "Section B Data-based Questions Answer all questions 150 marks Section C Discursive Essays Answer one question 100 marks Answer all sections. Write your answers in the spaces provided in this booklet. You may lose marks if you do n"
+        },
+        {
+          "signal": "any",
+          "context": "required to use all of the space provided. Additional pages are provided if needed. Label any extra work clearly with the question number and part. This examination booklet will be scanned and your work will be presented to"
+        },
+        {
+          "signal": "or",
+          "context": " write outside of the answer areas may not be seen by the examiner. You may only use blue or black pen when writing your answers. Do not use pencil."
+        }
+      ],
+      "disposition": "administration",
+      "reason": "Booklet directions, optional writing pages and copyright. Section answer quotas select exam tasks already individually represented; they are not task-internal response routes."
+    },
+    {
+      "year": 2022,
+      "level": "higher",
+      "sitting": "deferred",
+      "page": 3,
+      "sha256": "57f3c26f9e93f52145adb1527e0b5b764c6035b6904ba9f9625b605ea1400bd3",
+      "signals": [
+        {
+          "signal": "any",
+          "context": "Leaving Certificate Politics and Society – Higher Level 3 Answer any ten of the following items: (a), (b), (c)... Question 1 (a) Describe one advantage and one disadvantage of citizen journalism in "
+        },
+        {
+          "signal": "following",
+          "context": "Leaving Certificate Politics and Society – Higher Level 3 Answer any ten of the following items: (a), (b), (c)... Question 1 (a) Describe one advantage and one disadvantage of citizen journalism in a modern democracy. ("
+        }
+      ],
+      "disposition": "reviewed-tasks",
+      "reason": "Page visually reviewed against its scheme. Section quotas select separate tasks; each printed essay OR is already a separate task. Optional evidence/thinkers, and/or coverage, single-correct factual choices and illustrative language do not enumerate independent answer routes. Closed task-internal choices are declared after splitting and each stays one card, because choice is not a route: none. See linked per-task decisions.",
+      "tasks": [
+        "1(a)",
+        "1(b)",
+        "1(c)"
+      ],
+      "decisions": {
+        "1(a),1(d),1(i),1(k),1(l)": "Each pair (advantage and disadvantage, two duties, two features, benefit and criticism) is priced 3+2 with the note “If the first point is awarded 2M or less, mark the second point out of 3M”. The marks move between the two points, so each pair stays one 5-mark response.",
+        "1(b),1(c),1(f),1(g),1(h)": "One 5-mark grid each (very good 4–5, good 2–3, fair 0–1); nothing priced separately.",
+        "1(e),1(m)": "Open yes/no judgements with no printed checkboxes. The scheme marks either position with one 5-mark explanation grid (1(e) lists “No” and “Yes” points), so neither is a declared choice: one card each.",
+        "1(g)-wording": "The paper prints “What does this data tells us”; the card keeps the printed wording.",
+        "1(g)-scheme": "The scheme reader cut this block at “(metropoles)”, a bracketed word at the start of a wrapped line inside the Gunder-Frank point. It is one 5-mark block (see the reader fix).",
+        "1(j)": "Name two state bodies and describe their roles and functions. The scheme gives 1 mark for naming each body and a shared 3 marks for the descriptions (2+1, the second marked out of 2 if the first gets 1 or less). The descriptions are of the bodies the candidate names, so one linked card with 1+1+3. The bodies are recalled; the paper prints no menu.",
+        "1(n)": "The cartoon fixes the theory. The scheme prices the outline (3: very good, good, fair) and the key thinker (2: Samuel Huntington or any other relevant thinker) separately, and the paper prints each as its own sentence: split, both cards keeping the cartoon.",
+        "1(o)": "The same ask as June 2022 Q1(g). The scheme says the description must match the model named: keep the linked 2+3 response. Hart, Shier and Lundy are scheme examples, not a printed menu.",
+        "2(b)": "The scheme prices one positive aspect (5) and one negative aspect (5) with separate grids: split. The paper prints one sentence for both, so both cards carry it and the part is named on the card.",
+        "2(c),2(e),2(f)": "One holistic 20-mark grid each; nothing priced separately.",
+        "2(d)": "One advantage (10) and one disadvantage (10) have separate grids and no transfer note: split. Both cards carry the printed sentence.",
+        "2(e)": "Either Document A or Document B: the candidate picks one document and either is marked by the same 20-mark grid, with no document-specific points. Declared as a choice of one from two: one card.",
+        "2(g)": "Discussion (30) and use of documents (20) assess one answer: one 50-mark card. The UNHCR refugee definition and the photograph on p12 are stimulus, kept on the source pages.",
+        "3": "The printed essay alternatives 3(a) OR 3(b) are two separate 100-mark essays.",
+        "3-7": "Theorists, contemporary examples, and/or agreements and “local or global” contexts are open support, not closed route pools. Q6’s “agree or disagree” is the candidate’s position in an argued essay, not a printed menu.",
+        "section-c-direction": "Paper p14 prints “Answer one question from 3, 4, 5, 6 agus 7.”; “agus” is Irish for “and”, a slip in the English paper. It only selects among essays, all of which are carded.",
+        "scheme-pp16-18": "Scheme pp16–18 mark the Citizenship Project Report (coursework), not this written paper. No cards come from them.",
+        "1(n)-topic": "The cartoon’s “our/their” framing is the West/non-West “us and them” of Orientalism and the clash of civilisations: filed under 7.5 West and Non-West Culture, as June files Said’s Orientalism.",
+        "3(b)-topic": "Homelessness as inequality in Irish society: filed under Topic 5 Human Rights & Responsibilities in Ireland, as June files homelessness asks that are not framed by children’s rights or government duty."
+      }
+    },
+    {
+      "year": 2022,
+      "level": "higher",
+      "sitting": "deferred",
+      "page": 7,
+      "sha256": "bc91fe67025899b278937528359a5a9f4c405b7f3481a2764ca74cf93e21de5a",
+      "signals": [
+        {
+          "signal": "or",
+          "context": " a model of youth participation, outside of the school environment, used by organisations or governments to capture the voice of young people in decision-making processes. www.coe.int/en/web/commissioner/-/boosting-child-a"
+        },
+        {
+          "signal": "choice",
+          "context": "s. www.coe.int/en/web/commissioner/-/boosting-child-and-youth-participation-from-voice-to-choice Model of participation: OUR BLESSED HOMELAND THEIR BARBAROUS WASTES OUR GLORIOUS LEADER OUR NOBLE POPULACE THEIR BRUTISH INVADERS"
+        }
+      ],
+      "disposition": "reviewed-tasks",
+      "reason": "Page visually reviewed against its scheme. Section quotas select separate tasks; each printed essay OR is already a separate task. Optional evidence/thinkers, and/or coverage, single-correct factual choices and illustrative language do not enumerate independent answer routes. Closed task-internal choices are declared after splitting and each stays one card, because choice is not a route: none. See linked per-task decisions.",
+      "tasks": [
+        "1(n)",
+        "1(o)"
+      ],
+      "decisions": {
+        "1(a),1(d),1(i),1(k),1(l)": "Each pair (advantage and disadvantage, two duties, two features, benefit and criticism) is priced 3+2 with the note “If the first point is awarded 2M or less, mark the second point out of 3M”. The marks move between the two points, so each pair stays one 5-mark response.",
+        "1(b),1(c),1(f),1(g),1(h)": "One 5-mark grid each (very good 4–5, good 2–3, fair 0–1); nothing priced separately.",
+        "1(e),1(m)": "Open yes/no judgements with no printed checkboxes. The scheme marks either position with one 5-mark explanation grid (1(e) lists “No” and “Yes” points), so neither is a declared choice: one card each.",
+        "1(g)-wording": "The paper prints “What does this data tells us”; the card keeps the printed wording.",
+        "1(g)-scheme": "The scheme reader cut this block at “(metropoles)”, a bracketed word at the start of a wrapped line inside the Gunder-Frank point. It is one 5-mark block (see the reader fix).",
+        "1(j)": "Name two state bodies and describe their roles and functions. The scheme gives 1 mark for naming each body and a shared 3 marks for the descriptions (2+1, the second marked out of 2 if the first gets 1 or less). The descriptions are of the bodies the candidate names, so one linked card with 1+1+3. The bodies are recalled; the paper prints no menu.",
+        "1(n)": "The cartoon fixes the theory. The scheme prices the outline (3: very good, good, fair) and the key thinker (2: Samuel Huntington or any other relevant thinker) separately, and the paper prints each as its own sentence: split, both cards keeping the cartoon.",
+        "1(o)": "The same ask as June 2022 Q1(g). The scheme says the description must match the model named: keep the linked 2+3 response. Hart, Shier and Lundy are scheme examples, not a printed menu.",
+        "2(b)": "The scheme prices one positive aspect (5) and one negative aspect (5) with separate grids: split. The paper prints one sentence for both, so both cards carry it and the part is named on the card.",
+        "2(c),2(e),2(f)": "One holistic 20-mark grid each; nothing priced separately.",
+        "2(d)": "One advantage (10) and one disadvantage (10) have separate grids and no transfer note: split. Both cards carry the printed sentence.",
+        "2(e)": "Either Document A or Document B: the candidate picks one document and either is marked by the same 20-mark grid, with no document-specific points. Declared as a choice of one from two: one card.",
+        "2(g)": "Discussion (30) and use of documents (20) assess one answer: one 50-mark card. The UNHCR refugee definition and the photograph on p12 are stimulus, kept on the source pages.",
+        "3": "The printed essay alternatives 3(a) OR 3(b) are two separate 100-mark essays.",
+        "3-7": "Theorists, contemporary examples, and/or agreements and “local or global” contexts are open support, not closed route pools. Q6’s “agree or disagree” is the candidate’s position in an argued essay, not a printed menu.",
+        "section-c-direction": "Paper p14 prints “Answer one question from 3, 4, 5, 6 agus 7.”; “agus” is Irish for “and”, a slip in the English paper. It only selects among essays, all of which are carded.",
+        "scheme-pp16-18": "Scheme pp16–18 mark the Citizenship Project Report (coursework), not this written paper. No cards come from them.",
+        "1(n)-topic": "The cartoon’s “our/their” framing is the West/non-West “us and them” of Orientalism and the clash of civilisations: filed under 7.5 West and Non-West Culture, as June files Said’s Orientalism.",
+        "3(b)-topic": "Homelessness as inequality in Irish society: filed under Topic 5 Human Rights & Responsibilities in Ireland, as June files homelessness asks that are not framed by children’s rights or government duty."
+      }
+    },
+    {
+      "year": 2022,
+      "level": "higher",
+      "sitting": "deferred",
+      "page": 8,
+      "sha256": "c350002ede28bd32e1aa5360083bc047f98bc27c28f9ccb591ff3d4028c53102",
+      "signals": [
+        {
+          "signal": "or",
+          "context": "ts into the actions, opinions and motivations of citizens, consumers, patients, customers or employees. THERE IS STILL A LONG WAY TO GO TO IMPROVE ATTITUDES TOWARDS REFUGEES IN PRACTICE RATHER THAN THEORY Key findings Docu"
+        },
+        {
+          "signal": "or",
+          "context": "read scepticism about the motivation of refugees coming into their country. At least half or more in every country polled agree that foreigners entering their country as refugees aren’t genuine refugees.  There is a varia"
+        }
+      ],
+      "disposition": "source-content",
+      "reason": "Document A/B is stimulus material. Survey response instructions and alternatives belong to the quoted research. Candidate tasks are classified separately; any task selecting among this source’s finite categories is declared in choices and stays one card."
+    },
+    {
+      "year": 2022,
+      "level": "higher",
+      "sitting": "deferred",
+      "page": 9,
+      "sha256": "da684114ed98541b9a188056d01921c05682584652b58ceeb38cdc53a2d75fca",
+      "signals": [
+        {
+          "signal": "any",
+          "context": "ands of people were making their way to Afghanistan’s border with Pakistan on foot and in any vehicles they could find, far from the glare of news cameras. Local sources say that, for weeks up to 5,000 Afghans had been cros"
+        },
+        {
+          "signal": "one of",
+          "context": "voice, one that put the people back at the centre of the news agenda, and quickly made it one of the world’s most influential news networks. Mohammed Azeem (23) is an ethnic Tajik who worked in a bakery while pursuing an engin"
+        },
+        {
+          "signal": "two of",
+          "context": "n a bakery while pursuing an engineering degree in Kabul. Azeem fled Kabul province after two of his friends were brutally killed by the Taliban two weeks earlier. “I managed to run away from there,” explains Azeem. The panic "
+        },
+        {
+          "signal": "following",
+          "context": "ork. He said “I’m here for my life, please help me. My life is in danger, the Taliban are following me.” He was fortunate enough to be allowed to enter. But now finds himself destitute, in a strange country where he does not spea"
+        },
+        {
+          "signal": "or",
+          "context": "daughter. She is 14. I am very scared for her,” says Shamayl. “My wish is to go to Canada or Turkey. I want my daughter to continue studying. I want her to better her life.” The Taliban threatened both Shamayl’s son and da"
+        },
+        {
+          "signal": "any",
+          "context": "nscript] and my daughter for marriage,” she explains. “We realised we couldn’t live there any longer. We left quietly in the middle of the night.” The Taliban’s official spokesman has dismissed the claim that the group is f"
+        }
+      ],
+      "disposition": "source-content",
+      "reason": "Document A/B is stimulus material. Survey response instructions and alternatives belong to the quoted research. Candidate tasks are classified separately; any task selecting among this source’s finite categories is declared in choices and stays one card."
+    },
+    {
+      "year": 2022,
+      "level": "higher",
+      "sitting": "deferred",
+      "page": 11,
+      "sha256": "d964bc47fffa8d2faa33e6101405fc1d7977dc5ba0d7dee6553fabcc753bd63e",
+      "signals": [
+        {
+          "signal": "either",
+          "context": " and one disadvantage of the methodology used in Document A. (e) Describe how the data in either Document A or Document B might be misused. (f) Evaluate the importance of the data in both documents to policy and decision-maker"
+        },
+        {
+          "signal": "or",
+          "context": "age of the methodology used in Document A. (e) Describe how the data in either Document A or Document B might be misused. (f) Evaluate the importance of the data in both documents to policy and decision-makers."
+        }
+      ],
+      "disposition": "reviewed-tasks",
+      "reason": "Page visually reviewed against its scheme. Section quotas select separate tasks; each printed essay OR is already a separate task. Optional evidence/thinkers, and/or coverage, single-correct factual choices and illustrative language do not enumerate independent answer routes. Closed task-internal choices are declared after splitting and each stays one card, because choice is not a route: 2(e). See linked per-task decisions.",
+      "tasks": [
+        "2(d)",
+        "2(e)",
+        "2(f)"
+      ],
+      "decisions": {
+        "1(a),1(d),1(i),1(k),1(l)": "Each pair (advantage and disadvantage, two duties, two features, benefit and criticism) is priced 3+2 with the note “If the first point is awarded 2M or less, mark the second point out of 3M”. The marks move between the two points, so each pair stays one 5-mark response.",
+        "1(b),1(c),1(f),1(g),1(h)": "One 5-mark grid each (very good 4–5, good 2–3, fair 0–1); nothing priced separately.",
+        "1(e),1(m)": "Open yes/no judgements with no printed checkboxes. The scheme marks either position with one 5-mark explanation grid (1(e) lists “No” and “Yes” points), so neither is a declared choice: one card each.",
+        "1(g)-wording": "The paper prints “What does this data tells us”; the card keeps the printed wording.",
+        "1(g)-scheme": "The scheme reader cut this block at “(metropoles)”, a bracketed word at the start of a wrapped line inside the Gunder-Frank point. It is one 5-mark block (see the reader fix).",
+        "1(j)": "Name two state bodies and describe their roles and functions. The scheme gives 1 mark for naming each body and a shared 3 marks for the descriptions (2+1, the second marked out of 2 if the first gets 1 or less). The descriptions are of the bodies the candidate names, so one linked card with 1+1+3. The bodies are recalled; the paper prints no menu.",
+        "1(n)": "The cartoon fixes the theory. The scheme prices the outline (3: very good, good, fair) and the key thinker (2: Samuel Huntington or any other relevant thinker) separately, and the paper prints each as its own sentence: split, both cards keeping the cartoon.",
+        "1(o)": "The same ask as June 2022 Q1(g). The scheme says the description must match the model named: keep the linked 2+3 response. Hart, Shier and Lundy are scheme examples, not a printed menu.",
+        "2(b)": "The scheme prices one positive aspect (5) and one negative aspect (5) with separate grids: split. The paper prints one sentence for both, so both cards carry it and the part is named on the card.",
+        "2(c),2(e),2(f)": "One holistic 20-mark grid each; nothing priced separately.",
+        "2(d)": "One advantage (10) and one disadvantage (10) have separate grids and no transfer note: split. Both cards carry the printed sentence.",
+        "2(e)": "Either Document A or Document B: the candidate picks one document and either is marked by the same 20-mark grid, with no document-specific points. Declared as a choice of one from two: one card.",
+        "2(g)": "Discussion (30) and use of documents (20) assess one answer: one 50-mark card. The UNHCR refugee definition and the photograph on p12 are stimulus, kept on the source pages.",
+        "3": "The printed essay alternatives 3(a) OR 3(b) are two separate 100-mark essays.",
+        "3-7": "Theorists, contemporary examples, and/or agreements and “local or global” contexts are open support, not closed route pools. Q6’s “agree or disagree” is the candidate’s position in an argued essay, not a printed menu.",
+        "section-c-direction": "Paper p14 prints “Answer one question from 3, 4, 5, 6 agus 7.”; “agus” is Irish for “and”, a slip in the English paper. It only selects among essays, all of which are carded.",
+        "scheme-pp16-18": "Scheme pp16–18 mark the Citizenship Project Report (coursework), not this written paper. No cards come from them.",
+        "1(n)-topic": "The cartoon’s “our/their” framing is the West/non-West “us and them” of Orientalism and the clash of civilisations: filed under 7.5 West and Non-West Culture, as June files Said’s Orientalism.",
+        "3(b)-topic": "Homelessness as inequality in Irish society: filed under Topic 5 Human Rights & Responsibilities in Ireland, as June files homelessness asks that are not framed by children’s rights or government duty."
+      }
+    },
+    {
+      "year": 2022,
+      "level": "higher",
+      "sitting": "deferred",
+      "page": 12,
+      "sha256": "037db5e5398afb489e8e7fabcc607afdb3af11592687275e00147cd5c171f6ea",
+      "signals": [
+        {
+          "signal": "or",
+          "context": "cuted for reasons of race, religion, nationality, membership of a particular social group or political opinion, is outside the country of their nationality and is unable or, owing to such fear, is unwilling to avail of the"
+        },
+        {
+          "signal": "or",
+          "context": "ial group or political opinion, is outside the country of their nationality and is unable or, owing to such fear, is unwilling to avail of the protection of that country; or who, not having a nationality and being outside "
+        },
+        {
+          "signal": "or",
+          "context": "s unable or, owing to such fear, is unwilling to avail of the protection of that country; or who, not having a nationality and being outside the country of their former habitual residence, is unable or, owing to such fear,"
+        },
+        {
+          "signal": "or",
+          "context": "a nationality and being outside the country of their former habitual residence, is unable or, owing to such fear, is unwilling to return to it.” https://emergency.unhcr.org/entry/55772/refugee-definition - adapted www.iris"
+        }
+      ],
+      "disposition": "reviewed-tasks",
+      "reason": "Page visually reviewed against its scheme. Section quotas select separate tasks; each printed essay OR is already a separate task. Optional evidence/thinkers, and/or coverage, single-correct factual choices and illustrative language do not enumerate independent answer routes. Closed task-internal choices are declared after splitting and each stays one card, because choice is not a route: none. See linked per-task decisions.",
+      "tasks": [
+        "2(g)"
+      ],
+      "decisions": {
+        "1(a),1(d),1(i),1(k),1(l)": "Each pair (advantage and disadvantage, two duties, two features, benefit and criticism) is priced 3+2 with the note “If the first point is awarded 2M or less, mark the second point out of 3M”. The marks move between the two points, so each pair stays one 5-mark response.",
+        "1(b),1(c),1(f),1(g),1(h)": "One 5-mark grid each (very good 4–5, good 2–3, fair 0–1); nothing priced separately.",
+        "1(e),1(m)": "Open yes/no judgements with no printed checkboxes. The scheme marks either position with one 5-mark explanation grid (1(e) lists “No” and “Yes” points), so neither is a declared choice: one card each.",
+        "1(g)-wording": "The paper prints “What does this data tells us”; the card keeps the printed wording.",
+        "1(g)-scheme": "The scheme reader cut this block at “(metropoles)”, a bracketed word at the start of a wrapped line inside the Gunder-Frank point. It is one 5-mark block (see the reader fix).",
+        "1(j)": "Name two state bodies and describe their roles and functions. The scheme gives 1 mark for naming each body and a shared 3 marks for the descriptions (2+1, the second marked out of 2 if the first gets 1 or less). The descriptions are of the bodies the candidate names, so one linked card with 1+1+3. The bodies are recalled; the paper prints no menu.",
+        "1(n)": "The cartoon fixes the theory. The scheme prices the outline (3: very good, good, fair) and the key thinker (2: Samuel Huntington or any other relevant thinker) separately, and the paper prints each as its own sentence: split, both cards keeping the cartoon.",
+        "1(o)": "The same ask as June 2022 Q1(g). The scheme says the description must match the model named: keep the linked 2+3 response. Hart, Shier and Lundy are scheme examples, not a printed menu.",
+        "2(b)": "The scheme prices one positive aspect (5) and one negative aspect (5) with separate grids: split. The paper prints one sentence for both, so both cards carry it and the part is named on the card.",
+        "2(c),2(e),2(f)": "One holistic 20-mark grid each; nothing priced separately.",
+        "2(d)": "One advantage (10) and one disadvantage (10) have separate grids and no transfer note: split. Both cards carry the printed sentence.",
+        "2(e)": "Either Document A or Document B: the candidate picks one document and either is marked by the same 20-mark grid, with no document-specific points. Declared as a choice of one from two: one card.",
+        "2(g)": "Discussion (30) and use of documents (20) assess one answer: one 50-mark card. The UNHCR refugee definition and the photograph on p12 are stimulus, kept on the source pages.",
+        "3": "The printed essay alternatives 3(a) OR 3(b) are two separate 100-mark essays.",
+        "3-7": "Theorists, contemporary examples, and/or agreements and “local or global” contexts are open support, not closed route pools. Q6’s “agree or disagree” is the candidate’s position in an argued essay, not a printed menu.",
+        "section-c-direction": "Paper p14 prints “Answer one question from 3, 4, 5, 6 agus 7.”; “agus” is Irish for “and”, a slip in the English paper. It only selects among essays, all of which are carded.",
+        "scheme-pp16-18": "Scheme pp16–18 mark the Citizenship Project Report (coursework), not this written paper. No cards come from them.",
+        "1(n)-topic": "The cartoon’s “our/their” framing is the West/non-West “us and them” of Orientalism and the clash of civilisations: filed under 7.5 West and Non-West Culture, as June files Said’s Orientalism.",
+        "3(b)-topic": "Homelessness as inequality in Irish society: filed under Topic 5 Human Rights & Responsibilities in Ireland, as June files homelessness asks that are not framed by children’s rights or government duty."
+      }
+    },
+    {
+      "year": 2022,
+      "level": "higher",
+      "sitting": "deferred",
+      "page": 14,
+      "sha256": "f20de3e1b57eec47db3d7acc812a66b5bfa544cd37552985568cd14e64dbeda7",
+      "signals": [
+        {
+          "signal": "Answer one",
+          "context": "Leaving Certificate Politics and Society – Higher Level 14 Answer one question from 3, 4, 5, 6 agus 7. Question 3(a) (100 marks) Has capitalism created a society of ‘haves’ and ‘have nots’ in Modern "
+        },
+        {
+          "signal": "one of",
+          "context": "ce to support your argument. You should also refer to the ideas of two theorists at least one of whom must be named on your course.] OR Question 3(b) (100 marks) Is homelessness a social, economic and cultural problem that hig"
+        },
+        {
+          "signal": "OR",
+          "context": "o refer to the ideas of two theorists at least one of whom must be named on your course.] OR Question 3(b) (100 marks) Is homelessness a social, economic and cultural problem that highlights the growing inequalities of Iri"
+        },
+        {
+          "signal": "one of",
+          "context": "ce to support your argument. You should also refer to the ideas of two theorists at least one of whom must be named on your course.] https://pmvtrust.ie/news/facts-and-figures/ Question 4 (100 marks) Discuss the power of those"
+        },
+        {
+          "signal": "one of",
+          "context": "ce to support your argument. You should also refer to the ideas of two theorists at least one of whom must be named on your course.] Section C Discursive Essays 100 marks haves have nots February 2022 9,492 People accessing em"
+        }
+      ],
+      "disposition": "reviewed-tasks",
+      "reason": "Page visually reviewed against its scheme. Section quotas select separate tasks; each printed essay OR is already a separate task. Optional evidence/thinkers, and/or coverage, single-correct factual choices and illustrative language do not enumerate independent answer routes. Closed task-internal choices are declared after splitting and each stays one card, because choice is not a route: none. See linked per-task decisions. The section direction prints “3, 4, 5, 6 agus 7” (“agus” is Irish for “and”); it selects among essays, all of which are carded.",
+      "tasks": [
+        "3(a)",
+        "3(b)",
+        "4"
+      ],
+      "decisions": {
+        "1(a),1(d),1(i),1(k),1(l)": "Each pair (advantage and disadvantage, two duties, two features, benefit and criticism) is priced 3+2 with the note “If the first point is awarded 2M or less, mark the second point out of 3M”. The marks move between the two points, so each pair stays one 5-mark response.",
+        "1(b),1(c),1(f),1(g),1(h)": "One 5-mark grid each (very good 4–5, good 2–3, fair 0–1); nothing priced separately.",
+        "1(e),1(m)": "Open yes/no judgements with no printed checkboxes. The scheme marks either position with one 5-mark explanation grid (1(e) lists “No” and “Yes” points), so neither is a declared choice: one card each.",
+        "1(g)-wording": "The paper prints “What does this data tells us”; the card keeps the printed wording.",
+        "1(g)-scheme": "The scheme reader cut this block at “(metropoles)”, a bracketed word at the start of a wrapped line inside the Gunder-Frank point. It is one 5-mark block (see the reader fix).",
+        "1(j)": "Name two state bodies and describe their roles and functions. The scheme gives 1 mark for naming each body and a shared 3 marks for the descriptions (2+1, the second marked out of 2 if the first gets 1 or less). The descriptions are of the bodies the candidate names, so one linked card with 1+1+3. The bodies are recalled; the paper prints no menu.",
+        "1(n)": "The cartoon fixes the theory. The scheme prices the outline (3: very good, good, fair) and the key thinker (2: Samuel Huntington or any other relevant thinker) separately, and the paper prints each as its own sentence: split, both cards keeping the cartoon.",
+        "1(o)": "The same ask as June 2022 Q1(g). The scheme says the description must match the model named: keep the linked 2+3 response. Hart, Shier and Lundy are scheme examples, not a printed menu.",
+        "2(b)": "The scheme prices one positive aspect (5) and one negative aspect (5) with separate grids: split. The paper prints one sentence for both, so both cards carry it and the part is named on the card.",
+        "2(c),2(e),2(f)": "One holistic 20-mark grid each; nothing priced separately.",
+        "2(d)": "One advantage (10) and one disadvantage (10) have separate grids and no transfer note: split. Both cards carry the printed sentence.",
+        "2(e)": "Either Document A or Document B: the candidate picks one document and either is marked by the same 20-mark grid, with no document-specific points. Declared as a choice of one from two: one card.",
+        "2(g)": "Discussion (30) and use of documents (20) assess one answer: one 50-mark card. The UNHCR refugee definition and the photograph on p12 are stimulus, kept on the source pages.",
+        "3": "The printed essay alternatives 3(a) OR 3(b) are two separate 100-mark essays.",
+        "3-7": "Theorists, contemporary examples, and/or agreements and “local or global” contexts are open support, not closed route pools. Q6’s “agree or disagree” is the candidate’s position in an argued essay, not a printed menu.",
+        "section-c-direction": "Paper p14 prints “Answer one question from 3, 4, 5, 6 agus 7.”; “agus” is Irish for “and”, a slip in the English paper. It only selects among essays, all of which are carded.",
+        "scheme-pp16-18": "Scheme pp16–18 mark the Citizenship Project Report (coursework), not this written paper. No cards come from them.",
+        "1(n)-topic": "The cartoon’s “our/their” framing is the West/non-West “us and them” of Orientalism and the clash of civilisations: filed under 7.5 West and Non-West Culture, as June files Said’s Orientalism.",
+        "3(b)-topic": "Homelessness as inequality in Irish society: filed under Topic 5 Human Rights & Responsibilities in Ireland, as June files homelessness asks that are not framed by children’s rights or government duty."
+      }
+    },
+    {
+      "year": 2022,
+      "level": "higher",
+      "sitting": "deferred",
+      "page": 15,
+      "sha256": "d386e13745fe811793c3ffdf994b9b2517936591851010653fb4b810d68c783a",
+      "signals": [
+        {
+          "signal": "one of",
+          "context": "e to support your argument. You should also refer to the ideas of at least two theorists, one of whom must be named on your course and/or refer to two or more relevant international agreements/organisations (e.g. United Nation"
+        },
+        {
+          "signal": "or",
+          "context": "efer to the ideas of at least two theorists, one of whom must be named on your course and/or refer to two or more relevant international agreements/organisations (e.g. United Nations Sustainable Development Goals, Paris Cl"
+        },
+        {
+          "signal": "or",
+          "context": "s of at least two theorists, one of whom must be named on your course and/or refer to two or more relevant international agreements/organisations (e.g. United Nations Sustainable Development Goals, Paris Climate Agreement "
+        },
+        {
+          "signal": "or",
+          "context": "y in which political rights and civil liberties are respected and defended.’ Do you agree or disagree with this statement? [Your answer should include contemporary examples and evidence to support your argument. You should"
+        },
+        {
+          "signal": "one of",
+          "context": "ce to support your argument. You should also refer to the ideas of two theorists at least one of whom must be named on your course.] Question 7 (100 marks) To what extent has the sovereignty of the nation- state been undermine"
+        },
+        {
+          "signal": "or",
+          "context": "lobalisation? [Your answer should include contemporary examples and evidence from a local or global context to support your argument. You should also refer to the ideas of two theorists at least one of whom must be named o"
+        },
+        {
+          "signal": "one of",
+          "context": "xt to support your argument. You should also refer to the ideas of two theorists at least one of whom must be named on your course.] www.theasian.asia/archives/98137 FREEDOM IN THE WORLD 2021 Freedom House Democracy under sieg"
+        }
+      ],
+      "disposition": "reviewed-tasks",
+      "reason": "Page visually reviewed against its scheme. Section quotas select separate tasks; each printed essay OR is already a separate task. Optional evidence/thinkers, and/or coverage, single-correct factual choices and illustrative language do not enumerate independent answer routes. Closed task-internal choices are declared after splitting and each stays one card, because choice is not a route: none. See linked per-task decisions.",
+      "tasks": [
+        "5",
+        "6",
+        "7"
+      ],
+      "decisions": {
+        "1(a),1(d),1(i),1(k),1(l)": "Each pair (advantage and disadvantage, two duties, two features, benefit and criticism) is priced 3+2 with the note “If the first point is awarded 2M or less, mark the second point out of 3M”. The marks move between the two points, so each pair stays one 5-mark response.",
+        "1(b),1(c),1(f),1(g),1(h)": "One 5-mark grid each (very good 4–5, good 2–3, fair 0–1); nothing priced separately.",
+        "1(e),1(m)": "Open yes/no judgements with no printed checkboxes. The scheme marks either position with one 5-mark explanation grid (1(e) lists “No” and “Yes” points), so neither is a declared choice: one card each.",
+        "1(g)-wording": "The paper prints “What does this data tells us”; the card keeps the printed wording.",
+        "1(g)-scheme": "The scheme reader cut this block at “(metropoles)”, a bracketed word at the start of a wrapped line inside the Gunder-Frank point. It is one 5-mark block (see the reader fix).",
+        "1(j)": "Name two state bodies and describe their roles and functions. The scheme gives 1 mark for naming each body and a shared 3 marks for the descriptions (2+1, the second marked out of 2 if the first gets 1 or less). The descriptions are of the bodies the candidate names, so one linked card with 1+1+3. The bodies are recalled; the paper prints no menu.",
+        "1(n)": "The cartoon fixes the theory. The scheme prices the outline (3: very good, good, fair) and the key thinker (2: Samuel Huntington or any other relevant thinker) separately, and the paper prints each as its own sentence: split, both cards keeping the cartoon.",
+        "1(o)": "The same ask as June 2022 Q1(g). The scheme says the description must match the model named: keep the linked 2+3 response. Hart, Shier and Lundy are scheme examples, not a printed menu.",
+        "2(b)": "The scheme prices one positive aspect (5) and one negative aspect (5) with separate grids: split. The paper prints one sentence for both, so both cards carry it and the part is named on the card.",
+        "2(c),2(e),2(f)": "One holistic 20-mark grid each; nothing priced separately.",
+        "2(d)": "One advantage (10) and one disadvantage (10) have separate grids and no transfer note: split. Both cards carry the printed sentence.",
+        "2(e)": "Either Document A or Document B: the candidate picks one document and either is marked by the same 20-mark grid, with no document-specific points. Declared as a choice of one from two: one card.",
+        "2(g)": "Discussion (30) and use of documents (20) assess one answer: one 50-mark card. The UNHCR refugee definition and the photograph on p12 are stimulus, kept on the source pages.",
+        "3": "The printed essay alternatives 3(a) OR 3(b) are two separate 100-mark essays.",
+        "3-7": "Theorists, contemporary examples, and/or agreements and “local or global” contexts are open support, not closed route pools. Q6’s “agree or disagree” is the candidate’s position in an argued essay, not a printed menu.",
+        "section-c-direction": "Paper p14 prints “Answer one question from 3, 4, 5, 6 agus 7.”; “agus” is Irish for “and”, a slip in the English paper. It only selects among essays, all of which are carded.",
+        "scheme-pp16-18": "Scheme pp16–18 mark the Citizenship Project Report (coursework), not this written paper. No cards come from them.",
+        "1(n)-topic": "The cartoon’s “our/their” framing is the West/non-West “us and them” of Orientalism and the clash of civilisations: filed under 7.5 West and Non-West Culture, as June files Said’s Orientalism.",
+        "3(b)-topic": "Homelessness as inequality in Irish society: filed under Topic 5 Human Rights & Responsibilities in Ireland, as June files homelessness asks that are not framed by children’s rights or government duty."
+      }
+    },
+    {
+      "year": 2022,
+      "level": "higher",
+      "sitting": "deferred",
+      "page": 28,
+      "sha256": "e5e8d1b29c67043949d4c69b499210071adeeb6368fd6e0f80b361ec1d33c8eb",
+      "signals": [
+        {
+          "signal": "or",
+          "context": "s and Society 2 hours 30 minutes Copyright notice This examination paper may contain text or images for which the State Examinations Commission is not the copyright owner, and which may have been adapted, for the purpose o"
+        },
+        {
+          "signal": "Any",
+          "context": " prepared in accordance with Section 53(5) of the Copyright and Related Rights Act, 2000. Any subsequent use for a purpose other than the intended purpose is not authorised. The Commission does not accept liability for any "
+        },
+        {
+          "signal": "any",
+          "context": "than the intended purpose is not authorised. The Commission does not accept liability for any infringement of third-party rights arising from unauthorised distribution or use of this examination paper. Do not write on this "
+        },
+        {
+          "signal": "or",
+          "context": "ability for any infringement of third-party rights arising from unauthorised distribution or use of this examination paper. Do not write on this page"
+        }
+      ],
+      "disposition": "administration",
+      "reason": "Booklet directions, optional writing pages and copyright. Section answer quotas select exam tasks already individually represented; they are not task-internal response routes."
+    },
+    {
+      "year": 2022,
       "level": "ordinary",
       "page": 2,
       "sha256": "026866432ad257686a6ad98339d17b6c2db08166d79496c99e7e932918600c33",

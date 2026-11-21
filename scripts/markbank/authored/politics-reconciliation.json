@@ -170,6 +170,28 @@
     },
     {
       "year": 2022,
+      "level": "higher",
+      "lang": "ev",
+      "label": "Deferred · Exam Paper",
+      "paperFileid": "LC568ALP000EV-deferred.pdf",
+      "sitting": "deferred",
+      "papers": {
+        "path": "examiner-reports/politics-society/papers/2022-hl-deferred-paper.pdf",
+        "sha256": "521bc54bcb42b5debb0d4a36f393cf70b3415f7d09aa41aee6379ee0dd7c542c",
+        "bytes": 1273656,
+        "pages": 28,
+        "fileid": "LC568ALP000EV-deferred.pdf"
+      },
+      "schemes": {
+        "path": "examiner-reports/politics-society/schemes/2022-hl-deferred.pdf",
+        "sha256": "26276c323e8c3246d60afd0fd20e6528649dbd3cee143f4139420472ba3c09d5",
+        "bytes": 452974,
+        "pages": 20,
+        "fileid": "LC568ALP000EV-deferred.pdf"
+      }
+    },
+    {
+      "year": 2022,
       "level": "ordinary",
       "lang": "ev",
       "label": "Exam Paper",
@@ -358,8 +380,8 @@
       }
     }
   ],
-  "rawSelectionPages": 186,
-  "rawSelectionSignals": 610,
+  "rawSelectionPages": 196,
+  "rawSelectionSignals": 648,
   "papers": [
     {
       "year": 2018,
@@ -3629,6 +3651,363 @@
         "2(g)": "Conclusions and document use assess one answer, 30+20. Preserve the p12 Census stimulus, whose own tick-box instructions are source content rather than an exam route menu.",
         "3": "The printed essay alternatives are two separate 100-mark routes.",
         "3-7": "Theorists, examples, agreements and and/or support are open or flexible choices; do not enumerate them."
+      }
+    },
+    {
+      "year": 2022,
+      "level": "higher",
+      "sitting": "deferred",
+      "alignment": [
+        {
+          "paper": "1(a)",
+          "scheme": "1(a)",
+          "score": 0.8571,
+          "paperPages": [
+            3
+          ],
+          "schemePages": [
+            4
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "1(b)",
+          "scheme": "1(b)",
+          "score": 0.3333,
+          "paperPages": [
+            3
+          ],
+          "schemePages": [
+            4
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "1(c)",
+          "scheme": "1(c)",
+          "score": 1.0,
+          "paperPages": [
+            3
+          ],
+          "schemePages": [
+            4,
+            5
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "1(d)",
+          "scheme": "1(d)",
+          "score": 0.8,
+          "paperPages": [
+            4
+          ],
+          "schemePages": [
+            5
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "1(e)",
+          "scheme": "1(e)",
+          "score": 0.3871,
+          "paperPages": [
+            4
+          ],
+          "schemePages": [
+            5
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "1(f)",
+          "scheme": "1(f)",
+          "score": 0.4062,
+          "paperPages": [
+            4
+          ],
+          "schemePages": [
+            6
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "1(g)",
+          "scheme": "1(g)",
+          "score": 0.375,
+          "paperPages": [
+            5
+          ],
+          "schemePages": [
+            6
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "1(h)",
+          "scheme": "1(h)",
+          "score": 0.6,
+          "paperPages": [
+            5
+          ],
+          "schemePages": [
+            6
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "1(i)",
+          "scheme": "1(i)",
+          "score": 0.8889,
+          "paperPages": [
+            5
+          ],
+          "schemePages": [
+            7
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "1(j)",
+          "scheme": "1(j)",
+          "score": 0.7857,
+          "paperPages": [
+            6
+          ],
+          "schemePages": [
+            7
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "1(k)",
+          "scheme": "1(k)",
+          "score": 1.0,
+          "paperPages": [
+            6
+          ],
+          "schemePages": [
+            8
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "1(l)",
+          "scheme": "1(l)",
+          "score": 0.7143,
+          "paperPages": [
+            6
+          ],
+          "schemePages": [
+            8
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "1(m)",
+          "scheme": "1(m)",
+          "score": 0.7143,
+          "paperPages": [
+            6
+          ],
+          "schemePages": [
+            8
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "1(n)",
+          "scheme": "1(n)",
+          "score": 0.2222,
+          "paperPages": [
+            7
+          ],
+          "schemePages": [
+            8,
+            9
+          ],
+          "review": {
+            "paper": "Outline the theory presented in this cartoon.",
+            "scheme": "Key thinker: Samuel Huntington (or any other relevant thinker)",
+            "reason": "Paper p7 “our/their” cartoon asks the theory and its key thinker. Scheme pp8–9 item n, between opinion polls and youth participation, prices the outline 3 (us versus them, Clash of Civilisations, Orientalism) and the key thinker 2."
+          },
+          "status": "paired"
+        },
+        {
+          "paper": "1(o)",
+          "scheme": "1(o)",
+          "score": 0.1429,
+          "paperPages": [
+            7
+          ],
+          "schemePages": [
+            9
+          ],
+          "review": {
+            "paper": "Name and describe a model of youth participation",
+            "scheme": "Name (2M) and description (3M) of a model of youth participation",
+            "reason": "Paper p7 naming and description of a youth-participation model matches scheme p9 item o, the last Section A block: model identified 2M, and a description that must match the model named 3M."
+          },
+          "status": "paired"
+        },
+        {
+          "paper": "2(a)",
+          "scheme": "2(a)",
+          "score": 0.7273,
+          "paperPages": [
+            10
+          ],
+          "schemePages": [
+            10
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "2(b)",
+          "scheme": "2(b)",
+          "score": 1.0,
+          "paperPages": [
+            10
+          ],
+          "schemePages": [
+            10
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "2(c)",
+          "scheme": "2(c)",
+          "score": 1.0,
+          "paperPages": [
+            10
+          ],
+          "schemePages": [
+            11
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "2(d)",
+          "scheme": "2(d)",
+          "score": 1.0,
+          "paperPages": [
+            11
+          ],
+          "schemePages": [
+            11
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "2(e)",
+          "scheme": "2(e)",
+          "score": 1.0,
+          "paperPages": [
+            11
+          ],
+          "schemePages": [
+            11
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "2(f)",
+          "scheme": "2(f)",
+          "score": 1.0,
+          "paperPages": [
+            11
+          ],
+          "schemePages": [
+            12
+          ],
+          "review": null,
+          "status": "paired"
+        },
+        {
+          "paper": "2(g)",
+          "scheme": "2(g)",
+          "score": 0.3333,
+          "paperPages": [
+            12
+          ],
+          "schemePages": [
+            12
+          ],
+          "review": null,
+          "status": "paired"
+        }
+      ],
+      "cardIds": [
+        "politics-2022-hl-deferred-q1-a",
+        "politics-2022-hl-deferred-q1-b",
+        "politics-2022-hl-deferred-q1-c",
+        "politics-2022-hl-deferred-q1-d",
+        "politics-2022-hl-deferred-q1-e",
+        "politics-2022-hl-deferred-q1-f",
+        "politics-2022-hl-deferred-q1-g",
+        "politics-2022-hl-deferred-q1-h",
+        "politics-2022-hl-deferred-q1-i",
+        "politics-2022-hl-deferred-q1-j",
+        "politics-2022-hl-deferred-q1-k",
+        "politics-2022-hl-deferred-q1-l",
+        "politics-2022-hl-deferred-q1-m",
+        "politics-2022-hl-deferred-q1-n-theory",
+        "politics-2022-hl-deferred-q1-n-thinker",
+        "politics-2022-hl-deferred-q1-o",
+        "politics-2022-hl-deferred-q2-a",
+        "politics-2022-hl-deferred-q2-b-positive",
+        "politics-2022-hl-deferred-q2-b-negative",
+        "politics-2022-hl-deferred-q2-c",
+        "politics-2022-hl-deferred-q2-d-advantage",
+        "politics-2022-hl-deferred-q2-d-disadvantage",
+        "politics-2022-hl-deferred-q2-e",
+        "politics-2022-hl-deferred-q2-f",
+        "politics-2022-hl-deferred-q2-g",
+        "politics-2022-hl-deferred-q3-a",
+        "politics-2022-hl-deferred-q3-b",
+        "politics-2022-hl-deferred-q4",
+        "politics-2022-hl-deferred-q5",
+        "politics-2022-hl-deferred-q6",
+        "politics-2022-hl-deferred-q7"
+      ],
+      "decisions": {
+        "1(a),1(d),1(i),1(k),1(l)": "Each pair (advantage and disadvantage, two duties, two features, benefit and criticism) is priced 3+2 with the note “If the first point is awarded 2M or less, mark the second point out of 3M”. The marks move between the two points, so each pair stays one 5-mark response.",
+        "1(b),1(c),1(f),1(g),1(h)": "One 5-mark grid each (very good 4–5, good 2–3, fair 0–1); nothing priced separately.",
+        "1(e),1(m)": "Open yes/no judgements with no printed checkboxes. The scheme marks either position with one 5-mark explanation grid (1(e) lists “No” and “Yes” points), so neither is a declared choice: one card each.",
+        "1(g)-wording": "The paper prints “What does this data tells us”; the card keeps the printed wording.",
+        "1(g)-scheme": "The scheme reader cut this block at “(metropoles)”, a bracketed word at the start of a wrapped line inside the Gunder-Frank point. It is one 5-mark block (see the reader fix).",
+        "1(j)": "Name two state bodies and describe their roles and functions. The scheme gives 1 mark for naming each body and a shared 3 marks for the descriptions (2+1, the second marked out of 2 if the first gets 1 or less). The descriptions are of the bodies the candidate names, so one linked card with 1+1+3. The bodies are recalled; the paper prints no menu.",
+        "1(n)": "The cartoon fixes the theory. The scheme prices the outline (3: very good, good, fair) and the key thinker (2: Samuel Huntington or any other relevant thinker) separately, and the paper prints each as its own sentence: split, both cards keeping the cartoon.",
+        "1(o)": "The same ask as June 2022 Q1(g). The scheme says the description must match the model named: keep the linked 2+3 response. Hart, Shier and Lundy are scheme examples, not a printed menu.",
+        "2(b)": "The scheme prices one positive aspect (5) and one negative aspect (5) with separate grids: split. The paper prints one sentence for both, so both cards carry it and the part is named on the card.",
+        "2(c),2(e),2(f)": "One holistic 20-mark grid each; nothing priced separately.",
+        "2(d)": "One advantage (10) and one disadvantage (10) have separate grids and no transfer note: split. Both cards carry the printed sentence.",
+        "2(e)": "Either Document A or Document B: the candidate picks one document and either is marked by the same 20-mark grid, with no document-specific points. Declared as a choice of one from two: one card.",
+        "2(g)": "Discussion (30) and use of documents (20) assess one answer: one 50-mark card. The UNHCR refugee definition and the photograph on p12 are stimulus, kept on the source pages.",
+        "3": "The printed essay alternatives 3(a) OR 3(b) are two separate 100-mark essays.",
+        "3-7": "Theorists, contemporary examples, and/or agreements and “local or global” contexts are open support, not closed route pools. Q6’s “agree or disagree” is the candidate’s position in an argued essay, not a printed menu.",
+        "section-c-direction": "Paper p14 prints “Answer one question from 3, 4, 5, 6 agus 7.”; “agus” is Irish for “and”, a slip in the English paper. It only selects among essays, all of which are carded.",
+        "scheme-pp16-18": "Scheme pp16–18 mark the Citizenship Project Report (coursework), not this written paper. No cards come from them.",
+        "1(n)-topic": "The cartoon’s “our/their” framing is the West/non-West “us and them” of Orientalism and the clash of civilisations: filed under 7.5 West and Non-West Culture, as June files Said’s Orientalism.",
+        "3(b)-topic": "Homelessness as inequality in Irish society: filed under Topic 5 Human Rights & Responsibilities in Ireland, as June files homelessness asks that are not framed by children’s rights or government duty."
       }
     },
     {
@@ -11029,6 +11408,374 @@
         15
       ],
       "paperTextSha256": "a48b27c1cbb704aa1e732cbfa39a3e5dcfa5d08b8802cb13a27ddeda49bc5caf",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-a",
+      "paperKey": "1(a)",
+      "parentKey": "1(a)",
+      "paperPages": [
+        3
+      ],
+      "paperTextSha256": "3e71e364c2fd962d1f3e6cc3aab477098c4318019ea02d5bdebe2b3b12e491e2",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-b",
+      "paperKey": "1(b)",
+      "parentKey": "1(b)",
+      "paperPages": [
+        3
+      ],
+      "paperTextSha256": "4f273b94d155b035c1b3ad18ac0fa76fb12dfb09cc354a1ed6ae66189972c65e",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-c",
+      "paperKey": "1(c)",
+      "parentKey": "1(c)",
+      "paperPages": [
+        3
+      ],
+      "paperTextSha256": "3cc0b873518bae34eb445d5390a7edd539a002cf315410792221b7ee2f88d7a1",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-d",
+      "paperKey": "1(d)",
+      "parentKey": "1(d)",
+      "paperPages": [
+        4
+      ],
+      "paperTextSha256": "433d3f32288335faca436476103b4cf99a5608114db091def288756f08330fe0",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-e",
+      "paperKey": "1(e)",
+      "parentKey": "1(e)",
+      "paperPages": [
+        4
+      ],
+      "paperTextSha256": "83325343864d02bba264bad4ffb1be570db5f08fe75323e5d3d2a4c4ad0f46a3",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-f",
+      "paperKey": "1(f)",
+      "parentKey": "1(f)",
+      "paperPages": [
+        4
+      ],
+      "paperTextSha256": "0f700b7096a3d9d56b9fc6a16cdd1ca20fde739e732e33bc46b71460829a28d5",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-g",
+      "paperKey": "1(g)",
+      "parentKey": "1(g)",
+      "paperPages": [
+        5
+      ],
+      "paperTextSha256": "0d498767f9c211c3a0955f40f9e8e66be4196a46d24974c4327580749fb7a3bd",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-h",
+      "paperKey": "1(h)",
+      "parentKey": "1(h)",
+      "paperPages": [
+        5
+      ],
+      "paperTextSha256": "ccf971e0e14f3423743e8bca6f8a8298a177e700599cf1c2ffa0bf327b95daed",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-i",
+      "paperKey": "1(i)",
+      "parentKey": "1(i)",
+      "paperPages": [
+        5
+      ],
+      "paperTextSha256": "010dd53d8a1491f31a3392a96d9db462649079540b1ff0a0c5301fe5da1d68a4",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-j",
+      "paperKey": "1(j)",
+      "parentKey": "1(j)",
+      "paperPages": [
+        6
+      ],
+      "paperTextSha256": "5c786082d32e2ee24eb64e83524ae6019b48a08239cfd7cb9a3a7970296f0310",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-k",
+      "paperKey": "1(k)",
+      "parentKey": "1(k)",
+      "paperPages": [
+        6
+      ],
+      "paperTextSha256": "b6719a365b93f51da1bb54e58b9103cd873a34b3aecbb5f98b229af5016865f1",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-l",
+      "paperKey": "1(l)",
+      "parentKey": "1(l)",
+      "paperPages": [
+        6
+      ],
+      "paperTextSha256": "d37bcc0648625cc38e750cd66a750526aa26d45801979ae729b240850a4bba5d",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-m",
+      "paperKey": "1(m)",
+      "parentKey": "1(m)",
+      "paperPages": [
+        6
+      ],
+      "paperTextSha256": "c45fe7e8fd8cf146cc075540eb50c0957ebefd19c7b7cfc6881ceda1b35fe386",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-n-theory",
+      "paperKey": "1(n)",
+      "parentKey": "1(n)",
+      "paperPages": [
+        7
+      ],
+      "paperTextSha256": "0abe52bce8655bd7413d8127bca766bc13beb4eeb5707f21f881e2f08c3759d4",
+      "split": "theory",
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-n-thinker",
+      "paperKey": "1(n)",
+      "parentKey": "1(n)",
+      "paperPages": [
+        7
+      ],
+      "paperTextSha256": "0abe52bce8655bd7413d8127bca766bc13beb4eeb5707f21f881e2f08c3759d4",
+      "split": "thinker",
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q1-o",
+      "paperKey": "1(o)",
+      "parentKey": "1(o)",
+      "paperPages": [
+        7
+      ],
+      "paperTextSha256": "e3a5ac963ff78c68d50e31bb2de9fb09aa90dbc282345593175748922bc5a92d",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-a",
+      "paperKey": "2(a)",
+      "parentKey": "2(a)",
+      "paperPages": [
+        8,
+        9,
+        10
+      ],
+      "paperTextSha256": "657b457c8d6f82fa6fc85a72152940fabe37fbd18a3123c380d9729072089724",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-b-positive",
+      "paperKey": "2(b)",
+      "parentKey": "2(b)",
+      "paperPages": [
+        8,
+        9,
+        10
+      ],
+      "paperTextSha256": "31c24de693060e831bc2b8660ce1cfde09e38570c7d5d8e7ff8c31cc7169e832",
+      "split": "positive",
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-b-negative",
+      "paperKey": "2(b)",
+      "parentKey": "2(b)",
+      "paperPages": [
+        8,
+        9,
+        10
+      ],
+      "paperTextSha256": "31c24de693060e831bc2b8660ce1cfde09e38570c7d5d8e7ff8c31cc7169e832",
+      "split": "negative",
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-c",
+      "paperKey": "2(c)",
+      "parentKey": "2(c)",
+      "paperPages": [
+        8,
+        9,
+        10
+      ],
+      "paperTextSha256": "0508da7a6c06ceb439f8f29fe5976cf403904a53d2f2d18927201aa48dfd1842",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-d-advantage",
+      "paperKey": "2(d)",
+      "parentKey": "2(d)",
+      "paperPages": [
+        8,
+        9,
+        11
+      ],
+      "paperTextSha256": "95420d39672eaffc3dac5906891a627805e9d48ba384b4dfe2792ced7aa9cf12",
+      "split": "advantage",
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-d-disadvantage",
+      "paperKey": "2(d)",
+      "parentKey": "2(d)",
+      "paperPages": [
+        8,
+        9,
+        11
+      ],
+      "paperTextSha256": "95420d39672eaffc3dac5906891a627805e9d48ba384b4dfe2792ced7aa9cf12",
+      "split": "disadvantage",
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-e",
+      "paperKey": "2(e)",
+      "parentKey": "2(e)",
+      "paperPages": [
+        8,
+        9,
+        11
+      ],
+      "paperTextSha256": "311599a4b209cda9c09a4ca3111d9c0f4b2f5a747e1e370226b668b260ee39bb",
+      "split": null,
+      "choice": {
+        "key": "2(e)",
+        "choose": 1,
+        "poolSize": 2,
+        "pool": [
+          "Document A",
+          "Document B"
+        ],
+        "instruction": null
+      }
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-f",
+      "paperKey": "2(f)",
+      "parentKey": "2(f)",
+      "paperPages": [
+        8,
+        9,
+        11
+      ],
+      "paperTextSha256": "3132f12fe9a3080185573e3d294c515cc7e805e75005db1f8a28e50c927d3542",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q2-g",
+      "paperKey": "2(g)",
+      "parentKey": "2(g)",
+      "paperPages": [
+        8,
+        9,
+        12
+      ],
+      "paperTextSha256": "c298234c398907467e8ec1518445970c2f08836db82afa9fa17ea6a3bf71a4db",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q3-a",
+      "paperKey": "3(a)",
+      "parentKey": "3(a)",
+      "paperPages": [
+        14
+      ],
+      "paperTextSha256": "7da250e28a4387a20f8ee56a59aa1dae99395f49838ada50964971dd9f6cffa7",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q3-b",
+      "paperKey": "3(b)",
+      "parentKey": "3(b)",
+      "paperPages": [
+        14
+      ],
+      "paperTextSha256": "6d641885aec54200d8d4fb5f19c6bf9a737c23d3e2a1f73bd0a61259a8bab7c7",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q4",
+      "paperKey": "4",
+      "parentKey": "4",
+      "paperPages": [
+        14
+      ],
+      "paperTextSha256": "eea43e303e402fdc706e5c66b15bd5599367dd03d26ed96e60dc14abb498193b",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q5",
+      "paperKey": "5",
+      "parentKey": "5",
+      "paperPages": [
+        15
+      ],
+      "paperTextSha256": "f59d675c55ae3b23ca54acca938cd60e9e51720bf06c92375df6eba5e4c7fed7",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q6",
+      "paperKey": "6",
+      "parentKey": "6",
+      "paperPages": [
+        15
+      ],
+      "paperTextSha256": "9fc33ecd023d5dffd7087f293494ab789d6e0f071a672385126ee8075432d746",
+      "split": null,
+      "choice": null
+    },
+    {
+      "id": "politics-2022-hl-deferred-q7",
+      "paperKey": "7",
+      "parentKey": "7",
+      "paperPages": [
+        15
+      ],
+      "paperTextSha256": "a4268a2dcc04097d1794ac0278c7c71590ee7dfed8155c4091003c6725a39098",
       "split": null,
       "choice": null
     },

@@ -319,12 +319,15 @@ def card_for(task, draft, review, matches):
     src = draft['source']
     year, level = src['year'], src['level']
     code = 'hl' if level == 'higher' else 'ol'
+    deferred = src.get('sitting') == 'deferred'
     ref = f'{year} {code.upper()} Q{task["key"]}'
     if task.get('suffix'):
         ref += ' — ' + task['focus']
+    if deferred:
+        ref += ' — Deferred sitting'
     identity = re.sub(r'[^a-z0-9-]', '-', task['key']).strip('-')
     identity = re.sub('-+', '-', identity)
-    card_id = f'politics-{year}-{code}-q{identity}' + ('-' + task['suffix'] if task.get('suffix') else '')
+    card_id = f'politics-{year}-{code}{"-deferred" if deferred else ""}-q{identity}' + ('-' + task['suffix'] if task.get('suffix') else '')
     if task['section'] == 'C':
         criteria = deepcopy(draft['essay']['criteria'])
         scheme_pages = [draft['essay']['page'], draft['essay']['page'] + 1]
@@ -354,7 +357,7 @@ def card_for(task, draft, review, matches):
         'paperFileid': src['paperFileid'], 'questionText': task['prompt'], 'stem': task['stem'],
         **({'practiceFocus': task['practiceFocus']} if task.get('practiceFocus') else {}),
         'totalMarks': task['marks'], 'specVersion': 'politics-and-society:current',
-        'schemeCitation': f'SEC Politics and Society {year}, {level.title()} Level marking scheme, pp. {", ".join(map(str, scheme_pages))}. © State Examinations Commission.',
+        'schemeCitation': f'SEC Politics and Society {year}, {level.title()} Level marking scheme{", deferred examination" if deferred else ""}, pp. {", ".join(map(str, scheme_pages))}. © State Examinations Commission.',
         'sourceMaterial': {
             'kind': 'source-data', 'label': 'Documents and original question' if task['section'] == 'B' else 'Original question and graphics',
             'title': ref, 'pages': pages,
@@ -362,7 +365,8 @@ def card_for(task, draft, review, matches):
             'presentationNote': 'Read the original examination pages, including any documents, charts, quotations and illustrations used by this question.',
         },
         'qa': {'gates': ['paper-scheme-visual-review', 'wording-order-alignment', 'published-tariff'],
-               'humanReviewedBy': 'Codex source review; no human sign-off claimed', 'humanReviewedAt': '2026-10-07'},
+               'humanReviewedBy': 'Claude visual PDF review (deferred lane); no human sign-off claimed' if deferred
+               else 'Codex source review; no human sign-off claimed', 'humanReviewedAt': '2026-11-21' if deferred else '2026-10-07'},
         'rubric': {'system': 'politics', 'taskRequirements': ([task['focus']] if task.get('focus') else []) + ([task['choice']['instruction']] if task.get('choice', {}).get('instruction') else []),
                    'criteria': criteria, 'schemeGuidance': guidance, 'markingGuideNote': note,
                    'schemePages': scheme_pages, 'schemeFileid': src['schemes']['fileid']},
@@ -380,9 +384,10 @@ def main():
     cards, ledger, pending = [], [], []
     for draft in drafts:
         src = draft['source']
-        review = REVIEWED.get((src['year'], src['level']))
+        # A deferred sitting's review is keyed (year, level, 'deferred'); June's (year, level) is unchanged.
+        review = REVIEWED.get((src['year'], src['level']) + (('deferred',) if src.get('sitting') == 'deferred' else ()))
         if not review:
-            pending.append([src['year'], src['level']])
+            pending.append([src['year'], src['level']] + (['deferred'] if src.get('sitting') == 'deferred' else []))
             continue
         for doc in ['paper', 'scheme']:
             assert review[doc+'PagesReviewed'] == list(range(1, draft[doc]['pages']+1)), (src['year'], doc, 'Incomplete visual review')
@@ -391,7 +396,8 @@ def main():
         assert {section: sum(t['section'] == section for t in tasks) for section in 'ABC'} == review['reviewedTaskCounts'], (src['year'], src['level'], 'Visual task census differs from generated tasks')
         new_cards = [card_for(t, draft, review, matches) for t in tasks]
         cards += new_cards
-        ledger.append({'year': src['year'], 'level': src['level'], 'alignment': alignment,
+        ledger.append({'year': src['year'], 'level': src['level'], **({'sitting': 'deferred'} if src.get('sitting') == 'deferred' else {}),
+                       'alignment': alignment,
                        'cardIds': [c['id'] for c in new_cards], 'decisions': review['boundaryNotes']})
     assert len({c['id'] for c in cards}) == len(cards), 'Duplicate card IDs'
     result = {'v': 1, 'subjectId': 'politics-and-society', 'pendingPapers': pending, 'ledger': ledger, 'cards': cards}

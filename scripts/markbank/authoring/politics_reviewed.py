@@ -1008,3 +1008,95 @@ for (_year, _level), _stems in {
     (2026, 'ordinary'): {'1(d)': {'keep': [(0, 1)]}},
 }.items():
     REVIEWED[_year, _level].setdefault('liftedStems', {}).update(_stems)
+
+
+# The SEC's 2022 Higher deferred sitting (deferred lane, 21 Nov): its own paper and scheme
+# (deferredexams/2022/LC568ALP000EV, 28 pages; deferredmarkingschemes/, 20 pages), every page looked at; an edition of
+# its own ("LC568ALP000EV-deferred.pdf"), keyed (year, level, 'deferred') so June's review is untouched.
+REVIEWED[2022, 'higher', 'deferred'] = {
+    'paperPagesReviewed': list(range(1, 29)), 'schemePagesReviewed': list(range(1, 21)),
+    'sourcePages': [8, 9], 'shortMarks': 5,
+    #               a   b   c   d   e   f   g   h   i    j   k   l   m   n   o
+    'shortTopics': '0-9 0-9 0-5 0-5 0-6 2-9 3-4 0-7 0-12 2-4 0-8 3-5 1-9 3-4 0-7'.split(),
+    'dataTopics': {'2': '2-7'}, 'dataMarks': {'2': [10, 10, 20, 20, 20, 20, 50]},
+    'topicOverrides': {'2(b)': '1-9', '2(d)': '1-9', '2(e)': '1-9', '2(f)': '1-9'},
+    'essayTopics': {'3(a)': '0-6', '3(b)': '2-10', '4': '0-9', '5': '3-7', '6': '0-8', '7': '3-5'},
+    'criterionAllocations': {
+        '1(j)': [('First state body', 1), ('Second state body', 1), ('Roles and functions', 3)],
+        '1(n)': [('Outline of theory', 3), ('Key thinker', 2)],
+        '1(o)': [('Name', 2), ('Description', 3)],
+        '2(b)': [('Positive aspect', 5), ('Negative aspect', 5)],
+        '2(d)': [('Advantage', 10), ('Disadvantage', 10)],
+        '2(g)': [('Discussion', 30), ('Use of documents', 20)],
+    },
+    'permittedMarks': {'1(j)': {'First state body': [0, 1], 'Second state body': [0, 1]},
+                       '1(n)': {'Key thinker': [0, 2]}, '1(o)': {'Name': [0, 2]}},
+    # Split prompts are the paper's own sentences. 1(n) prints one sentence per priced part; 2(b) and 2(d)
+    # print one sentence for both priced parts, so both cards carry that sentence.
+    'splits': {
+        '1(n)': [split_task('theory', 'Theory', 'Outline the theory presented in this cartoon.', 0),
+                 split_task('thinker', 'Key thinker', 'Which key thinker would you most associate with this theory?', 1)],
+        '2(b)': [split_task('positive', 'Positive aspect', 'Critique the use of ‘local sources’ to gather evidence in Document B.', 0),
+                 split_task('negative', 'Negative aspect', 'Critique the use of ‘local sources’ to gather evidence in Document B.', 1)],
+        '2(d)': [split_task('advantage', 'Advantage', 'Give one advantage and one disadvantage of the methodology used in Document A.', 0),
+                 split_task('disadvantage', 'Disadvantage', 'Give one advantage and one disadvantage of the methodology used in Document A.', 1)],
+    },
+    'choices': {
+        '2(e)': {'cue': 'either Document A or Document B', 'choose': 1,
+                 'pool': [('document-a', 'Document A'), ('document-b', 'Document B')]},
+    },
+    # Printed words only. Q6's statement, question and instruction are three printed paragraphs; the
+    # cover image beside them ("Freedom House", "FREEDOM IN THE WORLD 2021", "Democracy under siege") is left out.
+    'promptOverrides': {
+        '6': 'The Freedom in the World Report, 2021 describes Ireland as ‘a stable democracy in which political rights and civil liberties are respected and defended.’\n\nDo you agree or disagree with this statement?\n\n[Your answer should include contemporary examples and evidence to support your argument. You should also refer to the ideas of two theorists at least one of whom must be named on your course.]',
+    },
+    # `keep` names the question's own lines; the rest are answer-box labels ("Advantage:", "First duty:",
+    # "Model of participation:") or text inside the graphic beside the question. {} only re-flows line wraps.
+    'liftedPrompts': {
+        '1(a)': {'keep': [(0, 1)]}, '1(b)': {'keep': [(0, 2)]}, '1(e)': {}, '1(f)': {'keep': [(0, 2)]},
+        '1(g)': {'keep': [(0, 1)]}, '1(h)': {}, '1(i)': {'keep': [(0, 1)]}, '1(j)': {'keep': [(0, 2)]},
+        '1(l)': {'keep': [(0, 2)]}, '1(o)': {'keep': [(0, 3)]},
+        '2(a)': {}, '2(g)': {'keep': [(0, 2)]},
+        '3(a)': {'keep': [(0, 2), (4, 5), (6, 9)]},
+        '3(b)': {'dropLines': ['February 2022', '9,492', 'People accessing emergency accommodation',
+                               'A net increase of 342 people since January 2022', '2,667', 'Children', '6,825',
+                               'Adults', '3,826', 'Under the age of 24', '1,254',
+                               'Up 15.2% on February 2021 - 1,254 individuals']},
+        '4': {}, '5': {}, '7': {},
+    },
+    'markNotes': {
+        '1(f)': 'A misprint in the scheme: its third point says respondents are “not confident in the word to address challenges”. “Word” should read “world”.',
+        '1(l)': 'The scheme’s suggested points are all benefits of the WTO; it gives no example criticism. The criticism is marked with the same description grid.',
+        '2(b)': 'A misprint in the scheme: the lowest band of the negative-aspect grid is labelled “Fair explanation”, where the positive-aspect grid says “Fair critique”. Both bands are worth 0–1 marks.',
+    },
+    'boundaryNotes': {
+        '1(a),1(d),1(i),1(k),1(l)': 'Each pair (advantage and disadvantage, two duties, two features, benefit and criticism) is priced 3+2 with the note “If the first point is awarded 2M or less, mark the second point out of 3M”. The marks move between the two points, so each pair stays one 5-mark response.',
+        '1(b),1(c),1(f),1(g),1(h)': 'One 5-mark grid each (very good 4–5, good 2–3, fair 0–1); nothing priced separately.',
+        '1(e),1(m)': 'Open yes/no judgements with no printed checkboxes. The scheme marks either position with one 5-mark explanation grid (1(e) lists “No” and “Yes” points), so neither is a declared choice: one card each.',
+        '1(g)-wording': 'The paper prints “What does this data tells us”; the card keeps the printed wording.',
+        '1(g)-scheme': 'The scheme reader cut this block at “(metropoles)”, a bracketed word at the start of a wrapped line inside the Gunder-Frank point. It is one 5-mark block (see the reader fix).',
+        '1(j)': 'Name two state bodies and describe their roles and functions. The scheme gives 1 mark for naming each body and a shared 3 marks for the descriptions (2+1, the second marked out of 2 if the first gets 1 or less). The descriptions are of the bodies the candidate names, so one linked card with 1+1+3. The bodies are recalled; the paper prints no menu.',
+        '1(n)': 'The cartoon fixes the theory. The scheme prices the outline (3: very good, good, fair) and the key thinker (2: Samuel Huntington or any other relevant thinker) separately, and the paper prints each as its own sentence: split, both cards keeping the cartoon.',
+        '1(o)': 'The same ask as June 2022 Q1(g). The scheme says the description must match the model named: keep the linked 2+3 response. Hart, Shier and Lundy are scheme examples, not a printed menu.',
+        '2(b)': 'The scheme prices one positive aspect (5) and one negative aspect (5) with separate grids: split. The paper prints one sentence for both, so both cards carry it and the part is named on the card.',
+        '2(c),2(e),2(f)': 'One holistic 20-mark grid each; nothing priced separately.',
+        '2(d)': 'One advantage (10) and one disadvantage (10) have separate grids and no transfer note: split. Both cards carry the printed sentence.',
+        '2(e)': 'Either Document A or Document B: the candidate picks one document and either is marked by the same 20-mark grid, with no document-specific points. Declared as a choice of one from two: one card.',
+        '2(g)': 'Discussion (30) and use of documents (20) assess one answer: one 50-mark card. The UNHCR refugee definition and the photograph on p12 are stimulus, kept on the source pages.',
+        '3': 'The printed essay alternatives 3(a) OR 3(b) are two separate 100-mark essays.',
+        '3-7': 'Theorists, contemporary examples, and/or agreements and “local or global” contexts are open support, not closed route pools. Q6’s “agree or disagree” is the candidate’s position in an argued essay, not a printed menu.',
+        'section-c-direction': 'Paper p14 prints “Answer one question from 3, 4, 5, 6 agus 7.”; “agus” is Irish for “and”, a slip in the English paper. It only selects among essays, all of which are carded.',
+        'scheme-pp16-18': 'Scheme pp16–18 mark the Citizenship Project Report (coursework), not this written paper. No cards come from them.',
+        '1(n)-topic': 'The cartoon’s “our/their” framing is the West/non-West “us and them” of Orientalism and the clash of civilisations: filed under 7.5 West and Non-West Culture, as June files Said’s Orientalism.',
+        '3(b)-topic': 'Homelessness as inequality in Irish society: filed under Topic 5 Human Rights & Responsibilities in Ireland, as June files homelessness asks that are not framed by children’s rights or government duty.',
+    },
+    'reviewedTaskCounts': {'A': 16, 'B': 9, 'C': 6},
+}
+
+# Pairings whose wording overlap scores under 0.3, checked against the rendered pages.
+REVIEWED[2022, 'higher', 'deferred']['alignmentReviews'] = {
+    '1(n)': {'paper': 'Outline the theory presented in this cartoon.', 'scheme': 'Key thinker: Samuel Huntington (or any other relevant thinker)',
+             'reason': 'Paper p7 “our/their” cartoon asks the theory and its key thinker. Scheme pp8–9 item n, between opinion polls and youth participation, prices the outline 3 (us versus them, Clash of Civilisations, Orientalism) and the key thinker 2.'},
+    '1(o)': {'paper': 'Name and describe a model of youth participation', 'scheme': 'Name (2M) and description (3M) of a model of youth participation',
+             'reason': 'Paper p7 naming and description of a youth-participation model matches scheme p9 item o, the last Section A block: model identified 2M, and a description that must match the model named 3M.'},
+}
