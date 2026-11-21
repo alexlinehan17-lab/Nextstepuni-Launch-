@@ -8067,6 +8067,976 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-la-1-a", topicId: "lithuanian-0-0", conceptId: "kur-vaziuoja-domas-kristina",
+    section: "LA", questionRef: "2024 HL Section LA Q1(a)",
+    stem: "You will hear a conversation between two friends, Domas and Kristina. Answer the questions in Lithuanian.",
+    questionText: "Kur važiuoja Domas su Kristina?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Į Vilnių", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(a)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-la-1-b", topicId: "lithuanian-0-0", conceptId: "kristina-neturi-studento-pazymejimo-teisingai-neteisingai",
+    section: "LA", questionRef: "2024 HL Section LA Q1(b)",
+    stem: "You will hear a conversation between two friends, Domas and Kristina. Answer the questions in Lithuanian.",
+    questionText: "Kristina neturi studento pažymėjimo. Teisingai Neteisingai",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Neteisingai", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(b)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-la-1-c", topicId: "lithuanian-0-0", conceptId: "kaip-kristina-moka-bilieta",
+    section: "LA", questionRef: "2024 HL Section LA Q1(c)",
+    stem: "You will hear a conversation between two friends, Domas and Kristina. Answer the questions in Lithuanian.",
+    questionText: "Kaip Kristina moka už bilietą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Kortele", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(c)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-la-2-a", topicId: "lithuanian-0-0", conceptId: "dvi-krepsinio-rungtynes",
+    section: "LA", questionRef: "2024 HL Section LA Q2(a)",
+    stem: "You will hear a conversation between two friends, Domas and Kristina. Answer the questions in Lithuanian.",
+    questionText: "Parašykite dvi detales apie krepšinio rungtynes.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Žaidžia Lietuva", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme prints “Any two of:” and 6 marks for the question, and no mark for each answer. The scheme prices “Lietuvos komanda” at 1 mark. The scheme prices “JAV komanda” at 1 mark." },
+    { id: "r-2", kind: "point", verbatim: "Lietuva žaidžia su JAV / Amerika", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Istorinės varžybos", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Pasaulio čempionatas", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Lietuva vs JAV / Amerika", marks: null },
+    { id: "r-6", kind: "point", verbatim: "Lietuvos komanda", marks: null },
+    { id: "r-7", kind: "point", verbatim: "JAV komanda", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(a)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-la-2-b", topicId: "lithuanian-0-0", conceptId: "kur-kristina-domas-stebes-krepsini",
+    section: "LA", questionRef: "2024 HL Section LA Q2(b)",
+    stem: "You will hear a conversation between two friends, Domas and Kristina. Answer the questions in Lithuanian.",
+    questionText: "Kur Kristina ir Domas stebės krepšinį?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Bernardinų sode", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(b)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-la-2-c", topicId: "lithuanian-0-0", conceptId: "kelinta-valanda-prasides-rungtynes",
+    section: "LA", questionRef: "2024 HL Section LA Q2(c)",
+    stem: "You will hear a conversation between two friends, Domas and Kristina. Answer the questions in Lithuanian.",
+    questionText: "Kelintą valandą prasidės rungtynės?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Trečią valandą / 3 valandą / 15 valandą", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(c)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lb-1-a", topicId: "lithuanian-0-0", conceptId: "sieke-baltijos-kelio-dalyviai",
+    section: "LB", questionRef: "2024 HL Section LB Q1(a)",
+    stem: "You will hear a story about the Baltic Way. Answer the questions in Lithuanian.",
+    questionText: "Ko siekė Baltijos kelio dalyviai?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["Laisvės","Nepriklausomybės","Taikiai kovoti","Pasiruošę kovoti","Pasauliui parodyti savo siekius"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lb-1-b", topicId: "lithuanian-0-0", conceptId: "virs-baltijos-kelio-mete-lektuvo",
+    section: "LB", questionRef: "2024 HL Section LB Q1(b)",
+    stem: "You will hear a story about the Baltic Way. Answer the questions in Lithuanian.",
+    questionText: "Ką virš Baltijos kelio mėtė iš lėktuvo?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Gėles", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lb-2-a", topicId: "lithuanian-0-0", conceptId: "kiek-metu-buvo-nomedai-kai-stojo",
+    section: "LB", questionRef: "2024 HL Section LB Q2(a)",
+    stem: "You will hear a story about the Baltic Way. Answer the questions in Lithuanian.",
+    questionText: "Kiek metų buvo Nomedai, kai ji stojo į Baltijos kelią?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":3,"options":["24 / Dvidešimt ketveri","Dvidešimt ketverių metų"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lb-2-b", topicId: "lithuanian-0-0", conceptId: "zmones-atvaziavo-baltijos-kelia-dvi",
+    section: "LB", questionRef: "2024 HL Section LB Q2(b)",
+    stem: "You will hear a story about the Baltic Way. Answer the questions in Lithuanian.",
+    questionText: "Kokie žmonės atvažiavo į Baltijos kelią? Parašykite dvi detales.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Seni", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme prints “Any two of:” and 4 marks for the question, and no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Jauni", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Sergantys", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Su negalia", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lb-3-a", topicId: "lithuanian-0-0", conceptId: "baltijos-kelia-vytaras-atvyko-seima",
+    section: "LB", questionRef: "2024 HL Section LB Q3(a)",
+    stem: "You will hear a story about the Baltic Way. Answer the questions in Lithuanian.",
+    questionText: "Į Baltijos kelią Vytaras atvyko su šeima.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Neteisingas", marks: 4, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 3(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lb-3-b", topicId: "lithuanian-0-0", conceptId: "vytaras-jaute-stovedamas-baltijos-kelyje-viena",
+    section: "LB", questionRef: "2024 HL Section LB Q3(b)",
+    stem: "You will hear a story about the Baltic Way. Answer the questions in Lithuanian.",
+    questionText: "Ką Vytaras jautė stovėdamas Baltijos kelyje? Parašykite vieną detalę.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["Elektros srovę","Emocijos spaudė gerklę","Laisvę","Galimybę spręsti kaip gyventi"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 3(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lc-1-a", topicId: "lithuanian-0-0", conceptId: "month-festival-take-place",
+    section: "LC", questionRef: "2024 HL Section LC Q1(a)",
+    stem: "You will hear an invitation to Lithuanian food festivals. Answer the questions in English.",
+    questionText: "What month does the festival take place?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "July", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lc-1-b", topicId: "lithuanian-0-0", conceptId: "people-bread-festival",
+    section: "LC", questionRef: "2024 HL Section LC Q1(b)",
+    stem: "You will hear an invitation to Lithuanian food festivals. Answer the questions in English.",
+    questionText: "What can people do at the bread festival? Give one detail.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["To see the path / journey of bread from dough to a table","To bake their own bread"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lc-1-c", topicId: "lithuanian-0-0", conceptId: "bread-ingredients",
+    section: "LC", questionRef: "2024 HL Section LC Q1(c)",
+    stem: "You will hear an invitation to Lithuanian food festivals. Answer the questions in English.",
+    questionText: "Name two of the bread ingredients.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(Lithuanian) flour", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme prints “Any two of:” and 4 marks for the question, and no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Hemp seeds", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Dough", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Linen seeds", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Apples", marks: null },
+    { id: "r-6", kind: "point", verbatim: "Wheat / rye", marks: null },
+    { id: "r-7", kind: "point", verbatim: "Carraway seeds", marks: null },
+    { id: "r-8", kind: "point", verbatim: "Seeds", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(c)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lc-2-a", topicId: "lithuanian-0-0", conceptId: "often-cherry-festival-zagare-take-place",
+    section: "LC", questionRef: "2024 HL Section LC Q2(a)",
+    stem: "You will hear an invitation to Lithuanian food festivals. Answer the questions in English.",
+    questionText: "How often does the cherry festival in Žagarė take place?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Every year / once a year", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lc-2-b", topicId: "lithuanian-0-0", conceptId: "buy-cherry-pie-festival-true-false",
+    section: "LC", questionRef: "2024 HL Section LC Q2(b)",
+    stem: "You will hear an invitation to Lithuanian food festivals. Answer the questions in English.",
+    questionText: "You can buy a cherry pie at the festival. True False",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lc-2-c", topicId: "lithuanian-0-0", conceptId: "scarecrow-kaliause-important-part-cherry-festival",
+    section: "LC", questionRef: "2024 HL Section LC Q2(c)",
+    stem: "You will hear an invitation to Lithuanian food festivals. Answer the questions in English.",
+    questionText: "The scarecrow (kaliausė) is an important part of the cherry festival. Give two details about the scarecrow.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "It’s a tall handmade doll", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme prints “Any two of:” and 6 marks for the question, and no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Its purpose – to scare off the birds", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Its purpose – to scare off the birds from cherries", marks: null },
+    { id: "r-4", kind: "point", verbatim: "The town is decorated with scarecrows", marks: null },
+    { id: "r-5", kind: "point", verbatim: "It’s the main symbol of the festival", marks: null },
+    { id: "r-6", kind: "point", verbatim: "There will be the scarecrows’ swimming competition", marks: null },
+    { id: "r-7", kind: "point", verbatim: "There will be a 12 meter high scarecrow in the town square", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(c)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-ld-1-a", topicId: "lithuanian-0-0", conceptId: "coffee-beans-grown-africa-taste-like",
+    section: "LD", questionRef: "2024 HL Section LD Q1(a)",
+    stem: "You will hear an interview with Eskedar Tilahun, a refugee living in Lithuania. Answer the questions in English.",
+    questionText: "What do coffee beans grown in Africa taste like? Give two details.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The paper asks “Give two details”; the scheme prints “Any one of:”.", group: {"claimMax":1,"perOption":4,"options":["Floral / flowers","Fruit","Sour"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-ld-1-b", topicId: "lithuanian-0-0", conceptId: "request-eskedar-fulfill",
+    section: "LD", questionRef: "2024 HL Section LD Q1(b)",
+    stem: "You will hear an interview with Eskedar Tilahun, a refugee living in Lithuania. Answer the questions in English.",
+    questionText: "What request did Eskedar fulfill?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Let the refugee lady play the piano", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-ld-2-a", topicId: "lithuanian-0-0", conceptId: "requirements-becoming-citizen-lithuania",
+    section: "LD", questionRef: "2024 HL Section LD Q2(a)",
+    stem: "You will hear an interview with Eskedar Tilahun, a refugee living in Lithuania. Answer the questions in English.",
+    questionText: "Name two requirements for becoming a citizen of Lithuania.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Pass / Take the Lithuanian language exam", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme prints “Any two of:” and 6 marks for the question, and no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Pass / Take the Constitution exam", marks: null },
+    { id: "r-3", kind: "point", verbatim: "At least 10 years residency in the country", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-ld-2-b", topicId: "lithuanian-0-0", conceptId: "long-eskedar-been-living-lithuania",
+    section: "LD", questionRef: "2024 HL Section LD Q2(b)",
+    stem: "You will hear an interview with Eskedar Tilahun, a refugee living in Lithuania. Answer the questions in English.",
+    questionText: "How long has Eskedar been living in Lithuania?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":3,"options":["14 years /","Fourteen years"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-ld-2-c", topicId: "lithuanian-0-0", conceptId: "helps-eskedar-deal-lithuanian-winters",
+    section: "LD", questionRef: "2024 HL Section LD Q2(c)",
+    stem: "You will hear an interview with Eskedar Tilahun, a refugee living in Lithuania. Answer the questions in English.",
+    questionText: "What helps Eskedar to deal with Lithuanian winters? Give one detail.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme prices “Swiming” at 1 mark, as an answer of its own.", group: {"claimMax":1,"perOption":3,"options":["Warm clothes","Swiming in a lake","Cold water","Swiming in a cold water","Swiming"],"optionMarks":[3,3,3,3,1],"optionOf":[null,null,null,null,null]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(c)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-le-1-a", topicId: "lithuanian-0-0", conceptId: "aurimas-valujavicius-swimmer-plane-pilot-cook",
+    section: "LE", questionRef: "2024 HL Section LE Q1(a)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "Aurimas Valujavičius is a swimmer plane pilot cook rower",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rower", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-le-1-b", topicId: "lithuanian-0-0", conceptId: "came-meet-aurimas-valujavicius-miami",
+    section: "LE", questionRef: "2024 HL Section LE Q1(b)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "Who came to meet Aurimas Valujavičius in Miami? Give two details.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Family", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The paper asks “Give two details”; the scheme prints 4 marks for the question and no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Local Lithuanians / Lithuanians / group of Lithuanians", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-le-2-a", topicId: "lithuanian-0-0", conceptId: "might-meet-bison-forest-dzukija",
+    section: "LE", questionRef: "2024 HL Section LE Q2(a)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "Why might you meet a bison in a forest in Dzūkija?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["The bisons were released into the forest","The bisons were rehomed","The bisons were freed"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-le-2-b", topicId: "lithuanian-0-0", conceptId: "should-see-bison",
+    section: "LE", questionRef: "2024 HL Section LE Q2(b)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "What should you do if you see a bison? Give one detail.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["Do not scare him off","Stay / act calm","Wait for the bison to go"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2025, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
