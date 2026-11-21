@@ -50,6 +50,11 @@ TRAIL_SPLIT = re.compile(r'\s*\((\d)\s*[x×]\s*(\d{1,2})(?:\s*[Mm]arks?)?\)\s*$'
 HEAD_PRICE = re.compile(r'(\d{1,2})\s*[Mm]arks?\b')
 HEAD_SPLIT = re.compile(r'\((\d)\s*[x×]\s*(\d{1,2})(?:\s*[Mm]arks?)?\)')
 DIRECTIVE_N = {'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5}
+# The paper's own count of what it asks for ("Give two details", "Name two of
+# the cheese ingredients", "Parašykite dvi detales").
+PAPER_ASK = re.compile(r'\b(Give|Name|List|Parašykite|Išvardykite|Nurodykite)\s+(two|three|four|dvi|du|tris|trys|keturias)\b[^?.]*', re.I)
+PAPER_NUM = {'two': 'two', 'dvi': 'two', 'du': 'two', 'three': 'three', 'tris': 'three', 'trys': 'three',
+             'four': 'four', 'keturias': 'four'}
 TICK = re.compile(r'[✓✔]')
 WORD = re.compile(r"[^\W\d_]+", re.UNICODE)
 
@@ -129,6 +134,7 @@ def read_record(raw, rec):
         if d:
             w = d.group(1).lower().split()
             directive = 1 if w[0] == 'one' else DIRECTIVE_N.get(w[1], None) or int(w[1])
+            directive_text = t
             continue
         if lt_listen.TF_HEADER.match(t):
             tf_cols = True
@@ -200,6 +206,7 @@ def read_record(raw, rec):
     if split and price is None:
         price = split[0] * split[1]
     return {'head': head, 'price': price, 'split': split, 'directive': directive,
+            'directive_text': locals().get('directive_text'),
             'cells': cells, 'table': table, 'rejected': rejected}
 
 
@@ -273,6 +280,29 @@ def rows_for(r, note):
         note = note + ' The scheme prints ' + '; '.join(f'“{x}”' for x in r['rejected']) + '.'
     priced = [c for c in cells if c['marks'] is not None]
     k = r['directive'] or (r['split'][0] if r['split'] else 1)
+    # Coordinator ruling 1 (20 Nov 23:02): a printed total with no split over
+    # more than one answer, whether the count is the scheme's "Any two of:" or
+    # only the paper's "Give two details", is a questionTotal card. Every
+    # answer the scheme prints is an unpriced row; no per-answer mark the SEC
+    # did not print. A lesser answer's own printed price is quoted, not paid.
+    asked = r.get('paper_count') or 1
+    if (not r['split'] and r['price'] is not None and any(c['marks'] is None for c in cells)
+            and (k > 1 or (not r['directive'] and asked > 1))):
+        if r['directive'] and k > 1:
+            why = (f' The scheme prints “{r["directive_text"]}” and {r["price"]} marks for the question, and no '
+                   f'mark for each answer.')
+        else:
+            why = (f' The paper asks “{r["paper_ask"]}”; the scheme prints {r["price"]} marks for the question and '
+                   f'no mark for each answer.')
+        lesser = ''.join(f' The scheme prices “{c["text"]}” at {c["marks"]} {"mark" if c["marks"] == 1 else "marks"}.'
+                         for c in priced)
+        rows = [{'id': f'r-{i}', 'kind': 'point', 'verbatim': c['text'], 'marks': None,
+                 **({'contextNote': note + why + lesser} if i == 1 else {})} for i, c in enumerate(cells, 1)]
+        return rows, r['price']
+    if r['directive'] == 1 and asked > 1 and r.get('directive_text'):
+        # the paper asks for more than the scheme pays (2024 HL LD Q1(a)): the
+        # scheme's own count stands, and the note quotes both (10f)
+        note = (note + f' The paper asks “{r["paper_ask"]}”; the scheme prints “{r["directive_text"]}”.')
     # One bullet the split prices as k details, printed as a list in the line
     # ("Aukštas, stiprus ir gražus" under "(3 x 2 marks)"): cut at its own
     # printed commas and "ir"/"and", only if that gives exactly k details.
@@ -558,6 +588,10 @@ def listening_cards(year, level, report=False):
                 rows, total = [{'id': 'r-1', 'kind': 'point', 'verbatim': verdict, 'marks': r['price'],
                                 'contextNote': f'For “{r["statement"]}”: {note}'}], r['price']
             else:
+                m_ask = PAPER_ASK.search(question)
+                if m_ask:
+                    r['paper_count'] = DIRECTIVE_N.get(PAPER_NUM.get(m_ask.group(2).lower(), ''), 0) or 0
+                    r['paper_ask'] = m_ask.group(0).rstrip('.')
                 rows, total = (tick_rows(year, level, raw, rec, r, note) if r['table'] else rows_for(r, note))
         except Refused as e:
             refused.append((key, str(e)))
@@ -573,7 +607,8 @@ def listening_cards(year, level, report=False):
             'conceptId': concept_for(question),
             'questionRef': f'{year} {level.upper()} {key_label(key, SUBJECT)}',
             'questionText': question,
-            'tariffModel': {'kind': 'fixed'},
+            'tariffModel': {'kind': 'questionTotal' if all(x.get('marks') is None and x['kind'] == 'point'
+                                                           for x in rows) else 'fixed'},
             'totalMarks': total,
             'rows': rows,
             'notes': (f'The scheme prices this listening ask {total} {"mark" if total == 1 else "marks"} '
