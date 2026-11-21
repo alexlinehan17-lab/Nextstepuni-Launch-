@@ -1022,15 +1022,14 @@ REVIEWED[2022, 'higher', 'deferred'] = {
     'topicOverrides': {'2(b)': '1-9', '2(d)': '1-9', '2(e)': '1-9', '2(f)': '1-9'},
     'essayTopics': {'3(a)': '0-6', '3(b)': '2-10', '4': '0-9', '5': '3-7', '6': '0-8', '7': '3-5'},
     'criterionAllocations': {
-        '1(j)': [('First state body', 1), ('Second state body', 1), ('Roles and functions', 3)],
+        '1(j)': [('First state body', 3), ('Second state body', 2)],
         '1(n)': [('Outline of theory', 3), ('Key thinker', 2)],
         '1(o)': [('Name', 2), ('Description', 3)],
         '2(b)': [('Positive aspect', 5), ('Negative aspect', 5)],
         '2(d)': [('Advantage', 10), ('Disadvantage', 10)],
         '2(g)': [('Discussion', 30), ('Use of documents', 20)],
     },
-    'permittedMarks': {'1(j)': {'First state body': [0, 1], 'Second state body': [0, 1]},
-                       '1(n)': {'Key thinker': [0, 2]}, '1(o)': {'Name': [0, 2]}},
+    'permittedMarks': {'1(n)': {'Key thinker': [0, 2]}, '1(o)': {'Name': [0, 2]}},
     # Split prompts are the paper's own sentences. 1(n) prints one sentence per priced part; 2(b) and 2(d)
     # print one sentence for both priced parts, so both cards carry that sentence.
     'splits': {
@@ -1075,7 +1074,7 @@ REVIEWED[2022, 'higher', 'deferred'] = {
         '1(e),1(m)': 'Open yes/no judgements with no printed checkboxes. The scheme marks either position with one 5-mark explanation grid (1(e) lists “No” and “Yes” points), so neither is a declared choice: one card each.',
         '1(g)-wording': 'The paper prints “What does this data tells us”; the card keeps the printed wording.',
         '1(g)-scheme': 'The scheme reader cut this block at “(metropoles)”, a bracketed word at the start of a wrapped line inside the Gunder-Frank point. It is one 5-mark block (see the reader fix).',
-        '1(j)': 'Name two state bodies and describe their roles and functions. The scheme gives 1 mark for naming each body and a shared 3 marks for the descriptions (2+1, the second marked out of 2 if the first gets 1 or less). The descriptions are of the bodies the candidate names, so one linked card with 1+1+3. The bodies are recalled; the paper prints no menu.',
+        '1(j)': 'Name two state bodies and describe their roles and functions. The scheme prices it "3 marks + 2 marks" in two printed columns: each point names a body (1 mark) and describes it (Description 2M in the first column, 1M in the second), the second marked out of 2 if the first gets 1 or less. One card, its two points as the scheme prices them (3 + 2). The bodies are recalled; the paper prints no menu.',
         '1(n)': 'The cartoon fixes the theory. The scheme prices the outline (3: very good, good, fair) and the key thinker (2: Samuel Huntington or any other relevant thinker) separately, and the paper prints each as its own sentence: split, both cards keeping the cartoon.',
         '1(o)': 'The same ask as June 2022 Q1(g). The scheme says the description must match the model named: keep the linked 2+3 response. Hart, Shier and Lundy are scheme examples, not a printed menu.',
         '2(b)': 'The scheme prices one positive aspect (5) and one negative aspect (5) with separate grids: split. The paper prints one sentence for both, so both cards carry it and the part is named on the card.',

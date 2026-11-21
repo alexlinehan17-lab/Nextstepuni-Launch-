@@ -335,7 +335,10 @@ def card_for(task, draft, review, matches):
     else:
         scheme = matches[task['parentKey']]
         scheme_pages = scheme['pages']
-        guidance = [readable(scheme['text'])]
+        # The 2022 deferred scheme sets its ranges and prices with U+2010 HYPHEN ("4 ‐ 5M", "State Body‐1 mark"), which
+        # prints as June's "-" and which the mark reader (cards/politics-and-society/answers.ts) reads only as "-". No June
+        # scheme text holds U+2010, so June's guidance is unchanged.
+        guidance = [readable(scheme['text']).replace('\u2010', '-')]
         if task.get('choice'):
             guidance = [scheme_labels(guidance[0])]
         criteria = [{'id': f'criterion-{i+1}', 'label': name, 'maxMarks': marks,
