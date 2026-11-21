@@ -15,14 +15,17 @@ const criteria = (id: string) => {
   if (card.rubric.system !== 'politics') throw new Error(id);
   return card.rubric.criteria.map(criterion => [criterion.label, criterion.maxMarks]);
 };
+/** The sitting a card or paper belongs to: the June papers carry none, the 2022 HL deferred paper "deferred". */
+const sittingOf = (card: { paperFileid?: string }) => (card.paperFileid?.endsWith('-deferred.pdf') ? 'deferred' : undefined);
 
 describe('Politics complete paper corpus', () => {
-  it('ships every independently reviewed task across all 17 indexed papers with no extras', async () => {
-    expect(census.papers).toHaveLength(17);
-    expect(cards).toHaveLength(623);
+  it('ships every independently reviewed task across all 18 indexed papers with no extras', async () => {
+    // Seventeen June papers and the 2022 HL deferred sitting (31 cards).
+    expect(census.papers).toHaveLength(18);
+    expect(cards).toHaveLength(654);
     expect(new Set(cards.map(card => card.id)).size).toBe(cards.length);
     for (const paper of census.papers) {
-      const live = cards.filter(card => card.year === paper.year && card.level === paper.level);
+      const live = cards.filter(card => card.year === paper.year && card.level === paper.level && sittingOf(card) === ('sitting' in paper ? paper.sitting : undefined));
       expect(live.length).toBe(paper.expectedCards);
       expect(live.map(card => [card.id, card.questionRef])).toEqual(paper.cards.map(card => [card.cardId, card.questionRef]));
     }
@@ -36,7 +39,7 @@ describe('Politics complete paper corpus', () => {
       const spec = resolveCurriculumSpecification(card.subjectId, card.year)!;
       expect(spec.id).toBe(card.specVersion);
       expect(spec.groups.flatMap(group => group.topics).some(topic => topic.id === card.topicId), card.id).toBe(true);
-      const source = audit.sources.find(paper => paper.year === card.year && paper.level === card.level)!;
+      const source = audit.sources.find(paper => paper.year === card.year && paper.level === card.level && ('sitting' in paper ? paper.sitting : undefined) === sittingOf(card))!;
       expect(card.paperFileid).toBe(source.paperFileid);
       expect(card.sourceMaterial!.pages.length).toBeGreaterThan(0);
       expect(card.sourceMaterial!.pages.every(page => page >= 1 && page <= source.papers.pages)).toBe(true);
@@ -113,7 +116,7 @@ describe('Politics complete paper corpus', () => {
     // option or per combination put the same printed question in front of a
     // student up to 286 times, each rewritten to name its options.
     const choices = audit.tasks.filter(task => 'choice' in task && task.choice);
-    expect(choices).toHaveLength(35);
+    expect(choices).toHaveLength(36);
     expect(audit.tasks.some(task => 'route' in task)).toBe(false);
     const families = new Map<string, string[]>();
     for (const task of choices) {

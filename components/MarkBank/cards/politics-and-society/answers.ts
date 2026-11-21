@@ -37,6 +37,8 @@
  *   Turkey / Uganda under 3 marks + 2 marks                           rows priced by order
  *   Both nationalities must be named 1M · Name (2M)                   a priced condition / tariff
  *   Note: If the first point is awarded 2M or less…                  a direction
+ *   Naming of State Body-1 mark / Description of State Body as below / Description 2M · Description 1M
+ *                                           each point's name and description, priced apart
  *   (c) (i) One fact 2 marks · (c) (ii) One fact 1 mark              one criterion priced in sub-tariff headings
  *   One supranational body named 2 marks / Valid explanation 3 marks   (corrections.ts restores a lost price)
  *   The European Court … is responsible for ensuring 1 mark + 1 mark  an answer sentence with its split tariff
@@ -277,6 +279,56 @@ interface Region {
   times?: { count: number; each: number };
 }
 
+const NAMING = /^Naming of (.+?)\s*[-–]\s*(\d+)\s*marks?$/i;
+const DESCRIPTION_TERM = /^Description(?:\s+(\d+)\s*M)?$/;
+
+/**
+ * "Naming of State Body-1 mark" / "Description of State Body as below" / "Description" "2M" / "Description" "1M"
+ * (2022 HL deferred Q1(j), "3 marks + 2 marks"): each point is a name and a description, the name priced once
+ * for every point and each point's description priced in its own column. Each point becomes two parts claimed at
+ * their printed prices: the name and the description. The scheme prints no answer for either (its list of bodies
+ * is what responses "may make reference to"), so both rows are the scheme's own tariff words and the list stays
+ * visible as the points the scheme lists. Read only when the points are exactly the card's criteria, point n's
+ * name and description adding to criterion n's maximum; any other block is left to the reader below.
+ */
+function namedPoints(lines: string[], source: PoliticsAnswerSource): PoliticsAnswerResult | undefined {
+  const at = lines.findIndex(line => NAMING.test(line));
+  if (at < 0) return undefined;
+  const [, thing, price] = NAMING.exec(lines[at])!;
+  const heading = lines[at + 1] ?? '';
+  if (heading.toLowerCase() !== `description of ${thing} as below`.toLowerCase()) return undefined;
+  const terms: number[] = [];
+  let index = at + 2;
+  while (index < lines.length) {
+    const term = DESCRIPTION_TERM.exec(lines[index]);
+    const marks = term?.[1] ?? (term ? /^(\d+)\s*M$/.exec(lines[index + 1] ?? '')?.[1] : undefined);
+    if (marks === undefined) break;
+    terms.push(Number(marks));
+    index += term![1] ? 1 : 2;
+  }
+  const name = Number(price);
+  const { criteria } = source;
+  if (terms.length < 2 || terms.length !== criteria.length || criteria.some((criterion, point) => criterion.maxMarks !== name + terms[point])) return undefined;
+  const parts: PoliticsPart[] = criteria.flatMap((criterion, point) => [
+    { label: criterion.label, max: name, rows: [{ id: 'r1', text: tidy(lines[at].replace(/\s*[-–]\s*\d+\s*marks?$/i, '')), marks: name, tariffOnly: true }], count: 1 },
+    { label: criterion.label, max: terms[point], rows: [{ id: 'r1', text: tidy(heading.replace(/\s+as below$/i, '')), marks: terms[point], tariffOnly: true }], count: 1 },
+  ]).map((part, order) => ({ id: `p${order + 1}`, ...part }));
+  if (parts.reduce((total, part) => total + part.max, 0) !== source.totalMarks) return undefined;
+  // Around the priced lines: the indicative list is the points the scheme lists, a note is a direction, and the
+  // scheme's restatement of the ask and its tariff line ("3 marks + 2 marks") are what the parts already carry.
+  const examples: string[] = [];
+  const directions: string[] = [];
+  const asked = new Set(words(source.questionText));
+  const restates = (text: string) => { const own = words(text); return own.length >= 3 && own.filter(word => asked.has(word)).length >= own.length * 0.6; };
+  for (const token of tokenise([...lines.slice(0, at), ...lines.slice(index)], criteria.map(criterion => criterion.label))) {
+    if (token.kind === 'bullet') examples.push(token.text);
+    else if (token.kind === 'note') directions.push(token.text);
+    else if (token.kind === 'text' && !restates(token.text)) directions.push(token.text);
+    else if (token.kind !== 'alloc' && token.kind !== 'lead' && token.kind !== 'text') return undefined;
+  }
+  return { ok: true, allocation: { parts, examples, directions } };
+}
+
 /** Cut one card's block into parts, one per criterion, or say why not. */
 export function parsePoliticsAnswers(source: PoliticsAnswerSource): PoliticsAnswerResult {
   const criteria = source.criteria;
@@ -296,6 +348,8 @@ export function parsePoliticsAnswers(source: PoliticsAnswerSource): PoliticsAnsw
 
   const lines = source.schemeGuidance.flatMap(block => block.split('\n')).map(tidy).filter(Boolean);
   if (lines.length === 0) return { ok: false, reason: 'no scheme block' };
+  const named = namedPoints(lines, source);
+  if (named) return named;
   const read = tokenise(lines, criteria.map(criterion => criterion.label));
   // Headings priced in the margin open sub-parts only when they price the card's one criterion between them
   // ("(c) (i) One fact 2 marks", "(c) (ii) One fact 1 mark", "(c) (iii) One fact 1 mark" on a four-mark response);

@@ -10,6 +10,7 @@ import { fireEvent, render, screen, within } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 import { CARDS as HIGHER } from '../components/MarkBank/cards/politics-and-society/higher';
 import { CARDS as ORDINARY } from '../components/MarkBank/cards/politics-and-society/ordinary';
+import { parsePoliticsAnswers, politicsAnswerSource } from '../components/MarkBank/cards/politics-and-society/answers';
 import { SCHEME_CORRECTIONS, withSchemeCorrections } from '../components/MarkBank/cards/politics-and-society/corrections';
 import PoliticsRubricPanel, { politicsMarks } from '../components/MarkBank/PoliticsRubricPanel';
 import { politicsPartScoreId, politicsRowScoreId } from '../components/MarkBank/politicsScoring';
@@ -143,6 +144,28 @@ describe('Politics scheme blocks become ladders and rows', () => {
     // The sibling's answer no longer scores the advantage card, and the strength card no longer wears the sibling's caption.
     expect(allocationOf('politics-2021-ol-q1-q-ii-advantage').parts[0].rows).toEqual([{ id: 'r1', text: 'Advantage', marks: 2, tariffOnly: true }]);
     expect(allocationOf('politics-2018-ol-q1-e-ii-strength').parts[0].caption).toBeUndefined();
+  });
+
+  it('prices each point’s name and description apart when the scheme prints one naming price and a description column', () => {
+    // 2022 HL deferred Q1(j), "3 marks + 2 marks": "Naming of State Body-1 mark" / "Description of State Body as
+    // below" / "Description" "2M" / "Description" "1M". Point 1 is name 1 + description 2, point 2 name 1 + description 1.
+    const bodies = allocationOf('politics-2022-hl-deferred-q1-j');
+    expect(bodies.parts.map(part => [part.label, part.max, part.rows!.map(row => [row.text, row.marks, row.tariffOnly])])).toEqual([
+      ['First state body', 1, [['Naming of State Body', 1, true]]],
+      ['First state body', 2, [['Description of State Body', 2, true]]],
+      ['Second state body', 1, [['Naming of State Body', 1, true]]],
+      ['Second state body', 1, [['Description of State Body', 1, true]]],
+    ]);
+    // The bodies the scheme lists stay a visible list ("may make reference to"), and the note stays a direction.
+    expect(bodies.examples).toEqual([
+      'Irish Human Rights and Equality Commission (IHREC)', 'Northern Ireland Human Rights Commission (NIHRC)',
+      'Ombudsman for Children Office (ROI)', 'Northern Irish Commissioner for Children and Young People (NICCY)',
+    ]);
+    expect(bodies.directions).toEqual(['Note: If the first point is awarded 1M or less, mark the second point out of 2M']);
+    // Read only when the points are the card's criteria: a description column that does not add up is refused here.
+    const source = politicsAnswerSource(byId('politics-2022-hl-deferred-q1-j'));
+    const block = source.schemeGuidance.join('\n').replace(/^1M$/m, '2M');
+    expect(parsePoliticsAnswers({ ...source, schemeGuidance: [block] })).toMatchObject({ ok: false });
   });
 
   it('structures every Politics card', () => {

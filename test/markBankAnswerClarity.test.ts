@@ -357,14 +357,16 @@ describe('answer clarity: priced answers are rows, not prose', () => {
         expect(corpus.includes(normalise(line)), `${card.id}: "${line.slice(0, 40)}" is not lifted`).toBe(true);
       }
     }
-    expect(cards).toHaveLength(623);
+    // 623 June cards and the 31 of the 2022 HL deferred sitting (2026-11-21), whose Q1(j) is read as each state
+    // body's name and description priced apart.
+    expect(cards).toHaveLength(654);
     // 580 before the residue shapes were read (2026-10-27 #291), 615 after them; the last eight (a two-line answer with
     // "1 mark + 1 mark" inside it, a one-word answer under a sibling's "2 marks + 2 marks", three "One fact" items
     // priced 2 + 1 + 1 in the scheme's margin, an essay whose second criterion's label heads its ladder, a sibling
     // card's answer row, a bare "Name", and two sub-tariffs the block had lost) are read since the same day: every
     // card is ladders and rows. cards/politics-and-society/corrections.ts restores the two margin prices the block
     // lost, from the scheme PDF, and test/politicsAnswers.test.tsx pins each shape.
-    expect(structured).toHaveLength(623);
+    expect(structured).toHaveLength(654);
     expect(cards.filter(card => card.rubric.system === 'politics' && !card.rubric.allocation).map(card => card.id)).toEqual([]);
     // No card hides its answers in a closed box any more: the bullets are a
     // visible list on every card, structured or not.

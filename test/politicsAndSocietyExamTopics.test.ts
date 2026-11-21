@@ -124,9 +124,10 @@ describe('Politics and Society exam-topic registry', () => {
     }
   });
 
-  it('surfaces all 140 distinct local cards without inflating translations', () => {
+  it('surfaces all 147 distinct local questions without inflating translations', () => {
+    // 140 June questions and the seven of the 2022 HL deferred paper, a separate paper of its own.
     expect(subjectAtlasStats('politics-and-society')).toMatchObject({
-      questions: 140,
+      questions: 147,
       topics: 20,
       yearMin: 2018,
       yearMax: 2026,

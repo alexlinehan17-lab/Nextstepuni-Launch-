@@ -1385,6 +1385,11 @@ const appliedMathsDeferredTotal = APPLIED_MATHS_DEFERRED_ADDED.higher + APPLIED_
 const PE_DEFERRED_ADDED = { higher: 60 + 54, ordinary: 0 };
 const isPeDeferred = (id: string) => /^pe-\d{4}-(?:hl|ol)-deferred-/.test(id);
 const peDeferredTotal = PE_DEFERRED_ADDED.higher + PE_DEFERRED_ADDED.ordinary;
+/* Politics and Society's deferred sitting (politics_reviewed.py REVIEWED[2022, 'higher', 'deferred']),
+ * politics-2022-hl-deferred-q…: new cards on top of the frozen 263 / 360, pinned here. */
+const POLITICS_DEFERRED_ADDED = { higher: 31, ordinary: 0 };
+const isPoliticsDeferred = (id: string) => /^politics-\d{4}-(?:hl|ol)-deferred-/.test(id);
+const politicsDeferredTotal = POLITICS_DEFERRED_ADDED.higher + POLITICS_DEFERRED_ADDED.ordinary;
 const isArtAdded = (id: string) => Number(id.slice(4, 8)) in ART_ADDED || isArtDeferred(id);
 /* Spanish keeps its 347 2021-2025 IDs frozen (204 Higher + 143 Ordinary, the
  * identity hashes above). The languages lane (2026-11-05) cards every further
@@ -2850,6 +2855,7 @@ const frozenIds = (name: string, cards: readonly { id: string }[]) => {
   if (name.startsWith('business:')) return ids.filter(id => !businessAdditionIds.has(id));
   if (name.startsWith('accounting:')) return ids.filter(id => !isAccountingDeferred(id));
   if (name.startsWith('applied-maths:')) return ids.filter(id => !isAppliedMathsDeferred(id));
+  if (name.startsWith('politics-and-society:')) return ids.filter(id => !isPoliticsDeferred(id));
   if (name.startsWith('dcg:')) return ids.filter(id => !isDcgAdded(id));
   if (name.startsWith('italian:')) return ids.filter(id => !isItalianAdded(id));
   if (name.startsWith('home-economics:')) return [...ids.filter(id => !homeEconomicsAdditionIds.has(id)), ...homeEconomicsAliasIds.filter(id => id.includes(name.endsWith(':higher') ? '-hl-' : '-ol-'))];
@@ -3156,6 +3162,13 @@ describe('Mark Bank card preservation', () => {
     expect([deferred.filter(card => card.level === 'higher').length, deferred.filter(card => card.level === 'ordinary').length])
       .toEqual([APPLIED_MATHS_DEFERRED_ADDED.higher, APPLIED_MATHS_DEFERRED_ADDED.ordinary]);
     expect(deferred.every(card => card.questionRef.endsWith(' — Deferred sitting') && card.paperFileid.endsWith('-deferred'))).toBe(true);
+  });
+
+  it('adds the Politics and Society deferred sitting on top of the frozen decks', () => {
+    const deferred = [...POLITICS_HIGHER, ...POLITICS_ORDINARY].filter(card => isPoliticsDeferred(card.id));
+    expect([deferred.filter(card => card.level === 'higher').length, deferred.filter(card => card.level === 'ordinary').length])
+      .toEqual([POLITICS_DEFERRED_ADDED.higher, POLITICS_DEFERRED_ADDED.ordinary]);
+    expect(deferred.every(card => card.questionRef.endsWith(' — Deferred sitting') && card.paperFileid.endsWith('-deferred.pdf'))).toBe(true);
   });
 
   it('adds the Accounting deferred sittings on top of the frozen decks', () => {
@@ -3742,7 +3755,7 @@ describe('Mark Bank card preservation', () => {
     expect(decks.reduce((total, [name, cards]) => (
       total + cards.length - businessAdded(name, cards) + economicsFrozenDelta(name, cards)
     ), 0)).toBe(24_087 + frenchAdditionIds.size + artNet + russianAdditionIds.size + accountingDeferredTotal
-      + appliedMathsDeferredTotal + peDeferredTotal);
+      + appliedMathsDeferredTotal + peDeferredTotal + politicsDeferredTotal);
     expect(decks.reduce((total, [, cards]) => total + cards.length, 0))
       .toBe(24_087 + frenchAdditionIds.size + businessAdditionIds.size + technologyAddedCount + dcgAddedCount
         + russianAdditionIds.size
@@ -3769,6 +3782,8 @@ describe('Mark Bank card preservation', () => {
         + accountingDeferredTotal + appliedMathsDeferredTotal
         // Physical Education's carded deferred sittings (deferred lane), beside its pinned June additions.
         + peDeferredTotal
+        // Politics and Society's 2022 Higher deferred sitting (deferred lane), on top of its frozen decks.
+        + politicsDeferredTotal
         // The small languages (Claude queue 5), Maltese's aside: its deck is not in `decks`.
         + [...smallLanguageAddedIds].filter(id => !id.startsWith('mlt-')).length);
     // Maths adds 21 net cards; Engineering adds five and withdraws one invalid card.
