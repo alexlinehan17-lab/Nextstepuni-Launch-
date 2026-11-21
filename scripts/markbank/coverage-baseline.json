@@ -530,11 +530,11 @@
   "lithuanian": {
     "cards": 653,
     "contentHash": "dfe301a354bcccab",
-    "coveragePct": 100.0,
+    "coveragePct": 99.9,
     "covered": 653,
-    "excluded": 126,
-    "leaves": 779,
-    "open": 0,
+    "excluded": 121,
+    "leaves": 775,
+    "open": 1,
     "orphans": 0,
     "papers": {
       "count": 32,

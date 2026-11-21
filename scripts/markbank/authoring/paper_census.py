@@ -977,9 +977,6 @@ PRINTED_EXAMPLES = {
     ('lithuanian', 2026, 'ol', 'Section A Q1(e)(i)'): (
         'Išrinkite tinkamą žodį ir jį įrašykite. Remkitės tekstu. (2 dalis) nepastebimai laiškus neprastos dokumentus portalus laikas bėga nepastebimai',
         'paper p5: row (i) "laikas bėga" is printed with "nepastebimai" already written in (italic); scheme p4 pays "4 Marks (4 x 1)" to rows (ii)-(v).'),
-    ('lithuanian', 2026, 'ol', 'Section A Q1(g)(i)'): (
-        'Sunumeruokite veiksmus pagal jų eiliškumą tekste. Įrašykite skaičių. (2 dalis) Veiksmas Eiliškumas Pasirąžo kėdėje. 1',
-        'paper p6: row (i) "Pasirąžo kėdėje." is printed bold with "1" already in its box; scheme p5 pays "10 Marks (5 x 2)" to rows (ii)-(vi).'),
     ('lithuanian', 2026, 'ol', 'Section A Q2(h)(i)'): (
         'Išrinkite tinkamą žodį ir jį įrašykite. Remkitės tekstu. (3 dalis) piešinių keliauti lengvesnis pinigų dietą užsidirbu iš savo piešinių',
         'paper p9: row (i) "užsidirbu iš savo" is printed with "piešinių" already written in, and the word is struck through in the box; scheme p7 pays "8 Marks (4 x 2)" to rows (ii)-(v).'),
@@ -3838,8 +3835,11 @@ def census_eu(subject, year, level):
 # are folded back into the question that prints them. Decided by the paper's
 # own row labels, read on each page: a grid whose rows the paper prints with
 # their own (i)-(v) or 1.-5. labels as separate questions is NOT here (2024
-# and 2026 OL Q1(e), 2026 OL Q1(g) and Q2(h) stay row by row). The 36 live
-# true/false row cards (2022-2026 OL) are untouched: their ids are live.
+# and 2026 OL Q1(e) and 2026 OL Q2(h) stay row by row). An ordering or
+# matching task is always one card per printed question (10c clarification,
+# 20 Nov 2026), so 2026 OL Q1(g) is folded although its rows print (i)-(vi).
+# The 36 live true/false row cards (2022-2026 OL) are untouched: their ids
+# are live.
 # Each entry names the grid's question and the exact child keys the walker
 # writes under it; the folded ask's words are the walker's own readings of
 # the booklet (the grid's printed instruction, then each row in order).
@@ -3873,7 +3873,11 @@ LT_FOLDED_ASKS = {
         ('A', 3, 'g', None): [('A', 3, 'g', r) for r in ('1', '2', '3', '4')],
         ('LC', 3, None, None): [('LC', 3, x, None) for x in ('a', 'b', 'c')]},
     # Matching grids, and the listening true/false tick grid LC Q2(a) over (i)-(iii).
+    # A1(g): an ordering task, "Sunumeruokite veiksmus pagal jų eiliškumą
+    # tekste", whose rows print (i)-(vi); row (i) is the worked example (10d),
+    # printed bold with "1" in its box, and carries no row on the card.
     ('lithuanian', 2026, 'ol'): {
+        ('A', 1, 'g', None): [('A', 1, 'g', r) for r in ('i', 'ii', 'iii', 'iv', 'v', 'vi')],
         ('A', 2, 'a', None): [('A', 2, 'a', r) for r in ('1', '2', '3')],
         ('A', 3, 'g', None): [('A', 3, 'g', r) for r in ('1', '2', '3')],
         ('LC', 2, 'a', None): [('LC', 2, 'a', r) for r in ('i', 'ii', 'iii')]},
