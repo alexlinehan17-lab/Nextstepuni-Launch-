@@ -19,8 +19,6 @@ divided and nothing is typed. The shapes, approved by the coordinator:
   order    an ordering task: one card, a point row per action with the
            scheme's position, led by the action; the row the paper prints
            already numbered is the worked example and is named in the note.
-  order_row  the same task where the census keeps each row as its own ask
-           (2026 OL A Q1(g)): a card per row.
   ticks    a "tick what you will find" list (2024 OL A Q2(h)): one card, a
            point row per option the scheme ticks; the unticked one is named.
   prov     the two two-column answer lists lt_all refused only because the
@@ -49,14 +47,14 @@ SUBJECT = 'lithuanian'
 SCHEMES = os.path.join(ROOT, 'examiner-reports', 'lithuanian', 'schemes')
 
 # (year, level) -> [(shape, (section, q, letter), scheme anchor, extra)]
-# extra: for 'order'/'order_row', the actions the PAPER prints already numbered
+# extra: for 'order', the actions the PAPER prints already numbered
 # (the worked example), read off the paper page (STATUS.md, 10d).
 SPECS = {
     (2026, 'ol'): [
         ('fewer', ('A', 1, 'e'), '(e) Išrinkite tinkamą žodį ir jį įrašykite. Remkitės tekstu. (2 dalis)', None),
-        # ('order_row', ('A', 1, 'g'), '(g) Sunumeruokite veiksmus pagal jų eiliškumą tekste.',
-        #  ['Pasirąžo kėdėje.']),  HELD: the census keeps this task's five rows as five asks, where the
-        #  three other ordering tasks are one ask each; a fold is put to the coordinator (20 Nov).
+        # An ordering task: one card (10c clarification, 20 Nov; the census folds its rows (i)-(vi)).
+        ('order', ('A', 1, 'g'), '(g) Sunumeruokite veiksmus pagal jų eiliškumą tekste. Įrašykite skaičių. (2 dalis) 10 Marks',
+         ['Pasirąžo kėdėje.']),
         ('box', ('A', 2, 'a'), '(a) Sudarykite sakinius. Įrašykite atsakymo raidę prie pateiktų skaičių. (1 dalis)', None),
         ('fewer', ('A', 2, 'h'), '(h) Išrinkite tinkamą žodį ir jį įrašykite. Remkitės tekstu. (3 dalis)', None),
         ('box', ('A', 3, 'g'), '(g) Sudarykite sakinius. Įrašykite atsakymo raidę prie pateiktų skaičių. (3 dalis)', None),
@@ -302,10 +300,14 @@ def order(P, lines, year, level, key3, anchor, examples):
     folded = any(a.roman for a in asks)
     if folded:
         # 2023 OL A Q1(h): the scheme brackets the four answers it pays and
-        # prints the two worked-example positions bold and unbracketed
+        # prints the two worked-example positions bold and unbracketed. A
+        # scheme that brackets nothing (2026 OL A Q1(g)) leaves the worked
+        # example to the spec, read off the paper page (10d).
         actions = [_norm(a.text) for a in asks]
-        examples = [r['text'] for r in rows_s if not r['bracketed']]
-        stem = _norm(asks[0].stem)
+        if any(r['bracketed'] for r in rows_s):
+            examples = [r['text'] for r in rows_s if not r['bracketed']]
+        # the table's column heads ("Veiksmas Eiliškumas") are not the instruction
+        stem = _norm(re.split(r'\s+Veiksmas\s+Eiliškumas', asks[0].stem)[0])
         anchor_ask = asks[0]
     else:
         anchor_ask = asks[0]
@@ -355,28 +357,6 @@ def _paper_actions(P, ask, rows_s):
     return [t for _, t in sorted(at)]
 
 
-def order_row(P, lines, year, level, key3, anchor, examples):
-    block = _block(lines, anchor)
-    count, per, _ = _split(block)
-    rows_s = _order_rows(block)
-    asks = [a for a in _asks(P, *key3)
-            if a.roman and not any(_norm(a.text).startswith(e.rstrip('.')) for e in examples)]
-    if len(asks) != count:
-        raise Refused(f'{key3}: {len(asks)} rows asked, the split prices {count}')
-    cards = []
-    for ask in asks:
-        r = _match_row(rows_s, ask.text)
-        card, note = _skeleton(P, ask, ask.key, year, level, _norm(ask.full_text), per, [], '')
-        card['rows'] = _led([{'id': 'r-1', 'kind': 'point', 'verbatim': r['n'], 'marks': per,
-                              '_lead': _norm(ask.text)}], note)
-        card['notes'] = (f'The scheme prints the tariff as {_notation(block)!r} over the rows the candidate '
-                         f'numbers; "{examples[0]}" is printed already numbered 1 as the worked example. The '
-                         f'position is the scheme\'s. The paper prints this ask on page {ask.page} of the '
-                         f'question booklet.')
-        cards.append(card)
-    return cards
-
-
 def ticks(P, lines, year, level, key3, anchor, _extra):
     block = _block(lines, anchor)
     count, per, _ = _split(block)
@@ -421,7 +401,7 @@ def prov(P, _lines, year, level, key3, _anchor, _extra):
     return cards
 
 
-SHAPES = {'fewer': fewer, 'box': box, 'order': order, 'order_row': order_row, 'ticks': ticks, 'prov': prov}
+SHAPES = {'fewer': fewer, 'box': box, 'order': order, 'ticks': ticks, 'prov': prov}
 
 
 def reading_cards(year, level):

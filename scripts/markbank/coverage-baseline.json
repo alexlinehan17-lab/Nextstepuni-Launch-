@@ -528,19 +528,19 @@
     "refsHash": "7fcb330db005a968"
   },
   "lithuanian": {
-    "cards": 653,
-    "contentHash": "dfe301a354bcccab",
-    "coveragePct": 99.9,
-    "covered": 653,
+    "cards": 654,
+    "contentHash": "0bdccdb288a30777",
+    "coveragePct": 100.0,
+    "covered": 654,
     "excluded": 121,
     "leaves": 775,
-    "open": 1,
+    "open": 0,
     "orphans": 0,
     "papers": {
       "count": 32,
       "hash": "a95df1b95d3c2107"
     },
-    "refsHash": "da3d612d80ca62a8"
+    "refsHash": "f243bc780fec4cc0"
   },
   "maltese": {
     "cards": 77,

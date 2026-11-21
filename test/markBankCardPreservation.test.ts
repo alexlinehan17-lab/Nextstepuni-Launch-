@@ -1563,7 +1563,7 @@ const portugueseAddedTotal = [...Object.values(PORTUGUESE_ADDED), ...Object.valu
  * Listening Comprehension Test (sections LA-LE, CARD-STANDARD 10g), and then
  * the asks the shared generator refused, each named. */
 const LITHUANIAN_ADDED_TO_FROZEN: Record<number, { higher: number; ordinary: number }> = {
-  2026: { higher: 41, ordinary: 46 },
+  2026: { higher: 41, ordinary: 47 },
   2025: { higher: 37, ordinary: 40 },
   2024: { higher: 9, ordinary: 41 },
   2023: { higher: 35, ordinary: 32 },
@@ -1595,6 +1595,7 @@ const LITHUANIAN_ADDED_TO_FROZEN_READING = new Set<string>([
   'lt-2026-ol-a-1-e-iii',
   'lt-2026-ol-a-1-e-iv',
   'lt-2026-ol-a-1-e-v',
+  'lt-2026-ol-a-1-g',
   'lt-2026-ol-a-2-a',
   'lt-2026-ol-a-2-h-ii',
   'lt-2026-ol-a-2-h-iii',

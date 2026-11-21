@@ -9809,6 +9809,34 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "ordinary",
     paperFileid: "LC550GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Ordinary Level — © State Examinations Commission.",
+    id: "lt-2026-ol-a-1-g", topicId: "lithuanian-2-1", conceptId: "sunumeruokite-veiksmus-pagal-eiliskuma-irasykite-skaiciu",
+    section: "U1", questionRef: "2026 OL Section A Q1(g)",
+    stem: "Pirma užduotis",
+    questionText: "Sunumeruokite veiksmus pagal jų eiliškumą tekste. Įrašykite skaičių. (2 dalis)\nPasirąžo kėdėje. 1\nIšgirsta telefono skambutį.\nPrisega šuniui pavadėlį.\nPamato prie durų šunį.\nApsivelka pūkinę striukę.\nAtideda bėgimą rytojui.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "5", marks: 2, contextNote: "For “Išgirsta telefono skambutį.”: The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-2", kind: "point", verbatim: "6", marks: 2, contextNote: "For “Prisega šuniui pavadėlį.”" },
+    { id: "r-3", kind: "point", verbatim: "3", marks: 2, contextNote: "For “Pamato prie durų šunį.”" },
+    { id: "r-4", kind: "point", verbatim: "4", marks: 2, contextNote: "For “Apsivelka pūkinę striukę.”" },
+    { id: "r-5", kind: "point", verbatim: "2", marks: 2, contextNote: "For “Atideda bėgimą rytojui.”" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PIRMA UŽDUOTIS",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2026 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC550GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Ordinary Level — © State Examinations Commission.",
     id: "lt-2026-ol-a-1-h-1", topicId: "lithuanian-2-1", conceptId: "teisingus-neteisingus-teiginius-teisingas-neteisingas-pasakotojas",
     section: "U1", questionRef: "2026 OL Section A Q1(h)(1)",
     stem: "Pirma užduotis",
