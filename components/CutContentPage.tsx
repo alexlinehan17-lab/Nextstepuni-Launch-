@@ -148,7 +148,7 @@ const CutContentPage: React.FC<CutContentPageProps> = ({ onBack }) => {
   }, []);
 
   return (
-    <div className="min-h-screen print:bg-white bg-white dark:bg-surface-canvas">
+    <div className="min-h-screen print:bg-white theme-compat bg-white dark:bg-surface-canvas">
       {/* Masthead: the shared page bar (Back at the top left, the small line over the name, one
           action at the right), sticky as before; printed with its words and without its buttons, as before (area 9). */}
       <div className="sticky top-0 z-30 bg-white dark:bg-surface-canvas print:static print:[&_button]:hidden">
