@@ -118,10 +118,13 @@ test('while a student must set a new password, none of the student chrome mounts
   expect(screen.getByRole('navigation', { name: 'Main navigation' })).toBeInTheDocument();
   expect(canMountStudentChrome({}, false)).toBe(false);
   // App mounts every block of student chrome through this gate (tab bar, sidebar, guide and feedback,
-  // palette and shortcuts, profile sheet, the modals), and no block skips it.
+  // palette and shortcuts, profile sheet, the modals, the celebrations), and no block skips it.
   const app = readFileSync(join(process.cwd(), 'App.tsx'), 'utf8');
   expect(app.match(/\{user && canMountStudentChrome\(user, userProgressReady\) && /g)?.length).toBe(7);
+  // The rank-up and streak celebrations too.
+  expect(app.match(/\{canMountStudentChrome\(user, userProgressReady\) && \(/g)?.length).toBe(2);
   expect(app).not.toMatch(/\{user && userProgressReady && /);
+  expect(app).not.toMatch(/\{userProgressReady && \(/);
   expect(app).toMatch(/canMountStudentChrome\(user, userProgressReady\) && shouldShowStudentChrome\(viewState\) && !user\.isAdmin && !isSchoolStaff\(user\.role\) && \(\s*<MobileBottomNav/);
 });
 

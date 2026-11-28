@@ -1064,7 +1064,7 @@ const App: React.FC = () => {
       )}
 
       {/* Gamification overlays */}
-      {userProgressReady && (
+      {canMountStudentChrome(user, userProgressReady) && (
         <RankUpModal
           isOpen={rankUpModal !== null}
           newRank={rankUpModal}
@@ -1074,7 +1074,7 @@ const App: React.FC = () => {
       )}
 
       {/* Streak celebration */}
-      {userProgressReady && (
+      {canMountStudentChrome(user, userProgressReady) && (
         <StreakCelebration
           streakCount={streakCelebration ?? 0}
           isOpen={streakCelebration !== null}
