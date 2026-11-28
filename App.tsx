@@ -51,7 +51,7 @@ import { isSchoolStaff } from './utils/authUtils';
 import { useNavigation } from './contexts/NavigationContext';
 import { useProgress } from './contexts/ProgressContext';
 import { saveModuleProgress } from './services/progressRepository';
-import { shouldShowStudentChrome, shouldShowStudentSidebar } from './utils/studentChrome';
+import { canMountStudentChrome, shouldShowStudentChrome, shouldShowStudentSidebar } from './utils/studentChrome';
 import { isRankBaselineReady, observeRankForSession, type RankUpTracker } from './utils/rankUpTransition';
 import { isProgressReadyForUser } from './utils/progressHydration';
 import { DEMO_STUDENT_UID } from './data/devStudent';
@@ -939,13 +939,16 @@ const App: React.FC = () => {
   // student uses Mark Bank, Paper Trail or the Topic Atlas (mini timer).
   const studyUid = user && !user.isAdmin && !isSchoolStaff(user.role) ? user.uid : undefined;
 
+  // While a student must set a new password (a counsellor reset it), the student's own chrome (the tab bar,
+  // the sidebar, the guide, the palette, the sheets and celebrations) stays unmounted: the step is the
+  // whole screen and ends by logging out (area 9).
   return (
     <SettingsContext.Provider value={{ settings, updateSetting, unlockedThemes, unlockedCardStyles }}>
     <StudySessionProvider uid={studyUid} userProgress={userProgress} allCourses={studentCourses} roomOpen={viewState === 'study-session'} identityReady={authResolved}>
     <OfflineBanner />
     <div className="min-h-screen bg-white dark:bg-surface-canvas">
       {/* Achievements remain available while account controls live in the sidebar. */}
-      {user && userProgressReady && shouldShowStudentChrome(viewState) && !isSchoolStaff(user.role) && !user.isAdmin && (
+      {user && canMountStudentChrome(user, userProgressReady) && shouldShowStudentChrome(viewState) && !isSchoolStaff(user.role) && !user.isAdmin && (
         <div className="frame-float frame-float-top frame-float-left md:top-auto md:left-auto md:bottom-[calc(24px+var(--edge-bottom))] md:right-[calc(24px+var(--safe-right))] z-[150] pointer-events-none">
           <div className="pointer-events-auto">
             <AchievementToast
@@ -956,7 +959,7 @@ const App: React.FC = () => {
         </div>
       )}
 
-      {user && userProgressReady && shouldShowStudentSidebar(viewState) && !isSchoolStaff(user.role) && !user.isAdmin ? (
+      {user && canMountStudentChrome(user, userProgressReady) && shouldShowStudentSidebar(viewState) && !isSchoolStaff(user.role) && !user.isAdmin ? (
         <NextStepUniSidebar user={user} settings={settings} updateSetting={updateSetting}
           onLogout={handleLogout} onOpenSettings={() => setSettingsOpen(true)}
           onOpenPassport={() => setPassportOpen(true)} onOpenSiteGuide={() => setSiteGuideOpen(true)}
@@ -967,7 +970,7 @@ const App: React.FC = () => {
         </NextStepUniSidebar>
       ) : <AppRouter {...routerProps} />}
 
-      {user && userProgressReady && !user.isAdmin && !isSchoolStaff(user.role) && (
+      {user && canMountStudentChrome(user, userProgressReady) && !user.isAdmin && !isSchoolStaff(user.role) && (
         <>
           <SiteGuide open={siteGuideOpen} onClose={() => setSiteGuideOpen(false)} onGo={handleGuideGo} />
           <FeedbackModal open={feedbackOpen} onClose={() => setFeedbackOpen(false)} context={{ surface: viewState }} />
@@ -975,14 +978,14 @@ const App: React.FC = () => {
       )}
 
       {/* Global QoL overlays — ⌘K jump-to + "?" shortcut card (students only) */}
-      {user && userProgressReady && !user.isAdmin && !isSchoolStaff(user.role) && viewState !== 'onboarding' && (
+      {user && canMountStudentChrome(user, userProgressReady) && !user.isAdmin && !isSchoolStaff(user.role) && viewState !== 'onboarding' && (
         <>
           <CommandPalette courses={studentCourses} />
           <ShortcutsOverlay suppressQuestionKey={viewState === 'tree'} />
         </>
       )}
 
-      {user && userProgressReady && shouldShowStudentChrome(viewState) && !user.isAdmin && !isSchoolStaff(user.role) && (
+      {user && canMountStudentChrome(user, userProgressReady) && shouldShowStudentChrome(viewState) && !user.isAdmin && !isSchoolStaff(user.role) && (
         <MobileBottomNav
           viewState={viewState}
           activeTool={activeTool}
@@ -994,7 +997,7 @@ const App: React.FC = () => {
         />
       )}
 
-      {user && userProgressReady && !user.isAdmin && !isSchoolStaff(user.role) && (
+      {user && canMountStudentChrome(user, userProgressReady) && !user.isAdmin && !isSchoolStaff(user.role) && (
         <MobileProfileSheet
           isOpen={mobileProfileOpen}
           onUnreadCountChange={setUnreadNotificationCount}
@@ -1024,7 +1027,7 @@ const App: React.FC = () => {
         />
       )}
 
-      {user && userProgressReady && (
+      {user && canMountStudentChrome(user, userProgressReady) && (
         <>
           <YearTransitionFlow
             isOpen={yearTransitionOpen}

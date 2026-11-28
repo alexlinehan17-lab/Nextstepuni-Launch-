@@ -14,3 +14,13 @@ export const shouldShowStudentChrome = (viewState: string): boolean => (
 export const shouldShowStudentSidebar = (viewState: string): boolean => (
   shouldShowStudentChrome(viewState) || viewState === 'module'
 );
+
+/**
+ * The student's own chrome (the tab bar, the sidebar, the guide, the command palette, the sheets and the
+ * celebrations) mounts only once their data is ready, and never while they must set a new password after
+ * a counsellor reset it: that step is the whole screen and ends by logging out (area 9).
+ */
+export const canMountStudentChrome = (
+  user: { needsPasswordChange?: boolean } | null | undefined,
+  ready: boolean,
+): boolean => Boolean(user && ready && !user.needsPasswordChange);
