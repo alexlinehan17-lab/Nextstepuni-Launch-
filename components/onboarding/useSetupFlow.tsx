@@ -182,7 +182,9 @@ export function useSetupFlow(
   const surface =
     draft.step === "summary"
       ? draft.appearance === "light" ? "paper" : "ink"
-      : ["welcome", "north", "schedule"].includes(draft.step)
+      // "Make room for progress." (schedule) is on the white surface since the owner's 28 Nov look
+      // ("this page should maybe be white. or charcoal on dark mode"); welcome and North Star stay orange.
+      : ["welcome", "north"].includes(draft.step)
         ? "orange"
         : "paper";
   useNativeStatusBarAppearance(surface === "ink" ? "dark" : "light");
