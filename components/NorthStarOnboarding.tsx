@@ -110,6 +110,8 @@ const NorthStarOnboarding: React.FC<NorthStarOnboardingProps> = ({ onComplete, i
     exit: (dir: number) => ({ opacity: 0, x: dir > 0 ? -40 : 40 }),
   };
 
+  // Each drawing stands bare: the tinted blob CategoryIconBlob draws behind it is hidden here, as the same
+  // drawings stand in onboarding's vision board and Your setup (area 9, review 12).
   // The system's look (area 9): the shared choice tiles (white, a 1px line; chosen, an ink outline and
   // a drawn tick: round for the one reason, a rounded square for the several cards), the type scale,
   // and the charcoal button that says what is still needed. Each card keeps its own drawing.
@@ -146,7 +148,7 @@ const NorthStarOnboarding: React.FC<NorthStarOnboardingProps> = ({ onComplete, i
                     className="ui-part ui-choice text-left"
                   >
                     {blobCfg ? (
-                      <CategoryIconBlob config={blobCfg} size={48} />
+                      <CategoryIconBlob config={blobCfg} size={48} className="[&>svg]:hidden" />
                     ) : (
                       <span className="w-12 h-12 flex items-center justify-center shrink-0">
                         {Icon && <Icon size={22} className={colors.text} />}
@@ -193,6 +195,7 @@ const NorthStarOnboarding: React.FC<NorthStarOnboardingProps> = ({ onComplete, i
                       <CategoryIconBlob
                         config={{ iconPath: visionIcon, blob: categoryBlob.blob, blobPath: categoryBlob.blobPath }}
                         size={48}
+                        className="[&>svg]:hidden"
                       />
                     ) : (
                       <span className="w-9 h-9 flex items-center justify-center">

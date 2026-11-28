@@ -118,7 +118,7 @@
   },
   "components/LoginPage.tsx": {
    "hex": 5,
-   "tailwind [#…]": 6
+   "tailwind [#…]": 3
   },
   "components/MarkBank/PdfRuler.tsx": {
    "hex": 2
@@ -262,7 +262,7 @@
    "rgb(": 2
   },
   "components/RankUpModal.tsx": {
-   "hex": 7,
+   "hex": 6,
    "rgb(": 9
   },
   "components/ReflectionModal.tsx": {

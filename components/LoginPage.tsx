@@ -6,7 +6,8 @@
 import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { AnimatePresence, useReducedMotion } from 'framer-motion';
 import { MotionButton, MotionDiv } from './Motion';
-import { ArrowLeft, Eye, EyeOff, GraduationCap, ArrowRight, Check, LockKeyhole, UserRound, BarChart3, ExternalLink, X } from 'lucide-react';
+import { ArrowLeft, Eye, EyeOff, GraduationCap, ArrowRight, Check, LockKeyhole, UserRound, BarChart3, X } from 'lucide-react';
+import { Arrow } from './ui/Button';
 import { Capacitor } from '@capacitor/core';
 import { classifySignInError, reportSignInFailure, signInFailureMessage, SIGN_IN_LOCKOUT_MS, strongestFailure, type SignInFailureKind } from '../utils/signInFailure';
 import { authorizeWithApple } from '../utils/appleAuth';
@@ -821,12 +822,11 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
   // Arrived from its "Open the app": the link reads as the way back.
   const fromLanding = FROM_LANDING;
   const landingButton = !Capacitor.isNativePlatform() ? (
-    <a
-      href="/landing"
-      className="mt-5 inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-[#1A1A1A] bg-white px-5 text-xs font-bold tracking-[0.01em] text-[#1A1A1A] shadow-sm transition-colors hover:bg-[#F4F4F5]"
-    >
-      {fromLanding ? <ArrowLeft size={15} aria-hidden="true" /> : <ExternalLink size={15} aria-hidden="true" />}
-      {fromLanding ? 'Back to the landing page' : 'See the landing page'}
+    // The shared lined button (area 9): the label in the regular weight, the arrow up-right after it,
+    // since the landing page is outside the app. Hidden in the native apps, as ruled.
+    <a href="/landing" className="ui-part ui-btn mt-5">
+      <span>{fromLanding ? 'Back to the landing page' : 'See the landing page'}</span>
+      <Arrow meaning="leaves" />
     </a>
   ) : null;
   const devButtons = landingButton || demoButton ? (

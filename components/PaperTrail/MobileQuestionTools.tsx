@@ -47,9 +47,13 @@ export default function MobileQuestionTools({ page, initialQuestion, questions, 
     <div id={id} hidden={!expanded} className="pt-question-details">
       {question ? <>
         <label className="sr-only" htmlFor={`${id}-question`}>Question on page {page}</label>
-        <select id={`${id}-question`} className="pt-question-select" value={question.n} onChange={event => setSelected(event.target.value)}>
-          {available.map(q => <option key={q.n} value={q.n}>{q.label ?? `Question ${q.n}`}</option>)}
-        </select>
+        {/* Still the browser's own list (SWEEP), drawn with the shared menu button's chevron (area 9). */}
+        <span className="ui-select-wrap">
+          <select id={`${id}-question`} className="pt-question-select" value={question.n} onChange={event => setSelected(event.target.value)}>
+            {available.map(q => <option key={q.n} value={q.n}>{q.label ?? `Question ${q.n}`}</option>)}
+          </select>
+          <ChevronDown className="ui-icon ui-select-chev" width={16} height={16} strokeWidth={2} aria-hidden="true" focusable="false" />
+        </span>
         {info && <List className="pt-question-topic"><Row title={info.label} label={`Explore ${info.label} across years`}
           meta={`${info.totalYears > 0 ? `${info.yearsWith} of ${info.totalYears} tagged years · ` : ''}Explore topic`} onPress={() => onTopic(question.n)} /></List>}
         {showAnswers && <Button kind="main" block arrow="forward" className="pt-question-answer" onClick={() => onAnswer(question)} aria-label={`Open the marking scheme for ${question.label ?? `Question ${question.n}`}`}>

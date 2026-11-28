@@ -358,6 +358,11 @@
   transition: transform var(--t-press) var(--ease-out), background-color var(--t-press) var(--ease-out);
 }
 .ui-menu-btn > .ui-icon { color: var(--ink-muted); }
+/* A browser's own list that stays native for now (a long, changing list of questions): it draws the
+   menu button's chevron (the same glyph, weight and place) instead of the browser's arrow (area 9). */
+.ui-select-wrap { position: relative; display: block; min-width: 0; }
+.ui-select-wrap > select { -webkit-appearance: none; appearance: none; width: 100%; padding-right: 36px; }
+.ui-select-chev { position: absolute; top: 50%; right: var(--space-3); color: var(--ink-muted); transform: translateY(-50%); pointer-events: none; }
 .ui-menu-btn-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .ui-menu-btn-count { font-weight: inherit; }
 .ui-menu-btn--block { display: flex; width: 100%; justify-content: space-between; }
@@ -525,6 +530,8 @@
   overscroll-behavior: contain;
 }
 .ui-sheet-foot { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-4) var(--space-6) 0; }
+/* While a message shows over a sheet with a foot, the foot holds it: the options above end higher (area 9). */
+html[data-message-room] .ui-sheet-foot { padding-top: calc(var(--message-room, 0px) + var(--space-4)); }
 /* A bare sheet carries its own words and way out (the quick tour): no handle,
    no header; its words start 24px down, its buttons 20px under them. */
 .ui-sheet--bare { --frame-pad-bottom: var(--space-3); padding-top: var(--space-6); }

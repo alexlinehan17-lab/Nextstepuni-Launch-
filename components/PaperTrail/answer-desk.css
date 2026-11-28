@@ -66,6 +66,7 @@
   font-size: 13px;
   line-height: 18px;
 }
+.ad-question .ui-select-wrap { flex: 1; }
 .ad-question select {
   min-width: 0;
   flex: 1;

@@ -160,18 +160,22 @@ export default function AnswerDesk(p: Props) {
         <div className="ad-content" hidden={p.collapsed}>
           <div className="ad-question">
             <label htmlFor="answer-desk-question">Working on</label>
-            <select
-              id="answer-desk-question"
-              value={p.id}
-              onChange={(e) => p.onQuestion(e.target.value)}
-            >
-              {!question && <option value={p.id}>{label}</option>}
-              {p.questions.map((q) => (
-                <option key={q.n} value={q.n}>
-                  {q.label ?? `Question ${q.n}`}
-                </option>
-              ))}
-            </select>
+            {/* Still the browser's own list (SWEEP), drawn with the shared menu button's chevron (area 9). */}
+            <span className="ui-select-wrap">
+              <select
+                id="answer-desk-question"
+                value={p.id}
+                onChange={(e) => p.onQuestion(e.target.value)}
+              >
+                {!question && <option value={p.id}>{label}</option>}
+                {p.questions.map((q) => (
+                  <option key={q.n} value={q.n}>
+                    {q.label ?? `Question ${q.n}`}
+                  </option>
+                ))}
+              </select>
+              <ChevronDown className="ui-icon ui-select-chev" width={16} height={16} strokeWidth={2} aria-hidden="true" focusable="false" />
+            </span>
             <IconButton
               label="Download my work"
               onClick={download}
