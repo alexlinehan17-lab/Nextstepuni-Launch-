@@ -30,7 +30,9 @@ import { useModal } from '../hooks/useModal';
 // One typeface (area 9): the celebration's headings were serif and its words DM Sans.
 const SERIF: React.CSSProperties = { fontFamily: 'var(--font-ui)' };
 const SANS: React.CSSProperties = { fontFamily: 'var(--font-ui)' };
-const TERRACOTTA = '#D85F47';
+// The path is drawn by code: its marks take the one orange (area 9). The flag is an image file and
+// keeps its own colour.
+const TERRACOTTA = 'var(--nsu-orange)';
 const CREAM = '#ffffff';
 const NODE_BG = '#F5EFE3';
 const TEXT = '#1a1a1a';
@@ -416,9 +418,33 @@ const PATH_D = [
 
 const NODE_R = 26;
 
+/** The numbers stay at least 11.5px on screen however narrow the drawing is drawn (area 9: about 6px
+ *  on a phone before); the discs grow to hold them. In the drawing's own units. */
+function useNodeSize(ref: React.RefObject<SVGSVGElement | null>) {
+  const [size, setSize] = React.useState({ font: 18, r: NODE_R });
+  React.useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof ResizeObserver === 'undefined') return;
+    const measure = () => {
+      const width = el.getBoundingClientRect().width;
+      if (!width) return;
+      const font = Math.max(18, 11.5 * (1080 / width));
+      setSize({ font, r: Math.max(NODE_R, Math.round(font * 0.9)) });
+    };
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [ref]);
+  return size;
+}
+
 const JourneyBar: React.FC<JourneyBarProps> = ({ currentIndex, totalRanks, isLegendCelebration }) => {
+  const svgRef = React.useRef<SVGSVGElement>(null);
+  const node = useNodeSize(svgRef);
   return (
     <svg
+      ref={svgRef}
       viewBox="0 0 1080 220"
       preserveAspectRatio="xMidYMid meet"
       aria-hidden="true"
@@ -439,7 +465,7 @@ const JourneyBar: React.FC<JourneyBarProps> = ({ currentIndex, totalRanks, isLeg
         <motion.path
           d={PATH_D}
           fill="none"
-          stroke={TERRACOTTA}
+          style={{ stroke: TERRACOTTA }}
           strokeWidth="2.4"
           strokeLinecap="round"
           initial={{ pathLength: 0 }}
@@ -460,6 +486,8 @@ const JourneyBar: React.FC<JourneyBarProps> = ({ currentIndex, totalRanks, isLeg
                 number={i + 1}
                 isCurrent={isCurrent}
                 isLegendCelebration={isLegendCelebration}
+                font={node.font}
+                r={node.r}
               />
             )}
           </g>
@@ -473,19 +501,21 @@ interface NumberNodeSvgProps {
   number: number;
   isCurrent: boolean;
   isLegendCelebration: boolean;
+  font?: number;
+  r?: number;
 }
 
-const NumberNodeSvg: React.FC<NumberNodeSvgProps> = ({ number, isCurrent, isLegendCelebration }) => {
+const NumberNodeSvg: React.FC<NumberNodeSvgProps> = ({ number, isCurrent, isLegendCelebration, font = 18, r = NODE_R }) => {
   // Base inactive node — cream fill, dark thin stroke, dark number.
   const inactiveNode = (
     <>
-      <circle r={NODE_R} cx={0} cy={0} fill={NODE_BG} stroke="rgba(0,0,0,0.45)" strokeWidth="1.6" />
+      <circle r={r} cx={0} cy={0} fill={NODE_BG} stroke="rgba(0,0,0,0.45)" strokeWidth="1.6" />
       <text
         x="0"
         y="0"
         textAnchor="middle"
         dominantBaseline="central"
-        style={{ ...SANS, fontSize: 18, fontWeight: 500, fill: TEXT }}
+        style={{ ...SANS, fontSize: font, fontWeight: 400, fill: TEXT }}
       >
         {number}
       </text>
@@ -505,13 +535,13 @@ const NumberNodeSvg: React.FC<NumberNodeSvgProps> = ({ number, isCurrent, isLege
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay, duration: 0.35, ease: [0.34, 1.56, 0.64, 1] as [number, number, number, number] }}
         >
-          <circle r={NODE_R} cx={0} cy={0} fill={TERRACOTTA} />
+          <circle r={r} cx={0} cy={0} style={{ fill: TERRACOTTA }} />
           <text
             x="0"
             y="0"
             textAnchor="middle"
             dominantBaseline="central"
-            style={{ ...SANS, fontSize: 18, fontWeight: 500, fill: '#FFFFFF' }}
+            style={{ ...SANS, fontSize: font, fontWeight: 400, fill: '#FFFFFF' }}
           >
             {number}
           </text>
@@ -524,22 +554,22 @@ const NumberNodeSvg: React.FC<NumberNodeSvgProps> = ({ number, isCurrent, isLege
     return (
       <g>
         {/* Down arrow above the node */}
-        <g transform={`translate(0 ${-NODE_R - 22})`}>
-          <line x1="0" y1="0" x2="0" y2="14" stroke={TERRACOTTA} strokeWidth="2" strokeLinecap="round" />
+        <g transform={`translate(0 ${-r - 22})`}>
+          <line x1="0" y1="0" x2="0" y2="14" style={{ stroke: TERRACOTTA }} strokeWidth="2" strokeLinecap="round" />
           <polyline
             points="-5,9 0,14 5,9"
             fill="none"
-            stroke={TERRACOTTA}
+            style={{ stroke: TERRACOTTA }}
             strokeWidth="2"
             strokeLinejoin="round"
             strokeLinecap="round"
           />
         </g>
         <motion.circle
-          r={NODE_R}
+          r={r}
           cx={0}
           cy={0}
-          fill={TERRACOTTA}
+          style={{ fill: TERRACOTTA }}
           initial={{ scale: 1 }}
           animate={{ scale: [1, 1.15, 1] }}
           transition={{ delay: 0.7, duration: 0.6, ease: [0.34, 1.56, 0.64, 1] as [number, number, number, number] }}
@@ -549,7 +579,7 @@ const NumberNodeSvg: React.FC<NumberNodeSvgProps> = ({ number, isCurrent, isLege
           y="0"
           textAnchor="middle"
           dominantBaseline="central"
-          style={{ ...SANS, fontSize: 18, fontWeight: 500, fill: '#FFFFFF' }}
+          style={{ ...SANS, fontSize: font, fontWeight: 400, fill: '#FFFFFF' }}
         >
           {number}
         </text>
