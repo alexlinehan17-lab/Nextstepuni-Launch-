@@ -189,3 +189,11 @@
 /* Visit island stays in the app: the forward arrow, bare (no circle round it; area 9). */
 .journey-paper.journey-paper.jm-frame .jm-page .year-visit-cta svg,
 .journey-paper.journey-paper.jm-frame .jm-page .year-classmate-card:is(:hover,:focus-visible) .year-visit-cta svg { width: 20px; height: 20px; padding: 0; border: 0; border-radius: 0; background: none; color: inherit; }
+/* Your year (area 9; no board, the rules settle it): the sharing setting lies on the page between
+   hairlines with its switch (it is not a box you press); each classmate card is a white box with a
+   line, no shadow (it is pressed: Visit island); the classmate's character stands bare. */
+.journey-paper.journey-paper.jm-frame .jm-page .year-sharing { padding: var(--space-4) 0; border: 0; border-block: 1px solid var(--hairline); border-radius: 0; background: none; }
+.journey-paper.journey-paper.jm-frame .jm-page .year-classmate-card,
+.journey-paper.journey-paper.jm-frame .jm-page .year-classmate-card:hover { background: var(--surface-paper); border-color: var(--outline-soft); box-shadow: none; transform: none; }
+.journey-paper.journey-paper.jm-frame .jm-page .year-classmate-avatar { overflow: visible; border: 0; border-radius: 0; background: none; }
+.journey-paper.journey-paper.jm-frame .jm-page .year-classmate-avatar > :is(img, .star-crew-avatar) { border: 0; border-radius: 0; background: transparent; object-fit: contain; mix-blend-mode: normal; }

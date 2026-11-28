@@ -267,3 +267,15 @@ h2.pr-goal-gap { margin: 0; font-size: 21px; line-height: 26px; letter-spacing: 
   .mp-track > i, .mp-chev { transition: none; }
   .mp-badges > button:active { transform: none; }
 }
+
+/* Marks of progress and the gallery: each Star Crew character stands bare, with no disc and no ring
+   (decisions 25 Nov 2026: no tile or circle behind a character; orange is never a border). Area 9. */
+:is(.mp-badges, .mp-badge-sheet, .pm-gallery) .crew-stamp.crew-stamp.crew-stamp { padding: 0; border: 0; outline: 0; border-radius: 0; background: none; transform: none; }
+
+/* Mock trajectory: one list under a single rule (as the agreed Practice picture). The old mock-record
+   rules (mobile-editorial.css: a rule above each li, 16px under each ul) no longer reach the shared rows;
+   a closed row shows the chevron the picture draws, and it turns down while the row is open (area 9). */
+.mp-mock-list .dashboard-mock-record > ul.ui-list { padding-bottom: 0; }
+.mp-mock-list .dashboard-mock-record > ul.ui-list > li.ui-row-item { padding: 0; border-top: 0; }
+.mp-mock-list .ui-row-chev--down { transform: rotate(-90deg); transition: transform var(--t-ui) var(--ease-out); }
+.mp-mock-list .ui-row-chev--down[data-open] { transform: none; }
