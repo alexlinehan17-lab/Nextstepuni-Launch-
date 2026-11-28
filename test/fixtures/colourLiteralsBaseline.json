@@ -587,12 +587,6 @@
   "components/onboarding/appearance.css": {
    "hex": 11
   },
-  "components/onboarding/grade-options.css": {
-   "hex": 50
-  },
-  "components/onboarding/setup-select.css": {
-   "hex": 25
-  },
   "components/sectionIcons.tsx": {
    "hex": 2
   },
