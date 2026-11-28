@@ -178,3 +178,9 @@
 @media (min-width: 768px) {
   .pl7-explain-sheet.ui-sheet { width: min(100%, 960px); }
 }
+/* The balance of your week: each subject's name on one line ("Politics & Society", "Applied Maths" at
+   390 wide); the rows share one grid so the name column is as wide as the longest name and every bar
+   starts and ends in line, taking what is left (area 9). */
+.pl7-ledger { display: grid; grid-template-columns: 40px max-content minmax(40px, 1fr) 56px; column-gap: var(--space-3); }
+.pl7-ledger .pl7-ledger-row { grid-column: 1 / -1; grid-template-columns: subgrid; gap: var(--space-3); }
+.pl7-ledger-name { white-space: nowrap; }

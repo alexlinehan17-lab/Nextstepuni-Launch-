@@ -216,7 +216,8 @@
 .adm-figrows dt, .adm-figrows dd { margin: 0; }
 .adm-figrows .gc8-num { font-size: 26px; line-height: 30px; white-space: nowrap; }
 .adm-pu { font-variant-numeric: proportional-nums; letter-spacing: 0; }
-.adm-of { color: var(--ink-muted); font-size: 16px; letter-spacing: -0.01em; }
+.adm-of { color: var(--ink-muted); font-size: 16px; letter-spacing: -0.01em; font-variant-numeric: normal; }
+/* "3.6 / 5": one baseline, normal spaces; the figure's tabular digits made every space as wide as a digit (area 9). */
 /* The feature table: on a phone the name and Exposed; on a laptop every column. */
 .adm-ftable { width: 100%; border-collapse: collapse; border-top: 1px solid var(--hairline); }
 .adm-ftable :is(th, td) { height: 48px; padding: 0 0 0 var(--space-4); border-bottom: 1px solid var(--hairline); color: var(--ink-primary); font-size: 15px; font-weight: 400; line-height: 20px; text-align: left; vertical-align: middle; }

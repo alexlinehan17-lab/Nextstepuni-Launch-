@@ -34,13 +34,17 @@
 .pp7-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
 .pp7-head > * { margin: 0; }
 .pp7-grades { display: flex; flex-direction: column; }
-.pp7-grade { display: grid; grid-template-columns: minmax(0, 1fr) 84px 84px 36px; align-items: center; gap: var(--space-2); min-height: 72px; border-bottom: 1px solid var(--hairline); }
+.pp7-grade { display: grid; grid-template-columns: minmax(0, 1fr) 66px 66px 36px; align-items: center; gap: var(--space-2); min-height: 72px; border-bottom: 1px solid var(--hairline); }
 .pp7-grade--head { min-height: 32px; color: var(--ink-muted); }
 .pp7-grade--head span:last-child, .pp7-gain { text-align: right; }
 .pp7-grade-name { display: flex; min-width: 0; flex-direction: column; gap: var(--space-2); font-size: 17px; line-height: 22px; letter-spacing: -0.015em; }
 .pp7-grade-bar { height: 3px; border-radius: 2px; background: var(--hairline); }
 .pp7-grade-bar span { display: block; height: 100%; border-radius: inherit; background: var(--ink-primary); }
 .pp7 .lp-select { width: 100%; }
+/* The grade menus at the drawn width (about 66px, the agreed Points Passport picture) so a subject's name
+   fits on one line beside them (area 9). */
+.pp7 .pp7-grade .lp-select select { padding: 0 26px 0 12px; }
+.pp7 .pp7-grade .lp-select > svg { right: 8px; }
 .pp7 .lp-select select { width: 100%; min-height: 44px; padding: 0 30px 0 14px; border: 1px solid var(--outline-soft); border-radius: var(--r-sm); background-color: var(--surface-paper); color: var(--ink-primary); font-family: var(--font-ui); font-size: 16px; font-weight: 400; }
 .pp7-note { margin: 0; }
 .pp7-try { display: flex; flex-direction: column; gap: var(--space-3); padding-top: var(--space-5); border-top: 1px solid var(--hairline); }

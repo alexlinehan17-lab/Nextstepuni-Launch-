@@ -281,7 +281,7 @@ const AdminProgrammePanel: React.FC<Props> = ({ schoolFilter, yearFilter, allCou
                 <span className="gc8-sub">Confidence after study</span>
                 <span className="gc8-meta">{summary.confidenceResponses === null ? 'Hidden for a small response group' : `${countWords(summary.confidenceResponses ?? 0)} responses`}</span>
               </dt>
-              <dd className="gc8-num">{summary.averageConfidence === null || summary.averageConfidence === undefined ? '—' : <>{figureWords(String(summary.averageConfidence))} <span className="adm-of">/ 5</span></>}</dd>
+              <dd className="gc8-num">{summary.averageConfidence === null || summary.averageConfidence === undefined ? '—' : <>{figureWords(String(summary.averageConfidence))}<span className="adm-of">{' '}/ 5</span></>}</dd>
             </div>
           </dl>
         </section>

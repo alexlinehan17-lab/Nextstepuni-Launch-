@@ -104,3 +104,38 @@ test('a Field can carry a control at its trailing edge (a password\'s Show), ins
   expect(screen.getByLabelText('First name').parentElement).toHaveClass('ui-field');
   expect(container.querySelectorAll('.ui-field-wrap')).toHaveLength(1);
 });
+
+test('while a student must set a new password, none of the student chrome mounts: no Main navigation', async () => {
+  const { canMountStudentChrome } = await import('@/utils/studentChrome');
+  const { TabBar } = await import('@/components/ui/Bars');
+  const { House } = await import('lucide-react');
+  const Frame = ({ user }: { user: { needsPasswordChange?: boolean } }) => (
+    <>{canMountStudentChrome(user, true) && <TabBar label="Main navigation" items={[{ id: 'tree', label: 'Home', icon: House }]} current="tree" onSelect={vi.fn()} />}</>
+  );
+  const { rerender } = render(<Frame user={{ needsPasswordChange: true }} />);
+  expect(screen.queryByRole('navigation', { name: 'Main navigation' })).toBeNull();
+  rerender(<Frame user={{ needsPasswordChange: false }} />);
+  expect(screen.getByRole('navigation', { name: 'Main navigation' })).toBeInTheDocument();
+  expect(canMountStudentChrome({}, false)).toBe(false);
+  // App mounts every block of student chrome through this gate (tab bar, sidebar, guide and feedback,
+  // palette and shortcuts, profile sheet, the modals), and no block skips it.
+  const app = readFileSync(join(process.cwd(), 'App.tsx'), 'utf8');
+  expect(app.match(/\{user && canMountStudentChrome\(user, userProgressReady\) && /g)?.length).toBe(7);
+  expect(app).not.toMatch(/\{user && userProgressReady && /);
+  expect(app).toMatch(/canMountStudentChrome\(user, userProgressReady\) && shouldShowStudentChrome\(viewState\) && !user\.isAdmin && !isSchoolStaff\(user\.role\) && \(\s*<MobileBottomNav/);
+});
+
+test('a message over a sheet with a pinned foot sits 8px clear above the foot, never on its button', async () => {
+  vi.useFakeTimers();
+  const { MessageHost, showMessage, dismissMessage } = await import('@/components/ui/Message');
+  const foot = document.createElement('div');
+  foot.className = 'ui-sheet-foot';
+  foot.getBoundingClientRect = () => ({ top: window.innerHeight - 120, bottom: window.innerHeight, height: 120, left: 0, right: 390, width: 390, x: 0, y: window.innerHeight - 120, toJSON: () => ({}) }) as unknown as DOMRect;
+  document.body.appendChild(foot);
+  render(<MessageHost />);
+  act(() => { showMessage('Back online — syncing your changes'); });
+  act(() => { vi.advanceTimersByTime(50); });
+  expect((document.querySelector('.ui-toast') as HTMLElement).style.bottom).toBe('128px');
+  foot.remove();
+  act(() => { dismissMessage(); vi.advanceTimersByTime(400); });
+});
