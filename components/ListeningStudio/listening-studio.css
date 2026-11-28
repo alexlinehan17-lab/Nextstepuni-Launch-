@@ -115,6 +115,10 @@
   .ls7-level-row:has(.ui-seg[data-count='3']) { flex: 1 1 100%; }
   .ls7-levels.ui-seg[data-count='3'] { width: 100%; }
 }
+/* A laptop: three levels hold their words, as the agreed laptop picture draws the tray (area 9). */
+@media (min-width: 1024px) {
+  .ls7-levels.ui-seg[data-count='3'] { width: 336px; max-width: 100%; }
+}
 .ls7-wall { display: flex; gap: 10px; margin: 0 calc(var(--space-6) * -1); padding: 2px var(--space-6) 4px; overflow-x: auto; scrollbar-width: none; }
 .ls7-wall::-webkit-scrollbar { display: none; }
 .ls7 .ls7-year.ui-press { display: flex; flex: none; flex-direction: column; align-items: stretch; justify-content: space-between; gap: 10px; width: 136px; min-height: 108px; padding: 14px; border-radius: var(--r-sm); }

@@ -22,6 +22,9 @@
 .rd-reader :is(.font-serif, [style*="Source Serif"], [style*="Georgia"], h1, h2, h3, h4, h5, blockquote) { font-family: var(--font-ui) !important; }
 .rd-reader :is(.italic, em, i, [style*="italic"]) { font-style: normal !important; }
 .rd-live { color: var(--accent-text); }
+/* On a laptop the steps list's "You're here" is grey, as the agreed reading picture draws it: the bar's
+   "4 OF 5" is the one live word on that screen (area 9). */
+.rd-dsteps .rd-steps .rd-live { color: inherit; }
 .rd-next { color: var(--ink-primary); }
 
 /* Text under 11px inside a module's own pieces is lifted to the smallest style (11px). */

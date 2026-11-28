@@ -137,7 +137,7 @@ class ModuleErrorBoundary extends React.Component<ModuleErrorBoundaryProps, Modu
               action={<Button kind="main" onClick={() => {
                 this.setState({ hasError: false, error: null });
                 this.props.onBack();
-              }}>Go Back</Button>}
+              }}>Go back</Button>}
             />
           </div>
         </div>
@@ -895,7 +895,7 @@ const AppRouterContent: React.FC<AppRouterProps> = (props) => {
           <h2 className="t-heading text-[var(--ink-primary)]">Module not found</h2>
           <ErrorState
             sentence={<>The module &ldquo;{currentModuleId}&rdquo; could not be found.</>}
-            action={<Button kind="main" onClick={handleBackToCategory}>Go Back</Button>}
+            action={<Button kind="main" onClick={handleBackToCategory}>Go back</Button>}
           />
         </div>
       </div>
