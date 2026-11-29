@@ -66,7 +66,8 @@ AUDIO = {
 
 
 def norm(text):
-    text = unicodedata.normalize('NFKC', text or '').lower()
+    # a printed ♭ reaches the text layer as the music font's "b" (music_cards.norm)
+    text = unicodedata.normalize('NFKC', (text or '').replace('♭', 'b')).lower()
     text = re.sub('[‐-―]', '-', text)
     return re.sub(r'[^a-z0-9Ā-ſ]+', '', text)
 
@@ -124,7 +125,10 @@ SCHEME_CROPS = {
 
 
 # ------------------------------------------------------------ listening ----
-TOPIC_BY_Q = {1: 'music-2-15', 2: 'music-2-16', 3: 'music-2-14', 4: 'music-2-17', 6: 'music-2-7'}
+# Q6 (Aural Skills) files as every other year's does: music-2-4, and an ask that reads notation off the printed
+# score (the missing notes at X) music-2-3. Not music-2-7, which no Topic Atlas heading carries.
+TOPIC_BY_Q = {1: 'music-2-15', 2: 'music-2-16', 3: 'music-2-14', 4: 'music-2-17', 6: 'music-2-4'}
+NOTATION_ASKS = {'Q6(d)'}
 
 
 def address_bits(address):
@@ -255,11 +259,11 @@ def listening_rows(r):
 def listening_card(r):
     a = r['address']
     q, sec, letter, roman = address_bits(a)
-    topic = TOPIC_BY_Q.get(q) or ('music-2-2' if sec == 'A' else 'music-2-13')
+    topic = 'music-2-3' if a in NOTATION_ASKS else TOPIC_BY_Q.get(q) or ('music-2-2' if sec == 'A' else 'music-2-13')
     file_no = 1 if q <= 4 else 2
     fileid, which, length = AUDIO[file_no]
     question = paper('listening', r['questionText'])
-    stem = ' '.join(x for x in [r.get('questionContext'), r.get('excerptLine')] if x)
+    stem = '\n'.join(x for x in [r.get('questionContext'), r.get('excerptLine')] if x)
     card = {
         'id': listening_id(a), 'subjectId': 'music', 'level': 'higher', 'year': YEAR,
         'section': 'L', 'topicId': topic, 'conceptId': concept(r.get('conceptText') or question),
@@ -425,7 +429,10 @@ def q5b(r):
               'pages': [r['page']], 'regions': [{'p': r['page'], 'r': r['crop']}], 'attribution': f'{ATTR_PAPER}.',
               'sourceLabel': 'Listening', 'presentationNote': 'The choice of questions as the listening booklet prints it.'}
     return grid_card(f'mus-2025-hl-l-q5-b-{roman}', f'2025 HL Listening Q5 B({roman})', 'L', 'music-2-13', question, 10,
-                     criterion, [19], source, stem=paper('listening', 'Answer one of the following:'))
+                     criterion, [19], source,
+                     stem='\n'.join(paper('listening', x) for x in (
+                         'Irish Music. Answer A and B. Note that B contains a choice of questions.',
+                         'B Answer one of the following:')))
 
 
 def elective(rows):

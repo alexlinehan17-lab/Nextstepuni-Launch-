@@ -690,6 +690,20 @@ export interface SecPointCardBase extends SecCardBase {
    * carries no marks either way.
    */
   noScheme?: true;
+  /**
+   * The paper prices only the SECTION this question sits in, never the
+   * question (Portuguese 2015 Higher Part I prints "Parte I (30 pontos)" and
+   * no price on any of its questions; 2017 Higher Q2-Q6 the same). Coordinator
+   * ruling, 20 Nov 2026 (CARD-STANDARD 10i). The card lifts the scheme's
+   * answer rows, which carry no marks, and has no total of its own
+   * (`totalMarks` is 0, the `questionTotal` tariff): wherever it would show
+   * marks it shows the section's printed total with UNPRICED_SECTION_LINE.
+   * `label` is the section's name as the paper prints it ("Parte I") and
+   * `totalMarks` the total the paper prints for the section (30). It is
+   * studied as a self-check and never scored, as a no-scheme card is not: its
+   * result carries no marks, and no grade is suggested.
+   */
+  unpricedSection?: { label: string; totalMarks: number };
 }
 
 export type PclmCriterionId = 'purpose' | 'coherence' | 'language' | 'mechanics';
@@ -1484,8 +1498,16 @@ export interface FrenchLowerScale {
   maxMarks: number;
   permittedMarks: number[];
   bands: { label: string; marks: number[]; guidance: string[] }[];
+  /** The criteria whose marks switch the scale on; [] when the word count
+   *  alone does (Portuguese 2025-2026). */
   contentCriteria: string[];
-  contentAtMost: number;
+  /** The content total at or below which the scale applies. Present exactly
+   *  when contentCriteria names criteria; absent, never a made-up number,
+   *  when the word count alone switches the scale on. */
+  contentAtMost?: number;
+  /** "Less than N words": the student switches the scale on. One switch
+   *  serves a card: every criterion with a word count reads the first one's
+   *  (frenchShortSwitchId), as one printed statement lowers them together. */
   wordsUnder?: number;
   /** The printed rule, verbatim. */
   rule: string;
@@ -1698,6 +1720,23 @@ export const TRANSLATION_NO_MODEL = 'The scheme prints no model translation.';
  */
 export const NO_SCHEME_PUBLISHED = 'The SEC published no marking scheme for this paper.';
 
+/**
+ * The fixed line on a card whose paper prices only its section
+ * (`unpricedSection`, CARD-STANDARD 10i), filled from that field: "{total}" is
+ * the section's printed total and "{label}" its printed name. Mirrored in
+ * build-deck.mjs, which refuses the line as a row: it is NextStepUni's, never
+ * the SEC's.
+ */
+export const UNPRICED_SECTION_LINE = 'The paper gives {total} marks for {label} as a whole, not for each question.';
+
+/** UNPRICED_SECTION_LINE for one section: "The paper gives 30 marks for Parte I as a whole, ...". */
+export const unpricedSectionLine = (section: { label: string; totalMarks: number }): string =>
+  UNPRICED_SECTION_LINE.replace('{total}', String(section.totalMarks)).replace('{label}', section.label);
+
+/** Where a card shows its marks in a chip, the section's printed total: "Parte I: 30m in all". */
+export const unpricedSectionChip = (section: { label: string; totalMarks: number }): string =>
+  `${section.label}: ${section.totalMarks}m in all`;
+
 /** Source-defined language grids. Conditions are printed scheme rules, never
  * inferred from the language or carried forward from another examination. */
 export type LanguageLimitCondition =
@@ -1885,6 +1924,9 @@ export const isPointCard = (c: SecCard): c is SecPointCard => c.kind === 'questi
 export const isRubricCard = (c: SecCard): c is SecRubricCard => c.kind === 'rubric';
 /** A card whose paper has no published marking scheme: shown, never scored. */
 export const isNoSchemeCard = (c: SecCard): boolean => (c.kind === 'question' || c.kind === 'diagram') && c.noScheme === true;
+/** A card whose paper prices only its section (`unpricedSection`): a self-check, never scored. */
+export const isUnpricedSectionCard = (c: SecCard): c is SecPointCard & { unpricedSection: { label: string; totalMarks: number } } =>
+  (c.kind === 'question' || c.kind === 'diagram') && c.unpricedSection !== undefined;
 
 /** Subjects whose reviewed decks still hold a task as a confidence review:
  *  Codex's Russian and Link Modules, until they are converted under R3/R4.
@@ -2478,10 +2520,16 @@ export function tariffReconciles(card: SecCard): boolean {
               && rate * items === criterion.maxMarks
               && allowed.length === items + 1 && allowed.every((mark, index) => mark === index * rate);
           }
+          // A Music band line may print a half-mark top ("8 – 9.5"): its ladder is
+          // every whole mark below that top and the top itself, nothing else.
+          const halfTop = card.subjectId === 'music' && !Number.isInteger(criterion.maxMarks)
+            && Number.isInteger(criterion.maxMarks * 2)
+            && allowed.length === Math.floor(criterion.maxMarks) + 2
+            && allowed.every((mark, index) => mark === (index <= Math.floor(criterion.maxMarks) ? index : criterion.maxMarks));
           if (!allowed.length || Math.min(...allowed) !== 0
             || Math.max(...allowed) !== criterion.maxMarks
             || new Set(allowed).size !== allowed.length
-            || allowed.some(mark => !Number.isInteger(mark) || mark < 0)) return false;
+            || allowed.some(mark => (!Number.isInteger(mark) && !(halfTop && mark === criterion.maxMarks)) || mark < 0)) return false;
           if (!criterion.bands) return true;
           const marks = criterion.bands.flatMap(band => band.marks);
           return marks.length === allowed.length && new Set(marks).size === marks.length
@@ -2584,6 +2632,22 @@ export function tariffReconciles(card: SecCard): boolean {
         && new Set(criterion.permittedMarks).size === criterion.permittedMarks.length);
   }
   const { tariffModel: t, rows, totalMarks } = card;
+  // The paper prices only the question's section (CARD-STANDARD 10i): the
+  // scheme's answer rows with no marks, no total of the card's own, and the
+  // section's printed name and total in `unpricedSection`. A card without
+  // that field never has a total of 0 or less.
+  if (card.unpricedSection !== undefined || totalMarks <= 0) {
+    const section = card.unpricedSection;
+    return section !== undefined && t.kind === 'questionTotal' && totalMarks === 0 && !card.noScheme
+      && typeof section.label === 'string' && section.label.length > 0 && section.label === section.label.trim()
+      && Number.isInteger(section.totalMarks) && section.totalMarks > 0
+      && rows.length > 0 && rows.every(row => row.kind === 'point' && row.marks === null
+        && !row.group && !row.permittedMarks && !row.parts && !row.route && !row.unprinted
+        && row.verbatim.trim().length > 0 && row.verbatim !== NO_SCHEME_PUBLISHED
+        && row.verbatim !== unpricedSectionLine(section))
+      && !card.answerVariants?.length && !card.questionBonus && !card.mathematicsScale
+      && !card.taskGroups?.length && !card.extraneousMaterialRule && !card.answerLanguageRule;
+  }
   // No scheme was published: the card carries the paper's marks and one
   // statement, and nothing on it is claimable.
   if (card.noScheme) {

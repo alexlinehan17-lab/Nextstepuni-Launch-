@@ -620,6 +620,10 @@ SHORT_ASKS = {
     **{('biology', 2022, 'ol-deferred', f'Q4(a)({r})'): ('', f'p4: answer box "{x}:" under Q4(a)\'s lead-in "Give one '
                                                            f'example of an organism for A, B and C."')
        for r, x in (('ii', 'A'), ('iii', 'B'), ('iv', 'C'))},
+    # Biology 2023 Ordinary deferred Q12(a)(i): the paper prints the term alone ("Gene") under Q12(a)'s lead-in
+    # "Explain the following terms as used in genetics:" (040 p3); the term is the whole of the roman's ask.
+    ('biology', 2023, 'ol-deferred', 'Q12(a)(i)'): ('Gene', '040 p3: the term "Gene" under Q12(a)\'s lead-in '
+                                                            '"Explain the following terms as used in genetics:"'),
     ('physics', 2015, 'ol', 'Q12(c)(i)'): ('gases', 'Paper p10 lists gases under the shared charge-carrier prompt; '
                                                     'scheme p16 puts all four materials in one stepped 6+2+1+1 '
                                                     'response. The card keeps the full prompt and all four matches.'),
@@ -2460,7 +2464,7 @@ def census_sections(subject, year, level, files=None):
     return set(parts), texts, P.files
 
 
-def census_lang(subject, year, level):
+def census_lang(subject, year, level, sitting=None):
     """French: the written booklet and the listening booklet, read together.
 
     THE DENOMINATOR IS THE PAPER, and in this subject the paper needs help
@@ -2491,8 +2495,8 @@ def census_lang(subject, year, level):
     from fr_paper import FrPaper                              # noqa: E402
     from fr_scheme import FrScheme                            # noqa: E402
 
-    P = FrPaper(year, level, subject)
-    S = FrScheme(year, level, subject)
+    P = FrPaper(year, level, subject, sitting=sitting)
+    S = FrScheme(year, level, subject, sitting=sitting)
     # A readable text file is not proof that this parser understood its layout.
     # Older schemes use Roman sections and paired 7+1 allocations. Without
     # this guard they silently census zero reading tasks after PDF extraction.
@@ -3732,6 +3736,80 @@ def pl_flags(P, S):
     return flags
 
 
+# Asks the EU walker folds together, keyed by sitting. The listening booklet
+# nests a lettered level under a number and a roman level under each letter,
+# and the walker, which reads one level under a number, keys both letters'
+# romans onto the number, so two printed asks are counted as one. Each entry
+# names the keys the walker writes and the printed asks they hold, the asks'
+# words read from the booklet's own lines (by the text each line opens with),
+# never typed. Only the sittings named here change: every other census is the
+# walker's, untouched.
+EU_FOLDED_ASKS = {
+    # Portuguese 2024 Higher, Parte C Q3 (listening booklet p5): "3. Alice chose
+    # a weekend package. (a) Answer the questions about the first day.
+    # (i) Where will the lunch be? (ii) What will they do after visiting the
+    # Museum? (b) Answer the questions about the second day. (i) What will they
+    # do in Vila Real? (ii) What will they do in the afternoon?" Four asks, the
+    # scheme prices each (p13: 1, 3, 2 and 2 marks); the walker read two.
+    ('portuguese', 2024, 'hl'): {
+        'folded': [('LC', 3, None, 'i'), ('LC', 3, None, 'ii')],
+        'asks': {
+            ('LC', 3, 'a', 'i'): ('3. Alice chose', '(i) Where will the lunch'),
+            ('LC', 3, 'a', 'ii'): ('3. Alice chose', '(ii) What will they do after'),
+            # The stem line also prints (a)'s heading: (b) takes it up to "(a)".
+            ('LC', 3, 'b', 'i'): (('3. Alice chose', ' (a)'), '(b) Answer the questions',
+                                  '(i) What will they do in Vila'),
+            ('LC', 3, 'b', 'ii'): (('3. Alice chose', ' (a)'), '(b) Answer the questions',
+                                   '(ii) What will they do in the afternoon'),
+        },
+    },
+    # The other way round, CARD-STANDARD 10c ("Tick the correct options":
+    # one card per printed question; the census counts the printed question
+    # once). Portuguese 2023 Ordinary (written booklet pp4-5) prints Q1(c)
+    # "Assinale com um (✓) as opções corretas" over six options (i)-(vi), and
+    # Q1(e) "Tick (✓) the True (T) and False (F) answers below" over four
+    # statements (i)-(iv); the walker keyed every option and statement as an
+    # ask of its own. One ask each.
+    ('portuguese', 2023, 'ol'): {
+        'booklet': 'written',
+        'folded': [('A', 1, 'c', r) for r in ('i', 'ii', 'iii', 'iv', 'v', 'vi')]
+                  + [('A', 1, 'e', r) for r in ('i', 'ii', 'iii', 'iv')],
+        'asks': {
+            ('A', 1, 'c', None): ('(c) Quais os planos', 'Assinale com um', '(i) Telefonar', '(ii) Falar',
+                                  '(iii) Iniciar', '(iv) Escrever', '(v) Abrir', '(vi) Jogar'),
+            ('A', 1, 'e', None): ('(e) Tick', '(i) Pedro Barros', '(ii) The post', '(iii) Pedro and',
+                                  '(iv) Antônio keeps'),
+        },
+    },
+}
+_EU_MARKERS = re.compile(r'^(?:\d{1,2}\.\s*|\((?:[a-h]|i{1,3}|iv|vi{0,3})\)\s*)+')
+
+
+def _eu_unfold(subject, year, level, P, texts):
+    fix = EU_FOLDED_ASKS.get((subject, year, level))
+    if not fix:
+        return texts
+    from eu_paper import read_lines                             # noqa: E402
+    missing = [k for k in fix['folded'] if k not in texts]
+    if missing:
+        raise ValueError(f'{subject} {year} {level}: the walker no longer writes {missing}; '
+                         f'review EU_FOLDED_ASKS')
+    path = P.path if fix.get('booklet') == 'written' else P.aural_path
+    lines = [l.text for l in read_lines(path, P.furniture)]
+    out = {k: v for k, v in texts.items() if k not in fix['folded']}
+    for key, openings in fix['asks'].items():
+        parts = []
+        for opening in openings:
+            opening, before = opening if isinstance(opening, tuple) else (opening, None)
+            hits = [t for t in lines if t.startswith(opening)]
+            if len(hits) != 1:
+                raise ValueError(f'{subject} {year} {level}: {len(hits)} booklet lines open {opening!r}')
+            text = hits[0] if before is None else hits[0].split(before, 1)[0]
+            parts.append(_EU_MARKERS.sub('', text).strip())
+        out[key] = ' '.join(parts)
+    return out
+
+
 def census_eu(subject, year, level):
     """Portuguese, Romanian and Dutch: the written booklet and, where the SEC
     sets one, the Listening Comprehension booklet.
@@ -3757,7 +3835,8 @@ def census_eu(subject, year, level):
         # count this bank measures itself against. The paper is censused; the
         # asks are refused, one by one, in eu_all.
         S = None
-    texts = {ask.key: ask.full_text for ask in P.all_asks()}
+    texts = _eu_unfold(subject, year, level, P,
+                       {ask.key: ask.full_text for ask in P.all_asks()})
     files = [P.path] + ([P.aural_path] if P.aural_path else [])
     return set(texts), texts, files, P, S
 
@@ -4210,7 +4289,214 @@ def irish_manifest_files():
     return names
 
 
+# Sittings the SEC never published, for the small languages (Claude queue 5;
+# SOURCES.md item 5, checked 18 Nov 2026): no paper in the SEC's 31 Aug 2026
+# archive listing (the subject is absent from that year's exam-paper list), and
+# where checked live on 18 Nov 2026 the archive address returned 404. Nothing to
+# card: recorded so the census says "not published" and never "unread". A
+# sitting is listed only where neither paper is on disk.
+_LISTING = 'not in the SEC archive listing of 31 Aug 2026 (subject absent from that year\'s exam-paper list)'
+_LIVE404 = _LISTING + '; live check 18 Nov 2026: paper LC{code}ALP000EV.pdf = 404'
+NOT_PUBLISHED = {
+    ('danish', 2013, 'hl'): _LIVE404.format(code='038'),
+    ('danish', 2020, 'hl'): _LISTING,
+    ('danish', 2021, 'hl'): _LISTING,
+    ('danish', 2026, 'hl'): _LIVE404.format(code='038'),
+    ('estonian', 2020, 'hl'): _LISTING,
+    ('estonian', 2026, 'hl'): _LIVE404.format(code='552'),
+    ('finnish', 2017, 'hl'): (_LISTING + '; the SEC published the scheme (markingschemes/2017/LC049ALP000EV.pdf) '
+                              'but not the paper: live check 18 Nov 2026, LC049ALP000EV.pdf, LC049ALP000IV.pdf, '
+                              'LC049AP000EV.pdf = 404'),
+    ('finnish', 2020, 'hl'): _LISTING,
+    ('finnish', 2021, 'hl'): _LISTING,
+    ('finnish', 2026, 'hl'): _LIVE404.format(code='049'),
+    ('maltese', 2020, 'hl'): _LISTING,
+    ('maltese', 2021, 'hl'): _LISTING,
+    ('maltese', 2026, 'hl'): _LIVE404.format(code='557'),
+    ('slovenian', 2020, 'hl'): _LISTING,
+    ('slovenian', 2021, 'hl'): _LISTING,
+    ('slovenian', 2025, 'hl'): _LIVE404.format(code='558'),
+    ('slovenian', 2026, 'hl'): _LIVE404.format(code='558'),
+    ('modern-greek', 2020, 'hl'): _LISTING,
+    ('slovakian', 2020, 'hl'): _LISTING,
+    ('swedish', 2020, 'hl'): _LISTING,
+}
+
+
+# A printed ask the paper gives NO number, so no walker can key it: added to
+# its sitting by name, scoped to that one sitting (coordinator ruling, 20 Nov
+# 2026). Maltese 2019 prints a sixth reading question at the head of p4, priced
+# "(5 marki)", between Q1 and the paper's Q2 (its marking scheme calls it
+# Question 2 and the paper's 2-5 its 3-6); Part I reaches its printed 30 only
+# with it. Cited "Section I Q1A". The leaf's text is lifted from the paper's own
+# printed lines: (page, the line it opens with, the line it ends with), and its
+# marks from the price cell printed beside its last line.
+ADDED_ASKS = {
+    ('maltese', 2019, 'hl'): [
+        {'key': ['I', '1A', None, None], 'label': 'Section I Q1A', 'before': ['I', 2, None, None],
+         'lines': (4, 'X\u2019tgħallem dwar l-aspett fiżiku', 'tagħlima għall-ħajja minn dan?')},
+    ],
+    # Danish 2018 numbers its sixth reading question "6" with no stop (p4 y234,
+    # "6 ”De sociale medier ...”"), which the walker does not take for a
+    # question number, so the census counts Q1-Q5; the paper prices it
+    # "(maks. 5 point)" beside its last line (y267) and the scheme answers it.
+    # Keyed and cited by the number it prints: Section I Q6.
+    ('danish', 2018, 'hl'): [
+        {'key': ['I', 6, None, None], 'label': 'Section I Q6', 'before': ['II', 1, None, None],
+         'lines': (4, '\u201dDe sociale medier', 'Rasmussens synspunkt.'),
+         'price': r'\(\s*maks\.\s*(\d+)\s*point\s*\)'},
+    ],
+    # Estonian 2010 prints its two essay titles as "1)" and "2)", but the text
+    # layer welds title 2 onto title 1's line ("1) Keegi ei ole saar
+    # Mainimatajätmine ei tähenda valetamist", then "2)" alone), so the census
+    # keys only III1. Title 2 is cut from that printed line; it is an
+    # alternative of Part III (40 / 100), whose total the census already holds.
+    ('estonian', 2010, 'hl'): [
+        {'key': ['III', 2, None, None], 'label': 'Section III Q2', 'before': None,
+         'cut': (4, '1) Keegi ei ole saar', 'saar '), 'alternative': True},
+    ],
+    # Finnish 2022 prints essay title 1 as "1.“Suomessa kannustamisen kulttuuri
+    # ei ole hirveän vahva.”" (p4 y709) with no space after "1.", which the
+    # walker does not take for a title number, so the census keys only title 2
+    # (II2: a two-part sitting, Part II is the essay). Title 1 is the words
+    # after its printed "1."; an alternative of Part II (40/70), whose total the
+    # census already holds.
+    ('finnish', 2022, 'hl'): [
+        {'key': ['II', 1, None, None], 'label': 'Section II Q1', 'before': ['II', 2, None, None],
+         'cut': (4, '1.\u201cSuomessa kannustamisen', '1.'), 'alternative': True},
+    ],
+    # Slovenian 2022 and 2024 print their second essay title on a line of its own
+    # after "ALI" (2022 p4 y690, 2024 p4 y740), which the walker folds into
+    # title 1's part and keys no ask for: lifted as that printed line, an
+    # alternative of its part's 40, whose total the census already holds.
+    ('slovenian', 2022, 'hl'): [
+        {'key': ['II', 2, None, None], 'label': 'Section II Q2', 'before': None,
+         'line': (4, 'Kako se razvije pravo prijateljstvo'), 'alternative': True},
+    ],
+    ('slovenian', 2024, 'hl'): [
+        {'key': ['III', 2, None, None], 'label': 'Section III Q2', 'before': None,
+         'line': (4, '\u00bbVsak \u010dlovek je enkratna stvaritev'), 'alternative': True},
+    ],
+    # Swedish: the walker keys only the first of the two essay titles in six
+    # sittings (the second is printed after "eller"/a blank, a line or run of
+    # its own); and in 2016 it misses Question 1(b), "1b. Ersätt ..." priced
+    # "(2 poäng)" beside its instruction line (p3 y703), its expression on the
+    # next (y727). Drafter's census check, 20 Nov.
+    ('swedish', 2010, 'hl'): [
+        {'key': ['III', 2, None, None], 'label': 'Section III Q2', 'before': None,
+         'line': (4, 'Ingen människa är en ö'), 'alternative': True},
+    ],
+    ('swedish', 2011, 'hl'): [
+        {'key': ['III', 2, None, None], 'label': 'Section III Q2', 'before': None,
+         'line': (4, '\u201dDe flesta människor', 'Abraham Lincoln'), 'alternative': True},
+    ],
+    ('swedish', 2012, 'hl'): [
+        {'key': ['III', 2, None, None], 'label': 'Section III Q2', 'before': None,
+         'line': (4, 'I vårt moderna samhälle'), 'alternative': True},
+    ],
+    ('swedish', 2013, 'hl'): [
+        {'key': ['III', 2, None, None], 'label': 'Section III Q2', 'before': None,
+         'line': (4, 'Att följa sina drömmar'), 'alternative': True},
+    ],
+    ('swedish', 2015, 'hl'): [
+        {'key': ['III', 2, None, None], 'label': 'Section III Q2', 'before': None,
+         'line': (4, '\u201dHan är rikast'), 'alternative': True},
+    ],
+    ('swedish', 2016, 'hl'): [
+        {'key': ['I', 1, 'b', None], 'label': 'Section I Q1(b)', 'before': ['I', 2, None, None],
+         'lines': (3, '1b. Ersätt', 'Gå på magkänslan (stycke 2)'), 'price': r'\(\s*(\d+)\s*poäng\s*\)',
+         'price_beside_first': True},
+        {'key': ['III', 2, None, None], 'label': 'Section III Q2', 'before': None,
+         'line': (4, '\u201dVärlden kan vara', "Fintan O'Toole"), 'alternative': True},
+    ],
+}
+
+
+def _added_leaf(subject, year, level, spec):
+    """One ADDED_ASKS leaf, its text and price read off the printed paper."""
+    if subject in ('latvian', 'czech'):            # the lt walker's sittings
+        import lt_paper
+        P = lt_paper.LtPaper(year, level, subject)
+    else:
+        import eu_paper
+        P = eu_paper.EuPaper(year, level, subject)
+    if 'line' in spec:
+        # a title printed as a line of its own (page, opening), or as a run of lines (page, first
+        # line's opening, last line's opening: every line between, by position, an attribution
+        # set to the right included): as printed
+        page, opening = spec['line'][:2]
+        last = spec['line'][2] if len(spec['line']) > 2 else opening
+        on_page = sorted((l for l in P.lines if l.page == page), key=lambda l: (round(l.y), l.x))
+        first = [l for l in on_page if l.text.strip().startswith(opening)]
+        end = [l for l in on_page if l.text.strip().startswith(last)]
+        if len(first) != 1 or len(end) != 1 or end[0].y < first[0].y:
+            raise ValueError(f'{subject} {year}: {len(first)}/{len(end)} lines open {opening!r}/{last!r}')
+        run = [l for l in on_page if first[0].y - 1 <= l.y <= end[0].y + 1]
+        return {'key': spec['key'], 'label': spec['label'],
+                'text': re.sub(r'\s+', ' ', ' '.join(l.text for l in run)).strip()}, 0
+    if 'cut' in spec:
+        # a title the text layer welds onto another printed line: the words after `after`
+        page, opening, after = spec['cut']
+        hits = [l for l in P.lines if l.page == page and l.text.strip().startswith(opening)]
+        if len(hits) != 1 or after not in hits[0].text:
+            raise ValueError(f'{subject} {year}: {len(hits)} lines open {opening!r}')
+        text = re.sub(r'\s+', ' ', hits[0].text.split(after, 1)[1]).strip()
+        return {'key': spec['key'], 'label': spec['label'], 'text': text}, 0
+    page, first, last = spec['lines']
+    lines = [l for l in P.lines if l.page == page]
+    start = next(i for i, l in enumerate(lines) if l.text.strip().startswith(first))
+    end = next(i for i, l in enumerate(lines[start:], start) if l.text.strip().endswith(last))
+    body = [l for l in lines[start:end + 1] if abs(l.x - lines[start].x) < 40]
+    price = re.compile(spec.get('price', r'\(\s*(\d+)\s*marki?\s*\)'))
+    if 'price_head' in spec:
+        # an unnumbered part task priced only on its part's head ("II daļa (30 punkti)")
+        hp, hopen = spec['price_head']
+        heads = [l for l in P.lines if l.page == hp and l.text.strip().startswith(hopen)]
+        if len(heads) != 1 or not price.search(heads[0].text):
+            raise ValueError(f'{subject} {year}: {len(heads)} heads open {hopen!r}')
+        text = re.sub(r'\s+', ' ', ' '.join(l.text for l in body)).strip()
+        return ({'key': spec['key'], 'label': spec['label'], 'text': text},
+                int(price.search(heads[0].text).group(1)))
+    # the price cell beside the ask's last line, or beside its first ('price_beside_first': a
+    # sub-question priced on its instruction line, Swedish 2016 1b)
+    at = lines[start] if spec.get('price_beside_first') else lines[end]
+    cells = [l for l in lines if abs(l.y - at.y) < 2 and l is not at
+             and price.fullmatch(l.text.strip())]
+    if len(cells) != 1:
+        raise ValueError(f'{subject} {year}: {len(cells)} price cells beside the added ask')
+    marks = int(re.search(r'\d+', cells[0].text).group(0))
+    text = re.sub(r'\s+', ' ', ' '.join(l.text for l in body)).strip()
+    return {'key': spec['key'], 'label': spec['label'], 'text': text}, marks
+
+
 def census_subject(subject):
+    """The census, with the subject's never-published sittings recorded beside
+    it (only where NOT_PUBLISHED lists one, so no other subject's result moves),
+    and any ADDED_ASKS leaf put in its sitting (that subject only)."""
+    result = _census_subject(subject)
+    for (s, y, l), specs in sorted(ADDED_ASKS.items()):
+        if s != subject:
+            continue
+        paper = next(p for p in result['papers'] if p['year'] == y and p['level'] == l)
+        for spec in specs:
+            leaf, marks = _added_leaf(s, y, l, spec)
+            at = (next(i for i, x in enumerate(paper['leaves']) if x['key'] == spec['before'])
+                  if spec.get('before') else len(paper['leaves']))
+            paper['leaves'].insert(at, leaf)
+            paper['leafCount'] += 1
+            paper['marksSum'] += marks          # 0 for an alternative title: its part's total is counted
+    gone = [{'year': y, 'level': l, 'evidence': e}
+            for (s, y, l), e in sorted(NOT_PUBLISHED.items()) if s == subject]
+    if gone:
+        on_disk = {(p['year'], p['level']) for p in result['papers']}
+        clash = [(g['year'], g['level']) for g in gone if (g['year'], g['level']) in on_disk]
+        if clash:
+            raise ValueError(f'{subject}: listed as never published but a paper is on disk: {clash}')
+        result['notPublished'] = gone
+    return result
+
+
+def _census_subject(subject):
     if subject == 'accounting':
         import importlib.util
         spec = importlib.util.spec_from_file_location('accounting_coverage', os.path.join(ROOT, 'scripts', 'markbank', 'accounting', 'coverage.py'))
@@ -4230,16 +4516,19 @@ def census_subject(subject):
             raise AssertionError('Geography authored census total is stale')
         papers = []
         for sitting in payload['sittings']:
+            # A deferred sitting (its rows carry "sitting": "deferred") is a
+            # paper of its own beside June's of the same year and level.
             asks = [task for task in tasks
                     if task['year'] == sitting['year']
-                    and task['level'] == sitting['level']]
+                    and task['level'] == sitting['level']
+                    and task.get('sitting') == sitting.get('sitting')]
             if sitting.get('paperBaseTasks') != len(asks):
                 raise AssertionError(
                     f"Geography {sitting['year']} {sitting['level']} "
                     'census count is stale')
             papers.append({
                 'year': sitting['year'], 'level': sitting['level'],
-                'paper': None, 'leafCount': len(asks),
+                'paper': sitting.get('sitting'), 'leafCount': len(asks),
                 'leaves': [{
                     'key': [ask['id']], 'label': ask['questionRef'],
                     'text': ask['title'], 'status': ask['status'],
@@ -4719,6 +5008,8 @@ def census_subject(subject):
                     'detail': f"marks sum {p['marksSum']}, other years say {want}"})
     if subject == 'biology':
         papers.extend(census_biology_deferred())
+    if subject == 'business':
+        papers.extend(census_business_deferred())
     if subject == 'engineering':
         papers.extend(census_engineering_deferred())
     if subject == 'history':
@@ -4731,6 +5022,8 @@ def census_subject(subject):
         papers.extend(census_spanish_deferred())
     if subject == 'german':
         papers.extend(census_german_deferred())
+    if subject == 'french':
+        papers.extend(census_french_deferred())
     if subject == 'maths':
         papers.extend(census_maths_reviewed_booklets())
     if subject == 'physics':
@@ -4771,6 +5064,85 @@ def census_biology_deferred():
             'year': year, 'level': level, 'paper': 'Deferred',
             'leafCount': len(leaves),
             'leaves': [{'key': list(k), 'label': key_label(k, 'biology'),
+                        'text': texts.get(k, '')[:160]} for k in leaves],
+            'marksSum': None, 'marksQuestions': 0, 'flags': flags,
+        })
+    return papers
+
+
+# The SEC's deferred Business sittings in the archive, English version (deferredexams/<year>/: two booklets
+# each, as June's: Higher LC033ALP032EV Section 1 and Answerbook and LC033ALP041EV Sections 2 and 3; Ordinary
+# LC033GLP032EV Section 1 and Answerbook and LC033GLP033EV Section 2; scheme LC033<A|G>LP000EV in
+# deferredmarkingschemes/). 2022 at both levels and 2023 Higher; nothing for 2024-2025.
+BUS_DEFERRED_SITTINGS = ((2022, 'hl'), (2022, 'ol'), (2023, 'hl'))
+
+
+def business_deferred_files(year, level):
+    booklets = ('ALP032EV', 'ALP041EV') if level == 'hl' else ('GLP032EV', 'GLP033EV')
+    return [os.path.join(ROOT, 'paper-trail-corpus', 'deferredexams', str(year), f'LC033{b}.pdf')
+            for b in booklets]
+
+
+# Where June's section walker misreads a deferred booklet, the printed tasks it should have keyed, each pinned to
+# the words the page prints and to the reading it replaces (a reader change fails here and is reviewed again).
+# 2022 Higher Sections 2 and 3 booklet (LC033ALP041EV): p4 prints Question 2's (A)-(C) and Question 3's (A)-(C)
+# side by side, each question's number and extract after its parts in the text layer, so the walker kept Question 2
+# as one headless leaf and read its parts as Question 1's and Question 3's; p9 prints Question 8 the same way and its
+# (A)(i) was read into Question 7(A)(i) on p8, its (A)(ii) as a part of no letter.
+BUS_DEFERRED_REPAIRS = {
+    (2022, 'hl'): [
+        {'booklet': 'LC033ALP041EV', 'page': 4, 'prior': [('3', 2, None, None)],
+         'printed': [(('3', 2, 'a', None), 'Outline the impact for the economy as a result of the government collecting LPT.'),
+                     (('3', 2, 'b', None), 'Explain two ways the Irish Government could use the tax system to create a positive climate for business in Ireland. Use examples to illustrate your answer.'),
+                     (('3', 2, 'c', None), 'Evaluate the advantages and disadvantages of a partnership as a form of ownership structure.')]},
+        {'booklet': 'LC033ALP041EV', 'page': 9, 'prior': [('3', 8, None, 'ii')],
+         'printed': [(('3', 8, 'a', 'i'), 'Outline your understanding of the term unique selling point.'),
+                     (('3', 8, 'a', 'ii'), 'Illustrate the implications for a business such as Boyne Valley Farmhouse Cheese when operating in a niche market.')]},
+    ],
+}
+
+
+def business_deferred_repairs(year, level, parts, texts):
+    """BUS_DEFERRED_REPAIRS applied: each prior reading must still be the walker's, each printed task on its page."""
+    import fitz                                   # noqa: E402  (PyMuPDF)
+    parts, texts = set(parts), dict(texts)
+    for repair in BUS_DEFERRED_REPAIRS.get((year, level), ()):
+        path = os.path.join(ROOT, 'paper-trail-corpus', 'deferredexams', str(year), repair['booklet'] + '.pdf')
+        with fitz.open(path) as pdf:
+            page = ' '.join(pdf[repair['page'] - 1].get_text().split())
+        for key in repair['prior']:
+            assert key in parts, f'Business deferred repair: the walker no longer reads {key}; review required'
+            parts.discard(key)
+            texts.pop(key, None)
+        for key, text in repair['printed']:
+            assert text in page, f'Business deferred repair: {text!r} is not on {repair["booklet"]} p{repair["page"]}'
+            assert key not in parts, key
+            parts.add(key)
+            texts[key] = text
+    return parts, texts
+
+
+def census_business_deferred():
+    """Read deferred PDFs independently; never reuse main-sitting leaves.
+
+    Each deferred Business sitting (BUS_DEFERRED_SITTINGS) is read by June's
+    section walker (census_sections over its own two booklets) and keyed
+    'Deferred', as Biology keys its own (census_biology_deferred), so a
+    deferred ask never lands on a June leaf with the same address. The
+    checksum is not run on it.
+    """
+    papers = []
+    for year, level in BUS_DEFERRED_SITTINGS:
+        parts, texts, _ = census_sections('business', year, level, files=business_deferred_files(year, level))
+        parts, texts = business_deferred_repairs(year, level, parts, texts)
+        leaves = [k for k in leaves_of(parts)
+                  if not printed_example('business', year, level, k, texts)]
+        flags = [f for f in continuity_flags(parts, texts, 'business')
+                 if not short_ask_ok('business', year, level, f, sitting='deferred')]
+        papers.append({
+            'year': year, 'level': level, 'paper': 'Deferred',
+            'leafCount': len(leaves),
+            'leaves': [{'key': list(k), 'label': key_label(k, 'business'),
                         'text': texts.get(k, '')[:160]} for k in leaves],
             'marksSum': None, 'marksQuestions': 0, 'flags': flags,
         })
@@ -4939,6 +5311,40 @@ def census_german_deferred():
         paper['paper'] = 'Deferred'
         paper['marksSum'], paper['marksQuestions'] = None, 0
         papers.append(paper)
+    return papers
+
+
+# The SEC's deferred French sittings in the archive: 2022 and 2023, Higher and Ordinary, each a written
+# booklet and a listening booklet in the bilingual edition (deferredexams/<year>/LC010<A|G>LP000BV.pdf and
+# LC010<A|G>LPA00BV.pdf; scheme LC010<A|G>LP000EV in deferredmarkingschemes/). None for 2024 or 2025.
+# (2022 and 2023, both levels.) A sitting is read once its reviewed reading ledger record exists
+# (french-reading-review-deferred.json), as Business adds its own sittings one by one.
+FR_DEFERRED_SITTINGS = tuple((r['year'], r['level']) for r in json.load(open(os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), 'french-reading-review-deferred.json'), encoding='utf-8'))['papers'])
+
+
+def census_french_deferred():
+    """Read deferred PDFs independently; never reuse main-sitting leaves.
+
+    Each deferred French sitting (FR_DEFERRED_SITTINGS) is a paper of its own,
+    keyed 'Deferred' as Spanish's is (census_spanish_deferred): its written and
+    listening booklets read by census_lang exactly as June's are, with
+    fr_paper.FrPaper(..., sitting='deferred') and its own scheme
+    (schemes/<year>-<level>-deferred.md), so a deferred ask never lands on a
+    June leaf with the same address. The checksum is not run on it.
+    """
+    papers = []
+    for year, level in FR_DEFERRED_SITTINGS:
+        parts, texts, _files, P, S, claimed = census_lang('french', year, level, sitting='deferred')
+        leaves = list(leaves_of(parts))
+        flags = lang_flags(P, S, claimed)
+        papers.append({
+            'year': year, 'level': level, 'paper': 'Deferred',
+            'leafCount': len(leaves),
+            'leaves': [{'key': list(k), 'label': key_label(k, 'french'),
+                        'text': texts.get(k, '')[:160]} for k in leaves],
+            'marksSum': None, 'marksQuestions': 0, 'flags': flags,
+        })
     return papers
 
 

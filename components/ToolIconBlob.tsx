@@ -15,7 +15,8 @@
  *   - IZ active-tool ToolHeader: size=108
  */
 import React from 'react';
-import { type LucideIcon, Mic, Stamp, ListChecks, SpellCheck } from 'lucide-react';
+import { type LucideIcon, Headphones, Mic, Stamp, ListChecks, SpellCheck } from 'lucide-react';
+import { COLORS } from '../design/tokens';
 
 export type ToolIconKey =
   | 'meet-tools'
@@ -23,6 +24,7 @@ export type ToolIconKey =
   | 'ways-in'
   | 'journey'
   | 'mark-bank'
+  | 'listening-studio'
   | 'topic-atlas'
   | 'cao-simulator'
   | 'planner'
@@ -85,6 +87,14 @@ const TOOLS: Record<ToolIconKey, ToolIconConfig> = {
     // tick as the illustration's only saturated focal point.
     blob: '#E4CF8F',
     iconPath: '/assets/tools/mark-bank.png',
+    blobPath: 'M 7 23 Q 0 48 8 77 Q 23 97 51 95 Q 84 93 95 67 Q 101 39 87 15 Q 66 -2 37 4 Q 15 10 7 23 Z',
+    iconScale: 1.0,
+  },
+  'listening-studio': {
+    // No drawn art yet: a charcoal headphone mark on a pale neutral ground.
+    blob: '#E4E4E7',
+    icon: Headphones,
+    iconColor: '#1A1A1A',
     blobPath: 'M 7 23 Q 0 48 8 77 Q 23 97 51 95 Q 84 93 95 67 Q 101 39 87 15 Q 66 -2 37 4 Q 15 10 7 23 Z',
     iconScale: 1.0,
   },
@@ -218,14 +228,14 @@ const TOOLS: Record<ToolIconKey, ToolIconConfig> = {
     blob: '#F5CDA9',
     blobPath: 'M 6 24 Q 0 52 10 80 Q 26 98 54 94 Q 88 90 96 60 Q 100 28 82 8 Q 56 -4 30 6 Q 12 14 6 24 Z',
     icon: ListChecks,
-    iconColor: '#B54D14',
+    iconColor: COLORS.accentDark,
     iconScale: 1.0,
   },
   'definition-drill': {
     blob: '#F3C9B6',
     blobPath: 'M 8 26 Q 0 52 8 78 Q 22 96 54 96 Q 88 94 96 64 Q 100 32 80 10 Q 56 -2 28 8 Q 12 16 8 26 Z',
     icon: SpellCheck,
-    iconColor: '#B54D14',
+    iconColor: COLORS.accentDark,
     iconScale: 1.0,
   },
   'coursework-companion': {
