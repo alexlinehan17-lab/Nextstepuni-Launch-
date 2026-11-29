@@ -63,7 +63,13 @@ const SpacedRepetitionTimetable: React.FC<SpacedRepetitionTimetableProps> = ({ p
   const [weekOffset, setWeekOffset] = useState(0);
   const [showExplainer, setShowExplainer] = useState(false);
   const restDaysArray = useMemo(() => profile.restDays ?? [], [profile.restDays]);
-  const dated = useDatedStudyPlan(profile, uid, weekOffset);
+  // A plan only places blocks from today on, so on a Sunday that is a rest day "this week" has nothing
+  // left in it: a student who opened the Planner that day (set-up is often at the weekend) saw an empty
+  // week with every subject at 0m. On such a Sunday the week ahead is the coming one; every other day,
+  // and a Sunday the student studies, open on the week containing today, as before.
+  const restsToday = new Date().getDay() === 0 && restDaysArray.includes('Sunday');
+  const shownWeek = weekOffset + (restsToday ? 1 : 0);
+  const dated = useDatedStudyPlan(profile, uid, shownWeek);
   const { topicMastery: topicMasteryHook } = useInnovationData();
   const topicMastery = topicMasteryHook.mastery;
   // Strategy hints from Learning DNA (per-subject best strategy)
@@ -109,7 +115,7 @@ const SpacedRepetitionTimetable: React.FC<SpacedRepetitionTimetableProps> = ({ p
   );
 
   const blockDuration = profile.defaultBlockDuration ?? 45;
-  const effectiveWeeksUntilExam = Math.max(0, weeksUntilExam - weekOffset);
+  const effectiveWeeksUntilExam = Math.max(0, weeksUntilExam - shownWeek);
   const weeklyTarget = useMemo(
     () => dated.enabled ? { explanation: `Your existing rest days and block length shape this plan. ${dated.saved?.inputs.settings.revisionMinutes ?? 360} minutes is a planning ceiling, not a required amount of study. Due reviews take priority; longer sessions and approaching exams do not raise the ceiling.` } : computeWeeklyStudyTarget(effectiveWeeksUntilExam),
     [effectiveWeeksUntilExam, dated.enabled, dated.saved]
@@ -121,11 +127,11 @@ const SpacedRepetitionTimetable: React.FC<SpacedRepetitionTimetableProps> = ({ p
   );
 
   const timetable = useMemo(
-    () => dated.enabled ? dated.timetable ?? [] : generateWeeklyTimetable(allocations, weeksUntilExam, weekOffset, restDaysArray, blockDuration, sm2States, topicMastery),
-    [allocations, weeksUntilExam, weekOffset, restDaysArray, blockDuration, sm2States, topicMastery, dated.enabled, dated.timetable]
+    () => dated.enabled ? dated.timetable ?? [] : generateWeeklyTimetable(allocations, weeksUntilExam, shownWeek, restDaysArray, blockDuration, sm2States, topicMastery),
+    [allocations, weeksUntilExam, shownWeek, restDaysArray, blockDuration, sm2States, topicMastery, dated.enabled, dated.timetable]
   );
 
-  const weekStart = getWeekStartDate(weekOffset);
+  const weekStart = getWeekStartDate(shownWeek);
 
   const totalSessions = timetable.reduce((sum, day) => sum + day.blocks.length, 0);
   const totalMinutes = timetable.reduce((sum, day) => sum + day.blocks.reduce((minutes, block) => minutes + block.durationMinutes, 0), 0);

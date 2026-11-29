@@ -67,3 +67,25 @@ test('existing week navigation can launch a task beyond the stored fortnight', a
   expect(launched.dateKey >= addDays(mondayOf(dateKey(new Date())), 14)).toBe(true);
   expect(readStudyPlan('original-planner-future')!.plan.tasks.find(task => task.id === launched.blockId)).toMatchObject({date: launched.dateKey, locked: true});
 });
+
+test('on every day of the week the Planner opens on a week with the student\'s blocks', () => {
+  // Monday 23 to Sunday 29 November 2026; the student rests on Sundays. A plan only places blocks from
+  // today on, so on that Sunday the week ahead is the coming one (30 Nov to 6 Dec); every other day opens
+  // on the week containing today.
+  const days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+  try {
+    days.forEach((day, index) => {
+      vi.useFakeTimers({ toFake: ['Date'], now: new Date(2026, 10, 23 + index, 12) });
+      const { container, unmount } = render(<SpacedRepetitionTimetable profile={profile} uid={`planner-on-${day}`} onOpenSettings={vi.fn()} />);
+      expect(container.querySelector('.pl7-weekdates')?.textContent, day).toBe(day === 'Sunday' ? '30 Nov to 6 Dec' : '23 Nov to 29 Nov');
+      expect(screen.getAllByRole('button', { name: /(Geography|Irish) (Practice|Revision|New learning)/ }).length, day).toBeGreaterThan(0);
+      const ledger = [...container.querySelectorAll('.pl7-ledger-time')].map(time => time.textContent);
+      expect(ledger.some(time => time !== '0m'), day).toBe(true);
+      expect(screen.queryByText('No study blocks planned this week.'), day).not.toBeInTheDocument();
+      unmount();
+      vi.useRealTimers();
+    });
+  } finally {
+    vi.useRealTimers();
+  }
+});
