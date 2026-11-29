@@ -32,6 +32,7 @@ import {
   preferredAnswersUrl,
   resolveSibling,
   type ResolvedSibling,
+  VAULT_PREFER_ANCHOR_PAPERS,
 } from '../components/PaperTrail/vaultResolve';
 import { paperRegionFor, questionsInDisplayOrder, schemeRegionFor } from '../components/PaperTrail/paperRegion';
 import type { PaperAnswerMap } from '../types/paperTrail';
@@ -162,6 +163,24 @@ describe('answerMapUrls', () => {
     if (geo) expect(geo.preferAnchors).toBe(true);
     const bio = resolveSibling({ subjectId: 'biology', year: 2019, level: 'higher', lang: 'ev', fileid: 'LC002ALP000EV.pdf', paperKey: 'single', n: '1' });
     if (bio) expect(bio.preferAnchors).toBe(false);
+  });
+
+  it('prefers the hosted anchors for the single Lithuanian papers whose sidecar numbers another run, and only those', () => {
+    // Lithuanian only; every listed paper ships its hosted anchors (scripts/paper-trail/lithuanian_anchors.py).
+    for (const key of VAULT_PREFER_ANCHOR_PAPERS) {
+      const [subjectId, year, fileid] = key.split('|');
+      expect(subjectId).toBe('lithuanian');
+      expect(existsSync(path.join(ANCHORS_DIR, year, `${fileid}.json`)), key).toBe(true);
+      const level = fileid.startsWith('LC550A') ? 'higher' : 'ordinary';
+      const lang = fileid.endsWith('IV.pdf') ? 'iv' : 'ev';
+      expect(resolveSibling({ subjectId, year: Number(year), level, lang, fileid, paperKey: 'single', n: '3' })?.preferAnchors, key).toBe(true);
+    }
+    expect(VAULT_PREFER_ANCHOR_PAPERS.size).toBe(7);
+    // The same file id in a year whose sidecar matches its rows keeps the Storage sidecar first.
+    const same = resolveSibling({ subjectId: 'lithuanian', year: 2023, level: 'ordinary', lang: 'ev', fileid: 'LC550GLP000EV.pdf', paperKey: 'single', n: '1' });
+    expect(same?.preferAnchors).toBe(false);
+    const old = resolveSibling({ subjectId: 'lithuanian', year: 2019, level: 'higher', lang: 'ev', fileid: 'LC550ALP000EV.pdf', paperKey: 'single', n: '1' });
+    expect(old?.preferAnchors).toBe(false);
   });
 });
 
