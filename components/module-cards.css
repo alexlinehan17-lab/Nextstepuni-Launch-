@@ -183,7 +183,5 @@ b.mw-w-ink { font-weight: 400; }
 @media (prefers-reduced-motion: reduce) {
   .mw-turn { transition: none; }
 }
-/* the world's drawing at the board's size: its picture runs a little past its box, as WorldIconBlob draws on the boards */
-.mw-whead-art > *, .mw-wlead-art > * { transform: scale(1.12); transform-origin: 50% 50%; }
 /* on a laptop the world's words are the opening line of a column, at the phone's display size (r5-module-world) */
 .mw-world--desk .t-display.mw-wlead-title { font-size: 35px; line-height: 39px; }

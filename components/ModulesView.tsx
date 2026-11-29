@@ -298,7 +298,7 @@ export const ModulesView: React.FC<ModulesViewProps> = ({ onBack, onSelectCatego
             <div key={world.id} className="mw-door-slot" style={worldStyle(world, dark) as CSSProperties}>
               <PressBox className={`mw-door${phone ? '' : ' mw-door--tall'}`} label={`Open ${world.name}: ${p.done} of ${p.total} done`} onPress={() => openWorld(world)}>
                 <span className="mw-door-in" data-world={world.id}>
-                  {phone ? <WorldArt world={world} size={80} /> : <span className="mw-door-top"><WorldArt world={world} size={104} /><Arrow meaning="opens" size={20} className="mw-chev" /></span>}
+                  {phone ? <WorldArt world={world} size={80} spill /> : <span className="mw-door-top"><WorldArt world={world} size={104} spill /><Arrow meaning="opens" size={20} className="mw-chev" /></span>}
                   <span className="mw-door-copy">
                     <span className="t-label mw-w-ink mw-door-place">{world.number} · {world.place}</span>
                     <span className="t-name mw-door-name"><span data-world-name>{world.name}</span></span>

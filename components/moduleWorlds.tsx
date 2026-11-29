@@ -110,10 +110,10 @@ export function Marks({ total, on, part = 0, className = '' }: { total: number; 
 }
 
 /** The world's drawing on its paint, at a real size, bare on the page (no tile). */
-export function WorldArt({ world, size, className = '' }: { world: ModuleWorld; size: number; className?: string }) {
+export function WorldArt({ world, size, spill = false, className = '' }: { world: ModuleWorld; size: number; spill?: boolean; className?: string }) {
   return (
     <span className={`mw-art ${className}`.trim()} style={{ width: size, height: size }} data-world-art={world.worldKey} aria-hidden="true">
-      <WorldIconBlob world={world.worldKey} size={size} />
+      <WorldIconBlob world={world.worldKey} size={size} spill={spill} />
     </span>
   );
 }

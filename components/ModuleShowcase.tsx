@@ -75,11 +75,11 @@ export default function ModuleShowcase({ courses, categoryId, userProgress, onSe
             <p className="t-label mw-w-ink mw-whead-place">{world.place}</p>
             <h1 className="t-title mw-whead-title">{world.blurb}</h1>
           </div>
-          <WorldArt world={world} size={112} className="mw-whead-art" />
+          <WorldArt world={world} size={112} spill className="mw-whead-art" />
         </div>
       ) : (
         <>
-          <WorldArt world={world} size={168} className="mw-wlead-art" />
+          <WorldArt world={world} size={168} spill className="mw-wlead-art" />
           <p className="t-label mw-w-ink mw-whead-place" data-in="1">{world.place}</p>
           <h1 className="t-display mw-wlead-title" data-in="1">{world.blurb}</h1>
         </>

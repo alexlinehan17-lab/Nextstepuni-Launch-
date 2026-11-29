@@ -106,6 +106,10 @@ interface WorldIconBlobProps {
    *  illustrations like the pillar/sapling read too large. Defaults false
    *  (full hero scale). */
   compact?: boolean;
+  /** The picture a little larger than its shape, as every agreed Modules picture draws a world (the
+   *  board kit's c-modules-art: the shape at 90%, the picture in a 118% box). Alex, 29 Nov 2026: "the
+   *  world icons sitting outside their bubbles slightly size wise is a good idea". */
+  spill?: boolean;
   className?: string;
 }
 
@@ -113,9 +117,22 @@ export const WorldIconBlob: React.FC<WorldIconBlobProps> = ({
   world,
   size = 96,
   compact = false,
+  spill = false,
   className,
 }) => {
   const config = WORLDS[world];
+  if (spill) {
+    return (
+      <div className={`relative shrink-0 ${className ?? ''}`} style={{ width: size, height: size, overflow: 'visible' }}>
+        <svg className="absolute pointer-events-none" viewBox="0 0 100 100" aria-hidden="true" preserveAspectRatio="xMidYMid meet"
+          style={{ left: '5%', top: '5%', width: '90%', height: '90%', overflow: 'visible', zIndex: 0 }}>
+          <path d={config.blobPath} fill={config.blob} opacity="0.85" />
+        </svg>
+        <img className="theme-filled-art" src={config.iconPath} alt="" draggable={false}
+          style={{ position: 'absolute', left: '-9%', top: '-9%', width: '118%', height: '118%', maxWidth: 'none', objectFit: 'contain', zIndex: 1 }} />
+      </div>
+    );
+  }
   const effectiveIconScale =
     compact && config.tileIconScale !== undefined
       ? config.tileIconScale
