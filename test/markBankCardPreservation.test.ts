@@ -2934,7 +2934,7 @@ const technologyAdditions = {
 } as const;
 const italianAdditions = {
   higher: [ITALIAN_HIGHER, 973, 'f120fad8b5c9e3f0aa1b0c5ecad3628a93b8b4f54be3e90ed8accf4f6fb07452'],
-  ordinary: [ITALIAN_ORDINARY, 790, '6bf07f830eda5608abe89b999510fcf5ce48bbb544d67cacb82a4b052aafb9ab'],
+  ordinary: [ITALIAN_ORDINARY, 858, '4a2020f09110a27759f86c3ed29234e369a879fb0411a57ff67bd7f98dfd46ea'],
 } as const;
 const dcgAdditions = {
   higher: [DCG_HIGHER, 460, 'f3f80dccc2dbf842c64db715d43b83169290d4cb7315d9eb2087ad8b29c0a4c1'],

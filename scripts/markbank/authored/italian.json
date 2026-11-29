@@ -119906,5 +119906,3500 @@
    "attribution": "SEC Italian 2010 Higher Level examination paper — © State Examinations Commission.",
    "presentationNote": "The task as the examination paper prints it."
   }
+ },
+ {
+  "id": "it-2010-ol-a1-1",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "A",
+  "topicId": "italian-5-3",
+  "conceptId": "happened-riccardo-2002",
+  "questionRef": "2010 OL Section A1 Q1",
+  "questionText": "What happened to Riccardo in 2002? (Par. 1)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "He made his cinema debut",
+    "marks": 2,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 3 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION A1",
+   "title": "Reading comprehension 1 — answer in English or Irish",
+   "pages": [
+    2
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-a1-2",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "A",
+  "topicId": "italian-5-3",
+  "conceptId": "did-riccardo-get-school",
+  "questionRef": "2010 OL Section A1 Q2",
+  "questionText": "How did Riccardo get on at school?\n(Par. 1)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "r-1-1",
+    "kind": "point",
+    "verbatim": "Very badly",
+    "marks": 1,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   },
+   {
+    "id": "r-1-2",
+    "kind": "point",
+    "verbatim": "changed school three times",
+    "marks": 1
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks (1+1)'; the paper prints this ask on page 3 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION A1",
+   "title": "Reading comprehension 1 — answer in English or Irish",
+   "pages": [
+    2
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-a1-3",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "A",
+  "topicId": "italian-5-3",
+  "conceptId": "when-did-riccardo-decide-wanted-actor",
+  "questionRef": "2010 OL Section A1 Q3",
+  "questionText": "When did Riccardo decide he wanted to be an\nactor?\n(Par. 1)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "r-1-1",
+    "kind": "point",
+    "verbatim": "When he took part in a (school) show",
+    "marks": 1,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   },
+   {
+    "id": "r-1-2",
+    "kind": "point",
+    "verbatim": "in front of a thousand people",
+    "marks": 1
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks (1+1)'; the paper prints this ask on page 3 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION A1",
+   "title": "Reading comprehension 1 — answer in English or Irish",
+   "pages": [
+    2
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-a1-4",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "A",
+  "topicId": "italian-5-3",
+  "conceptId": "according-riccardo-important-drama-schools",
+  "questionRef": "2010 OL Section A1 Q4",
+  "questionText": "According to Riccardo, how important are\ndrama schools?\n(Par. 2)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "r-1-1",
+    "kind": "point",
+    "verbatim": "They teach a lot of theory",
+    "marks": 1,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   },
+   {
+    "id": "r-1-2",
+    "kind": "point",
+    "verbatim": "but it is not enough",
+    "marks": 1
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks (1+1)'; the paper prints this ask on page 3 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION A1",
+   "title": "Reading comprehension 1 — answer in English or Irish",
+   "pages": [
+    2
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-a1-5",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "A",
+  "topicId": "italian-5-3",
+  "conceptId": "does-riccardo-like-interpreting-different-roles",
+  "questionRef": "2010 OL Section A1 Q5",
+  "questionText": "Why does Riccardo like interpreting different\nroles?\n(Par. 2)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "criterion",
+    "verbatim": "To live experiences he cannot live in real life",
+    "marks": 3,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Get experience” 1 mark.",
+    "permittedMarks": [
+     0,
+     1,
+     3
+    ]
+   }
+  ],
+  "notes": "The scheme prints the tariff as '3 marks'; the paper prints this ask on page 3 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION A1",
+   "title": "Reading comprehension 1 — answer in English or Irish",
+   "pages": [
+    2
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-a1-6",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "A",
+  "topicId": "italian-5-3",
+  "conceptId": "things-had-learn-order-interpret-his",
+  "questionRef": "2010 OL Section A1 Q6",
+  "questionText": "Name two things he had to learn to do in order\nto interpret one of his different roles.\n(Par. 2)\n(i)\n(ii)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 12,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "marks": null,
+    "verbatim": "The answers the scheme accepts in full",
+    "group": {
+     "claimMax": 2,
+     "perOption": 8,
+     "options": [
+      "Riding",
+      "Fencing",
+      "Wear armour",
+      "Archery",
+      "Light a fire"
+     ],
+     "perOptionSteps": [
+      8,
+      4
+     ]
+    },
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “Two of” over these five answers, “12 marks (8+4)” beside the last."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '12 marks (8+4)'; the paper prints this ask on page 3 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION A1",
+   "title": "Reading comprehension 1 — answer in English or Irish",
+   "pages": [
+    2
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-a1-7",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "A",
+  "topicId": "italian-5-3",
+  "conceptId": "kind-film-would-like-act-now",
+  "questionRef": "2010 OL Section A1 Q7",
+  "questionText": "In what kind of film would he like to act now?\n(Par. 3)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 10,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "A costume drama/historical film",
+    "marks": 10,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '10 marks'; the paper prints this ask on page 3 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION A1",
+   "title": "Reading comprehension 1 — answer in English or Irish",
+   "pages": [
+    2
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-a1-8",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "A",
+  "topicId": "italian-5-3",
+  "conceptId": "does-riccardo-say-about-his-female",
+  "questionRef": "2010 OL Section A1 Q8",
+  "questionText": "What does Riccardo say about his female fans?\n(Par. 3)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 12,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "marks": null,
+    "verbatim": "The answers the scheme accepts in full",
+    "group": {
+     "claimMax": 2,
+     "perOption": 8,
+     "options": [
+      "They shout",
+      "scream at him",
+      "take photos of him with their mobiles",
+      "they crowd around him",
+      "he would prefer that they talk to him",
+      "they treat him as an object",
+      "he is scared"
+     ],
+     "perOptionSteps": [
+      8,
+      4
+     ]
+    },
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “Two of” over these seven answers, “12 marks (8+4)” beside the last. It also pays part marks for a shorter answer: “He prefers to talk to them” 2 marks."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '12 marks (8+4)'; the paper prints this ask on page 3 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION A1",
+   "title": "Reading comprehension 1 — answer in English or Irish",
+   "pages": [
+    2
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-a2-1",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "A",
+  "topicId": "italian-5-3",
+  "conceptId": "percentage-young-people-involved-voluntary-work",
+  "questionRef": "2010 OL Section A2 Q1",
+  "questionText": "What percentage of young people is involved\nin voluntary work?\n(Par. 1)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "12 per cent",
+    "marks": 2,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 4 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION A2",
+   "title": "Reading comprehension 2 — answer in English or Irish",
+   "pages": [
+    4
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-a2-2",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "A",
+  "topicId": "italian-5-3",
+  "conceptId": "categories-people-that-helped-voluntary-work",
+  "questionRef": "2010 OL Section A2 Q2",
+  "questionText": "Name three categories of people that are\nhelped by voluntary work.\n(Par. 1)\n(i)\n(ii)\n(iii)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 15,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "marks": null,
+    "verbatim": "The answers the scheme accepts in full",
+    "group": {
+     "claimMax": 3,
+     "perOption": 7,
+     "options": [
+      "Elderly people",
+      "Sick people",
+      "Children",
+      "Poor people",
+      "People who have been abandoned"
+     ],
+     "perOptionSteps": [
+      7,
+      4,
+      4
+     ]
+    },
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “Three of:” over these five answers, “15 marks (7+4+4)” beside the last."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '15 marks (7+4+4)'; the paper prints this ask on page 4 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION A2",
+   "title": "Reading comprehension 2 — answer in English or Irish",
+   "pages": [
+    4
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-a2-3",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "A",
+  "topicId": "italian-5-3",
+  "conceptId": "many-people-benefit-from-voluntary-work",
+  "questionRef": "2010 OL Section A2 Q3",
+  "questionText": "How many people benefit from voluntary work?\n(Par. 1)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "2.5 million",
+    "marks": 2,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 5 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION A2",
+   "title": "Reading comprehension 2 — answer in English or Irish",
+   "pages": [
+    4
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-a2-4",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "A",
+  "topicId": "italian-5-3",
+  "conceptId": "basis-survey-widely-held-opinion-has",
+  "questionRef": "2010 OL Section A2 Q4",
+  "questionText": "On the basis of the survey, what widely held\nopinion has proved to be untrue?\n(Par. 2)\nTick the correct box\nIt is mostly young people who do voluntary\nwork\nIt is mostly retired adults who do voluntary\nwork\nPeople think voluntary work is without\nvalue",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 5,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "It is mostly retired adults who do voluntary work",
+    "marks": 5,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '5 marks'; the paper prints this ask on page 5 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION A2",
+   "title": "Reading comprehension 2 — answer in English or Irish",
+   "pages": [
+    4
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-a2-5",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "A",
+  "topicId": "italian-5-3",
+  "conceptId": "areas-voluntary-work-that-young-people",
+  "questionRef": "2010 OL Section A2 Q5",
+  "questionText": "Mention two areas of voluntary work that\nyoung people are involved in.\n(Par. 2)\n(i)\n(ii)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 6,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "marks": null,
+    "verbatim": "The answers the scheme accepts in full",
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "social work",
+      "health",
+      "education"
+     ]
+    },
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “Two of:” over “social work, health, education 6 marks (3+3)”."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '6 marks (3+3)'; the paper prints this ask on page 5 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION A2",
+   "title": "Reading comprehension 2 — answer in English or Irish",
+   "pages": [
+    4
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-a2-6",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "A",
+  "topicId": "italian-5-3",
+  "conceptId": "reasons-more-young-people-not-get",
+  "questionRef": "2010 OL Section A2 Q6",
+  "questionText": "Give two reasons why more young people do\nnot get involved in voluntary work.\n(Par. 3)\n(i)\n(ii)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 5,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "marks": null,
+    "verbatim": "The answers the scheme accepts in full",
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Not enough time",
+      "Laziness",
+      "Lack of knowledge about voluntary work organizations"
+     ],
+     "perOptionSteps": [
+      3,
+      2
+     ]
+    },
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “Two of” over these three answers, “5 marks (3+2)” beside the last."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '5 marks (3+2)'; the paper prints this ask on page 5 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION A2",
+   "title": "Reading comprehension 2 — answer in English or Irish",
+   "pages": [
+    4
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b1-a",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "does-job-first-advertisement-involve",
+  "questionRef": "2010 OL Section B1 Q(a)",
+  "questionText": "What does the job in the first advertisement\ninvolve?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1-1",
+    "kind": "point",
+    "verbatim": "Making sandwiches",
+    "marks": 2,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Preparing food” 1 mark."
+   },
+   {
+    "id": "r-1-2",
+    "kind": "point",
+    "verbatim": "and serving customers",
+    "marks": 2
+   }
+  ],
+  "notes": "The scheme prints the tariff as '4 marks (2+2)'; the paper prints this ask on page 6 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B1",
+   "title": "Publicity piece 1 — answer in English or Irish",
+   "pages": [
+    6
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b1-b",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "about-type-candidate-required-first-advertisement",
+  "questionRef": "2010 OL Section B1 Q(b)",
+  "questionText": "Mention two details about the type of\ncandidate required in the first advertisement.\n(i)\n(ii)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "marks": null,
+    "verbatim": "The answers the scheme accepts in full",
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Dynamic",
+      "Skilled",
+      "Between 18 and 35",
+      "Good appearance",
+      "Experience not necessary",
+      "Want to work part-time",
+      "Willing to work weekends"
+     ]
+    },
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “Two of” over these seven answers, “4 marks (2+2)” beside the last."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '4 marks (2+2)'; the paper prints this ask on page 6 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B1",
+   "title": "Publicity piece 1 — answer in English or Irish",
+   "pages": [
+    6
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b1-c",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "about-job-second-advertisement-iii",
+  "questionRef": "2010 OL Section B1 Q(c)",
+  "questionText": "Give three details about the job in the\nsecond advertisement.\n(i)\n(ii)\n(iii)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 6,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "marks": null,
+    "verbatim": "The answers the scheme accepts in full",
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "options": [
+      "Managing a café-bar",
+      "For a young barista",
+      "Serving tables",
+      "Part-time Tuesday to Sunday",
+      "Preparing coffees",
+      "In the Pontida area",
+      "CV application by email"
+     ]
+    },
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “Three of” over these seven answers, “6 marks (2+2+2)” beside the last."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '6 marks (2+2+2)'; the paper prints this ask on page 6 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B1",
+   "title": "Publicity piece 1 — answer in English or Irish",
+   "pages": [
+    6
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b2-a-match",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-6-5",
+  "conceptId": "match-printed-points-to-topics",
+  "questionRef": "2010 OL Section B2 Q(a)–(d)",
+  "questionText": "Which of the above points refer to the following topics? Indicate your answer by writing the correct number in the space provided.",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 8,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "(a) Choosing fresh products — 3",
+    "marks": 2,
+    "contextNote": "Each topic is matched to the number of the printed point it refers to, on the page this card opens. The examination prints 8 topics; this card takes 4 of them. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   },
+   {
+    "id": "r-2",
+    "kind": "point",
+    "verbatim": "(b) Using paper that can be recycled — 7",
+    "marks": 2
+   },
+   {
+    "id": "r-3",
+    "kind": "point",
+    "verbatim": "(c) Choosing drinks on tap rather than drinks in cans — 2",
+    "marks": 2
+   },
+   {
+    "id": "r-4",
+    "kind": "point",
+    "verbatim": "(d) Buying family-sized packaging — 6",
+    "marks": 2
+   }
+  ],
+  "notes": "The scheme prices the task 16 marks over its 8 items; the paper prints the points on page [].",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B2",
+   "title": "Publicity piece 2 — answer in English or Irish",
+   "pages": [
+    7
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b2-e-match",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-6-5",
+  "conceptId": "match-printed-points-to-topics",
+  "questionRef": "2010 OL Section B2 Q(e)–(h)",
+  "questionText": "Which of the above points refer to the following topics? Indicate your answer by writing the correct number in the space provided.",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 8,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "(e) Choosing green products — 8",
+    "marks": 2,
+    "contextNote": "Each topic is matched to the number of the printed point it refers to, on the page this card opens. The examination prints 8 topics; this card takes 4 of them. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   },
+   {
+    "id": "r-2",
+    "kind": "point",
+    "verbatim": "(f) Drinking tap water — 1",
+    "marks": 2
+   },
+   {
+    "id": "r-3",
+    "kind": "point",
+    "verbatim": "(g) Choosing products with the smallest amount of packaging — 5",
+    "marks": 2
+   },
+   {
+    "id": "r-4",
+    "kind": "point",
+    "verbatim": "(h) Bringing a bag with you when shopping — 4",
+    "marks": 2
+   }
+  ],
+  "notes": "The scheme prices the task 16 marks over its 8 items; the paper prints the points on page [].",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B2",
+   "title": "Publicity piece 2 — answer in English or Irish",
+   "pages": [
+    7
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b3-a",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "about-mountain-house-used-settimane-avventura",
+  "questionRef": "2010 OL Section B3 Q(a)",
+  "questionText": "Mention three details about the mountain\nhouse used for the Settimane Avventura, apart\nfrom the rooms in the house.\n(i)\n(ii)\n(iii)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "marks": null,
+    "verbatim": "The answers the scheme accepts in full",
+    "group": {
+     "claimMax": 3,
+     "perOption": 1,
+     "options": [
+      "Spacious",
+      "Welcoming",
+      "Near Como",
+      "Surrounded with big green spaces",
+      "Bunk beds",
+      "Amenity areas",
+      "Swimming pool",
+      "Tennis courts",
+      "750m inside the woods",
+      "Old"
+     ]
+    },
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “Three of” over these ten answers, “3 marks (1+1+1)” beside the last."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '3 marks (1+1+1)'; the paper prints this ask on page 9 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B3",
+   "title": "Publicity piece 3 — answer in English or Irish",
+   "pages": [
+    8
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b3-b",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "four-activities-take-place-during-settimane",
+  "questionRef": "2010 OL Section B3 Q(b)",
+  "questionText": "Mention four activities which take place\nduring the Settimane Avventura.\n(i)\n(ii)\n(iii)\n(iv)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "marks": null,
+    "verbatim": "The answers the scheme accepts in full",
+    "group": {
+     "claimMax": 4,
+     "perOption": 1,
+     "options": [
+      "Orienteering",
+      "Fossil / mushroom hunting",
+      "Farm visits",
+      "Local product tasting",
+      "Excursions",
+      "Running",
+      "Archery",
+      "Swimming",
+      "Tennis",
+      "A night in a tent"
+     ]
+    },
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “Four of” over these ten answers, “4 marks (1+1+1+1)” beside the last."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '4 marks (1+1+1+1)'; the paper prints this ask on page 9 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B3",
+   "title": "Publicity piece 3 — answer in English or Irish",
+   "pages": [
+    8
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b3-c",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "preliminary-meeting-suggested-members-settimane-avventura",
+  "questionRef": "2010 OL Section B3 Q(c)",
+  "questionText": "Why is a preliminary meeting suggested for\nmembers of the Settimane Avventura?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "To get all the necessary information",
+    "marks": 2,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 9 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B3",
+   "title": "Publicity piece 3 — answer in English or Irish",
+   "pages": [
+    8
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b3-d",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "included-cost-230-according-advertisement-vacanza",
+  "questionRef": "2010 OL Section B3 Q(d)",
+  "questionText": "What is included in the cost of €230,\naccording to the advertisement for Vacanza\nNatura Junior? Give full details.",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "marks": null,
+    "verbatim": "The answers the scheme accepts in full",
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Room and board",
+      "Information and educational material",
+      "Insurance"
+     ]
+    },
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “Two of” over these three answers, “4 marks (2+2)” beside the last. It also pays part marks for a shorter answer: “Accommodation” 1 mark."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '4 marks (2+2)'; the paper prints this ask on page 9 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B3",
+   "title": "Publicity piece 3 — answer in English or Irish",
+   "pages": [
+    8
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b3-e",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "reasons-asked-ring-send-mail-advertisement",
+  "questionRef": "2010 OL Section B3 Q(e)",
+  "questionText": "Give the two reasons why you are asked to\nring or send an e-mail in the advertisement for\nVacanza Natura Junior.\n(i)\n(ii)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "marks": null,
+    "verbatim": "The answers the scheme accepts in full",
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "To request a registration form",
+      "Check availability",
+      "To get information"
+     ]
+    },
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “Two of:” over these three answers, “2 marks (1+1)” beside the last."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks (1+1)'; the paper prints this ask on page 9 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B3",
+   "title": "Publicity piece 3 — answer in English or Irish",
+   "pages": [
+    8
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b4-a",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "can-win-andrea-andreina-have-participate",
+  "questionRef": "2010 OL Section B4 Q(a)",
+  "questionText": "(i) What can you win if your name is\nAndrea or Andreina?\n(ii) What do you have to do to participate\nand win?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "(i) A holiday (in Scotland)",
+    "marks": 1,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   },
+   {
+    "id": "r-2",
+    "kind": "point",
+    "verbatim": "(ii) register on website/ answer question",
+    "marks": 1
+   }
+  ],
+  "notes": "The scheme prints the tariff as '1 mark; 1 mark'; the paper prints this ask on page 11 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B4",
+   "title": "Publicity piece 4 — answer in English or Irish",
+   "pages": [
+    10
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b4-b",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "have-win-algida-competition",
+  "questionRef": "2010 OL Section B4 Q(b)",
+  "questionText": "What do you have to do to win the Algida\ncompetition?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 1,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "Enter the code on the website",
+    "marks": 1,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '1 mark'; the paper prints this ask on page 11 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B4",
+   "title": "Publicity piece 4 — answer in English or Irish",
+   "pages": [
+    10
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b4-c",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "profession-scholarship-being-offered",
+  "questionRef": "2010 OL Section B4 Q(c)",
+  "questionText": "For what profession is a scholarship being\noffered?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 1,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "Designer",
+    "marks": 1,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '1mark'; the paper prints this ask on page 11 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B4",
+   "title": "Publicity piece 4 — answer in English or Irish",
+   "pages": [
+    10
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b4-d",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "condition-entry-into-science-workshop-apply",
+  "questionRef": "2010 OL Section B4 Q(d)",
+  "questionText": "(i) What is the condition for entry into the\nscience workshop?\n(ii) How do you apply for the science\nworkshop?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "marks": 1,
+    "verbatim": "(i) 30 years old or younger",
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “Two of:” over “(i) 30 years old or younger”, “(ii) Send them a C.V.” and “By 15th July 2 marks (1+1)”."
+   },
+   {
+    "id": "r-2",
+    "kind": "point",
+    "marks": 1,
+    "verbatim": "(ii) Send them a C.V. By 15th July"
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks (1+1)'; the paper prints this ask on page 11 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B4",
+   "title": "Publicity piece 4 — answer in English or Irish",
+   "pages": [
+    10
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b4-e",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "purpose-tocca-workshops",
+  "questionRef": "2010 OL Section B4 Q(e)",
+  "questionText": "What is the purpose of the Tocca a te\nworkshops?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 1,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "Helping actors to prepare for an audition",
+    "marks": 1,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '1 mark'; the paper prints this ask on page 11 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B4",
+   "title": "Publicity piece 4 — answer in English or Irish",
+   "pages": [
+    10
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b4-f",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "when-does-guitar-offer-finish",
+  "questionRef": "2010 OL Section B4 Q(f)",
+  "questionText": "When does the guitar offer finish?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 1,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "Until the instruments are gone",
+    "marks": 1,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '1 mark'; the paper prints this ask on page 11 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B4",
+   "title": "Publicity piece 4 — answer in English or Irish",
+   "pages": [
+    10
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b5-a",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "full-about-course",
+  "questionRef": "2010 OL Section B5 Q(a)",
+  "questionText": "Give full details about the course.",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 6,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "marks": null,
+    "verbatim": "The answers the scheme accepts in full",
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "options": [
+      "Three week course",
+      "For people aged 13-19",
+      "Done during holidays",
+      "Learn English (for two weeks)",
+      "Dance, drama and styling tips (in the third week)",
+      "Takes place in Brighton",
+      "For beginners and those with experience"
+     ]
+    },
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “Three of” over these seven answers, “6 marks (2+2+2)” beside the last."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '6 marks (2+2+2)'; the paper prints this ask on page 13 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B5",
+   "title": "Publicity piece 5 — answer in English or Irish",
+   "pages": [
+    12
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b5-b",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "about-instructors-course",
+  "questionRef": "2010 OL Section B5 Q(b)",
+  "questionText": "Give two details about the instructors on\nthe course.\n(i)\n(ii)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "marks": null,
+    "verbatim": "The answers the scheme accepts in full",
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Professionals",
+      "Teaching experience with young people",
+      "Able to teach theory and practical classes"
+     ]
+    },
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “Two of” over these three answers, “4 marks (2+2)” beside the last. It also pays part marks for a shorter answer: “Teaching experience” 1 mark."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '4 marks (2+2)'; the paper prints this ask on page 13 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B5",
+   "title": "Publicity piece 5 — answer in English or Irish",
+   "pages": [
+    12
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b5-c",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "about-classes-long-lesson-when-lessons",
+  "questionRef": "2010 OL Section B5 Q(c)",
+  "questionText": "Give details about the classes:\nHow long each lesson is\nWhen lessons are held\nPeople in the class",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "marks": 1,
+    "verbatim": "How long — 4 hours",
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “How long 4 hours 1 mark”, “When morning or afternoon 2 marks (1+1)” and “People (Young people) from all over Europe” over “/ Places are limited 1 mark”."
+   },
+   {
+    "id": "r-2",
+    "kind": "point",
+    "marks": 2,
+    "verbatim": "When — morning or afternoon"
+   },
+   {
+    "id": "r-3",
+    "kind": "point",
+    "marks": 1,
+    "verbatim": "People (Young people) from all over Europe / Places are limited"
+   }
+  ],
+  "notes": "The scheme prints the tariff as '1 mark; 2 marks (1+1); 1 mark'; the paper prints this ask on page 13 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B5",
+   "title": "Publicity piece 5 — answer in English or Irish",
+   "pages": [
+    12
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b5-d",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "happens-end-course",
+  "questionRef": "2010 OL Section B5 Q(d)",
+  "questionText": "What happens at the end of the course?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "r-1-1",
+    "kind": "point",
+    "verbatim": "There is a final performance",
+    "marks": 1,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   },
+   {
+    "id": "r-1-2",
+    "kind": "point",
+    "verbatim": "where people show what they have learned",
+    "marks": 1
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks(1+1)'; the paper prints this ask on page 13 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B5",
+   "title": "Publicity piece 5 — answer in English or Irish",
+   "pages": [
+    12
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b5-e",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "full-about-accommodation",
+  "questionRef": "2010 OL Section B5 Q(e)",
+  "questionText": "Give full details about the accommodation.",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "r-1-1",
+    "kind": "point",
+    "verbatim": "Full board",
+    "marks": 1,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   },
+   {
+    "id": "r-1-2",
+    "kind": "point",
+    "verbatim": "with a family",
+    "marks": 1
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks (1+1)'; the paper prints this ask on page 13 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B5",
+   "title": "Publicity piece 5 — answer in English or Irish",
+   "pages": [
+    12
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b5-f",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "special-about-numero-verde",
+  "questionRef": "2010 OL Section B5 Q(f)",
+  "questionText": "What is special about the ‘numero verde’?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 1,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "The National free phone number is also free from mobile phones",
+    "marks": 1,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '1 mark'; the paper prints this ask on page 13 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B5",
+   "title": "Publicity piece 5 — answer in English or Irish",
+   "pages": [
+    12
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b6-a",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "learn-about-young-people-first-paragraph",
+  "questionRef": "2010 OL Section B6 Q(a)",
+  "questionText": "What do we learn about young people in the\nfirst paragraph?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "criterion",
+    "verbatim": "They prefer to spend their free time shopping in shopping centres",
+    "marks": 2,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Like to shop” 1 mark.",
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 14 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B6",
+   "title": "Publicity piece 6 — answer in English or Irish",
+   "pages": [
+    14
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b6-b",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "young-people-shopping-centres-full",
+  "questionRef": "2010 OL Section B6 Q(b)",
+  "questionText": "What do young people do in shopping\ncentres? Give full details.",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "They meet up with their friends",
+      "They look for things to buy",
+      "They go to the cafés and they use the centres to meet up",
+      "They hang out together"
+     ]
+    },
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '4 marks (2+2)'; the paper prints this ask on page 14 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B6",
+   "title": "Publicity piece 6 — answer in English or Irish",
+   "pages": [
+    14
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b6-c",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "according-passage-place-past-had-function",
+  "questionRef": "2010 OL Section B6 Q(c)",
+  "questionText": "According to the passage, what place in the\npast had the function that shopping centres\nhave today for young people?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 1,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "The square",
+    "marks": 1,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '1 mark'; the paper prints this ask on page 14 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B6",
+   "title": "Publicity piece 6 — answer in English or Irish",
+   "pages": [
+    14
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-b6-d",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "B",
+  "topicId": "italian-5-4",
+  "conceptId": "main-finding-survey-mentioned-passage",
+  "questionRef": "2010 OL Section B6 Q(d)",
+  "questionText": "What is the main finding of the survey\nmentioned in the passage?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 1,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "Shopping centres are the number one choice of young people",
+    "marks": 1,
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '1 mark'; the paper prints this ask on page 14 of the question booklet.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION B6",
+   "title": "Publicity piece 6 — answer in English or Irish",
+   "pages": [
+    14
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+  }
+ },
+ {
+  "id": "it-2010-ol-la-1",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-1",
+  "conceptId": "avail-this-offer-must-book",
+  "questionRef": "2010 OL Section LA Q1",
+  "questionText": "To avail of this offer you must book by the\n(a) 18th of June\n(b) 28th of June\n(c) 18th of September\n(d) 28th of October",
+  "questionChoices": [
+   "18th of June",
+   "28th of June",
+   "18th of September",
+   "28th of October"
+  ],
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "1. (b)",
+    "marks": 4,
+    "contextNote": "The scheme accepts option (b) only."
+   }
+  ],
+  "notes": "The scheme prices Section A \"8x4\": 4 marks a question; the listening booklet prints this ask on page 2.",
+  "stem": "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Section A — Question 1",
+   "pages": [
+    2
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Section A · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-la-2",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-1",
+  "conceptId": "experiment-buses-rome-will-take-place",
+  "questionRef": "2010 OL Section LA Q2",
+  "questionText": "The experiment on buses in Rome will take place on\n(a) City centre routes\n(b) Route number 50 only\n(c) Late night routes\n(d) Popular tourist routes",
+  "questionChoices": [
+   "City centre routes",
+   "Route number 50 only",
+   "Late night routes",
+   "Popular tourist routes"
+  ],
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "2. (d)",
+    "marks": 4,
+    "contextNote": "The scheme accepts option (d) only."
+   }
+  ],
+  "notes": "The scheme prices Section A \"8x4\": 4 marks a question; the listening booklet prints this ask on page 2.",
+  "stem": "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Section A — Question 2",
+   "pages": [
+    2
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Section A · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-la-3",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-1",
+  "conceptId": "most-popular-sport-practised-italians-during",
+  "questionRef": "2010 OL Section LA Q3",
+  "questionText": "The most popular sport practised by Italians during the summer holidays is:\n(a) Trekking\n(b) Jogging\n(c) Snorkelling\n(d) Swimming",
+  "questionChoices": [
+   "Trekking",
+   "Jogging",
+   "Snorkelling",
+   "Swimming"
+  ],
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "3. (d)",
+    "marks": 4,
+    "contextNote": "The scheme accepts option (d) only."
+   }
+  ],
+  "notes": "The scheme prices Section A \"8x4\": 4 marks a question; the listening booklet prints this ask on page 2.",
+  "stem": "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Section A — Question 3",
+   "pages": [
+    2
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Section A · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-la-4",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-1",
+  "conceptId": "hostel-offers-discount",
+  "questionRef": "2010 OL Section LA Q4",
+  "questionText": "The hostel offers a 10% discount to\n(a) Internet users\n(b) International students\n(c) Language students\n(d) Hostel card holders",
+  "questionChoices": [
+   "Internet users",
+   "International students",
+   "Language students",
+   "Hostel card holders"
+  ],
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "4. (c)",
+    "marks": 4,
+    "contextNote": "The scheme accepts option (c) only."
+   }
+  ],
+  "notes": "The scheme prices Section A \"8x4\": 4 marks a question; the listening booklet prints this ask on page 2.",
+  "stem": "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Section A — Question 4",
+   "pages": [
+    2
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Section A · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-la-5",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-1",
+  "conceptId": "pastime-according-facebook-users-most-affected",
+  "questionRef": "2010 OL Section LA Q5",
+  "questionText": "Which pastime, according to Facebook users, is most affected by social networking?\n(a) Going to the cinema\n(b) Going shopping\n(c) Reading\n(d) Listening to the radio",
+  "questionChoices": [
+   "Going to the cinema",
+   "Going shopping",
+   "Reading",
+   "Listening to the radio"
+  ],
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "5. (c)",
+    "marks": 4,
+    "contextNote": "The scheme accepts option (c) only."
+   }
+  ],
+  "notes": "The scheme prices Section A \"8x4\": 4 marks a question; the listening booklet prints this ask on page 2.",
+  "stem": "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Section A — Question 5",
+   "pages": [
+    2
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Section A · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-la-6",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-1",
+  "conceptId": "sunday-august-12th-bologna-there-will",
+  "questionRef": "2010 OL Section LA Q6",
+  "questionText": "On Sunday August 12th in Bologna there will be\n(a) A farming conference\n(b) A day of organic cookery\n(c) A sale of kitchen furniture\n(d) An antiques market",
+  "questionChoices": [
+   "A farming conference",
+   "A day of organic cookery",
+   "A sale of kitchen furniture",
+   "An antiques market"
+  ],
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "6. (b)",
+    "marks": 4,
+    "contextNote": "The scheme accepts option (b) only."
+   }
+  ],
+  "notes": "The scheme prices Section A \"8x4\": 4 marks a question; the listening booklet prints this ask on page 2.",
+  "stem": "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Section A — Question 6",
+   "pages": [
+    2
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Section A · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-la-7",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-1",
+  "conceptId": "tourists-had-problems-due",
+  "questionRef": "2010 OL Section LA Q7",
+  "questionText": "Tourists had problems due to\n(a) A ferry strike\n(b) Bad weather\n(c) Overbooking\n(d) Lost luggage",
+  "questionChoices": [
+   "A ferry strike",
+   "Bad weather",
+   "Overbooking",
+   "Lost luggage"
+  ],
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "7. (b)",
+    "marks": 4,
+    "contextNote": "The scheme accepts option (b) only."
+   }
+  ],
+  "notes": "The scheme prices Section A \"8x4\": 4 marks a question; the listening booklet prints this ask on page 2.",
+  "stem": "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Section A — Question 7",
+   "pages": [
+    2
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Section A · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-la-8",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-1",
+  "conceptId": "report-about",
+  "questionRef": "2010 OL Section LA Q8",
+  "questionText": "The report is about the\n(a) Cost of travelling\n(b) Cost of eating out\n(c) Time spent in traffic\n(d) Time spent shopping",
+  "questionChoices": [
+   "Cost of travelling",
+   "Cost of eating out",
+   "Time spent in traffic",
+   "Time spent shopping"
+  ],
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "8. (c)",
+    "marks": 4,
+    "contextNote": "The scheme accepts option (c) only."
+   }
+  ],
+  "notes": "The scheme prices Section A \"8x4\": 4 marks a question; the listening booklet prints this ask on page 2.",
+  "stem": "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Section A — Question 8",
+   "pages": [
+    2
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Section A · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-lb1-1",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-0",
+  "conceptId": "when-group-giovani-antismog-set-month",
+  "questionRef": "2010 OL Section LB1 Q1",
+  "questionText": "When was the group Giovani Antismog set up? Month: Year :",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "Month: January",
+    "marks": 2,
+    "contextNote": "Answer in English or Irish."
+   },
+   {
+    "id": "r-2",
+    "kind": "point",
+    "verbatim": "Year: 2005",
+    "marks": 2
+   }
+  ],
+  "notes": "The scheme prints the tariff as '4 marks'; the listening booklet prints this ask on page 3.",
+  "stem": "Dialogue 1. Conversation between Sara and Ernesto. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Dialogue 1 — Question 1",
+   "pages": [
+    3
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Dialogue 1 · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-lb1-2",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-0",
+  "conceptId": "sara-role-group-advice-given-mayor",
+  "questionRef": "2010 OL Section LB1 Q2",
+  "questionText": "(i) What is Sara’s role in the group? (ii) What advice was given by the Mayor in 2004? (Give one detail.)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "(i) President",
+    "marks": 2,
+    "id": "r-1",
+    "contextNote": "Answer in English or Irish."
+   },
+   {
+    "kind": "anyN",
+    "verbatim": "(ii) — The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Do not go out",
+      "Keep windows shut"
+     ]
+    },
+    "contextNote": "(ii): the scheme prints “(ii) One of” over these two answers, “2 marks” beside the second.",
+    "id": "r-2"
+   }
+  ],
+  "notes": "The scheme prints the tariff as '4 marks'; the listening booklet prints this ask on page 3.",
+  "stem": "Dialogue 1. Conversation between Sara and Ernesto. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Dialogue 1 — Question 2",
+   "pages": [
+    3
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Dialogue 1 · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-lb1-3",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-0",
+  "conceptId": "thing-ernesto-remembers-about-winter-2004",
+  "questionRef": "2010 OL Section LB1 Q3",
+  "questionText": "(i) Mention one thing Ernesto remembers about the winter of 2004? (ii) How often does the group meet?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 6,
+  "rows": [
+   {
+    "kind": "anyN",
+    "verbatim": "(i) — The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "People wearing masks",
+      "Protests",
+      "Pollution"
+     ]
+    },
+    "contextNote": "(i): the scheme prints “3. (i) One of” over these three answers, “3 marks” beside the last. Answer in English or Irish.",
+    "id": "r-1"
+   },
+   {
+    "kind": "point",
+    "verbatim": "(ii) Once a month",
+    "marks": 3,
+    "id": "r-2"
+   }
+  ],
+  "notes": "The scheme prints the tariff as '6 marks'; the listening booklet prints this ask on page 3.",
+  "stem": "Dialogue 1. Conversation between Sara and Ernesto. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Dialogue 1 — Question 3",
+   "pages": [
+    3
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Dialogue 1 · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-lb1-4",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-0",
+  "conceptId": "does-sara-ask-ernesto-friday-full",
+  "questionRef": "2010 OL Section LB1 Q4",
+  "questionText": "What does Sara ask Ernesto to do on Friday? (Give full details.)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1-1",
+    "kind": "point",
+    "verbatim": "To come with her to help",
+    "marks": 2,
+    "contextNote": "The scheme prints “4. To come with her to help 4 marks (2+1+1)” over “distributing leaflets” and “talk to passers by”. Answer in English or Irish."
+   },
+   {
+    "id": "r-1-2",
+    "kind": "point",
+    "verbatim": "distributing leaflets",
+    "marks": 1
+   },
+   {
+    "id": "r-1-3",
+    "kind": "point",
+    "verbatim": "talk to passers by",
+    "marks": 1
+   }
+  ],
+  "notes": "The scheme prints the tariff as '4 marks'; the listening booklet prints this ask on page 3.",
+  "stem": "Dialogue 1. Conversation between Sara and Ernesto. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Dialogue 1 — Question 4",
+   "pages": [
+    3
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Dialogue 1 · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-lb2-1",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-0",
+  "conceptId": "when-did-anna-roberta-last-meet",
+  "questionRef": "2010 OL Section LB2 Q1",
+  "questionText": "(i) When did Anna and Roberta last meet? (ii) How long was Anna in Rome?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "(i) Easter/at Mario’s wedding",
+    "marks": 2,
+    "contextNote": "Answer in English or Irish."
+   },
+   {
+    "id": "r-2",
+    "kind": "point",
+    "verbatim": "(ii) 2 months",
+    "marks": 2
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks; 2 marks'; the listening booklet prints this ask on page 3.",
+  "stem": "Dialogue 2. Conversation between Anna and Roberta. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Dialogue 2 — Question 1",
+   "pages": [
+    3
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Dialogue 2 · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-lb2-2",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-0",
+  "conceptId": "animals-does-anna-particularly-like-who",
+  "questionRef": "2010 OL Section LB2 Q2",
+  "questionText": "(i) What animals does Anna particularly like? (ii) Who helped Anna to find the job in Rome?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 5,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "(i) Cats",
+    "marks": 2,
+    "contextNote": "The scheme also prints, for shorter answers: “Abandoned animals (1 mark)”; “Aunt/friend (1 mark)”. Answer in English or Irish."
+   },
+   {
+    "id": "r-2",
+    "kind": "point",
+    "verbatim": "(ii) Her aunt’s friend",
+    "marks": 3
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks; 3 marks'; the listening booklet prints this ask on page 3.",
+  "stem": "Dialogue 2. Conversation between Anna and Roberta. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Dialogue 2 — Question 2",
+   "pages": [
+    3
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Dialogue 2 · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-lb2-3",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-0",
+  "conceptId": "job-that-anna-did-colonia-felina",
+  "questionRef": "2010 OL Section LB2 Q3",
+  "questionText": "(i) Mention one job that Anna did at the Colonia Felina di Torre Argentina. (ii) What does she say about her experience in Rome?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 6,
+  "rows": [
+   {
+    "kind": "anyN",
+    "verbatim": "(i) — The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Brought supplies to the abandoned cats e.g. (blankets, towels, bedding, food and medicines)",
+      "help to feed cats/help the abandoned cats",
+      "worked in the office"
+     ]
+    },
+    "contextNote": "(i): the scheme prints “3. (i) One of” over these answers, “3 marks” beside the last. Answer in English or Irish.",
+    "id": "r-1"
+   },
+   {
+    "kind": "point",
+    "verbatim": "(ii) Interesting and satisfying",
+    "marks": 3,
+    "id": "r-2"
+   }
+  ],
+  "notes": "The scheme prints the tariff as '6 marks'; the listening booklet prints this ask on page 3.",
+  "stem": "Dialogue 2. Conversation between Anna and Roberta. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Dialogue 2 — Question 3",
+   "pages": [
+    3
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Dialogue 2 · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-lb2-4",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-0",
+  "conceptId": "would-roberta-like-after-hearing-about",
+  "questionRef": "2010 OL Section LB2 Q4",
+  "questionText": "What would Roberta like to do after hearing about Anna’s visit to Rome?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "She says she would like go with her.",
+    "marks": 3,
+    "contextNote": "Answer in English or Irish."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '3 marks'; the listening booklet prints this ask on page 3.",
+  "stem": "Dialogue 2. Conversation between Anna and Roberta. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Dialogue 2 — Question 4",
+   "pages": [
+    3
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Dialogue 2 · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-lb3-1",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-0",
+  "conceptId": "city-has-alessio-just-returned-from",
+  "questionRef": "2010 OL Section LB3 Q1",
+  "questionText": "(i) What city has Alessio just returned from? (ii) How many awards has Alessio’s latest film already won?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "(i) Venice / Venezia",
+    "marks": 2,
+    "contextNote": "Answer in English or Irish."
+   },
+   {
+    "id": "r-2",
+    "kind": "point",
+    "verbatim": "(ii) Three",
+    "marks": 1
+   }
+  ],
+  "notes": "The scheme prints the tariff as '3 marks'; the listening booklet prints this ask on page 4.",
+  "stem": "Dialogue 3. Interview with Alessio Santini. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Dialogue 3 — Question 1",
+   "pages": [
+    4
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Dialogue 3 · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-lb3-2",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-0",
+  "conceptId": "where-rino-film-main-character-from",
+  "questionRef": "2010 OL Section LB3 Q2",
+  "questionText": "Where is Rino, the film’s main character, from?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "Naples /Napoli",
+    "marks": 2,
+    "contextNote": "The scheme also prints, for shorter answers: “From the south (1 mark)”. Answer in English or Irish."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks'; the listening booklet prints this ask on page 4.",
+  "stem": "Dialogue 3. Interview with Alessio Santini. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Dialogue 3 — Question 2",
+   "pages": [
+    4
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Dialogue 3 · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-lb3-3",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-0",
+  "conceptId": "important-politics-alessio-his-work",
+  "questionRef": "2010 OL Section LB3 Q3",
+  "questionText": "How important is politics for Alessio in his work?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "Not important at all",
+    "marks": 2,
+    "contextNote": "Answer in English or Irish."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks'; the listening booklet prints this ask on page 4.",
+  "stem": "Dialogue 3. Interview with Alessio Santini. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Dialogue 3 — Question 3",
+   "pages": [
+    4
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Dialogue 3 · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-lb3-4",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-0",
+  "conceptId": "about-rino-iii",
+  "questionRef": "2010 OL Section LB3 Q4",
+  "questionText": "Give three details about Rino. (i) (ii) (iii)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 9,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 3,
+     "perOption": 3,
+     "options": [
+      "Young",
+      "Unemployed",
+      "No money",
+      "Decides to improve his life",
+      "Has a guitar"
+     ]
+    },
+    "contextNote": "Answer in English or Irish."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '9 marks (3+3+3)'; the listening booklet prints this ask on page 4.",
+  "stem": "Dialogue 3. Interview with Alessio Santini. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Dialogue 3 — Question 4",
+   "pages": [
+    4
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Dialogue 3 · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-lb3-5",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-0",
+  "conceptId": "skill-does-alessio-like-his-characters",
+  "questionRef": "2010 OL Section LB3 Q5",
+  "questionText": "What skill does Alessio like his characters to have?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "Play an instrument",
+    "marks": 2,
+    "contextNote": "The scheme also prints, for shorter answers: “Musical (1 mark)”. Answer in English or Irish."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '2 marks'; the listening booklet prints this ask on page 4.",
+  "stem": "Dialogue 3. Interview with Alessio Santini. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Dialogue 3 — Question 5",
+   "pages": [
+    4
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Dialogue 3 · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-lb3-6",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-0",
+  "conceptId": "about-alessio-personal-life",
+  "questionRef": "2010 OL Section LB3 Q6",
+  "questionText": "Give two details about Alessio’s personal life. (i) (ii)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 6,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "He doesn’t like to talk about himself",
+      "He is reserved",
+      "He lives in Milan",
+      "He is married",
+      "He has 2 children"
+     ]
+    },
+    "contextNote": "Answer in English or Irish."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '6 marks (3+3)'; the listening booklet prints this ask on page 4.",
+  "stem": "Dialogue 3. Interview with Alessio Santini. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Dialogue 3 — Question 6",
+   "pages": [
+    4
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Dialogue 3 · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-lb3-7",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-0",
+  "conceptId": "does-alessio-like-his-free-time",
+  "questionRef": "2010 OL Section LB3 Q7",
+  "questionText": "What does Alessio like to do in his free time? (i) (ii)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Passionate about art",
+      "Go to cinema with his family",
+      "Cooks African food ("
+     ]
+    },
+    "contextNote": "The scheme also prints, for shorter answers: “(Cinema 1 mark)”; “(He cooks 1 mark)”. Answer in English or Irish."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '4 marks (2+2)'; the listening booklet prints this ask on page 4.",
+  "stem": "Dialogue 3. Interview with Alessio Santini. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Dialogue 3 — Question 7",
+   "pages": [
+    4
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Dialogue 3 · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-lb3-8",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "L",
+  "topicId": "italian-3-0",
+  "conceptId": "reasons-alessio-going-morocco",
+  "questionRef": "2010 OL Section LB3 Q8",
+  "questionText": "Give two reasons why Alessio is going to Morocco. (i) (ii)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "It’s a lovely place",
+      "Rest",
+      "Do research for his next film",
+      "Find new recipes"
+     ]
+    },
+    "contextNote": "Answer in English or Irish."
+   }
+  ],
+  "notes": "The scheme prints the tariff as '4 marks (2+2)'; the listening booklet prints this ask on page 4.",
+  "stem": "Dialogue 3. Interview with Alessio Santini. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "LISTENING COMPREHENSION TEST",
+   "title": "Dialogue 3 — Question 8",
+   "pages": [
+    4
+   ],
+   "sourceLabel": "Aural Paper",
+   "attribution": "SEC Italian 2010 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+   "presentationNote": "The question page of the listening booklet. Play the recording, then answer."
+  },
+  "audioMaterial": {
+   "kind": "source-audio",
+   "label": "Dialogue 3 · listening",
+   "title": "2010 Italian · Listening Comprehension Test",
+   "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "secFileid": "LC013ZLP017EV.mp3",
+   "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+   "attribution": "© State Examinations Commission.",
+   "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+  }
+ },
+ {
+  "id": "it-2010-ol-c-1-a",
+  "kind": "rubric",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "C",
+  "topicId": "italian-6-3",
+  "conceptId": "informal-writing-30-marks-choose-a-informal-lett",
+  "questionRef": "2010 OL Section C Q1(a)",
+  "questionText": "Informal Writing (30 marks) Choose (a) Informal Letter or (b) Dialogue",
+  "totalMarks": 30,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "INFORMAL WRITING (30 marks)",
+    "(a) E-mail/Letter",
+    "Where marks for content and communication are 8 or less, award no marks for language"
+   ],
+   "criteria": [
+    {
+     "id": "format",
+     "label": "Beginning, opening greeting, ending 5 marks (2+2+1)",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": [
+      "Beginning, opening greeting, ending 5 marks (2+2+1)"
+     ]
+    },
+    {
+     "id": "content",
+     "label": "Content and communication",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": [
+      "Content and communication: 20 marks (4+12+4)",
+      "The following three points should be covered",
+      "1. Say that you can go. (4 marks)",
+      "2. Ask for three details about the party. (12 marks)",
+      "3. Ask for one detail about accommodation. (4 marks)"
+     ]
+    },
+    {
+     "id": "language",
+     "label": "Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": [
+      "Language: 5 marks"
+     ],
+     "bands": [
+      {
+       "label": "0 - 2",
+       "marks": [
+        0,
+        1,
+        2
+       ],
+       "guidance": [
+        "Most verbs incorrect, no correct agreements, many spelling mistakes"
+       ]
+      },
+      {
+       "label": "3 - 4",
+       "marks": [
+        3,
+        4
+       ],
+       "guidance": [
+        "Few verbs wrong, not too many mistakes"
+       ]
+      },
+      {
+       "label": "5",
+       "marks": [
+        5
+       ],
+       "guidance": [
+        "Few mistakes, good accuracy."
+       ]
+      }
+     ],
+     "lowerScale": {
+      "label": "Lower",
+      "maxMarks": 0,
+      "permittedMarks": [
+       0
+      ],
+      "bands": [],
+      "contentCriteria": [
+       "content"
+      ],
+      "contentAtMost": 8,
+      "rule": "Where marks for content and communication are 8 or less, award no marks for language"
+     }
+    }
+   ],
+   "markingGuideNote": "INFORMAL WRITING (30 marks)"
+  },
+  "schemePages": [
+   15,
+   16,
+   17
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION C",
+   "title": "Writing",
+   "pages": [
+    15
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "The task as the examination paper prints it."
+  }
+ },
+ {
+  "id": "it-2010-ol-c-1-b",
+  "kind": "rubric",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "C",
+  "topicId": "italian-6-3",
+  "conceptId": "informal-writing-30-marks-choose-a-informal-lett",
+  "questionRef": "2010 OL Section C Q1(b)",
+  "questionText": "Informal Writing (30 marks) Choose (a) Informal Letter or (b) Dialogue",
+  "totalMarks": 30,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "INFORMAL WRITING (30 marks)",
+    "(b) Dialogue 30 marks",
+    "Where marks for content and communication are 8 or less, award no marks for language"
+   ],
+   "criteria": [
+    {
+     "id": "format",
+     "label": "Dialogue format, beginning, ending 5 marks (2+2+1)",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": [
+      "Dialogue format, beginning, ending 5 marks (2+2+1)"
+     ]
+    },
+    {
+     "id": "content",
+     "label": "Content and communication",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": [
+      "Content and communication: 20 marks (5x4)",
+      "The following five points should be covered",
+      "1 Say what you were doing.",
+      "2 Say what happened.",
+      "3 Ask for help.",
+      "4 Give a description of the rucksack or the thief.",
+      "5 Tell the policeman where you are."
+     ]
+    },
+    {
+     "id": "language",
+     "label": "Language and conversational expressions (5 marks)",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": [
+      "Language and conversational expressions (5 marks)"
+     ],
+     "bands": [
+      {
+       "label": "0 – 2",
+       "marks": [
+        0,
+        1,
+        2
+       ],
+       "guidance": [
+        "Most verbs incorrect, few correct agreements, many spelling",
+        "mistakes"
+       ]
+      },
+      {
+       "label": "3 - 4",
+       "marks": [
+        3,
+        4
+       ],
+       "guidance": [
+        "Few verbs wrong, not too many mistakes"
+       ]
+      },
+      {
+       "label": "5",
+       "marks": [
+        5
+       ],
+       "guidance": [
+        "Few mistakes, good accuracy"
+       ]
+      }
+     ],
+     "lowerScale": {
+      "label": "Lower",
+      "maxMarks": 0,
+      "permittedMarks": [
+       0
+      ],
+      "bands": [],
+      "contentCriteria": [
+       "content"
+      ],
+      "contentAtMost": 8,
+      "rule": "Where marks for content and communication are 8 or less, award no marks for language"
+     }
+    }
+   ],
+   "markingGuideNote": "INFORMAL WRITING (30 marks)"
+  },
+  "schemePages": [
+   15,
+   16,
+   17
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION C",
+   "title": "Writing",
+   "pages": [
+    15
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "The task as the examination paper prints it."
+  }
+ },
+ {
+  "id": "it-2010-ol-c-2",
+  "kind": "rubric",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "C",
+  "topicId": "italian-6-4",
+  "conceptId": "you-intend-to-do-a-language-course-in-siena-duri",
+  "questionRef": "2010 OL Section C Q2",
+  "questionText": "You intend to do a language course in Siena during the summer.\nYou have been asked to fill in the following form.\nWithout using your own name or address, fill in the form below in Italian.",
+  "totalMarks": 22,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "Question 2 FORM-FILLING 22 marks",
+    "Candidates will be penalised for incorrect verbs, incorrect agreements and spelling mistakes"
+   ],
+   "criteria": [
+    {
+     "id": "field-nome",
+     "label": "Nome",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": [
+      "Nome 2 marks"
+     ]
+    },
+    {
+     "id": "field-cognome",
+     "label": "Cognome",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": [
+      "Cognome 2 marks"
+     ]
+    },
+    {
+     "id": "field-data-di-nascita",
+     "label": "Data di nascita",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": [
+      "Data di nascita 2 marks"
+     ]
+    },
+    {
+     "id": "field-luogo-di-nascita",
+     "label": "Luogo di nascita",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [
+      "Luogo di nascita 3 marks"
+     ]
+    },
+    {
+     "id": "field-indirizzo-e-mail",
+     "label": "Indirizzo e-mail",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": [
+      "Indirizzo e-mail 2 marks"
+     ]
+    },
+    {
+     "id": "field-in-che-periodo-ti-piacerebbe-frequentare-il-corso",
+     "label": "In che periodo ti piacerebbe frequentare il corso",
+     "maxMarks": 1,
+     "permittedMarks": [
+      0,
+      1
+     ],
+     "guidance": [
+      "In che periodo ti piacerebbe frequentare il corso 1 mark"
+     ]
+    },
+    {
+     "id": "field-che-tipo-di-alloggio-preferisci",
+     "label": "Che tipo di alloggio preferisci",
+     "maxMarks": 1,
+     "permittedMarks": [
+      0,
+      1
+     ],
+     "guidance": [
+      "Che tipo di alloggio preferisci 1 mark"
+     ]
+    },
+    {
+     "id": "field-che-tipi-di-attivit-ti-piacerebbe-fare-nel-tempo-libero-dopo-le-lezioni",
+     "label": "Che tipi di attività ti piacerebbe fare nel tempo libero dopo le lezioni",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": [
+      "Che tipi di attività ti piacerebbe fare nel tempo libero dopo le lezioni 6 marks (3+3)"
+     ]
+    },
+    {
+     "id": "field-come-vuoi-raggiungere-siena-dall-aeroporto",
+     "label": "Come vuoi raggiungere Siena dall’aeroporto",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [
+      "Come vuoi raggiungere Siena dall’aeroporto 3 marks"
+     ]
+    }
+   ],
+   "markingGuideNote": "Question 2 FORM-FILLING 22 marks"
+  },
+  "schemePages": [
+   15,
+   16,
+   17
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION C",
+   "title": "Writing",
+   "pages": [
+    16
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "The task as the examination paper prints it."
+  }
+ },
+ {
+  "id": "it-2010-ol-c-3",
+  "subjectId": "italian",
+  "level": "ordinary",
+  "year": 2010,
+  "section": "C",
+  "topicId": "italian-6-5",
+  "conceptId": "diary-ilaria-went-to-a-restaurant-with-some-frie",
+  "questionRef": "2010 OL Section C Q3",
+  "questionText": "Diary\nIlaria went to a restaurant with some friends.\nShe wrote about it in her diary but she didn’t write the events in the right order.\nWrite them in the correct order. (In Italian)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 8,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 8,
+     "perOption": 1,
+     "options": [
+      "1. Ieri sera sono andata a cena in pizzeria con alcuni amici",
+      "2. Per il dolce, abbiamo portato una torta di compleanno",
+      "3. Siamo arrivati alla pizzeria intorno alle 21.00",
+      "4. Era il compleanno di Gabriele, che ha compiuto 18 anni",
+      "5. Il cameriere ci ha dato una sala privata",
+      "6. Per antipasto io ho preso una bruschetta e un supplì",
+      "7. Come pizza io ho ordinato una Margherita con rughetta",
+      "8. Alla fine abbiamo pagato il conto, e naturalmente abbiamo offerto la cena a Gabriele"
+     ]
+    },
+    "contextNote": "The scheme prints the order line by line; each line in its place is one mark. The scheme adds: “Order of instructions 2, 3, 4 and 5 are interchangeable”; “6, 7 and 8 must be in sequence”."
+   }
+  ],
+  "notes": "The scheme prices the sequence \"3. Question 3 DIARY 8 marks (8x1 mark)\": one mark for each line in its place.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "SECTION C",
+   "title": "Writing",
+   "pages": [
+    17
+   ],
+   "attribution": "SEC Italian 2010 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "The task as the examination paper prints it, with the eight sentences to put in order."
+  }
  }
 ]

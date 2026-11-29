@@ -786,6 +786,33 @@ def cards(year, level, refuse, row_for, concept_for):
 # a directive) cannot see it. Each option is a cut of the scheme's own line,
 # checked present in the scheme before it is used, never typed.
 OVERRIDES = {
+    # 2010 Ordinary: "One of" lists the reader joined into one answer, splits
+    # it read as one answer, and D3 Q1's "(ii) Three 1 mark" (the dialogue's
+    # printed 32 needs Q1 at 2 + 1), each as printed.
+    (2010, 'ol', 1, 1): {'total': 4, 'points': [('Month: January', 2), ('Year: 2005', 2)]},
+    (2010, 'ol', 1, 2): {'total': 4, 'rows': [
+        {'kind': 'point', 'verbatim': '(i) President', 'marks': 2},
+        {'kind': 'anyN', 'verbatim': '(ii) — The answers the scheme accepts in full', 'marks': None,
+         'group': {'claimMax': 1, 'perOption': 2, 'options': ['Do not go out', 'Keep windows shut']},
+         'contextNote': '(ii): the scheme prints “(ii) One of” over these two answers, “2 marks” beside the second.'}]},
+    (2010, 'ol', 1, 3): {'total': 6, 'rows': [
+        {'kind': 'anyN', 'verbatim': '(i) — The answers the scheme accepts in full', 'marks': None,
+         'group': {'claimMax': 1, 'perOption': 3, 'options': ['People wearing masks', 'Protests', 'Pollution']},
+         'contextNote': '(i): the scheme prints “3. (i) One of” over these three answers, “3 marks” beside the last.'},
+        {'kind': 'point', 'verbatim': '(ii) Once a month', 'marks': 3}]},
+    (2010, 'ol', 1, 4): {'total': 4, 'groups': [3], 'points': [
+        ('To come with her to help', 2), ('distributing leaflets', 1), ('talk to passers by', 1)],
+        'note': ['4. To come with her to help 4 marks (2+1+1)'],
+        'contextNote': ('The scheme prints “4. To come with her to help 4 marks (2+1+1)” over “distributing leaflets” '
+                        'and “talk to passers by”.')},
+    (2010, 'ol', 2, 3): {'total': 6, 'rows': [
+        {'kind': 'anyN', 'verbatim': '(i) — The answers the scheme accepts in full', 'marks': None,
+         'group': {'claimMax': 1, 'perOption': 3, 'options': [
+             'Brought supplies to the abandoned cats e.g. (blankets, towels, bedding, food and medicines)',
+             'help to feed cats/help the abandoned cats', 'worked in the office']},
+         'contextNote': '(i): the scheme prints “3. (i) One of” over these answers, “3 marks” beside the last.'},
+        {'kind': 'point', 'verbatim': '(ii) Interesting and satisfying', 'marks': 3}]},
+    (2010, 'ol', 3, 1): {'total': 3, 'points': [('(i) Venice / Venezia', 2), ('(ii) Three', 1)]},
     # 2010 Higher prices each dialogue on its head, "(4+4+4+4)" and
     # "(4+3+3+7+5+3+4+3)", and marks each answer line on its own: the
     # questions whose lines the reader could not group, as printed.
