@@ -28,6 +28,16 @@ if (typeof window !== 'undefined') {
     keyboardLast = true;
     document.querySelectorAll(`[${QUIET}]`).forEach(el => el.removeAttribute(QUIET));
   }, true);
+  // Focus that arrives without a key (a screen focusing its own heading, a sheet's Close on opening, the
+  // control a closed layer returns to, after a tap or a click) is quiet too: the ring is for the keyboard.
+  // Chrome otherwise draws it when the pressed control has gone before focus moves (area 9 Part 2, kind e).
+  // Fields keep their own focus edge (design/quiet-focus.css).
+  document.addEventListener('focusin', event => {
+    const target = event.target;
+    if (keyboardLast || !(target instanceof HTMLElement) || target.matches('input, textarea, select, [contenteditable="true"]')) return;
+    target.setAttribute(QUIET, '');
+    target.addEventListener('blur', () => target.removeAttribute(QUIET), { once: true });
+  }, true);
 }
 /** For a control that takes focus by itself on arrival (autoFocus): the attribute that keeps its
  *  ring quiet until a key is pressed, or nothing when the student is using the keyboard. */
