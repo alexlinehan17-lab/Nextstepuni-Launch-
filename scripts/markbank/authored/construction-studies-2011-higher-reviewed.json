@@ -1517,7 +1517,7 @@
             "kind": "criterion",
             "verbatim": "Reason - external envelope",
             "marks": 10,
-            "contextNote": "Such as: south and west glazing admits more sunlight and heat; tall windows give deeper penetration; low-e, argon-filled glazing and thermally broken frames keep the heat; walls upgraded to the regulations and every leakage route sealed.",
+            "contextNote": "• As front of house is south facing, increasing glazing to south and west will allow more sunlight and heat into house\n• Tall windows allow deeper heat penetration into room\n• Low-e soft coat glazing to retain heat gained during the day\n• Use high performance thermally broken frames for windows and doors to reduce heat loss\n• Argon or krypton filled double or triple glazed units\n• Thermal performance of walls needs to be up graded to meet current building regulations\n• All air leakage routes need to be taped and sealed ( outlet pipes etc, window and door openings)",
             "permittedMarks": [
               0,
               1,
@@ -1537,7 +1537,7 @@
             "kind": "criterion",
             "verbatim": "Reason - layout",
             "marks": 10,
-            "contextNote": "Such as: living rooms on the sunny south side gain morning and day-long sun; open plan lets heated air move freely; rooflights with a raised ceiling let sunlight in deeper; thermal mass stores the heat.",
+            "contextNote": "• Dining room moved to front /south of house to avail of morning and day long sunshine\n• Open plan on southern elevation to allow free movement of heated air\n• Tiled floor in kitchen area to increase thermal mass\n• Rooflight windows inserted into roof\n• Ceiling raised above rooflights to allow greater sunlight penetration",
             "permittedMarks": [
               0,
               1,
@@ -1785,7 +1785,7 @@
             "kind": "criterion",
             "verbatim": "Reason - external envelope",
             "marks": 10,
-            "contextNote": "Such as: south and west glazing admits more sunlight and heat; tall windows give deeper penetration; low-e, argon-filled glazing and thermally broken frames keep the heat; walls upgraded to the regulations and every leakage route sealed.",
+            "contextNote": "• As front of house is south facing, increasing glazing to south and west will allow more sunlight and heat into house\n• Tall windows allow deeper heat penetration into room\n• Low-e soft coat glazing to retain heat gained during the day\n• Use high performance thermally broken frames for windows and doors to reduce heat loss\n• Argon or krypton filled double or triple glazed units\n• Thermal performance of walls needs to be up graded to meet current building regulations\n• All air leakage routes need to be taped and sealed ( outlet pipes etc, window and door openings)",
             "permittedMarks": [
               0,
               1,
@@ -1805,7 +1805,7 @@
             "kind": "criterion",
             "verbatim": "Reason - layout",
             "marks": 10,
-            "contextNote": "Such as: living rooms on the sunny south side gain morning and day-long sun; open plan lets heated air move freely; rooflights with a raised ceiling let sunlight in deeper; thermal mass stores the heat.",
+            "contextNote": "• Dining room moved to front /south of house to avail of morning and day long sunshine\n• Open plan on southern elevation to allow free movement of heated air\n• Tiled floor in kitchen area to increase thermal mass\n• Rooflight windows inserted into roof\n• Ceiling raised above rooflights to allow greater sunlight penetration",
             "permittedMarks": [
               0,
               1,
@@ -2156,7 +2156,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 4,
-            "contextNote": "Such as: poor workmanship leaving gaps; mortar joints not completely filled.",
+            "contextNote": "• Poor workmanship allowing routes for transmittance of sound\n• There may be gaps in the structure. The mortar joints may not be completely filled",
             "permittedMarks": [
               0,
               1,
@@ -2184,7 +2184,7 @@
             "kind": "criterion",
             "verbatim": "Design detail note",
             "marks": 4,
-            "contextNote": "Such as: a sound insulating panel or extra layers of plasterboard with staggered joints; the party wall carried up and sealed in the attic with mineral wool; gaps sealed; joists not bearing on the party wall.",
+            "contextNote": "• Fig 4.1 (A) shows a sound insulating panel fixed to the party wall. This will reduce the amount of airborne sound that can be transmitted\n• Stagger joints in plasterboard using two layers to prevent sound pathways\n• Fig 4.2 party walls should extend to the roof in the attic space and be sealed with an absorbent material such as mineral wool\n• Air tightness - all gaps to be sealed with tape or a flexible sealant\n• Joists should not bear on the party wall but run parallel to the party wall.\nAny other relevant information",
             "permittedMarks": [
               0,
               1,
@@ -2299,7 +2299,7 @@
             "kind": "criterion",
             "verbatim": "Revised design - note",
             "marks": 4,
-            "contextNote": "Such as: a double stud partition with separate sole and head plates for each side.",
+            "contextNote": "• Double leaf isolated partition reduces the pathways through which sound can travel - see sketch\n• Seperate sole plates and head plates for each side of the partition",
             "permittedMarks": [
               0,
               1,
@@ -2327,7 +2327,7 @@
             "kind": "criterion",
             "verbatim": "Sound insulation principle 1&2",
             "marks": 4,
-            "contextNote": "Such as: mass — more layers of plasterboard; isolation — the two leaves unconnected, with mineral wool; completeness — gaps sealed and the door fitted with an acoustic gasket.",
+            "contextNote": "Mass\n• Increased layers of plasterboard increases the mass of the partition\n• This will reduce the amount of sound - particularly high frquency sound - that will pass through\n• Party wall could be thickened by building another layer on one side\nIsolation\n• Double leaf isolated partition reduces the pathways through which sound can travel - see sketch\n• Seperate sole plates and head plates for each side of the partition\n• Fibrous material such as mineral wool to reduce sound transmittance\nCompleteness\n• Any gaps in the structure will greatly reduce the sound insulating properties of the partition\n• Airtightness, all gaps to be sealed with tape or a flexible sealant.\n• Doors to be well fitted and sealed with an acoustic gasket\n• Rubber seal at bottom of door\nAny other relevant information",
             "permittedMarks": [
               0,
               1,
@@ -2341,7 +2341,7 @@
             "kind": "criterion",
             "verbatim": "Materials used",
             "marks": 4,
-            "contextNote": "Such as: timber studs, plasterboard and mineral wool insulation.",
+            "contextNote": "Timber stud @ 400 mm centres\nPlasterboard\nMineral wool insulation\nSole/Head Plate",
             "permittedMarks": [
               0,
               1,
@@ -2355,7 +2355,7 @@
             "kind": "criterion",
             "verbatim": "Typical dimensions",
             "marks": 4,
-            "contextNote": "Such as: studs 75 × 50 mm at 400 mm centres; 2 × 12.7 mm plasterboard; 60 mm mineral wool on each side.",
+            "contextNote": "Timber stud @ 400 mm centres — 75mm × 50mm\nPlasterboard — 2 × 12.7mm\nMineral wool insulation — 60 mm on each side\nSole/Head Plate — 75mm × 50mm",
             "permittedMarks": [
               0,
               1,
@@ -2588,7 +2588,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 4,
-            "contextNote": "Such as: poor workmanship leaving gaps; mortar joints not completely filled.",
+            "contextNote": "• Poor workmanship allowing routes for transmittance of sound\n• There may be gaps in the structure. The mortar joints may not be completely filled",
             "permittedMarks": [
               0,
               1,
@@ -2616,7 +2616,7 @@
             "kind": "criterion",
             "verbatim": "Design detail note",
             "marks": 4,
-            "contextNote": "Such as: a sound insulating panel or extra layers of plasterboard with staggered joints; the party wall carried up and sealed in the attic with mineral wool; gaps sealed; joists not bearing on the party wall.",
+            "contextNote": "• Fig 4.1 (A) shows a sound insulating panel fixed to the party wall. This will reduce the amount of airborne sound that can be transmitted\n• Stagger joints in plasterboard using two layers to prevent sound pathways\n• Fig 4.2 party walls should extend to the roof in the attic space and be sealed with an absorbent material such as mineral wool\n• Air tightness - all gaps to be sealed with tape or a flexible sealant\n• Joists should not bear on the party wall but run parallel to the party wall.\nAny other relevant information",
             "permittedMarks": [
               0,
               1,
@@ -2644,7 +2644,7 @@
             "kind": "criterion",
             "verbatim": "Revised design - note",
             "marks": 4,
-            "contextNote": "Such as: a double stud partition with separate sole and head plates for each side.",
+            "contextNote": "• Double leaf isolated partition reduces the pathways through which sound can travel - see sketch\n• Seperate sole plates and head plates for each side of the partition",
             "permittedMarks": [
               0,
               1,
@@ -2672,7 +2672,7 @@
             "kind": "criterion",
             "verbatim": "Sound insulation principle 1&2",
             "marks": 4,
-            "contextNote": "Such as: mass — more layers of plasterboard; isolation — the two leaves unconnected, with mineral wool; completeness — gaps sealed and the door fitted with an acoustic gasket.",
+            "contextNote": "Mass\n• Increased layers of plasterboard increases the mass of the partition\n• This will reduce the amount of sound - particularly high frquency sound - that will pass through\n• Party wall could be thickened by building another layer on one side\nIsolation\n• Double leaf isolated partition reduces the pathways through which sound can travel - see sketch\n• Seperate sole plates and head plates for each side of the partition\n• Fibrous material such as mineral wool to reduce sound transmittance\nCompleteness\n• Any gaps in the structure will greatly reduce the sound insulating properties of the partition\n• Airtightness, all gaps to be sealed with tape or a flexible sealant.\n• Doors to be well fitted and sealed with an acoustic gasket\n• Rubber seal at bottom of door\nAny other relevant information",
             "permittedMarks": [
               0,
               1,
@@ -2686,7 +2686,7 @@
             "kind": "criterion",
             "verbatim": "Materials used",
             "marks": 4,
-            "contextNote": "Such as: timber studs, plasterboard and mineral wool insulation.",
+            "contextNote": "Timber stud @ 400 mm centres\nPlasterboard\nMineral wool insulation\nSole/Head Plate",
             "permittedMarks": [
               0,
               1,
@@ -2700,7 +2700,7 @@
             "kind": "criterion",
             "verbatim": "Typical dimensions",
             "marks": 4,
-            "contextNote": "Such as: studs 75 × 50 mm at 400 mm centres; 2 × 12.7 mm plasterboard; 60 mm mineral wool on each side.",
+            "contextNote": "Timber stud @ 400 mm centres — 75mm × 50mm\nPlasterboard — 2 × 12.7mm\nMineral wool insulation — 60 mm on each side\nSole/Head Plate — 75mm × 50mm",
             "permittedMarks": [
               0,
               1,
@@ -3118,7 +3118,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage 1 and discussion",
             "marks": 6,
-            "contextNote": "Such as: each hollow block and its ribs form thermal bridges; no insulation in the block or the wall, so heat is lost.",
+            "contextNote": "• Thermal / cold bridges created with each hollow concrete block – heat loss\n• No insulation in the hollow concrete block itself – heat loss\nAny other relevant information",
             "permittedMarks": [
               0,
               1,
@@ -3150,7 +3150,7 @@
             "kind": "criterion",
             "verbatim": "Recommendation and notes/sketches ( 3 × 2 marks)",
             "marks": 6,
-            "contextNote": "Such as: a 350 mm cavity wall with 100 mm rigid insulation and ties; hollow block filled with insulation and 300 mm external insulation with acrylic render; 225 mm block on flat with 300 mm external insulation; or timber frame with a block outer leaf.",
+            "contextNote": "External Wall Type (a) 350mm block wall with cavity or timber frame - such as\n• External. render - sand and cement.\n• Outer leaf - concrete block\n• Cavity 50mm\n• Insulation rigid - 100mm polystyrene\n• Wall ties\n• Inner leaf concrete block\n• Internal. render – sand/cement\nExternal Wall Type (b)\n• Hollow concrete block filled with rigid insulation\n• Insulation rigid – 300 mm fitted externally\n• External acrylic renders – two coats each c. 3mm\n• Internal render – sand and cement\nExternal Wall Type (c)\n• Concrete block on flat – 225 mm - with rigid insulation fitted externally\n• Insulation rigid 300 mm\n• External acrylic renders – two coats each c.3 mm\n• Internal render – sand and cement\nExternal Wall Type (d)\n• Timber frame with external concrete block\n• External render sand/cement\n• External leaf concrete block\n• Cavity 50 mm and wall ties\n• Sheathing membrane\n• Stud timber 100 – 300mm\n• Insulation fitted full depth of stud\n• Internal plasterboard\nAny other suitable external wall type / details",
             "permittedMarks": [
               0,
               1,
@@ -3366,7 +3366,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage 1 and discussion",
             "marks": 6,
-            "contextNote": "Such as: each hollow block and its ribs form thermal bridges; no insulation in the block or the wall, so heat is lost.",
+            "contextNote": "• Thermal / cold bridges created with each hollow concrete block – heat loss\n• No insulation in the hollow concrete block itself – heat loss\nAny other relevant information",
             "permittedMarks": [
               0,
               1,
@@ -3398,7 +3398,7 @@
             "kind": "criterion",
             "verbatim": "Recommendation and notes/sketches ( 3 × 2 marks)",
             "marks": 6,
-            "contextNote": "Such as: a 350 mm cavity wall with 100 mm rigid insulation and ties; hollow block filled with insulation and 300 mm external insulation with acrylic render; 225 mm block on flat with 300 mm external insulation; or timber frame with a block outer leaf.",
+            "contextNote": "External Wall Type (a) 350mm block wall with cavity or timber frame - such as\n• External. render - sand and cement.\n• Outer leaf - concrete block\n• Cavity 50mm\n• Insulation rigid - 100mm polystyrene\n• Wall ties\n• Inner leaf concrete block\n• Internal. render – sand/cement\nExternal Wall Type (b)\n• Hollow concrete block filled with rigid insulation\n• Insulation rigid – 300 mm fitted externally\n• External acrylic renders – two coats each c. 3mm\n• Internal render – sand and cement\nExternal Wall Type (c)\n• Concrete block on flat – 225 mm - with rigid insulation fitted externally\n• Insulation rigid 300 mm\n• External acrylic renders – two coats each c.3 mm\n• Internal render – sand and cement\nExternal Wall Type (d)\n• Timber frame with external concrete block\n• External render sand/cement\n• External leaf concrete block\n• Cavity 50 mm and wall ties\n• Sheathing membrane\n• Stud timber 100 – 300mm\n• Insulation fitted full depth of stud\n• Internal plasterboard\nAny other suitable external wall type / details",
             "permittedMarks": [
               0,
               1,
@@ -3791,7 +3791,7 @@
             "kind": "criterion",
             "verbatim": "Form of house",
             "marks": 6,
-            "contextNote": "Such as: a narrow plan with south-facing living rooms one room wide; economical use of space with small rooms; a pitched roof giving attic rooms and solar panels at 45°.",
+            "contextNote": "Narrow Plan\n• South facing facade, south facing living areas i.e. kitchen, dining and sitting rooms which are all one room wide gain maximum benefit from sun\n• Reduced demand for heating using fossil fuels reduces costs and CO₂ emissions.\nAny other relevant points\nEconomical Use of Space\n• Kitchen & dining area combined is economical use of space\n• Modest size ground floor bedroom\n• Small rooms conserve heat & reduces fossil fuel / energy requirements\n• Reduced burning of non-renewable energy i.e. fossil fuel\n• Less CO₂ emissions\nAny other relevant points\nPitched Roof\n• Designed to maximise attic space as living area – economy of materials\n• Enables maximum use of attic space - providing two extra bedrooms and bathroom\n• Less materials – less embodied energy less CO₂\n• Enables fitting of solar panels at optimum angle of 45° for maximum efficiency and solar gain\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -3807,7 +3807,7 @@
             "kind": "criterion",
             "verbatim": "Materials and labour",
             "marks": 6,
-            "contextNote": "Such as: local, renewable, naturally durable timber cladding such as larch; less concrete and low-carbon GGBS concrete; local stone and timber; local labour building skills and communities.",
+            "contextNote": "External Wooden Cladding\n• Purposeful design to reduce embodied energy - timber - carbon neutral reduces need for concrete\n• Locally grown timber has less embodied energy less transportation costs\n• Timber species that are sustainable and renewable i.e. capable of being harvested between 25-40 years i.e. from managed forests\n• Some timbers are more naturally durable i.e. European Larch and do not require treatment with chemical preservatives\n• Use of sustainable, renewable, and durable timbers reduce the use of concrete which has a high embodied energy\nAny other relevant points\nConcrete\n• Design shown excludes all round the house footpath\n• Footpath and ramp provided on one narrow end of house - amount of concrete reduced by 66%\n• Concrete made from Portland Cement has high embodied energy\n• Portland cement produces 900Kg of CO₂ emissions for 1000 Kg of cement\n• Ground Granulated Blast furnace Slag/Cement (GGBS ) is manufactured from a waste product produced by the Steel industry – “Slag”\n• Concrete made from GGBS cement has a much lower embodied energy\n• Low Carbon Concrete uses 50% Normal Portland Cement and 50% GGBS cement which reduces the CO₂ emissions\n• By using low carbon concrete in the footpath CO₂ emissions are further reduced\n• While GGBS is imported into Ireland the embodied energy value is still considerably low compared to that required to extract raw material from the landscape and its subsequent manufacturing costs.\n• Low Carbon Concrete has a significantly less damaging impact on the environment.\nAny other relevant points\nLocal Materials\n• The use of locally available materials reduces transport costs, reduces CO₂ emissions and demand for scarce & expensive fossil fuels\n• Stone for hardcore best sourced locally\n• Timbers for roof, partitions, floors to be sourced from a local supplier / sawmill\nAny other relevant points\nLabour\n• The use of locally available labour reduces transport costs and CO₂ emissions\n• Using local labour also encourages the development of skills – both traditional and modern\n• Employing local labour maintains employment and creates sustainable communities\n• Reduces need for imported goods and services, more energy efficient\n• Simple form – the less is the more - can be built from local store of skills – no specialised processes\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -3823,7 +3823,7 @@
             "kind": "criterion",
             "verbatim": "Design for lifetime use",
             "marks": 6,
-            "contextNote": "Such as: universal design — a ramp, 800 mm doors, no ground floor steps, a ground floor bedroom and accessible bathroom, switches at 900–1200 mm.",
+            "contextNote": "• Universal design principles facilitate design for people of all ages and abilities – especially for persons of restricted mobility - temporary and permanent\n• Ramp provides persons with ease of access, wheelchair users, person with pram, buggy, child in arms, shopping, aged - slope 15°\n• Doors wide enough to facilitate wheelchair access – 800 mm min easy to navigate internally\n• No ground floor steps internally, ease of movement and full floor space accessible to all\n• Ground floor bedroom and wheelchair accessible bathroom facilities lifetime use\n• Decking allows easy of outside use in summer\n• Sockets and light switches fixed at lower levels – 900mm – 1200mm\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -4099,7 +4099,7 @@
             "kind": "criterion",
             "verbatim": "Form of house",
             "marks": 6,
-            "contextNote": "Such as: a narrow plan with south-facing living rooms one room wide; economical use of space with small rooms; a pitched roof giving attic rooms and solar panels at 45°.",
+            "contextNote": "Narrow Plan\n• South facing facade, south facing living areas i.e. kitchen, dining and sitting rooms which are all one room wide gain maximum benefit from sun\n• Reduced demand for heating using fossil fuels reduces costs and CO₂ emissions.\nAny other relevant points\nEconomical Use of Space\n• Kitchen & dining area combined is economical use of space\n• Modest size ground floor bedroom\n• Small rooms conserve heat & reduces fossil fuel / energy requirements\n• Reduced burning of non-renewable energy i.e. fossil fuel\n• Less CO₂ emissions\nAny other relevant points\nPitched Roof\n• Designed to maximise attic space as living area – economy of materials\n• Enables maximum use of attic space - providing two extra bedrooms and bathroom\n• Less materials – less embodied energy less CO₂\n• Enables fitting of solar panels at optimum angle of 45° for maximum efficiency and solar gain\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -4115,7 +4115,7 @@
             "kind": "criterion",
             "verbatim": "Materials and labour",
             "marks": 6,
-            "contextNote": "Such as: local, renewable, naturally durable timber cladding such as larch; less concrete and low-carbon GGBS concrete; local stone and timber; local labour building skills and communities.",
+            "contextNote": "External Wooden Cladding\n• Purposeful design to reduce embodied energy - timber - carbon neutral reduces need for concrete\n• Locally grown timber has less embodied energy less transportation costs\n• Timber species that are sustainable and renewable i.e. capable of being harvested between 25-40 years i.e. from managed forests\n• Some timbers are more naturally durable i.e. European Larch and do not require treatment with chemical preservatives\n• Use of sustainable, renewable, and durable timbers reduce the use of concrete which has a high embodied energy\nAny other relevant points\nConcrete\n• Design shown excludes all round the house footpath\n• Footpath and ramp provided on one narrow end of house - amount of concrete reduced by 66%\n• Concrete made from Portland Cement has high embodied energy\n• Portland cement produces 900Kg of CO₂ emissions for 1000 Kg of cement\n• Ground Granulated Blast furnace Slag/Cement (GGBS ) is manufactured from a waste product produced by the Steel industry – “Slag”\n• Concrete made from GGBS cement has a much lower embodied energy\n• Low Carbon Concrete uses 50% Normal Portland Cement and 50% GGBS cement which reduces the CO₂ emissions\n• By using low carbon concrete in the footpath CO₂ emissions are further reduced\n• While GGBS is imported into Ireland the embodied energy value is still considerably low compared to that required to extract raw material from the landscape and its subsequent manufacturing costs.\n• Low Carbon Concrete has a significantly less damaging impact on the environment.\nAny other relevant points\nLocal Materials\n• The use of locally available materials reduces transport costs, reduces CO₂ emissions and demand for scarce & expensive fossil fuels\n• Stone for hardcore best sourced locally\n• Timbers for roof, partitions, floors to be sourced from a local supplier / sawmill\nAny other relevant points\nLabour\n• The use of locally available labour reduces transport costs and CO₂ emissions\n• Using local labour also encourages the development of skills – both traditional and modern\n• Employing local labour maintains employment and creates sustainable communities\n• Reduces need for imported goods and services, more energy efficient\n• Simple form – the less is the more - can be built from local store of skills – no specialised processes\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -4131,7 +4131,7 @@
             "kind": "criterion",
             "verbatim": "Design for lifetime use",
             "marks": 6,
-            "contextNote": "Such as: universal design — a ramp, 800 mm doors, no ground floor steps, a ground floor bedroom and accessible bathroom, switches at 900–1200 mm.",
+            "contextNote": "• Universal design principles facilitate design for people of all ages and abilities – especially for persons of restricted mobility - temporary and permanent\n• Ramp provides persons with ease of access, wheelchair users, person with pram, buggy, child in arms, shopping, aged - slope 15°\n• Doors wide enough to facilitate wheelchair access – 800 mm min easy to navigate internally\n• No ground floor steps internally, ease of movement and full floor space accessible to all\n• Ground floor bedroom and wheelchair accessible bathroom facilities lifetime use\n• Decking allows easy of outside use in summer\n• Sockets and light switches fixed at lower levels – 900mm – 1200mm\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -4947,7 +4947,7 @@
             "kind": "criterion",
             "verbatim": "Factor 1",
             "marks": 3,
-            "contextNote": "Such as: orientation — facing south, within 15° east or west of south.",
+            "contextNote": "Orientation\n• Northern Hemisphere the sun travels across the southern sky, from East to West\n• Panels to be orientated facing South or 15° due East or West of South",
             "permittedMarks": [
               0,
               1,
@@ -5150,7 +5150,7 @@
             "kind": "criterion",
             "verbatim": "Factor 1",
             "marks": 3,
-            "contextNote": "Such as: orientation — facing south, within 15° east or west of south.",
+            "contextNote": "Orientation\n• Northern Hemisphere the sun travels across the southern sky, from East to West\n• Panels to be orientated facing South or 15° due East or West of South",
             "permittedMarks": [
               0,
               1,
@@ -5386,7 +5386,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 6,
-            "contextNote": "Such as: less heat lost through the fabric at critical junctions; better thermal comfort.",
+            "contextNote": "• Prevents heat loss through fabric at critical junctions\n• Improves the thermal comfort of the house\nAny other relevant information",
             "permittedMarks": [
               0,
               1,
@@ -5517,7 +5517,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 6,
-            "contextNote": "Such as: less heat lost through the fabric at critical junctions; better thermal comfort.",
+            "contextNote": "• Prevents heat loss through fabric at critical junctions\n• Improves the thermal comfort of the house\nAny other relevant information",
             "permittedMarks": [
               0,
               1,
@@ -5908,7 +5908,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 4,
-            "contextNote": "Such as: a continuous, controlled supply of fresh air to all rooms; up to 93% of the heat recovered.",
+            "contextNote": "• Continuous supply of the correct volume of fresh air to all rooms\n• 93% of heat in stale air may be recovered and used to preheat incoming air.",
             "permittedMarks": [
               0,
               1,
@@ -5936,7 +5936,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage 1",
             "marks": 4,
-            "contextNote": "Such as: complete dependence on a mechanical, electrical system; filters to replace regularly.",
+            "contextNote": "• Complete dependence on mechanical system for fresh air provision\n• Filters need regular replacement with associated costs",
             "permittedMarks": [
               0,
               1,
@@ -6135,7 +6135,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 4,
-            "contextNote": "Such as: a continuous, controlled supply of fresh air to all rooms; up to 93% of the heat recovered.",
+            "contextNote": "• Continuous supply of the correct volume of fresh air to all rooms\n• 93% of heat in stale air may be recovered and used to preheat incoming air.",
             "permittedMarks": [
               0,
               1,
@@ -6163,7 +6163,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage 1",
             "marks": 4,
-            "contextNote": "Such as: complete dependence on a mechanical, electrical system; filters to replace regularly.",
+            "contextNote": "• Complete dependence on mechanical system for fresh air provision\n• Filters need regular replacement with associated costs",
             "permittedMarks": [
               0,
               1,
@@ -8701,16 +8701,20 @@
     {
       "cardId": "cons-2011-hl-q8-c",
       "priorSha256": "ac95a82e0984f03fa3ed07a48ffb91ef473bbe38b698611025a59a4484b5ff1f",
-      "correctedSha256": "a671ee006c9ce0a961bd3c5877c5c024d3821a68895d2151e9c47c91e883ce9f",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "166c9da5f1a63e7b21b55699950958c4c5c0e0059a61b1c262b42ae902a4f35e",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "a671ee006c9ce0a961bd3c5877c5c024d3821a68895d2151e9c47c91e883ce9f"
+      ]
     },
     {
       "cardId": "cons-2011-hl-q8-complete",
       "priorSha256": "1012c2b8f17933327b980c146830316c99462effbb309f24abdda7dabaa30e91",
-      "correctedSha256": "c2499ed2fdd04968914be2de40478d680ec0811907e7dd3b40afba8c8239a533",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged.",
+      "correctedSha256": "2e34723e6bf38dd5e4d518ee62c0a3ba63e93c2a67943cf41711c0295ca987f3",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
       "supersededSha256": [
-        "67b9a74194d0eeadfec7bfe66099722276ed90f4b98b2c3e1db97d36e663a18f"
+        "67b9a74194d0eeadfec7bfe66099722276ed90f4b98b2c3e1db97d36e663a18f",
+        "c2499ed2fdd04968914be2de40478d680ec0811907e7dd3b40afba8c8239a533"
       ]
     },
     {
@@ -8755,8 +8759,11 @@
     {
       "cardId": "cons-2011-hl-q3-complete",
       "priorSha256": "cb78f6ac14dc991c93d40769ff09fb2115b45e432dd0ca94dc29b4a99dec5fa5",
-      "correctedSha256": "dc5d01c82e3439443dc7e2e064a4e6de0b883bd1abf608b0621e36897a15ded4",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "b8c0e23b7683333178795ee107cc51d4ca5a651c02b99a237414126b6ec0e8a6",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "dc5d01c82e3439443dc7e2e064a4e6de0b883bd1abf608b0621e36897a15ded4"
+      ]
     },
     {
       "cardId": "cons-2011-hl-q4-a",
@@ -8767,8 +8774,11 @@
     {
       "cardId": "cons-2011-hl-q4-complete",
       "priorSha256": "7f184116e8b5a339901dc5409fd896af51077b3c80ccde8d73e4b6299432f0c0",
-      "correctedSha256": "ee766700c8639e8cb862148ea12aff14f1ce1aa5c854b14e2e09ad1303ad4263",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "9a7cc45645aeb7162d19f846f206d24426a6164210fe7fd7d57306a2a724f986",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "ee766700c8639e8cb862148ea12aff14f1ce1aa5c854b14e2e09ad1303ad4263"
+      ]
     },
     {
       "cardId": "cons-2011-hl-q6-a",
@@ -8779,8 +8789,11 @@
     {
       "cardId": "cons-2011-hl-q6-complete",
       "priorSha256": "28cd9b80b0bebe67583c4aefffa733ffd28f10d791011147c3ae685c1376a7ac",
-      "correctedSha256": "55d1033debbba3530805fd9e704660a28143b271dce68ec48f23211d3d91341e",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "e47a13d5d5ec6eeabbe9e812395f0a6bd901d94958d4ad0a542eb7bf319a78e5",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "55d1033debbba3530805fd9e704660a28143b271dce68ec48f23211d3d91341e"
+      ]
     },
     {
       "cardId": "cons-2011-hl-q10-b",
@@ -8791,8 +8804,11 @@
     {
       "cardId": "cons-2011-hl-q10-complete",
       "priorSha256": "0845099de4b52f76f283861c7ce61e71279eabaef7908f58cca687d7bb280280",
-      "correctedSha256": "bc1b5bdcaf9c90acd70bfbedb8389d1b9cce17ceac23b952c182db76e961a56b",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "64b522a720f1e29130c0be4b01a5321670cebdbc51cfe2f0dc046cc7fd16e02b",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "bc1b5bdcaf9c90acd70bfbedb8389d1b9cce17ceac23b952c182db76e961a56b"
+      ]
     },
     {
       "cardId": "cons-2011-hl-q2-b",
@@ -8805,6 +8821,60 @@
       "priorSha256": "a10dfdc673b897271103f072c7942f2e401d163b9a63ac7452aea9dc1eb38025",
       "correctedSha256": "ac8395f7303de9de0817078999e448857ae3069762896647f47cc1f7bf0ffec9",
       "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged."
+    },
+    {
+      "cardId": "cons-2011-hl-q3-b",
+      "priorSha256": "6417abf07768b5d4bc28c6eb926921037cf37fb48adae08a9f4706516593ff6a",
+      "correctedSha256": "d81f335386fcd8e0d727dddd2acd81141af65191fb18c90b4d0abe8191de36ec",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2011-hl-q4-b",
+      "priorSha256": "6db97cca71ddd10e6ec98f557e0c97407afd6de6395e28f4a18329a4bc911c29",
+      "correctedSha256": "da46e0394e26746313c03ee39d4bbf59f76b30694fbcd6b22d5c6fc8a38ebdbf",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2011-hl-q4-c",
+      "priorSha256": "80940e8bcf736327aa8586e9711dec8128e5b759976f2dec7c3ab464337e5050",
+      "correctedSha256": "6af7da0202aa5baaf387733c90858dd0792b0e11527d581115e9c7a950ba28ec",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2011-hl-q5-c",
+      "priorSha256": "88d356dfd314aba5984dd16e3dc1a73b8c1aafb719bd4b5be630d25ec3a5c5f9",
+      "correctedSha256": "9bfc9b526c1d9d495280a11c338cfedf09812f328002f0405f16a41efc5d7036",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2011-hl-q5-complete",
+      "priorSha256": "06acfb3faac18ff95bb89641c4b9f9635e8e7fd75ee6777ad4c44aceafde72dd",
+      "correctedSha256": "2fa1909e19313adc6029c0ededd3dae433bd9d0f1a9c15d0c99e8ab93267e3ed",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2011-hl-q6-b",
+      "priorSha256": "ce07e1bbaa4d59eb15cf3cf5a12b57afc79a82f9a1d53180d085a1f2754e2485",
+      "correctedSha256": "d1b8c2477c5bfe29249d9d7a574c6fe8d263b74ccf370bfad285e2506908cd53",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2011-hl-q9-b",
+      "priorSha256": "24d1432cd4869cdcec96fda10ba6e5289e419a98909860c7d605f46b8a660463",
+      "correctedSha256": "85b14ffe191873f9237b1447a21e2e497818698a13ca2281fd034e96471699d1",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2011-hl-q9-complete",
+      "priorSha256": "8917cd10caf2e17a389539b9778e116b7b8859514a66d208d786aea264143a07",
+      "correctedSha256": "b8591fd2f1b3afd65169abbbcd52eb4fcf6325b91459425aec7322c8be593c65",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2011-hl-q10-c",
+      "priorSha256": "2f55e716c227bf3262206a7b861209a9bb0b746a1fbf2321b5cdacda1fc3fdc0",
+      "correctedSha256": "49af04d3432da54a105158653c13a83120ef6c49a3472fe390123a8eed37caba",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
     }
   ]
 }

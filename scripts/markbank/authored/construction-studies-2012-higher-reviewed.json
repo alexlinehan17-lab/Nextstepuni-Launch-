@@ -704,7 +704,7 @@
             "kind": "criterion",
             "verbatim": "Window",
             "marks": 3,
-            "contextNote": "Such as: a low cill near the toilet for ventilation, with lever handles low on the sash.",
+            "contextNote": "• Low cill height to facilitate opening and closing\n• Located near the toilet for ventilation\n• Lever handles for ease of opening and sited at low level in sash.",
             "permittedMarks": [
               0,
               1,
@@ -717,7 +717,7 @@
             "kind": "criterion",
             "verbatim": "Shower area",
             "marks": 3,
-            "contextNote": "Such as: a flush tray or wet area at least 1000 × 1000 mm; a flip seat; vertical and horizontal 35 mm grab rails; a non-slip floor.",
+            "contextNote": "• Flush finish shower tray or wet shower area with no shower tray\n• Vertical and horizonal grab rails\n• Flip seat (A), 450-500 mm wide\n• Fabric curtin for ease of use\n• Shower recommended minimum 1000 mm × 1000 mm\n• Horizontal and vertical 35 mm diameter grabrails fitted in shower cubicle\n• Non-slip floor covering",
             "permittedMarks": [
               0,
               1,
@@ -730,7 +730,7 @@
             "kind": "criterion",
             "verbatim": "Toilet",
             "marks": 3,
-            "contextNote": "Such as: a fold-up rail on the open side and a fixed rail on the wall at 700 mm; a lever flush; an alarm cord.",
+            "contextNote": "• Fold up grab rail 400 mm long on open side of toilet\n• Fixed grabrail 600 mm long fitted on wall adjacent to toilet fitted at a height of 700 mm from floor\n• Lever type handle fitted to toilet for ease of use\n• Alarm cord/switch in toilet.",
             "permittedMarks": [
               0,
               1,
@@ -743,7 +743,7 @@
             "kind": "criterion",
             "verbatim": "Wash hand basin",
             "marks": 3,
-            "contextNote": "Such as: wall-mounted at 800 mm with knee space beneath; close to the toilet; lever or sensor taps; a 1500 mm turning circle.",
+            "contextNote": "• Wall mouted sink with a clear knee space beneath -fitted at 800mm above floor level\n• Located close to the toilet\n• Lever taps or sensor taps installed for ease of use\n• Sufficient turning circle for wheelchair – Ø 1500 mm",
             "permittedMarks": [
               0,
               1,
@@ -994,7 +994,7 @@
             "kind": "criterion",
             "verbatim": "Window",
             "marks": 3,
-            "contextNote": "Such as: a low cill near the toilet for ventilation, with lever handles low on the sash.",
+            "contextNote": "• Low cill height to facilitate opening and closing\n• Located near the toilet for ventilation\n• Lever handles for ease of opening and sited at low level in sash.",
             "permittedMarks": [
               0,
               1,
@@ -1007,7 +1007,7 @@
             "kind": "criterion",
             "verbatim": "Shower area",
             "marks": 3,
-            "contextNote": "Such as: a flush tray or wet area at least 1000 × 1000 mm; a flip seat; vertical and horizontal 35 mm grab rails; a non-slip floor.",
+            "contextNote": "• Flush finish shower tray or wet shower area with no shower tray\n• Vertical and horizonal grab rails\n• Flip seat (A), 450-500 mm wide\n• Fabric curtin for ease of use\n• Shower recommended minimum 1000 mm × 1000 mm\n• Horizontal and vertical 35 mm diameter grabrails fitted in shower cubicle\n• Non-slip floor covering",
             "permittedMarks": [
               0,
               1,
@@ -1020,7 +1020,7 @@
             "kind": "criterion",
             "verbatim": "Toilet",
             "marks": 3,
-            "contextNote": "Such as: a fold-up rail on the open side and a fixed rail on the wall at 700 mm; a lever flush; an alarm cord.",
+            "contextNote": "• Fold up grab rail 400 mm long on open side of toilet\n• Fixed grabrail 600 mm long fitted on wall adjacent to toilet fitted at a height of 700 mm from floor\n• Lever type handle fitted to toilet for ease of use\n• Alarm cord/switch in toilet.",
             "permittedMarks": [
               0,
               1,
@@ -1033,7 +1033,7 @@
             "kind": "criterion",
             "verbatim": "Wash hand basin",
             "marks": 3,
-            "contextNote": "Such as: wall-mounted at 800 mm with knee space beneath; close to the toilet; lever or sensor taps; a 1500 mm turning circle.",
+            "contextNote": "• Wall mouted sink with a clear knee space beneath -fitted at 800mm above floor level\n• Located close to the toilet\n• Lever taps or sensor taps installed for ease of use\n• Sufficient turning circle for wheelchair – Ø 1500 mm",
             "permittedMarks": [
               0,
               1,
@@ -1315,7 +1315,7 @@
             "kind": "criterion",
             "verbatim": "Discussion - reasons for revised floor layout",
             "marks": 10,
-            "contextNote": "Such as: warm, sunlit, spacious living; the health benefits of natural light; tall windows for winter sun, with shades or brise-soleil against summer overheating.",
+            "contextNote": "• Warm, sunlit, spacious living spaces desired following alteration\n• Health benefits associated with sunlight and natural light\n• Tall windows allow for greater penetration of sunlight in winter\n• Use of shades or brise-soleil to prevent overheating in summer",
             "permittedMarks": [
               0,
               1,
@@ -1335,7 +1335,7 @@
             "kind": "criterion",
             "verbatim": "Discussion - reasons for external wall upgrade",
             "marks": 10,
-            "contextNote": "Such as: external insulation preferred to dry lining, using the thermal mass of the block walls; less condensation with thermal bridges removed; lower costs, fossil fuel use and CO₂.",
+            "contextNote": "• External insulation preferable to internal dry lining\n• Utilise the thermal mass of the block walls\n• Reduced condensation resulting from elimination of thermal bridging\n• Increased economic benefit\n• Reduced dependence on fossil fuels\n• Reduction of CO₂ emissions.",
             "permittedMarks": [
               0,
               1,
@@ -1497,7 +1497,7 @@
             "kind": "criterion",
             "verbatim": "Discussion - reasons for revised floor layout",
             "marks": 10,
-            "contextNote": "Such as: warm, sunlit, spacious living; the health benefits of natural light; tall windows for winter sun, with shades or brise-soleil against summer overheating.",
+            "contextNote": "• Warm, sunlit, spacious living spaces desired following alteration\n• Health benefits associated with sunlight and natural light\n• Tall windows allow for greater penetration of sunlight in winter\n• Use of shades or brise-soleil to prevent overheating in summer",
             "permittedMarks": [
               0,
               1,
@@ -1517,7 +1517,7 @@
             "kind": "criterion",
             "verbatim": "Discussion - reasons for external wall upgrade",
             "marks": 10,
-            "contextNote": "Such as: external insulation preferred to dry lining, using the thermal mass of the block walls; less condensation with thermal bridges removed; lower costs, fossil fuel use and CO₂.",
+            "contextNote": "• External insulation preferable to internal dry lining\n• Utilise the thermal mass of the block walls\n• Reduced condensation resulting from elimination of thermal bridging\n• Increased economic benefit\n• Reduced dependence on fossil fuels\n• Reduction of CO₂ emissions.",
             "permittedMarks": [
               0,
               1,
@@ -1937,7 +1937,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 4,
-            "contextNote": "Such as: a site too small for the tank and percolation area; unsuitable or shallow subsoil percolating too quickly or too slowly.",
+            "contextNote": "• Site not large enough to accommodate the septic tank and percolation area\n• Unsuitable or shallow subsoil, gravels and clays may percolate wastewater too quickly or too slowly\nAny other relevant information",
             "permittedMarks": [
               0,
               1,
@@ -2200,7 +2200,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 4,
-            "contextNote": "Such as: a site too small for the tank and percolation area; unsuitable or shallow subsoil percolating too quickly or too slowly.",
+            "contextNote": "• Site not large enough to accommodate the septic tank and percolation area\n• Unsuitable or shallow subsoil, gravels and clays may percolate wastewater too quickly or too slowly\nAny other relevant information",
             "permittedMarks": [
               0,
               1,
@@ -2622,7 +2622,7 @@
             "kind": "criterion",
             "verbatim": "Passive insulated ground floor with radon barrier Notes",
             "marks": 5,
-            "contextNote": "Such as: 25 mm screed on a 75 mm slab; 250–400 mm expanded polystyrene for U ≤ 0.15 W/m²K; a radon barrier; sand blinding and hardcore; a low-conductivity thermal block in the inner leaf; 300 mm cavity insulation.",
+            "contextNote": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
             "permittedMarks": [
               0,
               1,
@@ -2853,7 +2853,7 @@
             "kind": "criterion",
             "verbatim": "Passive insulated ground floor with radon barrier Notes",
             "marks": 5,
-            "contextNote": "Such as: 25 mm screed on a 75 mm slab; 250–400 mm expanded polystyrene for U ≤ 0.15 W/m²K; a radon barrier; sand blinding and hardcore; a low-conductivity thermal block in the inner leaf; 300 mm cavity insulation.",
+            "contextNote": "• 25 mm fine screed\n• 75 mm floor slab\n• Min 250 mm to 400 mm expanded polystyrene in floor U-value ≤ 0.15W/m²K\n• Radon barrier\n• Sand blinding – 3 to 8 mm diameter\n• Low conductivity thermal block to inner leaf - and tanked\n• 300 mm insulation in cavity of wall.",
             "permittedMarks": [
               0,
               1,
@@ -4560,7 +4560,7 @@
             "kind": "criterion",
             "verbatim": "Strategy plus elaboration 1",
             "marks": 6,
-            "contextNote": "Such as, lighting: smart meters; CFL bulbs using 80% less electricity; task lighting; occupancy sensors; daylight with light-coloured reflective walls.",
+            "contextNote": "Lighting\n• Smart metering to allow people easily see the energy they use\n• Fit Compact Florescence Lamps (CFL) bulbs - use 80% less electricity than an incandescent bulb\n• Use low energy lighting - incandescent lamps will be phased out by 2012.\n• Use task lighting – desk lamp, reading lamp - not full room lighting\n• Fit occupancy sensor lighting, motion sensors-\n• Reduce need for artificial lighting - maximise use of daylight\n• Avoid obstructions and shading at windows\n• Paint walls and ceilings with high reflective paints and of light colour.",
             "permittedMarks": [
               0,
               1,
@@ -4833,7 +4833,7 @@
             "kind": "criterion",
             "verbatim": "Strategy plus elaboration 1",
             "marks": 6,
-            "contextNote": "Such as, lighting: smart meters; CFL bulbs using 80% less electricity; task lighting; occupancy sensors; daylight with light-coloured reflective walls.",
+            "contextNote": "Lighting\n• Smart metering to allow people easily see the energy they use\n• Fit Compact Florescence Lamps (CFL) bulbs - use 80% less electricity than an incandescent bulb\n• Use low energy lighting - incandescent lamps will be phased out by 2012.\n• Use task lighting – desk lamp, reading lamp - not full room lighting\n• Fit occupancy sensor lighting, motion sensors-\n• Reduce need for artificial lighting - maximise use of daylight\n• Avoid obstructions and shading at windows\n• Paint walls and ceilings with high reflective paints and of light colour.",
             "permittedMarks": [
               0,
               1,
@@ -5962,7 +5962,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 5,
-            "contextNote": "Such as: about 75% less energy than a house built to the building regulations; a constant comfortable 20°C all year.",
+            "contextNote": "• low energy consumption - a typical passive house uses 75% less energy than a similar house built to building regulations standards,\n• comfort - passive house construction provides a consistent level of comfort (a constant comfortable temperature of 20°C is maintained all year round),",
             "permittedMarks": [
               0,
               1,
@@ -5992,7 +5992,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage 1",
             "marks": 5,
-            "contextNote": "Such as: a very high standard of workmanship needed from every member of the team.",
+            "contextNote": "• Workmanship - a very high level of workmanship is required on site - every member of the construction team must understand what is required to achieve passive house standard and ensure that their work is of the highest possible standard,\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -6180,7 +6180,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 5,
-            "contextNote": "Such as: about 75% less energy than a house built to the building regulations; a constant comfortable 20°C all year.",
+            "contextNote": "• low energy consumption - a typical passive house uses 75% less energy than a similar house built to building regulations standards,\n• comfort - passive house construction provides a consistent level of comfort (a constant comfortable temperature of 20°C is maintained all year round),",
             "permittedMarks": [
               0,
               1,
@@ -6210,7 +6210,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage 1",
             "marks": 5,
-            "contextNote": "Such as: a very high standard of workmanship needed from every member of the team.",
+            "contextNote": "• Workmanship - a very high level of workmanship is required on site - every member of the construction team must understand what is required to achieve passive house standard and ensure that their work is of the highest possible standard,\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -8733,8 +8733,11 @@
     {
       "cardId": "cons-2012-hl-q2-complete",
       "priorSha256": "fb4f00145d499f3cb8a5cc40533437fcb523ad4c45d39a8e5caadae5dfa88165",
-      "correctedSha256": "fce4b0888c30637d86603bb88e63e938bebd870651f6a56f1fc5224e12eef7fe",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "357b9af261ad3fe5490e4a6f6b85487f17b02f9158b459d2be92d1eba5dfaa72",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "fce4b0888c30637d86603bb88e63e938bebd870651f6a56f1fc5224e12eef7fe"
+      ]
     },
     {
       "cardId": "cons-2012-hl-q4-a",
@@ -8745,8 +8748,11 @@
     {
       "cardId": "cons-2012-hl-q4-complete",
       "priorSha256": "270146d0f8c5f182bf5cf58fff0e055159dd840e76eec850ac30db7f4571c6b9",
-      "correctedSha256": "f49be5588d1f2e01113119e91f4855b8c05f97d100c15de1e6fe17fd1682f5d2",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "cde9a4dd80a571ff1774c25ec2cda61cf84dccf3ae6b3e4a931767ebf125440d",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "f49be5588d1f2e01113119e91f4855b8c05f97d100c15de1e6fe17fd1682f5d2"
+      ]
     },
     {
       "cardId": "cons-2012-hl-q6-a",
@@ -8763,8 +8769,65 @@
     {
       "cardId": "cons-2012-hl-q8-complete",
       "priorSha256": "ff2ee08685f26032e14a72a1e00d4cad0305c92ae6e84fdc412ec84b43121c85",
-      "correctedSha256": "b2303b161fb7ce617bc649caec076b18fce320ec3ec79a6a882f0156d0144449",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "1f5e50edf0d8079b204624c9cf1bb780d958b246cfa47ea6313da9047d6257e8",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "b2303b161fb7ce617bc649caec076b18fce320ec3ec79a6a882f0156d0144449"
+      ]
+    },
+    {
+      "cardId": "cons-2012-hl-q2-c",
+      "priorSha256": "2eed7149b31b0913efe8caffcdf9dd683b5c8cbd614f1f083cd2ec5dce298dca",
+      "correctedSha256": "5510033394e643789d4f0020eb561fd1c33191134bf87511d7c7ed41de190405",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2012-hl-q3-b",
+      "priorSha256": "77694f9b3beb2a70560e24e6e52354c4966ad9227c900951dc9fb91d936b7869",
+      "correctedSha256": "81131c77f09143860d46cf904870b2e9bfe90b913ca0eb7728911473be4919b0",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2012-hl-q3-complete",
+      "priorSha256": "a4d608f1e7b500234d855a7a89642252ee59c45634a2441984db93f28150fc51",
+      "correctedSha256": "1276bcb6af76ff01667de1d3cdf57ae6b169d99417602d77f1583073c6a3294d",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2012-hl-q4-c",
+      "priorSha256": "9c918b3d94a6272f4260095ae22c05d11cf417822c9efbd929879b0c0e985eba",
+      "correctedSha256": "179253a1cb920dcba6599fada859d479a619c6cd8837f0b39278bfbcb510a9ce",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2012-hl-q5-c",
+      "priorSha256": "650ab9d2cd5eca86ccae8f3c6f343f175f966fe85ba7a8d6d95fa40d4e74f4f5",
+      "correctedSha256": "8de04e9429e7a2d850e90266f5617cecd213884a577875bd2623b09d4a968ad2",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2012-hl-q5-complete",
+      "priorSha256": "5d2321409b184db57b5f0e7c1af36504c5b406932b93c9bb9c3bdd634217aed6",
+      "correctedSha256": "7b364bb73debbe3b9fb5ac534ce3e0697949f828ea11856569583b650333e56b",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2012-hl-q8-c",
+      "priorSha256": "ce217786148d30a39ff5fef32840f147372cb6d0a1270eeb94b31421c4e80de5",
+      "correctedSha256": "e509dffd7d8e049ff1d570afcbaad870774c1050c2c52c9f5dd6efa8cf73f72d",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2012-hl-q10-c",
+      "priorSha256": "01ec7e2f26268b7ce88b93ce967c30a9957a61a22e9c068db3ed5acf75378c19",
+      "correctedSha256": "d6e480e36e1122977af2ad7a87276d441fb29a7c55f43d1a2c9efb4057fb6d7c",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2012-hl-q10-complete",
+      "priorSha256": "06048fa5b4dfaa09bf3749a04b276e0d56e00794a9669fcbb630a1cedd897c91",
+      "correctedSha256": "555949a5c4833a84fd7473ebabdc43783ff6d35dccec68c23f0d7f8d05c3e006",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
     }
   ]
 }

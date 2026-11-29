@@ -176,7 +176,7 @@
             "kind": "criterion",
             "verbatim": "Design detail to prevent a thermal/cold bridge at the junction of the concrete floor and the external wall",
             "marks": 3,
-            "contextNote": "Such as: an inner leaf of thermal blocks from the foundation to floor level; the cavity insulation overlapping the floor insulation; perimeter insulation at floor level; a flexible seal between wall and floor.",
+            "contextNote": "• Inner leaf built with thermal blocks k value - 0.20 W/m/K - from foundation to floor level- b\n• Cavity insulation overlaps floor insulation - b1\n• Insert perimeter insulation at floor level - b2\n• Flexible seal between wall and floor",
             "permittedMarks": [
               0,
               1,
@@ -326,7 +326,7 @@
             "kind": "criterion",
             "verbatim": "Design detail to prevent a thermal/cold bridge at the junction of the concrete floor and the external wall",
             "marks": 3,
-            "contextNote": "Such as: an inner leaf of thermal blocks from the foundation to floor level; the cavity insulation overlapping the floor insulation; perimeter insulation at floor level; a flexible seal between wall and floor.",
+            "contextNote": "• Inner leaf built with thermal blocks k value - 0.20 W/m/K - from foundation to floor level- b\n• Cavity insulation overlaps floor insulation - b1\n• Insert perimeter insulation at floor level - b2\n• Flexible seal between wall and floor",
             "permittedMarks": [
               0,
               1,
@@ -436,7 +436,7 @@
             "kind": "criterion",
             "verbatim": "Valid description one",
             "marks": 4,
-            "contextNote": "Such as: carried out by a specialist company registered with SEAI; 22 mm holes drilled through the outer leaf at 800 mm horizontally and 1350 mm vertically, with extra holes at cills and heads.",
+            "contextNote": "• This operation is carried out by specialist companies registered with SEAI and specialise in insulation of houses.\n• Holes of 22mm diameter are drilled through the external leaf\n• These holes are spaced at 800mm horizontally and at 1350mm vertically\n• Extra holes are drilled beneath window cills and above window and door heads. This is to ensure proper filling of the cavity",
             "permittedMarks": [
               0,
               1,
@@ -464,7 +464,7 @@
             "kind": "criterion",
             "verbatim": "Type of insulation",
             "marks": 4,
-            "contextNote": "Such as: polystyrene beads.",
+            "contextNote": "• The insulation in the form of polystyrene bead is then pumped into the cavity",
             "permittedMarks": [
               0,
               1,
@@ -589,7 +589,7 @@
             "kind": "criterion",
             "verbatim": "One advantage",
             "marks": 4,
-            "contextNote": "Such as: less heat loss and lower bills; no interference inside; the floor area unchanged; economical.",
+            "contextNote": "• Reduces the heat loss through walls\n• The house will be warmer and energy bills are reduced\n• Higher U-value\n• No interference with the internal surface of the walls, radiators, sockets etc.\n• The floor area remains the same\n• It is an economical method of improving insulation of an existing wall.",
             "permittedMarks": [
               0,
               1,
@@ -603,7 +603,7 @@
             "kind": "criterion",
             "verbatim": "One disadvantage",
             "marks": 4,
-            "contextNote": "Such as: the cavity is bridged, a problem on exposed sites; damp may cross it; the holes show; the beads may not fill it completely.",
+            "contextNote": "• The cavity is bridged and this may cause problems in exposed sites\n• Damp may travel across the filled cavity\n• The marks of the holes are visible on the external walls\n• The beads may not fill the cavity completely",
             "permittedMarks": [
               0,
               1,
@@ -699,7 +699,7 @@
             "kind": "criterion",
             "verbatim": "Valid detail one",
             "marks": 4,
-            "contextNote": "Such as: glass fibre quilt, 100 mm between the joists and 200–300 mm across them, with a vapour barrier on the warm side and ventilation above.",
+            "contextNote": "• Placing quilt - fibre glass between and over the joists\n• 100mm is placed between the joists\n• 200 - 300mm is then place at right angles and on top of the joists\n• A vapour barrier should be placed on the warm side of the insulation\n• The attic should be ventilated above the insulation",
             "permittedMarks": [
               0,
               1,
@@ -727,7 +727,7 @@
             "kind": "criterion",
             "verbatim": "Type of insulation",
             "marks": 4,
-            "contextNote": "Such as: glass fibre, sheep’s wool, rockwool or cork quilt; blown glass, mineral or cellulose fibre; polystyrene board.",
+            "contextNote": "• Placing quilt - fibre glass between and over the joists\n• Other quilt types that may be used are: sheep wool, rockwool, cork board\n• The materials used are shredded glass fibre, mineral fibre or cellulose fibre\n• Expanded polystyrene board may be used\n• Extruded polystyrene board may be used",
             "permittedMarks": [
               0,
               1,
@@ -741,7 +741,7 @@
             "kind": "criterion",
             "verbatim": "Thickness of insulation",
             "marks": 4,
-            "contextNote": "Such as: 100 mm between the joists and 200–300 mm over them.",
+            "contextNote": "• 100mm is placed between the joists\n• 200 - 300mm is then place at right angles and on top of the joists",
             "permittedMarks": [
               0,
               1,
@@ -852,7 +852,7 @@
             "kind": "criterion",
             "verbatim": "Valid description one",
             "marks": 4,
-            "contextNote": "Such as: carried out by a specialist company registered with SEAI; 22 mm holes drilled through the outer leaf at 800 mm horizontally and 1350 mm vertically, with extra holes at cills and heads.",
+            "contextNote": "• This operation is carried out by specialist companies registered with SEAI and specialise in insulation of houses.\n• Holes of 22mm diameter are drilled through the external leaf\n• These holes are spaced at 800mm horizontally and at 1350mm vertically\n• Extra holes are drilled beneath window cills and above window and door heads. This is to ensure proper filling of the cavity",
             "permittedMarks": [
               0,
               1,
@@ -880,7 +880,7 @@
             "kind": "criterion",
             "verbatim": "Type of insulation",
             "marks": 4,
-            "contextNote": "Such as: polystyrene beads.",
+            "contextNote": "• The insulation in the form of polystyrene bead is then pumped into the cavity",
             "permittedMarks": [
               0,
               1,
@@ -923,7 +923,7 @@
             "kind": "criterion",
             "verbatim": "One advantage",
             "marks": 4,
-            "contextNote": "Such as: less heat loss and lower bills; no interference inside; the floor area unchanged; economical.",
+            "contextNote": "• Reduces the heat loss through walls\n• The house will be warmer and energy bills are reduced\n• Higher U-value\n• No interference with the internal surface of the walls, radiators, sockets etc.\n• The floor area remains the same\n• It is an economical method of improving insulation of an existing wall.",
             "permittedMarks": [
               0,
               1,
@@ -937,7 +937,7 @@
             "kind": "criterion",
             "verbatim": "One disadvantage",
             "marks": 4,
-            "contextNote": "Such as: the cavity is bridged, a problem on exposed sites; damp may cross it; the holes show; the beads may not fill it completely.",
+            "contextNote": "• The cavity is bridged and this may cause problems in exposed sites\n• Damp may travel across the filled cavity\n• The marks of the holes are visible on the external walls\n• The beads may not fill the cavity completely",
             "permittedMarks": [
               0,
               1,
@@ -951,7 +951,7 @@
             "kind": "criterion",
             "verbatim": "Valid detail one",
             "marks": 4,
-            "contextNote": "Such as: glass fibre quilt, 100 mm between the joists and 200–300 mm across them, with a vapour barrier on the warm side and ventilation above.",
+            "contextNote": "• Placing quilt - fibre glass between and over the joists\n• 100mm is placed between the joists\n• 200 - 300mm is then place at right angles and on top of the joists\n• A vapour barrier should be placed on the warm side of the insulation\n• The attic should be ventilated above the insulation",
             "permittedMarks": [
               0,
               1,
@@ -979,7 +979,7 @@
             "kind": "criterion",
             "verbatim": "Type of insulation",
             "marks": 4,
-            "contextNote": "Such as: glass fibre, sheep’s wool, rockwool or cork quilt; blown glass, mineral or cellulose fibre; polystyrene board.",
+            "contextNote": "• Placing quilt - fibre glass between and over the joists\n• Other quilt types that may be used are: sheep wool, rockwool, cork board\n• The materials used are shredded glass fibre, mineral fibre or cellulose fibre\n• Expanded polystyrene board may be used\n• Extruded polystyrene board may be used",
             "permittedMarks": [
               0,
               1,
@@ -993,7 +993,7 @@
             "kind": "criterion",
             "verbatim": "Thickness of insulation",
             "marks": 4,
-            "contextNote": "Such as: 100 mm between the joists and 200–300 mm over them.",
+            "contextNote": "• 100mm is placed between the joists\n• 200 - 300mm is then place at right angles and on top of the joists",
             "permittedMarks": [
               0,
               1,
@@ -1258,7 +1258,7 @@
             "kind": "criterion",
             "verbatim": "Advantage one",
             "marks": 4,
-            "contextNote": "Such as: wood is renewable and cheaper; modern stoves are highly efficient and designed to heat hot water.",
+            "contextNote": "• Wood is renewable and less expensive\n• Modern wood burning stoves are highly efficient\n• Stoves are designed to heat domestic hot water",
             "permittedMarks": [
               0,
               1,
@@ -1405,7 +1405,7 @@
             "kind": "criterion",
             "verbatim": "Advantage one",
             "marks": 4,
-            "contextNote": "Such as: wood is renewable and cheaper; modern stoves are highly efficient and designed to heat hot water.",
+            "contextNote": "• Wood is renewable and less expensive\n• Modern wood burning stoves are highly efficient\n• Stoves are designed to heat domestic hot water",
             "permittedMarks": [
               0,
               1,
@@ -1530,7 +1530,7 @@
             "kind": "criterion",
             "verbatim": "Valid description one",
             "marks": 3,
-            "contextNote": "Such as: the head joined to the two jambs with rebated butt joints, nailed or screwed.",
+            "contextNote": "• The top is joined to the two jambs using a rebated butt joint\n• The head is fitted to the jambs and nailed /screwed together",
             "permittedMarks": [
               0,
               1,
@@ -1662,7 +1662,7 @@
             "kind": "criterion",
             "verbatim": "Valid description one",
             "marks": 3,
-            "contextNote": "Such as: the frame placed in the opening against the lintel, the jambs plumb, with the brace and spacer holding it square.",
+            "contextNote": "• The door frame is placed in the opening\n• The jambs are fitted plumb with the brace and spacer holding it square\n• The frame is fitted up against the lintel",
             "permittedMarks": [
               0,
               1,
@@ -1809,7 +1809,7 @@
             "kind": "criterion",
             "verbatim": "Valid detail one",
             "marks": 3,
-            "contextNote": "Such as: a butt hinge; its position and ends marked on the door edge; a marking gauge set to the width and the leaf thickness.",
+            "contextNote": "• A butt hinge is normally used for this door\n• The position of the hinge is marked on the door edge\n• The width of the hinge is used to set the marking gauge\n• The gauge is also used to mark the thickness of the hinge leaf",
             "permittedMarks": [
               0,
               1,
@@ -1941,7 +1941,7 @@
             "kind": "criterion",
             "verbatim": "Valid description one",
             "marks": 3,
-            "contextNote": "Such as: the head joined to the two jambs with rebated butt joints, nailed or screwed.",
+            "contextNote": "• The top is joined to the two jambs using a rebated butt joint\n• The head is fitted to the jambs and nailed /screwed together",
             "permittedMarks": [
               0,
               1,
@@ -1996,7 +1996,7 @@
             "kind": "criterion",
             "verbatim": "Valid description one",
             "marks": 3,
-            "contextNote": "Such as: the frame placed in the opening against the lintel, the jambs plumb, with the brace and spacer holding it square.",
+            "contextNote": "• The door frame is placed in the opening\n• The jambs are fitted plumb with the brace and spacer holding it square\n• The frame is fitted up against the lintel",
             "permittedMarks": [
               0,
               1,
@@ -2066,7 +2066,7 @@
             "kind": "criterion",
             "verbatim": "Valid detail one",
             "marks": 3,
-            "contextNote": "Such as: a butt hinge; its position and ends marked on the door edge; a marking gauge set to the width and the leaf thickness.",
+            "contextNote": "• A butt hinge is normally used for this door\n• The position of the hinge is marked on the door edge\n• The width of the hinge is used to set the marking gauge\n• The gauge is also used to mark the thickness of the hinge leaf",
             "permittedMarks": [
               0,
               1,
@@ -2352,7 +2352,7 @@
             "kind": "criterion",
             "verbatim": "Method that will help reduce the transmittance of sound through stud partition",
             "marks": 6,
-            "contextNote": "Such as: mineral wool between the studs; acoustic sealing tape at the surrounding walls; acoustic plasterboard or double layers with staggered joints; a double stud partition with acoustic quilt.",
+            "contextNote": "• Fitting rigid, semi-rigid or flexible mineral wool between studs\n• Using acoustic sealing tape between the stud partition and surrounding walls\n• Fitting acoustic plasterboard to the partition\n• Fixing double plasterboard slabs on each side, joints staggered\n• Fitting barrier mats / grommets around openings for pipes\n• Constructing a double stud partition wall with acoustic quilt fitted between the studs\n• Using any other proprietary sound proofing material",
             "permittedMarks": [
               0,
               1,
@@ -2486,7 +2486,7 @@
             "kind": "criterion",
             "verbatim": "Method that will help reduce the transmittance of sound through stud partition",
             "marks": 6,
-            "contextNote": "Such as: mineral wool between the studs; acoustic sealing tape at the surrounding walls; acoustic plasterboard or double layers with staggered joints; a double stud partition with acoustic quilt.",
+            "contextNote": "• Fitting rigid, semi-rigid or flexible mineral wool between studs\n• Using acoustic sealing tape between the stud partition and surrounding walls\n• Fitting acoustic plasterboard to the partition\n• Fixing double plasterboard slabs on each side, joints staggered\n• Fitting barrier mats / grommets around openings for pipes\n• Constructing a double stud partition wall with acoustic quilt fitted between the studs\n• Using any other proprietary sound proofing material",
             "permittedMarks": [
               0,
               1,
@@ -2752,7 +2752,7 @@
             "kind": "criterion",
             "verbatim": "Precaution one",
             "marks": 2,
-            "contextNote": "Such as: dry conditions and double-insulated tools.",
+            "contextNote": "Dry conditions\n• Ensure the work is being carried out in dry conditions\n• Use double insulated tools\n• Electricity and water very dangerous.",
             "permittedMarks": [
               0,
               1,
@@ -2944,7 +2944,7 @@
             "kind": "criterion",
             "verbatim": "Precaution one",
             "marks": 2,
-            "contextNote": "Such as: dry conditions and double-insulated tools.",
+            "contextNote": "Dry conditions\n• Ensure the work is being carried out in dry conditions\n• Use double insulated tools\n• Electricity and water very dangerous.",
             "permittedMarks": [
               0,
               1,
@@ -3129,7 +3129,7 @@
             "kind": "criterion",
             "verbatim": "Valid description one",
             "marks": 4,
-            "contextNote": "Such as: rainwater collected into the gutter from the sloping roof, with stopends at its ends.",
+            "contextNote": "• Rainwater is collected into gutter from sloping roof\n• Stopends prevent rainwater from flowing over the ends of the gutter",
             "permittedMarks": [
               0,
               1,
@@ -3277,7 +3277,7 @@
             "kind": "criterion",
             "verbatim": "Valid description one",
             "marks": 4,
-            "contextNote": "Such as: rainwater flows from the gully through underground piping; the filter traps sediment.",
+            "contextNote": "• Rainwater flows from gully trap to underground piping\n• Filter between gully trap and storage tank traps sediment",
             "permittedMarks": [
               0,
               1,
@@ -3530,7 +3530,7 @@
             "kind": "criterion",
             "verbatim": "Valid description one",
             "marks": 4,
-            "contextNote": "Such as: rainwater collected into the gutter from the sloping roof, with stopends at its ends.",
+            "contextNote": "• Rainwater is collected into gutter from sloping roof\n• Stopends prevent rainwater from flowing over the ends of the gutter",
             "permittedMarks": [
               0,
               1,
@@ -3601,7 +3601,7 @@
             "kind": "criterion",
             "verbatim": "Valid description one",
             "marks": 4,
-            "contextNote": "Such as: rainwater flows from the gully through underground piping; the filter traps sediment.",
+            "contextNote": "• Rainwater flows from gully trap to underground piping\n• Filter between gully trap and storage tank traps sediment",
             "permittedMarks": [
               0,
               1,
@@ -3873,7 +3873,7 @@
             "kind": "criterion",
             "verbatim": "Valid reason one",
             "marks": 4,
-            "contextNote": "Such as: conserving the existing wooden frames for environmental reasons; keeping the original features, style, character and workmanship.",
+            "contextNote": "• Conserve existing wooden frames for environmental reasons\n• Retain original features / style / character / workmanship",
             "permittedMarks": [
               0,
               1,
@@ -4274,7 +4274,7 @@
             "kind": "criterion",
             "verbatim": "Valid reason one",
             "marks": 4,
-            "contextNote": "Such as: conserving the existing wooden frames for environmental reasons; keeping the original features, style, character and workmanship.",
+            "contextNote": "• Conserve existing wooden frames for environmental reasons\n• Retain original features / style / character / workmanship",
             "permittedMarks": [
               0,
               1,
@@ -5651,8 +5651,11 @@
     {
       "cardId": "cons-2010-ol-q1-complete",
       "priorSha256": "c729b26ba55bb230d72efa0254974611671996d0899befa44e3352f3ca9546ae",
-      "correctedSha256": "afb3f9276aae0fe55a484ceae06f2f09b33afb39430c293d25614a47c92a50f3",
-      "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged."
+      "correctedSha256": "8ef18ac2d6066d9305a5d4e10db6fa699f660e7704b2de888a2fd18307e4e24a",
+      "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "afb3f9276aae0fe55a484ceae06f2f09b33afb39430c293d25614a47c92a50f3"
+      ]
     },
     {
       "cardId": "cons-2010-ol-q3-a",
@@ -5663,8 +5666,11 @@
     {
       "cardId": "cons-2010-ol-q3-complete",
       "priorSha256": "2ddbdb0913d8eb03157ae7eaee28d15cc19261a4f7868de9f52c78a09ece47f7",
-      "correctedSha256": "63c231aadd73963f6003d53505ad4e88364acbef4b39eaaa2de80ba6083aea18",
-      "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged."
+      "correctedSha256": "a3aa433c8d5a6e558938e0ba7c30499db11af315a2dfd88a79e571b122c6ebee",
+      "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "63c231aadd73963f6003d53505ad4e88364acbef4b39eaaa2de80ba6083aea18"
+      ]
     },
     {
       "cardId": "cons-2010-ol-q5-a",
@@ -5675,8 +5681,119 @@
     {
       "cardId": "cons-2010-ol-q5-complete",
       "priorSha256": "1600e65c70ef55011951cf74b1a5c6202b2696e6bb5ec8a854536e78aa3f32de",
-      "correctedSha256": "6c304e91136334dbbb863b4ac8175864be1611ec388f025cf54089db0de54a59",
-      "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged."
+      "correctedSha256": "c765a422b75e7630d11f0792776c85e00a0fbb34a0f704d0c0f0a67474578a7a",
+      "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "6c304e91136334dbbb863b4ac8175864be1611ec388f025cf54089db0de54a59"
+      ]
+    },
+    {
+      "cardId": "cons-2010-ol-q1-b",
+      "priorSha256": "31f82ce73eb892f94432ca78577d58aac4578f43e1589e094b0d115bb0127606",
+      "correctedSha256": "407ec00cee267c7cbd00492717af8fb1b0eede234669a93c39e1e45ed5132ffd",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q2-a",
+      "priorSha256": "4af1630641c371ba1701b8a2fc0d38cc67a54dde110e1fe29a965d8dc3321730",
+      "correctedSha256": "c9aac567d62b99eb2dc7090705656ced658ccb7a026e4129d67bb4d90bb522ae",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q2-b",
+      "priorSha256": "897bee98c4bd21246c295bb02a91b8e841107431d1492372ac0583a03ca006c7",
+      "correctedSha256": "941d5385f070a20c3bb5755aec855f9bccb00df7fda44570c545fe7eabc5b111",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q2-c",
+      "priorSha256": "b5a07e252825a99a68eb902104901dd28d111807b278577ab91aa269d8d943dd",
+      "correctedSha256": "35de69fc3a5cbb2a046bf856ca025483662a8d5bce16b8845e8f20a3a983d621",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q2-complete",
+      "priorSha256": "c4c2135a58f3a55ed6f78db92bc5b513436a953452a1e615a6f082d28940c748",
+      "correctedSha256": "c13f3f13216396b01ea02e100267670eae3dfe4c8a1dc08c11bd204419a9832a",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q3-b",
+      "priorSha256": "fa7c2ae244022e488364a19dd84739a95630f71924030d589fd80861fdcd69fc",
+      "correctedSha256": "58e6c100d28582bd54cfa6b0a3fba365df36f09f555970211eca4022d40dea22",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q4-a",
+      "priorSha256": "33d53b0d14594c5a8678305717687e71babff3b9aa8e9ed8efb7956488db0e8a",
+      "correctedSha256": "85beca493f69fd4c1bc3c673d731fc1874b40e66d020c00fcf8c48afd4d2faec",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q4-b",
+      "priorSha256": "eafc0761e2ade163854b1cd3eb0b4e14999a0dd07cf197ec3b67d52900e38956",
+      "correctedSha256": "8bf52f5b7c6a9f2e8b8660c2ca00016328e74a192a30d2dc6e70581a74ea58b1",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q4-c",
+      "priorSha256": "ffa25ac35a4ee3c933d536b5c354f5773c222e7055457a389b3ebe7db3623e54",
+      "correctedSha256": "f496048ca04d2d8a5278ecebbf6ecb03b8b17df2d560fa897badf1f75441465c",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q4-complete",
+      "priorSha256": "d3e817318cf249fdd389d1a7f1d5634eb7cfc07190a6c50607a36a5b96309ec1",
+      "correctedSha256": "3a4088dc60fd8d4bba5df25910a66a66a1657c85f3558e0d9135fb3026cef3a1",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q5-b",
+      "priorSha256": "d9c5f9f5652a22786e7f9e573aaab3d794ec4e031256ab23d4f320f7e23d1cf1",
+      "correctedSha256": "bd821e5684cd0b603ec3faf188b453fe1c7049e92b9aeaaeda581cb1908a05ff",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q6-b",
+      "priorSha256": "bb2ab5f83e6c0aecdb5486d3f3c067745738bd1ba78d154e9a72692abb29322e",
+      "correctedSha256": "6582a24600dcaefe58b704009050b2e6f40be25b11bbc9ceaa8ee017e3f3396e",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q6-complete",
+      "priorSha256": "096dd8a8e786d6650138d4be335fd92ab0afaced334c71a4869796817fa9fd8d",
+      "correctedSha256": "44e577395577e3d4aa42ee125a304af65eefd96dc09c9102a5fcd81e8715e230",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q7-a",
+      "priorSha256": "2689aecc57ca9f9cc01874445e1fb3404fcfcf73d9e2f55955076a50cc872ae7",
+      "correctedSha256": "ad48631eb45889798142f3985c65fa96f98ceab77cfd474b57d7401f80aaee2b",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q7-b",
+      "priorSha256": "732db6cecb5751e3e4824b81192cb274798efaef0fe6ad24bf3a36918c6ded0c",
+      "correctedSha256": "507d2d7a1e573422663a662af89d11dd8636aaa4ca01432339bbf7f7b10408a0",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q7-complete",
+      "priorSha256": "3b0f209e0447234ce0c01b9b93567dfc9c222da4a6e7d436be96655046cb40d5",
+      "correctedSha256": "ad8e31f80d77ce50271ca4bdaf464879d0dbf91e16ff5e0655f08cd82aaa00c6",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q9-a",
+      "priorSha256": "02f55d2796e9d0bf9f689a2f44810d7a2abf8cc00aca5a995819271f8fbdb5cb",
+      "correctedSha256": "e351eb8a2d1b031ab755d5c5137cb8d8cf51935950962beaf25f9222120e0c4b",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2010-ol-q9-complete",
+      "priorSha256": "b0f0d2f32637510153b5b44055797ac26007ebce440c9ccb76779134cf9dcc55",
+      "correctedSha256": "03fa6a1cff7b152a2b81831d417a37d0d7179b389148cd4429e6601e516d4a76",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
     }
   ]
 }

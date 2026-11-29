@@ -1943,7 +1943,7 @@
             "kind": "criterion",
             "verbatim": "Notes",
             "marks": 4,
-            "contextNote": "Such as: brick and slates in keeping with the house; the same pitch so eaves and ridge lines align; matching window proportions; or a deliberate contrast — a flat roof with larch cladding, or a zinc-clad dormer in a hipped roof.",
+            "contextNote": "• Brick integrated into the façade in keeping with the existing material pallet of the house.\n• The same pitch used on the extension as on the main house so that eaves and ridge lines are consistent.\n• Roof finished with slates similar to the existing house.\n• Front pitch similar to existing front facade integrated into new proposal.\n• Window openings and proportions similar in size to the rest of the house.\n• Large windows on south facing walls.\n• No window(s) on gable wall so as not to overlook neighbouring buildings and gardens.\n• Flat roof design on extension to distinguish between existing and new builds.\n• Larch cladding external finish on extension to differentiate the new design from existing.\n• Dormer extension with zinc cladding around the window. It is not as imposing as full two storey uses less materials. The design reflects the time that is was built in and is not trying to copy past design trends.\n• Dormer window with large vertical aspect to take advantage of southern vista of the house position.\n• Hip roof design so a dormer window can be installed into the roof to allow more natural light into the extension.\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -2267,7 +2267,7 @@
             "kind": "criterion",
             "verbatim": "Notes",
             "marks": 4,
-            "contextNote": "Such as: brick and slates in keeping with the house; the same pitch so eaves and ridge lines align; matching window proportions; or a deliberate contrast — a flat roof with larch cladding, or a zinc-clad dormer in a hipped roof.",
+            "contextNote": "• Brick integrated into the façade in keeping with the existing material pallet of the house.\n• The same pitch used on the extension as on the main house so that eaves and ridge lines are consistent.\n• Roof finished with slates similar to the existing house.\n• Front pitch similar to existing front facade integrated into new proposal.\n• Window openings and proportions similar in size to the rest of the house.\n• Large windows on south facing walls.\n• No window(s) on gable wall so as not to overlook neighbouring buildings and gardens.\n• Flat roof design on extension to distinguish between existing and new builds.\n• Larch cladding external finish on extension to differentiate the new design from existing.\n• Dormer extension with zinc cladding around the window. It is not as imposing as full two storey uses less materials. The design reflects the time that is was built in and is not trying to copy past design trends.\n• Dormer window with large vertical aspect to take advantage of southern vista of the house position.\n• Hip roof design so a dormer window can be installed into the roof to allow more natural light into the extension.\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -10314,8 +10314,11 @@
     {
       "cardId": "cons-2019-hl-q3-complete",
       "priorSha256": "40f79f9f84bd47f9e506f6b419decce4e4a00141303e071b96610d3cceab55de",
-      "correctedSha256": "c881fd6ff96dd968dbc9b9cfe7c231033eae36a3e765fda1a72aece60dc0c66c",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "9b4896c84e0fc9e20671824d6e01a40c651903b7bb7b9eb717f46e0713b8185b",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "c881fd6ff96dd968dbc9b9cfe7c231033eae36a3e765fda1a72aece60dc0c66c"
+      ]
     },
     {
       "cardId": "cons-2019-hl-q4-complete",
@@ -10385,6 +10388,12 @@
       "priorSha256": "b71ed96d9a737ff2fdb4f88e6ccb124c07c3ea0932fbd19757dc7e2d7ea7d303",
       "correctedSha256": "1c62bb6826e9d0c9b9c89fc1a30603bd391b7cb65ef092d4cf38b47663853a78",
       "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+    },
+    {
+      "cardId": "cons-2019-hl-q3-c",
+      "priorSha256": "57129be6a30aa14852d8e49dfb50e89adfda741e5cf6039ad41e6da73aa49684",
+      "correctedSha256": "b98da70c6e904b290a88820e20743d731960ac413f97f1b7c5a4a4c361ffe1f8",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
     }
   ]
 }

@@ -2101,7 +2101,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1 (point 3 marks, discussion 3 marks)",
             "marks": 6,
-            "contextNote": "Such as: phased upgrading as finance allows, without a large loan; time for research between stages.",
+            "contextNote": "• Allows for phased upgrading as finance becomes available, not huge initial costs\n• Can be done through savings, prevents large loan and interest repayments\n• Allows time for research between upgrades",
             "permittedMarks": [
               0,
               1,
@@ -2181,7 +2181,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage 1 (point 3 marks, discussion 3 marks)",
             "marks": 6,
-            "contextNote": "Such as: disruption over a long period; hard to keep momentum while living in the house.",
+            "contextNote": "• Upgrading disruptive over long period, workers coming and going over number of years\n• Difficult to maintain momentum over time, especially while living in house",
             "permittedMarks": [
               0,
               1,
@@ -2513,7 +2513,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1 (point 3 marks, discussion 3 marks)",
             "marks": 6,
-            "contextNote": "Such as: phased upgrading as finance allows, without a large loan; time for research between stages.",
+            "contextNote": "• Allows for phased upgrading as finance becomes available, not huge initial costs\n• Can be done through savings, prevents large loan and interest repayments\n• Allows time for research between upgrades",
             "permittedMarks": [
               0,
               1,
@@ -2593,7 +2593,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage 1 (point 3 marks, discussion 3 marks)",
             "marks": 6,
-            "contextNote": "Such as: disruption over a long period; hard to keep momentum while living in the house.",
+            "contextNote": "• Upgrading disruptive over long period, workers coming and going over number of years\n• Difficult to maintain momentum over time, especially while living in house",
             "permittedMarks": [
               0,
               1,
@@ -5083,7 +5083,7 @@
             "kind": "criterion",
             "verbatim": "Design consideration 1",
             "marks": 6,
-            "contextNote": "Such as: dual-flush cisterns cutting a 10–14 litre flush to 4–6 litres; rain or grey water to flush toilets; a displacement device in the cistern.",
+            "contextNote": "• The use of rainwater /grey water to flush toilets\n• A standard flush of 10 -14 litres can be reduced to 4-6 litres in modern cisterns\n• Use a displacement device - hippo bag -in water cistern\n• Change to dual flush cisterns.",
             "permittedMarks": [
               0,
               1,
@@ -5403,7 +5403,7 @@
             "kind": "criterion",
             "verbatim": "Design consideration 1",
             "marks": 6,
-            "contextNote": "Such as: dual-flush cisterns cutting a 10–14 litre flush to 4–6 litres; rain or grey water to flush toilets; a displacement device in the cistern.",
+            "contextNote": "• The use of rainwater /grey water to flush toilets\n• A standard flush of 10 -14 litres can be reduced to 4-6 litres in modern cisterns\n• Use a displacement device - hippo bag -in water cistern\n• Change to dual flush cisterns.",
             "permittedMarks": [
               0,
               1,
@@ -5845,7 +5845,7 @@
             "kind": "criterion",
             "verbatim": "Sound insulating principle 1",
             "marks": 6,
-            "contextNote": "Such as: isolation — separating surfaces so voids break the sound path; mass — denser materials insulate better.",
+            "contextNote": "Isolation:\n• This usually involves the separating of surfaces of a wall or partition\n• Discontinuity of construction where voids or cavities are created will reduce the transmittance of sound.\nMass:\n• This relates to the mass law, which states that the sound insulation of a wall is proportional to its mass per unit area\n• The more dense a material is, the better its sound insulating properties will be.",
             "permittedMarks": [
               0,
               1,
@@ -6091,7 +6091,7 @@
             "kind": "criterion",
             "verbatim": "Sound insulating principle 1",
             "marks": 6,
-            "contextNote": "Such as: isolation — separating surfaces so voids break the sound path; mass — denser materials insulate better.",
+            "contextNote": "Isolation:\n• This usually involves the separating of surfaces of a wall or partition\n• Discontinuity of construction where voids or cavities are created will reduce the transmittance of sound.\nMass:\n• This relates to the mass law, which states that the sound insulation of a wall is proportional to its mass per unit area\n• The more dense a material is, the better its sound insulating properties will be.",
             "permittedMarks": [
               0,
               1,
@@ -6343,7 +6343,7 @@
             "kind": "criterion",
             "verbatim": "Notes",
             "marks": 7,
-            "contextNote": "Such as: the glazed façade facing south, within 30° of the east–west axis; one room deep with no rooms on the sunless north; spacing to avoid overshadowing.",
+            "contextNote": "• glazed facade not more than 30° off the East/West axis\n• long glazed facade on East/West axis – facing South\n• house one room in depth ideally, to maximise solar gain – no rooms on the sunless North\n• to prevent overshadowing, spacing from other houses 1.5 to 2.5 times height of building – for 2 to 4 storey buildings 25 – 30 metres between buildings – urban street width of 25 to 30 metres.",
             "permittedMarks": [
               0,
               1,
@@ -6485,7 +6485,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1 for overheating",
             "marks": 4,
-            "contextNote": "Such as: no overhang, balcony or brise-soleil shading the windows; too much south glazing.",
+            "contextNote": "• Inadequate or no over-shading of windows – no roof overhang, balcony nor brise-soleil\n• large amounts of south facing glazing resulting in too much solar heat gain",
             "permittedMarks": [
               0,
               1,
@@ -6701,7 +6701,7 @@
             "kind": "criterion",
             "verbatim": "Notes",
             "marks": 7,
-            "contextNote": "Such as: the glazed façade facing south, within 30° of the east–west axis; one room deep with no rooms on the sunless north; spacing to avoid overshadowing.",
+            "contextNote": "• glazed facade not more than 30° off the East/West axis\n• long glazed facade on East/West axis – facing South\n• house one room in depth ideally, to maximise solar gain – no rooms on the sunless North\n• to prevent overshadowing, spacing from other houses 1.5 to 2.5 times height of building – for 2 to 4 storey buildings 25 – 30 metres between buildings – urban street width of 25 to 30 metres.",
             "permittedMarks": [
               0,
               1,
@@ -6751,7 +6751,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1 for overheating",
             "marks": 4,
-            "contextNote": "Such as: no overhang, balcony or brise-soleil shading the windows; too much south glazing.",
+            "contextNote": "• Inadequate or no over-shading of windows – no roof overhang, balcony nor brise-soleil\n• large amounts of south facing glazing resulting in too much solar heat gain",
             "permittedMarks": [
               0,
               1,
@@ -9458,14 +9458,20 @@
     {
       "cardId": "cons-2014-hl-q4-a",
       "priorSha256": "010e56d6eb24b54705267886eb43cf159fc0254c78982f3ed8d8cc8baa30f49e",
-      "correctedSha256": "fa61251aceb2a12fc04af85a870cee5ef6fc48fe8404bba4ac63c7807551e821",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "dd74e23b619ae291b851421ad646eddc4dc283bad3a6888357e5ab9396eeca3d",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "fa61251aceb2a12fc04af85a870cee5ef6fc48fe8404bba4ac63c7807551e821"
+      ]
     },
     {
       "cardId": "cons-2014-hl-q4-complete",
       "priorSha256": "d2af17463ffe2498b5f1612e83b6d199ffc88c1b2ca69e5bf10ce202304ee780",
-      "correctedSha256": "765a24669829f2a4b620b8b7ebf3c0cc060301cc08c477f3e5e1f749bb86f48c",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "91bcecd38888ea37fedc6f3a33ce109edb7cb7728fa201fdc9987c6de4896d38",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "765a24669829f2a4b620b8b7ebf3c0cc060301cc08c477f3e5e1f749bb86f48c"
+      ]
     },
     {
       "cardId": "cons-2014-hl-q6-c",
@@ -9533,8 +9539,11 @@
     {
       "cardId": "cons-2014-hl-q8-complete",
       "priorSha256": "f340f53aa86755a4db373dfbb5757928a3141ae7e47346726043012923b513d7",
-      "correctedSha256": "ddb624710e039ba7a64be953e264f1fdd576fa836a9bc6c2937ac93846a13c5e",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "31bc96f3d6bdd0d5a3d09a7221b13e7e2cb3253ae9035991e4af3fb8d835e3fa",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "ddb624710e039ba7a64be953e264f1fdd576fa836a9bc6c2937ac93846a13c5e"
+      ]
     },
     {
       "cardId": "cons-2014-hl-q9-b",
@@ -9545,20 +9554,47 @@
     {
       "cardId": "cons-2014-hl-q9-complete",
       "priorSha256": "770e5a760d79bb1fa05fa633f49240ad0d80dbf19e363ea695bd8b2cfb49a826",
-      "correctedSha256": "85278d6568c76f331199e3f595dc0b924aebf78f24b082cf0591a7894929c55c",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "efeee44ef96d23228670db0af3dcdccc2b19e757cdec273cdf8add1cd87ef0ef",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "85278d6568c76f331199e3f595dc0b924aebf78f24b082cf0591a7894929c55c"
+      ]
     },
     {
       "cardId": "cons-2014-hl-q10-c",
       "priorSha256": "8aaec7bb30e7baedf76659a1344a9b214bc27bb84c8c9657d22acd280a284ed8",
-      "correctedSha256": "d3d1de845eb25c06daacd8c0bd034219a4b2c6d464adfe17f7c91a138fef2986",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "3596569d7efc89dbd754a2107bb71fbf8b1258b5b974f13c549a54b0635ac568",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "d3d1de845eb25c06daacd8c0bd034219a4b2c6d464adfe17f7c91a138fef2986"
+      ]
     },
     {
       "cardId": "cons-2014-hl-q10-complete",
       "priorSha256": "4bed138084113100b60e502af1e7308bd4820b192d31b018c68d5d744c015dc2",
-      "correctedSha256": "739e04da9424fa3ce3f9673a4653c2ffe94ea45efc48a61b6d2d977b7abd97ae",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "0a4fd83705f81702aee4f4b6e222cd0431fce6a4ab9179f143e22829092efec7",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "739e04da9424fa3ce3f9673a4653c2ffe94ea45efc48a61b6d2d977b7abd97ae"
+      ]
+    },
+    {
+      "cardId": "cons-2014-hl-q8-c",
+      "priorSha256": "0ac008715bf5d369776b9f860209b20222c74a900ba4aa0144235b5c1381dd39",
+      "correctedSha256": "3243e1045ddb0ba84d6350f25513026719c07fee871a2cf2f7e56dc9b6fc9d82",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2014-hl-q9-c",
+      "priorSha256": "cf9c5c49d00a46832621e29b1e488ba950477b70ce0a0265dadbfe7f5b6d712e",
+      "correctedSha256": "a7d224111caae9a6ec0f4fefa8f6a67bdd2f4e43cc6b81fdb8fa969e375b4825",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2014-hl-q10-b",
+      "priorSha256": "f9bed159ca4d09a40b836cdfb762f15de5d05711c995414881c3544fe762e35b",
+      "correctedSha256": "3919bd9d5857518c2374e9d1c62eb7c2a8eb94c8dea5d893ab17d789cc413563",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
     }
   ]
 }

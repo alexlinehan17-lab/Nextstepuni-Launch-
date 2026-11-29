@@ -38,7 +38,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why the attic space is chosen as the first area to be insulated.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "Such as: the greatest heat loss, up to 30%, is through the roof; the most effective way to save energy.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "• The greatest heat loss is through the roof, up to 30% of heat is lost\n• Most effective way to save energy inside the home", permittedMarks: [0,1,2,3,4,5] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason two", marks: 5, contextNote: "A second, different reason. Such as: relatively easy for the home owner; lower bills, a better BER and a warmer house; the tank and pipes there must be insulated anyway.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -126,7 +126,7 @@ export const CARDS: SecCard[] = [
     questionText: "On the same sketch, show also the pipework necessary to connect the solar collector on the roof to the cylinder.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "solar", kind: "criterion", verbatim: "Valid details", marks: 4, contextNote: "Such as: a solar controller; 22 mm flow from the panel to the cylinder and 22 mm return; a pump and isolator on the return; an expansion vessel and pressure release valve.", permittedMarks: [0,1,2,3,4] },
+    { id: "solar", kind: "criterion", verbatim: "Valid details", marks: 4, contextNote: "• Solar controller\n• 22 mm flow from solar panel to cylinder\n• 22 mm return from cylinder to solar panel\n• Pump and isolator located on the return\n• Expansion vessel and pressure release valve.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -169,7 +169,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of including a solar collector to provide domestic hot water for a house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 3, contextNote: "Such as: lower energy bills for hot water; low running costs once installed.", permittedMarks: [0,1,2,3] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 3, contextNote: "• Energy bills for hot water are reduced\n• Once installed running costs are low", permittedMarks: [0,1,2,3] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 3, contextNote: "A second, different advantage. Such as: less CO₂ from fossil fuels; an independent source of energy; helps slow climate change.", permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
@@ -213,7 +213,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why it is necessary to apply for planning permission to build the sunspace shown.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason one", marks: 6, contextNote: "Such as: a legal requirement when changing the front elevation of a house; it informs the public.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason one", marks: 6, contextNote: "• It is a legal requirement when changing the front elevation of a house\n• Planning permission informs the public about the development", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason two", marks: 6, contextNote: "A second, different reason. Such as: it controls height, shape, design and location; prevents an unsafe sunspace; ensures it blends with its surroundings.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -301,7 +301,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one reason why the planning authority allows the public to view all planning documents after a planning application is submitted.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "reason", kind: "criterion", verbatim: "Reason", marks: 8, contextNote: "Such as: residents must be aware of developments in their environment; anyone can view the plans and object or make a submission; a legal requirement; the process is clear and transparent.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "reason", kind: "criterion", verbatim: "Reason", marks: 8, contextNote: "• Residents of an area must be made aware of any developments being undertaken in their environment\n• Any person can view the plans submitted and lodge a planning objection\n• It is a legal requirement\n• People may object to the development or make a submission on the proposed work\n• It ensures that the planning process is clear and transparent for all.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -476,7 +476,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe briefly one method of providing a surface finish to the plasterboard prior to painting.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 5, contextNote: "Such as: boards screwed with all edges supported; scrim to internal corners; or joints and angles taped and filled.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 5, contextNote: "• Plasterboards are fixed to the studs with all edges supported and screwed\n• Reinforce internal corners with scrim\n• Tape and fill all joints and internal angles", permittedMarks: [0,1,2,3,4,5] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 5, contextNote: "A second, different step. Such as: a skim coat with a steel float for a smooth finish; or joint filler smoothed with a sponge; allowed to dry before painting.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -520,7 +520,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two features of the design that ensure the garden room is eco-friendly.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "feature-1", kind: "criterion", verbatim: "Design feature one", marks: 4, contextNote: "Such as: renewable wood grown in Ireland for the walls and patio; a water butt collecting rainwater.", permittedMarks: [0,1,2,3,4] },
+    { id: "feature-1", kind: "criterion", verbatim: "Design feature one", marks: 4, contextNote: "• Water butt used to collect rainwater\n• Suitable woods for cladding are grown in Ireland", permittedMarks: [0,1,2,3,4] },
     { id: "feature-2", kind: "criterion", verbatim: "Design feature two", marks: 4, contextNote: "A second, different feature. Such as: large glazing for solar gain with a roof overhang against overheating; a permeable surface around the room.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -652,7 +652,7 @@ export const CARDS: SecCard[] = [
     questionText: "On a separate annotated sketch, show one method that would help reduce the transmittance of sound through the stud partition.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "detail", kind: "criterion", verbatim: "Valid detail", marks: 4, contextNote: "Such as: mineral wool or glass fibre quilt between the studs; two layers of plasterboard with staggered joints; acoustic board on battens; staggered studs; resilient channels and sealed gaps.", permittedMarks: [0,1,2,3,4] },
+    { id: "detail", kind: "criterion", verbatim: "Valid detail", marks: 4, contextNote: "• Filling the space between the studs with mineral wool or fibre glass quilt will give some reduction in airborne sound.\n• Two layers of 12.5 mm plasterboards or one plasterboard and acoustic board fitted to both sides of the studs. Joints should be staggered, taped and sealed. This helps reduce airborne sound.\n• Fitting acoustic board or insulation board with battens and 12.5 mm plasterboard to both sides of the studs. This helps reduce impact and airborne sound.\n• Staggered stud construction with mineral wool or fibre glass insulation between them.\n• Applying two layers of sound isolation padding tape to every second exposed stud\n• Fixing drywall metal channel with sound isolation mounting clips to the studs. The panels are then screwed to the channel in the normal manner\n• The gaps at the ceiling, walls and floor are sealed with acoustical caulk\n• Black foam tape is used to seal around the door.\nAny other detail that complies with the building regulations", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     ],
     sourceMaterial: {
@@ -921,7 +921,7 @@ export const CARDS: SecCard[] = [
     { id: "sketch", kind: "criterion", verbatim: "How the inner leaf is insulated - Sketches", marks: 10, contextNote: "Sketches showing the inner leaf (5) and its insulation (5), as in the scheme’s model sketch.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"inner-leaf","verbatim":"inner leaf","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"insulation","verbatim":"insulation","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     { id: "notes", kind: "criterion", verbatim: "How the inner leaf is insulated - Notes", marks: 8, contextNote: "Two valid details, 4 each. Such as: insulation placed between the uprights; structural sheeting board fixed to the uprights for rigidity; a breather membrane; the airtightness/vapour barrier on the warm side; insulated plasterboard fitted inside.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
-    { id: "type-thickness", kind: "criterion", verbatim: "Type and thickness of insulation", marks: 4, contextNote: "Such as: blown cellulose, sheep’s wool, fibreglass, woodfibre, cork, mineral fibre batts or spray foam, at least 200 mm thick.", permittedMarks: [0,1,2,3,4] },
+    { id: "type-thickness", kind: "criterion", verbatim: "Type and thickness of insulation", marks: 4, contextNote: "Type of insulation\n• Blown cellulose insulation.\n• Sheep wool, fibreglass, woodfibre, cork board, rockwool,\n• Mineral fibre batts – rockwool, Gutex insulation\n• Extruded polystyrene – batts fitted between joists\n• Expanded polystyrene – pearl insulation\n• Spray foam insulation – water or polyurethane based.\nThickness of insulation\n• Thickness of insulation used is at least 200mm.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -964,7 +964,7 @@ export const CARDS: SecCard[] = [
     questionText: "List two advantages of insulating the inner leaf of the wall.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 6, contextNote: "Such as: less heat lost; the most effective way to save energy; better thermal comfort.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 6, contextNote: "• Insulation reduces the heat loss\n• Most effective way to save energy inside the home\n• Ensures better thermal comfort for occupants", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 6, contextNote: "A second, different advantage. Such as: lower energy bills; a better U-value and BER; a warmer house of higher value.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -1050,7 +1050,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of using a solar panel to provide hot water for a dwelling house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 4, contextNote: "Such as: lower energy bills; low running costs once installed.", permittedMarks: [0,1,2,3,4] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 4, contextNote: "• Energy bills for hot water are reduced\n• Once installed running costs are low", permittedMarks: [0,1,2,3,4] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 4, contextNote: "A second, different advantage. Such as: less CO₂ from burning fossil fuels; an eco-friendly source of energy.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -1093,7 +1093,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why waste should be kept to a minimum on a construction site.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "Such as: waste is a safety hazard to trip over or fall on workers; a managed site reduces accidents.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "• Waste is a potential safety hazard – can fall over it, can fall down on a worker\n• Well managed site reduces the risk of accidents", permittedMarks: [0,1,2,3,4,5] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason two", marks: 5, contextNote: "A second, different reason. Such as: good for the environment; landfill is scarce; it lowers the cost of the building and of disposal.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -1224,7 +1224,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why safety signs must be displayed at the entrance to a construction site, as shown.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "Such as: signs are needed wherever a potential hazard exists; they alert people to the dangers on site.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "• Safety signs must be used wherever a potential hazard exists\n• Safety signs alert people to the dangers on a construction site", permittedMarks: [0,1,2,3,4,5] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason two", marks: 5, contextNote: "A second, different reason. Such as: they remind everyone of Health and Safety; they show machinery, heights and trenches on site; they remind workers and visitors to wear hard hats, hi-vis and correct footwear.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -1311,7 +1311,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two specific safety precautions that should be observed when using electric power tools on a construction site.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "precaution-1", kind: "criterion", verbatim: "Specific safety precaution one", marks: 5, contextNote: "Such as: check that all leads are in good condition and replace damaged ones; use the correct transformer for outdoor connections.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "precaution-1", kind: "criterion", verbatim: "Specific safety precaution one", marks: 5, contextNote: "• Check to make sure that all electrical leads are in good condition\n• Damaged leads are very dangerous and should be replaced\n• Use the correct transformer with proper outdoor connections", permittedMarks: [0,1,2,3,4,5] },
     { id: "precaution-2", kind: "criterion", verbatim: "Specific safety precaution two", marks: 5, contextNote: "A second, different precaution. Such as: never in wet conditions; only skilled, trained operators; CE-marked, double-insulated tools; eye and ear protection.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -1357,7 +1357,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "sketch", kind: "criterion", verbatim: "Valid details", marks: 4, contextNote: "A sketch of the strutting between the joists, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: herringbone strutting of wood, tightened between the joists; or metal bridging.", permittedMarks: [0,1,2,3,4] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Herringbone bridging/strutting - Wood\n• Struts are made of wood\n• The struts fit firmly and are tightened between the joists\n• The struts are easily fitted between the joists\n• This method uses less wood\n• Allows easy access for electrical cables and plumbing between the joists\n• Strengthens floor joists\n• Tied and wedged to adjacent walls.\nHerringbone bridging/strutting - Metal\n• Metal webbing/bridging used between joists\n• The struts are fitted similar to wooden struts.", permittedMarks: [0,1,2,3,4] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different detail. Such as: solid strutting staggered for nailing, the same height as the joists, at mid-span, tied and wedged to the walls.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -1401,8 +1401,8 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage and one disadvantage of converting an attic to provide additional bedroom accommodation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "Such as: cheaper than a ground floor extension; no extra ground space; may not need planning permission with roof lights to the rear; better insulation and lower bills.", permittedMarks: [0,1,2,3,4] },
-    { id: "disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 4, contextNote: "Such as: difficult to get the head height; may compromise the roof structure; disruption during the work; hard to meet the building regulations in older houses.", permittedMarks: [0,1,2,3,4] },
+    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "• Attic conversion usually costs less than ground floor extension\n• Extra insulation required in attic, improves thermal performance of house – lower energy bills\n• May not need planning permission, if roof lights are kept to rear\n• Unlike ground extension no extra ground space is necessary – not extending the original footprint", permittedMarks: [0,1,2,3,4] },
+    { id: "disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 4, contextNote: "• Can be difficult to get the required head height\n• May compromise the structural element of the existing roof\n• There is disruption to the household while the conversion is taking place\n• In older houses attic conversion may be difficult\n• May be difficult to meet building regulations with regard to habitable spaces in attic conversions.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1447,7 +1447,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "sketch", kind: "criterion", verbatim: "Valid details", marks: 4, contextNote: "Sketches of the decking fixed to the joists, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: boards laid starting next to the house with a 6 mm gap between them for drainage and expansion.", permittedMarks: [0,1,2,3,4] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "• Lay the decking boards on the joists starting next to the house\n• Allow a space of 6mm between each board\n• This allows for drainage and expansion in wet weather", permittedMarks: [0,1,2,3,4] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different detail. Such as: pilot holes drilled and stainless steel screws used, more secure than nails; the board ends fixed first, then every joist between.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -1491,8 +1491,8 @@ export const CARDS: SecCard[] = [
     questionText: "Recommend a suitable applied finish to preserve the external decking. Using notes and freehand sketches, describe the steps involved in preparing the wood and in applying the recommended applied finish.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "finish", kind: "criterion", verbatim: "Suitable applied finish", marks: 4, contextNote: "Such as: an oil-based varnish or stain; deck oil or deck stain; deck paint.", permittedMarks: [0,1,2,3,4] },
-    { id: "step-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: the surface cleaned, with white spirit or, for a water-based finish, a damp cloth.", permittedMarks: [0,1,2,3,4] },
+    { id: "finish", kind: "criterion", verbatim: "Suitable applied finish", marks: 4, contextNote: "• A wide range of oil based varnish/stain finishes is available for decking surfaces\n• Finishes are supplied under headings such as Deck oil, Deck stain or Deck paint\nAny other suitable finish", permittedMarks: [0,1,2,3,4] },
+    { id: "step-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "• The surface is cleaned\n• The surface may be cleaned using white spirit\n• If using water based finish use a damp cloth to clean the surface", permittedMarks: [0,1,2,3,4] },
     { id: "step-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different step. Such as: the finish applied with a brush or cloth in two or three coats, each left to dry.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     ],
@@ -1627,7 +1627,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "sketch", kind: "criterion", verbatim: "Valid details", marks: 4, contextNote: "A large sketch of the tongue-and-groove joint between two boards.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "Such as: closes the gap between boards; draught-proofs the floor.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "• The joint closes the gap between the boards\n• The joint helps to draught proof the floor", permittedMarks: [0,1,2,3,4,5] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 5, contextNote: "A second, different advantage. Such as: strengthens the floor; the gap stays closed if the boards shrink; secret nailing through the tongue.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -1713,7 +1713,7 @@ export const CARDS: SecCard[] = [
     questionText: "An external patio has many advantages for the occupants of a dwelling house. Discuss two advantages of having an external patio, as shown.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "Such as: extends the area of the house; a level surface for people with mobility issues; an open play area for children.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "• It extends the area of the house\n• Provides a level surface for people with mobility issues\n• Patio provides an open external play area for children", permittedMarks: [0,1,2,3,4,5] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 5, contextNote: "A second, different advantage. Such as: a place to eat and relax outdoors; close to nature; adds to the value of the house.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -1800,7 +1800,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage of using a wood-burning stove to heat water for the house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 7, contextNote: "Such as: wood is renewable and less expensive; modern stoves are highly efficient; trees reabsorb the CO₂ released; it supplements other heating as fossil fuels dwindle.", permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 7, contextNote: "• Wood is renewable and less expensive\n• Modern wood burning stoves are highly efficient\n• Trees will almost re-absorb as much CO₂ released by burning wood\n• Wood burning stoves can supplement other forms of central heating\n• The world supply of fossil fuels is dwindling making wood burning stoves a viable option", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1843,7 +1843,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one environmental reason why a strip foundation is considered the most suitable foundation for this house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 5, contextNote: "Such as: minimum ground area and excavation; less machinery and fuel.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 5, contextNote: "• The foundation uses minimum ground area\n• Less machinery used. Less fuel used", permittedMarks: [0,1,2,3,4,5] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 5, contextNote: "A second, different detail of the reason. Such as: the least concrete, aggregate and steel; easy to set out, construct, fill and level.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -1930,7 +1930,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage of storing rainwater in an underground tank.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Such as: no space taken in small sites; less algae from daylight and temperature swings; no unsightly tank; water stays cool and does not freeze; larger storage.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "• Underground tanks take up no space in small sites\n• They can be placed under lawns or driveways\n• These tanks reduce the risk of algae growth caused by daylight and fluctuations in temperature\n• Aboveground rainwater tanks can be look unsightly\n• Underground water is at a constant temperature and will not freeze in cold weather\n• Underground tanks are usually larger and store more water.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2060,9 +2060,9 @@ export const CARDS: SecCard[] = [
     questionText: "On your sketch show clearly the steps to be followed in applying a surface finish to the insulation. Specify the materials to be used for the surface finish.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "step-1", kind: "criterion", verbatim: "Valid step one", marks: 4, contextNote: "Such as: the fixing heads filled with base coat; a base coat of acrylic plaster applied to the insulation.", permittedMarks: [0,1,2,3,4] },
+    { id: "step-1", kind: "criterion", verbatim: "Valid step one", marks: 4, contextNote: "• The heads of the fixings are filled with the base coat\n• A base coat of acrylic plaster A is applied to the surface of the insulation S", permittedMarks: [0,1,2,3,4] },
     { id: "step-2", kind: "criterion", verbatim: "Valid step two", marks: 4, contextNote: "A second, different step. Such as: reinforcing mesh pressed into the wet plaster, also around openings; a further coat before the finish.", permittedMarks: [0,1,2,3,4] },
-    { id: "finish", kind: "criterion", verbatim: "Surface finish", marks: 4, contextNote: "Such as: a final acrylic coat applied with a steel trowel, in a range of colours; proprietary finishes such as brick effect.", permittedMarks: [0,1,2,3,4] },
+    { id: "finish", kind: "criterion", verbatim: "Surface finish", marks: 4, contextNote: "• The final acrylic coat D is then applied using a steel trowel\n• The finish is available in a range of colours\n• Other proprietary finishes are available such as with a brick effect.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     ],
     sourceMaterial: {
@@ -2149,9 +2149,9 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and freehand sketches, describe one design feature of each of the above safety items that helps to protect the worker from injury.",
     tariffModel: {"kind":"fixed"}, totalMarks: 17,
     rows: [
-    { id: "vest", kind: "criterion", verbatim: "High-visibility vest Design feature", marks: 3, contextNote: "Such as: fluorescent orange or yellow for daytime visibility; reflective strips that retro-reflect artificial light at night.", permittedMarks: [0,1,2,3] },
-    { id: "footwear", kind: "criterion", verbatim: "Protective footwear Design feature", marks: 3, contextNote: "Such as: a steel toe cap against falling objects; a mid-sole plate against punctures; a strengthened heel against turning the ankle.", permittedMarks: [0,1,2,3] },
-    { id: "helmet", kind: "criterion", verbatim: "Safety helmet Design feature", marks: 3, contextNote: "Such as: a high-density shell against falling and protruding objects; a nylon harness that absorbs the impact and spreads the force.", permittedMarks: [0,1,2,3] },
+    { id: "vest", kind: "criterion", verbatim: "High-visibility vest Design feature", marks: 3, contextNote: "• The high visibility vest is made of a bright colour\n• The colour gives easy recognition\n• Fluorescent/bright orange and fluorescent/bright yellow are the traditional colours for high-visibility vest\n• The fluorescent material achieves visibility during the brighter part of the day\n• It has vertical and horizontal reflective strips\n• The reflective strips are designed to be seen during the darker hours of the day\n• To be effective the strips require some form of artificial light\n• This creates a retro-reflection.", permittedMarks: [0,1,2,3] },
+    { id: "footwear", kind: "criterion", verbatim: "Protective footwear Design feature", marks: 3, contextNote: "• The safety boots provide extra safety for workers on the site\n• They are of sturdy, durable construction\n• This helps protect the foot\n• The steel toe cap A protects the toes from falling objects\n• Steel, aluminium and plastic toe caps are currently used\n• A mid sole plate B is used to protect the sole from punctures below\n• The material of the sole protects from corrosive substances\n• The heel is further strengthened for added protection\n• Heel caps are made from card, bonded leather, thermoplastic foil or thermoplastic rubber\n• The heel cap offers protection against turning on the ankle\n• The inside of the footwear is padded to give comfort to wearer’s feet.", permittedMarks: [0,1,2,3] },
+    { id: "helmet", kind: "criterion", verbatim: "Safety helmet Design feature", marks: 3, contextNote: "• The helmet is made of sturdy material and protects the head from falling objects\n• The helmet also protects the head from protruding objects\n• The shell S of the helmet is usually made from high density polyethylene, thermoplastic or fibreglass\n• The nylon harness H is the assembly that provides a means of maintaining the helmet in position on the user's head\n• The harness absorbs the kinetic energy within the shell during impact\n• This spreads the force evenly over the head\n• Some helmets have a sweatband.", permittedMarks: [0,1,2,3] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     ],
     sourceMaterial: {
@@ -2197,7 +2197,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "sketch", kind: "criterion", verbatim: "Draw given sketch", marks: 4, contextNote: "The given house and underground tank sketched.", permittedMarks: [0,1,2,3,4] },
     { id: "pipework", kind: "criterion", verbatim: "Necessary pipework on sketch", marks: 4, contextNote: "Pipework from the gutters and downpipes through a gully trap and filter to the tank.", permittedMarks: [0,1,2,3,4] },
-    { id: "labels", kind: "criterion", verbatim: "Labels and typical sizes", marks: 4, contextNote: "Such as: 125 mm eaves gutter; 65 mm offset bends and downpipe; gully trap with leaf filter; 100 mm underground pipes; filter with overflow; underground tank and overflow pipe.", permittedMarks: [0,1,2,3,4] },
+    { id: "labels", kind: "criterion", verbatim: "Labels and typical sizes", marks: 4, contextNote: "• 125 mm eaves gutter\n• 65 mm offset bends\n• Gully trap with filter for leaves\n• 100 mm underground pipe to filter\n• Filter with overflow pipe\n• 100 mm underground pipe from filter to underground tank", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     ],
     sourceMaterial: {
@@ -2241,10 +2241,10 @@ export const CARDS: SecCard[] = [
     questionText: "The stored rainwater is used for flushing a toilet. Show, using notes and freehand sketches, the pipework and pump necessary to take the water from the underground tank to a storage tank in the attic. Show also how to connect the toilet cistern to the storage tank in the attic. Include the necessary valves.",
     tariffModel: {"kind":"fixed"}, totalMarks: 24,
     rows: [
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: a 12 mm suction pipe with a floating filter; a pump with a power supply raising the water to the attic tank.", permittedMarks: [0,1,2,3,4] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "• 12 mm suction pipe with floating filter\n• Pump, with power supply, to pump rainwater from underground tank to storage tank in the attic", permittedMarks: [0,1,2,3,4] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different detail. Such as: a 12 mm pipe through a filter to a tank of at least 230 litres; a 12 mm pipe to the toilet cistern.", permittedMarks: [0,1,2,3,4] },
     { id: "pump", kind: "criterion", verbatim: "Pipework and pump on sketch", marks: 4, contextNote: "The pipework and pump shown from the underground tank to the attic tank.", permittedMarks: [0,1,2,3,4] },
-    { id: "valves", kind: "criterion", verbatim: "Valves shown on sketch", marks: 4, contextNote: "Such as: a stop valve and a control valve.", permittedMarks: [0,1,2,3,4] },
+    { id: "valves", kind: "criterion", verbatim: "Valves shown on sketch", marks: 4, contextNote: "• Stop valve\n• Control valve", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     ],
     sourceMaterial: {
@@ -2288,7 +2288,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show, using notes and freehand sketches, how the blockwork over the opening is typically supported.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: a prestressed concrete lintel, 100 mm wide and 65 mm thick, bearing on mortar on both sides of the opening.", permittedMarks: [0,1,2,3,4] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "• The pre-stressed concrete lintel is a method used to support the blockwork\n• The concrete lintel rests on opposite sides of the opening\n• The width of the lintel is 100mm with a thickness of 65mm\n• The lintel is set on mortar at both ends", permittedMarks: [0,1,2,3,4] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different detail. Such as: a bearing of 100 mm at each end; blockwork built up at the ends and over the lintel, with smaller blocks to bring the courses level; a reinforced concrete or steel lintel instead.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketches: excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
     ],
@@ -2333,8 +2333,8 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage and one disadvantage of applying an external system of insulation to the walls of a house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 5, contextNote: "Such as: lower energy bills and heat loss; a better BER and U-value; no loss of internal floor area; an improved appearance.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 5, contextNote: "Such as: expensive; window cills, downpipes, fascia and soffit may need altering; the finish needs maintenance.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 5, contextNote: "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete", permittedMarks: [0,1,2,3,4,5] },
+    { id: "disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 5, contextNote: "• It is an expensive method of adding insulation to a house\n• Changes are made to window cills to avoid cold bridge effect\n• Rainwater downpipes must be refitted\n• Fascia an soffit may need to be relocated\n• Maintenance is needed.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2467,9 +2467,9 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and freehand sketches show one suitable method of applying an external insulation system to the wall. Specify the typical thickness of the insulation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "Such as: a stainless-steel track fixed to the wall at DPC level, the first row of boards resting on it, fixed with a proprietary adhesive.", permittedMarks: [0,1,2,3,4] },
+    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "• A stainless-steel track is fitted to the external wall at DPC level\n• The first row of insulation boards B is put in place resting on the track\n• The boards are fixed in place using a special proprietary adhesive C", permittedMarks: [0,1,2,3,4] },
     { id: "description-2", kind: "criterion", verbatim: "Valid description two", marks: 4, contextNote: "A second, different step. Such as: further rows staggered; stainless steel fixings drilled through each board into the wall, about seven per square metre.", permittedMarks: [0,1,2,3,4] },
-    { id: "thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 4, contextNote: "Such as: a minimum of 200 mm.", permittedMarks: [0,1,2,3,4] },
+    { id: "thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 4, contextNote: "• Minimum thickness of insulation used is 200 mm.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     ],
     sourceMaterial: {
@@ -2513,7 +2513,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage of fitting glazed double doors between the sitting room and the dining room.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "Such as: the doors open up the area and make the rooms feel bigger; daylight shared between both rooms; a private, quiet area when closed; wheelchair access between the rooms.", permittedMarks: [0,1,2,3,4] },
+    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "• The double doors open up the area\n• More space available\n• Make the rooms feel bigger\n• They create a private area when needed\n• They create a quiet area as required\n• People arriving into one section will be visible\n• Allows sunlight / daylight into the both rooms\n• Allows wheelchair accessibility between both rooms.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2556,7 +2556,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one disadvantage of fitting glazed double doors between the sitting room and the dining room.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 4, contextNote: "Such as: glazed areas can be dangerous; a larger area is harder to heat; less privacy; less wall space for fittings and furniture.", permittedMarks: [0,1,2,3,4] },
+    { id: "disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 4, contextNote: "• Glazed areas can be dangerous\n• It creates a huge area\n• Difficult to heat\n• Not private\n• Reduces space for wall fittings\n• Reduces floor space for furniture.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2643,8 +2643,8 @@ export const CARDS: SecCard[] = [
     questionText: "The trapdoor is also to be insulated and well-sealed. Using notes and freehand sketches show the insulation to the trapdoor. Show also one method of sealing the trapdoor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 18,
     rows: [
-    { id: "insulating", kind: "criterion", verbatim: "Insulating the trapdoor Valid detail one", marks: 5, contextNote: "Such as: a pre-insulated trapdoor; layers of solid insulation fitted and glued to its upper face.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "sealing", kind: "criterion", verbatim: "Sealing the trapdoor Valid detail two", marks: 5, contextNote: "Such as: weather stripping around the edge of the trapdoor; gaps between the frame and the joists sealed against air penetration.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "insulating", kind: "criterion", verbatim: "Insulating the trapdoor Valid detail one", marks: 5, contextNote: "• Fit pre-insulated trapdoor.\n• Layers of solid insulation fitted to the upper face.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "sealing", kind: "criterion", verbatim: "Sealing the trapdoor Valid detail two", marks: 5, contextNote: "• Fit weather stripping around the edge of the trap door\n• Seal any gaps between the frame and the joists to prevent any air penetration", permittedMarks: [0,1,2,3,4,5] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     ],
     sourceMaterial: {
@@ -2688,7 +2688,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why the couple should begin by insulating the attic space.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Advantage 1", marks: 3, contextNote: "Such as: the greatest heat loss, up to 30%, is through the roof; the most effective way to save energy.", permittedMarks: [0,1,2,3] },
+    { id: "reason-1", kind: "criterion", verbatim: "Advantage 1", marks: 3, contextNote: "• The greatest heat loss is through the roof, up to 30% of heat is lost\n• Most effective way to save energy inside the home\nAny other suitable reason will be accepted", permittedMarks: [0,1,2,3] },
     { id: "reason-2", kind: "criterion", verbatim: "Advantage 2", marks: 3, contextNote: "A second, different reason. Such as: relatively easy for the home owner to do; lower bills, a warmer house and a better BER.", permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
@@ -2818,7 +2818,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage of installing a dual-flush toilet.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "Such as: two flush settings, about 6–9 litres for solid and 3–4 litres for liquid waste; less water used; less water entering treatment and sewage systems.", permittedMarks: [0,1,2,3,4] },
+    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "• The cistern has two buttons allowing the user to choose between two water flush settings\n• A larger flush of about 6-9 litres is designed for solid waste\n• The smaller flush of 3-4 litres is designed for liquid waste\n• It also reduces the amount of water entering waste treatment and sewage systems.\nAny other suitable detail will be accepted", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2861,7 +2861,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and freehand sketches, show one method of connecting the inner and outer leaves of the wall.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "method", kind: "criterion", verbatim: "Method of connecting inner and outer leafs", marks: 4, contextNote: "Such as: corrosion- and fire-resistant wall ties built into both leaves as the wall rises, giving stability; basalt fibre ties in highly insulated walls.", permittedMarks: [0,1,2,3,4] },
+    { id: "method", kind: "criterion", verbatim: "Method of connecting inner and outer leafs", marks: 4, contextNote: "• Wall ties are used in cavity walls\n• Wall ties are used to join the two leaves of a cavity wall together\n• Wall ties provide stability to cavity walls\n• Wall ties are built into the leaves during construction\n• The wall ties are made from corrosion and fire resistant materials\n• Basalt fibre wall ties are used in high insulated walls", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketches: excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
@@ -2905,7 +2905,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of using ready-mixed concrete in the foundations of a dwelling house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 4, contextNote: "Such as: more consistent quality, produced under controlled conditions; no labour cost of mixing on site.", permittedMarks: [0,1,2,3,4] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 4, contextNote: "• The quality of the concrete is more consistent\n• Ready mixed concrete is produced under controlled conditions\n• The cost of labour to produce concrete is eliminated\nAny other suitable detail will be accepted", permittedMarks: [0,1,2,3,4] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 4, contextNote: "A second, different advantage. Such as: minimal waste; fast and reliable; no materials stored on site; less dust from bagged cement.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -3079,7 +3079,7 @@ export const CARDS: SecCard[] = [
     questionText: "State two specific safety precautions to be observed in the Construction Studies classroom in each of the following situations: using a contact adhesive to glue veneers; using a battery powered screwdriver. — Using a battery-powered screwdriver",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "precaution-1", kind: "criterion", verbatim: "Precaution 1", marks: 4, contextNote: "Such as: hold the work firmly on a solid surface or in a vice, never in the hand; use the correct size of bit.", permittedMarks: [0,1,2,3,4] },
+    { id: "precaution-1", kind: "criterion", verbatim: "Precaution 1", marks: 4, contextNote: "• Ensure the work is firmly held on a solid surface or fixed in a vice\n• Never hold the piece you are working on in your hand\n• Select the correct size of bit for the screw being used", permittedMarks: [0,1,2,3,4] },
     { id: "precaution-2", kind: "criterion", verbatim: "Precaution 2", marks: 4, contextNote: "A second, different precaution. Such as: seat the tip fully in the screw head before starting; keep the finger off the trigger when changing bits; store the charger safely.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -3167,7 +3167,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why safety instruction is necessary for all students prior to using machinery in a Construction Studies room.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "Such as: to avoid accidents and serious injury from moving parts of machinery.", permittedMarks: [0,1,2,3,4] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "• To avoid accidents when using machinery in a Construction Room\n• To prevent serious injury being caused by moving parts of machinery\nAny other suitable reason will be accepted", permittedMarks: [0,1,2,3,4] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as: all users understand the dangers; a safe environment for all students; compliance with Health and Safety regulations.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -3211,7 +3211,7 @@ export const CARDS: SecCard[] = [
     questionText: "Select a suitable floor type for the kitchen area A and another appropriate floor type for the dining area B. Discuss one reason for each floor type selected.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "kitchen-floor", kind: "criterion", verbatim: "Suitable flooring type for Kitchen area A", marks: 3, contextNote: "Such as: ceramic tiles; stone (granite, marble, limestone, slate); marmoleum.", permittedMarks: [0,1,2,3] },
+    { id: "kitchen-floor", kind: "criterion", verbatim: "Suitable flooring type for Kitchen area A", marks: 3, contextNote: "Ceramic tiles\nStone\n• Examples: polished granite, marble, limestone and slate.\nMarmoleum\nOther suitable coverings", permittedMarks: [0,1,2,3] },
     { id: "kitchen-reason", kind: "criterion", verbatim: "Reason for flooring type in Kitchen A", marks: 3, contextNote: "A reason matching the kitchen floor. Such as: hard-wearing, impervious to water, easy to maintain.", permittedMarks: [0,1,2,3] },
     { id: "dining-floor", kind: "criterion", verbatim: "Suitable flooring type for Dining area B", marks: 3, contextNote: "A different floor type. Such as: wood laminate; vinyl; marmoleum.", permittedMarks: [0,1,2,3] },
     { id: "dining-reason", kind: "criterion", verbatim: "Reason for flooring type in Dining B", marks: 3, contextNote: "A reason matching the dining floor. Such as: durable and cheaper than solid wood; resists scuffs and stains; easy to maintain.", permittedMarks: [0,1,2,3] },
@@ -3258,7 +3258,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
     { id: "island", kind: "criterion", verbatim: "Outline design and position of island unit", marks: 4, contextNote: "An outline island unit positioned in kitchen area A, as in the scheme’s model plan.", permittedMarks: [0,1,2,3,4] },
-    { id: "advantage", kind: "criterion", verbatim: "Advantage of including island unit", marks: 4, contextNote: "Such as: extra seating; extra storage; appliances built in; more worktop; greater design flexibility.", permittedMarks: [0,1,2,3,4] },
+    { id: "advantage", kind: "criterion", verbatim: "Advantage of including island unit", marks: 4, contextNote: "• An island unit allows extra seating in the kitchen area\n• Extra storage space in the kitchen\n• Appliances could be incorporated in the island unit\n• Additional worktop space\n• Greater design flexibility in the kitchen area.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketches: excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
@@ -3391,7 +3391,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages for the home office user of increasing the visual connection with the surrounding garden.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: the garden becomes part of the office; a connection with the garden area.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• Make the garden area part of the office\n• They create a connection with the garden area\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different advantage. Such as: more sunlight and light into the building; a warmer structure with double glazing; wheelchair access.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -3572,8 +3572,8 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 26,
     rows: [
     { id: "method", kind: "criterion", verbatim: "Method of insulating wall note + sketch (8 + 8 marks)", marks: 16, contextNote: "Note 8 and sketch 8. Such as: rigid insulation boards installed as the blockwork is built; boards tongued and grooved to fit tightly; wall ties holding the boards tight against the inner leaf.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], parts: [{"id":"note","verbatim":"Note","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"sketch","verbatim":"sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}] },
-    { id: "type", kind: "criterion", verbatim: "Preferred insulation type for cavity wall", marks: 5, contextNote: "Such as: expanded polystyrene (EPS) boards; polyurethane boards; polyisocyanurate foam panels.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 5, contextNote: "Such as: 200 mm for a full-filled cavity; 150 mm boards for a partial fill.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "type", kind: "criterion", verbatim: "Preferred insulation type for cavity wall", marks: 5, contextNote: "• Expanded Polystyrene foam boards (EPS)\n• Polyurethane insulation boards\n• Polyisocyanurate foam panels.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 5, contextNote: "• Full-filled cavity insulation - 200 mm insulation\n• Partial filled cavity - 150 mm insulation boards.\nAny other suitable method will be accepted", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3616,7 +3616,7 @@ export const CARDS: SecCard[] = [
     questionText: "List two advantages of installing insulation in the cavity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 4, contextNote: "Such as: less heat lost from the building; more thermal comfort for the occupants.", permittedMarks: [0,1,2,3,4] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 4, contextNote: "• Insulation reduces the heat loss in the building\n• Increased thermal comfort for occupants\nAny other suitable reason will be accepted", permittedMarks: [0,1,2,3,4] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 4, contextNote: "A second, different advantage. Such as: lower energy bills; less use of fossil fuels; a better Building Energy Rating (BER).", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -3745,7 +3745,7 @@ export const CARDS: SecCard[] = [
     questionText: "The installation of an underfloor heating system is now an alternative to radiators. Discuss one advantage of installing an underfloor heating system.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "Such as: heat spread evenly and consistently around each room; a suitably sized system heats a larger room than one radiator; a lower working temperature that can reduce heating bills; more wall space for furniture and decoration.", permittedMarks: [0,1,2,3,4] },
+    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "• It distributes heat evenly and consistently around each room\n• A suitably sized system can heat a larger room than an individual radiator\n• It works at a lower temperature, so it can reduce your heating bills\n• It is under the floor so more space in rooms and allows for easier decoration and painting of walls.\nAny other suitable reason will be accepted", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3788,7 +3788,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why a construction company should have a waste management plan for their site.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 8, contextNote: "Such as: to prevent and minimise waste on building sites; to build a culture of re-using and recycling rather than dumping.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 8, contextNote: "• To prevent and minimise the quantity of waste of building sites\n• To develop a culture of reusing and recycling material instead of dumping it\nAny other suitable reason will be accepted.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 8, contextNote: "A second, different reason. Such as: less energy used making new material; a clean, clear site that prevents accidents; hazardous waste kept out of local water supplies; landfill sites are scarce; a lower overall building cost.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     ],
     sourceMaterial: {
@@ -4049,7 +4049,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give two reasons why all workers must undertake a safety training course prior to working on a construction site.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "Such as: a legal requirement under Health and Safety regulations; raises the standard of safety awareness on site.", permittedMarks: [0,1,2,3,4] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "• Legal requirement to comply with Health and Safety regulations for all construction workers\n• Raise the standard of safety awareness on site\nAny other suitable reasons will be accepted", permittedMarks: [0,1,2,3,4] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as: basic training prevents accidents and avoids health hazards; workers learn to assess risks and identify dangers; it promotes a safety culture.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -4185,7 +4185,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage of designing a bathroom suitable for a person with reduced mobility.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "advantage", kind: "criterion", verbatim: "Advantage of designing bathroom suitable for people with reduced mobility", marks: 6, contextNote: "Such as: future-proofing the home so fewer costly, intrusive modifications are needed later; the family can live in the home for life; less mobile members use it independently; safe access for all.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage", kind: "criterion", verbatim: "Advantage of designing bathroom suitable for people with reduced mobility", marks: 6, contextNote: "• Future proofing the home so less modifications need to be made later\n• Allow the homeowner and family to live in their home for their entire life\n• It allows the house to be used by the less mobile members of the family independently\n• Allows safe access to the bathroom by all.\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4270,7 +4270,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why a homeowner would build an extension to their house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Valid reason one", marks: 6, contextNote: "Such as: more floor area for a growing household; more natural light into the existing building.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "reason-1", kind: "criterion", verbatim: "Valid reason one", marks: 6, contextNote: "• Increase the indoor floor area to accommodate the needs of a growing household\n• To improve the level of natural lighting entering the existing building\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "reason-2", kind: "criterion", verbatim: "Valid reason two", marks: 6, contextNote: "A second, different reason. Such as: a higher property value; cheaper than moving; personalising an older design; better thermal performance from new materials.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -4358,7 +4358,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages for the occupants by increasing the amount of natural light entering the dwelling.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: lower energy costs for lighting and heating; less reliance on fossil fuels for lighting.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• Reduced energy costs for lighting and heating\n• Less reliance on fossil fuels for lighting\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different advantage. Such as: helps regulate Seasonal Affective Disorder; less eye strain and better illumination; more vitamin D; more attractive interiors.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -4488,7 +4488,7 @@ export const CARDS: SecCard[] = [
     questionText: "List two advantages of constructing a ground floor with a high level of insulation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "Such as: better for the environment; more thermal comfort.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "• Better for the environment\n• Increased thermal comfort for occupants\nAny other suitable reason will be accepted.", permittedMarks: [0,1,2,3,4,5] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 5, contextNote: "A second, different advantage. Such as: lower energy bills; a warmer house; a better BER.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -4576,7 +4576,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of installing a water meter.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "Such as: encourages water conservation; lower water treatment costs.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "• Encourage water conservation\n• Reduce the cost of water treatment due to reduced usage\nAny other suitable reason will be accepted.", permittedMarks: [0,1,2,3,4,5] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 5, contextNote: "A second, different advantage. Such as: shows leaks and wastage; a lower water bill.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -4620,7 +4620,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why it is necessary to apply for planning permission to build a new dwelling house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "Such as: to ensure the building meets current regulations; to avoid environmental damage.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "• To ensure structures meet all current building regulations\n• To ensure no environmental damage is done to localities\nAny other suitable reason will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 6, contextNote: "A second, different reason. Such as: it informs the public; it controls design, height and location; better designed communities; a legal requirement.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -4752,7 +4752,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two potential risks to construction workers when working in a deep trench.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "risk-1", kind: "criterion", verbatim: "Risk 1", marks: 5, contextNote: "Such as: the trench sides caving in or collapsing; equipment or machinery falling in on workers.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "risk-1", kind: "criterion", verbatim: "Risk 1", marks: 5, contextNote: "• Cave-ins or collapse of trench sides\n• Equipment falling in on workers\nAny other suitable risk will be accepted.", permittedMarks: [0,1,2,3,4,5] },
     { id: "risk-2", kind: "criterion", verbatim: "Risk 2", marks: 5, contextNote: "A second, different risk. Such as: workers falling when entering or leaving; contact with underground services.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -4884,7 +4884,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage of incorporating a wood-burning stove in a modern living room.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Such as: a centrepiece to gather around; warmth in the main room; environmentally friendly with timber fuel; less oil and gas used.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "• A centre piece for a group to gather around and socialise\n• Provides warmth to the family in the main room of the dwelling\n• Environmentally friendly if using timber for fuel\n• Reduces the use oil and gas to heat the area.\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4927,8 +4927,8 @@ export const CARDS: SecCard[] = [
     questionText: "Specify a suitable applied finish to preserve the decking, and give two reasons for your choice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "finish", kind: "criterion", verbatim: "Suitable finish", marks: 4, contextNote: "Such as: decking, teak or furniture oil; a solvent-based preservative; exterior wood paint; varnish; decking stain.", permittedMarks: [0,1,2,3,4] },
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "Such as: a better appearance; protection against UV damage and fading.", permittedMarks: [0,1,2,3,4] },
+    { id: "finish", kind: "criterion", verbatim: "Suitable finish", marks: 4, contextNote: "• Oils (Decking oil, Teak oil, furniture oil)\n• Solvent based preservative\n• Exterior wood paint\n• Varnish\n• Decking stain", permittedMarks: [0,1,2,3,4] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "• Improve appearance of the decking\n• Protects against UV damage and fading\nAny other valid reason", permittedMarks: [0,1,2,3,4] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as: a longer life for the softwood; protection against algae, rot and decay; a change of colour.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -5016,7 +5016,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages for the occupants of creating an outdoor living space.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: more usable space; a connection with nature and the outdoors.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• Increase the owner’s usable space\n• Connection with nature and the outdoors\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different advantage. Such as: outdoor meals in warmer seasons; a higher resale value.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -5368,9 +5368,9 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
     { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 4, contextNote: "A large freehand sketch of the house and underground tank.", permittedMarks: [0,1,2,3,4] },
-    { id: "collection", kind: "criterion", verbatim: "Pipework to collect water from roof", marks: 4, contextNote: "Such as: a 125 mm eaves gutter and 65 mm downpipe.", permittedMarks: [0,1,2,3,4] },
-    { id: "to-tank", kind: "criterion", verbatim: "Pipework from roof to storage tank", marks: 4, contextNote: "Such as: a 100 mm underground pipe to the storage tank.", permittedMarks: [0,1,2,3,4] },
-    { id: "filters", kind: "criterion", verbatim: "Filters and overflow pipe", marks: 4, contextNote: "Such as: a debris filter and an overflow pipe from the underground tank.", permittedMarks: [0,1,2,3,4] },
+    { id: "collection", kind: "criterion", verbatim: "Pipework to collect water from roof", marks: 4, contextNote: "• 125 mm eaves gutter\n• 65 mm downpipe", permittedMarks: [0,1,2,3,4] },
+    { id: "to-tank", kind: "criterion", verbatim: "Pipework from roof to storage tank", marks: 4, contextNote: "• 100 mm underground pipe to storage tank", permittedMarks: [0,1,2,3,4] },
+    { id: "filters", kind: "criterion", verbatim: "Filters and overflow pipe", marks: 4, contextNote: "• Debris filter\n• Overflow pipe.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5457,7 +5457,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage of reusing rainwater in a dwelling house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Such as: sustainable living; less flooding around the property; lower water treatment costs from reduced use.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "• Sustainable living\n• Reduces flooding around property\n• Reduce the cost of water treatment due to reduced usage.\nAny other suitable reason will be accepted", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5545,7 +5545,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons for creating a living room which is separate from the kitchen.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "Such as: less noise in the living room; privacy for the occupants of each room.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "• To reduce noise pollution to the living room.\n• Allow privacy to the occupants of either room\nAny other suitable reason will be accepted.", permittedMarks: [0,1,2,3,4,5] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 5, contextNote: "A second, different reason. Such as: cooking odours kept from the living room; less echo in a smaller space; separate spaces to eat and to relax.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -5634,7 +5634,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two potential risks to a construction worker when using power tools on a construction site.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "risk-1", kind: "criterion", verbatim: "Risk 1", marks: 5, contextNote: "Such as: hearing damage from excessive noise; electrical injury from exposed live cables.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "risk-1", kind: "criterion", verbatim: "Risk 1", marks: 5, contextNote: "• Damage to hearing due to excessive noise\n• Electrical injury due to encountering exposed live cables\nAny other suitable reason will be accepted.", permittedMarks: [0,1,2,3,4,5] },
     { id: "risk-2", kind: "criterion", verbatim: "Risk 2", marks: 5, contextNote: "A second, different risk. Such as: dust and fumes without the correct PPE; hand-arm vibration syndrome from hammer-action tools; striking underground services.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -5721,7 +5721,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why it is important to create a garden space that meet the needs of the family.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "Such as: a safe area to socialise and entertain; a private area to enjoy the outdoors.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "• Safe area to socialise and entertain\n• Private area for the family to enjoy the outdoors", permittedMarks: [0,1,2,3,4,5] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 5, contextNote: "A second, different reason. Such as: outdoor living for all age groups; an extension of the home; space to grow herbs and vegetables; extra storage.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -5812,7 +5812,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of incorporating trees and plants into a garden design.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "Such as: wellbeing; better air quality; pollinators attracted to the garden.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "• Promotes wellbeing\n• Improves air quality\n• Attracts pollinators to the garden\nAny other valid reason", permittedMarks: [0,1,2,3,4,5] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 5, contextNote: "A second, different advantage. Such as: a better appearance; natural shade and shelter for the house; less flooding from run-off.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -5856,7 +5856,7 @@ export const CARDS: SecCard[] = [
     questionText: "Specify a suitable wood for the external cladding, and give two reasons for your choice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "wood", kind: "criterion", verbatim: "Suitable wood", marks: 4, contextNote: "Such as: cedar, larch, Douglas fir, oak or teak.", permittedMarks: [0,1,2,3,4] },
+    { id: "wood", kind: "criterion", verbatim: "Suitable wood", marks: 4, contextNote: "• Cedar\n• Larch\n• Douglas Fir\n• Oak\n• Teak", permittedMarks: [0,1,2,3,4] },
     { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "A reason matching the wood. Such as: a durable species; no preservative needed because of its natural oils.", permittedMarks: [0,1,2,3,4] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as: naturally resistant to insect attack or to moisture.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -5945,7 +5945,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why homeowners would wish to build a front porch to their house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: more usable space; an extra draught barrier.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "reason-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• Increase the usable space\n• Create an extra draught barrier\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "reason-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different reason. Such as: blending in with neighbouring houses; extra security; better insulation of the house; a higher resale value.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -6162,7 +6162,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why energy upgrade grants are available for old houses.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "Such as: to improve the BER of the house; to reduce the energy use of the home and so its carbon emissions.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "• To improve the BER of the house\n• To reduce the energy usage of the home and in turn reduce carbon emissions", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 6, contextNote: "A second, different reason. Such as: to encourage owners to upgrade existing houses instead of building new ones; to make older houses energy efficient, sustainable and economical to heat; to encourage greener living.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -6292,7 +6292,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two considerations when deciding the location of solar panels on a house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "consideration-1", kind: "criterion", verbatim: "Consideration 1", marks: 5, contextNote: "Such as: the orientation of the roof; the position and proximity of neighbouring buildings; the pitch of the roof.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "consideration-1", kind: "criterion", verbatim: "Consideration 1", marks: 5, contextNote: "• Orientation of roof\n• Position and proximity of neighbouring buildings\n• The pitch of the roof\nAny other suitable reason will be accepted", permittedMarks: [0,1,2,3,4,5] },
     { id: "consideration-2", kind: "criterion", verbatim: "Consideration 2", marks: 5, contextNote: "A second, different consideration. Such as: whether the roof can support and secure the panels; the usable roof area; shading from trees; ease of maintenance and cleaning.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -6336,7 +6336,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of using prefabricated trussed rafters to construct a roof.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 4, contextNote: "Such as: less waste than a cut roof; quicker roof construction on site.", permittedMarks: [0,1,2,3,4] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 4, contextNote: "• Less waste produced in the construction compared to cut roofs\n• Quicker roof construction time on-site\nAny other valid reason will be accepted.", permittedMarks: [0,1,2,3,4] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 4, contextNote: "A second, different advantage. Such as: more efficient use of material; open-plan layouts, as the truss does not rely on internal walls for support.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -6470,9 +6470,9 @@ export const CARDS: SecCard[] = [
     questionText: "State two specific safety precautions to be observed in the Construction Studies classroom in each of the following situations: using a jigsaw; using epoxy adhesive.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "jigsaw-1", kind: "criterion", verbatim: "Using a jigsaw - Safety precaution 1", marks: 4, contextNote: "Such as: wear a dust mask; wear ear protection; wear eye protection against dust and flying chips.", permittedMarks: [0,1,2,3,4] },
+    { id: "jigsaw-1", kind: "criterion", verbatim: "Using a jigsaw - Safety precaution 1", marks: 4, contextNote: "• Use a dust mask during operation\n• Use ear protection to reduce damage to hearing\n• Use eye protection to protect from dust and flying chips of material", permittedMarks: [0,1,2,3,4] },
     { id: "jigsaw-2", kind: "criterion", verbatim: "Using a jigsaw - Safety precaution 2", marks: 4, contextNote: "A second, different jigsaw precaution. Such as: keep leads from being a trip hazard; secure the work piece against movement.", permittedMarks: [0,1,2,3,4] },
-    { id: "epoxy-1", kind: "criterion", verbatim: "Using epoxy adhesive - Safety precaution 1", marks: 4, contextNote: "Such as: work in a well-ventilated zone; protect skin and clothing.", permittedMarks: [0,1,2,3,4] },
+    { id: "epoxy-1", kind: "criterion", verbatim: "Using epoxy adhesive - Safety precaution 1", marks: 4, contextNote: "• Ensure the work zone is well ventilated\n• Use skin and clothing protection\nAny other suitable specific precaution will be accepted.", permittedMarks: [0,1,2,3,4] },
     { id: "epoxy-2", kind: "criterion", verbatim: "Using epoxy adhesive - Safety precaution 2", marks: 4, contextNote: "A second, different epoxy precaution. Such as: a respirator mask against the vapours; eye protection; keep the work area clear to avoid slips if the epoxy leaks.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -6559,7 +6559,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why it is important to maintain an organised and tidy environment in a Construction Studies room.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "Such as: fewer trip hazards; tools and materials are easier to find.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "• Reduces the risk of trip hazards\n• Easier to locate tools and work material\nAny other suitable reason will be accepted.", permittedMarks: [0,1,2,3,4,5] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 5, contextNote: "A second, different reason. Such as: less time lost locating tools; less damage to tools and machines; off-cuts stored for reuse, reducing waste; neat, correct working procedure.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -6603,7 +6603,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of including a large utility room in the design of a new home.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "Such as: extra usable kitchen space; a place to store outdoor shoes and clothing, keeping the house hygienic.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "• Creates extra usable kitchen space\n• Place to store outdoor shoes and clothing to keep the house hygienic", permittedMarks: [0,1,2,3,4,5] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 5, contextNote: "A second, different advantage. Such as: the washing machine away from the kitchen to reduce noise; storage for bulky items; a secure space for a pet; space to hang and air washed clothes.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -6694,7 +6694,7 @@ export const CARDS: SecCard[] = [
     questionText: "Specify a suitable material for a new front door, and give two reasons for your choice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "material", kind: "criterion", verbatim: "Suitable material", marks: 4, contextNote: "Such as: cedar, larch, oak, teak, uPVC or aluminium.", permittedMarks: [0,1,2,3,4] },
+    { id: "material", kind: "criterion", verbatim: "Suitable material", marks: 4, contextNote: "• Cedar\n• Larch\n• Oak\n• Teak\n• uPVC\n• Aluminium\nAny other valid material and reason", permittedMarks: [0,1,2,3,4] },
     { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "A reason matching the material. Such as: durability; some wood species need no preservative because of their natural oils.", permittedMarks: [0,1,2,3,4] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as: natural resistance to insect attack or moisture; aluminium and uPVC need no regular maintenance.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -6739,7 +6739,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why the owners would wish to create a front entrance that is accessible for all.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "Such as: a higher resale value, with costly modifications already done; a home future-proofed for prams, buggies, walking aids and wheelchairs.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "• Increase the resale value of the property as costly modification will be eliminated\n• Future proof the home to the needs of the family throughout its life. Prams, buggies, shopping carts, walking aids, wheelchairs\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 6, contextNote: "A second, different reason. Such as: fewer costly renovations later; more sustainable living, as retrofitting later uses more resources and energy.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -7000,7 +7000,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of improving the Building Energy Rating (BER) of a home.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: reduced energy bills; less heat loss.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• Reduced energy bills\n• Reduces heat loss", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different advantage. Such as: increased comfort; the value of the home increases; better for the environment.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -7044,7 +7044,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why external wall and window upgrades should be carried out at the same time.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 7, contextNote: "Such as: a more complete finish with better airtightness; more cost-effective to carry out several upgrades together.", permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 7, contextNote: "• To ensure a more complete finish with better airtightness achieved\n• More cost effective to carry out multiple energy upgrades at the same time\nAny other suitable reason will be accepted", permittedMarks: [0,1,2,3,4,5,6,7] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 7, contextNote: "A second, different reason. Such as: greater comfort; lower energy use and carbon emissions; less disruption for the homeowner; additional grants for multiple upgrades.", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     sourceMaterial: {
@@ -7131,7 +7131,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two features that should be included to ensure a shower area is suitable for a person with limited mobility.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "feature-1", kind: "criterion", verbatim: "Feature 1", marks: 5, contextNote: "Such as: safe, comfortable access; a large shower area; a non-slip shower area without a step.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "feature-1", kind: "criterion", verbatim: "Feature 1", marks: 5, contextNote: "• Safe and comfortable access is essential\n• Large shower area for mobility\n• A non-slip shower area without a step\nAny other suitable reason will be accepted", permittedMarks: [0,1,2,3,4,5] },
     { id: "feature-2", kind: "criterion", verbatim: "Feature 2", marks: 5, contextNote: "A second, different feature. Such as: a curtain or screen instead of doors; a wall-mounted folding seat; controls within easy reach, preferably lever taps; grab rails.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -7175,7 +7175,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of choosing a natural stone finish for an entrance wall.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: an attractive finish; it helps the wall blend in with the natural landscape; durable, hardwearing material.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• It is an attractive finish\n• Helps the wall blend in with the natural landscape\n• Durable hardwearing material\nAny other valid reason will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different advantage. Such as: very low maintenance; sourced locally with low embodied energy; keeps stone masonry, an important heritage craft skill, alive.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -7265,7 +7265,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two safety precautions that the driver must observe when operating a site dumper.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "precaution-1", kind: "criterion", verbatim: "Safety precaution 1", marks: 6, contextNote: "Such as: wear suitable PPE (hard hat, steel-toe boots, hi-visibility clothing); inspect the vehicle before use; always wear the seatbelt; check the area for obstacles, holes or overhead power lines.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "precaution-1", kind: "criterion", verbatim: "Safety precaution 1", marks: 6, contextNote: "• Ensure operators wear suitable personal protective equipment (PPE) such as hard hat, steel toe boots and hi-visibility clothing\n• Inspect vehicle before use to ensure it is in proper working order\n• Always wear your seatbelt\n• Check work area for obstacles, holes or overhead powerlines\nAny other suitable specific precaution will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "precaution-2", kind: "criterion", verbatim: "Safety precaution 2", marks: 6, contextNote: "A second, different precaution. Such as: cordon off the area where the dumper operates; be trained in its use; never jump on or off — three points of contact; stay vigilant of the surroundings and others.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -7309,7 +7309,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give two reasons why vehicle operators must undertake a specific training course prior to operating a vehicle on a construction site.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 7, contextNote: "Such as: regulations require specific certifications or licences; training teaches safety protocols, reducing accidents.", permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 7, contextNote: "• Regulations require construction operators hold specific certifications or licenses\n• Proper training ensures operators understand safety protocols, reducing accidents", permittedMarks: [0,1,2,3,4,5,6,7] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 7, contextNote: "A second, different reason. Such as: the knowledge to operate the equipment effectively; identifying and mitigating risks; greater efficiency; proper maintenance that extends the vehicle’s life.", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     sourceMaterial: {
@@ -7353,7 +7353,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of converting an attic space into a bedroom.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "Such as: a cost-effective way of adding living space; an extra bedroom; increases the value of the home.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "• It’s a cost-effective way of adding additional living space to the home\n• Creates an extra bedroom for the homeowner\n• Increases the value of the home", permittedMarks: [0,1,2,3,4,5] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 5, contextNote: "A second, different advantage. Such as: versatility for other uses; no need to extend the house; better sound separation from living spaces; the chance to insulate the roof to a higher standard.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -7479,7 +7479,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of providing access to the rear garden from the family room for the occupants of the house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: more usable space; a connection with nature that can improve mood and wellbeing.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• Increase the occupant’s usable space\n• Connection with nature that can improve mood and well-being\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different advantage. Such as: an outdoor living space; encourages use of the outdoors; increases resale value.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -7732,7 +7732,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of highly insulating the sloped ceiling of the living area.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: less heat loss, so the house is more energy efficient; lower energy bills.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• Insulation will reduce heat loss in the house making it more energy efficient.\n• To lower energy bills in the house", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different advantage. Such as: a smaller carbon footprint and lower carbon emissions; more comfortable rooms; less noise from outside; less condensation in the roof.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -7768,7 +7768,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 24,
     rows: [
     { id: "method", kind: "criterion", verbatim: "Method of insulating the sloped ceiling note & sketch (8 + 8 marks)", marks: 16, contextNote: "Note 8 and sketch 8 of one method, showing the internal finish. Such as: insulation cut to fit between the rafters with a ventilation space below the breather membrane, an airtight membrane over the insulated rafters, then plasterboard or insulated plasterboard fixed to the rafters and skimmed or taped and filled; or a ventilation card between the rafters with spray-foam insulation trimmed flush, then plasterboard and skim.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], parts: [{"id":"note","verbatim":"Note","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"sketch","verbatim":"sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}] },
-    { id: "type", kind: "criterion", verbatim: "Preferred insulation type for sloped ceiling", marks: 4, contextNote: "Such as: expanded polystyrene (EPS), phenolic, polyisocyanurate (PIR) or extruded polystyrene (XPS); the method notes also name wood fibre and sheep’s wool.", permittedMarks: [0,1,2,3,4] },
+    { id: "type", kind: "criterion", verbatim: "Preferred insulation type for sloped ceiling", marks: 4, contextNote: "• Expanded polystyrene EPS\n• Phenolic\n• Polyisocyanurate (PIR)\n• Extruded Polystyrene (XPS)", permittedMarks: [0,1,2,3,4] },
     { id: "thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 4, contextNote: "At least 200 mm of insulation.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -7812,7 +7812,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and a freehand sketch, suggest one feature which could be included in the sloped ceiling to allow additional natural light into the living area.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "note", kind: "criterion", verbatim: "Note", marks: 7, contextNote: "Such as: a skylight, a dormer window, a ridge roof-light or a sun tunnel.", permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "note", kind: "criterion", verbatim: "Note", marks: 7, contextNote: "• Skylight\n• Dormer window\n• Ridge roof-light\n• Sun tunnel", permittedMarks: [0,1,2,3,4,5,6,7] },
     { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 7, contextNote: "Freehand sketch of the chosen feature in the sloped ceiling.", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     sourceMaterial: {
@@ -7989,9 +7989,9 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 24,
     rows: [
     { id: "site", kind: "criterion", verbatim: "Site outline", marks: 6, contextNote: "A large freehand sketch outlining the chosen site.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "house", kind: "criterion", verbatim: "House position", marks: 6, contextNote: "Such as: placed for a south-facing façade and solar gain, with room for front and rear gardens, existing trees as shelter, privacy, set back from the road.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "entrance", kind: "criterion", verbatim: "Entrance to the site", marks: 6, contextNote: "Such as: off the secondary road for safe entry and exit, clear of existing trees, with a clear line of sight both ways and sidewalls splayed at 45°.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "driveway", kind: "criterion", verbatim: "Driveway to the house", marks: 6, contextNote: "Such as: short to save materials and cost, gently curved to reduce visual impact, to the north of the house, allowing parking to the rear.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "house", kind: "criterion", verbatim: "House position", marks: 6, contextNote: "• House positioned to allow south facing façade.\n• House position leaves room for a large front and rear garden\n• Existing trees utilised for shelter barrier\n• Positioned to allow maximum solar gain\n• House positioned for privacy\n• House set back from the road to minimise visual impact", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "entrance", kind: "criterion", verbatim: "Entrance to the site", marks: 6, contextNote: "• Entrance off secondary road for safe entry and exit\n• Position entry to minimise disturbance to existing trees\n• Entrance positioned to give clear line of sight in both directions\n• Sidewalls splayed at 45° for clear vision when exiting", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "driveway", kind: "criterion", verbatim: "Driveway to the house", marks: 6, contextNote: "• Shorter driveways save on materials and cost\n• Driveway gently curved to minimise visual impact\n• Driveway positioned to the north of house to limit obstruction of views\n• Driveway positioned to allow parking to the rear.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8034,8 +8034,8 @@ export const CARDS: SecCard[] = [
     questionText: "Give one advantage and one disadvantage of building a house in the countryside.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Such as: quieter, cleaner air, nature and views, more space and privacy for the money, more affordable sites.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 6, contextNote: "Such as: amenities and services far away; car dependence and a larger carbon footprint; limited public transport; weaker internet or phone connections; isolation.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "• The countryside is generally much quieter than urban areas, with less noise pollution\n• Living in the countryside surrounded by nature can improve mental health\n• Sites in the countryside can be more affordable than in towns and cities\n• The countryside can provide beautiful views of the landscape\n• The air quality in rural areas is usually better due to less industrial activity and fewer vehicles\n• Rural areas often have lower housing costs compared to towns\n• You can get more space for your money, which may allow you to build a larger home or have a bigger garden.\n• The countryside is less densely populated allowing for greater privacy", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 6, contextNote: "• Amenities and services like healthcare, schools, and shopping may be far away\n• More dependence on a car in the countryside which increases your carbon footprint\n• The infrastructure in rural areas can be less developed, which means limited public transportation\n• Internet or phone connections can often be more restricted\n• For some, living in the countryside can be quite isolated compared to a town\nAny other suitable detail will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8113,7 +8113,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two potential risks to construction workers when working at height on a construction site.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "risk-1", kind: "criterion", verbatim: "Risk 1", marks: 6, contextNote: "Such as: slipping and falling from scaffolding or a roof; a ladder or platform giving way.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "risk-1", kind: "criterion", verbatim: "Risk 1", marks: 6, contextNote: "• Workers may slip and fall from a height when on scaffolding or rooftops\n• A ladder or platform could give way causing a worker to fall", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "risk-2", kind: "criterion", verbatim: "Risk 2", marks: 6, contextNote: "A second, different risk. Such as: power tools harder to use safely at height; tools or materials falling on workers below; rain or gusts of wind causing a fall.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -8156,7 +8156,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and freehand sketches, describe one safety measure that should be in place to ensure construction workers can safely access a roof when installing solar panels.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "notes", kind: "criterion", verbatim: "Notes", marks: 7, contextNote: "Such as: safe, stable scaffolding and ladders for access; guardrails around the roof perimeter; a safety harness attached to secure anchor points; ladders at the correct angle extending enough to give a secure handhold onto the roof; an inspection of the roof structure by a qualified worker; non-slip boots.", permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "notes", kind: "criterion", verbatim: "Notes", marks: 7, contextNote: "• Safe and stable scaffolding and ladders should be used to provide access to the roof\n• installing guardrails around the perimeter can prevent workers from accidentally falling off the roof\n• A safety harness which is attached to secure anchor points can be worn by workers\n• Ladders should be placed at the correct angle and extend adequately to provide a secure handhold when workers step onto the roof\n• A qualified construction worker should inspect the roof structure to ensure that it can safely support the weight of the workers and equipment\n• Proper non-slip boots should be worn to reduce the risk of slipping on the roof’s surface", permittedMarks: [0,1,2,3,4,5,6,7] },
     { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 7, contextNote: "Freehand sketch of the chosen safety measure.", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     sourceMaterial: {
@@ -8200,7 +8200,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of using timber frame for the construction of the garden office.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "Such as: quicker to construct than concrete block; can be prefabricated in a factory, with less time on site.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "• Timber frame can be quicker to construct than traditional concrete block construction\n• The office can be prefabricated in a factory leading to less time on site", permittedMarks: [0,1,2,3,4,5] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 5, contextNote: "A second, different advantage. Such as: a renewable material with a low embodied energy; less expensive than steel or concrete; its light weight needs smaller foundations; an attractive appearance.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -8282,7 +8282,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage of constructing a garden office separate from the home.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Such as: a clear boundary between work and home life; fewer household interruptions; adds value to the home; frees space in the house.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "• Creates a clear boundary between work and home life\n• Easier to concentrate when away from household noise and interruptions.\n• A garden office can increase the value of your home\n• Lessens the impact on the household\n• The office does not take up space within the house", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8316,7 +8316,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one disadvantage of constructing a garden office separate from the home.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 6, contextNote: "Such as: the cost of building it and providing electricity and internet; it may need planning permission; it can be cold if not built to a high standard; a smaller garden; ongoing maintenance.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 6, contextNote: "• It can be expensive to create the separate office and provide required services such as electricity, internet\n• May also require planning permission depending on size and location\n• Can be cold and uncomfortable to work in if not constructed to a high standard\n• Reduces the size of your garden\n• Will require on-going maintenance to keep it in good condition\nAny other valid reason will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8394,7 +8394,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two other possible family uses of a large garden.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "use-1", kind: "criterion", verbatim: "Suggested use 1", marks: 6, contextNote: "Such as: a safe play area for children, with slides or trampolines; growing plants and flowers.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "use-1", kind: "criterion", verbatim: "Suggested use 1", marks: 6, contextNote: "• Provide a safe play area for kids\n• Space for slides, trampolines etc\n• A garden can allow you grow plants and flowers\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "use-2", kind: "criterion", verbatim: "Suggested use 2", marks: 6, contextNote: "A second, different use. Such as: growing vegetables and herbs; bird feeders to bring nature closer; a shed or extra storage; space for a family pet.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -10454,7 +10454,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give two advantages of improving the thermal performance of the external walls.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: reduced heat loss, so the house is more energy efficient; lower energy bills.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• Insulating the walls will reduce heat loss in the house making it more energy efficient\n• To lower energy bills in the house", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different advantage. Such as: a smaller carbon footprint; more comfortable rooms; walls are the largest surface for heat loss; the work can cause minimal disruption.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -10579,7 +10579,7 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Give two advantages of improving the thermal performance of the external walls. (b) Using notes and freehand sketches, show one suitable method of insulating the external walls. Show on your sketch, how the wall is finished after installing the insulation. Specify the type and thickness of insulation. (c) Identify one other area of a house that could be upgraded to improve its overall thermal performance. Give two reasons for your choice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: reduced heat loss, so the house is more energy efficient; lower energy bills.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• Insulating the walls will reduce heat loss in the house making it more energy efficient\n• To lower energy bills in the house", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different advantage. Such as: a smaller carbon footprint; more comfortable rooms; walls are the largest surface for heat loss; the work can cause minimal disruption.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-method", kind: "criterion", verbatim: "Method of insulating the walls", marks: 16, contextNote: "Notes 8 and sketch 8, including how the wall is finished. Such as cavity fill: drill 22–25 mm holes through the outer leaf about 1 m apart in a grid, blow bonded bead with adhesive into the cavity until full, then fill and decorate the holes. Alternatives: an external insulation system, or internal insulated plasterboard, fixed with adhesive and mechanical anchors.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], parts: [{"id":"notes","verbatim":"Notes","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"sketch","verbatim":"sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}] },
     { id: "b-type", kind: "criterion", verbatim: "Preferred insulation type for external wall", marks: 4, contextNote: "A suitable type, such as expanded polystyrene (EPS), phenolic, polyisocyanurate (PIR) or extruded polystyrene (XPS).", permittedMarks: [0,1,2,3,4] },
@@ -10760,7 +10760,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why it is necessary to apply for planning permission to build a new dwelling house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "Such as: planning permission is a legal requirement for all new dwellings in Ireland; it ensures the house complies with planning law and the local development plan.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "• Planning permission is a legal requirement for all new dwelling houses in Ireland\n• Planning permission ensures that the proposed dwelling house complies with Irish planning laws\n• It ensures that all development is in line with the development plan as set out by the local planning authority\nAny other valid reason will be accepted.", permittedMarks: [0,1,2,3,4,5] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 5, contextNote: "A second, different reason, such as: safe road access; no negative impact on the environment or neighbours; suitable wastewater treatment and drainage; safe, sustainable building.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -10796,10 +10796,10 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
     { id: "site", kind: "criterion", verbatim: "Site outline", marks: 6, contextNote: "Sketch the outline of site A with its boundaries and the road.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "house", kind: "criterion", verbatim: "House position", marks: 6, contextNote: "Such as: positioned for a south-facing façade and maximum solar gain, leaving front and rear gardens, using the hedgerows for shelter.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "entrance", kind: "criterion", verbatim: "Entrance to the site", marks: 6, contextNote: "Such as: easy access to the road, splayed for clear sight lines, to one side to reduce visual impact, in keeping with neighbouring entrances.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "driveway", kind: "criterion", verbatim: "Driveway to the house", marks: 6, contextNote: "Such as: a simple layout to one side, giving access to the garage and parking at the side and back.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "garage", kind: "criterion", verbatim: "Garage position", marks: 6, contextNote: "Such as: in a corner or at the rear to minimise impact on the garden and views, away from the house if used as a workshop, accessible by car.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "house", kind: "criterion", verbatim: "House position", marks: 6, contextNote: "• House positioned to allow south facing façade\n• Positioned to allow maximum solar gain\n• House position leaves room for a large front and rear garden\n• Existing hedgerow boundaries utilised for shelter barrier\n• Positioned to allow maximum solar gain.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "entrance", kind: "criterion", verbatim: "Entrance to the site", marks: 6, contextNote: "• Entrance has easy access to the main road\n• Entrance splayed to allow clear sight lines for safe exit\n• Positioned to one side of site to reduce visual impact\n• Similar style entrance to neighbouring properties.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "driveway", kind: "criterion", verbatim: "Driveway to the house", marks: 6, contextNote: "• Designed to a simple design thus reducing labour and materials\n• Positioned to one side of site to reduce visual impact\n• Positioned so the garage is easily accessible\n• Driveway allows for car parking to side and back of house.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "garage", kind: "criterion", verbatim: "Garage position", marks: 6, contextNote: "• Positioned to corner of site to minimise impact on garden\n• Allows for a large lawn area for kids to play\n• Will have minimal visual impact if positioned at rear of site\n• Away from house to minimise noise if being used as a workshop\n• Positioned so it can be accessed by a car.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10842,7 +10842,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify two items which must be submitted as part of a planning application when applying for permission to build a dwelling house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "item-1", kind: "criterion", verbatim: "Item 1", marks: 5, contextNote: "Such as: the completed, signed application form; the application fee; the newspaper notice page; a copy of the site notice.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "item-1", kind: "criterion", verbatim: "Item 1", marks: 5, contextNote: "• Completed and signed application form\n• Application fee\n• One copy of the relevant page of the newspaper in which the notice of the application has been published\n• One copy of the site notice\nAny other suitable item will be accepted", permittedMarks: [0,1,2,3,4,5] },
     { id: "item-2", kind: "criterion", verbatim: "Item 2", marks: 5, contextNote: "A second, different item, such as: six copies of the site location map, site layout plans or architectural drawings; environmental reports where required; ownership details or landowner consent.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -10886,14 +10886,14 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two reasons why it is necessary to apply for planning permission to build a new dwelling house. (b) Draw a large freehand sketch of the given site A. On your sketch, include your preferred: house position; entrance to the site; driveway to the house; garage position. (c) Identify two items which must be submitted as part of a planning application when applying for permission to build a dwelling house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "Such as: planning permission is a legal requirement for all new dwellings in Ireland; it ensures the house complies with planning law and the local development plan.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "• Planning permission is a legal requirement for all new dwelling houses in Ireland\n• Planning permission ensures that the proposed dwelling house complies with Irish planning laws\n• It ensures that all development is in line with the development plan as set out by the local planning authority\nAny other valid reason will be accepted.", permittedMarks: [0,1,2,3,4,5] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 5, contextNote: "A second, different reason, such as: safe road access; no negative impact on the environment or neighbours; suitable wastewater treatment and drainage; safe, sustainable building.", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-site", kind: "criterion", verbatim: "Site outline", marks: 6, contextNote: "Sketch the outline of site A with its boundaries and the road.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "b-house", kind: "criterion", verbatim: "House position", marks: 6, contextNote: "Such as: positioned for a south-facing façade and maximum solar gain, leaving front and rear gardens, using the hedgerows for shelter.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "b-entrance", kind: "criterion", verbatim: "Entrance to the site", marks: 6, contextNote: "Such as: easy access to the road, splayed for clear sight lines, to one side to reduce visual impact, in keeping with neighbouring entrances.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "b-driveway", kind: "criterion", verbatim: "Driveway to the house", marks: 6, contextNote: "Such as: a simple layout to one side, giving access to the garage and parking at the side and back.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "b-garage", kind: "criterion", verbatim: "Garage position", marks: 6, contextNote: "Such as: in a corner or at the rear to minimise impact on the garden and views, away from the house if used as a workshop, accessible by car.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "c-item-1", kind: "criterion", verbatim: "Item 1", marks: 5, contextNote: "Such as: the completed, signed application form; the application fee; the newspaper notice page; a copy of the site notice.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-house", kind: "criterion", verbatim: "House position", marks: 6, contextNote: "• House positioned to allow south facing façade\n• Positioned to allow maximum solar gain\n• House position leaves room for a large front and rear garden\n• Existing hedgerow boundaries utilised for shelter barrier\n• Positioned to allow maximum solar gain.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "b-entrance", kind: "criterion", verbatim: "Entrance to the site", marks: 6, contextNote: "• Entrance has easy access to the main road\n• Entrance splayed to allow clear sight lines for safe exit\n• Positioned to one side of site to reduce visual impact\n• Similar style entrance to neighbouring properties.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "b-driveway", kind: "criterion", verbatim: "Driveway to the house", marks: 6, contextNote: "• Designed to a simple design thus reducing labour and materials\n• Positioned to one side of site to reduce visual impact\n• Positioned so the garage is easily accessible\n• Driveway allows for car parking to side and back of house.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "b-garage", kind: "criterion", verbatim: "Garage position", marks: 6, contextNote: "• Positioned to corner of site to minimise impact on garden\n• Allows for a large lawn area for kids to play\n• Will have minimal visual impact if positioned at rear of site\n• Away from house to minimise noise if being used as a workshop\n• Positioned so it can be accessed by a car.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-item-1", kind: "criterion", verbatim: "Item 1", marks: 5, contextNote: "• Completed and signed application form\n• Application fee\n• One copy of the relevant page of the newspaper in which the notice of the application has been published\n• One copy of the site notice\nAny other suitable item will be accepted", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-item-2", kind: "criterion", verbatim: "Item 2", marks: 5, contextNote: "A second, different item, such as: six copies of the site location map, site layout plans or architectural drawings; environmental reports where required; ownership details or landowner consent.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2026-ol-q4-a","label":"a","marks":10,"rowIds":["a-reason-1","a-reason-2"]},{"sourceCardId":"cons-2026-ol-q4-b","label":"b","marks":30,"rowIds":["b-site","b-house","b-entrance","b-driveway","b-garage"]},{"sourceCardId":"cons-2026-ol-q4-c","label":"c","marks":10,"rowIds":["c-item-1","c-item-2"]}],
@@ -11248,7 +11248,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why it is essential that students receive safety training before using tools and machinery in the Construction Studies room.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "Such as: it reduces the risk of accidents and injuries from incorrect use of tools; it teaches safe procedures.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "• Reduces the risk of accidents and injuries through incorrect use of tools\n• Teaches and promotes safe procedures and practices when using tools", permittedMarks: [0,1,2,3,4,5] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 5, contextNote: "A second, different reason, such as: correct use of PPE; confidence and competence; recognising hazards; preventing damage to tools and equipment.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -11289,7 +11289,7 @@ export const CARDS: SecCard[] = [
     { id: "b-precaution-1", kind: "criterion", verbatim: "Safety precaution 1 and reason", marks: 8, contextNote: "A precaution and its reason, with notes and sketches. Such as: wear safety glasses to protect the eyes from chips; tie back long hair and remove loose clothing and jewellery so nothing is caught.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "b-precaution-2", kind: "criterion", verbatim: "Safety precaution 2 and reason", marks: 8, contextNote: "A second, different precaution and reason. Such as: close the safety guard before use; use the correct drill bit and speed for the material.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "b-precaution-3", kind: "criterion", verbatim: "Safety precaution 3 and reason", marks: 8, contextNote: "A third, different precaution and reason. Such as: keep hands clear of rotating parts; clamp the work piece securely; know where the emergency stop button is.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
-    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "Such as: it reduces the risk of accidents and injuries from incorrect use of tools; it teaches safe procedures.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "• Reduces the risk of accidents and injuries through incorrect use of tools\n• Teaches and promotes safe procedures and practices when using tools", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 5, contextNote: "A second, different reason, such as: correct use of PPE; confidence and competence; recognising hazards; preventing damage to tools and equipment.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2026-ol-q6-a","label":"a","marks":16,"rowIds":["a-a-scroll-saw-precaution-1","a-a-scroll-saw-precaution-2","a-a-spray-finish-precaution-1","a-a-spray-finish-precaution-2"]},{"sourceCardId":"cons-2026-ol-q6-b","label":"b","marks":24,"rowIds":["b-precaution-1","b-precaution-2","b-precaution-3"]},{"sourceCardId":"cons-2026-ol-q6-c","label":"c","marks":10,"rowIds":["c-reason-1","c-reason-2"]}],
@@ -11334,7 +11334,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two ways in which a garden can contribute to a family’s wellbeing.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "way-1", kind: "criterion", verbatim: "Example 1", marks: 5, contextNote: "Such as: a space to relax and relieve stress; physical activity through play, exercise or gardening.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "way-1", kind: "criterion", verbatim: "Example 1", marks: 5, contextNote: "• Provides an outdoor space to relax and unwind which can help relieve stress\n• A garden encourages physical activity through such things as exercise, play, gardening etc", permittedMarks: [0,1,2,3,4,5] },
     { id: "way-2", kind: "criterion", verbatim: "Example 2", marks: 5, contextNote: "A second, different way, such as: space for children to play and adults to socialise; growing vegetables and herbs for healthier eating; family bonding; outdoor cooking and eating.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -11416,7 +11416,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two benefits of having a south facing garden.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "benefit-1", kind: "criterion", verbatim: "Benefit 1", marks: 6, contextNote: "Such as: sunlight all day for outdoor living; a warmer, brighter, more comfortable garden.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "benefit-1", kind: "criterion", verbatim: "Benefit 1", marks: 6, contextNote: "• South facing gardens enjoy sunlight all day which is ideal for indoor/outdoor living\n• A south facing garden is generally warmer and brighter than gardens with other orientations, making it more comfortable to use\nAny other valid reason will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "benefit-2", kind: "criterion", verbatim: "Benefit 2", marks: 6, contextNote: "A second, different benefit, such as: more use by the family; healthy growth of plants and vegetables; natural heat and light for the house; higher property value.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -11451,14 +11451,14 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two ways in which a garden can contribute to a family’s wellbeing. (b) Draw a large freehand sketch of the given design and show your preferred location for each of the following in the garden space: outdoor living space; cooking area; children’s play area; flowerbed and trees. Give one reason for selecting each location. (c) Discuss two benefits of having a south facing garden.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-way-1", kind: "criterion", verbatim: "Example 1", marks: 5, contextNote: "Such as: a space to relax and relieve stress; physical activity through play, exercise or gardening.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "a-way-1", kind: "criterion", verbatim: "Example 1", marks: 5, contextNote: "• Provides an outdoor space to relax and unwind which can help relieve stress\n• A garden encourages physical activity through such things as exercise, play, gardening etc", permittedMarks: [0,1,2,3,4,5] },
     { id: "a-way-2", kind: "criterion", verbatim: "Example 2", marks: 5, contextNote: "A second, different way, such as: space for children to play and adults to socialise; growing vegetables and herbs for healthier eating; family bonding; outdoor cooking and eating.", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-sketch", kind: "criterion", verbatim: "Sketch", marks: 8, contextNote: "A large freehand sketch of the given garden design.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "b-outdoor-living", kind: "criterion", verbatim: "Location and valid reason for outdoor living space", marks: 5, contextNote: "Location 3 and reason 2. Such as: close to the house for indoor–outdoor living, on the sunny side, near the cooking area with a view of the garden.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-cooking", kind: "criterion", verbatim: "Location and valid reason for cooking area", marks: 5, contextNote: "Location 3 and reason 2. Such as: beside the outdoor living space for serving, close to the house, along a wall that gives shelter and a route for services.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-play", kind: "criterion", verbatim: "Location and valid reason for children’s play area", marks: 5, contextNote: "Location 3 and reason 2. Such as: in a clear open area, in view of the house for safety, to one side so it does not block the garden view.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-planting", kind: "criterion", verbatim: "Location and valid reason for flowerbed and trees", marks: 5, contextNote: "Location 3 and reason 2. Such as: in sight of the house, where it catches sunlight, along the boundary for privacy.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":2,"permittedMarks":[0,1,2]}] },
-    { id: "c-benefit-1", kind: "criterion", verbatim: "Benefit 1", marks: 6, contextNote: "Such as: sunlight all day for outdoor living; a warmer, brighter, more comfortable garden.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-benefit-1", kind: "criterion", verbatim: "Benefit 1", marks: 6, contextNote: "• South facing gardens enjoy sunlight all day which is ideal for indoor/outdoor living\n• A south facing garden is generally warmer and brighter than gardens with other orientations, making it more comfortable to use\nAny other valid reason will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "c-benefit-2", kind: "criterion", verbatim: "Benefit 2", marks: 6, contextNote: "A second, different benefit, such as: more use by the family; healthy growth of plants and vegetables; natural heat and light for the house; higher property value.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2026-ol-q7-a","label":"a","marks":10,"rowIds":["a-way-1","a-way-2"]},{"sourceCardId":"cons-2026-ol-q7-b","label":"b","marks":28,"rowIds":["b-sketch","b-outdoor-living","b-cooking","b-play","b-planting"]},{"sourceCardId":"cons-2026-ol-q7-c","label":"c","marks":12,"rowIds":["c-benefit-1","c-benefit-2"]}],
@@ -11503,7 +11503,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why the homeowners may wish to build an extension to their house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "Such as: more living space; rearranging the living spaces; more light into the existing farmhouse.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "• To provide additional living space to the home\n• An extension can allow for the rearrangement of the living spaces\n• The addition of an extension can allow more light to enter the existing farmhouse\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 6, contextNote: "A second, different reason, such as: staying rather than buying a bigger house; increasing the value of the home; a more enjoyable place to live.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -11583,7 +11583,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
     { id: "timber", kind: "criterion", verbatim: "Suitable timber", marks: 4, contextNote: "A suitable cladding timber, such as larch, cedar, spruce or charred timber.", permittedMarks: [0,1,2,3,4] },
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "Such as: a natural material that can be locally sourced and is environmentally friendly.", permittedMarks: [0,1,2,3,4] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "• Timber is a natural material\n• Timber can be locally sourced and considered an environmentally friendly cladding option\nAny other valid reason", permittedMarks: [0,1,2,3,4] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason, such as: durable and long-lasting; attractive warm colour; charred timber has a distinctive, durable finish.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -11627,12 +11627,12 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two reasons why the homeowners may wish to build an extension to their house. (b) Using notes and freehand sketches, show two modifications to the proposed extension that would allow for the following: additional natural light; access to the garden. (c) Specify a suitable timber for the external cladding, and give two reasons why timber is a suitable cladding material.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "Such as: more living space; rearranging the living spaces; more light into the existing farmhouse.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "• To provide additional living space to the home\n• An extension can allow for the rearrangement of the living spaces\n• The addition of an extension can allow more light to enter the existing farmhouse\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 6, contextNote: "A second, different reason, such as: staying rather than buying a bigger house; increasing the value of the home; a more enjoyable place to live.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-modification-1", kind: "criterion", verbatim: "Modification 1", marks: 13, contextNote: "Sketch 8 and note 5. Such as: additional or larger windows on the front façade; skylights in the roof.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13], parts: [{"id":"sketch","verbatim":"Sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"note","verbatim":"note","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
     { id: "b-modification-2", kind: "criterion", verbatim: "Modification 2", marks: 13, contextNote: "Sketch 8 and note 5, a second, different modification. Such as: a large glazed door, slider or double doors to the garden. Together the two modifications should address both printed purposes.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13], parts: [{"id":"sketch","verbatim":"Sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"note","verbatim":"note","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
     { id: "c-timber", kind: "criterion", verbatim: "Suitable timber", marks: 4, contextNote: "A suitable cladding timber, such as larch, cedar, spruce or charred timber.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "Such as: a natural material that can be locally sourced and is environmentally friendly.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "• Timber is a natural material\n• Timber can be locally sourced and considered an environmentally friendly cladding option\nAny other valid reason", permittedMarks: [0,1,2,3,4] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason, such as: durable and long-lasting; attractive warm colour; charred timber has a distinctive, durable finish.", permittedMarks: [0,1,2,3,4] },
     ],
     taskGroups: [{"sourceCardId":"cons-2026-ol-q9-a","label":"a","marks":12,"rowIds":["a-reason-1","a-reason-2"]},{"sourceCardId":"cons-2026-ol-q9-b","label":"b","marks":26,"rowIds":["b-modification-1","b-modification-2"]},{"sourceCardId":"cons-2026-ol-q9-c","label":"c","marks":12,"rowIds":["c-timber","c-reason-1","c-reason-2"]}],
@@ -11724,12 +11724,12 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two advantages of highly insulating the sloped ceiling of the living area. (b) Using notes and freehand sketches, show one suitable method of highly insulating the sloped ceiling. Show on your sketch how the ceiling is to be finished internally. Specify the type and thickness of insulation. (c) Using notes and a freehand sketch, suggest one feature which could be included in the sloped ceiling to allow additional natural light into the living area.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: less heat loss, so the house is more energy efficient; lower energy bills.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• Insulation will reduce heat loss in the house making it more energy efficient.\n• To lower energy bills in the house", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different advantage. Such as: a smaller carbon footprint and lower carbon emissions; more comfortable rooms; less noise from outside; less condensation in the roof.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-method", kind: "criterion", verbatim: "Method of insulating the sloped ceiling note & sketch (8 + 8 marks)", marks: 16, contextNote: "Note 8 and sketch 8 of one method, showing the internal finish. Such as: insulation cut to fit between the rafters with a ventilation space below the breather membrane, an airtight membrane over the insulated rafters, then plasterboard or insulated plasterboard fixed to the rafters and skimmed or taped and filled; or a ventilation card between the rafters with spray-foam insulation trimmed flush, then plasterboard and skim.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], parts: [{"id":"note","verbatim":"Note","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"sketch","verbatim":"sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}] },
-    { id: "b-type", kind: "criterion", verbatim: "Preferred insulation type for sloped ceiling", marks: 4, contextNote: "Such as: expanded polystyrene (EPS), phenolic, polyisocyanurate (PIR) or extruded polystyrene (XPS); the method notes also name wood fibre and sheep’s wool.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-type", kind: "criterion", verbatim: "Preferred insulation type for sloped ceiling", marks: 4, contextNote: "• Expanded polystyrene EPS\n• Phenolic\n• Polyisocyanurate (PIR)\n• Extruded Polystyrene (XPS)", permittedMarks: [0,1,2,3,4] },
     { id: "b-thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 4, contextNote: "At least 200 mm of insulation.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-note", kind: "criterion", verbatim: "Note", marks: 7, contextNote: "Such as: a skylight, a dormer window, a ridge roof-light or a sun tunnel.", permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "c-note", kind: "criterion", verbatim: "Note", marks: 7, contextNote: "• Skylight\n• Dormer window\n• Ridge roof-light\n• Sun tunnel", permittedMarks: [0,1,2,3,4,5,6,7] },
     { id: "c-sketch", kind: "criterion", verbatim: "Sketch", marks: 7, contextNote: "Freehand sketch of the chosen feature in the sloped ceiling.", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     taskGroups: [{"sourceCardId":"cons-2025-ol-q2-a","label":"a","marks":12,"rowIds":["a-advantage-1","a-advantage-2"]},{"sourceCardId":"cons-2025-ol-q2-b","label":"b","marks":24,"rowIds":["b-method","b-type","b-thickness"]},{"sourceCardId":"cons-2025-ol-q2-c","label":"c","marks":14,"rowIds":["c-note","c-sketch"]}],
@@ -11824,11 +11824,11 @@ export const CARDS: SecCard[] = [
     { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "One reason for the chosen site. Such as, for site A: a south-facing façade for solar gain; direct access to the main road for services; close to existing houses; hedgerow shelter; a well-proportioned site.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 6, contextNote: "A second, different reason. Such as, for site B: safer access from a secondary road; off the main road for privacy, with less noise and air pollution; close to existing houses and services.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-site", kind: "criterion", verbatim: "Site outline", marks: 6, contextNote: "A large freehand sketch outlining the chosen site.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "b-house", kind: "criterion", verbatim: "House position", marks: 6, contextNote: "Such as: placed for a south-facing façade and solar gain, with room for front and rear gardens, existing trees as shelter, privacy, set back from the road.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "b-entrance", kind: "criterion", verbatim: "Entrance to the site", marks: 6, contextNote: "Such as: off the secondary road for safe entry and exit, clear of existing trees, with a clear line of sight both ways and sidewalls splayed at 45°.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "b-driveway", kind: "criterion", verbatim: "Driveway to the house", marks: 6, contextNote: "Such as: short to save materials and cost, gently curved to reduce visual impact, to the north of the house, allowing parking to the rear.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "c-advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Such as: quieter, cleaner air, nature and views, more space and privacy for the money, more affordable sites.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "c-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 6, contextNote: "Such as: amenities and services far away; car dependence and a larger carbon footprint; limited public transport; weaker internet or phone connections; isolation.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "b-house", kind: "criterion", verbatim: "House position", marks: 6, contextNote: "• House positioned to allow south facing façade.\n• House position leaves room for a large front and rear garden\n• Existing trees utilised for shelter barrier\n• Positioned to allow maximum solar gain\n• House positioned for privacy\n• House set back from the road to minimise visual impact", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "b-entrance", kind: "criterion", verbatim: "Entrance to the site", marks: 6, contextNote: "• Entrance off secondary road for safe entry and exit\n• Position entry to minimise disturbance to existing trees\n• Entrance positioned to give clear line of sight in both directions\n• Sidewalls splayed at 45° for clear vision when exiting", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "b-driveway", kind: "criterion", verbatim: "Driveway to the house", marks: 6, contextNote: "• Shorter driveways save on materials and cost\n• Driveway gently curved to minimise visual impact\n• Driveway positioned to the north of house to limit obstruction of views\n• Driveway positioned to allow parking to the rear.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "• The countryside is generally much quieter than urban areas, with less noise pollution\n• Living in the countryside surrounded by nature can improve mental health\n• Sites in the countryside can be more affordable than in towns and cities\n• The countryside can provide beautiful views of the landscape\n• The air quality in rural areas is usually better due to less industrial activity and fewer vehicles\n• Rural areas often have lower housing costs compared to towns\n• You can get more space for your money, which may allow you to build a larger home or have a bigger garden.\n• The countryside is less densely populated allowing for greater privacy", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 6, contextNote: "• Amenities and services like healthcare, schools, and shopping may be far away\n• More dependence on a car in the countryside which increases your carbon footprint\n• The infrastructure in rural areas can be less developed, which means limited public transportation\n• Internet or phone connections can often be more restricted\n• For some, living in the countryside can be quite isolated compared to a town\nAny other suitable detail will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2025-ol-q4-a","label":"a","marks":14,"rowIds":["a-select","a-reason-1","a-reason-2"]},{"sourceCardId":"cons-2025-ol-q4-b","label":"b","marks":24,"rowIds":["b-site","b-house","b-entrance","b-driveway"]},{"sourceCardId":"cons-2025-ol-q4-c","label":"c","marks":12,"rowIds":["c-advantage","c-disadvantage"]}],
     sourceMaterial: {
@@ -12047,9 +12047,9 @@ export const CARDS: SecCard[] = [
     { id: "a-a-high-visibility-vest-sign-reason", kind: "criterion", verbatim: "High-visibility vest sign and specific reason (5+3 marks)", marks: 8, contextNote: "Sign 5 and reason 3. Such as: workers are clearly visible on site, so vehicle operators see them and avoid accidents.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"sign","verbatim":"Sign","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"reason","verbatim":"reason","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "a-a-safety-boots-sign-reason", kind: "criterion", verbatim: "Safety boots sign and specific reason (5+3 marks)", marks: 8, contextNote: "Sign 5 and reason 3. Such as: protects the feet from heavy materials or objects being dropped; the sole protects against sharp objects.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"sign","verbatim":"Sign","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"reason","verbatim":"reason","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "a-a-ear-defenders-sign-reason", kind: "criterion", verbatim: "Ear defenders sign and specific reason (5+3 marks)", marks: 8, contextNote: "Sign 5 and reason 3. Such as: protects workers’ hearing from the noise of machinery.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"sign","verbatim":"Sign","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"reason","verbatim":"reason","marks":3,"permittedMarks":[0,1,2,3]}] },
-    { id: "b-risk-1", kind: "criterion", verbatim: "Risk 1", marks: 6, contextNote: "Such as: slipping and falling from scaffolding or a roof; a ladder or platform giving way.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "b-risk-1", kind: "criterion", verbatim: "Risk 1", marks: 6, contextNote: "• Workers may slip and fall from a height when on scaffolding or rooftops\n• A ladder or platform could give way causing a worker to fall", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-risk-2", kind: "criterion", verbatim: "Risk 2", marks: 6, contextNote: "A second, different risk. Such as: power tools harder to use safely at height; tools or materials falling on workers below; rain or gusts of wind causing a fall.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "c-notes", kind: "criterion", verbatim: "Notes", marks: 7, contextNote: "Such as: safe, stable scaffolding and ladders for access; guardrails around the roof perimeter; a safety harness attached to secure anchor points; ladders at the correct angle extending enough to give a secure handhold onto the roof; an inspection of the roof structure by a qualified worker; non-slip boots.", permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "c-notes", kind: "criterion", verbatim: "Notes", marks: 7, contextNote: "• Safe and stable scaffolding and ladders should be used to provide access to the roof\n• installing guardrails around the perimeter can prevent workers from accidentally falling off the roof\n• A safety harness which is attached to secure anchor points can be worn by workers\n• Ladders should be placed at the correct angle and extend adequately to provide a secure handhold when workers step onto the roof\n• A qualified construction worker should inspect the roof structure to ensure that it can safely support the weight of the workers and equipment\n• Proper non-slip boots should be worn to reduce the risk of slipping on the roof’s surface", permittedMarks: [0,1,2,3,4,5,6,7] },
     { id: "c-sketch", kind: "criterion", verbatim: "Sketch", marks: 7, contextNote: "Freehand sketch of the chosen safety measure.", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     taskGroups: [{"sourceCardId":"cons-2025-ol-q6-a","label":"a","marks":24,"rowIds":["a-a-high-visibility-vest-sign-reason","a-a-safety-boots-sign-reason","a-a-ear-defenders-sign-reason"]},{"sourceCardId":"cons-2025-ol-q6-b","label":"b","marks":12,"rowIds":["b-risk-1","b-risk-2"]},{"sourceCardId":"cons-2025-ol-q6-c","label":"c","marks":14,"rowIds":["c-notes","c-sketch"]}],
@@ -12094,8 +12094,8 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage and one disadvantage of constructing a garden office separate from the home.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "c-advantage-advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Such as: a clear boundary between work and home life; fewer household interruptions; adds value to the home; frees space in the house.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "c-disadvantage-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 6, contextNote: "Such as: the cost of building it and providing electricity and internet; it may need planning permission; it can be cold if not built to a high standard; a smaller garden; ongoing maintenance.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-advantage-advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "• Creates a clear boundary between work and home life\n• Easier to concentrate when away from household noise and interruptions.\n• A garden office can increase the value of your home\n• Lessens the impact on the household\n• The office does not take up space within the house", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-disadvantage-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 6, contextNote: "• It can be expensive to create the separate office and provide required services such as electricity, internet\n• May also require planning permission depending on size and location\n• Can be cold and uncomfortable to work in if not constructed to a high standard\n• Reduces the size of your garden\n• Will require on-going maintenance to keep it in good condition\nAny other valid reason will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2025-ol-q7-c-advantage","label":"advantage","marks":6,"rowIds":["c-advantage-advantage"]},{"sourceCardId":"cons-2025-ol-q7-c-disadvantage","label":"disadvantage","marks":6,"rowIds":["c-disadvantage-disadvantage"]}],
     sourceMaterial: {
@@ -12130,15 +12130,15 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two advantages of using timber frame for the construction of the garden office. (b) Draw a large freehand sketch of the given design and show your preferred location for each of the following in the garden office: corner desk; two windows; bookcase unit; seating area. Give one reason for selecting each location. (c) Discuss one advantage and one disadvantage of constructing a garden office separate from the home.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "Such as: quicker to construct than concrete block; can be prefabricated in a factory, with less time on site.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "• Timber frame can be quicker to construct than traditional concrete block construction\n• The office can be prefabricated in a factory leading to less time on site", permittedMarks: [0,1,2,3,4,5] },
     { id: "a-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 5, contextNote: "A second, different advantage. Such as: a renewable material with a low embodied energy; less expensive than steel or concrete; its light weight needs smaller foundations; an attractive appearance.", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-sketch", kind: "criterion", verbatim: "Sketch", marks: 8, contextNote: "Large freehand sketch of the given design: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     { id: "b-corner-desk", kind: "criterion", verbatim: "Location and valid reason for corner desk (3 + 2 marks)", marks: 5, contextNote: "Location 3 and reason 2. Such as: close to a window for a view and light, away from the door.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-two-windows", kind: "criterion", verbatim: "Location and valid reason for two windows (3 + 2 marks)", marks: 5, contextNote: "Location 3 and reason 2. Such as: near the desk for a view while working; at the front to see people approach; on two walls for dual aspect.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-bookcase", kind: "criterion", verbatim: "Location and valid reason for bookcase unit (3 + 2 marks)", marks: 5, contextNote: "Location 3 and reason 2. Such as: on the back wall, leaving space for the desk; near the seating area; away from the windows so it does not block light.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-seating", kind: "criterion", verbatim: "Location and valid reason for seating area (3 + 2 marks)", marks: 5, contextNote: "Location 3 and reason 2. Such as: a separate zone away from the desk; near the door so as not to disturb the desk; leaving the brightest area for the desk.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":2,"permittedMarks":[0,1,2]}] },
-    { id: "c-c-advantage-advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Such as: a clear boundary between work and home life; fewer household interruptions; adds value to the home; frees space in the house.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "c-c-disadvantage-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 6, contextNote: "Such as: the cost of building it and providing electricity and internet; it may need planning permission; it can be cold if not built to a high standard; a smaller garden; ongoing maintenance.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-c-advantage-advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "• Creates a clear boundary between work and home life\n• Easier to concentrate when away from household noise and interruptions.\n• A garden office can increase the value of your home\n• Lessens the impact on the household\n• The office does not take up space within the house", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-c-disadvantage-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 6, contextNote: "• It can be expensive to create the separate office and provide required services such as electricity, internet\n• May also require planning permission depending on size and location\n• Can be cold and uncomfortable to work in if not constructed to a high standard\n• Reduces the size of your garden\n• Will require on-going maintenance to keep it in good condition\nAny other valid reason will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2025-ol-q7-a","label":"a","marks":10,"rowIds":["a-advantage-1","a-advantage-2"]},{"sourceCardId":"cons-2025-ol-q7-b","label":"b","marks":28,"rowIds":["b-sketch","b-corner-desk","b-two-windows","b-bookcase","b-seating"]},{"sourceCardId":"cons-2025-ol-q7-c","label":"c","marks":12,"rowIds":["c-c-advantage-advantage","c-c-disadvantage-disadvantage"]}],
     sourceMaterial: {
@@ -12224,7 +12224,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why the homeowners wish to create an outdoor dining/living space.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "Such as: extra usable living space without much cost; a space for entertaining, dining and relaxing in good weather, BBQs and parties.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "• Creates an additional usable living space without much cost\n• Provides a space for entertaining, dining, relaxing, especially in good weather\n• Creates a natural space for BBQs and parties\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 6, contextNote: "A second, different reason. Such as: adds value to the home; being outdoors reduces stress and supports mental health; easier to enjoy fresh air and greenery.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -12259,11 +12259,11 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two reasons why the homeowners wish to create an outdoor dining/living space. (b) Using notes and freehand sketches, show two possible modifications that could be made at the rear of the house that would allow for the following: access to the garden from the house; an outdoor dining/living space. (c) Discuss two other possible family uses of a large garden.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "Such as: extra usable living space without much cost; a space for entertaining, dining and relaxing in good weather, BBQs and parties.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "• Creates an additional usable living space without much cost\n• Provides a space for entertaining, dining, relaxing, especially in good weather\n• Creates a natural space for BBQs and parties\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 6, contextNote: "A second, different reason. Such as: adds value to the home; being outdoors reduces stress and supports mental health; easier to enjoy fresh air and greenery.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-modification-1", kind: "criterion", verbatim: "Modification 1 sketch + notes (8 + 5 marks )", marks: 13, contextNote: "Sketch 8 and notes 5. Such as: replace windows with a large glazed, sliding or bifold door for access to the garden.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13], parts: [{"id":"sketch","verbatim":"Sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"notes","verbatim":"notes","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
     { id: "b-modification-2", kind: "criterion", verbatim: "Modification 2 sketch + notes (8 + 5 marks )", marks: 13, contextNote: "Sketch 8 and notes 5 for a second, different modification. Such as: a patio along the back wall; part of the lawn changed to decking or slabs; a BBQ area.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13], parts: [{"id":"sketch","verbatim":"Sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"notes","verbatim":"notes","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
-    { id: "c-use-1", kind: "criterion", verbatim: "Suggested use 1", marks: 6, contextNote: "Such as: a safe play area for children, with slides or trampolines; growing plants and flowers.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-use-1", kind: "criterion", verbatim: "Suggested use 1", marks: 6, contextNote: "• Provide a safe play area for kids\n• Space for slides, trampolines etc\n• A garden can allow you grow plants and flowers\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "c-use-2", kind: "criterion", verbatim: "Suggested use 2", marks: 6, contextNote: "A second, different use. Such as: growing vegetables and herbs; bird feeders to bring nature closer; a shed or extra storage; space for a family pet.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2025-ol-q9-a","label":"a","marks":12,"rowIds":["a-reason-1","a-reason-2"]},{"sourceCardId":"cons-2025-ol-q9-b","label":"b","marks":26,"rowIds":["b-modification-1","b-modification-2"]},{"sourceCardId":"cons-2025-ol-q9-c","label":"c","marks":12,"rowIds":["c-use-1","c-use-2"]}],
@@ -12440,7 +12440,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 24,
     rows: [
     { id: "method", kind: "criterion", verbatim: "Method of insulating external walls note & sketch (8 + 8 marks)", marks: 16, contextNote: "Note 8 and sketch 8 of one method, showing the internal finish. Such as: clean the wall of wallpaper or gloss paint, cut insulated plasterboard to size and fix it with mechanical fixings (adhesive dabs may also be used), then skim with plaster or tape and fill; or fix timber battens to the wall, fill between them with insulation, then fix plasterboard to the battens and skim.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], parts: [{"id":"note","verbatim":"Note","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"sketch","verbatim":"sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}] },
-    { id: "type", kind: "criterion", verbatim: "Preferred insulation type for external wall", marks: 4, contextNote: "Such as: expanded polystyrene (EPS), phenolic, polyisocyanurate (PIR) or extruded polystyrene (XPS); the method notes also name wood fibre and sheep’s wool.", permittedMarks: [0,1,2,3,4] },
+    { id: "type", kind: "criterion", verbatim: "Preferred insulation type for external wall", marks: 4, contextNote: "• Expanded polystyrene EPS\n• Phenolic\n• Polyisocyanurate (PIR)\n• Extruded Polystyrene (XPS)", permittedMarks: [0,1,2,3,4] },
     { id: "thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 4, contextNote: "At least 50 mm of insulation.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -12484,12 +12484,12 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two advantages of improving the Building Energy Rating (BER) of a home. (b) Using notes and freehand sketches, show one suitable method of applying insulation to the internal surface of the walls. Show on your sketch how the wall is to be finished internally. Specify the type and thickness of insulation. (c) Discuss two reasons why external wall and window upgrades should be carried out at the same time.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: reduced energy bills; less heat loss.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• Reduced energy bills\n• Reduces heat loss", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different advantage. Such as: increased comfort; the value of the home increases; better for the environment.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-method", kind: "criterion", verbatim: "Method of insulating external walls note & sketch (8 + 8 marks)", marks: 16, contextNote: "Note 8 and sketch 8 of one method, showing the internal finish. Such as: clean the wall of wallpaper or gloss paint, cut insulated plasterboard to size and fix it with mechanical fixings (adhesive dabs may also be used), then skim with plaster or tape and fill; or fix timber battens to the wall, fill between them with insulation, then fix plasterboard to the battens and skim.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], parts: [{"id":"note","verbatim":"Note","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"sketch","verbatim":"sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}] },
-    { id: "b-type", kind: "criterion", verbatim: "Preferred insulation type for external wall", marks: 4, contextNote: "Such as: expanded polystyrene (EPS), phenolic, polyisocyanurate (PIR) or extruded polystyrene (XPS); the method notes also name wood fibre and sheep’s wool.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-type", kind: "criterion", verbatim: "Preferred insulation type for external wall", marks: 4, contextNote: "• Expanded polystyrene EPS\n• Phenolic\n• Polyisocyanurate (PIR)\n• Extruded Polystyrene (XPS)", permittedMarks: [0,1,2,3,4] },
     { id: "b-thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 4, contextNote: "At least 50 mm of insulation.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 7, contextNote: "Such as: a more complete finish with better airtightness; more cost-effective to carry out several upgrades together.", permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 7, contextNote: "• To ensure a more complete finish with better airtightness achieved\n• More cost effective to carry out multiple energy upgrades at the same time\nAny other suitable reason will be accepted", permittedMarks: [0,1,2,3,4,5,6,7] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 7, contextNote: "A second, different reason. Such as: greater comfort; lower energy use and carbon emissions; less disruption for the homeowner; additional grants for multiple upgrades.", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     taskGroups: [{"sourceCardId":"cons-2024-ol-q2-a","label":"a","marks":12,"rowIds":["a-advantage-1","a-advantage-2"]},{"sourceCardId":"cons-2024-ol-q2-b","label":"b","marks":24,"rowIds":["b-method","b-type","b-thickness"]},{"sourceCardId":"cons-2024-ol-q2-c","label":"c","marks":14,"rowIds":["c-reason-1","c-reason-2"]}],
@@ -12535,7 +12535,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
     { id: "a-details", kind: "anyN", verbatim: "Details – typical sizes", marks: 40, contextNote: "Any 8 x 5 marks. Credit the best EIGHT acceptable items at 5 marks each, capped at 40. Marked items: rising main; insulated storage tank; overflow; cylinder; cold feed to cylinder; expansion pipe; bathroom fixtures; cold feed to toilet cistern; hot and cold feed to wash basin; hot and cold feed to mixer shower; valves; labels. Typical sizes: 15 mm rising main, 250 l cylinder, Ø22 mm cold feed to the cylinder, Ø28 mm expansion pipe, Ø15 mm feeds to the cistern, basin and shower.", group: {"claimMax":8,"perOption":5,"options":["Rising main","Insulated storage tank","Overflow","Cylinder","Cold feed to cylinder","Expansion pipe","Bathroom fixtures","Cold feed to toilet cistern","Hot and cold feed to wash basin","Hot and cold feed to mixer shower","Valves","Labels"]} },
-    { id: "b-feature-1", kind: "criterion", verbatim: "Feature 1", marks: 5, contextNote: "Such as: safe, comfortable access; a large shower area; a non-slip shower area without a step.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-feature-1", kind: "criterion", verbatim: "Feature 1", marks: 5, contextNote: "• Safe and comfortable access is essential\n• Large shower area for mobility\n• A non-slip shower area without a step\nAny other suitable reason will be accepted", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-feature-2", kind: "criterion", verbatim: "Feature 2", marks: 5, contextNote: "A second, different feature. Such as: a curtain or screen instead of doors; a wall-mounted folding seat; controls within easy reach, preferably lever taps; grab rails.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2024-ol-q3-a","label":"a","marks":40,"rowIds":["a-details"]},{"sourceCardId":"cons-2024-ol-q3-b","label":"b","marks":10,"rowIds":["b-feature-1","b-feature-2"]}],
@@ -12580,7 +12580,7 @@ export const CARDS: SecCard[] = [
     questionText: "Specify a suitable surface finish for the driveway, and give two reasons for your choice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "material", kind: "criterion", verbatim: "Suitable material", marks: 6, contextNote: "Such as: tarmac, concrete, gravel/ornamental stone, block paving or resin.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "material", kind: "criterion", verbatim: "Suitable material", marks: 6, contextNote: "Tarmac\nConcrete\nGravel/ornamental stone\nBlock paving\nResin\nAny other suitable detail will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "A reason matching the chosen finish. Such as, tarmac: attractive, durable, low maintenance, long lasting; concrete: long life span, low maintenance, recyclable.", permittedMarks: [0,1,2,3,4] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as, gravel: cheaper and blends with a rural landscape; block paving: modern, easy to repair, more colour choice; resin: modern, low maintenance, long lasting.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -12616,13 +12616,13 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two advantages of choosing a natural stone finish for an entrance wall. (b) Using notes and freehand sketches, show the typical design detailing of the strip foundation for this wall. Include the following in your sketch: strip foundation; steel reinforcement; position of wall on foundation; typical dimensions of the foundation. (c) Specify a suitable surface finish for the driveway, and give two reasons for your choice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: an attractive finish; it helps the wall blend in with the natural landscape; durable, hardwearing material.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• It is an attractive finish\n• Helps the wall blend in with the natural landscape\n• Durable hardwearing material\nAny other valid reason will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different advantage. Such as: very low maintenance; sourced locally with low embodied energy; keeps stone masonry, an important heritage craft skill, alive.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-foundation", kind: "criterion", verbatim: "Strip foundation sketch & note (4 + 2 marks)", marks: 6, contextNote: "Sketch 4 and note 2. Such as: a strip foundation, the most common and suitable foundation for a boundary wall, usually three times wider than the wall, with the load spread at 45°.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"sketch","verbatim":"Sketch","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"note","verbatim":"note","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-reinforcement", kind: "criterion", verbatim: "Steel reinforcement sketch & note (4 + 2 marks)", marks: 6, contextNote: "Sketch 4 and note 2. Such as: steel reinforcement at the bottom of the foundation for tensile strength, with at least 50 mm of concrete cover.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"sketch","verbatim":"Sketch","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"note","verbatim":"note","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-position", kind: "criterion", verbatim: "Position of wall sketch & note (4 + 2 marks)", marks: 6, contextNote: "Sketch 4 and note 2. Such as: the wall built on the centre of the foundation.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"sketch","verbatim":"Sketch","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"note","verbatim":"note","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-dimensions", kind: "criterion", verbatim: "Typical dimensions (3 + 3 marks)", marks: 6, contextNote: "Two typical dimensions, 3 each. Such as: a 1350 mm × 450 mm foundation for a 450 mm wall.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "c-material", kind: "criterion", verbatim: "Suitable material", marks: 6, contextNote: "Such as: tarmac, concrete, gravel/ornamental stone, block paving or resin.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-material", kind: "criterion", verbatim: "Suitable material", marks: 6, contextNote: "Tarmac\nConcrete\nGravel/ornamental stone\nBlock paving\nResin\nAny other suitable detail will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "A reason matching the chosen finish. Such as, tarmac: attractive, durable, low maintenance, long lasting; concrete: long life span, low maintenance, recyclable.", permittedMarks: [0,1,2,3,4] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as, gravel: cheaper and blends with a rural landscape; block paving: modern, easy to repair, more colour choice; resin: modern, low maintenance, long lasting.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -12758,12 +12758,12 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Describe two safety precautions that the driver must observe when operating a site dumper. (b) Using notes and freehand sketches, show three items of personal protective equipment (PPE) which should be worn by workers when working with construction vehicles. Give one specific reason why each item of personal protective equipment must be worn. (c) Give two reasons why vehicle operators must undertake a specific training course prior to operating a vehicle on a construction site.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-precaution-1", kind: "criterion", verbatim: "Safety precaution 1", marks: 6, contextNote: "Such as: wear suitable PPE (hard hat, steel-toe boots, hi-visibility clothing); inspect the vehicle before use; always wear the seatbelt; check the area for obstacles, holes or overhead power lines.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-precaution-1", kind: "criterion", verbatim: "Safety precaution 1", marks: 6, contextNote: "• Ensure operators wear suitable personal protective equipment (PPE) such as hard hat, steel toe boots and hi-visibility clothing\n• Inspect vehicle before use to ensure it is in proper working order\n• Always wear your seatbelt\n• Check work area for obstacles, holes or overhead powerlines\nAny other suitable specific precaution will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-precaution-2", kind: "criterion", verbatim: "Safety precaution 2", marks: 6, contextNote: "A second, different precaution. Such as: cordon off the area where the dumper operates; be trained in its use; never jump on or off — three points of contact; stay vigilant of the surroundings and others.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-ppe-1", kind: "criterion", verbatim: "Item of PPE 1 and specific reason (5 + 3 marks)", marks: 8, contextNote: "Item 5 and specific reason 3. Such as: a hard hat, protecting the head from impacts or falling material.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"item","verbatim":"Item","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"specific-reason","verbatim":"specific reason","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "b-ppe-2", kind: "criterion", verbatim: "Item of PPE 2 and specific reason (5 + 3 marks)", marks: 8, contextNote: "A second, different item: 5 + 3. Such as: a high-visibility vest, so vehicle operators see workers and avoid accidents.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "b-ppe-3", kind: "criterion", verbatim: "Item of PPE 3 and specific reason (5 + 3 marks)", marks: 8, contextNote: "A third, different item: 5 + 3. Such as: ear defenders against machinery noise; safety glasses against flying debris; safety boots against dropped heavy materials.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
-    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 7, contextNote: "Such as: regulations require specific certifications or licences; training teaches safety protocols, reducing accidents.", permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 7, contextNote: "• Regulations require construction operators hold specific certifications or licenses\n• Proper training ensures operators understand safety protocols, reducing accidents", permittedMarks: [0,1,2,3,4,5,6,7] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 7, contextNote: "A second, different reason. Such as: the knowledge to operate the equipment effectively; identifying and mitigating risks; greater efficiency; proper maintenance that extends the vehicle’s life.", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     taskGroups: [{"sourceCardId":"cons-2024-ol-q6-a","label":"a","marks":12,"rowIds":["a-precaution-1","a-precaution-2"]},{"sourceCardId":"cons-2024-ol-q6-b","label":"b","marks":24,"rowIds":["b-ppe-1","b-ppe-2","b-ppe-3"]},{"sourceCardId":"cons-2024-ol-q6-c","label":"c","marks":14,"rowIds":["c-reason-1","c-reason-2"]}],
@@ -12808,7 +12808,7 @@ export const CARDS: SecCard[] = [
     questionText: "Specify a suitable floor covering for the bedroom and give two reasons for your choice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "covering", kind: "criterion", verbatim: "Suitable floor covering", marks: 4, contextNote: "Such as: carpet, wood laminate, vinyl, solid wood or linoleum.", permittedMarks: [0,1,2,3,4] },
+    { id: "covering", kind: "criterion", verbatim: "Suitable floor covering", marks: 4, contextNote: "Carpet\nWood laminate\nVinyl\nSolid wood\nLinoleum\nAny other valid floor covering and reason will be accepted.", permittedMarks: [0,1,2,3,4] },
     { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "A reason matching the covering. Such as, carpet: comfortable and absorbs sound; laminate: durable and less expensive.", permittedMarks: [0,1,2,3,4] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as, vinyl: easy to install and water resistant; solid wood: attractive and can be sanded and refinished; linoleum: hardwearing and waterproof.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -12844,14 +12844,14 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two advantages of converting an attic space into a bedroom. (b) Draw a large freehand sketch of the given design and show your preferred location for each of the following in the attic bedroom: access to en suite; double bed; clothes storage unit; study space. Give one reason for selecting each location. (c) Specify a suitable floor covering for the bedroom and give two reasons for your choice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "Such as: a cost-effective way of adding living space; an extra bedroom; increases the value of the home.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "• It’s a cost-effective way of adding additional living space to the home\n• Creates an extra bedroom for the homeowner\n• Increases the value of the home", permittedMarks: [0,1,2,3,4,5] },
     { id: "a-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 5, contextNote: "A second, different advantage. Such as: versatility for other uses; no need to extend the house; better sound separation from living spaces; the chance to insulate the roof to a higher standard.", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-sketch", kind: "criterion", verbatim: "Sketch", marks: 8, contextNote: "A large freehand sketch of the given attic design.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "b-access", kind: "criterion", verbatim: "Location and valid reason for access to en suite (3 + 2 marks)", marks: 5, contextNote: "Location 3 and reason 2. Such as: beside the shower, giving more room inside the en suite and more bedroom wall space, or opposite the sink for privacy from the bed.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-bed", kind: "criterion", verbatim: "Location and valid reason for double bed (3 + 2 marks)", marks: 5, contextNote: "Location 3 and reason 2. Such as: against a wall with room for bedside tables, near sockets and the light switch, away from the eaves for head height.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-storage", kind: "criterion", verbatim: "Location and valid reason for clothes storage unit (3 + 2 marks)", marks: 5, contextNote: "Location 3 and reason 2. Such as: against a wall to leave space around the bed and fix the unit securely, or in an alcove to use underused space.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-study", kind: "criterion", verbatim: "Location and valid reason for study space (3 + 2 marks)", marks: 5, contextNote: "Location 3 and reason 2. Such as: away from the bed as a separate zone, out of the corner for good light, or in an alcove.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":2,"permittedMarks":[0,1,2]}] },
-    { id: "c-covering", kind: "criterion", verbatim: "Suitable floor covering", marks: 4, contextNote: "Such as: carpet, wood laminate, vinyl, solid wood or linoleum.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-covering", kind: "criterion", verbatim: "Suitable floor covering", marks: 4, contextNote: "Carpet\nWood laminate\nVinyl\nSolid wood\nLinoleum\nAny other valid floor covering and reason will be accepted.", permittedMarks: [0,1,2,3,4] },
     { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "A reason matching the covering. Such as, carpet: comfortable and absorbs sound; laminate: durable and less expensive.", permittedMarks: [0,1,2,3,4] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as, vinyl: easy to install and water resistant; solid wood: attractive and can be sanded and refinished; linoleum: hardwearing and waterproof.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -12897,7 +12897,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why zinc is a suitable cladding material for modern homes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "Such as: a modern, attractive appearance; highly durable with a long lifespan.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "• Modern appearance\n• Aesthetically pleasing\n• Highly durable and has a long lifespan\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 6, contextNote: "A second, different reason. Such as: minimal maintenance; sustainable and recyclable; non-combustible and corrosion resistant.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -12941,11 +12941,11 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two reasons why zinc is a suitable cladding material for modern homes. (b) Using notes and freehand sketches, show two modifications to the family room that would allow for the following: additional natural light; access to the rear garden. (c) Discuss two advantages of providing access to the rear garden from the family room for the occupants of the house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "Such as: a modern, attractive appearance; highly durable with a long lifespan.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "• Modern appearance\n• Aesthetically pleasing\n• Highly durable and has a long lifespan\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 6, contextNote: "A second, different reason. Such as: minimal maintenance; sustainable and recyclable; non-combustible and corrosion resistant.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-modification-1", kind: "criterion", verbatim: "Modification 1 (light/access) sketch + notes (8 + 5 marks )", marks: 13, contextNote: "Sketch 8 and notes 5. Such as: roof lights; larger windows at the rear.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13], parts: [{"id":"sketch","verbatim":"Sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"notes","verbatim":"notes","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
     { id: "b-modification-2", kind: "criterion", verbatim: "Modification 2 (light/access) sketch + notes (8 + 5 marks )", marks: 13, contextNote: "Sketch 8 and notes 5 for a second, different modification. Such as: additional side or rear windows; a large glazed door; a large bi-fold or sliding door to the garden.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13], parts: [{"id":"sketch","verbatim":"Sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"notes","verbatim":"notes","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
-    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: more usable space; a connection with nature that can improve mood and wellbeing.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• Increase the occupant’s usable space\n• Connection with nature that can improve mood and well-being\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "c-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different advantage. Such as: an outdoor living space; encourages use of the outdoors; increases resale value.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2024-ol-q9-a","label":"a","marks":12,"rowIds":["a-reason-1","a-reason-2"]},{"sourceCardId":"cons-2024-ol-q9-b","label":"b","marks":26,"rowIds":["b-modification-1","b-modification-2"]},{"sourceCardId":"cons-2024-ol-q9-c","label":"c","marks":12,"rowIds":["c-advantage-1","c-advantage-2"]}],
@@ -13038,7 +13038,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 24,
     rows: [
     { id: "method", kind: "criterion", verbatim: "Method of insulating external walls note & sketch (8 + 8 marks)", marks: 16, contextNote: "Note 8 and sketch 8 of one method. Such as: clean the wall; fix starter tracks at DPC level; apply adhesive to the back and perimeter of the boards and stagger their joints; fix with mechanical anchors; apply a 6–10 mm polymer-modified base render with glass-fibre mesh lapped at least 100 mm; then a final finish.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], parts: [{"id":"note","verbatim":"Note","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"sketch","verbatim":"sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}] },
-    { id: "type", kind: "criterion", verbatim: "Preferred insulation type for external wall", marks: 4, contextNote: "Such as: expanded polystyrene (EPS), phenolic, polyisocyanurate (PIR) or extruded polystyrene (XPS).", permittedMarks: [0,1,2,3,4] },
+    { id: "type", kind: "criterion", verbatim: "Preferred insulation type for external wall", marks: 4, contextNote: "• Expanded polystyrene EPS\n• Phenolic\n• Polyisocyanurate (PIR)\n• Extruded Polystyrene (XPS)", permittedMarks: [0,1,2,3,4] },
     { id: "thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 4, contextNote: "The scheme recommends a 200 mm insulation thickness.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -13082,10 +13082,10 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two reasons why energy upgrade grants are available for old houses. (b) Using notes and freehand sketches, show one suitable method of applying an external insulation system to a house. Specify the type and thickness of insulation. (c) On a separate sketch show, using notes and freehand sketches, one other possible energy upgrade the homeowner could carry out to their house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "Such as: to improve the BER of the house; to reduce the energy use of the home and so its carbon emissions.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "• To improve the BER of the house\n• To reduce the energy usage of the home and in turn reduce carbon emissions", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 6, contextNote: "A second, different reason. Such as: to encourage owners to upgrade existing houses instead of building new ones; to make older houses energy efficient, sustainable and economical to heat; to encourage greener living.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-method", kind: "criterion", verbatim: "Method of insulating external walls note & sketch (8 + 8 marks)", marks: 16, contextNote: "Note 8 and sketch 8 of one method. Such as: clean the wall; fix starter tracks at DPC level; apply adhesive to the back and perimeter of the boards and stagger their joints; fix with mechanical anchors; apply a 6–10 mm polymer-modified base render with glass-fibre mesh lapped at least 100 mm; then a final finish.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], parts: [{"id":"note","verbatim":"Note","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"sketch","verbatim":"sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}] },
-    { id: "b-type", kind: "criterion", verbatim: "Preferred insulation type for external wall", marks: 4, contextNote: "Such as: expanded polystyrene (EPS), phenolic, polyisocyanurate (PIR) or extruded polystyrene (XPS).", permittedMarks: [0,1,2,3,4] },
+    { id: "b-type", kind: "criterion", verbatim: "Preferred insulation type for external wall", marks: 4, contextNote: "• Expanded polystyrene EPS\n• Phenolic\n• Polyisocyanurate (PIR)\n• Extruded Polystyrene (XPS)", permittedMarks: [0,1,2,3,4] },
     { id: "b-thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 4, contextNote: "The scheme recommends a 200 mm insulation thickness.", permittedMarks: [0,1,2,3,4] },
     { id: "c-upgrade", kind: "criterion", verbatim: "Possible energy upgrade note & sketch (7 + 7 marks)", marks: 14, contextNote: "Note 7 and sketch 7 of one other upgrade. Such as: more insulation at roof level; solar panels to supplement grid electricity; a more energy-efficient heating system; a wood-burning stove in place of an open fire; high-performance windows.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14], parts: [{"id":"note","verbatim":"Note","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"sketch","verbatim":"sketch","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}] },
     ],
@@ -13132,7 +13132,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
     { id: "a-details", kind: "anyN", verbatim: "Details – typical sizes", marks: 40, contextNote: "Any 8 x 5 marks. Credit the best EIGHT acceptable items at 5 marks each, capped at 40. Marked items: solar collector; cold feed to collector; hot return to cylinder; cylinder; circulation pump; solar expansion vessel; storage tank; cold feed to cylinder; expansion pipe; hot water to shower and shower unit; valves. Typical sizes: Ø22 mm feed and return, a 250 l cylinder, a 24 l solar expansion vessel, a Ø28 mm expansion pipe, Ø22 mm hot water to the shower.", group: {"claimMax":8,"perOption":5,"options":["Solar collector","Cold feed to collector","Hot return to cylinder","Cylinder","Circulation pump","Solar expansion vessel","Storage tank","Cold feed to cylinder","Expansion pipe","Hot water to shower and shower unit","Valves"]} },
-    { id: "b-consideration-1", kind: "criterion", verbatim: "Consideration 1", marks: 5, contextNote: "Such as: the orientation of the roof; the position and proximity of neighbouring buildings; the pitch of the roof.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-consideration-1", kind: "criterion", verbatim: "Consideration 1", marks: 5, contextNote: "• Orientation of roof\n• Position and proximity of neighbouring buildings\n• The pitch of the roof\nAny other suitable reason will be accepted", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-consideration-2", kind: "criterion", verbatim: "Consideration 2", marks: 5, contextNote: "A second, different consideration. Such as: whether the roof can support and secure the panels; the usable roof area; shading from trees; ease of maintenance and cleaning.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2023-ol-q3-a","label":"a","marks":40,"rowIds":["a-details"]},{"sourceCardId":"cons-2023-ol-q3-b","label":"b","marks":10,"rowIds":["b-consideration-1","b-consideration-2"]}],
@@ -13177,7 +13177,7 @@ export const CARDS: SecCard[] = [
     questionText: "Specify a suitable roof finish material for the house, and give two reasons for your choice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "material", kind: "criterion", verbatim: "Suitable material", marks: 4, contextNote: "Such as: slate, tiles, photovoltaic slates or zinc sheeting.", permittedMarks: [0,1,2,3,4] },
+    { id: "material", kind: "criterion", verbatim: "Suitable material", marks: 4, contextNote: "Slate\nTiles\nPhotovoltaic slates\nZinc sheeting\nAny other suitable detail will be accepted.", permittedMarks: [0,1,2,3,4] },
     { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "A reason matching the finish. Such as, slate: attractive, durable, low maintenance, long lasting; tiles: long life span, low maintenance, recyclable, cheaper.", permittedMarks: [0,1,2,3,4] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as, photovoltaic slates: generate energy on site and are more discreet than panels; zinc: modern, easily shaped, more choice of colour.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -13222,14 +13222,14 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two advantages of using prefabricated trussed rafters to construct a roof. (b) Using notes and a freehand sketch, show the typical construction details of how a trussed rafter is secured on the external wall of a house. Include the following in your sketch: external wall; wallplate; trussed rafter; nail plate; truss clip. (c) Specify a suitable roof finish material for the house, and give two reasons for your choice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 4, contextNote: "Such as: less waste than a cut roof; quicker roof construction on site.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 4, contextNote: "• Less waste produced in the construction compared to cut roofs\n• Quicker roof construction time on-site\nAny other valid reason will be accepted.", permittedMarks: [0,1,2,3,4] },
     { id: "a-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 4, contextNote: "A second, different advantage. Such as: more efficient use of material; open-plan layouts, as the truss does not rely on internal walls for support.", permittedMarks: [0,1,2,3,4] },
     { id: "b-wall", kind: "criterion", verbatim: "external wall sketch & note (4 + 2 marks)", marks: 6, contextNote: "Sketch 4 and note 2. Such as: the insulated external wall finished with a cavity closer.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"sketch","verbatim":"Sketch","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"note","verbatim":"note","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-wallplate", kind: "criterion", verbatim: "wallplate sketch & note (4 + 2 marks)", marks: 6, contextNote: "Sketch 4 and note 2. Such as: a 100 mm × 75 mm wallplate fixed to the wall with 1200 mm galvanised steel straps.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"sketch","verbatim":"Sketch","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"note","verbatim":"note","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-rafter", kind: "criterion", verbatim: "trussed rafter sketch & note (4 + 2 marks)", marks: 6, contextNote: "Sketch 4 and note 2. Such as: trussed rafters prefabricated off site, lifted onto the truss clips and secured.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"sketch","verbatim":"Sketch","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"note","verbatim":"note","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-nail-plate", kind: "criterion", verbatim: "nail plate sketch & note (4 + 2 marks)", marks: 6, contextNote: "Sketch 4 and note 2. Such as: nail plates mechanically fixed at all joints for strength and rigidity.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"sketch","verbatim":"Sketch","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"note","verbatim":"note","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-truss-clip", kind: "criterion", verbatim: "truss clip sketch & note (4 + 2 marks)", marks: 6, contextNote: "Sketch 4 and note 2. Such as: truss clips fixed to the wallplate at 400 mm intervals.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"sketch","verbatim":"Sketch","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"note","verbatim":"note","marks":2,"permittedMarks":[0,1,2]}] },
-    { id: "c-material", kind: "criterion", verbatim: "Suitable material", marks: 4, contextNote: "Such as: slate, tiles, photovoltaic slates or zinc sheeting.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-material", kind: "criterion", verbatim: "Suitable material", marks: 4, contextNote: "Slate\nTiles\nPhotovoltaic slates\nZinc sheeting\nAny other suitable detail will be accepted.", permittedMarks: [0,1,2,3,4] },
     { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "A reason matching the finish. Such as, slate: attractive, durable, low maintenance, long lasting; tiles: long life span, low maintenance, recyclable, cheaper.", permittedMarks: [0,1,2,3,4] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as, photovoltaic slates: generate energy on site and are more discreet than panels; zinc: modern, easily shaped, more choice of colour.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -13320,14 +13320,14 @@ export const CARDS: SecCard[] = [
     questionText: "(a) State two specific safety precautions to be observed in the Construction Studies classroom in each of the following situations: using a jigsaw; using epoxy adhesive. (b) Using notes and freehand sketches, describe three specific safety precautions to be observed when woodturning on a lathe. Give one reason for each safety precaution outlined. (c) Discuss two reasons why it is important to maintain an organised and tidy environment in a Construction Studies room.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-jigsaw-1", kind: "criterion", verbatim: "Using a jigsaw - Safety precaution 1", marks: 4, contextNote: "Such as: wear a dust mask; wear ear protection; wear eye protection against dust and flying chips.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-jigsaw-1", kind: "criterion", verbatim: "Using a jigsaw - Safety precaution 1", marks: 4, contextNote: "• Use a dust mask during operation\n• Use ear protection to reduce damage to hearing\n• Use eye protection to protect from dust and flying chips of material", permittedMarks: [0,1,2,3,4] },
     { id: "a-jigsaw-2", kind: "criterion", verbatim: "Using a jigsaw - Safety precaution 2", marks: 4, contextNote: "A second, different jigsaw precaution. Such as: keep leads from being a trip hazard; secure the work piece against movement.", permittedMarks: [0,1,2,3,4] },
-    { id: "a-epoxy-1", kind: "criterion", verbatim: "Using epoxy adhesive - Safety precaution 1", marks: 4, contextNote: "Such as: work in a well-ventilated zone; protect skin and clothing.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-epoxy-1", kind: "criterion", verbatim: "Using epoxy adhesive - Safety precaution 1", marks: 4, contextNote: "• Ensure the work zone is well ventilated\n• Use skin and clothing protection\nAny other suitable specific precaution will be accepted.", permittedMarks: [0,1,2,3,4] },
     { id: "a-epoxy-2", kind: "criterion", verbatim: "Using epoxy adhesive - Safety precaution 2", marks: 4, contextNote: "A second, different epoxy precaution. Such as: a respirator mask against the vapours; eye protection; keep the work area clear to avoid slips if the epoxy leaks.", permittedMarks: [0,1,2,3,4] },
     { id: "b-precaution-1", kind: "criterion", verbatim: "Safety precautions 1 and reason (3 + 3 + 2 marks)", marks: 8, contextNote: "A precaution in notes and sketch with its reason, marked 3 + 3 + 2. Such as: close-fitting protective clothing; long or loose hair tied back.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "b-precaution-2", kind: "criterion", verbatim: "Safety precautions 2 and reason (3 + 3 + 2 marks)", marks: 8, contextNote: "A second, different precaution with its reason, 3 + 3 + 2. Such as: a face visor; a dust mask or breathing protection.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "b-precaution-3", kind: "criterion", verbatim: "Safety precautions 3 and reason (3 + 3 + 2 marks)", marks: 8, contextNote: "A third, different precaution with its reason, 3 + 3 + 2. Such as: the tool rest at the correct height and distance from the work piece; the correct speed (RPM) for the size of the work piece.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
-    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "Such as: fewer trip hazards; tools and materials are easier to find.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "• Reduces the risk of trip hazards\n• Easier to locate tools and work material\nAny other suitable reason will be accepted.", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 5, contextNote: "A second, different reason. Such as: less time lost locating tools; less damage to tools and machines; off-cuts stored for reuse, reducing waste; neat, correct working procedure.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2023-ol-q6-a","label":"a","marks":16,"rowIds":["a-jigsaw-1","a-jigsaw-2","a-epoxy-1","a-epoxy-2"]},{"sourceCardId":"cons-2023-ol-q6-b","label":"b","marks":24,"rowIds":["b-precaution-1","b-precaution-2","b-precaution-3"]},{"sourceCardId":"cons-2023-ol-q6-c","label":"c","marks":10,"rowIds":["c-reason-1","c-reason-2"]}],
@@ -13372,7 +13372,7 @@ export const CARDS: SecCard[] = [
     questionText: "Specify a suitable floor covering for the utility room and give two reasons for your choice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "covering", kind: "criterion", verbatim: "Suitable floor covering", marks: 4, contextNote: "Such as: ceramic tiles, vinyl, polished concrete, wood laminate or linoleum.", permittedMarks: [0,1,2,3,4] },
+    { id: "covering", kind: "criterion", verbatim: "Suitable floor covering", marks: 4, contextNote: "Ceramic tiles\nVinyl\nPolished concrete\nWood laminate\nLinoleum\nAny other valid floor covering and reason will be accepted.", permittedMarks: [0,1,2,3,4] },
     { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "A reason matching the covering. Such as, ceramic tiles: hard wearing, resistant to water damage, easy to maintain; vinyl: easy to install, water resistant.", permittedMarks: [0,1,2,3,4] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as, polished concrete: transfers underfloor heating well, highly durable; wood laminate: durable and less expensive; linoleum: hardwearing and waterproof.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -13417,14 +13417,14 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two advantages of including a large utility room in the design of a new home. (b) Draw a large freehand sketch of the given design and show your preferred location for each of the following in the utility room: sink; washing machine; storage units; seating / boot area. Give one reason for selecting each location. (c) Specify a suitable floor covering for the utility room and give two reasons for your choice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "Such as: extra usable kitchen space; a place to store outdoor shoes and clothing, keeping the house hygienic.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "• Creates extra usable kitchen space\n• Place to store outdoor shoes and clothing to keep the house hygienic", permittedMarks: [0,1,2,3,4,5] },
     { id: "a-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 5, contextNote: "A second, different advantage. Such as: the washing machine away from the kitchen to reduce noise; storage for bulky items; a secure space for a pet; space to hang and air washed clothes.", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-sketch", kind: "criterion", verbatim: "Sketch", marks: 8, contextNote: "A large freehand sketch of the given utility room design.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "b-sink", kind: "criterion", verbatim: "Location and valid reason for sink (3 + 2 marks)", marks: 5, contextNote: "Location 3 and reason 2. Such as: by the window for natural light and a view out; on an external wall for the wastewater connection.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-washing-machine", kind: "criterion", verbatim: "Location and valid reason for washing machine (3 + 2 marks)", marks: 5, contextNote: "Location 3 and reason 2. Such as: on an external wall for wastewater disposal and water supply; near electrical sockets.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-storage", kind: "criterion", verbatim: "Location and valid reason for storage units (3 + 2 marks)", marks: 5, contextNote: "Location 3 and reason 2. Such as: against a wall so they do not block the doors and can be fixed securely; beside the washing machine for laundry and detergents.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "b-seating", kind: "criterion", verbatim: "Location and valid reason for seating / boot area (3 + 2 marks)", marks: 5, contextNote: "Location 3 and reason 2. Such as: against a wall so it can be fixed securely; close to the external door for removing and storing shoes and boots.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":2,"permittedMarks":[0,1,2]}] },
-    { id: "c-covering", kind: "criterion", verbatim: "Suitable floor covering", marks: 4, contextNote: "Such as: ceramic tiles, vinyl, polished concrete, wood laminate or linoleum.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-covering", kind: "criterion", verbatim: "Suitable floor covering", marks: 4, contextNote: "Ceramic tiles\nVinyl\nPolished concrete\nWood laminate\nLinoleum\nAny other valid floor covering and reason will be accepted.", permittedMarks: [0,1,2,3,4] },
     { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "A reason matching the covering. Such as, ceramic tiles: hard wearing, resistant to water damage, easy to maintain; vinyl: easy to install, water resistant.", permittedMarks: [0,1,2,3,4] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as, polished concrete: transfers underfloor heating well, highly durable; wood laminate: durable and less expensive; linoleum: hardwearing and waterproof.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -13470,12 +13470,12 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Specify a suitable material for a new front door, and give two reasons for your choice. (b) Using notes and freehand sketches, show two modifications to the front entrance area that would allow access to the house for a person with limited mobility. (c) Discuss two reasons why the owners would wish to create a front entrance that is accessible for all.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-material", kind: "criterion", verbatim: "Suitable material", marks: 4, contextNote: "Such as: cedar, larch, oak, teak, uPVC or aluminium.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-material", kind: "criterion", verbatim: "Suitable material", marks: 4, contextNote: "• Cedar\n• Larch\n• Oak\n• Teak\n• uPVC\n• Aluminium\nAny other valid material and reason", permittedMarks: [0,1,2,3,4] },
     { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "A reason matching the material. Such as: durability; some wood species need no preservative because of their natural oils.", permittedMarks: [0,1,2,3,4] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as: natural resistance to insect attack or moisture; aluminium and uPVC need no regular maintenance.", permittedMarks: [0,1,2,3,4] },
     { id: "b-modification-1", kind: "criterion", verbatim: "Modification 1 to entrance notes + sketch (8 + 5 marks)", marks: 13, contextNote: "Notes and sketch, 8 + 5. Such as: a ramp to the main entrance at a 1:20 slope, at least 1200 mm wide, with a level landing and turning circle; a smooth, slip-resistant surface in place of loose driveway material.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13] },
     { id: "b-modification-2", kind: "criterion", verbatim: "Modification 2 to entrance notes + sketch (8 + 5 marks)", marks: 13, contextNote: "Notes and sketch, 8 + 5, for a second, different modification. Such as: a doorway widened to a 1000 mm clear opening; a low-level threshold; a glass panel to see who is at the door; high- and low-level lighting; a weather canopy.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13] },
-    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "Such as: a higher resale value, with costly modifications already done; a home future-proofed for prams, buggies, walking aids and wheelchairs.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "• Increase the resale value of the property as costly modification will be eliminated\n• Future proof the home to the needs of the family throughout its life. Prams, buggies, shopping carts, walking aids, wheelchairs\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 6, contextNote: "A second, different reason. Such as: fewer costly renovations later; more sustainable living, as retrofitting later uses more resources and energy.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2023-ol-q9-a","label":"a","marks":12,"rowIds":["a-material","a-reason-1","a-reason-2"]},{"sourceCardId":"cons-2023-ol-q9-b","label":"b","marks":26,"rowIds":["b-modification-1","b-modification-2"]},{"sourceCardId":"cons-2023-ol-q9-c","label":"c","marks":12,"rowIds":["c-reason-1","c-reason-2"]}],
@@ -13568,7 +13568,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 22,
     rows: [
     { id: "method", kind: "criterion", verbatim: "Method of insulating attic note & sketch (7 + 7 marks)", marks: 14, contextNote: "Note 7 and sketch 7. Such as: insulation roll cut to the width between the ceiling joists and packed tightly above the plasterboard, with further layers laid crosswise on top.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14], parts: [{"id":"note","verbatim":"Note","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"sketch","verbatim":"sketch","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}] },
-    { id: "type", kind: "criterion", verbatim: "Preferred insulation type for attic", marks: 4, contextNote: "Such as: fibreglass, blown-in cellulose, spray foam or hemp insulation.", permittedMarks: [0,1,2,3,4] },
+    { id: "type", kind: "criterion", verbatim: "Preferred insulation type for attic", marks: 4, contextNote: "• Fibreglass insulation\n• Blow in Cellulose\n• Spray-foam insulation\n• Hemp insulation", permittedMarks: [0,1,2,3,4] },
     { id: "thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 4, contextNote: "At least 300 mm of insulation.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -13613,7 +13613,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
     { id: "a-method", kind: "criterion", verbatim: "Method of insulating attic note & sketch (7 + 7 marks)", marks: 14, contextNote: "Note 7 and sketch 7. Such as: insulation roll cut to the width between the ceiling joists and packed tightly above the plasterboard, with further layers laid crosswise on top.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14], parts: [{"id":"note","verbatim":"Note","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"sketch","verbatim":"sketch","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}] },
-    { id: "a-type", kind: "criterion", verbatim: "Preferred insulation type for attic", marks: 4, contextNote: "Such as: fibreglass, blown-in cellulose, spray foam or hemp insulation.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-type", kind: "criterion", verbatim: "Preferred insulation type for attic", marks: 4, contextNote: "• Fibreglass insulation\n• Blow in Cellulose\n• Spray-foam insulation\n• Hemp insulation", permittedMarks: [0,1,2,3,4] },
     { id: "a-thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 4, contextNote: "At least 300 mm of insulation.", permittedMarks: [0,1,2,3,4] },
     { id: "b-tank", kind: "criterion", verbatim: "Method to insulating water tank note & sketch (5 + 4 marks)", marks: 9, contextNote: "Note 5 and sketch 4. Such as: no attic insulation under the tank, so heat rises and stops it freezing; insulation cut to size around the sides and top of the tank.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"note","verbatim":"Note","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"sketch","verbatim":"sketch","marks":4,"permittedMarks":[0,1,2,3,4]}] },
     { id: "b-pipework", kind: "criterion", verbatim: "Method of insulating pipework note & sketch (5 + 4 marks)", marks: 9, contextNote: "Note 5 and sketch 4. Such as: polyethylene foam tubes around all attic pipework, joined with duct tape; or reflective pipe lagging.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"note","verbatim":"Note","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"sketch","verbatim":"sketch","marks":4,"permittedMarks":[0,1,2,3,4]}] },
@@ -13663,12 +13663,12 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
     { id: "a-sketch", kind: "criterion", verbatim: "Sketch", marks: 4, contextNote: "A large freehand sketch of the house and underground tank.", permittedMarks: [0,1,2,3,4] },
-    { id: "a-collection", kind: "criterion", verbatim: "Pipework to collect water from roof", marks: 4, contextNote: "Such as: a 125 mm eaves gutter and 65 mm downpipe.", permittedMarks: [0,1,2,3,4] },
-    { id: "a-to-tank", kind: "criterion", verbatim: "Pipework from roof to storage tank", marks: 4, contextNote: "Such as: a 100 mm underground pipe to the storage tank.", permittedMarks: [0,1,2,3,4] },
-    { id: "a-filters", kind: "criterion", verbatim: "Filters and overflow pipe", marks: 4, contextNote: "Such as: a debris filter and an overflow pipe from the underground tank.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-collection", kind: "criterion", verbatim: "Pipework to collect water from roof", marks: 4, contextNote: "• 125 mm eaves gutter\n• 65 mm downpipe", permittedMarks: [0,1,2,3,4] },
+    { id: "a-to-tank", kind: "criterion", verbatim: "Pipework from roof to storage tank", marks: 4, contextNote: "• 100 mm underground pipe to storage tank", permittedMarks: [0,1,2,3,4] },
+    { id: "a-filters", kind: "criterion", verbatim: "Filters and overflow pipe", marks: 4, contextNote: "• Debris filter\n• Overflow pipe.", permittedMarks: [0,1,2,3,4] },
     { id: "b-items", kind: "anyN", verbatim: "Details – typical sizes", marks: 24, contextNote: "Any 6 x 4 marks. Credit the best SIX acceptable items at 4 marks each, capped at 24. Marked items: pumps; pipework from the underground tank to the attic tank; filters; attic storage tank; ball valve; 28 mm overflow; pipework from the attic tank to the cistern; toilet cistern; valves. Typical details: a submersible pump, 12 mm pipe to an in-line filter, a 230 litre attic tank, 12 mm feed to the cistern.", group: {"claimMax":6,"perOption":4,"options":["Sketch .","Pipework to collect water from roof","Pipework from roof to storage tank","Filters and overflow pipe","Pipework from underground storage to attic storage","Filters"]} },
     { id: "b-sketch", kind: "criterion", verbatim: "Sketch", marks: 4, contextNote: "The supply pipework drawn on the sketch.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Such as: sustainable living; less flooding around the property; lower water treatment costs from reduced use.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "• Sustainable living\n• Reduces flooding around property\n• Reduce the cost of water treatment due to reduced usage.\nAny other suitable reason will be accepted", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2022-ol-q3-a","label":"a","marks":16,"rowIds":["a-sketch","a-collection","a-to-tank","a-filters"]},{"sourceCardId":"cons-2022-ol-q3-b","label":"b","marks":28,"rowIds":["b-items","b-sketch"]},{"sourceCardId":"cons-2022-ol-q3-c","label":"c","marks":6,"rowIds":["c-advantage"]}],
     sourceMaterial: {
@@ -13712,8 +13712,8 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage and one disadvantage of using a timber stud partition to create separate rooms.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 5, contextNote: "Such as: quick to install; cheaper than a block partition; services easily run in the wall; an environmentally friendly material.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 5, contextNote: "Such as: sound travels through easily; shrinkage and swelling; heavy items hard to fix; easily damaged.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 5, contextNote: "Quick to install\nCheaper option than block built partition\nEasy to install services in the wall\nEnvironmentally friendly material", permittedMarks: [0,1,2,3,4,5] },
+    { id: "disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 5, contextNote: "Difficult to stop sound travelling through\nPossibility of shrinkage and swelling\nDifficult to hang and fix heavy items on the wall\nEasier to damage partition", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -13759,9 +13759,9 @@ export const CARDS: SecCard[] = [
     { id: "a-items", kind: "criterion", verbatim: "Typical construction details of the stud partition", marks: 20, contextNote: "All five printed items, 4 each: headplate; soleplate; timber studs; noggins; door lintel. The scheme specifies 100 × 45 mm sole plate, head plate, studs, noggins, door head and jambs.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
     { id: "a-note", kind: "criterion", verbatim: "Note", marks: 4, contextNote: "Notes on the construction, such as noggins between the studs for rigidity and jambs supporting the door head.", permittedMarks: [0,1,2,3,4] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketch: excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
-    { id: "b-advantage", kind: "criterion", verbatim: "Advantage", marks: 5, contextNote: "Such as: quick to install; cheaper than a block partition; services easily run in the wall; an environmentally friendly material.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "b-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 5, contextNote: "Such as: sound travels through easily; shrinkage and swelling; heavy items hard to fix; easily damaged.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "Such as: less noise in the living room; privacy for the occupants of each room.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-advantage", kind: "criterion", verbatim: "Advantage", marks: 5, contextNote: "Quick to install\nCheaper option than block built partition\nEasy to install services in the wall\nEnvironmentally friendly material", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 5, contextNote: "Difficult to stop sound travelling through\nPossibility of shrinkage and swelling\nDifficult to hang and fix heavy items on the wall\nEasier to damage partition", permittedMarks: [0,1,2,3,4,5] },
+    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "• To reduce noise pollution to the living room.\n• Allow privacy to the occupants of either room\nAny other suitable reason will be accepted.", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 5, contextNote: "A second, different reason. Such as: cooking odours kept from the living room; less echo in a smaller space; separate spaces to eat and to relax.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2022-ol-q4-a","label":"a","marks":30,"rowIds":["a-items","a-note","a-presentation"]},{"sourceCardId":"cons-2022-ol-q4-b","label":"b","marks":10,"rowIds":["b-advantage","b-disadvantage"]},{"sourceCardId":"cons-2022-ol-q4-c","label":"c","marks":10,"rowIds":["c-reason-1","c-reason-2"]}],
@@ -13899,7 +13899,7 @@ export const CARDS: SecCard[] = [
     { id: "a-sign-1", kind: "criterion", verbatim: "Sign 1 and specific reason. (6 + 3 marks)", marks: 9, contextNote: "Sign 6 and specific reason 3. Such as: ear protectors, protecting hearing from the jackhammer’s high decibel levels.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"sign","verbatim":"Sign","marks":6,"permittedMarks":[0,1,2,3,4,5,6]},{"id":"specific-reason","verbatim":"specific reason","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "a-sign-2", kind: "criterion", verbatim: "Sign 2 and specific reason (6 + 3 marks)", marks: 9, contextNote: "A second, different sign: 6 + 3. Such as: safety boots, protecting feet from dropped or falling materials; safety glasses, protecting eyes from flying debris and dust.", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
     { id: "a-sign-3", kind: "criterion", verbatim: "Sign 3 and specific reason (6 + 3 marks)", marks: 9, contextNote: "A third, different sign: 6 + 3. Such as: a dust mask, protecting the lungs from dust; safety gloves, protecting hands when moving broken debris.", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
-    { id: "b-risk-1", kind: "criterion", verbatim: "Risk 1", marks: 5, contextNote: "Such as: hearing damage from excessive noise; electrical injury from exposed live cables.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-risk-1", kind: "criterion", verbatim: "Risk 1", marks: 5, contextNote: "• Damage to hearing due to excessive noise\n• Electrical injury due to encountering exposed live cables\nAny other suitable reason will be accepted.", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-risk-2", kind: "criterion", verbatim: "Risk 2", marks: 5, contextNote: "A second, different risk. Such as: dust and fumes without the correct PPE; hand-arm vibration syndrome from hammer-action tools; striking underground services.", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-precaution", kind: "criterion", verbatim: "Safety precaution note & sketch (7 + 6 marks)", marks: 13, contextNote: "Note 7 and sketch 6. Such as: signage directing the public away from the work zone; guard rails and exclusion zones; materials stored away from public areas; a dust shelter around the work area.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13], parts: [{"id":"note","verbatim":"Note","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"sketch","verbatim":"sketch","marks":6,"permittedMarks":[0,1,2,3,4,5,6]}] },
     ],
@@ -13945,14 +13945,14 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two reasons why it is important to create a garden space that meet the needs of the family. (b) Draw a large freehand sketch of the given design and show your preferred location for each of the following in the garden area: outdoor dining/living space; garden storage; flower beds; lawn area. Give one reason for selecting each location. (c) Discuss two advantages of incorporating trees and plants into a garden design.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "Such as: a safe area to socialise and entertain; a private area to enjoy the outdoors.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 5, contextNote: "• Safe area to socialise and entertain\n• Private area for the family to enjoy the outdoors", permittedMarks: [0,1,2,3,4,5] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 5, contextNote: "A second, different reason. Such as: outdoor living for all age groups; an extension of the home; space to grow herbs and vegetables; extra storage.", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-sketch", kind: "criterion", verbatim: "Sketch", marks: 6, contextNote: "A large freehand sketch of the given garden design.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-outdoor", kind: "criterion", verbatim: "Location and valid reason for outdoor space (3 + 3 marks)", marks: 6, contextNote: "Location 3 and reason 3. Such as: close to the house for indoor-outdoor living, or placed to catch south-facing sun.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "b-storage", kind: "criterion", verbatim: "Location and valid reason for garden storage (3 + 3 marks)", marks: 6, contextNote: "Location 3 and reason 3. Such as: near the entrance gate for supplies, or at the back or side fence to keep the garden open and unshaded.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "b-flower-beds", kind: "criterion", verbatim: "Location and valid reason for flower beds (3 + 3 marks)", marks: 6, contextNote: "Location 3 and reason 3. Such as: in sight of the house, in the sun, or along a boundary fence.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "b-lawn", kind: "criterion", verbatim: "Location and valid reason for lawn area (3 + 3 marks)", marks: 6, contextNote: "Location 3 and reason 3. Such as: in the occupants’ line of vision, close to the house, or at the rear to keep dirt out of the house.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":3,"permittedMarks":[0,1,2,3]}] },
-    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "Such as: wellbeing; better air quality; pollinators attracted to the garden.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "• Promotes wellbeing\n• Improves air quality\n• Attracts pollinators to the garden\nAny other valid reason", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 5, contextNote: "A second, different advantage. Such as: a better appearance; natural shade and shelter for the house; less flooding from run-off.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2022-ol-q7-a","label":"a","marks":10,"rowIds":["a-reason-1","a-reason-2"]},{"sourceCardId":"cons-2022-ol-q7-b","label":"b","marks":30,"rowIds":["b-sketch","b-outdoor","b-storage","b-flower-beds","b-lawn"]},{"sourceCardId":"cons-2022-ol-q7-c","label":"c","marks":10,"rowIds":["c-advantage-1","c-advantage-2"]}],
@@ -13997,12 +13997,12 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Specify a suitable wood for the external cladding, and give two reasons for your choice. (b) The owner wishes to modify the porch to allow more natural light into the house. Using notes and freehand sketches, show two modification to the porch that would allow more natural light to enter the house. (c) Discuss two reasons why homeowners would wish to build a front porch to their house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-wood", kind: "criterion", verbatim: "Suitable wood", marks: 4, contextNote: "Such as: cedar, larch, Douglas fir, oak or teak.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-wood", kind: "criterion", verbatim: "Suitable wood", marks: 4, contextNote: "• Cedar\n• Larch\n• Douglas Fir\n• Oak\n• Teak", permittedMarks: [0,1,2,3,4] },
     { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "A reason matching the wood. Such as: a durable species; no preservative needed because of its natural oils.", permittedMarks: [0,1,2,3,4] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as: naturally resistant to insect attack or to moisture.", permittedMarks: [0,1,2,3,4] },
     { id: "b-modification-1", kind: "criterion", verbatim: "Modification 1 to porch notes + sketch (8 + 5 marks )", marks: 13, contextNote: "Notes and sketch, 8 + 5. Such as: roof lights; a window in the entrance door.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13] },
     { id: "b-modification-2", kind: "criterion", verbatim: "Modification 2 to porch notes + sketch (8 + 5 marks )", marks: 13, contextNote: "Notes and sketch, 8 + 5, for a second, different modification. Such as: windows in the external walls; a glass roof.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13] },
-    { id: "c-reason-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: more usable space; an extra draught barrier.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-reason-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• Increase the usable space\n• Create an extra draught barrier\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different reason. Such as: blending in with neighbouring houses; extra security; better insulation of the house; a higher resale value.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2022-ol-q9-a","label":"a","marks":12,"rowIds":["a-wood","a-reason-1","a-reason-2"]},{"sourceCardId":"cons-2022-ol-q9-b","label":"b","marks":26,"rowIds":["b-modification-1","b-modification-2"]},{"sourceCardId":"cons-2022-ol-q9-c","label":"c","marks":12,"rowIds":["c-reason-1","c-reason-2"]}],
@@ -14095,7 +14095,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 26,
     rows: [
     { id: "method", kind: "criterion", verbatim: "Method of insulating floor note & sketch (8 + 8 marks)", marks: 16, contextNote: "Note 8 and sketch 8. Such as: a DPM/radon barrier on sand blinding; perimeter insulation against cold bridging; insulation boards tightly butted on the membrane; the concrete slab poured on top.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], parts: [{"id":"note","verbatim":"Note","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"sketch","verbatim":"sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}] },
-    { id: "type", kind: "criterion", verbatim: "Preferred insulation type for the floor", marks: 5, contextNote: "Such as: extruded polystyrene, polyurethane or foil-faced PIR boards.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "type", kind: "criterion", verbatim: "Preferred insulation type for the floor", marks: 5, contextNote: "• Extruded Polystyrene foam boards (EPS)\n• Polyurethane insulation boards\n• Foil faced Polyisocyanurate boards (PIR)", permittedMarks: [0,1,2,3,4,5] },
     { id: "thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 5, contextNote: "Such as: 150–300 mm insulation boards.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -14139,7 +14139,7 @@ export const CARDS: SecCard[] = [
     questionText: "The couple must decide on the floor finishes for their house. Recommend a suitable flooring material for the open-plan kitchen, and give two reasons for your selection.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "floor", kind: "criterion", verbatim: "Suitable floor type", marks: 6, contextNote: "Such as: tiles, solid wood, laminate, polished concrete or natural stone.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "floor", kind: "criterion", verbatim: "Suitable floor type", marks: 6, contextNote: "Tiles\nSolid wood\nLaminate flooring\nPolished Concrete\nNatural stone\nAny other suitable floor type and reason will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "A reason matching the floor. Such as, tiles: easy to clean, hygienic, hard wearing; solid wood: attractive, natural feel.", permittedMarks: [0,1,2,3,4] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as, laminate: cheap and easy to install; polished concrete: durable and maintenance free; natural stone: local and water resistant.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -14184,12 +14184,12 @@ export const CARDS: SecCard[] = [
     questionText: "(a) List two advantages of constructing a ground floor with a high level of insulation. (b) Using notes and freehand sketches, show one suitable method of insulating the solid ground floor of the new house. Specify the type and thickness of insulation. (c) The couple must decide on the floor finishes for their house. Recommend a suitable flooring material for the open-plan kitchen, and give two reasons for your selection.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "Such as: better for the environment; more thermal comfort.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "a-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "• Better for the environment\n• Increased thermal comfort for occupants\nAny other suitable reason will be accepted.", permittedMarks: [0,1,2,3,4,5] },
     { id: "a-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 5, contextNote: "A second, different advantage. Such as: lower energy bills; a warmer house; a better BER.", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-method", kind: "criterion", verbatim: "Method of insulating floor note & sketch (8 + 8 marks)", marks: 16, contextNote: "Note 8 and sketch 8. Such as: a DPM/radon barrier on sand blinding; perimeter insulation against cold bridging; insulation boards tightly butted on the membrane; the concrete slab poured on top.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], parts: [{"id":"note","verbatim":"Note","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"sketch","verbatim":"sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}] },
-    { id: "b-type", kind: "criterion", verbatim: "Preferred insulation type for the floor", marks: 5, contextNote: "Such as: extruded polystyrene, polyurethane or foil-faced PIR boards.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-type", kind: "criterion", verbatim: "Preferred insulation type for the floor", marks: 5, contextNote: "• Extruded Polystyrene foam boards (EPS)\n• Polyurethane insulation boards\n• Foil faced Polyisocyanurate boards (PIR)", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 5, contextNote: "Such as: 150–300 mm insulation boards.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "c-floor", kind: "criterion", verbatim: "Suitable floor type", marks: 6, contextNote: "Such as: tiles, solid wood, laminate, polished concrete or natural stone.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-floor", kind: "criterion", verbatim: "Suitable floor type", marks: 6, contextNote: "Tiles\nSolid wood\nLaminate flooring\nPolished Concrete\nNatural stone\nAny other suitable floor type and reason will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "A reason matching the floor. Such as, tiles: easy to clean, hygienic, hard wearing; solid wood: attractive, natural feel.", permittedMarks: [0,1,2,3,4] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as, laminate: cheap and easy to install; polished concrete: durable and maintenance free; natural stone: local and water resistant.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -14237,7 +14237,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-items", kind: "anyN", verbatim: "Details – typical sizes", marks: 32, contextNote: "Any 8 × 4 marks. Credit the best EIGHT acceptable items at 4 marks each, capped at 32. Marked items: mains water supply; water meter; 15 mm rising main; kitchen sink; connection to the sink; ball valve; cold water storage tank; insulation around the tank; 28 mm overflow; pipe insulation; valves; annotation.", group: {"claimMax":8,"perOption":4,"options":["Mains water supply","Water meter","15 mm rising main","Kitchen sink","Connection to kitchen sink","Ball-valve","Cold water storage tank","Insulation around storage tank","28 mm overflow","Pipe insulation","Valves / pumps","Annotation"]} },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "Such as: encourages water conservation; lower water treatment costs.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 5, contextNote: "• Encourage water conservation\n• Reduce the cost of water treatment due to reduced usage\nAny other suitable reason will be accepted.", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 5, contextNote: "A second, different advantage. Such as: shows leaks and wastage; a lower water bill.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2021-ol-q3-a","label":"a","marks":40,"rowIds":["a-items","a-presentation"]},{"sourceCardId":"cons-2021-ol-q3-b","label":"b","marks":10,"rowIds":["b-advantage-1","b-advantage-2"]}],
@@ -14282,8 +14282,8 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage and one disadvantage of building a dwelling house in a town.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Such as: public transport; less reliance on a car; amenities within walking distance; access to services and public sewerage.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 6, contextNote: "Such as: poorer air quality; noise; less connection to nature; less privacy; limited site space.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Access to public transport\nNot reliant on private car\nWalking distance to public amenities\nAccess to services\nAccess to public sewage treatment\nAny other suitable advantage or disadvantage will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 6, contextNote: "Reduced air quality\nNoise pollution\nLoss of connection to nature\nLess privacy from neighbours\nUsually, limited space for site\nAny other suitable advantage or disadvantage will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14326,12 +14326,12 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two reasons why it is necessary to apply for planning permission to build a new dwelling house. (b) Using notes and freehand sketches, describe the information that must be contained in each of the following planning documents: site notice; site location map. (c) Discuss one advantage and one disadvantage of building a dwelling house in a town.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "Such as: to ensure the building meets current regulations; to avoid environmental damage.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 6, contextNote: "• To ensure structures meet all current building regulations\n• To ensure no environmental damage is done to localities\nAny other suitable reason will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 6, contextNote: "A second, different reason. Such as: it informs the public; it controls design, height and location; better designed communities; a legal requirement.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-site-notice", kind: "criterion", verbatim: "Site notice note & sketch (8 + 5 marks)", marks: 13, contextNote: "Note 8 and sketch 5. Such as: the applicant’s name; the application reference; a description of the development; where the plans can be inspected; the date the notice was erected.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13], parts: [{"id":"note","verbatim":"Note","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"sketch","verbatim":"sketch","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
     { id: "b-location-map", kind: "criterion", verbatim: "Site location map note & sketch (8 + 5 marks)", marks: 13, contextNote: "Note 8 and sketch 5. Such as: the location of the dwelling and local area; a scale between 1:10560 and 1:2500; the site boundary outlined in red; neighbouring buildings; north point.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13], parts: [{"id":"note","verbatim":"Note","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"sketch","verbatim":"sketch","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
-    { id: "c-advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Such as: public transport; less reliance on a car; amenities within walking distance; access to services and public sewerage.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "c-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 6, contextNote: "Such as: poorer air quality; noise; less connection to nature; less privacy; limited site space.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Access to public transport\nNot reliant on private car\nWalking distance to public amenities\nAccess to services\nAccess to public sewage treatment\nAny other suitable advantage or disadvantage will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 6, contextNote: "Reduced air quality\nNoise pollution\nLoss of connection to nature\nLess privacy from neighbours\nUsually, limited space for site\nAny other suitable advantage or disadvantage will be accepted.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2021-ol-q4-a","label":"a","marks":12,"rowIds":["a-reason-1","a-reason-2"]},{"sourceCardId":"cons-2021-ol-q4-b","label":"b","marks":26,"rowIds":["b-site-notice","b-location-map"]},{"sourceCardId":"cons-2021-ol-q4-c","label":"c","marks":12,"rowIds":["c-advantage","c-disadvantage"]}],
     sourceMaterial: {
@@ -14424,7 +14424,7 @@ export const CARDS: SecCard[] = [
     { id: "a-vest", kind: "criterion", verbatim: "High-visibility vest sign and specific reason (6 + 3 marks)", marks: 9, contextNote: "Sign 6 and specific reason 3. Such as: workers visible on site so machine operators can see them and avoid accidents.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"sign","verbatim":"Sign","marks":6,"permittedMarks":[0,1,2,3,4,5,6]},{"id":"specific-reason","verbatim":"specific reason","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "a-boots", kind: "criterion", verbatim: "Safety boots sign and specific reason (6 + 3 marks)", marks: 9, contextNote: "Sign 6 and specific reason 3. Such as: feet protected from heavy materials and objects being dropped.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"sign","verbatim":"Sign","marks":6,"permittedMarks":[0,1,2,3,4,5,6]},{"id":"specific-reason","verbatim":"specific reason","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "a-helmet", kind: "criterion", verbatim: "Safety helmet sign and specific reason (6 + 3 marks)", marks: 9, contextNote: "Sign 6 and specific reason 3. Such as: the head protected from objects and materials falling from heights.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"sign","verbatim":"Sign","marks":6,"permittedMarks":[0,1,2,3,4,5,6]},{"id":"specific-reason","verbatim":"specific reason","marks":3,"permittedMarks":[0,1,2,3]}] },
-    { id: "b-risk-1", kind: "criterion", verbatim: "Risk 1", marks: 5, contextNote: "Such as: the trench sides caving in or collapsing; equipment or machinery falling in on workers.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-risk-1", kind: "criterion", verbatim: "Risk 1", marks: 5, contextNote: "• Cave-ins or collapse of trench sides\n• Equipment falling in on workers\nAny other suitable risk will be accepted.", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-risk-2", kind: "criterion", verbatim: "Risk 2", marks: 5, contextNote: "A second, different risk. Such as: workers falling when entering or leaving; contact with underground services.", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-precaution", kind: "criterion", verbatim: "Safety precaution note & sketch (8 + 5 marks)", marks: 13, contextNote: "Note 8 and sketch 5. Such as: battering the sides back to a safe angle; sheeting or a trench box beyond 1.25 m deep; guard rails and exclusion zones; spoil stored well back from the edge.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13], parts: [{"id":"note","verbatim":"Note","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"sketch","verbatim":"sketch","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
     ],
@@ -14472,7 +14472,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "sketch", kind: "criterion", verbatim: "Sketch of living room", marks: 8, contextNote: "A large freehand sketch of the given design.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "access", kind: "criterion", verbatim: "Suitable access from kitchen", marks: 6, contextNote: "Direct access to the kitchen shown, such as a door or opening in the shared wall.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Such as: quicker to reach the kitchen; a larger space to gather; heat circulating between the most-used rooms; the family together while doing different tasks.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "• Quicker to enter the kitchen to prepare meals\n• Larger space for the family to socialise/gather\n• Allow heat to circulate freely between the most used rooms of the house\n• Allow for a family together-space while carrying out different tasks.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14517,12 +14517,12 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-sketch", kind: "criterion", verbatim: "Sketch of living room", marks: 8, contextNote: "A large freehand sketch of the given design.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "a-access", kind: "criterion", verbatim: "Suitable access from kitchen", marks: 6, contextNote: "Direct access to the kitchen shown, such as a door or opening in the shared wall.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "a-advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Such as: quicker to reach the kitchen; a larger space to gather; heat circulating between the most-used rooms; the family together while doing different tasks.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "• Quicker to enter the kitchen to prepare meals\n• Larger space for the family to socialise/gather\n• Allow heat to circulate freely between the most used rooms of the house\n• Allow for a family together-space while carrying out different tasks.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-sofa-3", kind: "criterion", verbatim: "Location and valid reason for 3 seater sofa position (3 + 3 marks)", marks: 6, contextNote: "Location 3 and reason 3. Such as: a clear view of the television and stove; against the wall to save space.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "b-sofa-2", kind: "criterion", verbatim: "Location and valid reason for 2 seater sofa position (3 + 3 marks)", marks: 6, contextNote: "Location 3 and reason 3. Such as: a view of the television beside the stove; placed for conversation; not blocking light.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "b-stove", kind: "criterion", verbatim: "Location and valid reason for stove position (3 + 3 marks)", marks: 6, contextNote: "Location 3 and reason 3. Such as: on an external wall for the flue; central for heat circulation and as a focal point.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "b-television", kind: "criterion", verbatim: "Location and valid reason for television position (3 + 3 marks)", marks: 6, contextNote: "Location 3 and reason 3. Such as: on a wall for secure fixing; in a corner away from window glare and damage.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":3,"permittedMarks":[0,1,2,3]}] },
-    { id: "c-advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Such as: a centrepiece to gather around; warmth in the main room; environmentally friendly with timber fuel; less oil and gas used.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "• A centre piece for a group to gather around and socialise\n• Provides warmth to the family in the main room of the dwelling\n• Environmentally friendly if using timber for fuel\n• Reduces the use oil and gas to heat the area.\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2021-ol-q7-a","label":"a","marks":20,"rowIds":["a-sketch","a-access","a-advantage"]},{"sourceCardId":"cons-2021-ol-q7-b","label":"b","marks":24,"rowIds":["b-sofa-3","b-sofa-2","b-stove","b-television"]},{"sourceCardId":"cons-2021-ol-q7-c","label":"c","marks":6,"rowIds":["c-advantage"]}],
     sourceMaterial: {
@@ -14566,12 +14566,12 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Specify a suitable applied finish to preserve the decking, and give two reasons for your choice. (b) The outdoor space needs to be modified so that the occupants can use the space throughout the year. Using notes and freehand sketches, show two modifications to the outdoor space that would allow its use during the winter months. (c) Discuss two advantages for the occupants of creating an outdoor living space.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-finish", kind: "criterion", verbatim: "Suitable finish", marks: 4, contextNote: "Such as: decking, teak or furniture oil; a solvent-based preservative; exterior wood paint; varnish; decking stain.", permittedMarks: [0,1,2,3,4] },
-    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "Such as: a better appearance; protection against UV damage and fading.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-finish", kind: "criterion", verbatim: "Suitable finish", marks: 4, contextNote: "• Oils (Decking oil, Teak oil, furniture oil)\n• Solvent based preservative\n• Exterior wood paint\n• Varnish\n• Decking stain", permittedMarks: [0,1,2,3,4] },
+    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "• Improve appearance of the decking\n• Protects against UV damage and fading\nAny other valid reason", permittedMarks: [0,1,2,3,4] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as: a longer life for the softwood; protection against algae, rot and decay; a change of colour.", permittedMarks: [0,1,2,3,4] },
     { id: "b-modification-1", kind: "criterion", verbatim: "Modification 1 to space notes + sketch (8 + 5 marks )", marks: 13, contextNote: "Notes and sketch, 8 + 5. Such as: a windbreak around the decking; a permanent roof.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13] },
     { id: "b-modification-2", kind: "criterion", verbatim: "Modification 2 to space notes + sketch (8 + 5 marks )", marks: 13, contextNote: "Notes and sketch, 8 + 5, for a second, different modification. Such as: a heat source — a fire pit, patio heater or outdoor fireplace.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13] },
-    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: more usable space; a connection with nature and the outdoors.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• Increase the owner’s usable space\n• Connection with nature and the outdoors\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "c-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different advantage. Such as: outdoor meals in warmer seasons; a higher resale value.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2021-ol-q9-a","label":"a","marks":12,"rowIds":["a-finish","a-reason-1","a-reason-2"]},{"sourceCardId":"cons-2021-ol-q9-b","label":"b","marks":26,"rowIds":["b-modification-1","b-modification-2"]},{"sourceCardId":"cons-2021-ol-q9-c","label":"c","marks":12,"rowIds":["c-advantage-1","c-advantage-2"]}],
@@ -14664,9 +14664,9 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
     { id: "a-method", kind: "criterion", verbatim: "Method of insulating wall note + sketch (8 + 8 marks)", marks: 16, contextNote: "Note 8 and sketch 8. Such as: rigid insulation boards installed as the blockwork is built; boards tongued and grooved to fit tightly; wall ties holding the boards tight against the inner leaf.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], parts: [{"id":"note","verbatim":"Note","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"sketch","verbatim":"sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}] },
-    { id: "a-type", kind: "criterion", verbatim: "Preferred insulation type for cavity wall", marks: 5, contextNote: "Such as: expanded polystyrene (EPS) boards; polyurethane boards; polyisocyanurate foam panels.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "a-thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 5, contextNote: "Such as: 200 mm for a full-filled cavity; 150 mm boards for a partial fill.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 4, contextNote: "Such as: less heat lost from the building; more thermal comfort for the occupants.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-type", kind: "criterion", verbatim: "Preferred insulation type for cavity wall", marks: 5, contextNote: "• Expanded Polystyrene foam boards (EPS)\n• Polyurethane insulation boards\n• Polyisocyanurate foam panels.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "a-thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 5, contextNote: "• Full-filled cavity insulation - 200 mm insulation\n• Partial filled cavity - 150 mm insulation boards.\nAny other suitable method will be accepted", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 4, contextNote: "• Insulation reduces the heat loss in the building\n• Increased thermal comfort for occupants\nAny other suitable reason will be accepted", permittedMarks: [0,1,2,3,4] },
     { id: "b-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 4, contextNote: "A second, different advantage. Such as: lower energy bills; less use of fossil fuels; a better Building Energy Rating (BER).", permittedMarks: [0,1,2,3,4] },
     { id: "c-additional", kind: "criterion", verbatim: "Additional Insulating the wall detail note + sketch (8 + 8 marks)", marks: 16, contextNote: "Note 8 and sketch 8. Such as, external: insulation panels fixed and glued to the wall, at least 200 mm thick, finished with acrylic base and finish coats on mesh; internal: 50 × 50 mm battens at 400 mm centres with insulation between, a vapour barrier, and plasterboard or insulated plasterboard with a skim coat.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], parts: [{"id":"note","verbatim":"Note","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"sketch","verbatim":"sketch","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}] },
     ],
@@ -14713,7 +14713,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-items", kind: "anyN", verbatim: "DETAILS – typical sizes", marks: 40, contextNote: "Any 8 x 5 marks. Credit the best EIGHT acceptable items at 5 marks each, capped at 40. Marked items: drawing the given sketch; 15 mm cold feed to the burner; 22 mm flow to the radiators; 22 mm return from the radiators; radiators; 22 mm primary flow to the cylinder; 22 mm primary return to the burner; 22 mm overflow pipe; 22 mm expansion pipe from the cylinder; valves / pumps.", group: {"claimMax":8,"perOption":5,"options":["15 mm cold feed to burner","22 mm flow to radiators","22 mm return from radiators","Radiators","22 mm primary flow to cylinder","22 mm primary return to burner","22 mm overflow pipe","22 mm expansion pipe from cylinder","Valves / pumps"]} },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketch: excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
-    { id: "b-advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "Such as: heat spread evenly and consistently around each room; a suitably sized system heats a larger room than one radiator; a lower working temperature that can reduce heating bills; more wall space for furniture and decoration.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "• It distributes heat evenly and consistently around each room\n• A suitably sized system can heat a larger room than an individual radiator\n• It works at a lower temperature, so it can reduce your heating bills\n• It is under the floor so more space in rooms and allows for easier decoration and painting of walls.\nAny other suitable reason will be accepted", permittedMarks: [0,1,2,3,4] },
     ],
     taskGroups: [{"sourceCardId":"cons-2020-ol-q3-a","label":"a","marks":46,"rowIds":["a-items","a-presentation"]},{"sourceCardId":"cons-2020-ol-q3-b","label":"b","marks":4,"rowIds":["b-advantage"]}],
     sourceMaterial: {
@@ -14803,7 +14803,7 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two reasons why a construction company should have a waste management plan for their site. (b) Name two construction materials that could be recycled and then re-used on a construction site. Give one suitable re-use for each material. (c) Using notes and a freehand sketch, show one other method of sorting and storing waste materials on a construction site.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 8, contextNote: "Such as: to prevent and minimise waste on building sites; to build a culture of re-using and recycling rather than dumping.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "a-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 8, contextNote: "• To prevent and minimise the quantity of waste of building sites\n• To develop a culture of reusing and recycling material instead of dumping it\nAny other suitable reason will be accepted.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 8, contextNote: "A second, different reason. Such as: less energy used making new material; a clean, clear site that prevents accidents; hazardous waste kept out of local water supplies; landfill sites are scarce; a lower overall building cost.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "b-material-1", kind: "criterion", verbatim: "Construction material 1", marks: 4, contextNote: "Such as: bedrock, blocks and concrete; bricks; soil/subsoil; timber; slates/tiles; plasterboard; metal.", permittedMarks: [0,1,2,3,4] },
     { id: "b-material-2", kind: "criterion", verbatim: "Construction material 2", marks: 4, contextNote: "A second, different material from the same kind of list.", permittedMarks: [0,1,2,3,4] },
@@ -14904,7 +14904,7 @@ export const CARDS: SecCard[] = [
     { id: "a-sign-3", kind: "criterion", verbatim: "Safety sign 3", marks: 8, contextNote: "A third, different sign 6 and how it protects the worker 2 (the scheme’s \"Safety sign 3\" and \"Reason 3\").", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "b-precaution-1", kind: "criterion", verbatim: "Precaution one notes + sketch (5 + 4 marks)", marks: 9, contextNote: "Notes 5 and sketch 4. Such as: scaffolding above 1.5 m, level, supported and properly erected; guard rails and working platforms at eaves level; ladders secured top and bottom at a slope of 1:4.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"notes","verbatim":"Notes","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"sketch","verbatim":"sketch","marks":4,"permittedMarks":[0,1,2,3,4]}] },
     { id: "b-precaution-2", kind: "criterion", verbatim: "Precaution two notes + sketch (5 + 4 marks)", marks: 9, contextNote: "Notes 5 and sketch 4 for a second, different precaution. Such as: a safety harness and fall protection; a cherry picker or teleporter for extended work at height; working in pairs with a buddy.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"notes","verbatim":"Notes","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"sketch","verbatim":"sketch","marks":4,"permittedMarks":[0,1,2,3,4]}] },
-    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "Such as: a legal requirement under Health and Safety regulations; raises the standard of safety awareness on site.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "• Legal requirement to comply with Health and Safety regulations for all construction workers\n• Raise the standard of safety awareness on site\nAny other suitable reasons will be accepted", permittedMarks: [0,1,2,3,4] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as: basic training prevents accidents and avoids health hazards; workers learn to assess risks and identify dangers; it promotes a safety culture.", permittedMarks: [0,1,2,3,4] },
     ],
     taskGroups: [{"sourceCardId":"cons-2020-ol-q6-a","label":"a","marks":24,"rowIds":["a-sign-1","a-sign-2","a-sign-3"]},{"sourceCardId":"cons-2020-ol-q6-b","label":"b","marks":18,"rowIds":["b-precaution-1","b-precaution-2"]},{"sourceCardId":"cons-2020-ol-q6-c","label":"c","marks":8,"rowIds":["c-reason-1","c-reason-2"]}],
@@ -14957,7 +14957,7 @@ export const CARDS: SecCard[] = [
     { id: "b-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "A reason for location 1. Such as: extra support lowering onto or rising from the toilet seat; safer, more independent use.", permittedMarks: [0,1,2,3,4] },
     { id: "b-location-2", kind: "criterion", verbatim: "Suitable location 2 note + sketch (2 + 4 marks)", marks: 6, contextNote: "Note 2 and sketch 4 for a second, different location. Such as: horizontal or vertical rails in the shower area, fixed through the tiles.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"note","verbatim":"Note","marks":2,"permittedMarks":[0,1,2]},{"id":"sketch","verbatim":"sketch","marks":4,"permittedMarks":[0,1,2,3,4]}] },
     { id: "b-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A reason for location 2. Such as: support when using the shower; safety from slipping; safe, independent use of the shower.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-advantage", kind: "criterion", verbatim: "Advantage of designing bathroom suitable for people with reduced mobility", marks: 6, contextNote: "Such as: future-proofing the home so fewer costly, intrusive modifications are needed later; the family can live in the home for life; less mobile members use it independently; safe access for all.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-advantage", kind: "criterion", verbatim: "Advantage of designing bathroom suitable for people with reduced mobility", marks: 6, contextNote: "• Future proofing the home so less modifications need to be made later\n• Allow the homeowner and family to live in their home for their entire life\n• It allows the house to be used by the less mobile members of the family independently\n• Allows safe access to the bathroom by all.\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2020-ol-q7-a","label":"a","marks":24,"rowIds":["a-sketch","a-toilet","a-wash-basin","a-shower"]},{"sourceCardId":"cons-2020-ol-q7-b","label":"b","marks":20,"rowIds":["b-location-1","b-reason-1","b-location-2","b-reason-2"]},{"sourceCardId":"cons-2020-ol-q7-c","label":"c","marks":6,"rowIds":["c-advantage"]}],
     sourceMaterial: {
@@ -15001,11 +15001,11 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two reasons why a homeowner would build an extension to their house. (b) Using notes and freehand sketches, show two modifications to the extension that would allow more natural light enter the dwelling. (c) Discuss two advantages for the occupants by increasing the amount of natural light entering the dwelling.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-reason-1", kind: "criterion", verbatim: "Valid reason one", marks: 6, contextNote: "Such as: more floor area for a growing household; more natural light into the existing building.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-reason-1", kind: "criterion", verbatim: "Valid reason one", marks: 6, contextNote: "• Increase the indoor floor area to accommodate the needs of a growing household\n• To improve the level of natural lighting entering the existing building\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Valid reason two", marks: 6, contextNote: "A second, different reason. Such as: a higher property value; cheaper than moving; personalising an older design; better thermal performance from new materials.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-modification-1", kind: "criterion", verbatim: "Modification 1 to extension notes + sketch (4 + 9 marks)", marks: 13, contextNote: "Notes 4 and sketch 9. Such as: larger or taller windows; floor-to-ceiling glazing; a sliding or bi-fold door.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13], parts: [{"id":"notes","verbatim":"Notes","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"sketch","verbatim":"sketch","marks":9,"permittedMarks":[0,1,2,3,4,5,6,7,8,9]}] },
     { id: "b-modification-2", kind: "criterion", verbatim: "Modification 2 to extension notes + sketch (4 + 9 marks)", marks: 13, contextNote: "Notes 4 and sketch 9 for a second, different modification. Such as: roof lights in the sloped roof; solar tubes or sky tunnels; removing internal walls to let light through.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13], parts: [{"id":"notes","verbatim":"Notes","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"sketch","verbatim":"sketch","marks":9,"permittedMarks":[0,1,2,3,4,5,6,7,8,9]}] },
-    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: lower energy costs for lighting and heating; less reliance on fossil fuels for lighting.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• Reduced energy costs for lighting and heating\n• Less reliance on fossil fuels for lighting\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "c-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different advantage. Such as: helps regulate Seasonal Affective Disorder; less eye strain and better illumination; more vitamin D; more attractive interiors.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2020-ol-q9-a","label":"a","marks":12,"rowIds":["a-reason-1","a-reason-2"]},{"sourceCardId":"cons-2020-ol-q9-b","label":"b","marks":26,"rowIds":["b-modification-1","b-modification-2"]},{"sourceCardId":"cons-2020-ol-q9-c","label":"c","marks":12,"rowIds":["c-advantage-1","c-advantage-2"]}],
@@ -15099,7 +15099,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "sketch", kind: "criterion", verbatim: "Draw sketch of insulated attic space", marks: 8, contextNote: "A large freehand sketch of the attic with insulation quilt between the joists above the plasterboard and a further layer across the joists.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "type", kind: "criterion", verbatim: "Preferred insulation type for attic space", marks: 5, contextNote: "Such as: fibreglass insulation; rock wool; hemp insulation.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 5, contextNote: "Such as: a minimum of 350 mm.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 5, contextNote: "• Minimum thickness of insulation used is 350 mm.", permittedMarks: [0,1,2,3,4,5] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     ],
     sourceMaterial: {
@@ -15145,12 +15145,12 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-sketch", kind: "criterion", verbatim: "Draw sketch of insulated attic space", marks: 8, contextNote: "A large freehand sketch of the attic with insulation quilt between the joists above the plasterboard and a further layer across the joists.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "a-type", kind: "criterion", verbatim: "Preferred insulation type for attic space", marks: 5, contextNote: "Such as: fibreglass insulation; rock wool; hemp insulation.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "a-thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 5, contextNote: "Such as: a minimum of 350 mm.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "a-thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 5, contextNote: "• Minimum thickness of insulation used is 350 mm.", permittedMarks: [0,1,2,3,4,5] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-insulating", kind: "criterion", verbatim: "Insulating the trapdoor Valid detail one", marks: 5, contextNote: "Such as: a pre-insulated trapdoor; layers of solid insulation fitted and glued to its upper face.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "b-sealing", kind: "criterion", verbatim: "Sealing the trapdoor Valid detail two", marks: 5, contextNote: "Such as: weather stripping around the edge of the trapdoor; gaps between the frame and the joists sealed against air penetration.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-insulating", kind: "criterion", verbatim: "Insulating the trapdoor Valid detail one", marks: 5, contextNote: "• Fit pre-insulated trapdoor.\n• Layers of solid insulation fitted to the upper face.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-sealing", kind: "criterion", verbatim: "Sealing the trapdoor Valid detail two", marks: 5, contextNote: "• Fit weather stripping around the edge of the trap door\n• Seal any gaps between the frame and the joists to prevent any air penetration", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "c-reason-1", kind: "criterion", verbatim: "Advantage 1", marks: 3, contextNote: "Such as: the greatest heat loss, up to 30%, is through the roof; the most effective way to save energy.", permittedMarks: [0,1,2,3] },
+    { id: "c-reason-1", kind: "criterion", verbatim: "Advantage 1", marks: 3, contextNote: "• The greatest heat loss is through the roof, up to 30% of heat is lost\n• Most effective way to save energy inside the home\nAny other suitable reason will be accepted", permittedMarks: [0,1,2,3] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Advantage 2", marks: 3, contextNote: "A second, different reason. Such as: relatively easy for the home owner to do; lower bills, a warmer house and a better BER.", permittedMarks: [0,1,2,3] },
     ],
     taskGroups: [{"sourceCardId":"cons-2019-ol-q2-a","label":"a","marks":26,"rowIds":["a-sketch","a-type","a-thickness","a-presentation"]},{"sourceCardId":"cons-2019-ol-q2-b","label":"b","marks":18,"rowIds":["b-insulating","b-sealing","b-presentation"]},{"sourceCardId":"cons-2019-ol-q2-c","label":"c","marks":6,"rowIds":["c-reason-1","c-reason-2"]}],
@@ -15199,7 +15199,7 @@ export const CARDS: SecCard[] = [
     { id: "b-location", kind: "criterion", verbatim: "Location", marks: 3, contextNote: "The isolating valve shown on the supply pipe close to the cistern.", permittedMarks: [0,1,2,3] },
     { id: "b-reason", kind: "criterion", verbatim: "Reason", marks: 3, contextNote: "Such as: fitted close to the cistern; within easy reach to operate.", permittedMarks: [0,1,2,3] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketches: excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
-    { id: "c-advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "Such as: two flush settings, about 6–9 litres for solid and 3–4 litres for liquid waste; less water used; less water entering treatment and sewage systems.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "• The cistern has two buttons allowing the user to choose between two water flush settings\n• A larger flush of about 6-9 litres is designed for solid waste\n• The smaller flush of 3-4 litres is designed for liquid waste\n• It also reduces the amount of water entering waste treatment and sewage systems.\nAny other suitable detail will be accepted", permittedMarks: [0,1,2,3,4] },
     ],
     taskGroups: [{"sourceCardId":"cons-2019-ol-q3-a","label":"a","marks":34,"rowIds":["a-items","a-presentation"]},{"sourceCardId":"cons-2019-ol-q3-b","label":"b","marks":12,"rowIds":["b-location","b-reason","b-presentation"]},{"sourceCardId":"cons-2019-ol-q3-c","label":"c","marks":4,"rowIds":["c-advantage"]}],
     sourceMaterial: {
@@ -15245,7 +15245,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "sketch", kind: "criterion", verbatim: "Sketch of a strip foundation", marks: 11, contextNote: "A sketch of the reinforced strip foundation under the cavity wall, such as 1100 × 350 mm.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11] },
     { id: "wall-position", kind: "criterion", verbatim: "Position of walls on strip foundation", marks: 6, contextNote: "The wall centred on the foundation, with equal projections on both sides.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "reinforcement", kind: "criterion", verbatim: "Location of steel reinforcement", marks: 6, contextNote: "Such as: roped steel bars near the bottom of the trench where the tensile strength is needed — generally five 12 mm rods — held about 75 mm up on concrete bricks while the concrete is poured and compacted.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "reinforcement", kind: "criterion", verbatim: "Location of steel reinforcement", marks: 6, contextNote: "• Roped reinforcing steel bars are placed near the bottom of the trench where the main tensile strength is needed\n• Concrete is poured and compacted around the reinforcing steel\n• Five steel rods, diameter 12 mm, are generally used\n• Concrete bricks or other similar material may be used to hold the bars in place when the concrete is being poured, approximately 75 mm above the ground", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "dimensions", kind: "criterion", verbatim: "Three typical dimensions", marks: 3, contextNote: "Three typical dimensions, 1 each.", permittedMarks: [0,1,2,3] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketches: excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
     ],
@@ -15292,12 +15292,12 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-sketch", kind: "criterion", verbatim: "Sketch of a strip foundation", marks: 11, contextNote: "A sketch of the reinforced strip foundation under the cavity wall, such as 1100 × 350 mm.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11] },
     { id: "a-wall-position", kind: "criterion", verbatim: "Position of walls on strip foundation", marks: 6, contextNote: "The wall centred on the foundation, with equal projections on both sides.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "a-reinforcement", kind: "criterion", verbatim: "Location of steel reinforcement", marks: 6, contextNote: "Such as: roped steel bars near the bottom of the trench where the tensile strength is needed — generally five 12 mm rods — held about 75 mm up on concrete bricks while the concrete is poured and compacted.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-reinforcement", kind: "criterion", verbatim: "Location of steel reinforcement", marks: 6, contextNote: "• Roped reinforcing steel bars are placed near the bottom of the trench where the main tensile strength is needed\n• Concrete is poured and compacted around the reinforcing steel\n• Five steel rods, diameter 12 mm, are generally used\n• Concrete bricks or other similar material may be used to hold the bars in place when the concrete is being poured, approximately 75 mm above the ground", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-dimensions", kind: "criterion", verbatim: "Three typical dimensions", marks: 3, contextNote: "Three typical dimensions, 1 each.", permittedMarks: [0,1,2,3] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketches: excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
-    { id: "b-method", kind: "criterion", verbatim: "Method of connecting inner and outer leafs", marks: 4, contextNote: "Such as: corrosion- and fire-resistant wall ties built into both leaves as the wall rises, giving stability; basalt fibre ties in highly insulated walls.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-method", kind: "criterion", verbatim: "Method of connecting inner and outer leafs", marks: 4, contextNote: "• Wall ties are used in cavity walls\n• Wall ties are used to join the two leaves of a cavity wall together\n• Wall ties provide stability to cavity walls\n• Wall ties are built into the leaves during construction\n• The wall ties are made from corrosion and fire resistant materials\n• Basalt fibre wall ties are used in high insulated walls", permittedMarks: [0,1,2,3,4] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketches: excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
-    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 4, contextNote: "Such as: more consistent quality, produced under controlled conditions; no labour cost of mixing on site.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 4, contextNote: "• The quality of the concrete is more consistent\n• Ready mixed concrete is produced under controlled conditions\n• The cost of labour to produce concrete is eliminated\nAny other suitable detail will be accepted", permittedMarks: [0,1,2,3,4] },
     { id: "c-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 4, contextNote: "A second, different advantage. Such as: minimal waste; fast and reliable; no materials stored on site; less dust from bagged cement.", permittedMarks: [0,1,2,3,4] },
     ],
     taskGroups: [{"sourceCardId":"cons-2019-ol-q4-a","label":"a","marks":32,"rowIds":["a-sketch","a-wall-position","a-reinforcement","a-dimensions","a-presentation"]},{"sourceCardId":"cons-2019-ol-q4-b","label":"b","marks":10,"rowIds":["b-method","b-presentation"]},{"sourceCardId":"cons-2019-ol-q4-c","label":"c","marks":8,"rowIds":["c-advantage-1","c-advantage-2"]}],
@@ -15390,7 +15390,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-using-a-contact-adhesive-to-glue-veneers-precaution-1", kind: "criterion", verbatim: "Precaution 1", marks: 4, contextNote: "Such as: work in a well-ventilated area; keep the glue away from sources of ignition.", permittedMarks: [0,1,2,3,4] },
     { id: "a-using-a-contact-adhesive-to-glue-veneers-precaution-2", kind: "criterion", verbatim: "Precaution 2", marks: 4, contextNote: "A second, different precaution. Such as: wear goggles, a mask and latex gloves; do not inhale the fumes or let it touch the skin; follow the container’s instructions.", permittedMarks: [0,1,2,3,4] },
-    { id: "a-using-a-battery-powered-screwdriver-precaution-1", kind: "criterion", verbatim: "Precaution 1", marks: 4, contextNote: "Such as: hold the work firmly on a solid surface or in a vice, never in the hand; use the correct size of bit.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-using-a-battery-powered-screwdriver-precaution-1", kind: "criterion", verbatim: "Precaution 1", marks: 4, contextNote: "• Ensure the work is firmly held on a solid surface or fixed in a vice\n• Never hold the piece you are working on in your hand\n• Select the correct size of bit for the screw being used", permittedMarks: [0,1,2,3,4] },
     { id: "a-using-a-battery-powered-screwdriver-precaution-2", kind: "criterion", verbatim: "Precaution 2", marks: 4, contextNote: "A second, different precaution. Such as: seat the tip fully in the screw head before starting; keep the finger off the trigger when changing bits; store the charger safely.", permittedMarks: [0,1,2,3,4] },
     ],
     taskGroups: [{"sourceCardId":"cons-2019-ol-q6-a-using-a-contact-adhesive-to-glue-veneers","label":"Using a contact adhesive to glue veneers","marks":8,"rowIds":["a-using-a-contact-adhesive-to-glue-veneers-precaution-1","a-using-a-contact-adhesive-to-glue-veneers-precaution-2"]},{"sourceCardId":"cons-2019-ol-q6-a-using-a-battery-powered-screwdriver","label":"Using a battery-powered screwdriver","marks":8,"rowIds":["a-using-a-battery-powered-screwdriver-precaution-1","a-using-a-battery-powered-screwdriver-precaution-2"]}],
@@ -15436,13 +15436,13 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-a-using-a-contact-adhesive-to-glue-veneers-precaution-1", kind: "criterion", verbatim: "Precaution 1", marks: 4, contextNote: "Such as: work in a well-ventilated area; keep the glue away from sources of ignition.", permittedMarks: [0,1,2,3,4] },
     { id: "a-a-using-a-contact-adhesive-to-glue-veneers-precaution-2", kind: "criterion", verbatim: "Precaution 2", marks: 4, contextNote: "A second, different precaution. Such as: wear goggles, a mask and latex gloves; do not inhale the fumes or let it touch the skin; follow the container’s instructions.", permittedMarks: [0,1,2,3,4] },
-    { id: "a-a-using-a-battery-powered-screwdriver-precaution-1", kind: "criterion", verbatim: "Precaution 1", marks: 4, contextNote: "Such as: hold the work firmly on a solid surface or in a vice, never in the hand; use the correct size of bit.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-a-using-a-battery-powered-screwdriver-precaution-1", kind: "criterion", verbatim: "Precaution 1", marks: 4, contextNote: "• Ensure the work is firmly held on a solid surface or fixed in a vice\n• Never hold the piece you are working on in your hand\n• Select the correct size of bit for the screw being used", permittedMarks: [0,1,2,3,4] },
     { id: "a-a-using-a-battery-powered-screwdriver-precaution-2", kind: "criterion", verbatim: "Precaution 2", marks: 4, contextNote: "A second, different precaution. Such as: seat the tip fully in the screw head before starting; keep the finger off the trigger when changing bits; store the charger safely.", permittedMarks: [0,1,2,3,4] },
     { id: "b-precaution-1", kind: "criterion", verbatim: "Precaution one and valid reason", marks: 6, contextNote: "Precaution and reason. Such as: the blade guard set within 3–6 mm of the wood with the motor off, so the guard is in place before starting.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-precaution-2", kind: "criterion", verbatim: "Precaution two and valid reason", marks: 6, contextNote: "A second, different precaution and reason. Such as: hands never closer than 100 mm to the blade, with a push stick for small stock, to avoid cutting the hands.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-precaution-3", kind: "criterion", verbatim: "Precaution three and valid reason", marks: 6, contextNote: "A third, different precaution and reason. Such as: wait until the motor is at full speed before cutting, to prevent jamming; eye protection against splinters and dust; long hair and loose clothing contained.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "Such as: to avoid accidents and serious injury from moving parts of machinery.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-reason-1", kind: "criterion", verbatim: "Reason 1", marks: 4, contextNote: "• To avoid accidents when using machinery in a Construction Room\n• To prevent serious injury being caused by moving parts of machinery\nAny other suitable reason will be accepted", permittedMarks: [0,1,2,3,4] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Reason 2", marks: 4, contextNote: "A second, different reason. Such as: all users understand the dangers; a safe environment for all students; compliance with Health and Safety regulations.", permittedMarks: [0,1,2,3,4] },
     ],
     taskGroups: [{"sourceCardId":"cons-2019-ol-q6-a","label":"a","marks":16,"rowIds":["a-a-using-a-contact-adhesive-to-glue-veneers-precaution-1","a-a-using-a-contact-adhesive-to-glue-veneers-precaution-2","a-a-using-a-battery-powered-screwdriver-precaution-1","a-a-using-a-battery-powered-screwdriver-precaution-2"]},{"sourceCardId":"cons-2019-ol-q6-b","label":"b","marks":26,"rowIds":["b-precaution-1","b-precaution-2","b-precaution-3","b-presentation"]},{"sourceCardId":"cons-2019-ol-q6-c","label":"c","marks":8,"rowIds":["c-reason-1","c-reason-2"]}],
@@ -15492,12 +15492,12 @@ export const CARDS: SecCard[] = [
     { id: "a-fridge", kind: "criterion", verbatim: "Location and valid reason for fridge position (3 + 1 marks)", marks: 4, contextNote: "Location 3 and reason 1. Such as: near the sink for food preparation; part of the work triangle; worktop to unpack shopping.", permittedMarks: [0,1,2,3,4], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":1,"permittedMarks":[0,1]}] },
     { id: "a-sink", kind: "criterion", verbatim: "Location and valid reason for sink position (3 + 1 marks)", marks: 4, contextNote: "Location 3 and reason 1. Such as: natural light and a view at the window; close to the cooker; worktop on either side.", permittedMarks: [0,1,2,3,4], parts: [{"id":"location","verbatim":"Location","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason","verbatim":"reason","marks":1,"permittedMarks":[0,1]}] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-kitchen-floor", kind: "criterion", verbatim: "Suitable flooring type for Kitchen area A", marks: 3, contextNote: "Such as: ceramic tiles; stone (granite, marble, limestone, slate); marmoleum.", permittedMarks: [0,1,2,3] },
+    { id: "b-kitchen-floor", kind: "criterion", verbatim: "Suitable flooring type for Kitchen area A", marks: 3, contextNote: "Ceramic tiles\nStone\n• Examples: polished granite, marble, limestone and slate.\nMarmoleum\nOther suitable coverings", permittedMarks: [0,1,2,3] },
     { id: "b-kitchen-reason", kind: "criterion", verbatim: "Reason for flooring type in Kitchen A", marks: 3, contextNote: "A reason matching the kitchen floor. Such as: hard-wearing, impervious to water, easy to maintain.", permittedMarks: [0,1,2,3] },
     { id: "b-dining-floor", kind: "criterion", verbatim: "Suitable flooring type for Dining area B", marks: 3, contextNote: "A different floor type. Such as: wood laminate; vinyl; marmoleum.", permittedMarks: [0,1,2,3] },
     { id: "b-dining-reason", kind: "criterion", verbatim: "Reason for flooring type in Dining B", marks: 3, contextNote: "A reason matching the dining floor. Such as: durable and cheaper than solid wood; resists scuffs and stains; easy to maintain.", permittedMarks: [0,1,2,3] },
     { id: "c-island", kind: "criterion", verbatim: "Outline design and position of island unit", marks: 4, contextNote: "An outline island unit positioned in kitchen area A, as in the scheme’s model plan.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-advantage", kind: "criterion", verbatim: "Advantage of including island unit", marks: 4, contextNote: "Such as: extra seating; extra storage; appliances built in; more worktop; greater design flexibility.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-advantage", kind: "criterion", verbatim: "Advantage of including island unit", marks: 4, contextNote: "• An island unit allows extra seating in the kitchen area\n• Extra storage space in the kitchen\n• Appliances could be incorporated in the island unit\n• Additional worktop space\n• Greater design flexibility in the kitchen area.", permittedMarks: [0,1,2,3,4] },
     { id: "c-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketches: excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2019-ol-q7-a","label":"a","marks":24,"rowIds":["a-sketch","a-cooker","a-fridge","a-sink","a-presentation"]},{"sourceCardId":"cons-2019-ol-q7-b","label":"b","marks":12,"rowIds":["b-kitchen-floor","b-kitchen-reason","b-dining-floor","b-dining-reason"]},{"sourceCardId":"cons-2019-ol-q7-c","label":"c","marks":14,"rowIds":["c-island","c-advantage","c-presentation"]}],
@@ -15589,7 +15589,7 @@ export const CARDS: SecCard[] = [
     { id: "a-reason-2", kind: "criterion", verbatim: "Valid reason two", marks: 6, contextNote: "A second, different reason. Such as: a pleasant appearance; easily finished with oil; red deal: reasonably priced, strong and stable.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-modification", kind: "criterion", verbatim: "Modification to existing office (6 notes + 6 sketches)", marks: 12, contextNote: "Notes 6 and sketches 6. Such as: a sliding door in place of the existing door; full-height double-glazed clear panels; a larger, taller window; a porch or patio outside the door.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12], parts: [{"id":"notes","verbatim":"Notes","marks":6,"permittedMarks":[0,1,2,3,4,5,6]},{"id":"sketches","verbatim":"sketches","marks":6,"permittedMarks":[0,1,2,3,4,5,6]}] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "Such as: the garden becomes part of the office; a connection with the garden area.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage 1", marks: 6, contextNote: "• Make the garden area part of the office\n• They create a connection with the garden area\nAny other valid reason", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "c-advantage-2", kind: "criterion", verbatim: "Advantage 2", marks: 6, contextNote: "A second, different advantage. Such as: more sunlight and light into the building; a warmer structure with double glazing; wheelchair access.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2019-ol-q9-a","label":"a","marks":18,"rowIds":["a-wood","a-reason-1","a-reason-2"]},{"sourceCardId":"cons-2019-ol-q9-b","label":"b","marks":20,"rowIds":["b-modification","b-presentation"]},{"sourceCardId":"cons-2019-ol-q9-c","label":"c","marks":12,"rowIds":["c-advantage-1","c-advantage-2"]}],
@@ -15681,16 +15681,16 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Using notes and freehand sketches show one suitable method of applying an external insulation system to the wall. Specify the typical thickness of the insulation. (b) On your sketch show clearly the steps to be followed in applying a surface finish to the insulation. Specify the materials to be used for the surface finish. (c) Discuss one advantage and one disadvantage of applying an external system of insulation to the walls of a house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "Such as: a stainless-steel track fixed to the wall at DPC level, the first row of boards resting on it, fixed with a proprietary adhesive.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "• A stainless-steel track is fitted to the external wall at DPC level\n• The first row of insulation boards B is put in place resting on the track\n• The boards are fixed in place using a special proprietary adhesive C", permittedMarks: [0,1,2,3,4] },
     { id: "a-description-2", kind: "criterion", verbatim: "Valid description two", marks: 4, contextNote: "A second, different step. Such as: further rows staggered; stainless steel fixings drilled through each board into the wall, about seven per square metre.", permittedMarks: [0,1,2,3,4] },
-    { id: "a-thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 4, contextNote: "Such as: a minimum of 200 mm.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 4, contextNote: "• Minimum thickness of insulation used is 200 mm.", permittedMarks: [0,1,2,3,4] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-step-1", kind: "criterion", verbatim: "Valid step one", marks: 4, contextNote: "Such as: the fixing heads filled with base coat; a base coat of acrylic plaster applied to the insulation.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-step-1", kind: "criterion", verbatim: "Valid step one", marks: 4, contextNote: "• The heads of the fixings are filled with the base coat\n• A base coat of acrylic plaster A is applied to the surface of the insulation S", permittedMarks: [0,1,2,3,4] },
     { id: "b-step-2", kind: "criterion", verbatim: "Valid step two", marks: 4, contextNote: "A second, different step. Such as: reinforcing mesh pressed into the wet plaster, also around openings; a further coat before the finish.", permittedMarks: [0,1,2,3,4] },
-    { id: "b-finish", kind: "criterion", verbatim: "Surface finish", marks: 4, contextNote: "Such as: a final acrylic coat applied with a steel trowel, in a range of colours; proprietary finishes such as brick effect.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-finish", kind: "criterion", verbatim: "Surface finish", marks: 4, contextNote: "• The final acrylic coat D is then applied using a steel trowel\n• The finish is available in a range of colours\n• Other proprietary finishes are available such as with a brick effect.", permittedMarks: [0,1,2,3,4] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "c-advantage", kind: "criterion", verbatim: "Advantage", marks: 5, contextNote: "Such as: lower energy bills and heat loss; a better BER and U-value; no loss of internal floor area; an improved appearance.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "c-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 5, contextNote: "Such as: expensive; window cills, downpipes, fascia and soffit may need altering; the finish needs maintenance.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "c-advantage", kind: "criterion", verbatim: "Advantage", marks: 5, contextNote: "• Energy bills are reduced\n• Heat loss through external walls is reduced\n• Improves the U-value\n• No loss of internal floor area\n• Improves the appearance of the house and looks well when complete", permittedMarks: [0,1,2,3,4,5] },
+    { id: "c-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 5, contextNote: "• It is an expensive method of adding insulation to a house\n• Changes are made to window cills to avoid cold bridge effect\n• Rainwater downpipes must be refitted\n• Fascia an soffit may need to be relocated\n• Maintenance is needed.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2018-ol-q2-a","label":"a","marks":20,"rowIds":["a-description-1","a-description-2","a-thickness","a-presentation"]},{"sourceCardId":"cons-2018-ol-q2-b","label":"b","marks":20,"rowIds":["b-step-1","b-step-2","b-finish","b-presentation"]},{"sourceCardId":"cons-2018-ol-q2-c","label":"c","marks":10,"rowIds":["c-advantage","c-disadvantage"]}],
     sourceMaterial: {
@@ -15735,7 +15735,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-items", kind: "anyN", verbatim: "Details – typical sizes", marks: 35, contextNote: "Any 7 of the above details (5 marks each). Credit the best SEVEN acceptable items at 5 marks each, capped at 35. Secondary circulation: 15 mm rising main; storage tank and 22 mm overflow; 22 mm cold feed to the cylinder; hot water cylinder; 22 mm expansion pipe; 22 mm hot supply to the shower. Primary circulation: wood-burning stove; 28 mm primary flow and return; 22 mm cold feed and expansion pipe from the expansion tank; expansion tank and overflow; valves.", group: {"claimMax":7,"perOption":5,"options":["15 mm rising main","Water storage tank and overflow 22 mm min","22 mm cold feed from water storage tank to hot water cylinder","Hot water cylinder","22 mm expansion pipe from hot water cylinder","22 mm hot water supply to shower","Wood-burning stove","28 mm primary flow and return to and from wood-burning stove and hot","22 mm cold feed from expansion tank and 22 mm expansion pipe","Expansion tank and overflow 22 mm min"]} },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the diagram: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-advantage", kind: "criterion", verbatim: "Advantage", marks: 7, contextNote: "Such as: wood is renewable and less expensive; modern stoves are highly efficient; trees reabsorb the CO₂ released; it supplements other heating as fossil fuels dwindle.", permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "b-advantage", kind: "criterion", verbatim: "Advantage", marks: 7, contextNote: "• Wood is renewable and less expensive\n• Modern wood burning stoves are highly efficient\n• Trees will almost re-absorb as much CO₂ released by burning wood\n• Wood burning stoves can supplement other forms of central heating\n• The world supply of fossil fuels is dwindling making wood burning stoves a viable option", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     taskGroups: [{"sourceCardId":"cons-2018-ol-q3-a","label":"a","marks":43,"rowIds":["a-items","a-presentation"]},{"sourceCardId":"cons-2018-ol-q3-b","label":"b","marks":7,"rowIds":["b-advantage"]}],
     sourceMaterial: {
@@ -15867,7 +15867,7 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss one environmental reason why a strip foundation is considered the most suitable foundation for this house. (b) Using notes and freehand sketches describe how to set out the foundation trench under the following headings: profiles; width and depth of trench; position of wall on strip foundation. (c) Using notes and freehand sketches, show how to determine the top surface of the foundation prior to placing the concrete to ensure that the foundation is level throughout.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 5, contextNote: "Such as: minimum ground area and excavation; less machinery and fuel.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 5, contextNote: "• The foundation uses minimum ground area\n• Less machinery used. Less fuel used", permittedMarks: [0,1,2,3,4,5] },
     { id: "a-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 5, contextNote: "A second, different detail of the reason. Such as: the least concrete, aggregate and steel; easy to set out, construct, fill and level.", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-profiles", kind: "criterion", verbatim: "Profiles", marks: 10, contextNote: "Primary communication 6 and other communication 4. Such as: two upright members with a horizontal cross rail; set out at the formation level from a secured datum, levelled with a laser or optical level.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"primary-communication","verbatim":"Primary communication","marks":6,"permittedMarks":[0,1,2,3,4,5,6]},{"id":"other-communication","verbatim":"other communication","marks":4,"permittedMarks":[0,1,2,3,4]}] },
     { id: "b-width-depth", kind: "criterion", verbatim: "Width and depth of trench", marks: 10, contextNote: "Primary communication 6 and other communication 4. Such as: the 1200 mm trench width and 400 mm wall width marked on the profiles; a minimum 500 mm depth below the frost line, depending on the soil.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"primary-communication","verbatim":"Primary communication","marks":6,"permittedMarks":[0,1,2,3,4,5,6]},{"id":"other-communication","verbatim":"other communication","marks":4,"permittedMarks":[0,1,2,3,4]}] },
@@ -16009,9 +16009,9 @@ export const CARDS: SecCard[] = [
     { id: "a-vest", kind: "criterion", verbatim: "High-visibility vest Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "The blue mandatory sign for a high-visibility vest: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     { id: "a-footwear", kind: "criterion", verbatim: "Protective footwear Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "The blue mandatory sign for protective footwear: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     { id: "a-helmet", kind: "criterion", verbatim: "Safety helmet Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "The blue mandatory sign for a safety helmet: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-vest", kind: "criterion", verbatim: "High-visibility vest Design feature", marks: 3, contextNote: "Such as: fluorescent orange or yellow for daytime visibility; reflective strips that retro-reflect artificial light at night.", permittedMarks: [0,1,2,3] },
-    { id: "b-footwear", kind: "criterion", verbatim: "Protective footwear Design feature", marks: 3, contextNote: "Such as: a steel toe cap against falling objects; a mid-sole plate against punctures; a strengthened heel against turning the ankle.", permittedMarks: [0,1,2,3] },
-    { id: "b-helmet", kind: "criterion", verbatim: "Safety helmet Design feature", marks: 3, contextNote: "Such as: a high-density shell against falling and protruding objects; a nylon harness that absorbs the impact and spreads the force.", permittedMarks: [0,1,2,3] },
+    { id: "b-vest", kind: "criterion", verbatim: "High-visibility vest Design feature", marks: 3, contextNote: "• The high visibility vest is made of a bright colour\n• The colour gives easy recognition\n• Fluorescent/bright orange and fluorescent/bright yellow are the traditional colours for high-visibility vest\n• The fluorescent material achieves visibility during the brighter part of the day\n• It has vertical and horizontal reflective strips\n• The reflective strips are designed to be seen during the darker hours of the day\n• To be effective the strips require some form of artificial light\n• This creates a retro-reflection.", permittedMarks: [0,1,2,3] },
+    { id: "b-footwear", kind: "criterion", verbatim: "Protective footwear Design feature", marks: 3, contextNote: "• The safety boots provide extra safety for workers on the site\n• They are of sturdy, durable construction\n• This helps protect the foot\n• The steel toe cap A protects the toes from falling objects\n• Steel, aluminium and plastic toe caps are currently used\n• A mid sole plate B is used to protect the sole from punctures below\n• The material of the sole protects from corrosive substances\n• The heel is further strengthened for added protection\n• Heel caps are made from card, bonded leather, thermoplastic foil or thermoplastic rubber\n• The heel cap offers protection against turning on the ankle\n• The inside of the footwear is padded to give comfort to wearer’s feet.", permittedMarks: [0,1,2,3] },
+    { id: "b-helmet", kind: "criterion", verbatim: "Safety helmet Design feature", marks: 3, contextNote: "• The helmet is made of sturdy material and protects the head from falling objects\n• The helmet also protects the head from protruding objects\n• The shell S of the helmet is usually made from high density polyethylene, thermoplastic or fibreglass\n• The nylon harness H is the assembly that provides a means of maintaining the helmet in position on the user's head\n• The harness absorbs the kinetic energy within the shell during impact\n• This spreads the force evenly over the head\n• Some helmets have a sweatband.", permittedMarks: [0,1,2,3] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     { id: "c-item", kind: "criterion", verbatim: "Other item of personal protection equipment (PPE)", marks: 4, contextNote: "Such as: eye protection; ear protection; safety gloves.", permittedMarks: [0,1,2,3,4] },
     { id: "c-reason", kind: "criterion", verbatim: "Reason", marks: 5, contextNote: "A reason matching the item. Such as: eyes protected from grit, dust and sharp objects when cutting or welding; ears from continuous noise of 85–90 dB; hands from sharp edges, hot bitumen or vibration.", permittedMarks: [0,1,2,3,4,5] },
@@ -16060,14 +16060,14 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-sketch", kind: "criterion", verbatim: "Draw given sketch", marks: 4, contextNote: "The given house and underground tank sketched.", permittedMarks: [0,1,2,3,4] },
     { id: "a-pipework", kind: "criterion", verbatim: "Necessary pipework on sketch", marks: 4, contextNote: "Pipework from the gutters and downpipes through a gully trap and filter to the tank.", permittedMarks: [0,1,2,3,4] },
-    { id: "a-labels", kind: "criterion", verbatim: "Labels and typical sizes", marks: 4, contextNote: "Such as: 125 mm eaves gutter; 65 mm offset bends and downpipe; gully trap with leaf filter; 100 mm underground pipes; filter with overflow; underground tank and overflow pipe.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-labels", kind: "criterion", verbatim: "Labels and typical sizes", marks: 4, contextNote: "• 125 mm eaves gutter\n• 65 mm offset bends\n• Gully trap with filter for leaves\n• 100 mm underground pipe to filter\n• Filter with overflow pipe\n• 100 mm underground pipe from filter to underground tank", permittedMarks: [0,1,2,3,4] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: a 12 mm suction pipe with a floating filter; a pump with a power supply raising the water to the attic tank.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "• 12 mm suction pipe with floating filter\n• Pump, with power supply, to pump rainwater from underground tank to storage tank in the attic", permittedMarks: [0,1,2,3,4] },
     { id: "b-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different detail. Such as: a 12 mm pipe through a filter to a tank of at least 230 litres; a 12 mm pipe to the toilet cistern.", permittedMarks: [0,1,2,3,4] },
     { id: "b-pump", kind: "criterion", verbatim: "Pipework and pump on sketch", marks: 4, contextNote: "The pipework and pump shown from the underground tank to the attic tank.", permittedMarks: [0,1,2,3,4] },
-    { id: "b-valves", kind: "criterion", verbatim: "Valves shown on sketch", marks: 4, contextNote: "Such as: a stop valve and a control valve.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-valves", kind: "criterion", verbatim: "Valves shown on sketch", marks: 4, contextNote: "• Stop valve\n• Control valve", permittedMarks: [0,1,2,3,4] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "c-advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "Such as: no space taken in small sites; less algae from daylight and temperature swings; no unsightly tank; water stays cool and does not freeze; larger storage.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-advantage", kind: "criterion", verbatim: "Advantage", marks: 6, contextNote: "• Underground tanks take up no space in small sites\n• They can be placed under lawns or driveways\n• These tanks reduce the risk of algae growth caused by daylight and fluctuations in temperature\n• Aboveground rainwater tanks can be look unsightly\n• Underground water is at a constant temperature and will not freeze in cold weather\n• Underground tanks are usually larger and store more water.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2018-ol-q7-a","label":"a","marks":20,"rowIds":["a-sketch","a-pipework","a-labels","a-presentation"]},{"sourceCardId":"cons-2018-ol-q7-b","label":"b","marks":24,"rowIds":["b-detail-1","b-detail-2","b-pump","b-valves","b-presentation"]},{"sourceCardId":"cons-2018-ol-q7-c","label":"c","marks":6,"rowIds":["c-advantage"]}],
     sourceMaterial: {
@@ -16153,8 +16153,8 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage and one disadvantage of fitting glazed double doors between the sitting room and the dining room.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "c-advantage-advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "Such as: the doors open up the area and make the rooms feel bigger; daylight shared between both rooms; a private, quiet area when closed; wheelchair access between the rooms.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-disadvantage-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 4, contextNote: "Such as: glazed areas can be dangerous; a larger area is harder to heat; less privacy; less wall space for fittings and furniture.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-advantage-advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "• The double doors open up the area\n• More space available\n• Make the rooms feel bigger\n• They create a private area when needed\n• They create a quiet area as required\n• People arriving into one section will be visible\n• Allows sunlight / daylight into the both rooms\n• Allows wheelchair accessibility between both rooms.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-disadvantage-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 4, contextNote: "• Glazed areas can be dangerous\n• It creates a huge area\n• Difficult to heat\n• Not private\n• Reduces space for wall fittings\n• Reduces floor space for furniture.", permittedMarks: [0,1,2,3,4] },
     ],
     taskGroups: [{"sourceCardId":"cons-2018-ol-q9-c-advantage","label":"Advantage","marks":4,"rowIds":["c-advantage-advantage"]},{"sourceCardId":"cons-2018-ol-q9-c-disadvantage","label":"Disadvantage","marks":4,"rowIds":["c-disadvantage-disadvantage"]}],
     sourceMaterial: {
@@ -16198,15 +16198,15 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Show, using notes and freehand sketches, how the blockwork over the opening is typically supported. (b) Show, using notes and freehand sketches, how the doorframe is held square while it is being fitted and show one method of fixing the doorframe to the wall. (c) Discuss one advantage and one disadvantage of fitting glazed double doors between the sitting room and the dining room.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: a prestressed concrete lintel, 100 mm wide and 65 mm thick, bearing on mortar on both sides of the opening.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "• The pre-stressed concrete lintel is a method used to support the blockwork\n• The concrete lintel rests on opposite sides of the opening\n• The width of the lintel is 100mm with a thickness of 65mm\n• The lintel is set on mortar at both ends", permittedMarks: [0,1,2,3,4] },
     { id: "a-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different detail. Such as: a bearing of 100 mm at each end; blockwork built up at the ends and over the lintel, with smaller blocks to bring the courses level; a reinforced concrete or steel lintel instead.", permittedMarks: [0,1,2,3,4] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketches: excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
     { id: "b-square", kind: "criterion", verbatim: "How the doorframe is held square while it is being fitted", marks: 8, contextNote: "Two valid details, 4 each. Such as: a temporary strip fixed diagonally across one or both corners; a strip across the bottom keeping the jambs parallel and the correct distance apart; the corners checked for square.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "b-square-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketches for squaring the frame: excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
     { id: "b-fixing", kind: "criterion", verbatim: "One method of fixing the doorframe to the wall", marks: 8, contextNote: "Two valid details, 4 each. Such as: screw positions marked and drilled through the frame and marked on the wall; holes drilled for plastic plugs; the frame screwed back in place and the heads covered with wooden plugs; or metal frame fixings or steel fixing plates.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "b-fixing-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketches for fixing the frame: excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
-    { id: "c-c-advantage-advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "Such as: the doors open up the area and make the rooms feel bigger; daylight shared between both rooms; a private, quiet area when closed; wheelchair access between the rooms.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-c-disadvantage-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 4, contextNote: "Such as: glazed areas can be dangerous; a larger area is harder to heat; less privacy; less wall space for fittings and furniture.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-c-advantage-advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "• The double doors open up the area\n• More space available\n• Make the rooms feel bigger\n• They create a private area when needed\n• They create a quiet area as required\n• People arriving into one section will be visible\n• Allows sunlight / daylight into the both rooms\n• Allows wheelchair accessibility between both rooms.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-c-disadvantage-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 4, contextNote: "• Glazed areas can be dangerous\n• It creates a huge area\n• Difficult to heat\n• Not private\n• Reduces space for wall fittings\n• Reduces floor space for furniture.", permittedMarks: [0,1,2,3,4] },
     ],
     taskGroups: [{"sourceCardId":"cons-2018-ol-q9-a","label":"a","marks":14,"rowIds":["a-detail-1","a-detail-2","a-presentation"]},{"sourceCardId":"cons-2018-ol-q9-b","label":"b","marks":28,"rowIds":["b-square","b-square-presentation","b-fixing","b-fixing-presentation"]},{"sourceCardId":"cons-2018-ol-q9-c","label":"c","marks":8,"rowIds":["c-c-advantage-advantage","c-c-disadvantage-disadvantage"]}],
     sourceMaterial: {
@@ -16343,8 +16343,8 @@ export const CARDS: SecCard[] = [
     { id: "a-sketch", kind: "criterion", verbatim: "How the inner leaf is insulated - Sketches", marks: 10, contextNote: "Sketches showing the inner leaf (5) and its insulation (5), as in the scheme’s model sketch.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"inner-leaf","verbatim":"inner leaf","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"insulation","verbatim":"insulation","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     { id: "a-notes", kind: "criterion", verbatim: "How the inner leaf is insulated - Notes", marks: 8, contextNote: "Two valid details, 4 each. Such as: insulation placed between the uprights; structural sheeting board fixed to the uprights for rigidity; a breather membrane; the airtightness/vapour barrier on the warm side; insulated plasterboard fitted inside.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
-    { id: "a-type-thickness", kind: "criterion", verbatim: "Type and thickness of insulation", marks: 4, contextNote: "Such as: blown cellulose, sheep’s wool, fibreglass, woodfibre, cork, mineral fibre batts or spray foam, at least 200 mm thick.", permittedMarks: [0,1,2,3,4] },
-    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 6, contextNote: "Such as: less heat lost; the most effective way to save energy; better thermal comfort.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-type-thickness", kind: "criterion", verbatim: "Type and thickness of insulation", marks: 4, contextNote: "Type of insulation\n• Blown cellulose insulation.\n• Sheep wool, fibreglass, woodfibre, cork board, rockwool,\n• Mineral fibre batts – rockwool, Gutex insulation\n• Extruded polystyrene – batts fitted between joists\n• Expanded polystyrene – pearl insulation\n• Spray foam insulation – water or polyurethane based.\nThickness of insulation\n• Thickness of insulation used is at least 200mm.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 6, contextNote: "• Insulation reduces the heat loss\n• Most effective way to save energy inside the home\n• Ensures better thermal comfort for occupants", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 6, contextNote: "A second, different advantage. Such as: lower energy bills; a better U-value and BER; a warmer house of higher value.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "c-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch, such as joints taped and filled and a skim coat applied with a steel trowel: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     ],
@@ -16433,7 +16433,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-items", kind: "anyN", verbatim: "Details – typical sizes", marks: 28, contextNote: "Any 7 of the above details ( 4 marks each). Credit the best SEVEN acceptable items at 4 marks each, capped at 28. Marked items: 15 mm rising main; storage tank and overflow; 22 mm cold supply to the cylinder; hot water cylinder; 22 mm expansion pipe; hot supply to the kitchen sink; solar panel; pipework from the panel to the cylinder; expansion vessel; all necessary valves.", group: {"claimMax":7,"perOption":4,"options":["15 mm rising main,","Cold water storage tank and overflow pipe","22 mm cold water supply to hot water cylinder","Hot water cylinder","22 mm expansion pipe from hot water cylinder","Hot water supply to kitchen sink","Solar panel","Pipework from solar panel to cylinder","Expansion vessel","All necessary valves"]} },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 4, contextNote: "Such as: lower energy bills; low running costs once installed.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 4, contextNote: "• Energy bills for hot water are reduced\n• Once installed running costs are low", permittedMarks: [0,1,2,3,4] },
     { id: "b-advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 4, contextNote: "A second, different advantage. Such as: less CO₂ from burning fossil fuels; an eco-friendly source of energy.", permittedMarks: [0,1,2,3,4] },
     { id: "c-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketch, such as a lever tap needing a quarter turn, or a tall swivel-neck mixer within easy reach: excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
     ],
@@ -16480,7 +16480,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "sketch", kind: "criterion", verbatim: "Valid details", marks: 4, contextNote: "Sketches of the sorted, stored waste, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "Such as: old boards stacked together on blocks as a base; doors stored on edge beside them.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "• The old boards can be put together and stacked\n• Blocks may be used as a base\n• The old doors can be stored on edge next to the boards", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 6, contextNote: "A second, different detail. Such as: bricks, blocks and paint cans segregated; drums for smaller offcuts; a cover over the stored waste.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -16523,7 +16523,7 @@ export const CARDS: SecCard[] = [
     questionText: "Recommend two suitable uses for the wood that has been sorted on-site for reuse, and give one specific reason in support of each recommendation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "use-1", kind: "criterion", verbatim: "Suitable use one", marks: 5, contextNote: "Such as: old doors cleaned, painted and reused; shelving in a utility room.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "use-1", kind: "criterion", verbatim: "Suitable use one", marks: 5, contextNote: "• Old doors can be dipped, cleaned, sanded, painted and reused\n• The wood could be used for shelving in utility room", permittedMarks: [0,1,2,3,4,5] },
     { id: "use-2", kind: "criterion", verbatim: "Suitable use two", marks: 5, contextNote: "A second, different use. Such as: floorboards reused inside or out; furniture, fences, gates or garden sheds; fuel.", permittedMarks: [0,1,2,3,4,5] },
     { id: "reason-1", kind: "criterion", verbatim: "Specific reason one", marks: 3, contextNote: "A reason for the first use. Such as: lower costs; keeps the architectural integrity of the building.", permittedMarks: [0,1,2,3] },
     { id: "reason-2", kind: "criterion", verbatim: "Specific reason two", marks: 3, contextNote: "A reason for the second use. Such as: environmentally friendly; no transport; low embodied energy.", permittedMarks: [0,1,2,3] },
@@ -16570,11 +16570,11 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-sketch", kind: "criterion", verbatim: "Valid details", marks: 4, contextNote: "Sketches of the sorted, stored waste, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "Such as: old boards stacked together on blocks as a base; doors stored on edge beside them.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "• The old boards can be put together and stacked\n• Blocks may be used as a base\n• The old doors can be stored on edge next to the boards", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 6, contextNote: "A second, different detail. Such as: bricks, blocks and paint cans segregated; drums for smaller offcuts; a cover over the stored waste.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "b-reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "Such as: waste is a safety hazard to trip over or fall on workers; a managed site reduces accidents.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "• Waste is a potential safety hazard – can fall over it, can fall down on a worker\n• Well managed site reduces the risk of accidents", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-reason-2", kind: "criterion", verbatim: "Reason two", marks: 5, contextNote: "A second, different reason. Such as: good for the environment; landfill is scarce; it lowers the cost of the building and of disposal.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "c-use-1", kind: "criterion", verbatim: "Suitable use one", marks: 5, contextNote: "Such as: old doors cleaned, painted and reused; shelving in a utility room.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "c-use-1", kind: "criterion", verbatim: "Suitable use one", marks: 5, contextNote: "• Old doors can be dipped, cleaned, sanded, painted and reused\n• The wood could be used for shelving in utility room", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-use-2", kind: "criterion", verbatim: "Suitable use two", marks: 5, contextNote: "A second, different use. Such as: floorboards reused inside or out; furniture, fences, gates or garden sheds; fuel.", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-reason-1", kind: "criterion", verbatim: "Specific reason one", marks: 3, contextNote: "A reason for the first use. Such as: lower costs; keeps the architectural integrity of the building.", permittedMarks: [0,1,2,3] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Specific reason two", marks: 3, contextNote: "A reason for the second use. Such as: environmentally friendly; no transport; low embodied energy.", permittedMarks: [0,1,2,3] },
@@ -16667,12 +16667,12 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two reasons why safety signs must be displayed at the entrance to a construction site, as shown. (b) Using notes and freehand sketches, show three items of personal protective equipment (PPE) that must be worn by workers on a construction site. Give one specific reason why each item of personal protective equipment must be worn. (c) Describe two specific safety precautions that should be observed when using electric power tools on a construction site.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "Such as: signs are needed wherever a potential hazard exists; they alert people to the dangers on site.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "a-reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "• Safety signs must be used wherever a potential hazard exists\n• Safety signs alert people to the dangers on a construction site", permittedMarks: [0,1,2,3,4,5] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Reason two", marks: 5, contextNote: "A second, different reason. Such as: they remind everyone of Health and Safety; they show machinery, heights and trenches on site; they remind workers and visitors to wear hard hats, hi-vis and correct footwear.", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-item-1", kind: "criterion", verbatim: "Hard hat", marks: 10, contextNote: "Quality of sketch 6 (6/4/2) and note with specific reason 4. Such as: a hard hat protects workers from falling objects; mandatory for workers and visitors.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     { id: "b-item-2", kind: "criterion", verbatim: "Safety boots", marks: 10, contextNote: "Quality of sketch 6 (6/4/2) and note with specific reason 4, for a second item. Such as: safety boots with a steel toecap and protective sole protect the feet from heavy objects and cutting equipment.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     { id: "b-item-3", kind: "criterion", verbatim: "High visibility vest", marks: 10, contextNote: "Quality of sketch 6 (6/4/2) and note with specific reason 4, for a third item. Such as: a high-visibility vest with reflective strips lets machine operators see workers.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
-    { id: "c-precaution-1", kind: "criterion", verbatim: "Specific safety precaution one", marks: 5, contextNote: "Such as: check that all leads are in good condition and replace damaged ones; use the correct transformer for outdoor connections.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "c-precaution-1", kind: "criterion", verbatim: "Specific safety precaution one", marks: 5, contextNote: "• Check to make sure that all electrical leads are in good condition\n• Damaged leads are very dangerous and should be replaced\n• Use the correct transformer with proper outdoor connections", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-precaution-2", kind: "criterion", verbatim: "Specific safety precaution two", marks: 5, contextNote: "A second, different precaution. Such as: never in wet conditions; only skilled, trained operators; CE-marked, double-insulated tools; eye and ear protection.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2017-ol-q6-a","label":"a","marks":10,"rowIds":["a-reason-1","a-reason-2"]},{"sourceCardId":"cons-2017-ol-q6-b","label":"b","marks":30,"rowIds":["b-item-1","b-item-2","b-item-3"]},{"sourceCardId":"cons-2017-ol-q6-c","label":"c","marks":10,"rowIds":["c-precaution-1","c-precaution-2"]}],
@@ -16719,14 +16719,14 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-sketch", kind: "criterion", verbatim: "Valid details", marks: 4, contextNote: "A sketch of the strutting between the joists, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: herringbone strutting of wood, tightened between the joists; or metal bridging.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Herringbone bridging/strutting - Wood\n• Struts are made of wood\n• The struts fit firmly and are tightened between the joists\n• The struts are easily fitted between the joists\n• This method uses less wood\n• Allows easy access for electrical cables and plumbing between the joists\n• Strengthens floor joists\n• Tied and wedged to adjacent walls.\nHerringbone bridging/strutting - Metal\n• Metal webbing/bridging used between joists\n• The struts are fitted similar to wooden struts.", permittedMarks: [0,1,2,3,4] },
     { id: "a-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different detail. Such as: solid strutting staggered for nailing, the same height as the joists, at mid-span, tied and wedged to the walls.", permittedMarks: [0,1,2,3,4] },
     { id: "b-sketch", kind: "criterion", verbatim: "Valid details", marks: 4, contextNote: "A large sketch of the tongue-and-groove joint between two boards.", permittedMarks: [0,1,2,3,4] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "Such as: closes the gap between boards; draught-proofs the floor.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "• The joint closes the gap between the boards\n• The joint helps to draught proof the floor", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 5, contextNote: "A second, different advantage. Such as: strengthens the floor; the gap stays closed if the boards shrink; secret nailing through the tongue.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "c-advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "Such as: cheaper than a ground floor extension; no extra ground space; may not need planning permission with roof lights to the rear; better insulation and lower bills.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 4, contextNote: "Such as: difficult to get the head height; may compromise the roof structure; disruption during the work; hard to meet the building regulations in older houses.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-advantage", kind: "criterion", verbatim: "Advantage", marks: 4, contextNote: "• Attic conversion usually costs less than ground floor extension\n• Extra insulation required in attic, improves thermal performance of house – lower energy bills\n• May not need planning permission, if roof lights are kept to rear\n• Unlike ground extension no extra ground space is necessary – not extending the original footprint", permittedMarks: [0,1,2,3,4] },
+    { id: "c-disadvantage", kind: "criterion", verbatim: "Disadvantage", marks: 4, contextNote: "• Can be difficult to get the required head height\n• May compromise the structural element of the existing roof\n• There is disruption to the household while the conversion is taking place\n• In older houses attic conversion may be difficult\n• May be difficult to meet building regulations with regard to habitable spaces in attic conversions.", permittedMarks: [0,1,2,3,4] },
     ],
     taskGroups: [{"sourceCardId":"cons-2017-ol-q7-a","label":"a","marks":20,"rowIds":["a-sketch","a-presentation","a-detail-1","a-detail-2"]},{"sourceCardId":"cons-2017-ol-q7-b","label":"b","marks":22,"rowIds":["b-sketch","b-presentation","b-advantage-1","b-advantage-2"]},{"sourceCardId":"cons-2017-ol-q7-c","label":"c","marks":8,"rowIds":["c-advantage","c-disadvantage"]}],
     sourceMaterial: {
@@ -16772,13 +16772,13 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-sketch", kind: "criterion", verbatim: "Valid details", marks: 4, contextNote: "Sketches of the decking fixed to the joists, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: boards laid starting next to the house with a 6 mm gap between them for drainage and expansion.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "• Lay the decking boards on the joists starting next to the house\n• Allow a space of 6mm between each board\n• This allows for drainage and expansion in wet weather", permittedMarks: [0,1,2,3,4] },
     { id: "a-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different detail. Such as: pilot holes drilled and stainless steel screws used, more secure than nails; the board ends fixed first, then every joist between.", permittedMarks: [0,1,2,3,4] },
-    { id: "b-finish", kind: "criterion", verbatim: "Suitable applied finish", marks: 4, contextNote: "Such as: an oil-based varnish or stain; deck oil or deck stain; deck paint.", permittedMarks: [0,1,2,3,4] },
-    { id: "b-step-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: the surface cleaned, with white spirit or, for a water-based finish, a damp cloth.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-finish", kind: "criterion", verbatim: "Suitable applied finish", marks: 4, contextNote: "• A wide range of oil based varnish/stain finishes is available for decking surfaces\n• Finishes are supplied under headings such as Deck oil, Deck stain or Deck paint\nAny other suitable finish", permittedMarks: [0,1,2,3,4] },
+    { id: "b-step-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "• The surface is cleaned\n• The surface may be cleaned using white spirit\n• If using water based finish use a damp cloth to clean the surface", permittedMarks: [0,1,2,3,4] },
     { id: "b-step-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different step. Such as: the finish applied with a brush or cloth in two or three coats, each left to dry.", permittedMarks: [0,1,2,3,4] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "Such as: extends the area of the house; a level surface for people with mobility issues; an open play area for children.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "• It extends the area of the house\n• Provides a level surface for people with mobility issues\n• Patio provides an open external play area for children", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 5, contextNote: "A second, different advantage. Such as: a place to eat and relax outdoors; close to nature; adds to the value of the house.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2017-ol-q9-a","label":"a","marks":20,"rowIds":["a-sketch","a-presentation","a-detail-1","a-detail-2"]},{"sourceCardId":"cons-2017-ol-q9-b","label":"b","marks":20,"rowIds":["b-finish","b-step-1","b-step-2","b-presentation"]},{"sourceCardId":"cons-2017-ol-q9-c","label":"c","marks":10,"rowIds":["c-advantage-1","c-advantage-2"]}],
@@ -16874,7 +16874,7 @@ export const CARDS: SecCard[] = [
     { id: "a-tank", kind: "criterion", verbatim: "Water storage tank insulation", marks: 12, contextNote: "The tank 4, its supports kept free of insulation 4, and insulation on top and sides 4.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12], parts: [{"id":"tank","verbatim":"tank","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"free-of-insulation","verbatim":"free of insulation","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"top-and-sides","verbatim":"top and sides","marks":4,"permittedMarks":[0,1,2,3,4]}] },
     { id: "a-pipes", kind: "criterion", verbatim: "Pipe insulation – Notes", marks: 8, contextNote: "Insulation on the expansion pipe 4 and other exposed pipes 4.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"expansion-pipe","verbatim":"expansion pipe","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"other-exposed-pipes","verbatim":"other exposed pipes","marks":4,"permittedMarks":[0,1,2,3,4]}] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "Such as: the greatest heat loss, up to 30%, is through the roof; the most effective way to save energy.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "• The greatest heat loss is through the roof, up to 30% of heat is lost\n• Most effective way to save energy inside the home", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-reason-2", kind: "criterion", verbatim: "Reason two", marks: 5, contextNote: "A second, different reason. Such as: relatively easy for the home owner; lower bills, a better BER and a warmer house; the tank and pipes there must be insulated anyway.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2016-ol-q2-a","label":"a","marks":40,"rowIds":["a-attic","a-tank","a-pipes","a-presentation"]},{"sourceCardId":"cons-2016-ol-q2-b","label":"b","marks":10,"rowIds":["b-reason-1","b-reason-2"]}],
@@ -16921,8 +16921,8 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-items", kind: "anyN", verbatim: "Details – typical sizes", marks: 32, contextNote: "Any 8 of the above details (4 marks each). Credit the best EIGHT acceptable items at 4 marks each, capped at 32. Secondary circulation: 15 mm rising main; insulated storage tank; 22 mm cold feed to the cylinder; indirect cylinder; 22 mm expansion pipe. Primary circulation: wood burning stove; 28 mm primary flow and return; 22 mm cold supply and expansion pipe from the expansion tank; insulated expansion tank; overflows; valves.", group: {"claimMax":8,"perOption":4,"options":["15 mm rising main","Insulated storage tank","22 mm cold feed from storage tank to hot water cylinder","Indirect hot water cylinder","22 mm expansion pipe from hot water cylinder","Wood burning stove","28 mm primary flow and return from stove and cylinder","22 mm cold supply from expansion tank and 22 mm expansion pipe","Insulated expansion tank","Overflow from storage and expansion tanks","Valves"]} },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-solar", kind: "criterion", verbatim: "Valid details", marks: 4, contextNote: "Such as: a solar controller; 22 mm flow from the panel to the cylinder and 22 mm return; a pump and isolator on the return; an expansion vessel and pressure release valve.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 3, contextNote: "Such as: lower energy bills for hot water; low running costs once installed.", permittedMarks: [0,1,2,3] },
+    { id: "b-solar", kind: "criterion", verbatim: "Valid details", marks: 4, contextNote: "• Solar controller\n• 22 mm flow from solar panel to cylinder\n• 22 mm return from cylinder to solar panel\n• Pump and isolator located on the return\n• Expansion vessel and pressure release valve.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 3, contextNote: "• Energy bills for hot water are reduced\n• Once installed running costs are low", permittedMarks: [0,1,2,3] },
     { id: "c-advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 3, contextNote: "A second, different advantage. Such as: less CO₂ from fossil fuels; an independent source of energy; helps slow climate change.", permittedMarks: [0,1,2,3] },
     ],
     taskGroups: [{"sourceCardId":"cons-2016-ol-q3-a","label":"a","marks":40,"rowIds":["a-items","a-presentation"]},{"sourceCardId":"cons-2016-ol-q3-b","label":"b","marks":4,"rowIds":["b-solar"]},{"sourceCardId":"cons-2016-ol-q3-c","label":"c","marks":6,"rowIds":["c-advantage-1","c-advantage-2"]}],
@@ -16967,11 +16967,11 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two reasons why it is necessary to apply for planning permission to build the sunspace shown. (b) State the information that must be contained in each of the following planning documents: site layout map; planning notice in newspaper. (c) Discuss one reason why the planning authority allows the public to view all planning documents after a planning application is submitted.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-reason-1", kind: "criterion", verbatim: "Reason one", marks: 6, contextNote: "Such as: a legal requirement when changing the front elevation of a house; it informs the public.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-reason-1", kind: "criterion", verbatim: "Reason one", marks: 6, contextNote: "• It is a legal requirement when changing the front elevation of a house\n• Planning permission informs the public about the development", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Reason two", marks: 6, contextNote: "A second, different reason. Such as: it controls height, shape, design and location; prevents an unsafe sunspace; ensures it blends with its surroundings.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-site-layout-map", kind: "criterion", verbatim: "Site layout map - Notes", marks: 15, contextNote: "Three valid details, 5 each. Such as: what the site will look like when finished; the location of buildings and the new development; the septic tank and percolation area; the site notice position; north; a scale of 1:500.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
     { id: "b-newspaper-notice", kind: "criterion", verbatim: "Planning notice in newspaper - Notes", marks: 15, contextNote: "Three valid details, 5 each. Such as: the planning authority; the applicant’s name; the location or address; the type of permission; the nature and extent of the development; whether it is a protected structure; where and when the application can be viewed.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
-    { id: "c-reason", kind: "criterion", verbatim: "Reason", marks: 8, contextNote: "Such as: residents must be aware of developments in their environment; anyone can view the plans and object or make a submission; a legal requirement; the process is clear and transparent.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "c-reason", kind: "criterion", verbatim: "Reason", marks: 8, contextNote: "• Residents of an area must be made aware of any developments being undertaken in their environment\n• Any person can view the plans submitted and lodge a planning objection\n• It is a legal requirement\n• People may object to the development or make a submission on the proposed work\n• It ensures that the planning process is clear and transparent for all.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     ],
     taskGroups: [{"sourceCardId":"cons-2016-ol-q4-a","label":"a","marks":12,"rowIds":["a-reason-1","a-reason-2"]},{"sourceCardId":"cons-2016-ol-q4-b","label":"b","marks":30,"rowIds":["b-site-layout-map","b-newspaper-notice"]},{"sourceCardId":"cons-2016-ol-q4-c","label":"c","marks":8,"rowIds":["c-reason"]}],
     sourceMaterial: {
@@ -17113,9 +17113,9 @@ export const CARDS: SecCard[] = [
     { id: "a-sketch", kind: "criterion", verbatim: "Non-load bearing timber stud partition with a plaster board finish - Sketch", marks: 12, contextNote: "Two valid details on the sketch, 2 × 3 each, as in the scheme’s model sketches of the studwork around the door opening.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     { id: "a-notes", kind: "criterion", verbatim: "Non-load bearing timber stud partition with a plaster board finish - Notes", marks: 8, contextNote: "Two valid details, 2 × 2 each. Such as: sole and head plates, studs and noggins 100 × 45 mm; door head and jambs to the opening 100 × 70 mm.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
-    { id: "b-detail", kind: "criterion", verbatim: "Valid detail", marks: 4, contextNote: "Such as: mineral wool or glass fibre quilt between the studs; two layers of plasterboard with staggered joints; acoustic board on battens; staggered studs; resilient channels and sealed gaps.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-detail", kind: "criterion", verbatim: "Valid detail", marks: 4, contextNote: "• Filling the space between the studs with mineral wool or fibre glass quilt will give some reduction in airborne sound.\n• Two layers of 12.5 mm plasterboards or one plasterboard and acoustic board fitted to both sides of the studs. Joints should be staggered, taped and sealed. This helps reduce airborne sound.\n• Fitting acoustic board or insulation board with battens and 12.5 mm plasterboard to both sides of the studs. This helps reduce impact and airborne sound.\n• Staggered stud construction with mineral wool or fibre glass insulation between them.\n• Applying two layers of sound isolation padding tape to every second exposed stud\n• Fixing drywall metal channel with sound isolation mounting clips to the studs. The panels are then screwed to the channel in the normal manner\n• The gaps at the ceiling, walls and floor are sealed with acoustical caulk\n• Black foam tape is used to seal around the door.\nAny other detail that complies with the building regulations", permittedMarks: [0,1,2,3,4] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "c-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 5, contextNote: "Such as: boards screwed with all edges supported; scrim to internal corners; or joints and angles taped and filled.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "c-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 5, contextNote: "• Plasterboards are fixed to the studs with all edges supported and screwed\n• Reinforce internal corners with scrim\n• Tape and fill all joints and internal angles", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 5, contextNote: "A second, different step. Such as: a skim coat with a steel float for a smooth finish; or joint filler smoothed with a sponge; allowed to dry before painting.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2016-ol-q7-a","label":"a","marks":28,"rowIds":["a-sketch","a-presentation","a-notes"]},{"sourceCardId":"cons-2016-ol-q7-b","label":"b","marks":12,"rowIds":["b-detail","b-presentation"]},{"sourceCardId":"cons-2016-ol-q7-c","label":"c","marks":10,"rowIds":["c-detail-1","c-detail-2"]}],
@@ -17160,7 +17160,7 @@ export const CARDS: SecCard[] = [
     questionText: "Recommend a suitable applied finish to preserve the external cladding. Using notes and freehand sketches, describe the steps involved in preparing the wood and in applying the recommended surface finish.",
     tariffModel: {"kind":"fixed"}, totalMarks: 27,
     rows: [
-    { id: "finish", kind: "criterion", verbatim: "Suitable applied finish", marks: 4, contextNote: "Such as: an oil-based varnish or stain; a water-based finish; deck or teak oil.", permittedMarks: [0,1,2,3,4] },
+    { id: "finish", kind: "criterion", verbatim: "Suitable applied finish", marks: 4, contextNote: "• A wide variety of oil based varnish/stain finishes is available for all cladding\n• Water based finishes are available\n• They are supplied under headings such as Deck oil or Teak oil\nAny other suitable finish", permittedMarks: [0,1,2,3,4] },
     { id: "steps", kind: "criterion", verbatim: "Steps involved in preparing the wood and in applying the recommended surface finish - Notes", marks: 15, contextNote: "Three valid steps, 5 each. Such as: the surface sanded and cleaned, with white spirit or a damp cloth; the finish applied with a brush or cloth in two or three coats; dried and sanded between coats.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     ],
@@ -17208,10 +17208,10 @@ export const CARDS: SecCard[] = [
     { id: "a-wood", kind: "criterion", verbatim: "Choice of wood", marks: 5, contextNote: "Such as: Western red cedar; larch; Douglas fir.", permittedMarks: [0,1,2,3,4,5] },
     { id: "a-reason-1", kind: "criterion", verbatim: "Valid reason one", marks: 5, contextNote: "A reason matching the wood. Such as, cedar: durable and suitable for all weathers; larch: naturally durable outdoors and resistant to rot.", permittedMarks: [0,1,2,3,4,5] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Valid reason two", marks: 5, contextNote: "A second, different reason. Such as: a pleasant appearance; easy to cut and finish; lightweight; grown in Ireland.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "b-finish", kind: "criterion", verbatim: "Suitable applied finish", marks: 4, contextNote: "Such as: an oil-based varnish or stain; a water-based finish; deck or teak oil.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-finish", kind: "criterion", verbatim: "Suitable applied finish", marks: 4, contextNote: "• A wide variety of oil based varnish/stain finishes is available for all cladding\n• Water based finishes are available\n• They are supplied under headings such as Deck oil or Teak oil\nAny other suitable finish", permittedMarks: [0,1,2,3,4] },
     { id: "b-steps", kind: "criterion", verbatim: "Steps involved in preparing the wood and in applying the recommended surface finish - Notes", marks: 15, contextNote: "Three valid steps, 5 each. Such as: the surface sanded and cleaned, with white spirit or a damp cloth; the finish applied with a brush or cloth in two or three coats; dried and sanded between coats.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "c-feature-1", kind: "criterion", verbatim: "Design feature one", marks: 4, contextNote: "Such as: renewable wood grown in Ireland for the walls and patio; a water butt collecting rainwater.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-feature-1", kind: "criterion", verbatim: "Design feature one", marks: 4, contextNote: "• Water butt used to collect rainwater\n• Suitable woods for cladding are grown in Ireland", permittedMarks: [0,1,2,3,4] },
     { id: "c-feature-2", kind: "criterion", verbatim: "Design feature two", marks: 4, contextNote: "A second, different feature. Such as: large glazing for solar gain with a roof overhang against overheating; a permeable surface around the room.", permittedMarks: [0,1,2,3,4] },
     ],
     taskGroups: [{"sourceCardId":"cons-2016-ol-q9-a","label":"a","marks":15,"rowIds":["a-wood","a-reason-1","a-reason-2"]},{"sourceCardId":"cons-2016-ol-q9-b","label":"b","marks":27,"rowIds":["b-finish","b-steps","b-presentation"]},{"sourceCardId":"cons-2016-ol-q9-c","label":"c","marks":8,"rowIds":["c-feature-1","c-feature-2"]}],
@@ -17391,7 +17391,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and freehand sketches show one method of fixing the insulation to the solid block wall of the extension. Specify the insulation material to be used.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "Such as: a stainless steel base track fixed to the wall at DPC level carries the first row of boards; the boards are fixed with a special adhesive.", permittedMarks: [0,1,2,3,4] },
+    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "• A base stainless steel track to carry the slabs is fixed to the wall A at DPC level\n• The first row of insulation boards B is fixed in place resting on the track\n• The boards are fixed in position using a special adhesive C", permittedMarks: [0,1,2,3,4] },
     { id: "description-2", kind: "criterion", verbatim: "Valid description two", marks: 4, contextNote: "A second, different step. Such as: the next rows fixed in a staggered pattern; mechanical fixings, typically seven per square metre, drilled through the insulation into the wall and hammered home.", permittedMarks: [0,1,2,3,4] },
     { id: "insulation", kind: "criterion", verbatim: "Type of insulation", marks: 4, contextNote: "Such as: polystyrene; mineral fibre board; phenolic foam.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
@@ -17437,9 +17437,9 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and freehand sketches show the steps involved in applying a reinforced mesh and an external surface finish to the insulation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "step-1", kind: "criterion", verbatim: "Valid step one", marks: 4, contextNote: "Such as: the indent at each fixing filled with base coat; a base coat of acrylic plaster applied to the insulation.", permittedMarks: [0,1,2,3,4] },
+    { id: "step-1", kind: "criterion", verbatim: "Valid step one", marks: 4, contextNote: "• The indent at each fixing E is filled with the base coat\n• A base coat of acrylic plaster A is applied to the surface of the insulation S", permittedMarks: [0,1,2,3,4] },
     { id: "step-2", kind: "criterion", verbatim: "Valid step two", marks: 4, contextNote: "A second, different step. Such as: the reinforcing mesh pressed into the wet base coat, and around the openings; a further base coat or primer before the finish.", permittedMarks: [0,1,2,3,4] },
-    { id: "finish", kind: "criterion", verbatim: "Valid finish", marks: 4, contextNote: "Such as: a final acrylic finish applied with a steel trowel over a complete area, without breaks; a proprietary finish in a range of colours.", permittedMarks: [0,1,2,3,4] },
+    { id: "finish", kind: "criterion", verbatim: "Valid finish", marks: 4, contextNote: "• Once this coat has dried the final acrylic finish D is applied\n• The finish is applied using a steel trowel covering a complete area\n• No breaks or stops should appear on the finished surface\n• The finish is available in a wide range of colours\n• Other proprietary surface finishes are also available.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     ],
     sourceMaterial: {
@@ -17483,7 +17483,7 @@ export const CARDS: SecCard[] = [
     questionText: "List two advantages of improving the insulation properties of the external wall of the extension.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "Such as: less heat loss; lower energy bills; lower CO₂ emissions.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "• Insulation of the external walls reduces the heat loss\n• Energy bills are reduced\n• Lower CO₂ emissions, therefore better for the environment", permittedMarks: [0,1,2,3,4,5] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 5, contextNote: "A second, different advantage. Such as: a better U-value and BER; a warmer house; no loss of internal floor area; the household is not disturbed, as the work is outside.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -17527,15 +17527,15 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Using notes and freehand sketches show one method of fixing the insulation to the solid block wall of the extension. Specify the insulation material to be used. (b) Using notes and freehand sketches show the steps involved in applying a reinforced mesh and an external surface finish to the insulation. (c) List two advantages of improving the insulation properties of the external wall of the extension.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "Such as: a stainless steel base track fixed to the wall at DPC level carries the first row of boards; the boards are fixed with a special adhesive.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "• A base stainless steel track to carry the slabs is fixed to the wall A at DPC level\n• The first row of insulation boards B is fixed in place resting on the track\n• The boards are fixed in position using a special adhesive C", permittedMarks: [0,1,2,3,4] },
     { id: "a-description-2", kind: "criterion", verbatim: "Valid description two", marks: 4, contextNote: "A second, different step. Such as: the next rows fixed in a staggered pattern; mechanical fixings, typically seven per square metre, drilled through the insulation into the wall and hammered home.", permittedMarks: [0,1,2,3,4] },
     { id: "a-insulation", kind: "criterion", verbatim: "Type of insulation", marks: 4, contextNote: "Such as: polystyrene; mineral fibre board; phenolic foam.", permittedMarks: [0,1,2,3,4] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-step-1", kind: "criterion", verbatim: "Valid step one", marks: 4, contextNote: "Such as: the indent at each fixing filled with base coat; a base coat of acrylic plaster applied to the insulation.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-step-1", kind: "criterion", verbatim: "Valid step one", marks: 4, contextNote: "• The indent at each fixing E is filled with the base coat\n• A base coat of acrylic plaster A is applied to the surface of the insulation S", permittedMarks: [0,1,2,3,4] },
     { id: "b-step-2", kind: "criterion", verbatim: "Valid step two", marks: 4, contextNote: "A second, different step. Such as: the reinforcing mesh pressed into the wet base coat, and around the openings; a further base coat or primer before the finish.", permittedMarks: [0,1,2,3,4] },
-    { id: "b-finish", kind: "criterion", verbatim: "Valid finish", marks: 4, contextNote: "Such as: a final acrylic finish applied with a steel trowel over a complete area, without breaks; a proprietary finish in a range of colours.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-finish", kind: "criterion", verbatim: "Valid finish", marks: 4, contextNote: "• Once this coat has dried the final acrylic finish D is applied\n• The finish is applied using a steel trowel covering a complete area\n• No breaks or stops should appear on the finished surface\n• The finish is available in a wide range of colours\n• Other proprietary surface finishes are also available.", permittedMarks: [0,1,2,3,4] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "Such as: less heat loss; lower energy bills; lower CO₂ emissions.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "• Insulation of the external walls reduces the heat loss\n• Energy bills are reduced\n• Lower CO₂ emissions, therefore better for the environment", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 5, contextNote: "A second, different advantage. Such as: a better U-value and BER; a warmer house; no loss of internal floor area; the household is not disturbed, as the work is outside.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2014-ol-q2-a","label":"a","marks":20,"rowIds":["a-description-1","a-description-2","a-insulation","a-presentation"]},{"sourceCardId":"cons-2014-ol-q2-b","label":"b","marks":20,"rowIds":["b-step-1","b-step-2","b-finish","b-presentation"]},{"sourceCardId":"cons-2014-ol-q2-c","label":"c","marks":10,"rowIds":["c-advantage-1","c-advantage-2"]}],
@@ -17622,7 +17622,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of adding a solar panel to supply hot water to a dwelling house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 3, contextNote: "Such as: lower costs of heating water; free solar energy once the panels are bought and installed.", permittedMarks: [0,1,2,3] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 3, contextNote: "• Solar panels reduce the cost of heating water\n• Solar energy is free although there is a cost in buying and installing the panels", permittedMarks: [0,1,2,3] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 3, contextNote: "A second, different advantage. Such as: environmentally friendly and sustainable; less use of the boiler, as the water is not heated from cold; usable in remote areas off the grid.", permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
@@ -17667,7 +17667,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-details", kind: "anyN", verbatim: "Details", marks: 36, contextNote: "Any 9 of the above details (4 marks each). Credit the best NINE acceptable details at 4 marks each, capped at 36. Secondary circulation: rising main; cold water storage tank and ball valve; overflow; cold feed from storage to the indirect cylinder; indirect hot water cylinder; expansion pipe from the cylinder; supply to the sink. Primary circulation: supply to the expansion tank; expansion tank and ball valve; overflow; cold water feed and primary return; wood burning stove and back boiler; expansion pipe and primary flow; valves; insulation to the storage tank and pipework; labelling.", group: {"claimMax":9,"perOption":4,"options":["Rising main","Cold water storage tank and ball valve","Overflow","Cold feed from storage to indirect hot water cylinder","Indirect hot water cylinder","Expansion pipe from cylinder","Supply to sink","Supply to expansion tank","Expansion tank and ball valve","Overflow","Cold water feed and primary return","Wood burning stove / back boiler","Expansion pipe and primary flow","Valves","Insulation to water storage tank and pipework","Labelling"]} },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 3, contextNote: "Such as: lower costs of heating water; free solar energy once the panels are bought and installed.", permittedMarks: [0,1,2,3] },
+    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 3, contextNote: "• Solar panels reduce the cost of heating water\n• Solar energy is free although there is a cost in buying and installing the panels", permittedMarks: [0,1,2,3] },
     { id: "b-advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 3, contextNote: "A second, different advantage. Such as: environmentally friendly and sustainable; less use of the boiler, as the water is not heated from cold; usable in remote areas off the grid.", permittedMarks: [0,1,2,3] },
     ],
     taskGroups: [{"sourceCardId":"cons-2014-ol-q3-a","label":"a","marks":44,"rowIds":["a-details","a-presentation"]},{"sourceCardId":"cons-2014-ol-q3-b","label":"b","marks":6,"rowIds":["b-advantage-1","b-advantage-2"]}],
@@ -17712,7 +17712,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and freehand sketches show the typical construction details of the timber stud partition. Name the main components and give their typical dimensions.",
     tariffModel: {"kind":"fixed"}, totalMarks: 24,
     rows: [
-    { id: "detail-1", kind: "criterion", verbatim: "Valid construction detail one", marks: 4, contextNote: "Such as: a sole piece or base plate, 75 × 50 or 100 × 50 mm.", permittedMarks: [0,1,2,3,4] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid construction detail one", marks: 4, contextNote: "• Sole piece or baseplate - 75 mm × 50 mm or 100 mm × 50 mm", permittedMarks: [0,1,2,3,4] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid construction detail two", marks: 4, contextNote: "A second, different detail. Such as: studs at 400 mm centres; noggings or bridging for stability; a head plate.", permittedMarks: [0,1,2,3,4] },
     { id: "detail-3", kind: "criterion", verbatim: "Valid construction detail three", marks: 4, contextNote: "A third, different detail. Such as: a fixing piece for electrical services; insulation between the studs; plasterboard 2400 × 1200 × 12.5 mm fixed with zinc-coated nails or screws, and a plaster skim.", permittedMarks: [0,1,2,3,4] },
     { id: "dimensions", kind: "criterion", verbatim: "Typical dimensions", marks: 4, contextNote: "Typical dimensions for the named components, as in the scheme’s list.", permittedMarks: [0,1,2,3,4] },
@@ -17759,7 +17759,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show one method of fixing a double electrical socket in the stud partition.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "detail", kind: "criterion", verbatim: "Valid detail", marks: 6, contextNote: "Such as: a metal socket box fixed to a batten set back between the studs so the box is flush with the studs, the plasterboard marked and cut out with a pad saw; or a dry lining back box fitted to a cut-out in the plasterboard, its side clips gripping the board as the screws are tightened.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "detail", kind: "criterion", verbatim: "Valid detail", marks: 6, contextNote: "Metal socket box\n• Locate the position of the socket on the timber studs\n• Fit fixing batten between the studs\n• Set the fixing batten back from the edge of the studs\n• The front of the gang box should be flush with the front edge of the studs\n• Fix the socket box to the fixing batten\n• Mark the position of the socket on the plasterboard\n• Cut out with a pad or plasterboard saw.\nDry lining back box\n• Mark the position of dry lining back box on the plasterboard\n• Cut around the rectangle using a pad or plasterboard saw\n• Fit the box into the opening\n• Ensure that the side clips grip the plasterboard\n• When the fixing screws of the socket are tightened, the side clips will grip the plasterboard.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17802,7 +17802,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and freehand sketches, show the steps involved in applying a plaster skim finish to one side of the stud partition.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: sheeting over the floor; the joints taped and the partition sealed to the walls and ceiling; plaster added to water in a clean bucket and mixed free of lumps.", permittedMarks: [0,1,2,3,4] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "• Spread sheeting over the floor\n• Tape over all the joints and seal the partition to the existing walls and ceiling\n• Always add plaster to the water and use a clean mixing bucket\n• Mix the powder and water thoroughly until the mixture is free from lumps", permittedMarks: [0,1,2,3,4] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different step. Such as: the plaster spread from the hawk with a trowel in smooth strokes, 1 to 2 mm thick, and levelled while soft; a second coat.", permittedMarks: [0,1,2,3,4] },
     { id: "detail-3", kind: "criterion", verbatim: "Valid detail three", marks: 4, contextNote: "A third, different step. Such as: left until firm, then polished with a wet trowel in sweeping strokes for a fine finish; the tools washed at once.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketches (excellent good fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
@@ -17848,13 +17848,13 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Using notes and freehand sketches show the typical construction details of the timber stud partition. Name the main components and give their typical dimensions. (b) Show one method of fixing a double electrical socket in the stud partition. (c) Using notes and freehand sketches, show the steps involved in applying a plaster skim finish to one side of the stud partition.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-detail-1", kind: "criterion", verbatim: "Valid construction detail one", marks: 4, contextNote: "Such as: a sole piece or base plate, 75 × 50 or 100 × 50 mm.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-detail-1", kind: "criterion", verbatim: "Valid construction detail one", marks: 4, contextNote: "• Sole piece or baseplate - 75 mm × 50 mm or 100 mm × 50 mm", permittedMarks: [0,1,2,3,4] },
     { id: "a-detail-2", kind: "criterion", verbatim: "Valid construction detail two", marks: 4, contextNote: "A second, different detail. Such as: studs at 400 mm centres; noggings or bridging for stability; a head plate.", permittedMarks: [0,1,2,3,4] },
     { id: "a-detail-3", kind: "criterion", verbatim: "Valid construction detail three", marks: 4, contextNote: "A third, different detail. Such as: a fixing piece for electrical services; insulation between the studs; plasterboard 2400 × 1200 × 12.5 mm fixed with zinc-coated nails or screws, and a plaster skim.", permittedMarks: [0,1,2,3,4] },
     { id: "a-dimensions", kind: "criterion", verbatim: "Typical dimensions", marks: 4, contextNote: "Typical dimensions for the named components, as in the scheme’s list.", permittedMarks: [0,1,2,3,4] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-detail", kind: "criterion", verbatim: "Valid detail", marks: 6, contextNote: "Such as: a metal socket box fixed to a batten set back between the studs so the box is flush with the studs, the plasterboard marked and cut out with a pad saw; or a dry lining back box fitted to a cut-out in the plasterboard, its side clips gripping the board as the screws are tightened.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "c-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: sheeting over the floor; the joints taped and the partition sealed to the walls and ceiling; plaster added to water in a clean bucket and mixed free of lumps.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-detail", kind: "criterion", verbatim: "Valid detail", marks: 6, contextNote: "Metal socket box\n• Locate the position of the socket on the timber studs\n• Fit fixing batten between the studs\n• Set the fixing batten back from the edge of the studs\n• The front of the gang box should be flush with the front edge of the studs\n• Fix the socket box to the fixing batten\n• Mark the position of the socket on the plasterboard\n• Cut out with a pad or plasterboard saw.\nDry lining back box\n• Mark the position of dry lining back box on the plasterboard\n• Cut around the rectangle using a pad or plasterboard saw\n• Fit the box into the opening\n• Ensure that the side clips grip the plasterboard\n• When the fixing screws of the socket are tightened, the side clips will grip the plasterboard.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "• Spread sheeting over the floor\n• Tape over all the joints and seal the partition to the existing walls and ceiling\n• Always add plaster to the water and use a clean mixing bucket\n• Mix the powder and water thoroughly until the mixture is free from lumps", permittedMarks: [0,1,2,3,4] },
     { id: "c-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different step. Such as: the plaster spread from the hawk with a trowel in smooth strokes, 1 to 2 mm thick, and levelled while soft; a second coat.", permittedMarks: [0,1,2,3,4] },
     { id: "c-detail-3", kind: "criterion", verbatim: "Valid detail three", marks: 4, contextNote: "A third, different step. Such as: left until firm, then polished with a wet trowel in sweeping strokes for a fine finish; the tools washed at once.", permittedMarks: [0,1,2,3,4] },
     { id: "c-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent good fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
@@ -17945,7 +17945,7 @@ export const CARDS: SecCard[] = [
     questionText: "On your drawing, show one method of ventilating the roof structure.",
     tariffModel: {"kind":"fixed"}, totalMarks: 11,
     rows: [
-    { id: "ventilation", kind: "criterion", verbatim: "Valid design detail", marks: 3, contextNote: "Such as: ridge vents fitted on the ridge; vent tiles fitted near the ridge.", permittedMarks: [0,1,2,3] },
+    { id: "ventilation", kind: "criterion", verbatim: "Valid design detail", marks: 3, contextNote: "• Fitting ridge vents on the ridge\n• Fitting vent tiles near the ridge.", permittedMarks: [0,1,2,3] },
     { id: "presentation", kind: "criterion", verbatim: "Draughting, accuracy and scale (excellent, good, fair)", marks: 8, contextNote: "Draughting, accuracy and scale of the whole section: excellent 8, good 6, fair 4. The scheme prints this band after the part (b) row.", permittedMarks: [0,4,6,8] },
     ],
     sourceMaterial: {
@@ -17991,7 +17991,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-details", kind: "anyN", verbatim: "Details", marks: 36, contextNote: "Any 6 of the above details (6 marks each). Credit the best SIX acceptable details at 6 marks each, capped at 36. Marked details: ridge tile; ridge vent; ridge board 300 × 32 mm; tiles; battens 50 × 30 mm; vapour barrier or vapour diffusion membrane; rafters 200 × 50 mm; collar tie 150–200 × 50 mm; insulation; plasterboard; labelling.", group: {"claimMax":6,"perOption":6,"options":["Ridge tile","Ridge vent","Ridge board – 300 mm × 32 mm","Tiles","Battens – 50 mm × 30 mm","Vapour barrier/vapour diffusion membrane","Rafters – 200 mm × 50 mm","Collar tie – 150 - 200 mm × 50 mm","Insulation","Plasterboard","Labelling"]} },
     { id: "a-dimensions", kind: "criterion", verbatim: "Three typical dimensions", marks: 3, contextNote: "Three appropriate typical dimensions on the section, 1 each.", permittedMarks: [0,1,2,3] },
-    { id: "b-ventilation", kind: "criterion", verbatim: "Valid design detail", marks: 3, contextNote: "Such as: ridge vents fitted on the ridge; vent tiles fitted near the ridge.", permittedMarks: [0,1,2,3] },
+    { id: "b-ventilation", kind: "criterion", verbatim: "Valid design detail", marks: 3, contextNote: "• Fitting ridge vents on the ridge\n• Fitting vent tiles near the ridge.", permittedMarks: [0,1,2,3] },
     { id: "b-presentation", kind: "criterion", verbatim: "Draughting, accuracy and scale (excellent, good, fair)", marks: 8, contextNote: "Draughting, accuracy and scale of the whole section: excellent 8, good 6, fair 4. The scheme prints this band after the part (b) row.", permittedMarks: [0,4,6,8] },
     ],
     taskGroups: [{"sourceCardId":"cons-2014-ol-q5-a","label":"a","marks":39,"rowIds":["a-details","a-dimensions"]},{"sourceCardId":"cons-2014-ol-q5-b","label":"b","marks":11,"rowIds":["b-ventilation","b-presentation"]}],
@@ -18079,9 +18079,9 @@ export const CARDS: SecCard[] = [
     questionText: "State one reason why each item of personal protective equipment listed at 6(a) above must be worn on a building site.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "helmet", kind: "criterion", verbatim: "Safety helmet", marks: 4, contextNote: "Such as: it protects the head from falling objects, or from striking a solid object; mandatory for workers and visitors.", permittedMarks: [0,1,2,3,4] },
-    { id: "vest", kind: "criterion", verbatim: "High visibility vest", marks: 4, contextNote: "Such as: workers are clearly visible on site, especially to machinery operators; mandatory for workers and visitors.", permittedMarks: [0,1,2,3,4] },
-    { id: "boots", kind: "criterion", verbatim: "Safety boots", marks: 4, contextNote: "Such as: the steel cap protects the feet from falling objects; mandatory for workers and visitors.", permittedMarks: [0,1,2,3,4] },
+    { id: "helmet", kind: "criterion", verbatim: "Safety helmet", marks: 4, contextNote: "• It protects the head from falling objects\n• It protects the worker if you hit your head against a solid object\n• The helmet provides extra safety for workers\n• The colour of the helmet ensures that workers are visible\n• The wearing of helmets is mandatory for workers and visitors to a site\n• It protects the worker if he/she slips or falls.", permittedMarks: [0,1,2,3,4] },
+    { id: "vest", kind: "criterion", verbatim: "High visibility vest", marks: 4, contextNote: "• Workers must be visible on the building site\n• Workers wearing the high visibility vest are clearly visible on a site\n• High visibility vest is very important when machinery is being used on the site\n• Operators of machinery can easily see the workers on site\n• The high visibility vest provides extra safety for workers and visitors on a site\n• The wearing of a high visibility vest is mandatory for workers and visitors on a site.", permittedMarks: [0,1,2,3,4] },
+    { id: "boots", kind: "criterion", verbatim: "Safety boots", marks: 4, contextNote: "• Protect the feet from falling objects\n• The boots have a steel cap giving added protection\n• The safety boots provide extra safety for workers on the site\n• The wearing of safety boots is mandatory for workers and visitors on a site.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18123,7 +18123,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why visitors must report to the site office on entering a construction site.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Valid reason one", marks: 7, contextNote: "Such as: management must know who is on site at any one time, in case of an accident; arrival and departure must be recorded.", permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "reason-1", kind: "criterion", verbatim: "Valid reason one", marks: 7, contextNote: "• Management on site needs to know who is on site at any one time\n• In case of an accident on site, details of all personnel on site are important\n• Details of visitor arrival and departure must be recorded", permittedMarks: [0,1,2,3,4,5,6,7] },
     { id: "reason-2", kind: "criterion", verbatim: "Valid reason two", marks: 7, contextNote: "A second, different reason. Such as: visitors collect a vest, helmet and boots and are told the safety requirements; a guide takes them round, as parts of the site may be closed to them.", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     sourceMaterial: {
@@ -18169,10 +18169,10 @@ export const CARDS: SecCard[] = [
     { id: "a-helmet", kind: "criterion", verbatim: "Safety helmet Quality of sketch (excellent good fair)", marks: 8, contextNote: "The mandatory blue sign for the safety helmet, as in the scheme: quality of the sketch, excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     { id: "a-vest", kind: "criterion", verbatim: "High visibility vest Quality of sketch (excellent good fair)", marks: 8, contextNote: "The mandatory blue sign for the high visibility vest, as in the scheme: quality of the sketch, excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     { id: "a-boots", kind: "criterion", verbatim: "Safety boots Quality of sketch (excellent good fair)", marks: 8, contextNote: "The mandatory blue sign for the safety boots, as in the scheme: quality of the sketch, excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-helmet", kind: "criterion", verbatim: "Safety helmet", marks: 4, contextNote: "Such as: it protects the head from falling objects, or from striking a solid object; mandatory for workers and visitors.", permittedMarks: [0,1,2,3,4] },
-    { id: "b-vest", kind: "criterion", verbatim: "High visibility vest", marks: 4, contextNote: "Such as: workers are clearly visible on site, especially to machinery operators; mandatory for workers and visitors.", permittedMarks: [0,1,2,3,4] },
-    { id: "b-boots", kind: "criterion", verbatim: "Safety boots", marks: 4, contextNote: "Such as: the steel cap protects the feet from falling objects; mandatory for workers and visitors.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-reason-1", kind: "criterion", verbatim: "Valid reason one", marks: 7, contextNote: "Such as: management must know who is on site at any one time, in case of an accident; arrival and departure must be recorded.", permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "b-helmet", kind: "criterion", verbatim: "Safety helmet", marks: 4, contextNote: "• It protects the head from falling objects\n• It protects the worker if you hit your head against a solid object\n• The helmet provides extra safety for workers\n• The colour of the helmet ensures that workers are visible\n• The wearing of helmets is mandatory for workers and visitors to a site\n• It protects the worker if he/she slips or falls.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-vest", kind: "criterion", verbatim: "High visibility vest", marks: 4, contextNote: "• Workers must be visible on the building site\n• Workers wearing the high visibility vest are clearly visible on a site\n• High visibility vest is very important when machinery is being used on the site\n• Operators of machinery can easily see the workers on site\n• The high visibility vest provides extra safety for workers and visitors on a site\n• The wearing of a high visibility vest is mandatory for workers and visitors on a site.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-boots", kind: "criterion", verbatim: "Safety boots", marks: 4, contextNote: "• Protect the feet from falling objects\n• The boots have a steel cap giving added protection\n• The safety boots provide extra safety for workers on the site\n• The wearing of safety boots is mandatory for workers and visitors on a site.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-reason-1", kind: "criterion", verbatim: "Valid reason one", marks: 7, contextNote: "• Management on site needs to know who is on site at any one time\n• In case of an accident on site, details of all personnel on site are important\n• Details of visitor arrival and departure must be recorded", permittedMarks: [0,1,2,3,4,5,6,7] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Valid reason two", marks: 7, contextNote: "A second, different reason. Such as: visitors collect a vest, helmet and boots and are told the safety requirements; a guide takes them round, as parts of the site may be closed to them.", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     taskGroups: [{"sourceCardId":"cons-2014-ol-q6-a","label":"a","marks":24,"rowIds":["a-helmet","a-vest","a-boots"]},{"sourceCardId":"cons-2014-ol-q6-b","label":"b","marks":12,"rowIds":["b-helmet","b-vest","b-boots"]},{"sourceCardId":"cons-2014-ol-q6-c","label":"c","marks":14,"rowIds":["c-reason-1","c-reason-2"]}],
@@ -18217,7 +18217,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and freehand sketches, show how the rainwater could be collected from the roof and stored for reuse.",
     tariffModel: {"kind":"fixed"}, totalMarks: 26,
     rows: [
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "Such as: rainwater from the roof flows into the gutter and down the downpipe to a gully, or is diverted into a water butt.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "• Rainwater flows from the gutter down the downpipe to the gully or back inlet gully\n• The rainwater is diverted into the connector and then into the water butt", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 6, contextNote: "A second, different detail. Such as: a filter between the gully and the underground storage tank traps sediment and is accessible for cleaning; the butt has a tap near the bottom and sits on a stand.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "detail-3", kind: "criterion", verbatim: "Valid detail three", marks: 6, contextNote: "A third, different detail. Such as: a submersible pump lifts the water to the attic tank under a control unit, topped up from the mains when rainwater is low; the stored water is reused as grey water only.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketches (excellent good fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
@@ -18263,9 +18263,9 @@ export const CARDS: SecCard[] = [
     questionText: "List two advantages of storing rainwater and suggest two suitable uses for the stored rainwater.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 4, contextNote: "Such as: lower water bills where meters are installed; free of many chemicals in ground water; an independent supply.", permittedMarks: [0,1,2,3,4] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 4, contextNote: "• Reduces water bills where water meters are installed\n• Rain water is free from many chemicals found in ground water\n• Independent water supply", permittedMarks: [0,1,2,3,4] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 4, contextNote: "A second, different advantage. Such as: supplements the mains; water in a drought; large stores reduce flooding; less demand on wells.", permittedMarks: [0,1,2,3,4] },
-    { id: "use-1", kind: "criterion", verbatim: "Suitable use one", marks: 4, contextNote: "Such as: flushing toilets; washing clothes or cars.", permittedMarks: [0,1,2,3,4] },
+    { id: "use-1", kind: "criterion", verbatim: "Suitable use one", marks: 4, contextNote: "• Used for flushing toilets, washing clothes and washing cars", permittedMarks: [0,1,2,3,4] },
     { id: "use-2", kind: "criterion", verbatim: "Suitable use two", marks: 4, contextNote: "A second, different use. Such as: the garden; agriculture and livestock; irrigation; any use where non-drinking water is suitable.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -18309,8 +18309,8 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage and one disadvantage of fitting a water meter to the mains water supply of a dwelling house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "advantage", kind: "criterion", verbatim: "One advantage", marks: 4, contextNote: "Such as: encourages users to conserve water and fit water-saving devices; helps detect leaks; people pay for exactly what they use.", permittedMarks: [0,1,2,3,4] },
-    { id: "disadvantage", kind: "criterion", verbatim: "One disadvantage", marks: 4, contextNote: "Such as: paying for water that was once free; meters need maintenance; the cost of buying and installing them; difficult or unfair in apartment blocks.", permittedMarks: [0,1,2,3,4] },
+    { id: "advantage", kind: "criterion", verbatim: "One advantage", marks: 4, contextNote: "• Water meters encourage users to conserve water\n• They help to detect water leaks in the system\n• Water meters can encourage users to install water saving devices in their homes\n• People pay for the exact amount of water they use.", permittedMarks: [0,1,2,3,4] },
+    { id: "disadvantage", kind: "criterion", verbatim: "One disadvantage", marks: 4, contextNote: "• People pay for water that was once free\n• Water meters require maintenance\n• Sometimes the installation of a separate water meter to each apartment in existing multi-apartment buildings may be difficult\n• A single water meter for multi-storey apartment blocks could be unfair to some occupants\n• There is a cost involved in the purchase and installation of water meters.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18353,16 +18353,16 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Using notes and freehand sketches, show how the rainwater could be collected from the roof and stored for reuse. (b) List two advantages of storing rainwater and suggest two suitable uses for the stored rainwater. (c) Discuss one advantage and one disadvantage of fitting a water meter to the mains water supply of a dwelling house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "Such as: rainwater from the roof flows into the gutter and down the downpipe to a gully, or is diverted into a water butt.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "• Rainwater flows from the gutter down the downpipe to the gully or back inlet gully\n• The rainwater is diverted into the connector and then into the water butt", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 6, contextNote: "A second, different detail. Such as: a filter between the gully and the underground storage tank traps sediment and is accessible for cleaning; the butt has a tap near the bottom and sits on a stand.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-detail-3", kind: "criterion", verbatim: "Valid detail three", marks: 6, contextNote: "A third, different detail. Such as: a submersible pump lifts the water to the attic tank under a control unit, topped up from the mains when rainwater is low; the stored water is reused as grey water only.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent good fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 4, contextNote: "Such as: lower water bills where meters are installed; free of many chemicals in ground water; an independent supply.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 4, contextNote: "• Reduces water bills where water meters are installed\n• Rain water is free from many chemicals found in ground water\n• Independent water supply", permittedMarks: [0,1,2,3,4] },
     { id: "b-advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 4, contextNote: "A second, different advantage. Such as: supplements the mains; water in a drought; large stores reduce flooding; less demand on wells.", permittedMarks: [0,1,2,3,4] },
-    { id: "b-use-1", kind: "criterion", verbatim: "Suitable use one", marks: 4, contextNote: "Such as: flushing toilets; washing clothes or cars.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-use-1", kind: "criterion", verbatim: "Suitable use one", marks: 4, contextNote: "• Used for flushing toilets, washing clothes and washing cars", permittedMarks: [0,1,2,3,4] },
     { id: "b-use-2", kind: "criterion", verbatim: "Suitable use two", marks: 4, contextNote: "A second, different use. Such as: the garden; agriculture and livestock; irrigation; any use where non-drinking water is suitable.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-advantage", kind: "criterion", verbatim: "One advantage", marks: 4, contextNote: "Such as: encourages users to conserve water and fit water-saving devices; helps detect leaks; people pay for exactly what they use.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-disadvantage", kind: "criterion", verbatim: "One disadvantage", marks: 4, contextNote: "Such as: paying for water that was once free; meters need maintenance; the cost of buying and installing them; difficult or unfair in apartment blocks.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-advantage", kind: "criterion", verbatim: "One advantage", marks: 4, contextNote: "• Water meters encourage users to conserve water\n• They help to detect water leaks in the system\n• Water meters can encourage users to install water saving devices in their homes\n• People pay for the exact amount of water they use.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-disadvantage", kind: "criterion", verbatim: "One disadvantage", marks: 4, contextNote: "• People pay for water that was once free\n• Water meters require maintenance\n• Sometimes the installation of a separate water meter to each apartment in existing multi-apartment buildings may be difficult\n• A single water meter for multi-storey apartment blocks could be unfair to some occupants\n• There is a cost involved in the purchase and installation of water meters.", permittedMarks: [0,1,2,3,4] },
     ],
     taskGroups: [{"sourceCardId":"cons-2014-ol-q7-a","label":"a","marks":26,"rowIds":["a-detail-1","a-detail-2","a-detail-3","a-presentation"]},{"sourceCardId":"cons-2014-ol-q7-b","label":"b","marks":16,"rowIds":["b-advantage-1","b-advantage-2","b-use-1","b-use-2"]},{"sourceCardId":"cons-2014-ol-q7-c","label":"c","marks":8,"rowIds":["c-advantage","c-disadvantage"]}],
     sourceMaterial: {
@@ -18449,9 +18449,9 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent good fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "sink", kind: "criterion", verbatim: "Sink", marks: 4, contextNote: "Such as: natural light and a view of the garden through the window; close to the cooker; worktop space at either side; part of the working triangle.", permittedMarks: [0,1,2,3,4] },
-    { id: "cooker", kind: "criterion", verbatim: "Cooker", marks: 4, contextNote: "Such as: worktop space at either side; no crossing the kitchen with hot pots; safe in relation to the door; within easy reach of the sink; an extractor on the external wall.", permittedMarks: [0,1,2,3,4] },
-    { id: "fridge", kind: "criterion", verbatim: "Fridge", marks: 4, contextNote: "Such as: close to the sink for food preparation; worktop space beside it to unpack shopping; part of the working triangle. Other suitable locations are accepted.", permittedMarks: [0,1,2,3,4] },
+    { id: "sink", kind: "criterion", verbatim: "Sink", marks: 4, contextNote: "• Natural light is available to the person at the sink S, through the window\n• It is pleasant for the person using the sink\n• It is close to the cooker, less than 2.0 metres\n• It is good to have a view to the garden or lawn\n• It forms part of the triangle design for kitchens\n• There is ample worktop space at either side.", permittedMarks: [0,1,2,3,4] },
+    { id: "cooker", kind: "criterion", verbatim: "Cooker", marks: 4, contextNote: "• There is worktop space at either side of the cooker C\n• It forms part of the triangle for kitchen layout\n• It avoids crossing the kitchen with hot pots\n• It is a safe location in relation to the door opening\n• It is within easy reach of the sink\n• Extractor fan may be fitted on external wall.", permittedMarks: [0,1,2,3,4] },
+    { id: "fridge", kind: "criterion", verbatim: "Fridge", marks: 4, contextNote: "• The fridge F is close to the sink for food preparation\n• It forms part of the working triangle\n• It has worktop space at either side\n• The worktop provides space to unpack shopping\n• The length of each side of the triangle must typically not exceed 6.0 metres.\nOther suitable locations acceptable.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18494,7 +18494,7 @@ export const CARDS: SecCard[] = [
     questionText: "The kitchen cabinets are hand painted wooden cabinets. Describe, using notes and freehand sketches, the steps involved in preparing the wood and in applying a high quality hand painted finish to one of the cabinet doors.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: the surface cleaned and sanded with fine glass paper; the dust removed with a clean cloth and white spirit.", permittedMarks: [0,1,2,3,4] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "• The surface is cleaned and sanded using fine sand/glass paper – hand or machine\n• The dust is then removed using a clean cloth and white spirits", permittedMarks: [0,1,2,3,4] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different step. Such as: a primer applied with a good brush, dried and lightly sanded; an undercoat, sanded; the final coat, and a second if needed; or a water-based all-in-one paint and a gloss or satin finish coat.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketches (excellent good fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     ],
@@ -18587,10 +18587,10 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent good fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "a-sink", kind: "criterion", verbatim: "Sink", marks: 4, contextNote: "Such as: natural light and a view of the garden through the window; close to the cooker; worktop space at either side; part of the working triangle.", permittedMarks: [0,1,2,3,4] },
-    { id: "a-cooker", kind: "criterion", verbatim: "Cooker", marks: 4, contextNote: "Such as: worktop space at either side; no crossing the kitchen with hot pots; safe in relation to the door; within easy reach of the sink; an extractor on the external wall.", permittedMarks: [0,1,2,3,4] },
-    { id: "a-fridge", kind: "criterion", verbatim: "Fridge", marks: 4, contextNote: "Such as: close to the sink for food preparation; worktop space beside it to unpack shopping; part of the working triangle. Other suitable locations are accepted.", permittedMarks: [0,1,2,3,4] },
-    { id: "b-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: the surface cleaned and sanded with fine glass paper; the dust removed with a clean cloth and white spirit.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-sink", kind: "criterion", verbatim: "Sink", marks: 4, contextNote: "• Natural light is available to the person at the sink S, through the window\n• It is pleasant for the person using the sink\n• It is close to the cooker, less than 2.0 metres\n• It is good to have a view to the garden or lawn\n• It forms part of the triangle design for kitchens\n• There is ample worktop space at either side.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-cooker", kind: "criterion", verbatim: "Cooker", marks: 4, contextNote: "• There is worktop space at either side of the cooker C\n• It forms part of the triangle for kitchen layout\n• It avoids crossing the kitchen with hot pots\n• It is a safe location in relation to the door opening\n• It is within easy reach of the sink\n• Extractor fan may be fitted on external wall.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-fridge", kind: "criterion", verbatim: "Fridge", marks: 4, contextNote: "• The fridge F is close to the sink for food preparation\n• It forms part of the working triangle\n• It has worktop space at either side\n• The worktop provides space to unpack shopping\n• The length of each side of the triangle must typically not exceed 6.0 metres.\nOther suitable locations acceptable.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "• The surface is cleaned and sanded using fine sand/glass paper – hand or machine\n• The dust is then removed using a clean cloth and white spirits", permittedMarks: [0,1,2,3,4] },
     { id: "b-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different step. Such as: a primer applied with a good brush, dried and lightly sanded; an undercoat, sanded; the final coat, and a second if needed; or a water-based all-in-one paint and a gloss or satin finish coat.", permittedMarks: [0,1,2,3,4] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent good fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     { id: "c-granite", kind: "criterion", verbatim: "Granite worktop Advantage and disadvantage", marks: 4, contextNote: "One advantage and one disadvantage. Such as: natural, elegant, hard wearing, heat and waterproof and low maintenance; but expensive, heavy, can chip or crack, needs sealing and has high embodied energy.", permittedMarks: [0,1,2,3,4] },
@@ -18822,7 +18822,7 @@ export const CARDS: SecCard[] = [
     questionText: "List two advantages of improving the insulation properties of the external walls of the house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "Such as: less heat loss; a warmer house and a better indoor environment.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "• Reduces the heat loss\n• The house will be warmer\n• Better indoor environment", permittedMarks: [0,1,2,3,4,5] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 5, contextNote: "A second, different advantage. Such as: lower energy bills, better for the environment; a better U-value and Building Energy Rating.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -18870,7 +18870,7 @@ export const CARDS: SecCard[] = [
     { id: "a-cavity-sketch", kind: "criterion", verbatim: "Quality of sketch and details (excellent, good, fair)", marks: 8, contextNote: "Quality of the cavity-fill sketch and details: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     { id: "a-internal-notes", kind: "criterion", verbatim: "Adding a system of insulating to the inside of the walls – Notes", marks: 12, contextNote: "Two valid descriptions 4 each, and the insulation type and internal finish 4. Such as: 50 × 50 mm battens at 400 mm centres with insulation between, a vapour barrier and 12 mm plasterboard and skim; or insulated dry-lining board glued and mechanically fixed, joints taped and filled, and emulsion paint. Insulation such as fibreglass, polystyrene, polyurethane, cork, hemp or sheep’s wool.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
     { id: "a-internal-sketch", kind: "criterion", verbatim: "Quality of sketch and details (excellent, good, fair)", marks: 8, contextNote: "Quality of the internal-insulation sketch and details: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "Such as: less heat loss; a warmer house and a better indoor environment.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "• Reduces the heat loss\n• The house will be warmer\n• Better indoor environment", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 5, contextNote: "A second, different advantage. Such as: lower energy bills, better for the environment; a better U-value and Building Energy Rating.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2013-ol-q2-a","label":"a","marks":40,"rowIds":["a-cavity-notes","a-cavity-sketch","a-internal-notes","a-internal-sketch"]},{"sourceCardId":"cons-2013-ol-q2-b","label":"b","marks":10,"rowIds":["b-advantage-1","b-advantage-2"]}],
@@ -18957,8 +18957,8 @@ export const CARDS: SecCard[] = [
     questionText: "Show, using notes and neat freehand sketches, a design for a tap which will be easy to use by a person with limited hand mobility.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "primary", kind: "criterion", verbatim: "Primary communication of relevant information", marks: 4, contextNote: "Such as: a spatula lever tap needing a quarter turn from off to full flow; a tall swivel-neck mixer for filling large containers.", permittedMarks: [0,1,2,3,4] },
-    { id: "other", kind: "criterion", verbatim: "Other communication of relevant information", marks: 3, contextNote: "Such as: taps placed within easy reach, perhaps to the side; water pressure adjusted so it does not spray or splash.", permittedMarks: [0,1,2,3] },
+    { id: "primary", kind: "criterion", verbatim: "Primary communication of relevant information", marks: 4, contextNote: "• Taps should be spatula lever type, with the lever requiring a quarter turn between off and full flow\n• Taps should be tall, swivel-neck mixer type. This makes filling large containers easier and the person will not have to hold large items while filling with water", permittedMarks: [0,1,2,3,4] },
+    { id: "other", kind: "criterion", verbatim: "Other communication of relevant information", marks: 3, contextNote: "• Taps should be positioned within easy reach. This may mean having the taps placed to the side rather than at the back of the unit\n• The water pressure should be adjusted so that the water does not spray or splash when using sinks or wash hand basins.", permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19002,8 +19002,8 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-details", kind: "anyN", verbatim: "Details", marks: 35, contextNote: "Any 7 of the above details (5 marks each). Credit the best SEVEN acceptable details at 5 marks each, capped at 35. Marked details: rising main; ballvalve; cold water storage tank; overflow; cold feed from the storage tank to the indirect cylinder; indirect hot water cylinder; expansion pipe from the cylinder; hot water supply to the appliances; cold water supply from the storage tank to the appliances; valves; insulation to the tank, cylinder and pipework; labelling.", group: {"claimMax":7,"perOption":5,"options":["Rising main","Ballvalve","Cold water storage tank","Overflow","Cold feed from storage to indirect hot water cylinder","Indirect hot water cylinder","Expansion pipe from indirect hot water cylinder","Hot water supply to appliances","Cold water supply from storage tank to appliances","Insulation to storage tank, cylinder and pipework","Labelling"]} },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-primary", kind: "criterion", verbatim: "Primary communication of relevant information", marks: 4, contextNote: "Such as: a spatula lever tap needing a quarter turn from off to full flow; a tall swivel-neck mixer for filling large containers.", permittedMarks: [0,1,2,3,4] },
-    { id: "b-other", kind: "criterion", verbatim: "Other communication of relevant information", marks: 3, contextNote: "Such as: taps placed within easy reach, perhaps to the side; water pressure adjusted so it does not spray or splash.", permittedMarks: [0,1,2,3] },
+    { id: "b-primary", kind: "criterion", verbatim: "Primary communication of relevant information", marks: 4, contextNote: "• Taps should be spatula lever type, with the lever requiring a quarter turn between off and full flow\n• Taps should be tall, swivel-neck mixer type. This makes filling large containers easier and the person will not have to hold large items while filling with water", permittedMarks: [0,1,2,3,4] },
+    { id: "b-other", kind: "criterion", verbatim: "Other communication of relevant information", marks: 3, contextNote: "• Taps should be positioned within easy reach. This may mean having the taps placed to the side rather than at the back of the unit\n• The water pressure should be adjusted so that the water does not spray or splash when using sinks or wash hand basins.", permittedMarks: [0,1,2,3] },
     ],
     taskGroups: [{"sourceCardId":"cons-2013-ol-q3-a","label":"a","marks":43,"rowIds":["a-details","a-presentation"]},{"sourceCardId":"cons-2013-ol-q3-b","label":"b","marks":7,"rowIds":["b-primary","b-other"]}],
     sourceMaterial: {
@@ -19273,9 +19273,9 @@ export const CARDS: SecCard[] = [
     questionText: "For each item of personal protective equipment listed at 6(a) above, outline one specific task on a building site where workers must wear the personal protective equipment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 18,
     rows: [
-    { id: "eye", kind: "criterion", verbatim: "Eye protection", marks: 6, contextNote: "Such as: drilling or cutting concrete or steel; chipping paint; using a hammer, angle grinder or nail gun; welding.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "ear", kind: "criterion", verbatim: "Ear protection", marks: 6, contextNote: "Such as: using machinery, drills or pneumatic tools; cutting equipment; continuous noise of 85–90 decibels or more.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "gloves", kind: "criterion", verbatim: "Safety gloves", marks: 6, contextNote: "Such as: handling sharp edges such as glass; hot bitumen on flat roofs; vibrating machinery; corrosive or toxic substances.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "eye", kind: "criterion", verbatim: "Eye protection", marks: 6, contextNote: "• Using equipment for the cutting of concrete or steel\n• Chipping loose paint work\n• Using hammer, angle grinder or nail gun etc.\n• Welding of steel materials etc.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "ear", kind: "criterion", verbatim: "Ear protection", marks: 6, contextNote: "• Using equipment for the cutting of concrete or steel\n• Using machinery on site\n• Using pneumatic drills or machines\n• Use where noise is continuous at a level of 85-90 decibels or greater.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "gloves", kind: "criterion", verbatim: "Safety gloves", marks: 6, contextNote: "• Working with sharp edges e.g. glass\n• Working with hot bitumen on flat roofs\n• Working with pneumatic drills or vibrating machinery\n• Working with corrosive or toxic substances.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19317,7 +19317,7 @@ export const CARDS: SecCard[] = [
     questionText: "List one other item of personal protective equipment that must be worn at all times on a construction site and discuss the reasons why the wearing of this item is compulsory.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "item", kind: "criterion", verbatim: "Item of personal protection equipment", marks: 6, contextNote: "Such as: a high visibility jacket; a safety helmet; steel cap boots.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "item", kind: "criterion", verbatim: "Item of personal protection equipment", marks: 6, contextNote: "High visibility jacket\nSafety helmet\nSteel cap boots", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "reason-1", kind: "criterion", verbatim: "Valid reason one", marks: 4, contextNote: "A reason matching the item. Such as: a high visibility jacket keeps workers visible, especially near machinery; a helmet protects the head from falling objects.", permittedMarks: [0,1,2,3,4] },
     { id: "reason-2", kind: "criterion", verbatim: "Valid reason two", marks: 4, contextNote: "A second, different reason. Such as: extra safety for workers; steel caps protect the toes from falling items.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -19364,10 +19364,10 @@ export const CARDS: SecCard[] = [
     { id: "a-eye-sign", kind: "criterion", verbatim: "Eye protection Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "The mandatory blue sign for eye protection, as in the scheme: quality of the sketch, excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
     { id: "a-ear-sign", kind: "criterion", verbatim: "Ear protection Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "The mandatory blue sign for ear protection, as in the scheme: quality of the sketch, excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
     { id: "a-gloves-sign", kind: "criterion", verbatim: "Safety gloves Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "The mandatory blue sign for safety gloves, as in the scheme: quality of the sketch, excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
-    { id: "b-eye", kind: "criterion", verbatim: "Eye protection", marks: 6, contextNote: "Such as: drilling or cutting concrete or steel; chipping paint; using a hammer, angle grinder or nail gun; welding.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "b-ear", kind: "criterion", verbatim: "Ear protection", marks: 6, contextNote: "Such as: using machinery, drills or pneumatic tools; cutting equipment; continuous noise of 85–90 decibels or more.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "b-gloves", kind: "criterion", verbatim: "Safety gloves", marks: 6, contextNote: "Such as: handling sharp edges such as glass; hot bitumen on flat roofs; vibrating machinery; corrosive or toxic substances.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "c-item", kind: "criterion", verbatim: "Item of personal protection equipment", marks: 6, contextNote: "Such as: a high visibility jacket; a safety helmet; steel cap boots.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "b-eye", kind: "criterion", verbatim: "Eye protection", marks: 6, contextNote: "• Using equipment for the cutting of concrete or steel\n• Chipping loose paint work\n• Using hammer, angle grinder or nail gun etc.\n• Welding of steel materials etc.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "b-ear", kind: "criterion", verbatim: "Ear protection", marks: 6, contextNote: "• Using equipment for the cutting of concrete or steel\n• Using machinery on site\n• Using pneumatic drills or machines\n• Use where noise is continuous at a level of 85-90 decibels or greater.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "b-gloves", kind: "criterion", verbatim: "Safety gloves", marks: 6, contextNote: "• Working with sharp edges e.g. glass\n• Working with hot bitumen on flat roofs\n• Working with pneumatic drills or vibrating machinery\n• Working with corrosive or toxic substances.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-item", kind: "criterion", verbatim: "Item of personal protection equipment", marks: 6, contextNote: "High visibility jacket\nSafety helmet\nSteel cap boots", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "c-reason-1", kind: "criterion", verbatim: "Valid reason one", marks: 4, contextNote: "A reason matching the item. Such as: a high visibility jacket keeps workers visible, especially near machinery; a helmet protects the head from falling objects.", permittedMarks: [0,1,2,3,4] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Valid reason two", marks: 4, contextNote: "A second, different reason. Such as: extra safety for workers; steel caps protect the toes from falling items.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -19413,7 +19413,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show, using notes and neat freehand sketches, the typical design detailing at the junction of the floor and wall. Label the floor components and include three typical dimensions.",
     tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: a 25–50 mm screed on a 100–150 mm slab, taped to the wall for airtightness.", permittedMarks: [0,1,2,3,4] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "• Floor screed 25 - 50 mm\n• Concrete slab 100 - 150 mm\n• Floor taped to wall for airtightness", permittedMarks: [0,1,2,3,4] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different detail. Such as: 200 mm floor insulation on a DPM/radon barrier, on sand blinding and at least 150 mm hardcore.", permittedMarks: [0,1,2,3,4] },
     { id: "dimensions", kind: "criterion", verbatim: "Three typical dimensions", marks: 6, contextNote: "Three typical dimensions, 2 each.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "labelling", kind: "criterion", verbatim: "Labelling the floor components and other details", marks: 8, contextNote: "The floor components labelled, as in the scheme’s model sketch.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
@@ -19460,7 +19460,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show clearly on your sketch the typical design detailing which will prevent the formation of a cold bridge at the junction of the floor and the wall.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "cold-bridge", kind: "criterion", verbatim: "Shown on sketch", marks: 5, contextNote: "Such as: vertical perimeter insulation between the slab and the inner leaf, overlapping the wall insulation by 150–225 mm; lightweight insulating blocks in the inner leaf from the floor insulation to floor level.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "cold-bridge", kind: "criterion", verbatim: "Shown on sketch", marks: 5, contextNote: "• Vertical perimeter insulation is fitted between the concrete slab and the inner leaf\n• There is an insulation overlap, minimum 150 mm - maximum 225 mm, from the bottom of wall insulation to the top of the vertical perimeter insulation\n• Lightweight insulation blocks are built on the inner leaf from the bottom of the floor insulation to ground floor level", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19503,7 +19503,7 @@ export const CARDS: SecCard[] = [
     questionText: "Recommend a suitable floor covering for a bathroom on the ground floor of the house and give two reasons for your choice of floor covering.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "covering", kind: "criterion", verbatim: "Type of floor covering", marks: 5, contextNote: "Such as: ceramic tiles; vinyl; cork tiles; heavy-duty linoleum; marmoleum; natural stone.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "covering", kind: "criterion", verbatim: "Type of floor covering", marks: 5, contextNote: "Ceramic tiles\nVinyl\nCork tiling\nHeavy duty Linoleum\nMarmoleum\nNatural stone", permittedMarks: [0,1,2,3,4,5] },
     { id: "reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "A reason matching the covering. Such as: ceramic tiles are durable, with textured, less slippery finishes; vinyl resists water, stains and scuffs.", permittedMarks: [0,1,2,3,4,5] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason two", marks: 5, contextNote: "A second, different reason. Such as: easy to clean and low maintenance; warm underfoot and resistant to mould (cork); affordable, in a wide range of colours.", permittedMarks: [0,1,2,3,4,5] },
     ],
@@ -19548,13 +19548,13 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Show, using notes and neat freehand sketches, the typical design detailing at the junction of the floor and wall. Label the floor components and include three typical dimensions. (b) Show clearly on your sketch the typical design detailing which will prevent the formation of a cold bridge at the junction of the floor and the wall. (c) Recommend a suitable floor covering for a bathroom on the ground floor of the house and give two reasons for your choice of floor covering.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: a 25–50 mm screed on a 100–150 mm slab, taped to the wall for airtightness.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "• Floor screed 25 - 50 mm\n• Concrete slab 100 - 150 mm\n• Floor taped to wall for airtightness", permittedMarks: [0,1,2,3,4] },
     { id: "a-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different detail. Such as: 200 mm floor insulation on a DPM/radon barrier, on sand blinding and at least 150 mm hardcore.", permittedMarks: [0,1,2,3,4] },
     { id: "a-dimensions", kind: "criterion", verbatim: "Three typical dimensions", marks: 6, contextNote: "Three typical dimensions, 2 each.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-labelling", kind: "criterion", verbatim: "Labelling the floor components and other details", marks: 8, contextNote: "The floor components labelled, as in the scheme’s model sketch.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-cold-bridge", kind: "criterion", verbatim: "Shown on sketch", marks: 5, contextNote: "Such as: vertical perimeter insulation between the slab and the inner leaf, overlapping the wall insulation by 150–225 mm; lightweight insulating blocks in the inner leaf from the floor insulation to floor level.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "c-covering", kind: "criterion", verbatim: "Type of floor covering", marks: 5, contextNote: "Such as: ceramic tiles; vinyl; cork tiles; heavy-duty linoleum; marmoleum; natural stone.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-cold-bridge", kind: "criterion", verbatim: "Shown on sketch", marks: 5, contextNote: "• Vertical perimeter insulation is fitted between the concrete slab and the inner leaf\n• There is an insulation overlap, minimum 150 mm - maximum 225 mm, from the bottom of wall insulation to the top of the vertical perimeter insulation\n• Lightweight insulation blocks are built on the inner leaf from the bottom of the floor insulation to ground floor level", permittedMarks: [0,1,2,3,4,5] },
+    { id: "c-covering", kind: "criterion", verbatim: "Type of floor covering", marks: 5, contextNote: "Ceramic tiles\nVinyl\nCork tiling\nHeavy duty Linoleum\nMarmoleum\nNatural stone", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "A reason matching the covering. Such as: ceramic tiles are durable, with textured, less slippery finishes; vinyl resists water, stains and scuffs.", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-reason-2", kind: "criterion", verbatim: "Reason two", marks: 5, contextNote: "A second, different reason. Such as: easy to clean and low maintenance; warm underfoot and resistant to mould (cork); affordable, in a wide range of colours.", permittedMarks: [0,1,2,3,4,5] },
     ],
@@ -19642,7 +19642,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show, using notes and neat freehand sketches, a suitable joint for joining the top rail to the vertical stile of the door.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail - one", marks: 6, contextNote: "Such as: a haunched, rebated mortise and tenon — the traditional joint for good joinery; a mortise with a haunch in the upper stile.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail - one", marks: 6, contextNote: "Haunched Mortise and Tenon joint with rebate or Rebated mortise and tenon joint\n• This is the traditional method used\n• It is the method used on good quality joinery work\n• It is formed using a mortise with haunch on the upper part of the stile\n• To accept the glass a rebate is formed on the stile\n• A tenon with a haunch is formed on the top rail\n• To accept the glass a rebate is formed on the top rail\n• The joint is strong and sturdy\n• It has a high glue surface area\n• The joint resists twisting and remains stable.\nAny other suitable joint", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail - two", marks: 6, contextNote: "A second, different detail. Such as: a tenon with a haunch on the top rail; rebates on the rail and stile to take the glass; strong, with a high glue area, resisting twisting.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent good fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     ],
@@ -19687,7 +19687,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show, using notes and neat freehand sketches, how to fit one glass panel safely in the door.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "Such as: the panel size checked against the frame; help engaged; the door steadied with a wedge; the rebate cleaned.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "• Check the length and width of the panel and compare with the space on the frame\n• For safety it may be necessary to engage some help\n• Keep the door steady by placing a wedge underneath\n• Check that the rebate is clean and free solid glue parts", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 6, contextNote: "A second, different detail. Such as: clear silicone in the rebate and a spacer at the bottom; the panel lifted in wearing safety gloves; the stops fitted to hold it; surplus silicone trimmed and the glass cleaned.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketches (excellent good fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
     ],
@@ -19732,7 +19732,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of fitting glazed double doors between the sitting room and the kitchen in a dwelling house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "Such as: opened for extra space and people; the glass lets light through to both rooms.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "• The doors may be opened to allow space for extra people\n• The glass panels allow light through to both rooms", permittedMarks: [0,1,2,3,4,5] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 5, contextNote: "A second, different advantage. Such as: closed to cut heating costs or keep cooking separate; a confined area for children; better use of the total area.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -19776,13 +19776,13 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Show, using notes and neat freehand sketches, a suitable joint for joining the top rail to the vertical stile of the door. (b) Show, using notes and neat freehand sketches, how to fit one glass panel safely in the door. (c) Discuss two advantages of fitting glazed double doors between the sitting room and the kitchen in a dwelling house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail - one", marks: 6, contextNote: "Such as: a haunched, rebated mortise and tenon — the traditional joint for good joinery; a mortise with a haunch in the upper stile.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail - one", marks: 6, contextNote: "Haunched Mortise and Tenon joint with rebate or Rebated mortise and tenon joint\n• This is the traditional method used\n• It is the method used on good quality joinery work\n• It is formed using a mortise with haunch on the upper part of the stile\n• To accept the glass a rebate is formed on the stile\n• A tenon with a haunch is formed on the top rail\n• To accept the glass a rebate is formed on the top rail\n• The joint is strong and sturdy\n• It has a high glue surface area\n• The joint resists twisting and remains stable.\nAny other suitable joint", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-detail-2", kind: "criterion", verbatim: "Valid detail - two", marks: 6, contextNote: "A second, different detail. Such as: a tenon with a haunch on the top rail; rebates on the rail and stile to take the glass; strong, with a high glue area, resisting twisting.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent good fair)", marks: 8, contextNote: "Quality of the sketch: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "b-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "Such as: the panel size checked against the frame; help engaged; the door steadied with a wedge; the rebate cleaned.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "b-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "• Check the length and width of the panel and compare with the space on the frame\n• For safety it may be necessary to engage some help\n• Keep the door steady by placing a wedge underneath\n• Check that the rebate is clean and free solid glue parts", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 6, contextNote: "A second, different detail. Such as: clear silicone in the rebate and a spacer at the bottom; the panel lifted in wearing safety gloves; the stops fitted to hold it; surplus silicone trimmed and the glass cleaned.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent good fair)", marks: 8, contextNote: "Quality of the sketches: excellent 8, good 6, fair 4.", permittedMarks: [0,4,6,8] },
-    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "Such as: opened for extra space and people; the glass lets light through to both rooms.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "• The doors may be opened to allow space for extra people\n• The glass panels allow light through to both rooms", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 5, contextNote: "A second, different advantage. Such as: closed to cut heating costs or keep cooking separate; a confined area for children; better use of the total area.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2013-ol-q9-a","label":"a","marks":20,"rowIds":["a-detail-1","a-detail-2","a-presentation"]},{"sourceCardId":"cons-2013-ol-q9-b","label":"b","marks":20,"rowIds":["b-detail-1","b-detail-2","b-presentation"]},{"sourceCardId":"cons-2013-ol-q9-c","label":"c","marks":10,"rowIds":["c-advantage-1","c-advantage-2"]}],
@@ -19871,7 +19871,7 @@ export const CARDS: SecCard[] = [
     questionText: "On your drawing, show one method of closing the cavity at eaves level.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "closer", kind: "criterion", verbatim: "Method of closing cavity at eaves level", marks: 4, contextNote: "Such as: a proprietary cavity closer at the top of the wall; or a slate fixed across the cavity to both leaves.", permittedMarks: [0,1,2,3,4] },
+    { id: "closer", kind: "criterion", verbatim: "Method of closing cavity at eaves level", marks: 4, contextNote: "• Fitting a proprietary cavity closer (b) in the cavity at the top of the wall\n• Fixing a slate (s) across cavity to both leaves.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Draughting, accuracy and scale (excellent, good, fair)", marks: 6, contextNote: "Draughting, accuracy and scale of the whole section: excellent 6, good 4, fair 2. The scheme prints this band after the part (b) row.", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
@@ -19917,7 +19917,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-details", kind: "anyN", verbatim: "Details", marks: 35, contextNote: "Any 7 of the above details (5 marks each). Credit the best SEVEN acceptable details at 5 marks each, capped at 35. Marked details: concrete tiles; 44 × 35 mm battens; breathable membrane; rafters 150–250 × 40 mm; roof insulation; 150 × 40 mm ceiling joists; 12.5 mm foil-backed plasterboard and skim; 100 × 75 mm wallplate; internal plaster and external render; 100 mm inner leaf; wall insulation; 50 mm residual cavity; 100 mm outer leaf; fascia and soffit; 100 mm eaves gutter; ventilation path.", group: {"claimMax":7,"perOption":5,"options":["Concrete tiles","Softwood battens 44 × 35 mm","Breathable membrane","Rafters 150 × 40 mm / 250 mm × 40 mm","Roof insulation to comply with current Building Regulations","Ceiling joists 150 × 40 mm","12.5 mm foil-backed plasterboard ceiling with skim coat","Wallplate 100 × 75 mm","Internal plaster and external render","Concrete block inner leaf 100 mm","Wall insulation to comply with current Building Regulations","Residual cavity 50 mm","Concrete block outer leaf 100 mm","Eaves gutter 100 mm","Ventilation path"]} },
     { id: "a-dimensions", kind: "criterion", verbatim: "Three typical dimensions", marks: 5, contextNote: "Three typical dimensions on the section.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "b-closer", kind: "criterion", verbatim: "Method of closing cavity at eaves level", marks: 4, contextNote: "Such as: a proprietary cavity closer at the top of the wall; or a slate fixed across the cavity to both leaves.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-closer", kind: "criterion", verbatim: "Method of closing cavity at eaves level", marks: 4, contextNote: "• Fitting a proprietary cavity closer (b) in the cavity at the top of the wall\n• Fixing a slate (s) across cavity to both leaves.", permittedMarks: [0,1,2,3,4] },
     { id: "b-presentation", kind: "criterion", verbatim: "Draughting, accuracy and scale (excellent, good, fair)", marks: 6, contextNote: "Draughting, accuracy and scale of the whole section: excellent 6, good 4, fair 2. The scheme prints this band after the part (b) row.", permittedMarks: [0,2,4,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2012-ol-q1-a","label":"a","marks":40,"rowIds":["a-details","a-dimensions"]},{"sourceCardId":"cons-2012-ol-q1-b","label":"b","marks":10,"rowIds":["b-closer","b-presentation"]}],
@@ -19962,9 +19962,9 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and neat freehand sketches, show one suitable method of applying an external insulation system to the wall. Specify the insulation material used, indicate its typical thickness and include details of the external surface finish to the insulation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 40,
     rows: [
-    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 6, contextNote: "Such as: slabs of insulation fixed to the wall with adhesive and mechanical fixings.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 6, contextNote: "• The slabs of insulation B are fixed to the surface of the external wall A\n• The insulation is fixed using an adhesive and mechanical fixings", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "description-2", kind: "criterion", verbatim: "Valid description two", marks: 6, contextNote: "A second, different step. Such as: an acrylic basecoat with a fibre mesh embedded for impact resistance; a coloured primer.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "finish", kind: "criterion", verbatim: "Details of external surface finish to the insulation", marks: 6, contextNote: "Such as: a coloured, textured acrylic render, trowelled or sprayed, durable and in a range of colours.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "finish", kind: "criterion", verbatim: "Details of external surface finish to the insulation", marks: 6, contextNote: "• The final coat F is a coloured and textured render applied by trowel or may be sprayed\n• This is an acrylic finish giving a durable finish with a range of colours and textures.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "insulation", kind: "criterion", verbatim: "Type and thickness of insulation (3 marks + 3marks)", marks: 6, contextNote: "Type 3 and thickness 3. Such as: expanded polystyrene, at least 120 mm and up to 300 mm; phenolic foam, at least 75 mm; or Gutex or cork.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"type","verbatim":"Type","marks":3,"permittedMarks":[0,1,2,3]},{"id":"thickness","verbatim":"thickness","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "sketch", kind: "criterion", verbatim: "External insulation – Sketch", marks: 16, contextNote: "Two valid details on the sketch, 4 each, and the quality of the sketch, excellent 8, good 6, fair 4.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16] },
     ],
@@ -20009,7 +20009,7 @@ export const CARDS: SecCard[] = [
     questionText: "List two advantages of applying an external system of insulation to the walls of an existing house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "Such as: less heat loss; lower bills and CO₂; no loss of floor area and no disruption inside.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "• External wall insulation reduces heat loss from the building\n• Reduces heating bills and reduces CO₂ emissions\n• No loss of floor area and no internal disruption", permittedMarks: [0,1,2,3,4,5] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 5, contextNote: "A second, different advantage. Such as: the wall becomes a heat store; a practical way to insulate an existing building; a new finish that hides all the fixings.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -20053,12 +20053,12 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Using notes and neat freehand sketches, show one suitable method of applying an external insulation system to the wall. Specify the insulation material used, indicate its typical thickness and include details of the external surface finish to the insulation. (b) List two advantages of applying an external system of insulation to the walls of an existing house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-description-1", kind: "criterion", verbatim: "Valid description one", marks: 6, contextNote: "Such as: slabs of insulation fixed to the wall with adhesive and mechanical fixings.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-description-1", kind: "criterion", verbatim: "Valid description one", marks: 6, contextNote: "• The slabs of insulation B are fixed to the surface of the external wall A\n• The insulation is fixed using an adhesive and mechanical fixings", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-description-2", kind: "criterion", verbatim: "Valid description two", marks: 6, contextNote: "A second, different step. Such as: an acrylic basecoat with a fibre mesh embedded for impact resistance; a coloured primer.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "a-finish", kind: "criterion", verbatim: "Details of external surface finish to the insulation", marks: 6, contextNote: "Such as: a coloured, textured acrylic render, trowelled or sprayed, durable and in a range of colours.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-finish", kind: "criterion", verbatim: "Details of external surface finish to the insulation", marks: 6, contextNote: "• The final coat F is a coloured and textured render applied by trowel or may be sprayed\n• This is an acrylic finish giving a durable finish with a range of colours and textures.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-insulation", kind: "criterion", verbatim: "Type and thickness of insulation (3 marks + 3marks)", marks: 6, contextNote: "Type 3 and thickness 3. Such as: expanded polystyrene, at least 120 mm and up to 300 mm; phenolic foam, at least 75 mm; or Gutex or cork.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"type","verbatim":"Type","marks":3,"permittedMarks":[0,1,2,3]},{"id":"thickness","verbatim":"thickness","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "a-sketch", kind: "criterion", verbatim: "External insulation – Sketch", marks: 16, contextNote: "Two valid details on the sketch, 4 each, and the quality of the sketch, excellent 8, good 6, fair 4.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16] },
-    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "Such as: less heat loss; lower bills and CO₂; no loss of floor area and no disruption inside.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "• External wall insulation reduces heat loss from the building\n• Reduces heating bills and reduces CO₂ emissions\n• No loss of floor area and no internal disruption", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 5, contextNote: "A second, different advantage. Such as: the wall becomes a heat store; a practical way to insulate an existing building; a new finish that hides all the fixings.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2012-ol-q2-a","label":"a","marks":40,"rowIds":["a-description-1","a-description-2","a-finish","a-insulation","a-sketch"]},{"sourceCardId":"cons-2012-ol-q2-b","label":"b","marks":10,"rowIds":["b-advantage-1","b-advantage-2"]}],
@@ -20326,7 +20326,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two environmental reasons why a strip foundation is the preferred foundation type for the external wall of the house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "Such as: less concrete than a raft foundation; minimum excavation, using less energy.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "• Uses less concrete than raft foundation\n• Minimum excavation required, less energy used", permittedMarks: [0,1,2,3,4,5] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason two", marks: 5, contextNote: "A second, different reason. Such as: less steel; a lower carbon footprint than other foundations; environmentally sustainable.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -20374,7 +20374,7 @@ export const CARDS: SecCard[] = [
     { id: "a-level", kind: "criterion", verbatim: "Finish level of concrete in foundation", marks: 10, contextNote: "Primary communication 6 and other communication 4. Such as: pegs driven into the trench base, projecting by the foundation thickness, levelled with a straight edge and laser level.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"primary-communication","verbatim":"Primary communication","marks":6,"permittedMarks":[0,1,2,3,4,5,6]},{"id":"other-communication","verbatim":"other communication","marks":4,"permittedMarks":[0,1,2,3,4]}] },
     { id: "a-reinforcement", kind: "criterion", verbatim: "Reinforcement of foundation", marks: 10, contextNote: "Primary communication 6 and other communication 4. Such as: ribbed mild steel bars supported 75 mm from the bottom, where the tension is; concrete poured, vibrated and compacted around them; or steel mesh.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"primary-communication","verbatim":"Primary communication","marks":6,"permittedMarks":[0,1,2,3,4,5,6]},{"id":"other-communication","verbatim":"other communication","marks":4,"permittedMarks":[0,1,2,3,4]}] },
     { id: "a-position", kind: "criterion", verbatim: "Position of wall on strip foundation", marks: 10, contextNote: "Primary communication 6 and other communication 4. Such as: the wall central on the foundation, with equal projections on both sides.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"primary-communication","verbatim":"Primary communication","marks":6,"permittedMarks":[0,1,2,3,4,5,6]},{"id":"other-communication","verbatim":"other communication","marks":4,"permittedMarks":[0,1,2,3,4]}] },
-    { id: "b-reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "Such as: less concrete than a raft foundation; minimum excavation, using less energy.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-reason-1", kind: "criterion", verbatim: "Reason one", marks: 5, contextNote: "• Uses less concrete than raft foundation\n• Minimum excavation required, less energy used", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-reason-2", kind: "criterion", verbatim: "Reason two", marks: 5, contextNote: "A second, different reason. Such as: less steel; a lower carbon footprint than other foundations; environmentally sustainable.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2012-ol-q4-a","label":"a","marks":40,"rowIds":["a-trench","a-level","a-reinforcement","a-position"]},{"sourceCardId":"cons-2012-ol-q4-b","label":"b","marks":10,"rowIds":["b-reason-1","b-reason-2"]}],
@@ -20463,7 +20463,7 @@ export const CARDS: SecCard[] = [
     questionText: "Include in your drawing the typical design detailing that would prevent the formation of a thermal/cold bridge at the concrete cill.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "cold-bridge", kind: "criterion", verbatim: "Valid design detail", marks: 4, contextNote: "Such as: insulation brought up behind the concrete cill; an insulated cavity closer.", permittedMarks: [0,1,2,3,4] },
+    { id: "cold-bridge", kind: "criterion", verbatim: "Valid design detail", marks: 4, contextNote: "• Insulation brought up at the back of the concrete cill to prevent cold bridge\n• Fitting an insulated cavity closer.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Draughting, accuracy and scale (excellent, good, fair)", marks: 6, contextNote: "Draughting, accuracy and scale of the whole section: excellent 6, good 4, fair 2. The scheme prints this band after the part (b) row.", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
@@ -20509,7 +20509,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-details", kind: "anyN", verbatim: "Details", marks: 35, contextNote: "Any 7 of the above details (5 marks each). Credit the best SEVEN acceptable details at 5 marks each, capped at 35. Marked details: 25 mm window board; 150 × 80 mm frame; triple low-e glazing; precast concrete cill; mastic or taped seals; DPC; 15 mm plaster outside and in; 100 mm outer leaf; 50 mm residual cavity; wall tie; 100 mm insulation; 100 mm inner leaf; proprietary cavity closer.", group: {"claimMax":7,"perOption":5,"options":["Window board 25 mm","Window frame 150 mm × 80 mm","Triple-glazing low-e glass","Precast concrete window cill","Mastic and / or taped seals","D.P.C.","External plaster and Internal plaster 15 mm","Concrete block outer leaf 100 mm","Residual cavity 50 mm","Wall tie","Thermal insulation 100 mm","Concrete block inner leaf 100 mm","Proprietary cavity closer"]} },
     { id: "a-dimensions", kind: "criterion", verbatim: "Three typical dimensions", marks: 5, contextNote: "Typical sizes of three main components.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "b-cold-bridge", kind: "criterion", verbatim: "Valid design detail", marks: 4, contextNote: "Such as: insulation brought up behind the concrete cill; an insulated cavity closer.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-cold-bridge", kind: "criterion", verbatim: "Valid design detail", marks: 4, contextNote: "• Insulation brought up at the back of the concrete cill to prevent cold bridge\n• Fitting an insulated cavity closer.", permittedMarks: [0,1,2,3,4] },
     { id: "b-presentation", kind: "criterion", verbatim: "Draughting, accuracy and scale (excellent, good, fair)", marks: 6, contextNote: "Draughting, accuracy and scale of the whole section: excellent 6, good 4, fair 2. The scheme prints this band after the part (b) row.", permittedMarks: [0,2,4,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2012-ol-q5-a","label":"a","marks":40,"rowIds":["a-details","a-dimensions"]},{"sourceCardId":"cons-2012-ol-q5-b","label":"b","marks":10,"rowIds":["b-cold-bridge","b-presentation"]}],
@@ -20686,7 +20686,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why it is necessary to apply for planning permission to convert the garage to a living room.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Reason one", marks: 6, contextNote: "Such as: a change of use; the front appearance of the house changes, with a new window.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "reason-1", kind: "criterion", verbatim: "Reason one", marks: 6, contextNote: "• This involves a change of use\n• The front appearance of the house would be changed\n• A new window would be fitted as part of the conversion", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "reason-2", kind: "criterion", verbatim: "Reason two", marks: 6, contextNote: "A second, different reason. Such as: a legal requirement when changing the front elevation; others may object or make a submission.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -20774,7 +20774,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one reason why a planning authority might refuse planning permission for the proposed conversion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "refusal", kind: "criterion", verbatim: "Valid detail", marks: 8, contextNote: "Such as: it changes the front elevation; defective specifications such as floor-to-ceiling height; windows overlooking a neighbour; a design out of character; a substandard structure.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "refusal", kind: "criterion", verbatim: "Valid detail", marks: 8, contextNote: "• The development would change the front elevation of the dwelling house\n• Defective specifications – e.g. floor – ceiling height\n• Windows could overlook neighbour\n• Design out of character with surrounding buildings\n• Existing structure may be substandard.\nAny other relevant points.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -20817,11 +20817,11 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two reasons why it is necessary to apply for planning permission to convert the garage to a living room. (b) Outline the information that must be contained in each of the following documents when making a planning application to the planning authority: site location map; copy of site notice. (c) Discuss one reason why a planning authority might refuse planning permission for the proposed conversion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-reason-1", kind: "criterion", verbatim: "Reason one", marks: 6, contextNote: "Such as: a change of use; the front appearance of the house changes, with a new window.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "a-reason-1", kind: "criterion", verbatim: "Reason one", marks: 6, contextNote: "• This involves a change of use\n• The front appearance of the house would be changed\n• A new window would be fitted as part of the conversion", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Reason two", marks: 6, contextNote: "A second, different reason. Such as: a legal requirement when changing the front elevation; others may object or make a submission.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-map", kind: "criterion", verbatim: "Site location map", marks: 15, contextNote: "Three valid details, 5 each. Such as: the Ordnance Survey sheet number; north; the townland; nearby features; boundaries in red, adjoining land owned in blue, wayleaves in yellow; the site notice location.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
     { id: "b-notice", kind: "criterion", verbatim: "Site notice", marks: 15, contextNote: "Three valid details, 5 each. Such as: the applicant’s name and address; the type of permission and date; a description of the development; whether it is a protected structure; that it may be inspected at the planning authority within 5 weeks.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
-    { id: "c-refusal", kind: "criterion", verbatim: "Valid detail", marks: 8, contextNote: "Such as: it changes the front elevation; defective specifications such as floor-to-ceiling height; windows overlooking a neighbour; a design out of character; a substandard structure.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "c-refusal", kind: "criterion", verbatim: "Valid detail", marks: 8, contextNote: "• The development would change the front elevation of the dwelling house\n• Defective specifications – e.g. floor – ceiling height\n• Windows could overlook neighbour\n• Design out of character with surrounding buildings\n• Existing structure may be substandard.\nAny other relevant points.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     ],
     taskGroups: [{"sourceCardId":"cons-2012-ol-q7-a","label":"a","marks":12,"rowIds":["a-reason-1","a-reason-2"]},{"sourceCardId":"cons-2012-ol-q7-b","label":"b","marks":30,"rowIds":["b-map","b-notice"]},{"sourceCardId":"cons-2012-ol-q7-c","label":"c","marks":8,"rowIds":["c-refusal"]}],
     sourceMaterial: {
@@ -20907,8 +20907,8 @@ export const CARDS: SecCard[] = [
     questionText: "Show, using notes and neat freehand sketches, a suitable method of jointing the front rail to the leg and discuss why the method of jointing shown is suitable.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "name", kind: "criterion", verbatim: "Name", marks: 4, contextNote: "Such as: a haunched mortise and tenon; a dowel joint.", permittedMarks: [0,1,2,3,4] },
-    { id: "suitability", kind: "criterion", verbatim: "Suitability of joint", marks: 4, contextNote: "Such as, the haunched mortise and tenon: the traditional, strong and sturdy joint for quality work, with a high glue area, resisting twisting; dowels are weaker.", permittedMarks: [0,1,2,3,4] },
+    { id: "name", kind: "criterion", verbatim: "Name", marks: 4, contextNote: "Haunched Mortise and Tenon joint\nDowel Joint\nAny other suitable joint", permittedMarks: [0,1,2,3,4] },
+    { id: "suitability", kind: "criterion", verbatim: "Suitability of joint", marks: 4, contextNote: "Haunched Mortise and Tenon joint\n• This is the most popular and traditional method used\n• It is the method favoured on good quality joinery work\n• It is formed using a mortise on the upper part of the leg\n• A tenon with a haunch is formed on the top rail\n• The mortise is formed with a haunch\n• The joint is strong and sturdy\n• It has a high glue surface area\n• The joint resists twisting and remains stable.\nDowel Joint\n• This is a weak form of joint\n• It is weaker than the Mortise and Tenon joint.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent good fair)", marks: 6, contextNote: "Quality of the sketch of the joint: excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
@@ -20952,7 +20952,7 @@ export const CARDS: SecCard[] = [
     questionText: "It has been decided to restore the tabletop, which has become damaged over time, as shown. Show, using notes and neat freehand sketches, the steps involved in removing the marks and in preparing the tabletop for the application of a new applied finish.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "Such as: the surface cleaned, with paint or varnish remover if needed; sanded with medium to fine glasspaper or an electric sander.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "• The surface is cleaned thoroughly\n• Paint or varnish remover may be used if needed\n• The surface is sanded using medium to fine glasspaper\n• An electric sander may be used", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 6, contextNote: "A second, different step. Such as: deep marks repaired or lightly planed out; steel wool for a smooth finish; cleaned with white spirit and lightly sanded again.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent good fair)", marks: 4, contextNote: "Quality of the sketch: excellent 4, good 3, fair 2.", permittedMarks: [0,2,3,4] },
     ],
@@ -20997,7 +20997,7 @@ export const CARDS: SecCard[] = [
     questionText: "Recommend a suitable applied finish for the tabletop. Describe, using notes and neat freehand sketches, the steps to be followed when applying the recommended finish.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "finish", kind: "criterion", verbatim: "Name of finish", marks: 4, contextNote: "Such as: varnish; wax; oil or Danish oil; lacquer.", permittedMarks: [0,1,2,3,4] },
+    { id: "finish", kind: "criterion", verbatim: "Name of finish", marks: 4, contextNote: "• Varnish\n• Wax\n• Oils / Danish oil\n• Lacquer", permittedMarks: [0,1,2,3,4] },
     { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "A step matching the finish. Such as: varnish applied with a good brush, lightly sanded and a second coat applied; oil applied with a lint-free cloth.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 6, contextNote: "A second, different step. Such as: wax applied in very light layers, dried and buffed, layer by layer; lacquer sprayed on for a high quality finish.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketches (excellent good fair)", marks: 4, contextNote: "Quality of the sketches: excellent 4, good 3, fair 2.", permittedMarks: [0,2,3,4] },
@@ -21043,13 +21043,13 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Show, using notes and neat freehand sketches, a suitable method of jointing the front rail to the leg and discuss why the method of jointing shown is suitable. (b) It has been decided to restore the tabletop, which has become damaged over time, as shown. Show, using notes and neat freehand sketches, the steps involved in removing the marks and in preparing the tabletop for the application of a new applied finish. (c) Recommend a suitable applied finish for the tabletop. Describe, using notes and neat freehand sketches, the steps to be followed when applying the recommended finish.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-name", kind: "criterion", verbatim: "Name", marks: 4, contextNote: "Such as: a haunched mortise and tenon; a dowel joint.", permittedMarks: [0,1,2,3,4] },
-    { id: "a-suitability", kind: "criterion", verbatim: "Suitability of joint", marks: 4, contextNote: "Such as, the haunched mortise and tenon: the traditional, strong and sturdy joint for quality work, with a high glue area, resisting twisting; dowels are weaker.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-name", kind: "criterion", verbatim: "Name", marks: 4, contextNote: "Haunched Mortise and Tenon joint\nDowel Joint\nAny other suitable joint", permittedMarks: [0,1,2,3,4] },
+    { id: "a-suitability", kind: "criterion", verbatim: "Suitability of joint", marks: 4, contextNote: "Haunched Mortise and Tenon joint\n• This is the most popular and traditional method used\n• It is the method favoured on good quality joinery work\n• It is formed using a mortise on the upper part of the leg\n• A tenon with a haunch is formed on the top rail\n• The mortise is formed with a haunch\n• The joint is strong and sturdy\n• It has a high glue surface area\n• The joint resists twisting and remains stable.\nDowel Joint\n• This is a weak form of joint\n• It is weaker than the Mortise and Tenon joint.", permittedMarks: [0,1,2,3,4] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent good fair)", marks: 6, contextNote: "Quality of the sketch of the joint: excellent 6, good 4, fair 2.", permittedMarks: [0,2,4,6] },
-    { id: "b-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "Such as: the surface cleaned, with paint or varnish remover if needed; sanded with medium to fine glasspaper or an electric sander.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "b-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "• The surface is cleaned thoroughly\n• Paint or varnish remover may be used if needed\n• The surface is sanded using medium to fine glasspaper\n• An electric sander may be used", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 6, contextNote: "A second, different step. Such as: deep marks repaired or lightly planed out; steel wool for a smooth finish; cleaned with white spirit and lightly sanded again.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent good fair)", marks: 4, contextNote: "Quality of the sketch: excellent 4, good 3, fair 2.", permittedMarks: [0,2,3,4] },
-    { id: "c-finish", kind: "criterion", verbatim: "Name of finish", marks: 4, contextNote: "Such as: varnish; wax; oil or Danish oil; lacquer.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-finish", kind: "criterion", verbatim: "Name of finish", marks: 4, contextNote: "• Varnish\n• Wax\n• Oils / Danish oil\n• Lacquer", permittedMarks: [0,1,2,3,4] },
     { id: "c-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 6, contextNote: "A step matching the finish. Such as: varnish applied with a good brush, lightly sanded and a second coat applied; oil applied with a lint-free cloth.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "c-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 6, contextNote: "A second, different step. Such as: wax applied in very light layers, dried and buffed, layer by layer; lacquer sprayed on for a high quality finish.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "c-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent good fair)", marks: 4, contextNote: "Quality of the sketches: excellent 4, good 3, fair 2.", permittedMarks: [0,2,3,4] },
@@ -21275,8 +21275,8 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage and one disadvantage of each system of insulation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "cavity", kind: "criterion", verbatim: "Advantage and disadvantage of injecting insulation into the cavity", marks: 5, contextNote: "Such as: less heat loss, quick and economical, with no disturbance inside and the block’s thermal mass kept; but the cavity is bridged, damp may cross it, the holes show and the fill may leave cold spots.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "internal", kind: "criterion", verbatim: "Advantage and disadvantage of fixing internal insulation system", marks: 5, contextNote: "Such as: a better U-value, no change outside and local labour can do it; but rooms lose floor area, the work is disruptive, dusty and dear, and fittings must be moved.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "cavity", kind: "criterion", verbatim: "Advantage and disadvantage of injecting insulation into the cavity", marks: 5, contextNote: "Advantages of injecting the insulation:\n• Insulation within the cavity reduces heat loss\n• The house will be warmer\n• Energy bills are reduced\n• Better U-value\n• There is no interference with the internal surface of the walls or fittings like radiators\n• The floor area remains the same\n• It is an economical method of improving insulation of an existing wall\n• It is quicker\n• Retains the thermal mass of the concrete block as a heat store.\nDisadvantages are:\n• The cavity is bridged – full fill cavity - and this may cause problems in exposed sites\n• Damp may travel across the filled cavity\n• The marks of the holes are visible on the external walls – repainting needed\n• The beads may not fill the cavity completely – cold spots.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "internal", kind: "criterion", verbatim: "Advantage and disadvantage of fixing internal insulation system", marks: 5, contextNote: "Disadvantages of internal insulation:\n• The floor area of the rooms is reduced\n• The installation process is disruptive\n• The installation process takes time and creates dust\n• It is expensive\n• The plasterboard may be easily damaged\n• Lights, switches and fixtures need to be repositioned.\nAdvantages of internal insulation:\n• Improves the insulation and U-value of the external wall\n• The method is widely used and is successful\n• Improves the appearance of some interior walls\n• The surface can be repainted to the owner’s taste\n• This method does not interfere with the outside appearance of the house\n• A specialist company is not needed to carry out the work – local labour cam be used\n• Reduces fossil fuel demand.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -21323,8 +21323,8 @@ export const CARDS: SecCard[] = [
     { id: "a-cavity-sketch", kind: "criterion", verbatim: "Injecting the insulation into the cavity of the external wall - Sketch", marks: 10, contextNote: "The quality of the sketch 6 and a valid detail 4, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     { id: "a-internal-notes", kind: "criterion", verbatim: "Fixing an internal insulation system to the external walls - Notes", marks: 10, contextNote: "A valid description 6 and the type of insulation 4. Such as: 50 × 50 mm treated battens at 400 mm centres with insulation between, a vapour barrier and 12 mm plasterboard with a skim coat; or insulated plasterboard on dabs with mechanical fixings. Cork, wood fibre, sheep’s wool, fibreglass, polystyrene or polyurethane.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"valid-description","verbatim":"valid description","marks":6,"permittedMarks":[0,1,2,3,4,5,6]},{"id":"type-of-insulation","verbatim":"type of insulation","marks":4,"permittedMarks":[0,1,2,3,4]}] },
     { id: "a-internal-sketch", kind: "criterion", verbatim: "Fixing an internal insulation system to the external walls - Sketch", marks: 10, contextNote: "The quality of the sketch 6 and a valid detail 4, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
-    { id: "b-cavity", kind: "criterion", verbatim: "Advantage and disadvantage of injecting insulation into the cavity", marks: 5, contextNote: "Such as: less heat loss, quick and economical, with no disturbance inside and the block’s thermal mass kept; but the cavity is bridged, damp may cross it, the holes show and the fill may leave cold spots.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "b-internal", kind: "criterion", verbatim: "Advantage and disadvantage of fixing internal insulation system", marks: 5, contextNote: "Such as: a better U-value, no change outside and local labour can do it; but rooms lose floor area, the work is disruptive, dusty and dear, and fittings must be moved.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-cavity", kind: "criterion", verbatim: "Advantage and disadvantage of injecting insulation into the cavity", marks: 5, contextNote: "Advantages of injecting the insulation:\n• Insulation within the cavity reduces heat loss\n• The house will be warmer\n• Energy bills are reduced\n• Better U-value\n• There is no interference with the internal surface of the walls or fittings like radiators\n• The floor area remains the same\n• It is an economical method of improving insulation of an existing wall\n• It is quicker\n• Retains the thermal mass of the concrete block as a heat store.\nDisadvantages are:\n• The cavity is bridged – full fill cavity - and this may cause problems in exposed sites\n• Damp may travel across the filled cavity\n• The marks of the holes are visible on the external walls – repainting needed\n• The beads may not fill the cavity completely – cold spots.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-internal", kind: "criterion", verbatim: "Advantage and disadvantage of fixing internal insulation system", marks: 5, contextNote: "Disadvantages of internal insulation:\n• The floor area of the rooms is reduced\n• The installation process is disruptive\n• The installation process takes time and creates dust\n• It is expensive\n• The plasterboard may be easily damaged\n• Lights, switches and fixtures need to be repositioned.\nAdvantages of internal insulation:\n• Improves the insulation and U-value of the external wall\n• The method is widely used and is successful\n• Improves the appearance of some interior walls\n• The surface can be repainted to the owner’s taste\n• This method does not interfere with the outside appearance of the house\n• A specialist company is not needed to carry out the work – local labour cam be used\n• Reduces fossil fuel demand.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2011-ol-q2-a","label":"a","marks":40,"rowIds":["a-cavity-notes","a-cavity-sketch","a-internal-notes","a-internal-sketch"]},{"sourceCardId":"cons-2011-ol-q2-b","label":"b","marks":10,"rowIds":["b-cavity","b-internal"]}],
     sourceMaterial: {
@@ -21412,7 +21412,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of using a mixer shower as shown, which is connected to the system outlined at 3(a) above, rather than an electric power shower.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "Such as: water heated by a renewable, carbon-neutral wood stove, cheaper and better for the environment than an electric shower using fossil-fuel electricity.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "• As wood is renewable and less expensive a mixer shower heated by a wood burning stove is better for the environment and is more economical\n• A wood burning stove is carbon neutral and has a relatively low effect on the CO₂ level in the atmosphere\n• The energy to heat the electric power shower comes from a non-renewable source and adds to the burning of fossil fuels and the emission of greenhouse gasses", permittedMarks: [0,1,2,3,4,5] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 4, contextNote: "A second, different advantage. Such as: cheaper to buy and fit; uses less water; gravity pressure with no pump, using less electricity.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -21458,7 +21458,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-details", kind: "anyN", verbatim: "Details", marks: 35, contextNote: "Any 7 of the above details (5 marks each). Credit the best SEVEN acceptable details at 5 marks each, capped at 35. Marked details: rising main; ballvalve; cold water storage tank; overflow; cold feed to the indirect cylinder; indirect cylinder; expansion pipe; hot water supply to the appliances; cold supply from the tank to the appliances; valves; insulation to the tank, cylinder and pipework; labelling.", group: {"claimMax":7,"perOption":5,"options":["Rising main","Ballvalve","Cold water storage tank","Overflow","Cold feed from storage to indirect hot water cylinder","Indirect hot water cylinder","Expansion pipe from indirect hot water cylinder","Hot water supply to appliances","Cold water supply from storage tank to appliances","Valves","Insulation to storage tank, cylinder and pipework","Labelling"]} },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketch, excellent, good or fair, up to 6.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "Such as: water heated by a renewable, carbon-neutral wood stove, cheaper and better for the environment than an electric shower using fossil-fuel electricity.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 5, contextNote: "• As wood is renewable and less expensive a mixer shower heated by a wood burning stove is better for the environment and is more economical\n• A wood burning stove is carbon neutral and has a relatively low effect on the CO₂ level in the atmosphere\n• The energy to heat the electric power shower comes from a non-renewable source and adds to the burning of fossil fuels and the emission of greenhouse gasses", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 4, contextNote: "A second, different advantage. Such as: cheaper to buy and fit; uses less water; gravity pressure with no pump, using less electricity.", permittedMarks: [0,1,2,3,4] },
     ],
     taskGroups: [{"sourceCardId":"cons-2011-ol-q3-a","label":"a","marks":41,"rowIds":["a-details","a-presentation"]},{"sourceCardId":"cons-2011-ol-q3-b","label":"b","marks":9,"rowIds":["b-advantage-1","b-advantage-2"]}],
@@ -21503,7 +21503,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and neat freehand sketches, show one method of fixing the overhead cabinets to a concrete block wall so that they are both level and secure.",
     tariffModel: {"kind":"fixed"}, totalMarks: 18,
     rows: [
-    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "Such as: a chipboard, MDF or solid wood strip inside the top of the unit, drilled for at least two screws; or steel or plastic angle brackets.", permittedMarks: [0,1,2,3,4] },
+    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "• A strip of chipboard MDF or solid wood is fitted within the unit at the top to take the screws\n• Drill a minimum of two holes in this strip to take suitable screws\n• The brackets may be of steel or strong plastic\nAny other suitable method may be used.", permittedMarks: [0,1,2,3,4] },
     { id: "description-2", kind: "criterion", verbatim: "Valid description two", marks: 4, contextNote: "A second, different step. Such as: a level line about 500 mm above the worktop with a temporary straight edge to rest the cabinet on; holes marked, bored and plugged; the cabinet screwed in place and caps fitted.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketch, excellent, good or fair, up to 6.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "detail", kind: "criterion", verbatim: "Valid detail", marks: 4, contextNote: "A valid detail on the sketch, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
@@ -21549,7 +21549,7 @@ export const CARDS: SecCard[] = [
     questionText: "A solid wood floor is to be fitted on the existing concrete floor. Using notes and neat freehand sketches show one method of fitting the wooden floor. Recommend a wood suitable for a kitchen floor and give two reasons for your choice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 24,
     rows: [
-    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "Such as: the concrete cleaned and levelled with compound; a straight edge fixed on a centre line as a base line.", permittedMarks: [0,1,2,3,4] },
+    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "• The concrete floor is cleaned of all dust\n• Any unevenness is filled with a levelling compound\n• Locate the centre line of the floor or a straight line parallel to a wall\n• Securely fix a straight edge in place\n• This will act as a base line from which to work", permittedMarks: [0,1,2,3,4] },
     { id: "description-2", kind: "criterion", verbatim: "Valid description two", marks: 4, contextNote: "A second, different step. Such as: the strips glued to the concrete with staggered joints and a 10–15 mm expansion gap round the edge; pre-finished, or varnished or oiled.", permittedMarks: [0,1,2,3,4] },
     { id: "sketch", kind: "criterion", verbatim: "Fitting the wooden floor to the existing concrete floor - Sketch", marks: 10, contextNote: "The quality of the sketch, up to 6, and a valid detail 4.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     { id: "wood", kind: "criterion", verbatim: "Name of wood", marks: 2, contextNote: "Such as: maple; oak; ash; pine.", permittedMarks: [0,1,2] },
@@ -21596,7 +21596,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of locating the sink, cooker and fridge in the positions shown in the sketch.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 4, contextNote: "Such as: a work triangle that cuts walking while cooking; worktop space beside the sink and cooker.", permittedMarks: [0,1,2,3,4] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 4, contextNote: "• The location of the sink, cooker and fridge forms a work triangle\n• The amount of walking is reduced when cooking\n• There is adequate worktop space next to the sink and cooker", permittedMarks: [0,1,2,3,4] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 4, contextNote: "A second, different advantage. Such as: the extractor removes steam from the cooking area; the sink at the window with a view, light and ventilation.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -21640,16 +21640,16 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Using notes and neat freehand sketches, show one method of fixing the overhead cabinets to a concrete block wall so that they are both level and secure. (b) A solid wood floor is to be fitted on the existing concrete floor. Using notes and neat freehand sketches show one method of fitting the wooden floor. Recommend a wood suitable for a kitchen floor and give two reasons for your choice. (c) Discuss two advantages of locating the sink, cooker and fridge in the positions shown in the sketch.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "Such as: a chipboard, MDF or solid wood strip inside the top of the unit, drilled for at least two screws; or steel or plastic angle brackets.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "• A strip of chipboard MDF or solid wood is fitted within the unit at the top to take the screws\n• Drill a minimum of two holes in this strip to take suitable screws\n• The brackets may be of steel or strong plastic\nAny other suitable method may be used.", permittedMarks: [0,1,2,3,4] },
     { id: "a-description-2", kind: "criterion", verbatim: "Valid description two", marks: 4, contextNote: "A second, different step. Such as: a level line about 500 mm above the worktop with a temporary straight edge to rest the cabinet on; holes marked, bored and plugged; the cabinet screwed in place and caps fitted.", permittedMarks: [0,1,2,3,4] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketch, excellent, good or fair, up to 6.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-detail", kind: "criterion", verbatim: "Valid detail", marks: 4, contextNote: "A valid detail on the sketch, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
-    { id: "b-description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "Such as: the concrete cleaned and levelled with compound; a straight edge fixed on a centre line as a base line.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "• The concrete floor is cleaned of all dust\n• Any unevenness is filled with a levelling compound\n• Locate the centre line of the floor or a straight line parallel to a wall\n• Securely fix a straight edge in place\n• This will act as a base line from which to work", permittedMarks: [0,1,2,3,4] },
     { id: "b-description-2", kind: "criterion", verbatim: "Valid description two", marks: 4, contextNote: "A second, different step. Such as: the strips glued to the concrete with staggered joints and a 10–15 mm expansion gap round the edge; pre-finished, or varnished or oiled.", permittedMarks: [0,1,2,3,4] },
     { id: "b-sketch", kind: "criterion", verbatim: "Fitting the wooden floor to the existing concrete floor - Sketch", marks: 10, contextNote: "The quality of the sketch, up to 6, and a valid detail 4.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     { id: "b-wood", kind: "criterion", verbatim: "Name of wood", marks: 2, contextNote: "Such as: maple; oak; ash; pine.", permittedMarks: [0,1,2] },
     { id: "b-reasons", kind: "criterion", verbatim: "Two reasons", marks: 4, contextNote: "Two reasons matching the wood, 2 each. Such as, oak: hard, durable and attractive; maple: close grained and hard wearing; pine: cheaper, renewable and easily sanded.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 4, contextNote: "Such as: a work triangle that cuts walking while cooking; worktop space beside the sink and cooker.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 4, contextNote: "• The location of the sink, cooker and fridge forms a work triangle\n• The amount of walking is reduced when cooking\n• There is adequate worktop space next to the sink and cooker", permittedMarks: [0,1,2,3,4] },
     { id: "c-advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 4, contextNote: "A second, different advantage. Such as: the extractor removes steam from the cooking area; the sink at the window with a view, light and ventilation.", permittedMarks: [0,1,2,3,4] },
     ],
     taskGroups: [{"sourceCardId":"cons-2011-ol-q4-a","label":"a","marks":18,"rowIds":["a-description-1","a-description-2","a-presentation","a-detail"]},{"sourceCardId":"cons-2011-ol-q4-b","label":"b","marks":24,"rowIds":["b-description-1","b-description-2","b-sketch","b-wood","b-reasons"]},{"sourceCardId":"cons-2011-ol-q4-c","label":"c","marks":8,"rowIds":["c-advantage-1","c-advantage-2"]}],
@@ -21738,7 +21738,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show on your drawing one design detail which will ensure that the stairs does not creak when in use.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "detail", kind: "criterion", verbatim: "Valid design detail", marks: 4, contextNote: "Such as: vertical wedges behind the risers and horizontal wedges under the treads; glue blocks between the risers and treads and the treads and string; threaded bars holding the strings together.", permittedMarks: [0,1,2,3,4] },
+    { id: "detail", kind: "criterion", verbatim: "Valid design detail", marks: 4, contextNote: "• Vertical wedges fitted behind the risers - (b1)\n• Horizontal wedges fitted beneath the treads - (b1)\n• Glue blocks fitted to the risers and treads - (b2)\n• Threaded bars to hold strings together.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Draughting, accuracy and scale (excellent, good, fair)", marks: 6, contextNote: "Draughting, accuracy and scale of the whole section, excellent, good or fair, up to 6. The scheme prints this band after the part (b) row.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
@@ -21784,7 +21784,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-details", kind: "anyN", verbatim: "Details", marks: 35, contextNote: "Any 7 of the above details (5 marks each). Credit the best SEVEN acceptable details at 5 marks each, capped at 35. Marked details: string 250 × 44 mm; treads with 2R + G between 550 and 700 mm and a going of at least 220 mm; a nosing of at least 16 mm; risers of at most 220 mm; wedges; glue blocks; the joint between tread and riser; the pitch line; the bottom three steps.", group: {"claimMax":7,"perOption":5,"options":["String 250 × 44 mm","Treads 2R + G between 550 mm and 700 mm. Going minimum 220 mm.","Nosing 16 mm minimum","Risers 2R + G between 550 mm and 700 mm. Maximum 220 mm.","Glue blocks","Joint between tread and riser","Pitch line","Bottom three steps"]} },
     { id: "a-sizes", kind: "criterion", verbatim: "Typical sizes", marks: 5, contextNote: "Typical sizes of the string, treads and risers.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "b-detail", kind: "criterion", verbatim: "Valid design detail", marks: 4, contextNote: "Such as: vertical wedges behind the risers and horizontal wedges under the treads; glue blocks between the risers and treads and the treads and string; threaded bars holding the strings together.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-detail", kind: "criterion", verbatim: "Valid design detail", marks: 4, contextNote: "• Vertical wedges fitted behind the risers - (b1)\n• Horizontal wedges fitted beneath the treads - (b1)\n• Glue blocks fitted to the risers and treads - (b2)\n• Threaded bars to hold strings together.", permittedMarks: [0,1,2,3,4] },
     { id: "b-presentation", kind: "criterion", verbatim: "Draughting, accuracy and scale (excellent, good, fair)", marks: 6, contextNote: "Draughting, accuracy and scale of the whole section, excellent, good or fair, up to 6. The scheme prints this band after the part (b) row.", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2011-ol-q5-a","label":"a","marks":40,"rowIds":["a-details","a-sizes"]},{"sourceCardId":"cons-2011-ol-q5-b","label":"b","marks":10,"rowIds":["b-detail","b-presentation"]}],
@@ -21965,7 +21965,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and neat freehand sketches show the pipework necessary to pump the rainwater from the underground storage tank to the tank in the attic. Label the components and give their typical sizes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 31,
     rows: [
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 5, contextNote: "Such as: filtered rainwater flows from the eaves gutter to the underground tank, with an overflow to the drains or a soakaway.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 5, contextNote: "• Rainwater which is filtered flows from the eave gutter into the underground storage tank\n• Overflow pipe takes excess rainwater from the storage tank to surface water drains or soakway", permittedMarks: [0,1,2,3,4,5] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 5, contextNote: "A second, different detail. Such as: a submersible pump with a floating intake filter pumps to the attic tank under a control panel, with a mains top-up when the rainwater is low.", permittedMarks: [0,1,2,3,4,5] },
     { id: "sketch", kind: "anyN", verbatim: "Details", marks: 15, contextNote: "Any 3 of the above details (5 marks each). The best three sketch details, 5 each, capped at 15: an underground tank of 2500–6500 litres; a pump with power supply, 12 mm suction pipe and floating filter; a 12 mm rainwater pipe to the control panel and attic tank; the control panel; a 12 mm mains top-up pipe; an attic tank of at least 230 litres with ball valve and 22 mm overflow; labels; typical sizes.", group: {"claimMax":3,"perOption":5,"options":["Valid detail one","Valid detail two","Underground rainwater storage tank, 2500 to 6500 litres","Pump with power supply, 12 mm suction pipe and floating filter","Rainwater pipe 12 mm to system control panel and tank in the attic","System control panel","Mains water top-up pipe to control panel and to tank in the attic 12 mm","Tank in the attic 230 litres min, ball valve and overflow pipe 22 mm","Labels to diagram","Typical sizes of components"]} },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketch, excellent, good or fair, up to 6.", permittedMarks: [0,1,2,3,4,5,6] },
@@ -22056,7 +22056,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one reason why the rainwater is stored in a separate storage tank in the attic.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "reason", kind: "criterion", verbatim: "Valid reason", marks: 4, contextNote: "Such as: rainwater is not drinkable and may contain micro-organisms or be stagnant, so untreated rainwater cannot mix with treated mains water; it is used only for the toilet and washing machine.", permittedMarks: [0,1,2,3,4] },
+    { id: "reason", kind: "criterion", verbatim: "Valid reason", marks: 4, contextNote: "• Rainwater contains micro organisms\n• Cannot mix untreated rainwater with treated mains water\n• Used only for toilet, washing machine - internally.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -22099,14 +22099,14 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Using notes and neat freehand sketches show the pipework necessary to pump the rainwater from the underground storage tank to the tank in the attic. Label the components and give their typical sizes. (b) Stored rainwater may be used in both a toilet and a washing machine. Show, using notes and neat freehand sketches, the pipework necessary to connect one of these appliances to the storage tank in the attic. Show the necessary valves. (c) Discuss one reason why the rainwater is stored in a separate storage tank in the attic.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 5, contextNote: "Such as: filtered rainwater flows from the eaves gutter to the underground tank, with an overflow to the drains or a soakaway.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "a-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 5, contextNote: "• Rainwater which is filtered flows from the eave gutter into the underground storage tank\n• Overflow pipe takes excess rainwater from the storage tank to surface water drains or soakway", permittedMarks: [0,1,2,3,4,5] },
     { id: "a-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 5, contextNote: "A second, different detail. Such as: a submersible pump with a floating intake filter pumps to the attic tank under a control panel, with a mains top-up when the rainwater is low.", permittedMarks: [0,1,2,3,4,5] },
     { id: "a-sketch", kind: "anyN", verbatim: "Details", marks: 15, contextNote: "Any 3 of the above details (5 marks each). The best three sketch details, 5 each, capped at 15: an underground tank of 2500–6500 litres; a pump with power supply, 12 mm suction pipe and floating filter; a 12 mm rainwater pipe to the control panel and attic tank; the control panel; a 12 mm mains top-up pipe; an attic tank of at least 230 litres with ball valve and 22 mm overflow; labels; typical sizes.", group: {"claimMax":3,"perOption":5,"options":["Valid detail one","Valid detail two","Underground rainwater storage tank, 2500 to 6500 litres","Pump with power supply, 12 mm suction pipe and floating filter","Rainwater pipe 12 mm to system control panel and tank in the attic","System control panel","Mains water top-up pipe to control panel and to tank in the attic 12 mm","Tank in the attic 230 litres min, ball valve and overflow pipe 22 mm","Labels to diagram","Typical sizes of components"]} },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketch, excellent, good or fair, up to 6.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-note", kind: "criterion", verbatim: "Valid detail", marks: 5, contextNote: "For either appliance. Such as: a pipe from the attic rainwater tank to the toilet or washing machine, with a gate valve to the toilet or an isolating valve to the washing machine for repairs.", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketch, excellent, good or fair, up to 6.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-annotation", kind: "criterion", verbatim: "Valid annotation/note for pipework", marks: 4, contextNote: "A valid annotation of the pipework, stop valve and connection, as in the scheme’s model sketch.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-reason", kind: "criterion", verbatim: "Valid reason", marks: 4, contextNote: "Such as: rainwater is not drinkable and may contain micro-organisms or be stagnant, so untreated rainwater cannot mix with treated mains water; it is used only for the toilet and washing machine.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-reason", kind: "criterion", verbatim: "Valid reason", marks: 4, contextNote: "• Rainwater contains micro organisms\n• Cannot mix untreated rainwater with treated mains water\n• Used only for toilet, washing machine - internally.", permittedMarks: [0,1,2,3,4] },
     ],
     taskGroups: [{"sourceCardId":"cons-2011-ol-q7-a","label":"a","marks":31,"rowIds":["a-detail-1","a-detail-2","a-sketch","a-presentation"]},{"sourceCardId":"cons-2011-ol-q7-b","label":"b","marks":15,"rowIds":["b-note","b-presentation","b-annotation"]},{"sourceCardId":"cons-2011-ol-q7-c","label":"c","marks":4,"rowIds":["c-reason"]}],
     sourceMaterial: {
@@ -22192,7 +22192,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss, with the aid of notes and neat freehand sketches, one design feature that makes the seat suitable for outdoor use.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "feature", kind: "criterion", verbatim: "Valid design feature", marks: 5, contextNote: "Such as: narrow, spaced slats so water drains off; a curved top rail that sheds water; narrow planks that resist splitting and warping; spacing that eases maintenance.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "feature", kind: "criterion", verbatim: "Valid design feature", marks: 5, contextNote: "• The seat is formed using narrow strips of wood and this allows the water to drain off easily\n• The curved top rail looks good and is easy to maintain and sheds the water easily\n• The spacing of all members makes it easy for future maintenance\n• Narrow planks reduces splitting and warping", permittedMarks: [0,1,2,3,4,5] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketch, excellent, good or fair, up to 6.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "details", kind: "criterion", verbatim: "Valid details", marks: 4, contextNote: "Valid details on the sketch, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -22237,7 +22237,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show using notes and neat freehand sketches, a suitable method of jointing the arm rest to the back leg and discuss why the method of jointing shown is suitable.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "joint", kind: "criterion", verbatim: "Valid details", marks: 5, contextNote: "Such as: a mortise and tenon, or a double tenon for strength, wedged, with a high glue area and waterproof glue — suitable outdoors.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "joint", kind: "criterion", verbatim: "Valid details", marks: 5, contextNote: "• The mortise and tenon joint is most suitable\n• A double tenon would strengthen the joint\n• There is a high glue contact area\n• The joint is suitable for outside use\n• Joint can be wedged for further strength\n• Water proof type glue is be used giving good adhesion.\nAny other suitable joint", permittedMarks: [0,1,2,3,4,5] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketch of the joint, excellent, good or fair, up to 6.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "details", kind: "criterion", verbatim: "Valid details", marks: 4, contextNote: "Valid details on the sketch, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -22282,8 +22282,8 @@ export const CARDS: SecCard[] = [
     questionText: "Recommend a suitable applied finish for the garden seat. Describe using notes and freehand sketches, the steps to be followed when preparing the surface of the wood and applying the recommended finish to the garden seat.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "finish", kind: "criterion", verbatim: "Recommended finish", marks: 5, contextNote: "Such as: paint; varnish; stain; Danish oil; any suitable waterproof finish.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail 1", marks: 6, contextNote: "Such as: the surface cleaned, sanded with medium to fine glasspaper, cleaned with white spirit and lightly sanded again.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "finish", kind: "criterion", verbatim: "Recommended finish", marks: 5, contextNote: "• Paint, varnish, stain or Danish oil\n• Any other suitable waterproof finish", permittedMarks: [0,1,2,3,4,5] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail 1", marks: 6, contextNote: "• The surface is cleaned thoroughly\n• The surface is sanded using medium to fine glasspaper\n• The surface is then cleaned using white spirits\n• A further light sanding is carried out before applying the chosen finish", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail 2", marks: 6, contextNote: "A step matching the finish. Such as: primer, undercoat and two coats of gloss with sanding between; or two coats of varnish or stain with a light sanding; or Danish oil in coats with a lint-free cloth.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 3, contextNote: "Quality of the sketches: excellent 3, good 2, fair 1.", permittedMarks: [0,1,2,3] },
     ],
@@ -22328,14 +22328,14 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss, with the aid of notes and neat freehand sketches, one design feature that makes the seat suitable for outdoor use. (b) Show using notes and neat freehand sketches, a suitable method of jointing the arm rest to the back leg and discuss why the method of jointing shown is suitable. (c) Recommend a suitable applied finish for the garden seat. Describe using notes and freehand sketches, the steps to be followed when preparing the surface of the wood and applying the recommended finish to the garden seat.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-feature", kind: "criterion", verbatim: "Valid design feature", marks: 5, contextNote: "Such as: narrow, spaced slats so water drains off; a curved top rail that sheds water; narrow planks that resist splitting and warping; spacing that eases maintenance.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "a-feature", kind: "criterion", verbatim: "Valid design feature", marks: 5, contextNote: "• The seat is formed using narrow strips of wood and this allows the water to drain off easily\n• The curved top rail looks good and is easy to maintain and sheds the water easily\n• The spacing of all members makes it easy for future maintenance\n• Narrow planks reduces splitting and warping", permittedMarks: [0,1,2,3,4,5] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketch, excellent, good or fair, up to 6.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "a-details", kind: "criterion", verbatim: "Valid details", marks: 4, contextNote: "Valid details on the sketch, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
-    { id: "b-joint", kind: "criterion", verbatim: "Valid details", marks: 5, contextNote: "Such as: a mortise and tenon, or a double tenon for strength, wedged, with a high glue area and waterproof glue — suitable outdoors.", permittedMarks: [0,1,2,3,4,5] },
+    { id: "b-joint", kind: "criterion", verbatim: "Valid details", marks: 5, contextNote: "• The mortise and tenon joint is most suitable\n• A double tenon would strengthen the joint\n• There is a high glue contact area\n• The joint is suitable for outside use\n• Joint can be wedged for further strength\n• Water proof type glue is be used giving good adhesion.\nAny other suitable joint", permittedMarks: [0,1,2,3,4,5] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketch of the joint, excellent, good or fair, up to 6.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "b-details", kind: "criterion", verbatim: "Valid details", marks: 4, contextNote: "Valid details on the sketch, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-finish", kind: "criterion", verbatim: "Recommended finish", marks: 5, contextNote: "Such as: paint; varnish; stain; Danish oil; any suitable waterproof finish.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "c-detail-1", kind: "criterion", verbatim: "Valid detail 1", marks: 6, contextNote: "Such as: the surface cleaned, sanded with medium to fine glasspaper, cleaned with white spirit and lightly sanded again.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "c-finish", kind: "criterion", verbatim: "Recommended finish", marks: 5, contextNote: "• Paint, varnish, stain or Danish oil\n• Any other suitable waterproof finish", permittedMarks: [0,1,2,3,4,5] },
+    { id: "c-detail-1", kind: "criterion", verbatim: "Valid detail 1", marks: 6, contextNote: "• The surface is cleaned thoroughly\n• The surface is sanded using medium to fine glasspaper\n• The surface is then cleaned using white spirits\n• A further light sanding is carried out before applying the chosen finish", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "c-detail-2", kind: "criterion", verbatim: "Valid detail 2", marks: 6, contextNote: "A step matching the finish. Such as: primer, undercoat and two coats of gloss with sanding between; or two coats of varnish or stain with a light sanding; or Danish oil in coats with a lint-free cloth.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "c-presentation", kind: "criterion", verbatim: "Quality of sketches (excellent, good, fair)", marks: 3, contextNote: "Quality of the sketches: excellent 3, good 2, fair 1.", permittedMarks: [0,1,2,3] },
     ],
@@ -22426,7 +22426,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show on your drawing the typical design detailing to prevent a thermal/cold bridge at the junction of the concrete floor and the external wall.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "cold-bridge", kind: "criterion", verbatim: "Design detail to prevent a thermal/cold bridge at the junction of the concrete floor and the external wall", marks: 3, contextNote: "Such as: an inner leaf of thermal blocks from the foundation to floor level; the cavity insulation overlapping the floor insulation; perimeter insulation at floor level; a flexible seal between wall and floor.", permittedMarks: [0,1,2,3] },
+    { id: "cold-bridge", kind: "criterion", verbatim: "Design detail to prevent a thermal/cold bridge at the junction of the concrete floor and the external wall", marks: 3, contextNote: "• Inner leaf built with thermal blocks k value - 0.20 W/m/K - from foundation to floor level- b\n• Cavity insulation overlaps floor insulation - b1\n• Insert perimeter insulation at floor level - b2\n• Flexible seal between wall and floor", permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -22472,7 +22472,7 @@ export const CARDS: SecCard[] = [
     { id: "a-details", kind: "anyN", verbatim: "Details", marks: 35, contextNote: "Any 7 of the above details (5 marks each). Credit the best SEVEN acceptable details at 5 marks each, capped at 35. Marked details: 19 mm render and 13 mm plaster; 100 mm outer leaf; DPC; 50 mm residual cavity; wall tie; 100 mm insulation; 100 mm inner leaf; 120 × 20 mm skirting; 20 mm quarry tiles sealed at the wall; 150 mm concrete floor; 150 mm floor insulation; DPM or radon barrier; hardcore and sand blinding; concrete fill or foundation blocks; reinforced concrete foundation.", group: {"claimMax":7,"perOption":5,"options":["19 mm external render and 13 mm internal plaster","100 mm concrete block outer leaf","D.P.C","50 mm residual cavity","Wall tie","100 mm thermal insulation","100mm concrete block inner leaf","Skirting board 120 x 20 mm","20 mm quarry tiles with seal between wall and floor","150 mm concrete floor","150 mm floor insulation","D.P.M. /radon barrier","Hardcore and sand blinding","Concrete fill / foundation blocks","Reinforced concrete foundation"]} },
     { id: "a-dimensions", kind: "criterion", verbatim: "Any four typical dimensions", marks: 4, contextNote: "Typical sizes of four main components, 1 each.", permittedMarks: [0,1,2,3,4] },
     { id: "a-presentation", kind: "criterion", verbatim: "Draughting, accuracy and scale (excellent, good, fair)", marks: 8, contextNote: "Draughting, accuracy and scale of the section, excellent, good or fair, up to 8.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
-    { id: "b-cold-bridge", kind: "criterion", verbatim: "Design detail to prevent a thermal/cold bridge at the junction of the concrete floor and the external wall", marks: 3, contextNote: "Such as: an inner leaf of thermal blocks from the foundation to floor level; the cavity insulation overlapping the floor insulation; perimeter insulation at floor level; a flexible seal between wall and floor.", permittedMarks: [0,1,2,3] },
+    { id: "b-cold-bridge", kind: "criterion", verbatim: "Design detail to prevent a thermal/cold bridge at the junction of the concrete floor and the external wall", marks: 3, contextNote: "• Inner leaf built with thermal blocks k value - 0.20 W/m/K - from foundation to floor level- b\n• Cavity insulation overlaps floor insulation - b1\n• Insert perimeter insulation at floor level - b2\n• Flexible seal between wall and floor", permittedMarks: [0,1,2,3] },
     ],
     taskGroups: [{"sourceCardId":"cons-2010-ol-q1-a","label":"a","marks":47,"rowIds":["a-details","a-dimensions","a-presentation"]},{"sourceCardId":"cons-2010-ol-q1-b","label":"b","marks":3,"rowIds":["b-cold-bridge"]}],
     sourceMaterial: {
@@ -22516,9 +22516,9 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and neat freehand sketches, describe the procedures to be followed when injecting the insulation into the cavity. Specify the type of insulation to be used.",
     tariffModel: {"kind":"fixed"}, totalMarks: 21,
     rows: [
-    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "Such as: carried out by a specialist company registered with SEAI; 22 mm holes drilled through the outer leaf at 800 mm horizontally and 1350 mm vertically, with extra holes at cills and heads.", permittedMarks: [0,1,2,3,4] },
+    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "• This operation is carried out by specialist companies registered with SEAI and specialise in insulation of houses.\n• Holes of 22mm diameter are drilled through the external leaf\n• These holes are spaced at 800mm horizontally and at 1350mm vertically\n• Extra holes are drilled beneath window cills and above window and door heads. This is to ensure proper filling of the cavity", permittedMarks: [0,1,2,3,4] },
     { id: "description-2", kind: "criterion", verbatim: "Valid description two", marks: 4, contextNote: "A second, different step. Such as: polystyrene beads pumped in with a light glue that sets them solid; the holes filled and blended with the external finish.", permittedMarks: [0,1,2,3,4] },
-    { id: "insulation", kind: "criterion", verbatim: "Type of insulation", marks: 4, contextNote: "Such as: polystyrene beads.", permittedMarks: [0,1,2,3,4] },
+    { id: "insulation", kind: "criterion", verbatim: "Type of insulation", marks: 4, contextNote: "• The insulation in the form of polystyrene bead is then pumped into the cavity", permittedMarks: [0,1,2,3,4] },
     { id: "detail", kind: "criterion", verbatim: "Valid detail", marks: 4, contextNote: "A valid detail on the sketch, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 5, contextNote: "Quality of the sketch, excellent, good or fair, up to 5.", permittedMarks: [0,1,2,3,4,5] },
     ],
@@ -22563,8 +22563,8 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one advantage and one disadvantage of this method of cavity insulation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "advantage", kind: "criterion", verbatim: "One advantage", marks: 4, contextNote: "Such as: less heat loss and lower bills; no interference inside; the floor area unchanged; economical.", permittedMarks: [0,1,2,3,4] },
-    { id: "disadvantage", kind: "criterion", verbatim: "One disadvantage", marks: 4, contextNote: "Such as: the cavity is bridged, a problem on exposed sites; damp may cross it; the holes show; the beads may not fill it completely.", permittedMarks: [0,1,2,3,4] },
+    { id: "advantage", kind: "criterion", verbatim: "One advantage", marks: 4, contextNote: "• Reduces the heat loss through walls\n• The house will be warmer and energy bills are reduced\n• Higher U-value\n• No interference with the internal surface of the walls, radiators, sockets etc.\n• The floor area remains the same\n• It is an economical method of improving insulation of an existing wall.", permittedMarks: [0,1,2,3,4] },
+    { id: "disadvantage", kind: "criterion", verbatim: "One disadvantage", marks: 4, contextNote: "• The cavity is bridged and this may cause problems in exposed sites\n• Damp may travel across the filled cavity\n• The marks of the holes are visible on the external walls\n• The beads may not fill the cavity completely", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -22607,10 +22607,10 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and neat freehand sketches, show how the attic is to be insulated and include the insulation to the water storage tank. Specify the insulation material for the attic and give its typical thickness.",
     tariffModel: {"kind":"fixed"}, totalMarks: 21,
     rows: [
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: glass fibre quilt, 100 mm between the joists and 200–300 mm across them, with a vapour barrier on the warm side and ventilation above.", permittedMarks: [0,1,2,3,4] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "• Placing quilt - fibre glass between and over the joists\n• 100mm is placed between the joists\n• 200 - 300mm is then place at right angles and on top of the joists\n• A vapour barrier should be placed on the warm side of the insulation\n• The attic should be ventilated above the insulation", permittedMarks: [0,1,2,3,4] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different detail. Such as: the tank insulated on the sides and top but not underneath, with 65–100 mm polystyrene board; the pipes in pipe sections; or blown insulation by a specialist.", permittedMarks: [0,1,2,3,4] },
-    { id: "insulation", kind: "criterion", verbatim: "Type of insulation", marks: 4, contextNote: "Such as: glass fibre, sheep’s wool, rockwool or cork quilt; blown glass, mineral or cellulose fibre; polystyrene board.", permittedMarks: [0,1,2,3,4] },
-    { id: "thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 4, contextNote: "Such as: 100 mm between the joists and 200–300 mm over them.", permittedMarks: [0,1,2,3,4] },
+    { id: "insulation", kind: "criterion", verbatim: "Type of insulation", marks: 4, contextNote: "• Placing quilt - fibre glass between and over the joists\n• Other quilt types that may be used are: sheep wool, rockwool, cork board\n• The materials used are shredded glass fibre, mineral fibre or cellulose fibre\n• Expanded polystyrene board may be used\n• Extruded polystyrene board may be used", permittedMarks: [0,1,2,3,4] },
+    { id: "thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 4, contextNote: "• 100mm is placed between the joists\n• 200 - 300mm is then place at right angles and on top of the joists", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 5, contextNote: "Quality of the sketch, excellent, good or fair, up to 5.", permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -22654,17 +22654,17 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Using notes and neat freehand sketches, describe the procedures to be followed when injecting the insulation into the cavity. Specify the type of insulation to be used. (b) Discuss one advantage and one disadvantage of this method of cavity insulation. (c) Using notes and neat freehand sketches, show how the attic is to be insulated and include the insulation to the water storage tank. Specify the insulation material for the attic and give its typical thickness.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "Such as: carried out by a specialist company registered with SEAI; 22 mm holes drilled through the outer leaf at 800 mm horizontally and 1350 mm vertically, with extra holes at cills and heads.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "• This operation is carried out by specialist companies registered with SEAI and specialise in insulation of houses.\n• Holes of 22mm diameter are drilled through the external leaf\n• These holes are spaced at 800mm horizontally and at 1350mm vertically\n• Extra holes are drilled beneath window cills and above window and door heads. This is to ensure proper filling of the cavity", permittedMarks: [0,1,2,3,4] },
     { id: "a-description-2", kind: "criterion", verbatim: "Valid description two", marks: 4, contextNote: "A second, different step. Such as: polystyrene beads pumped in with a light glue that sets them solid; the holes filled and blended with the external finish.", permittedMarks: [0,1,2,3,4] },
-    { id: "a-insulation", kind: "criterion", verbatim: "Type of insulation", marks: 4, contextNote: "Such as: polystyrene beads.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-insulation", kind: "criterion", verbatim: "Type of insulation", marks: 4, contextNote: "• The insulation in the form of polystyrene bead is then pumped into the cavity", permittedMarks: [0,1,2,3,4] },
     { id: "a-detail", kind: "criterion", verbatim: "Valid detail", marks: 4, contextNote: "A valid detail on the sketch, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 5, contextNote: "Quality of the sketch, excellent, good or fair, up to 5.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "b-advantage", kind: "criterion", verbatim: "One advantage", marks: 4, contextNote: "Such as: less heat loss and lower bills; no interference inside; the floor area unchanged; economical.", permittedMarks: [0,1,2,3,4] },
-    { id: "b-disadvantage", kind: "criterion", verbatim: "One disadvantage", marks: 4, contextNote: "Such as: the cavity is bridged, a problem on exposed sites; damp may cross it; the holes show; the beads may not fill it completely.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "Such as: glass fibre quilt, 100 mm between the joists and 200–300 mm across them, with a vapour barrier on the warm side and ventilation above.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-advantage", kind: "criterion", verbatim: "One advantage", marks: 4, contextNote: "• Reduces the heat loss through walls\n• The house will be warmer and energy bills are reduced\n• Higher U-value\n• No interference with the internal surface of the walls, radiators, sockets etc.\n• The floor area remains the same\n• It is an economical method of improving insulation of an existing wall.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-disadvantage", kind: "criterion", verbatim: "One disadvantage", marks: 4, contextNote: "• The cavity is bridged and this may cause problems in exposed sites\n• Damp may travel across the filled cavity\n• The marks of the holes are visible on the external walls\n• The beads may not fill the cavity completely", permittedMarks: [0,1,2,3,4] },
+    { id: "c-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 4, contextNote: "• Placing quilt - fibre glass between and over the joists\n• 100mm is placed between the joists\n• 200 - 300mm is then place at right angles and on top of the joists\n• A vapour barrier should be placed on the warm side of the insulation\n• The attic should be ventilated above the insulation", permittedMarks: [0,1,2,3,4] },
     { id: "c-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 4, contextNote: "A second, different detail. Such as: the tank insulated on the sides and top but not underneath, with 65–100 mm polystyrene board; the pipes in pipe sections; or blown insulation by a specialist.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-insulation", kind: "criterion", verbatim: "Type of insulation", marks: 4, contextNote: "Such as: glass fibre, sheep’s wool, rockwool or cork quilt; blown glass, mineral or cellulose fibre; polystyrene board.", permittedMarks: [0,1,2,3,4] },
-    { id: "c-thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 4, contextNote: "Such as: 100 mm between the joists and 200–300 mm over them.", permittedMarks: [0,1,2,3,4] },
+    { id: "c-insulation", kind: "criterion", verbatim: "Type of insulation", marks: 4, contextNote: "• Placing quilt - fibre glass between and over the joists\n• Other quilt types that may be used are: sheep wool, rockwool, cork board\n• The materials used are shredded glass fibre, mineral fibre or cellulose fibre\n• Expanded polystyrene board may be used\n• Extruded polystyrene board may be used", permittedMarks: [0,1,2,3,4] },
+    { id: "c-thickness", kind: "criterion", verbatim: "Thickness of insulation", marks: 4, contextNote: "• 100mm is placed between the joists\n• 200 - 300mm is then place at right angles and on top of the joists", permittedMarks: [0,1,2,3,4] },
     { id: "c-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 5, contextNote: "Quality of the sketch, excellent, good or fair, up to 5.", permittedMarks: [0,1,2,3,4,5] },
     ],
     taskGroups: [{"sourceCardId":"cons-2010-ol-q2-a","label":"a","marks":21,"rowIds":["a-description-1","a-description-2","a-insulation","a-detail","a-presentation"]},{"sourceCardId":"cons-2010-ol-q2-b","label":"b","marks":8,"rowIds":["b-advantage","b-disadvantage"]},{"sourceCardId":"cons-2010-ol-q2-c","label":"c","marks":21,"rowIds":["c-detail-1","c-detail-2","c-insulation","c-thickness","c-presentation"]}],
@@ -22753,7 +22753,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two advantages of using a wood burning stove to heat domestic hot water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 4, contextNote: "Such as: wood is renewable and cheaper; modern stoves are highly efficient and designed to heat hot water.", permittedMarks: [0,1,2,3,4] },
+    { id: "advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 4, contextNote: "• Wood is renewable and less expensive\n• Modern wood burning stoves are highly efficient\n• Stoves are designed to heat domestic hot water", permittedMarks: [0,1,2,3,4] },
     { id: "advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 4, contextNote: "A second, different advantage. Such as: nearly carbon neutral as trees re-absorb the CO₂; supplements other heating as fossil fuels dwindle; logs from waste wood or fast-growing willow.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -22799,7 +22799,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-details", kind: "anyN", verbatim: "Details", marks: 36, contextNote: "Any 9 of the above details (4 marks each). Credit the best NINE acceptable details at 4 marks each, capped at 36. Secondary circulation: 15 mm rising main with stop valve; insulated storage tank and ballvalve; 22 mm overflow; 22 mm insulated cold feed to the cylinder; insulated indirect cylinder; 22 mm insulated expansion pipe; 22 mm hot water supply. Primary circulation: 15 mm supply to the expansion tank; insulated expansion tank with ballvalve; 22 mm overflow; 22 mm insulated cold feed; 28 mm primary return; stove and back boiler; 28 mm primary flow; 22 mm insulated expansion pipe; valves.", group: {"claimMax":9,"perOption":4,"options":["15 mm rising main with stop valve","Insulated storage tank and ballvalve","22 mm overflow","22 mm cold feed with insulation from storage tank to hot water cylinder","Insulated indirect hot water cylinder","22 mm hot water supply","Insulated expansion tank with ballvalve","22 mm cold feed with insulation from expansion tank","28 mm primary return","Wood burning stove / back boiler","28 mm primary flow","22 mm expansion pipe with insulation","Valves"]} },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 6, contextNote: "Quality of the sketch, excellent, good or fair, up to 6.", permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 4, contextNote: "Such as: wood is renewable and cheaper; modern stoves are highly efficient and designed to heat hot water.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-advantage-1", kind: "criterion", verbatim: "Advantage one", marks: 4, contextNote: "• Wood is renewable and less expensive\n• Modern wood burning stoves are highly efficient\n• Stoves are designed to heat domestic hot water", permittedMarks: [0,1,2,3,4] },
     { id: "b-advantage-2", kind: "criterion", verbatim: "Advantage two", marks: 4, contextNote: "A second, different advantage. Such as: nearly carbon neutral as trees re-absorb the CO₂; supplements other heating as fossil fuels dwindle; logs from waste wood or fast-growing willow.", permittedMarks: [0,1,2,3,4] },
     ],
     taskGroups: [{"sourceCardId":"cons-2010-ol-q3-a","label":"a","marks":42,"rowIds":["a-details","a-presentation"]},{"sourceCardId":"cons-2010-ol-q3-b","label":"b","marks":8,"rowIds":["b-advantage-1","b-advantage-2"]}],
@@ -22844,7 +22844,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show, using notes and neat freehand sketches, how to ensure that the doorframe is assembled square prior to fitting the door.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 3, contextNote: "Such as: the head joined to the two jambs with rebated butt joints, nailed or screwed.", permittedMarks: [0,1,2,3] },
+    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 3, contextNote: "• The top is joined to the two jambs using a rebated butt joint\n• The head is fitted to the jambs and nailed /screwed together", permittedMarks: [0,1,2,3] },
     { id: "description-2", kind: "criterion", verbatim: "Valid description two", marks: 3, contextNote: "A second, different step. Such as: a corner checked with a large steel square and a brace fixed within the rebate; a cross piece at the bottom holding the width.", permittedMarks: [0,1,2,3] },
     { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 4, contextNote: "A sketch of the squared, braced frame, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 5, contextNote: "Quality of the sketch, excellent, good or fair, up to 5.", permittedMarks: [0,1,2,3,4,5] },
@@ -22890,7 +22890,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show, using notes and neat freehand sketches, how the doorframe is fitted in the block wall.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 3, contextNote: "Such as: the frame placed in the opening against the lintel, the jambs plumb, with the brace and spacer holding it square.", permittedMarks: [0,1,2,3] },
+    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 3, contextNote: "• The door frame is placed in the opening\n• The jambs are fitted plumb with the brace and spacer holding it square\n• The frame is fitted up against the lintel", permittedMarks: [0,1,2,3] },
     { id: "description-2", kind: "criterion", verbatim: "Valid description two", marks: 3, contextNote: "A second, different step. Such as: small wedges to firm it; special screws, rawl bolts, anchor fixings or brackets into the blockwork.", permittedMarks: [0,1,2,3] },
     { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 4, contextNote: "A sketch of the frame fixed in the wall, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 5, contextNote: "Quality of the sketch, excellent, good or fair, up to 5.", permittedMarks: [0,1,2,3,4,5] },
@@ -22937,7 +22937,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
     { id: "hinge", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 5, contextNote: "Quality of the hinge sketch, excellent, good or fair, up to 5.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 3, contextNote: "Such as: a butt hinge; its position and ends marked on the door edge; a marking gauge set to the width and the leaf thickness.", permittedMarks: [0,1,2,3] },
+    { id: "detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 3, contextNote: "• A butt hinge is normally used for this door\n• The position of the hinge is marked on the door edge\n• The width of the hinge is used to set the marking gauge\n• The gauge is also used to mark the thickness of the hinge leaf", permittedMarks: [0,1,2,3] },
     { id: "detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 3, contextNote: "A second, different step. Such as: the waste removed with a sharp bevel-edged chisel, or a router and jig, the trench sloped slightly on the outer edge.", permittedMarks: [0,1,2,3] },
     { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 4, contextNote: "A sketch of the hinge being fitted, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 5, contextNote: "Quality of the sketch, excellent, good or fair, up to 5.", permittedMarks: [0,1,2,3,4,5] },
@@ -22983,16 +22983,16 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Show, using notes and neat freehand sketches, how to ensure that the doorframe is assembled square prior to fitting the door. (b) Show, using notes and neat freehand sketches, how the doorframe is fitted in the block wall. (c) Sketch a suitable hinge for this door and show, using notes and neat freehand sketches, the steps involved in fitting one hinge to the door.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-description-1", kind: "criterion", verbatim: "Valid description one", marks: 3, contextNote: "Such as: the head joined to the two jambs with rebated butt joints, nailed or screwed.", permittedMarks: [0,1,2,3] },
+    { id: "a-description-1", kind: "criterion", verbatim: "Valid description one", marks: 3, contextNote: "• The top is joined to the two jambs using a rebated butt joint\n• The head is fitted to the jambs and nailed /screwed together", permittedMarks: [0,1,2,3] },
     { id: "a-description-2", kind: "criterion", verbatim: "Valid description two", marks: 3, contextNote: "A second, different step. Such as: a corner checked with a large steel square and a brace fixed within the rebate; a cross piece at the bottom holding the width.", permittedMarks: [0,1,2,3] },
     { id: "a-sketch", kind: "criterion", verbatim: "Sketch", marks: 4, contextNote: "A sketch of the squared, braced frame, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 5, contextNote: "Quality of the sketch, excellent, good or fair, up to 5.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "b-description-1", kind: "criterion", verbatim: "Valid description one", marks: 3, contextNote: "Such as: the frame placed in the opening against the lintel, the jambs plumb, with the brace and spacer holding it square.", permittedMarks: [0,1,2,3] },
+    { id: "b-description-1", kind: "criterion", verbatim: "Valid description one", marks: 3, contextNote: "• The door frame is placed in the opening\n• The jambs are fitted plumb with the brace and spacer holding it square\n• The frame is fitted up against the lintel", permittedMarks: [0,1,2,3] },
     { id: "b-description-2", kind: "criterion", verbatim: "Valid description two", marks: 3, contextNote: "A second, different step. Such as: small wedges to firm it; special screws, rawl bolts, anchor fixings or brackets into the blockwork.", permittedMarks: [0,1,2,3] },
     { id: "b-sketch", kind: "criterion", verbatim: "Sketch", marks: 4, contextNote: "A sketch of the frame fixed in the wall, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 5, contextNote: "Quality of the sketch, excellent, good or fair, up to 5.", permittedMarks: [0,1,2,3,4,5] },
     { id: "c-hinge", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 5, contextNote: "Quality of the hinge sketch, excellent, good or fair, up to 5.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "c-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 3, contextNote: "Such as: a butt hinge; its position and ends marked on the door edge; a marking gauge set to the width and the leaf thickness.", permittedMarks: [0,1,2,3] },
+    { id: "c-detail-1", kind: "criterion", verbatim: "Valid detail one", marks: 3, contextNote: "• A butt hinge is normally used for this door\n• The position of the hinge is marked on the door edge\n• The width of the hinge is used to set the marking gauge\n• The gauge is also used to mark the thickness of the hinge leaf", permittedMarks: [0,1,2,3] },
     { id: "c-detail-2", kind: "criterion", verbatim: "Valid detail two", marks: 3, contextNote: "A second, different step. Such as: the waste removed with a sharp bevel-edged chisel, or a router and jig, the trench sloped slightly on the outer edge.", permittedMarks: [0,1,2,3] },
     { id: "c-sketch", kind: "criterion", verbatim: "Sketch", marks: 4, contextNote: "A sketch of the hinge being fitted, as in the scheme’s model sketches.", permittedMarks: [0,1,2,3,4] },
     { id: "c-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 5, contextNote: "Quality of the sketch, excellent, good or fair, up to 5.", permittedMarks: [0,1,2,3,4,5] },
@@ -23083,7 +23083,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show on your drawing one method that will help reduce the transmittance of sound through the stud partition.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "sound", kind: "criterion", verbatim: "Method that will help reduce the transmittance of sound through stud partition", marks: 6, contextNote: "Such as: mineral wool between the studs; acoustic sealing tape at the surrounding walls; acoustic plasterboard or double layers with staggered joints; a double stud partition with acoustic quilt.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "sound", kind: "criterion", verbatim: "Method that will help reduce the transmittance of sound through stud partition", marks: 6, contextNote: "• Fitting rigid, semi-rigid or flexible mineral wool between studs\n• Using acoustic sealing tape between the stud partition and surrounding walls\n• Fitting acoustic plasterboard to the partition\n• Fixing double plasterboard slabs on each side, joints staggered\n• Fitting barrier mats / grommets around openings for pipes\n• Constructing a double stud partition wall with acoustic quilt fitted between the studs\n• Using any other proprietary sound proofing material", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -23128,7 +23128,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "a-details", kind: "anyN", verbatim: "Details", marks: 36, contextNote: "Any 9 of the above details (4 marks each). Credit the best NINE acceptable details at 4 marks each, capped at 36. Marked details: plasterboard ceiling; 225 × 50 mm joists; tongued and grooved floor; door saddle; 120 × 20 mm skirting each side; 70 × 20 mm architrave each side; the internal door; 110 × 44 mm door frame.", group: {"claimMax":9,"perOption":4,"options":["Plasterboard ceiling","225 x 50 mm ceiling joists","Tongued and grooved floor","Door saddle","120 x 20 mm skirting board","70 x 20 mm architrave","Internal door","110 x 44 mm door frame","70 x 20 mm architrave","120 x 20 mm skirting board"]} },
     { id: "a-presentation", kind: "criterion", verbatim: "Draughting, accuracy and scale (excellent, good, fair)", marks: 8, contextNote: "Draughting, accuracy and scale of the section, excellent, good or fair, up to 8.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
-    { id: "b-sound", kind: "criterion", verbatim: "Method that will help reduce the transmittance of sound through stud partition", marks: 6, contextNote: "Such as: mineral wool between the studs; acoustic sealing tape at the surrounding walls; acoustic plasterboard or double layers with staggered joints; a double stud partition with acoustic quilt.", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "b-sound", kind: "criterion", verbatim: "Method that will help reduce the transmittance of sound through stud partition", marks: 6, contextNote: "• Fitting rigid, semi-rigid or flexible mineral wool between studs\n• Using acoustic sealing tape between the stud partition and surrounding walls\n• Fitting acoustic plasterboard to the partition\n• Fixing double plasterboard slabs on each side, joints staggered\n• Fitting barrier mats / grommets around openings for pipes\n• Constructing a double stud partition wall with acoustic quilt fitted between the studs\n• Using any other proprietary sound proofing material", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     taskGroups: [{"sourceCardId":"cons-2010-ol-q5-a","label":"a","marks":44,"rowIds":["a-details","a-presentation"]},{"sourceCardId":"cons-2010-ol-q5-b","label":"b","marks":6,"rowIds":["b-sound"]}],
     sourceMaterial: {
@@ -23215,7 +23215,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using notes and neat freehand sketches, describe two specific safety precautions that should be observed when using electrical tools out-of-doors.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "precaution-1", kind: "criterion", verbatim: "Precaution one", marks: 2, contextNote: "Such as: dry conditions and double-insulated tools.", permittedMarks: [0,1,2] },
+    { id: "precaution-1", kind: "criterion", verbatim: "Precaution one", marks: 2, contextNote: "Dry conditions\n• Ensure the work is being carried out in dry conditions\n• Use double insulated tools\n• Electricity and water very dangerous.", permittedMarks: [0,1,2] },
     { id: "precaution-2", kind: "criterion", verbatim: "Precaution two", marks: 2, contextNote: "A second, different precaution. Such as: leads and connections in good condition; 110 volt equipment outdoors; eye and face protection.", permittedMarks: [0,1,2] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 4, contextNote: "Quality of the sketch, excellent, good or fair, up to 4.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -23262,7 +23262,7 @@ export const CARDS: SecCard[] = [
     { id: "a-ladder", kind: "criterion", verbatim: "Safety precautions using a ladder when painting an external wall", marks: 14, contextNote: "Two precautions 5 each and reasons 4. Such as: a ladder in good condition on firm level ground at 1:4; no over-reaching, three points of contact; coned off from traffic and held by a helper — the angle and over-reaching are dangerous.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14] },
     { id: "a-veneer", kind: "criterion", verbatim: "Safety precautions when using a veneering knife to cut veneers", marks: 14, contextNote: "Two precautions 5 each and reasons 4. Such as: a sharp, good-quality knife on a solid surface; a straight edge held firmly to guide it; light passes; concentration — a sharp knife on a firm surface is safer.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14] },
     { id: "a-jigsaw", kind: "criterion", verbatim: "Safety precautions when using a jig saw to cut a wooden panel", marks: 14, contextNote: "Two precautions 5 each and reasons 4. Such as: the wood firmly clamped; the lead clear of the blade; cut slowly; eye and face protection and a mask — moving wood and a cut lead are dangerous.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14] },
-    { id: "b-precaution-1", kind: "criterion", verbatim: "Precaution one", marks: 2, contextNote: "Such as: dry conditions and double-insulated tools.", permittedMarks: [0,1,2] },
+    { id: "b-precaution-1", kind: "criterion", verbatim: "Precaution one", marks: 2, contextNote: "Dry conditions\n• Ensure the work is being carried out in dry conditions\n• Use double insulated tools\n• Electricity and water very dangerous.", permittedMarks: [0,1,2] },
     { id: "b-precaution-2", kind: "criterion", verbatim: "Precaution two", marks: 2, contextNote: "A second, different precaution. Such as: leads and connections in good condition; 110 volt equipment outdoors; eye and face protection.", permittedMarks: [0,1,2] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 4, contextNote: "Quality of the sketch, excellent, good or fair, up to 4.", permittedMarks: [0,1,2,3,4] },
     ],
@@ -23311,7 +23311,7 @@ export const CARDS: SecCard[] = [
     { id: "gutter", kind: "criterion", verbatim: "Eave gutter - typical 125 mm", marks: 4, contextNote: "The eaves gutter, typically 125 mm.", permittedMarks: [0,1,2,3,4] },
     { id: "downpipe", kind: "criterion", verbatim: "Downpipe - typical 65 mm", marks: 4, contextNote: "The downpipe, typically 65 mm.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 5, contextNote: "Quality of the sketch, excellent, good or fair, up to 5.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "Such as: rainwater collected into the gutter from the sloping roof, with stopends at its ends.", permittedMarks: [0,1,2,3,4] },
+    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "• Rainwater is collected into gutter from sloping roof\n• Stopends prevent rainwater from flowing over the ends of the gutter", permittedMarks: [0,1,2,3,4] },
     { id: "description-2", kind: "criterion", verbatim: "Valid description two", marks: 4, contextNote: "A second, different description. Such as: the water runs through outlets into the downpipe and down to the gully or back inlet gully.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -23358,7 +23358,7 @@ export const CARDS: SecCard[] = [
     { id: "tank", kind: "criterion", verbatim: "Storage tank and Underground piping", marks: 4, contextNote: "The underground piping and the storage tank, with an overflow and a submersible pump.", permittedMarks: [0,1,2,3,4] },
     { id: "filter", kind: "criterion", verbatim: "Filter", marks: 4, contextNote: "The filter between the gully trap and the tank, accessible from the top for cleaning.", permittedMarks: [0,1,2,3,4] },
     { id: "presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 5, contextNote: "Quality of the sketch, excellent, good or fair, up to 5.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "Such as: rainwater flows from the gully through underground piping; the filter traps sediment.", permittedMarks: [0,1,2,3,4] },
+    { id: "description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "• Rainwater flows from gully trap to underground piping\n• Filter between gully trap and storage tank traps sediment", permittedMarks: [0,1,2,3,4] },
     { id: "description-2", kind: "criterion", verbatim: "Valid description two", marks: 4, contextNote: "A second, different description. Such as: filtered water flows into the tank, reused as grey water only, pumped back to the house.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -23449,12 +23449,12 @@ export const CARDS: SecCard[] = [
     { id: "a-gutter", kind: "criterion", verbatim: "Eave gutter - typical 125 mm", marks: 4, contextNote: "The eaves gutter, typically 125 mm.", permittedMarks: [0,1,2,3,4] },
     { id: "a-downpipe", kind: "criterion", verbatim: "Downpipe - typical 65 mm", marks: 4, contextNote: "The downpipe, typically 65 mm.", permittedMarks: [0,1,2,3,4] },
     { id: "a-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 5, contextNote: "Quality of the sketch, excellent, good or fair, up to 5.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "a-description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "Such as: rainwater collected into the gutter from the sloping roof, with stopends at its ends.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "• Rainwater is collected into gutter from sloping roof\n• Stopends prevent rainwater from flowing over the ends of the gutter", permittedMarks: [0,1,2,3,4] },
     { id: "a-description-2", kind: "criterion", verbatim: "Valid description two", marks: 4, contextNote: "A second, different description. Such as: the water runs through outlets into the downpipe and down to the gully or back inlet gully.", permittedMarks: [0,1,2,3,4] },
     { id: "b-tank", kind: "criterion", verbatim: "Storage tank and Underground piping", marks: 4, contextNote: "The underground piping and the storage tank, with an overflow and a submersible pump.", permittedMarks: [0,1,2,3,4] },
     { id: "b-filter", kind: "criterion", verbatim: "Filter", marks: 4, contextNote: "The filter between the gully trap and the tank, accessible from the top for cleaning.", permittedMarks: [0,1,2,3,4] },
     { id: "b-presentation", kind: "criterion", verbatim: "Quality of sketch (excellent, good, fair)", marks: 5, contextNote: "Quality of the sketch, excellent, good or fair, up to 5.", permittedMarks: [0,1,2,3,4,5] },
-    { id: "b-description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "Such as: rainwater flows from the gully through underground piping; the filter traps sediment.", permittedMarks: [0,1,2,3,4] },
+    { id: "b-description-1", kind: "criterion", verbatim: "Valid description one", marks: 4, contextNote: "• Rainwater flows from gully trap to underground piping\n• Filter between gully trap and storage tank traps sediment", permittedMarks: [0,1,2,3,4] },
     { id: "b-description-2", kind: "criterion", verbatim: "Valid description two", marks: 4, contextNote: "A second, different description. Such as: filtered water flows into the tank, reused as grey water only, pumped back to the house.", permittedMarks: [0,1,2,3,4] },
     { id: "c-use-1", kind: "criterion", verbatim: "Valid advantage and use one", marks: 4, contextNote: "An advantage and a use. Such as: less domestic water used — watering gardens and plants with no chlorine.", permittedMarks: [0,1,2,3,4] },
     { id: "c-use-2", kind: "criterion", verbatim: "Valid advantage and use two", marks: 4, contextNote: "A second advantage and use. Such as: less surface water to the drains and less flooding, kinder to appliances — washing machines, toilets and outdoor cleaning.", permittedMarks: [0,1,2,3,4] },
@@ -23543,7 +23543,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two reasons why it is advisable to repair the existing wooden windows in these houses rather than replace them with new windows.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "reason-1", kind: "criterion", verbatim: "Valid reason one", marks: 4, contextNote: "Such as: conserving the existing wooden frames for environmental reasons; keeping the original features, style, character and workmanship.", permittedMarks: [0,1,2,3,4] },
+    { id: "reason-1", kind: "criterion", verbatim: "Valid reason one", marks: 4, contextNote: "• Conserve existing wooden frames for environmental reasons\n• Retain original features / style / character / workmanship", permittedMarks: [0,1,2,3,4] },
     { id: "reason-2", kind: "criterion", verbatim: "Valid reason two", marks: 4, contextNote: "A second, different reason. Such as: modern windows may not suit the building; repair is cheaper, sustainable and less disruptive.", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -23681,7 +23681,7 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Discuss two reasons why it is advisable to repair the existing wooden windows in these houses rather than replace them with new windows. (b) Describe, using notes and neat freehand sketches, the steps to be followed when replacing a broken pane of glass in one of the windows. (c) Describe, using notes and neat freehand sketches, the steps to be followed when removing the existing paint, preparing the surface and repainting a window frame in one of the houses.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "a-reason-1", kind: "criterion", verbatim: "Valid reason one", marks: 4, contextNote: "Such as: conserving the existing wooden frames for environmental reasons; keeping the original features, style, character and workmanship.", permittedMarks: [0,1,2,3,4] },
+    { id: "a-reason-1", kind: "criterion", verbatim: "Valid reason one", marks: 4, contextNote: "• Conserve existing wooden frames for environmental reasons\n• Retain original features / style / character / workmanship", permittedMarks: [0,1,2,3,4] },
     { id: "a-reason-2", kind: "criterion", verbatim: "Valid reason two", marks: 4, contextNote: "A second, different reason. Such as: modern windows may not suit the building; repair is cheaper, sustainable and less disruptive.", permittedMarks: [0,1,2,3,4] },
     { id: "b-cleaning", kind: "criterion", verbatim: "Broken glass / Cleaning out rebate", marks: 4, contextNote: "The broken glass and pins removed and the rebate scraped, cleaned and sanded.", permittedMarks: [0,1,2,3,4] },
     { id: "b-pins", kind: "criterion", verbatim: "Tool removing / replacing glazing pins / fasteners", marks: 4, contextNote: "Removing and replacing the glazing pins or fasteners with a suitable tool.", permittedMarks: [0,1,2,3,4] },

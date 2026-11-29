@@ -408,7 +408,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 6,
-            "contextNote": "Such as: reduced heat loss, so the house is more energy efficient; lower energy bills.",
+            "contextNote": "• Insulating the walls will reduce heat loss in the house making it more energy efficient\n• To lower energy bills in the house",
             "permittedMarks": [
               0,
               1,
@@ -794,7 +794,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 6,
-            "contextNote": "Such as: reduced heat loss, so the house is more energy efficient; lower energy bills.",
+            "contextNote": "• Insulating the walls will reduce heat loss in the house making it more energy efficient\n• To lower energy bills in the house",
             "permittedMarks": [
               0,
               1,
@@ -1414,7 +1414,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 5,
-            "contextNote": "Such as: planning permission is a legal requirement for all new dwellings in Ireland; it ensures the house complies with planning law and the local development plan.",
+            "contextNote": "• Planning permission is a legal requirement for all new dwelling houses in Ireland\n• Planning permission ensures that the proposed dwelling house complies with Irish planning laws\n• It ensures that all development is in line with the development plan as set out by the local planning authority\nAny other valid reason will be accepted.",
             "permittedMarks": [
               0,
               1,
@@ -1537,7 +1537,7 @@
             "kind": "criterion",
             "verbatim": "House position",
             "marks": 6,
-            "contextNote": "Such as: positioned for a south-facing façade and maximum solar gain, leaving front and rear gardens, using the hedgerows for shelter.",
+            "contextNote": "• House positioned to allow south facing façade\n• Positioned to allow maximum solar gain\n• House position leaves room for a large front and rear garden\n• Existing hedgerow boundaries utilised for shelter barrier\n• Positioned to allow maximum solar gain.",
             "permittedMarks": [
               0,
               1,
@@ -1553,7 +1553,7 @@
             "kind": "criterion",
             "verbatim": "Entrance to the site",
             "marks": 6,
-            "contextNote": "Such as: easy access to the road, splayed for clear sight lines, to one side to reduce visual impact, in keeping with neighbouring entrances.",
+            "contextNote": "• Entrance has easy access to the main road\n• Entrance splayed to allow clear sight lines for safe exit\n• Positioned to one side of site to reduce visual impact\n• Similar style entrance to neighbouring properties.",
             "permittedMarks": [
               0,
               1,
@@ -1569,7 +1569,7 @@
             "kind": "criterion",
             "verbatim": "Driveway to the house",
             "marks": 6,
-            "contextNote": "Such as: a simple layout to one side, giving access to the garage and parking at the side and back.",
+            "contextNote": "• Designed to a simple design thus reducing labour and materials\n• Positioned to one side of site to reduce visual impact\n• Positioned so the garage is easily accessible\n• Driveway allows for car parking to side and back of house.",
             "permittedMarks": [
               0,
               1,
@@ -1585,7 +1585,7 @@
             "kind": "criterion",
             "verbatim": "Garage position",
             "marks": 6,
-            "contextNote": "Such as: in a corner or at the rear to minimise impact on the garden and views, away from the house if used as a workshop, accessible by car.",
+            "contextNote": "• Positioned to corner of site to minimise impact on garden\n• Allows for a large lawn area for kids to play\n• Will have minimal visual impact if positioned at rear of site\n• Away from house to minimise noise if being used as a workshop\n• Positioned so it can be accessed by a car.",
             "permittedMarks": [
               0,
               1,
@@ -1681,7 +1681,7 @@
             "kind": "criterion",
             "verbatim": "Item 1",
             "marks": 5,
-            "contextNote": "Such as: the completed, signed application form; the application fee; the newspaper notice page; a copy of the site notice.",
+            "contextNote": "• Completed and signed application form\n• Application fee\n• One copy of the relevant page of the newspaper in which the notice of the application has been published\n• One copy of the site notice\nAny other suitable item will be accepted",
             "permittedMarks": [
               0,
               1,
@@ -1791,7 +1791,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 5,
-            "contextNote": "Such as: planning permission is a legal requirement for all new dwellings in Ireland; it ensures the house complies with planning law and the local development plan.",
+            "contextNote": "• Planning permission is a legal requirement for all new dwelling houses in Ireland\n• Planning permission ensures that the proposed dwelling house complies with Irish planning laws\n• It ensures that all development is in line with the development plan as set out by the local planning authority\nAny other valid reason will be accepted.",
             "permittedMarks": [
               0,
               1,
@@ -1837,7 +1837,7 @@
             "kind": "criterion",
             "verbatim": "House position",
             "marks": 6,
-            "contextNote": "Such as: positioned for a south-facing façade and maximum solar gain, leaving front and rear gardens, using the hedgerows for shelter.",
+            "contextNote": "• House positioned to allow south facing façade\n• Positioned to allow maximum solar gain\n• House position leaves room for a large front and rear garden\n• Existing hedgerow boundaries utilised for shelter barrier\n• Positioned to allow maximum solar gain.",
             "permittedMarks": [
               0,
               1,
@@ -1853,7 +1853,7 @@
             "kind": "criterion",
             "verbatim": "Entrance to the site",
             "marks": 6,
-            "contextNote": "Such as: easy access to the road, splayed for clear sight lines, to one side to reduce visual impact, in keeping with neighbouring entrances.",
+            "contextNote": "• Entrance has easy access to the main road\n• Entrance splayed to allow clear sight lines for safe exit\n• Positioned to one side of site to reduce visual impact\n• Similar style entrance to neighbouring properties.",
             "permittedMarks": [
               0,
               1,
@@ -1869,7 +1869,7 @@
             "kind": "criterion",
             "verbatim": "Driveway to the house",
             "marks": 6,
-            "contextNote": "Such as: a simple layout to one side, giving access to the garage and parking at the side and back.",
+            "contextNote": "• Designed to a simple design thus reducing labour and materials\n• Positioned to one side of site to reduce visual impact\n• Positioned so the garage is easily accessible\n• Driveway allows for car parking to side and back of house.",
             "permittedMarks": [
               0,
               1,
@@ -1885,7 +1885,7 @@
             "kind": "criterion",
             "verbatim": "Garage position",
             "marks": 6,
-            "contextNote": "Such as: in a corner or at the rear to minimise impact on the garden and views, away from the house if used as a workshop, accessible by car.",
+            "contextNote": "• Positioned to corner of site to minimise impact on garden\n• Allows for a large lawn area for kids to play\n• Will have minimal visual impact if positioned at rear of site\n• Away from house to minimise noise if being used as a workshop\n• Positioned so it can be accessed by a car.",
             "permittedMarks": [
               0,
               1,
@@ -1901,7 +1901,7 @@
             "kind": "criterion",
             "verbatim": "Item 1",
             "marks": 5,
-            "contextNote": "Such as: the completed, signed application form; the application fee; the newspaper notice page; a copy of the site notice.",
+            "contextNote": "• Completed and signed application form\n• Application fee\n• One copy of the relevant page of the newspaper in which the notice of the application has been published\n• One copy of the site notice\nAny other suitable item will be accepted",
             "permittedMarks": [
               0,
               1,
@@ -2916,7 +2916,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 5,
-            "contextNote": "Such as: it reduces the risk of accidents and injuries from incorrect use of tools; it teaches safe procedures.",
+            "contextNote": "• Reduces the risk of accidents and injuries through incorrect use of tools\n• Teaches and promotes safe procedures and practices when using tools",
             "permittedMarks": [
               0,
               1,
@@ -3133,7 +3133,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 5,
-            "contextNote": "Such as: it reduces the risk of accidents and injuries from incorrect use of tools; it teaches safe procedures.",
+            "contextNote": "• Reduces the risk of accidents and injuries through incorrect use of tools\n• Teaches and promotes safe procedures and practices when using tools",
             "permittedMarks": [
               0,
               1,
@@ -3275,7 +3275,7 @@
             "kind": "criterion",
             "verbatim": "Example 1",
             "marks": 5,
-            "contextNote": "Such as: a space to relax and relieve stress; physical activity through play, exercise or gardening.",
+            "contextNote": "• Provides an outdoor space to relax and unwind which can help relieve stress\n• A garden encourages physical activity through such things as exercise, play, gardening etc",
             "permittedMarks": [
               0,
               1,
@@ -3632,7 +3632,7 @@
             "kind": "criterion",
             "verbatim": "Benefit 1",
             "marks": 6,
-            "contextNote": "Such as: sunlight all day for outdoor living; a warmer, brighter, more comfortable garden.",
+            "contextNote": "• South facing gardens enjoy sunlight all day which is ideal for indoor/outdoor living\n• A south facing garden is generally warmer and brighter than gardens with other orientations, making it more comfortable to use\nAny other valid reason will be accepted.",
             "permittedMarks": [
               0,
               1,
@@ -3741,7 +3741,7 @@
             "kind": "criterion",
             "verbatim": "Example 1",
             "marks": 5,
-            "contextNote": "Such as: a space to relax and relieve stress; physical activity through play, exercise or gardening.",
+            "contextNote": "• Provides an outdoor space to relax and unwind which can help relieve stress\n• A garden encourages physical activity through such things as exercise, play, gardening etc",
             "permittedMarks": [
               0,
               1,
@@ -3941,7 +3941,7 @@
             "kind": "criterion",
             "verbatim": "Benefit 1",
             "marks": 6,
-            "contextNote": "Such as: sunlight all day for outdoor living; a warmer, brighter, more comfortable garden.",
+            "contextNote": "• South facing gardens enjoy sunlight all day which is ideal for indoor/outdoor living\n• A south facing garden is generally warmer and brighter than gardens with other orientations, making it more comfortable to use\nAny other valid reason will be accepted.",
             "permittedMarks": [
               0,
               1,
@@ -4192,7 +4192,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 6,
-            "contextNote": "Such as: more living space; rearranging the living spaces; more light into the existing farmhouse.",
+            "contextNote": "• To provide additional living space to the home\n• An extension can allow for the rearrangement of the living spaces\n• The addition of an extension can allow more light to enter the existing farmhouse\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -4493,7 +4493,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 4,
-            "contextNote": "Such as: a natural material that can be locally sourced and is environmentally friendly.",
+            "contextNote": "• Timber is a natural material\n• Timber can be locally sourced and considered an environmentally friendly cladding option\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -4596,7 +4596,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 6,
-            "contextNote": "Such as: more living space; rearranging the living spaces; more light into the existing farmhouse.",
+            "contextNote": "• To provide additional living space to the home\n• An extension can allow for the rearrangement of the living spaces\n• The addition of an extension can allow more light to enter the existing farmhouse\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -4750,7 +4750,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 4,
-            "contextNote": "Such as: a natural material that can be locally sourced and is environmentally friendly.",
+            "contextNote": "• Timber is a natural material\n• Timber can be locally sourced and considered an environmentally friendly cladding option\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -6661,8 +6661,11 @@
     {
       "cardId": "cons-2026-ol-q2-complete",
       "priorSha256": "6059700d818073be262f7b6a47138f3322d05c795dc9f00148aa29f8ea8f8ec9",
-      "correctedSha256": "8ecf716db4aad92f0b8416d60db19ec8ac81fefa63f66377e966c88a15596a72",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "5807f33eecb25c7de8bc2e41263092840b6a56ea570ac84112e23486f032f345",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "8ecf716db4aad92f0b8416d60db19ec8ac81fefa63f66377e966c88a15596a72"
+      ]
     },
     {
       "cardId": "cons-2026-ol-q9-b",
@@ -6673,8 +6676,11 @@
     {
       "cardId": "cons-2026-ol-q9-complete",
       "priorSha256": "e190f6c18887246a62db1aeff2b289e1258d1ff3e52ebf0d0f228ce8b5a16e6e",
-      "correctedSha256": "7c1bd3c168665a67cda63a4aa615e59b1b073568b76817904dabfd0a8ad8227d",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "5c8ba0779c46525ed86cea0a23866a47b8d58a394ab68603b833af1a484e0c64",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "7c1bd3c168665a67cda63a4aa615e59b1b073568b76817904dabfd0a8ad8227d"
+      ]
     },
     {
       "cardId": "cons-2026-ol-q7-b",
@@ -6685,8 +6691,11 @@
     {
       "cardId": "cons-2026-ol-q7-complete",
       "priorSha256": "3663ef4b8f929372f22f07783799176aa65e6e9ef91774609915fa9fcc1486b1",
-      "correctedSha256": "aa5ec1bf079697a716950f854705040bda975df9bdc23f4ba24cee2b6c4c0145",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "9958b822c73122522a80dde34f7e92d9d3d0a487ba37f8e9cc2d54130d183cbb",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "aa5ec1bf079697a716950f854705040bda975df9bdc23f4ba24cee2b6c4c0145"
+      ]
     },
     {
       "cardId": "cons-2026-ol-q1-a",
@@ -6723,6 +6732,72 @@
       "priorSha256": "6efa36130ef718fdc62df01b6a315686db0886c2034cc5aa1ff36e8b32902792",
       "correctedSha256": "d314786313f729d50be4857dfc8d02e356bd759bd1a8156a3c6d6d9b68f30ab4",
       "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged."
+    },
+    {
+      "cardId": "cons-2026-ol-q2-a",
+      "priorSha256": "dbe72f9603ef70e774c0091592b5bb18efca0a18229f39cb0a42be8a1cd2447a",
+      "correctedSha256": "aadb6abe44a37a50653c4e3127f097ff01a104f00a555a1f65d94e90d5d33f47",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2026-ol-q4-a",
+      "priorSha256": "2dae64a40f45082569f6dae9879c19fa24dad79b46993a5f6bb1138fb4ea18b7",
+      "correctedSha256": "81c53248a4789d28927a0ff530b8a8978b3b4e1a76ba2098b7e47f43ed1f0053",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2026-ol-q4-b",
+      "priorSha256": "3c0f33817ff4248f7967c045a2c57826fd3ea3bdffde09d300ea10aeda05cb89",
+      "correctedSha256": "f73f7b22c5149785f11ddafe8cd74678a4acfbe3b2b7d648c70a06adddefc496",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2026-ol-q4-c",
+      "priorSha256": "92144ca5ac0b9bcdfb6e02dcd804a49a3e8905b42f1dde699e556c146f4341e7",
+      "correctedSha256": "19a025fb2d1186a4d91560e8ac5f1e57f163e45caf3ad4bf13006e854c93a6e4",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2026-ol-q4-complete",
+      "priorSha256": "3a42e35773b4915c3b01c0f32ce6793ac22f65b812d6f5e70ff318f5a056e972",
+      "correctedSha256": "cf8dbc69ed68a17675e42b3765c937e8af845b595e469d71db7cf47bf04928a4",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2026-ol-q6-c",
+      "priorSha256": "94889c4dcd2aa36822f3d9ff9d6cd6c3232e475107968b041f823ae1f3da381b",
+      "correctedSha256": "eb738d093f39861c0e7ee03cad67d1b7ec0f56326ea58623ddf55b5c554cc771",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2026-ol-q6-complete",
+      "priorSha256": "a9e9305d0905c9fc74ffb87008510e19c7b86f7e55a20b584c693930c4386e58",
+      "correctedSha256": "a6929f93027bde826806aabe553287faa1a3afe4dfb17a7903187450f7d911e2",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2026-ol-q7-a",
+      "priorSha256": "ecd27c69e19034ed1ed78093275eb08dbf0bbde3bcc7677088c2edcede152d52",
+      "correctedSha256": "567731e1ae63b6f2b37d13bc14a4c2bd40ca2bfab60c6336727946cd126c4dd6",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2026-ol-q7-c",
+      "priorSha256": "e26df004f35702fde07e09457a758534ec4d9cbd652f3255438a782b5ad3969b",
+      "correctedSha256": "213e8afab0d9cb45929324cd5c7445e5284a2e7109f3b8661078af7b82aae2cb",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2026-ol-q9-a",
+      "priorSha256": "0f302208995868945d2da3e7920c33216a51c54ae1d48566655ffa201b4851e9",
+      "correctedSha256": "e537f70c119e73837be05cc981696cecf826c2ea25bfb5ae598617847dbd5a4f",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2026-ol-q9-c",
+      "priorSha256": "990c0490c3ed8151b240b931c77d957fb62fea993e00cccb59ad489d3468896b",
+      "correctedSha256": "1291b89ffc2e43460a2a25039bd8830f45a715314c602306bb00ee618b14e58f",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
     }
   ]
 }
