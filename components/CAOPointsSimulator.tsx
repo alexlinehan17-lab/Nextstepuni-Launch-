@@ -179,8 +179,14 @@ const CAOPointsSimulator: React.FC<CAOPointsSimulatorProps> = ({ profile, uid, o
     }));
   }, [simSubjects, latestMockGrades, mockBannerDismissed]);
 
-  // Initialize / re-initialize from profile
+  // Initialize / re-initialize from profile. A save rewrites the progress record and hands back a new
+  // profile object with the same grades (the demo account does this on every save): that is not a
+  // new profile, so the grades the student has just tapped stay.
+  const appliedProfileKey = useRef<string | null>(null);
   useEffect(() => {
+    const key = JSON.stringify(profile.subjects.map(s => [s.subjectName, s.level, s.currentGrade, s.targetGrade]));
+    if (key === appliedProfileKey.current) return;
+    appliedProfileKey.current = key;
     const subs = profile.subjects.map(s => {
       const lcSubject = LC_SUBJECTS.find(lc => lc.name === s.subjectName);
       return {
