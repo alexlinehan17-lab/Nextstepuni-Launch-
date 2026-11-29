@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T17:29:57.679347+00:00",
+  "updatedAt": "2026-11-29T17:37:54.534930+00:00",
   "status": "active",
   "russian": {
     "pullRequest": 434,
@@ -17,8 +17,8 @@
   },
   "lcvp": {
     "pullRequest": 386,
-    "head": "0970dd1e5f63a10a0cd0abbf713d7ca5b80297bc",
-    "next": "Push exact approval and corrected 52-ask deferred source input; coordinator shared deferred recognition, final filings and 2016 notice review; refresh after MERGES LANDED",
+    "head": "bce6db325a0bc2928d651ac791ca1acbe8c758a7",
+    "next": "After MERGES LANDED refresh #386 once; coordinator review of final filings, notice/word list and shared repairs; resume heavy verification on AC",
     "draftCorrections": {
       "2011-main": "47 draft cards to 45 source asks: combine B1 and C1(b) single state-and-explain instructions under the final coordinator ruling",
       "2023-deferred": "52 source asks versus 50 draft: C4(b) three named two-mark sections under the final named-item rule"
@@ -114,7 +114,8 @@
       "approvalRequestAt": "2026-11-29T17:28:28.681435+00:00",
       "approvalStatus": "Approved exact listed mark allocations",
       "approvalRecordedAt": "2026-11-29T17:29:57.679347+00:00",
-      "approvalPayloadSha256": "07eb51a461bd54b64b3b2fd52e969f1fb79f0c5598e42e549cda6e85c88b1273"
+      "approvalPayloadSha256": "07eb51a461bd54b64b3b2fd52e969f1fb79f0c5598e42e549cda6e85c88b1273",
+      "approvalPushedAtHead": "d9910f80502a46eb14da023b256ecc5dd0576268"
     },
     "corrected2023Deferred": {
       "asks": 52,
@@ -124,7 +125,54 @@
       "builder": "Failed: shared DEFERRED_ID lacks LCVP; coordinator-owned repair required",
       "applied": false,
       "builderMain": "a2c2c1025d4682a4aed9a07ec4d8ce8297402199",
-      "sharedCodeChanged": false
+      "sharedCodeChanged": false,
+      "pushed": true,
+      "head": "d9910f80502a46eb14da023b256ecc5dd0576268"
+    },
+    "juneReplayInputs": {
+      "2010": {
+        "asks": 48,
+        "marks": 210,
+        "filingMethodsPending": 1,
+        "pushed": true,
+        "builder": "Not started: AC preflight"
+      },
+      "2012": {
+        "asks": 47,
+        "marks": 210,
+        "filingMethodsPending": 2,
+        "pushed": true,
+        "builder": "Not started on battery"
+      },
+      "2013": {
+        "asks": 41,
+        "marks": 210,
+        "filingMethodsPending": 6,
+        "pushed": true,
+        "builder": "Not started on battery"
+      }
+    },
+    "deferred2022Inputs": {
+      "asks": 48,
+      "marks": 230,
+      "filingMethodsPending": 0,
+      "pushed": true,
+      "builder": "Not repeated while known shared recognizer omits LCVP"
+    },
+    "sixFutureSittings": {
+      "asksCounted": 281,
+      "asksPrepared": 281,
+      "appliedToRuntime": 0
+    },
+    "completeInputProjection": {
+      "sourceAsks": 905,
+      "preparedAsks": 905,
+      "sittings": 19,
+      "liveIdsPreserved": 518,
+      "unaffectedLiveCardsIdentical": 426,
+      "approvedBeforeCards": 92,
+      "approvedAfterAsks": 153,
+      "applicationChanged": false
     }
   },
   "review": "scripts/markbank/authoring/reviews/russian-resume-20261129/",
@@ -137,7 +185,7 @@
     "appliedToRuntime": false
   },
   "russianAtlasProjection": "0 card gaps and 0 question gaps after approved future cards and coordinator shared-model changes; current live gaps remain",
-  "lcvpHead": "0970dd1e5f63a10a0cd0abbf713d7ca5b80297bc",
+  "lcvpHead": "bce6db325a0bc2928d651ac791ca1acbe8c758a7",
   "lcvpSourceRecounts": {
     "2013-main": 41,
     "2012-main": 47,
@@ -152,5 +200,11 @@
     "withdrawnBy": "Alex",
     "instruction": "Forget the disk rule lol, keep going",
     "at": "2026-11-29T17:07:58.893403+00:00"
+  },
+  "power": {
+    "lastChecked": "2026-11-29T17:32:58.595850+00:00",
+    "status": "Battery Power, 100%",
+    "lightSourcePreparationContinues": true,
+    "diskRuleStillWithdrawn": true
   }
 }
