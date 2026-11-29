@@ -1,0 +1,124 @@
+{
+  "preparedAt": "2026-11-29T17:31:47.409579+00:00",
+  "year": 2010,
+  "asks": 48,
+  "offeredMarks": 210,
+  "frozenDraftCommit": "8166f87df23e23d7f6f363ee910d4ec3cb32a77b",
+  "frozenDraftPath": "docs/markbank/review/lcvp/2026-11-19/2010/candidate.json",
+  "candidateSha256": "abf05b904313b3f64a23e64d74ad55848e99a8d36d0b19ebddde2e69cc0520e9",
+  "candidateByteIdenticalToFrozenDraft": true,
+  "allIdsAbsentFromMain": true,
+  "observedMain": "a2c2c1025d4682a4aed9a07ec4d8ce8297402199",
+  "sourceReading": "../2010-main-reading.json",
+  "sourceHashesRechecked": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2010/LC462CLP000EV.pdf",
+      "sha256": "4669535c42a2604efb2288fef4d1e814e52949af561cef5ee04f93b3e86935a7",
+      "pages": 32,
+      "pagesRead": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pages": 20,
+      "pagesRead": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  ],
+  "filingMethodsPrepared": 47,
+  "filingMethodsPending": [
+    {
+      "cardId": "lcvp-2010-cl-a5",
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "how": null,
+      "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-recall-consistency/comparison.json",
+      "reason": "Evaluates job-seeking weaknesses using CV, flexibility and employer-contact criteria.",
+      "internalTopicId": "lcvp-link-modules-0-1",
+      "questionRef": "2010 CL Section A Q5",
+      "previousReading": {
+        "cardId": "lcvp-2010-cl-a5",
+        "headingIds": [
+          "link-modules-common-1-job-seeking-skills"
+        ],
+        "how": "r2",
+        "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2010-independent/category-comparison.json",
+        "reason": "Identifying weaknesses in job seeking.",
+        "internalTopicId": "lcvp-link-modules-0-1",
+        "questionRef": "2010 CL Section A Q5",
+        "firstHeadingIds": [
+          "link-modules-common-1-job-seeking-skills"
+        ],
+        "secondHeadingIds": [
+          "link-modules-common-1-job-seeking-skills"
+        ]
+      },
+      "secondHeadingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "methodStatus": "New difference under coordinator recall/content rule; third reading pending"
+    }
+  ],
+  "applicationChanged": false,
+  "limits": [
+    "Final filing evidence for pending cases remains with the coordinator.",
+    "No new carded progress, recording playback or release claim.",
+    "Actual builder verification follows separately."
+  ]
+}
