@@ -102,7 +102,7 @@
               "guidance": "10: correct; 7: one systemic error; 4: two systemic errors or a valid attempt; 0: no credit. Do not deduct systemic errors twice."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q1(b)(i)",
@@ -144,7 +144,7 @@
               "guidance": "15: correct; 12: one systemic error; 9: two systemic errors; 6: more than two systemic errors or a valid attempt. Award 3 for the correct algorithm name with no other work. Deduct 3 if the algorithm used is not correctly named. Do not deduct systemic errors twice."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q1(b)(ii)",
@@ -189,7 +189,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q1(c)",
@@ -251,7 +251,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q2(a)(i)",
@@ -289,7 +289,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q2(a)(ii)",
@@ -335,7 +335,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q2(b)(i) — Force diagram for W₁",
@@ -373,7 +373,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate.",
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
           "practiceFocus": "Force diagram for W₁"
         },
         {
@@ -412,7 +412,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate.",
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
           "practiceFocus": "Force diagram for the movable pulley"
         },
         {
@@ -451,7 +451,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate.",
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
           "practiceFocus": "Force diagram for W₂"
         },
         {
@@ -513,7 +513,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(a)",
@@ -593,7 +593,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate.",
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
           "topicReviewNotes": [
             {
               "added": "applied-mathematics-higher-differential-equations",
@@ -655,7 +655,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(b)(ii)",
@@ -700,7 +700,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q4(i)",
@@ -738,7 +738,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q4(ii)",
@@ -784,7 +784,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q4(iii)",
@@ -829,7 +829,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q4(iv)",
@@ -874,7 +874,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q4(v)",
@@ -919,7 +919,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q4(vi)",
@@ -1003,7 +1003,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate.",
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
           "topicReviewNotes": [
             {
               "added": "applied-mathematics-higher-further-integration-u-substitution-integration-by-parts",
@@ -1066,7 +1066,7 @@
               "guidance": "The published final placement covers both spheres. The solution shows signed velocities; the requested speeds are their magnitudes, |u(1 − 9e)/5| and u(1 + 6e)/5."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q5(a)(ii)",
@@ -1111,7 +1111,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q5(b)(i)",
@@ -1181,7 +1181,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q5(b)(ii)",
@@ -1226,7 +1226,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q6(a)(i)",
@@ -1264,7 +1264,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q6(a)(ii)",
@@ -1310,7 +1310,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q6(a)(iii)",
@@ -1356,7 +1356,7 @@
               "guidance": "Study aid correction, not an SEC erratum: 1.012 × 13500 = 13662 (the scheme prints 13622 in this intermediate line). Thus x = 13662 − 13514 = 148, as in the final published answer."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q6(a)(iv)",
@@ -1401,7 +1401,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q6(b)(i)",
@@ -1464,7 +1464,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate.",
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
           "topicReviewNotes": [
             {
               "added": "applied-mathematics-higher-further-integration-u-substitution-integration-by-parts",
@@ -1517,7 +1517,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q7(a)(i)",
@@ -1555,7 +1555,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q7(a)(ii)",
@@ -1616,7 +1616,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q7(b)(i)",
@@ -1654,7 +1654,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q7(b)(ii)",
@@ -1700,7 +1700,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q7(b)(iii)",
@@ -1745,7 +1745,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q7(b)(iv)",
@@ -1798,7 +1798,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q8(a)(i)",
@@ -1847,7 +1847,7 @@
               "guidance": "30: correct; 27: one systemic error; 24: two systemic errors; 16: more than two systemic errors with evidence of correct application; 8: a valid attempt; 0: no credit. Do not deduct systemic errors twice."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q8(a)(ii)",
@@ -1892,7 +1892,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q8(b)",
@@ -1933,7 +1933,7 @@
               "guidance": "15: correct; 12: one systemic error; 9: two systemic errors; 6: more than two systemic errors or a valid attempt; 0: no credit. Do not deduct systemic errors twice."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q9(i)",
@@ -1971,7 +1971,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q9(ii)",
@@ -2025,7 +2025,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q9(iii)",
@@ -2070,7 +2070,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q9(iv)",
@@ -2139,7 +2139,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q9(v)",
@@ -2191,7 +2191,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q10(a)(i)",
@@ -2232,7 +2232,7 @@
               "guidance": "20: correct; 17: one systemic error; 14: two systemic errors; 8: a valid attempt; 0: no credit. Do not deduct systemic errors twice."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q10(a)(ii)",
@@ -2277,7 +2277,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q10(a)(iii)",
@@ -2322,7 +2322,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q10(a)(iv)",
@@ -2367,7 +2367,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q10(b)",
@@ -2421,7 +2421,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         }
       ],
       "selectionDirectives": [
@@ -2732,7 +2732,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q1(ii)",
@@ -2778,7 +2778,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q1(iii)",
@@ -2823,7 +2823,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q1(iv)",
@@ -2870,7 +2870,7 @@
               "guidance": "10: correct; 7: one systemic error; 4: two systemic errors or a valid attempt; 0: no credit. Do not deduct systemic errors twice."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q1(v)",
@@ -2922,7 +2922,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q1(vi)",
@@ -2990,7 +2990,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q2(i)",
@@ -3036,7 +3036,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q2(ii)",
@@ -3089,7 +3089,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q2(iii)",
@@ -3134,7 +3134,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q2(iv)",
@@ -3179,7 +3179,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q2(v)",
@@ -3224,7 +3224,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q2(vi)",
@@ -3276,7 +3276,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q2(vii)",
@@ -3323,7 +3323,7 @@
               "guidance": "10: correct; 7: one systemic error; 4: two systemic errors or a valid attempt; 0: no credit. Do not deduct systemic errors twice."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(a)(i)",
@@ -3362,7 +3362,7 @@
               "guidance": "Use only the 5-mark placement for the completed table in part (i). The adjacent solution is retained because the source headings overlap vertically."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(a)(ii)",
@@ -3401,7 +3401,7 @@
               "guidance": "Use only the 5-mark placement for the recurrence formula in part (ii). The adjacent solution is retained because the source headings overlap vertically."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(a)(iii)",
@@ -3448,7 +3448,7 @@
               "guidance": "10: correct; 7: one systemic error; 4: two systemic errors or a valid attempt; 0: no credit. Do not deduct systemic errors twice."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(a)(iv)",
@@ -3494,7 +3494,7 @@
               "guidance": "Study aid correction, not an SEC erratum: the geometric sum simplifies to 165(1.1ⁿ − 1) = 240. The scheme prints −1.1 on the intermediate line; its final answer, week 10, is unchanged."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(b)(i)",
@@ -3532,7 +3532,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(b)(ii)",
@@ -3570,7 +3570,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(b)(iii)",
@@ -3615,7 +3615,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(b)(iv)",
@@ -3660,7 +3660,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q3(b)(v)",
@@ -3705,7 +3705,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q4(i)",
@@ -3751,7 +3751,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q4(ii)",
@@ -3804,7 +3804,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q4(iii)",
@@ -3857,7 +3857,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q4(iv)",
@@ -3910,7 +3910,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q4(v)",
@@ -3962,7 +3962,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q4(vi)",
@@ -4007,7 +4007,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q5(a)(i)",
@@ -4048,7 +4048,7 @@
               "guidance": "15: correct; 12: one systemic error; 9: two systemic errors; 6: more than two systemic errors or a valid attempt; 0: no credit. Do not deduct systemic errors twice."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q5(a)(ii) — Calculate N²",
@@ -4087,7 +4087,7 @@
               "guidance": "Use the first 5-mark placement for calculating N². The interpretation is practised separately."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate.",
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
           "practiceFocus": "Calculate N²"
         },
         {
@@ -4127,7 +4127,7 @@
               "guidance": "Use the second 5-mark placement for explaining the number of walks of length 2. The matrix calculation is practised separately."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate.",
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
           "practiceFocus": "Explain the entries of N²"
         },
         {
@@ -4176,7 +4176,7 @@
               "guidance": "25: correct; 21: one systemic error; 18: two systemic errors; 10: a valid attempt; 0: no credit. Do not deduct systemic errors twice."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q6(a)(i)",
@@ -4223,7 +4223,7 @@
               "guidance": "Start at 10 and deduct 1 for each missing or incorrect edge. Select the resulting mark; do not deduct the same error again."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q6(a)(ii)",
@@ -4272,7 +4272,7 @@
               "guidance": "15: correct; 12: one systemic error; 9: two systemic errors; 6: more than two systemic errors or a valid attempt. Award 3 for the correct algorithm name with no other work. Deduct 3 if the algorithm used is not correctly named. Do not deduct systemic errors twice."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q6(a)(iii)",
@@ -4318,7 +4318,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q6(b)",
@@ -4359,7 +4359,7 @@
               "guidance": "20: correct; 17: one systemic error; 14: two systemic errors; 8: a valid attempt; 0: no credit. Do not deduct systemic errors twice."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q7(i)",
@@ -4405,7 +4405,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q7(ii)",
@@ -4458,7 +4458,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q7(iii)",
@@ -4511,7 +4511,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q7(iv)",
@@ -4564,7 +4564,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q7(v)",
@@ -4609,7 +4609,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q7(vi)",
@@ -4654,7 +4654,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q8(a)(i)",
@@ -4692,7 +4692,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q8(a)(ii)",
@@ -4730,7 +4730,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q8(a)(iii)",
@@ -4776,7 +4776,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q8(b)(i) — Force diagram for the 1 kg mass",
@@ -4814,7 +4814,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate.",
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
           "practiceFocus": "Force diagram for the 1 kg mass"
         },
         {
@@ -4853,7 +4853,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate.",
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
           "practiceFocus": "Force diagram for the 0.6 kg mass"
         },
         {
@@ -4915,7 +4915,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q8(b)(iii)",
@@ -4960,7 +4960,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q9(i)",
@@ -5014,7 +5014,7 @@
               "guidance": "Start at 10 and deduct 1 for each incorrect table entry. Select the resulting mark; do not deduct the same error again."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q9(ii)",
@@ -5062,7 +5062,7 @@
               "guidance": "20: correct; 17: one systemic error; 14: two systemic errors; 8: a valid attempt; 0: no credit. Do not deduct systemic errors twice."
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q9(iii)",
@@ -5107,7 +5107,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q9(iv)",
@@ -5159,7 +5159,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q9(v)",
@@ -5211,7 +5211,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q9(vi)",
@@ -5263,7 +5263,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q10(a)(i)",
@@ -5309,7 +5309,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q10(a)(ii)",
@@ -5355,7 +5355,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q10(a)(iii)",
@@ -5400,7 +5400,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q10(b)(i)",
@@ -5454,7 +5454,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q10(b)(ii)",
@@ -5499,7 +5499,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         },
         {
           "ref": "Q10(b)(iii)",
@@ -5544,7 +5544,7 @@
               ]
             }
           ],
-          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
         }
       ],
       "selectionDirectives": [
