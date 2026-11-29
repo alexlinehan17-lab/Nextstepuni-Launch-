@@ -6,7 +6,7 @@ import { MarkTick } from './ClaimRows';
 import CropView from '../PaperTrail/CropView';
 import { paperStoragePath, paperUrl } from '../PaperTrail/storage';
 import { vaultPdf } from '../PaperTrail/vaultDocs';
-import { resolveSubjectId } from '../../curriculumRegistry';
+import { archiveSubjectId } from '../PaperTrail/atlasModel';
 
 export type AppliedMathematicsScoreId = `applied:${string}:${'credit' | 'errors' | 'slips'}`;
 export type AppliedMathematicsScores = Partial<Record<AppliedMathematicsScoreId, number>>;
@@ -30,7 +30,7 @@ function useSchemePdf(card: SecRubricCard & { rubric: AppliedMathematicsRubric }
   const [failed, setFailed] = useState(false);
   const source = card.rubric.solution;
   const fileid = (source.sourceFileid ?? card.paperFileid ?? '').replace(/(\.pdf)?$/i, '.pdf');
-  const url = paperUrl(paperStoragePath('lc', resolveSubjectId(card.subjectId) ?? card.subjectId, source.sourceYear ?? card.year, 'scheme', fileid));
+  const url = paperUrl(paperStoragePath('lc', archiveSubjectId(card.subjectId, { scheme: true }), source.sourceYear ?? card.year, 'scheme', fileid));
   useEffect(() => {
     if (!wanted) return;
     let cancelled = false;

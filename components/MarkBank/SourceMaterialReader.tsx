@@ -28,11 +28,13 @@ import CropView from '../PaperTrail/CropView';
 import PdfRuler from './PdfRuler';
 import { paperStoragePath, paperUrl } from '../PaperTrail/storage';
 import { vaultPdf } from '../PaperTrail/vaultDocs';
-import { resolveSubjectId } from '../../curriculumRegistry';
+import { archiveSubjectId } from '../PaperTrail/atlasModel';
 
 interface SourceMaterialReaderProps {
   source: CardSourceMaterial;
   subjectId: string;
+  /** The card's citation: an Early Modern History paper is filed apart from Later Modern (archiveSubjectId). */
+  questionRef?: string;
   year: number;
   paperFileid: string;
   documentKind?: 'paper' | 'scheme';
@@ -103,7 +105,7 @@ const CloseIcon = () => (
 const SOURCE_NOTES_FULL = new Set(['maths', 'physics', 'home-economics', 'japanese', 'russian', 'lcvp']);
 
 const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
-  source, subjectId, year, paperFileid, documentKind = 'paper', inline = false, labelNamesMaterial = false,
+  source, subjectId, questionRef, year, paperFileid, documentKind = 'paper', inline = false, labelNamesMaterial = false,
 }) => {
   const isIllustration = source.kind === 'source-illustration';
   const isMathematicsPage = subjectId === 'maths' && (source.kind === 'source-question' || source.kind === 'source-scheme');
@@ -142,13 +144,13 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
   const swipeStart = useRef<{ x: number; y: number; pointerId: number } | null>(null);
 
   const url = useMemo(() => paperUrl(paperStoragePath(
-    // A deck id that is not the corpus's folder name: 'applied-maths' is filed
-    // as applied-mathematics, 'dcg' as design-and-communication-graphics,
-    // 'maths' as mathematics and 'lcvp' as link-modules.
-    'lc', subjectId === 'maths' ? 'mathematics' : subjectId === 'lcvp' ? 'link-modules'
-      : subjectId === 'applied-maths' || subjectId === 'dcg' ? resolveSubjectId(subjectId)! : subjectId, source.sourceYear ?? year,
+    // The corpus's folder for this document, which is not always the deck id
+    // (archiveSubjectId): Home Economics is filed as home-economics-s-and-s and
+    // an Early Modern History paper as history-early-modern, which the reader
+    // used to miss ("That page did not load" on every such card).
+    'lc', archiveSubjectId(subjectId, { questionRef, scheme: isScheme }), source.sourceYear ?? year,
     isScheme ? 'scheme' : 'paper', withPdfExtension(source.sourceFileid ?? paperFileid),
-  )), [paperFileid, source.sourceFileid, source.sourceYear, subjectId, year, isScheme]);
+  )), [paperFileid, source.sourceFileid, source.sourceYear, subjectId, questionRef, year, isScheme]);
   const regions = useMemo(
     () => source.pages.map((page, index) => {
       const crop = source.regions?.[index];

@@ -28,7 +28,8 @@ describe('Russian 2012 confidence-only integration', () => {
       onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
 
     expect(screen.getAllByText(/^Confidence review/).length).toBeGreaterThan(0);
-    expect(screen.queryByText(/^6m$/)).not.toBeInTheDocument();
+    // No maximum is shown, however either look would write it ("6m" or "6 marks").
+    expect(screen.queryByText(/^6 ?m(?:arks)?$/)).not.toBeInTheDocument();
     expect(screen.queryByText(/^6 marks · Question/)).not.toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
     await waitFor(() => expect(screen.getByText(/Source allocation ambiguity:/)).toBeVisible());

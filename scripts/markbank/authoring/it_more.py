@@ -168,6 +168,40 @@ READING_OPTIONS = {
         'claimMax': 2, 'perOption': 2,
         'options': ['Stimolando', 'catturando', 'monitorando', 'osservando', 'apportando'],
         'note': 'Two of 4 marks: Stimolando/catturando/monitorando/osservando/apportando (2 marks each)'},
+    # 2014 Higher A 1(b) "Any two of:" prints its first answer's alternatives
+    # over four lines with the tariff after the first ("Avere un collegamento a
+    # Internet/ 6 marks (3+3)"): the option is that first line, and the note
+    # quotes the four, so no answer counts twice.
+    (2014, 'hl', 'A', 1, 'b'): {
+        'claimMax': 2, 'perOption': 3,
+        'options': ['Avere un collegamento a Internet',
+                    'Perché pochi click sono sufficienti a cambiare la vita degli altri',
+                    'Si invia la richiesta di adesione', 'Stiamo parlando di volontariato 2.0'],
+        'check': ['Avere un collegamento a Internet/ 6 marks (3+3)', 'puoi trovare solo su internet e i social network/',
+                  'Ci si connette al sito/', 'è sufficiente avere un computer'],
+        'contextNote': ('The scheme prints “Any two of:” and the first answer with its alternatives over four '
+                        'lines, its tariff after the first: “Avere un collegamento a Internet/ 6 marks (3+3)”, '
+                        '“puoi trovare solo su internet e i social network/”, “Ci si connette al sito/”, “è '
+                        'sufficiente avere un computer”.')},
+    # 2015 Higher B1 2(a) "trovate sei parole che si riferiscono alla casa":
+    # "Six of 6 marks (1+1+1+1+1+1)" over seven words on one line, set apart
+    # by dashes, any six of the seven.
+    (2015, 'hl', 'B1', 2, 'a'): {
+        'claimMax': 6, 'perOption': 1,
+        'options': ['Piano (di sopra)', 'salotto', 'stanza', 'tappezzerie', 'tavolino', 'caminetto', 'mensola'],
+        'check': ['Six of 6 marks (1+1+1+1+1+1)',
+                  'Piano (di sopra) – salotto- stanza- tappezzerie- tavolino- caminetto- mensola'],
+        'contextNote': ('The scheme prints “Six of 6 marks (1+1+1+1+1+1)” over “Piano (di sopra) – salotto- '
+                        'stanza- tappezzerie- tavolino- caminetto- mensola”, any six of the seven.')},
+    # 2016 Higher B2B 1(b) "Trovate quattro parole che si riferiscono al mondo
+    # della natura": "4 marks (1+1+1+1)" over six words on one line, and a
+    # seventh on the next that earns nothing.
+    (2016, 'hl', 'B2B', 1, 'b'): {
+        'claimMax': 4, 'perOption': 1,
+        'options': ['Autunno', 'sole', 'raggio', 'foglie', 'alberi', 'rape'],
+        'check': ['Autunno- sole- raggio- foglie- alberi- rape', 'All’aperto 0m'],
+        'contextNote': ('The scheme prints “4 marks (1+1+1+1)” over “Autunno- sole- raggio- foglie- alberi- '
+                        'rape”, any four of the six, and gives no marks for “All’aperto”.')},
 }
 
 
@@ -208,6 +242,96 @@ def options_card(P, S, year, level, section, item, letter, cards):
 # Cards whose rows the reader cannot settle, set here from the printed lines
 # (each piece asserted in the scheme): the review of 20 Nov.
 READING_ROWS = {
+    # 2014 Ordinary B1 2(b) "3 marks (2+1)" over "(i) 4 or 5 hours a day,", the
+    # shorter answer "(Part time/4-5 hours 1 mark)", and "(ii) Working a seven
+    # day rota with time off in lieu": two pieces, 2 and 1.
+    (2014, 'ol', 'B1', 2, 'b'): {
+        'tariff': 'fixed',
+        'rows': [{'id': 'r-1', 'kind': 'point', 'marks': 2, 'verbatim': '(i) 4 or 5 hours a day',
+                  'contextNote': 'The scheme also pays part marks for a shorter answer: “Part time/4-5 hours” 1 mark.'},
+                 {'id': 'r-2', 'kind': 'point', 'marks': 1,
+                  'verbatim': '(ii) Working a seven day rota with time off in lieu'}],
+        'check': ['(b) 3 marks (2+1)', '(Part time/4-5 hours 1 mark)']},
+    # 2014 Higher A Q5 "Four points are required 20 marks (5+5+5+5)" over "Any
+    # of the following points should be taken into consideration." and six
+    # points numbered "1)" to "6)", then "Partial answer 3 marks". The
+    # instruction and the partial-answer line are quoted, not offered; the
+    # list's numbers are its markers, as a bullet is.
+    (2014, 'hl', 'A', 5, None): {
+        'tariff': 'fixed',
+        'rows': [{'id': 'r-1', 'kind': 'anyN', 'marks': None, 'verbatim': 'The answers the scheme accepts in full',
+                  'group': {'claimMax': 4, 'perOption': 5, 'options': [
+                      'It is totally based on the Internet',
+                      'You don’t have to commit to one specific period of time/ you can do it whenever you are '
+                      'off/ available/ free',
+                      'You can check the projects on the calendar of activities on line',
+                      'You pick the activity that suits you',
+                      'You can do it by the hour',
+                      'You don’t have to commit to a specific project']},
+                  'contextNote': ('The scheme prints “Four points are required” and “Any of the following points '
+                                  'should be taken into consideration.”, and, under its six points, “Partial '
+                                  'answer 3 marks”.')}],
+        'check': ['Four points are required 20 marks (5+5+5+5)',
+                  'Any of the following points should be taken into consideration.', 'Partial answer 3 marks']},
+    # 2015 Ordinary B4(a): the paper's table asks for the paragraph that
+    # mentions each of five items, and the scheme answers "2, 3, 1, 7, 5 8
+    # marks (2+2+2+1+1)", one number per item in the table's order. The items
+    # are printed in the table (as text the PDF's text layer does not carry):
+    # each row names its item in its note.
+    (2015, 'ol', 'B4', None, 'a'): {
+        'tariff': 'fixed',
+        'rows': [{'id': 'r-1', 'kind': 'point', 'marks': 2, 'verbatim': '2',
+                  'contextNote': ('The scheme prints “2, 3, 1, 7, 5 8 marks (2+2+2+1+1)”: the paragraph for each '
+                                  'item in the paper’s table, in its order, 2 marks each for the first three and 1 '
+                                  'mark each for the last two. This row: Swimming suits.')},
+                 {'id': 'r-2', 'kind': 'point', 'marks': 2, 'verbatim': '3', 'contextNote': 'Sunglasses.'},
+                 {'id': 'r-3', 'kind': 'point', 'marks': 2, 'verbatim': '1', 'contextNote': 'Camera.'},
+                 {'id': 'r-4', 'kind': 'point', 'marks': 1, 'verbatim': '7', 'contextNote': 'Sun cream.'},
+                 {'id': 'r-5', 'kind': 'point', 'marks': 1, 'verbatim': '5', 'contextNote': 'Hat.'}],
+        'check': ['2, 3, 1, 7, 5 8 marks (2+2+2+1+1)']},
+    # 2015 Higher A Q5 "Any four of 20 marks (5+5+5+5)": the scheme prints its
+    # points under two headings, "Librerie da spiaggia" and (after a page
+    # break) "Libri in soccorso", and the paper heads two of its four answer
+    # lines with each. The paper prints the headings on the answer lines, not
+    # in the question, so the reader could not confirm them, and welded the
+    # second onto the answer above it.
+    (2015, 'hl', 'A', 5, None): {
+        'tariff': 'fixed',
+        'rows': [{'id': 'r-1', 'kind': 'anyN', 'marks': None,
+                  'verbatim': 'Librerie da spiaggia — the answers the scheme accepts',
+                  'group': {'claimMax': 2, 'perOption': 5, 'options': [
+                      'This project was founded in 2013 in an experimental manner',
+                      'It became more and more widespread, 20 at the beginning, 50 last year and they expect to '
+                      'be 100 in 2015',
+                      'The project started in Campania but will now be in Ravenna, Tuscany and Sicily in the area '
+                      'of Siracusa',
+                      'The project is run by volunteers and the “librerie” are self-managed',
+                      'This project is expected to run for 10 years',
+                      'This project will include book launches, meetings with the writers',
+                      'The network of the librerie da spiaggia will be advertised on the Legambiente Blu Guide',
+                      'Tourist won’t need to pack books in their case as they’ll be able to find books in the '
+                      '“librerie da spiaggia”/ Tourists can borrow books anonymously and for free, they can read '
+                      'those books while they are at the beach and they can bring them back when they are '
+                      'leaving']},
+                  'contextNote': ('The scheme prints these answers under the heading “Librerie da spiaggia”, and '
+                                  'the paper heads two of its four answer lines with it. The scheme also pays '
+                                  'part marks for a shorter answer: “The service is free of charge” 2 marks.')},
+                 {'id': 'r-2', 'kind': 'anyN', 'marks': None,
+                  'verbatim': 'Libri in soccorso — the answers the scheme accepts',
+                  'group': {'claimMax': 2, 'perOption': 5, 'options': [
+                      'Pupils of primary schools and middle school have donated books to the cardiology ward and '
+                      'the paediatrics ward/hospital',
+                      'At the moment there are 21 libri in soccorso but they are hoping that this project can get '
+                      'bigger and bigger',
+                      'This project makes the patients’ stay in the hospital more pleasant',
+                      'With this project students regained confidence in the institutions']},
+                  'contextNote': ('The scheme prints these answers under the heading “Libri in soccorso”, and the '
+                                  'paper heads two of its four answer lines with it. The scheme also pays part '
+                                  'marks for a shorter answer: “It’s a project Pasquale C cares a lot for” 3 '
+                                  'marks; “Hospitals are getting involved” 3 marks.')}],
+        'check': ['5. Any four of 20 marks (5+5+5+5)', 'Librerie da spiaggia', 'Libri in soccorso',
+                  'The service is free of charge 2 marks', 'It’s a project Pasquale C cares a lot for 3marks',
+                  'Hospitals are getting involved 3 marks']},
     # 2025 Ordinary A2 Q5 "5 marks (5x1) (Any five of eight elements)" over
     # one printed sentence: the scheme does not list the eight elements, so
     # the five marks are judged against the sentence.
@@ -333,6 +457,11 @@ NOTE_TO_OPTION = {
 
 def _note_fixes(cards, year, level):
     import re as _re
+    for (y, lvl, _section, _item, _letter), o in REMAINDER_ASKS.items():
+        card = next((c for c in cards if c['id'] == o['card']), None) if (y, lvl) == (year, level) else None
+        if card is None:
+            continue
+        card['rows'][0]['contextNote'] = (card['rows'][0].get('contextNote', '') + ' ' + o['note']).strip()
     for cid, (option, sentence, pieces) in NOTE_TO_OPTION.items():
         card = next((c for c in cards if c['id'] == cid), None)
         if card is None:
@@ -397,6 +526,9 @@ def _unweld(S, year, level):
 # arithmetic is re-run.
 SPLIT_PARTS = {
     (2018, 'ol', 'B4', 3, None): ('3rd prize A book (1m) written your favourite Writer/ of your choice (1m)', 2),
+    # 2015 Ordinary A2 1(b) "Where and when did the “greeters” movement
+    # start?": "New York 2 marks" over "1992 1 mark".
+    (2015, 'ol', 'A2', 1, 'b'): ('1992', 1),
 }
 
 
@@ -409,7 +541,7 @@ def _split_parts(S, year, level):
         p = ask.parts[0]
         assert len(ask.parts) == 1 and len(p.rungs) == 1 and p.rungs[0][1] == marks \
             and text.startswith(p.rungs[0][0]), (section, item, p.rungs)
-        it_writing.Scheme(year, level).check(f'{text} {marks} marks')
+        it_writing.Scheme(year, level).check(f'{text} {marks} mark')
         q = copy.copy(p)
         q.total, q.split, q.claim, q.directive = marks, None, None, None
         q.stated, q.answers, q.rungs, q.notation = text, [text], [], f'{marks} marks'
@@ -422,6 +554,53 @@ def _split_parts(S, year, level):
             for a in asks:
                 if a.fault and a.fault.startswith(f'section {section} prices its items'):
                     a.fault = None
+
+
+# An ask the scheme prints with no tariff of its own, in a section whose other
+# asks print theirs: it takes the section's printed total less theirs
+# (CARD-STANDARD 10i, clarification 20 Nov). 2015 Higher A 3(a) prints "3 (a)"
+# alone, then "I bambini ... dei libri 3 marks" over "È un progetto che
+# prevede ... cardiologia 2 marks" (its 5 marks, 60 less the 55 the other asks
+# print, in two pieces), then three more lines at 2 marks each. The scheme does
+# not say which piece those three stand for, so they are quoted, not offered.
+REMAINDER_ASKS = {
+    (2015, 'hl', 'A', 3, 'a'): {
+        'card': 'it-2015-hl-a-3-a',
+        'note': ('The scheme prints no tariff for 3(a): its 5 marks are what Section A prints (60) less what '
+                 'its other questions print (55). The scheme also prints, each at 2 marks: “Un progetto al '
+                 'quale Pasquale Colella è molto legato 2 marks”; “Un progetto che coinvolge gli ospedali 2 '
+                 'marks”; “Hanno donato dei libri/I ragazzi - le persone hanno donato i libri 2marks”.'),
+        'check': ['Un progetto al quale Pasquale Colella è molto legato 2 marks',
+                  'Un progetto che coinvolge gli ospedali 2 marks',
+                  'Hanno donato dei libri/I ragazzi - le persone hanno donato i libri 2marks']},
+}
+
+
+def _remainder_asks(S, year, level):
+    import copy
+    for (y, lvl, section, item, letter), o in REMAINDER_ASKS.items():
+        if (y, lvl) != (year, level):
+            continue
+        ask = next(a for a in S.asks if (a.section, a.item, a.letter) == (section, item, letter))
+        p = ask.parts[0]
+        others = sum(a.total for a in S.asks if a.section == section and a is not ask)
+        remainder = S.section_totals[section] - others
+        text, marks = p.rungs[0]
+        assert len(ask.parts) == 1 and p.total + marks == remainder, (section, item, p.total, p.rungs, remainder)
+        it_writing.Scheme(year, level).check(*o['check'])
+        q = copy.copy(p)
+        q.total, q.split, q.claim, q.directive = marks, None, None, None
+        q.stated, q.answers, q.rungs, q.notation = text, [text], [], f'{marks} marks'
+        q.seq = q.lead = q.groups = None
+        q.notes = []
+        p.rungs, p.rung_after = [], []
+        ask.parts = [p, q]
+        ask.total = remainder
+        asks = [a for a in S.asks if a.section == section]
+        assert sum(a.total for a in asks) == S.section_totals.get(section), section
+        for a in asks:
+            if a.fault and a.fault.startswith(f'section {section} prices its items'):
+                a.fault = None
 
 
 # The card each SEC misprint repaired in it_scheme.MISPRINTS touches: the card
@@ -501,6 +680,17 @@ READING_POINTS = {
         # build's comparable text drops as a marks-only line: the row is the
         # traceable cut and the printed ending is quoted here.
         'note': 'The scheme prints the last piece as “e utilizzarlo entro la fine del” over “2017 (2)”.'},
+    # 2016 Higher: "6 marks (3+3)" over "Infuriato – nervoso" and "6 marks
+    # (2+2+2)" over "Liti, pianti, debiti" are two and three answers on one
+    # line; B1 3(a) prints its second shorter answer with the mark mid-line,
+    # "Gli insegnanti erano infastiditi 1m (più che dalle sue introversioni, …)".
+    (2016, 'hl', 'B2A', 4, 'b'): {'points': [('Infuriato', 3), ('nervoso', 3)], 'lesser': []},
+    (2016, 'hl', 'B2B', 2, 'a'): {'points': [('Liti', 2), ('pianti', 2), ('debiti', 2)], 'lesser': []},
+    (2016, 'hl', 'B1', 3, 'a'): {
+        'points': [('Perché gli insegnanti dicevano che era un bambino difficile', 5)],
+        'lesser': [('Perché saltava la scuola', 2), ('Gli insegnanti erano infastiditi', 1)],
+        'note': ('The scheme prints the second shorter answer as “Gli insegnanti erano infastiditi 1m (più '
+                 'che dalle sue introversioni, dalla sua incapacità di comprenderle)”.')},
     (2017, 'hl', 'A', 4, 'b'): {
         'points': [('Potrebbero usare il bonus per recarsi a teatro', 2), ('e assistere ai balletti', 1),
                    ('Perché i biglietti sono cari', 2)],
@@ -523,7 +713,9 @@ def _reading_points(year, level, reading):
             assert it_writing.flat(point) in flat_no_split, f'{cid}: {point!r} is not in the scheme'
         assert sum(m for _t, m in o['points']) == card['totalMarks'], cid
         language = it_all.answer_language(level, card['questionText'])
-        rows = [{'id': f'r-1-{k}', 'kind': 'point', 'verbatim': t, 'marks': m}
+        # One answer is a row of its own (its shorter answers become printed
+        # steps); several are the pieces of one answer.
+        rows = [{'id': f'r-1-{k}' if len(o['points']) > 1 else 'r-1', 'kind': 'point', 'verbatim': t, 'marks': m}
                 for k, (t, m) in enumerate(o['points'], start=1)]
         rows[0]['contextNote'] = it_all.ladder_note(o['lesser'], language) + (
             f" {o['note']}" if o.get('note') else '')
@@ -554,6 +746,7 @@ def sitting(year, level):
     S = ItScheme(year, level)
     _unweld(S, year, level)
     _split_parts(S, year, level)
+    _remainder_asks(S, year, level)
     cards, refused = [], []
 
     def refuse(reason, ref, evidence=''):
