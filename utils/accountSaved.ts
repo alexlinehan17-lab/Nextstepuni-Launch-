@@ -26,6 +26,7 @@
  * - A failed write is quiet (the console only): the student still sees the item saved on this device.
  */
 import { doc, getDoc, setDoc } from 'firebase/firestore';
+import { awaitWriteOrTimeout } from './firestoreWrite';
 import { db } from '../firebase';
 import { DEMO_STUDENT_UID } from '../data/devStudent';
 
@@ -103,13 +104,17 @@ const fieldFor = (kind: SavedKind, scope: string, marks: SavedMarks) => ({ saved
 /** Write these items' marks to the account: a merge of `saved.<kind>.<scope>.<id>` only. Quiet on failure. */
 export async function writeMarks(kind: SavedKind, uid: string | undefined, scope: string, marks: SavedMarks): Promise<boolean> {
   if (!keepsAccountCopy(uid) || !Object.keys(marks).length) return false;
+  // Never an unbounded await on a Firestore write: offline the promise does not settle (utils/firestoreWrite).
+  // A bounded wait is enough here: the device copy already holds the change, and the next open reconciles.
+  let write: Promise<unknown>;
   try {
-    await setDoc(settingsDoc(uid), fieldFor(kind, scope, marks), { merge: true });
-    return true;
+    write = setDoc(settingsDoc(uid), fieldFor(kind, scope, marks), { merge: true });
   } catch (err) {
     console.error('Saved list: the account copy was not updated; this device keeps it.', err);
     return false;
   }
+  const outcome = await awaitWriteOrTimeout(write, 'accountSaved.writeMarks');
+  return outcome === 'acked';
 }
 
 /**
