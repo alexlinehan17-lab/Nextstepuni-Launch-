@@ -1,0 +1,8 @@
+{
+  "status": "pending retry after disk recovery",
+  "builder": "17 built, 0 dropped in last completed run",
+  "lastCheckFailure": "Fixture assumed LC462CLP000EV for all years; source paper filenames for 2016/2017 use LC462CLPO00EV. Expected bindings are now read from the source reading paths.",
+  "retry": "Cancelled while queued after free disk dropped below 8 GiB",
+  "browser": "Prepared but not started",
+  "applied": false
+}

@@ -1,4 +1,4 @@
-"""Run the unchanged current-main builder on the corrected 45-ask fixture.
+"""Run the unchanged current-main builder on a selected review-only fixture.
 
 Must run through tools/heavy.sh. A child OS sandbox confines writes to scratch
 and denies network access. This is selected-fixture evidence, not release QA.
@@ -16,10 +16,17 @@ import traceback
 
 parser = argparse.ArgumentParser()
 parser.add_argument('--plans', type=Path, required=True)
+parser.add_argument('--review-dir', default='2011-corrected-inputs')
+parser.add_argument('--candidate', default='candidate-45.json')
+parser.add_argument('--expected-cards', type=int, default=45)
+parser.add_argument('--expected-marks', type=int, default=210)
+parser.add_argument('--paper-bindings')
 args = parser.parse_args()
 repo = Path.cwd()
 here = Path(__file__).resolve().parent
-out = here / '2011-corrected-inputs'
+out = (here / args.review_dir).resolve()
+assert out.parent == here, 'Review output must be an immediate child of this review folder'
+expected_cards, expected_marks = args.expected_cards, args.expected_marks
 git = lambda *a: subprocess.check_output(['git', *a], cwd=repo)
 sha = lambda value: hashlib.sha256(value).hexdigest()
 lock = Path('/private/tmp/claude-501/nsu-heavy.lock/pid')
@@ -34,7 +41,7 @@ assert holder in ancestors, 'Shared heavy slot not held by this process chain'
 assert shutil.disk_usage(repo).free >= 10 * 1024**3
 assert 'AC Power' in subprocess.check_output(['pmset', '-g', 'batt'], text=True)
 pin = git('rev-parse', 'origin/main').decode().strip()
-run_name = datetime.now(timezone.utc).strftime('2011-generator-%Y%m%dT%H%M%SZ')
+run_name = out.name + datetime.now(timezone.utc).strftime('-generator-%Y%m%dT%H%M%SZ')
 scratch = repo / 'tmp/lcvp-release-review' / run_name
 scratch.mkdir(parents=True)
 inputs = {}
@@ -48,10 +55,20 @@ for entry in inventory['files']:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(data)
     inputs[str(rel)] = {'sha256': sha(data), 'source': entry.get('sourcePath', pin + ':' + str(rel))}
-fixture = out / 'candidate-45.json'
+fixture = out / args.candidate
 fixture_bytes = fixture.read_bytes()
 cards = json.loads(fixture_bytes)
-assert len(cards) == 45 and sum(c['totalMarks'] for c in cards) == 210
+assert len(cards) == expected_cards and sum(c['totalMarks'] for c in cards) == expected_marks
+paper_bindings = json.loads((out / args.paper_bindings).read_text()) if args.paper_bindings else None
+for year in sorted({card['year'] for card in cards}):
+    rel = f'examiner-reports/lcvp/schemes/{year}-cl.md'
+    if rel in inputs:
+        continue
+    data = git('show', pin + ':' + rel)
+    target = scratch / rel
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_bytes(data)
+    inputs[rel] = {'sha256': sha(data), 'source': pin + ':' + rel}
 (scratch / 'candidate.json').write_bytes(fixture_bytes)
 inputs['candidate.json'] = {'sha256': sha(fixture_bytes), 'source': str(fixture)}
 (scratch / 'components/MarkBank/cards/lcvp').mkdir(parents=True, exist_ok=True)
@@ -59,7 +76,7 @@ profile = '(version 1) (allow default) (deny network*) (deny file-write*) (allow
 node = shutil.which('node')
 assert node and Path('/usr/bin/sandbox-exec').is_file()
 env = {**os.environ, 'GIT_OPTIONAL_LOCKS': '0'}
-report = {'checkedAt': datetime.now(timezone.utc).isoformat(), 'mainPin': pin, 'fixtureSha256': sha(fixture_bytes), 'inputs': inputs, 'success': False, 'scope': 'Actual current-main builder on 45 selected corrected 2011 asks; no full deck, filings, Atlas, browser or release claim.'}
+report = {'checkedAt': datetime.now(timezone.utc).isoformat(), 'mainPin': pin, 'fixtureSha256': sha(fixture_bytes), 'inputs': inputs, 'success': False, 'scope': f'Actual current-main builder on {expected_cards} selected asks from {out.name}; no full deck, filings, Atlas, browser, approval or release claim.'}
 try:
     result = subprocess.run(['/usr/bin/sandbox-exec', '-p', profile, node, 'scripts/markbank/build-deck.mjs', 'candidate.json'], cwd=scratch, env=env, capture_output=True, timeout=180)
     (out / 'generator.stdout.log').write_bytes(result.stdout)
@@ -67,14 +84,14 @@ try:
     report['generatorExit'] = result.returncode
     log = result.stderr.decode()
     assert result.returncode == 0, 'Generator exited unsuccessfully'
-    assert 'built 45 cards, dropped 0' in log, log
+    assert f'built {expected_cards} cards, dropped 0' in log, log
     assert not any(text in log for text in ['DROPPED ', 'CORRECTED ', 'REPAIRED ', 'OVER CAP ', 'no paper in the Paper Trail index']), log
     module = scratch / 'components/MarkBank/cards/lcvp/common.ts'
     js = "const fs=require('node:fs'),vm=require('node:vm'),m=require('node:module');const code=m.stripTypeScriptTypes(fs.readFileSync(process.argv[1],'utf8'),{mode:'strip'}).replace('export const CARDS','const CARDS');process.stdout.write(vm.runInNewContext(code+'\\nJSON.stringify(CARDS)',Object.create(null),{timeout:3000}));"
     parsed = subprocess.run(['/usr/bin/sandbox-exec', '-p', profile, node, '-e', js, str(module)], cwd=scratch, env=env, capture_output=True, timeout=30)
     assert parsed.returncode == 0, parsed.stderr.decode()
     generated = json.loads(parsed.stdout)
-    assert len(generated) == 45 and sum(c['totalMarks'] for c in generated) == 210
+    assert len(generated) == expected_cards and sum(c['totalMarks'] for c in generated) == expected_marks
     by = {c['id']: c for c in generated}
     omissions = []
     def without_empty_notes(value):
@@ -95,8 +112,9 @@ try:
             assert key in runtime and without_empty_notes(runtime[key]) == without_empty_notes(value), (card['id'], key)
             if runtime[key] != value:
                 omissions.append({'id': card['id'], 'field': key, 'reason': 'Existing serializer omits empty contextNote only'})
-        assert runtime['paperFileid'] == 'LC462CLP000EV' and runtime['schemeCitation']
-    (out / 'generated-45.json').write_text(json.dumps(generated, ensure_ascii=False, indent=2) + '\n')
+        expected_fileid = paper_bindings[str(card['year'])]['fileid'] if paper_bindings else 'LC462CLP000EV'
+        assert runtime['paperFileid'] == expected_fileid and runtime['schemeCitation'], (card['id'], runtime['paperFileid'], expected_fileid)
+    (out / f'generated-{expected_cards}.json').write_text(json.dumps(generated, ensure_ascii=False, indent=2) + '\n')
     writes = []
     for path in scratch.rglob('*'):
         if not path.is_file():
@@ -108,9 +126,9 @@ try:
     old_sizes = json.loads(git('show', pin + ':components/MarkBank/cards/sizes.json'))
     new_sizes = json.loads((scratch / 'components/MarkBank/cards/sizes.json').read_text())
     assert {k: v for k, v in old_sizes.items() if k != 'lcvp'} == {k: v for k, v in new_sizes.items() if k != 'lcvp'}
-    assert new_sizes['lcvp'] == {'common': 45}
+    assert new_sizes['lcvp'] == {'common': expected_cards}
     assert fixture.read_bytes() == fixture_bytes
-    report.update(success=True, built=45, dropped=0, offeredMarks=210, authoredFieldsPreserved=True, emptyOptionalOmissions=omissions, scratchWrites=writes, applicationWritesPreventedBySandbox=True)
+    report.update(success=True, built=expected_cards, dropped=0, offeredMarks=expected_marks, authoredFieldsPreserved=True, emptyOptionalOmissions=omissions, scratchWrites=writes, applicationWritesPreventedBySandbox=True)
 except BaseException as error:
     report['failure'] = repr(error)
     report['traceback'] = traceback.format_exc()
