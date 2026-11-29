@@ -3,8 +3,6 @@ from pathlib import Path
 import datetime, hashlib, json, shutil, subprocess, sys
 
 root = Path.cwd()
-old = Path('/Users/alexlinehan/Documents/Nextstepuni-Russian-Continuation-20261106')
-plans = Path('/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104')
 year, short = int(sys.argv[1]), sys.argv[2]
 level = {'hl': 'higher', 'ol': 'ordinary'}[short]
 out = root / f'tmp/russian-release/{year}-{short}'
@@ -92,11 +90,8 @@ for cid, card in selected.items():
 # new asks or asks whose question/topic changed; do not replace its decisions
 # for existing unchanged questions with a mechanical copy of card.topicId.
 filing_path = root / 'scripts/atlas-model/filings/russian.json'
-if filing_path.exists():
-    filing = json.loads(filing_path.read_text())
-else:
-    filing = json.loads((old / 'scripts/atlas-model/filings/russian.json').read_text())
-    filing['asks'] = {}
+assert filing_path.exists(), 'The current main Russian filings are required; never recreate them from an older tree'
+filing = json.loads(filing_path.read_text())
 filing_ids = [cid for cid, card in selected.items() if cid not in before or any(
     card.get(field) != before[cid].get(field)
     for field in ['questionText', 'questionRef', 'topicId', 'additionalTopicIds'])]

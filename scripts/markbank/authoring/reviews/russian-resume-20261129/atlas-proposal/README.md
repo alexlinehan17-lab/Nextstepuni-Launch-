@@ -22,3 +22,9 @@ Eight screenshots use the real SessionScreen and VaultQuestionCard, at 390 and 1
 The harness deliberately blocks SEC and every recording request, so the visible audio-unavailable state is a test constraint, not evidence that the recording is absent. Matching saved PDFs supply the source renderer. No recording was downloaded. This is a component-level browser reproduction, not a physical device or live-site check.
 
 The coordinator owns the shared model. This candidate is not counted as a fix and the known-miss list is unchanged. Russian sitting replay work can continue independently once the four-sitting PR is landed.
+
+## Full candidate projection
+
+`check-candidate.py` first reproduces the committed baseline exactly: 1,485 cards, nine missing card links and 215 missing question links. It then overlays the approved remaining cards, their ten explicit new filings, seven generated language-part anchors, the nine address corrections and the 203 numeric aliases. The result in `candidate-validation.json` is 1,495 cards covering 1,496 printed asks, and 1,698 Atlas rows, with no missing links in either direction. The shared 2015 listening allocation explains the one-card/two-ask difference.
+
+The projection checks every alias against subject, year, level and booklet, and reuses each canonical record and its heading list. None of the ten newly split cards needs a numeric legacy alias: the seven new language-part rows are created by the existing sitting anchor generator, and the four 2011 summary rows already exist. The retained first-part IDs remain unchanged. This is a read-only data proof for the coordinator, not a runtime implementation or a live-completion claim.

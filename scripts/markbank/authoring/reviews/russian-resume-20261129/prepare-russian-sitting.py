@@ -21,6 +21,8 @@ plans = Path('/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104')
 year, short = int(sys.argv[1]), sys.argv[2]
 level = {'hl': 'higher', 'ol': 'ordinary'}[short]
 assert root.name == 'Nextstepuni-Russian-Release-20261119'
+remaining = json.loads((root / 'scripts/markbank/authoring/reviews/russian-resume-20261129/resume.json').read_text())['remainingSittings']
+assert any(row['year'] == year and row['level'] == short for row in remaining), 'This sitting is not in the remaining queue'
 assert (year, short) in [(2019, 'ol'), (2018, 'ol'), (2018, 'hl'),
     (2017, 'hl'), (2016, 'ol'), (2016, 'hl'), (2015, 'ol'), (2015, 'hl'),
     (2014, 'ol'), (2014, 'hl'), (2013, 'ol'), (2013, 'hl'), (2012, 'ol'),

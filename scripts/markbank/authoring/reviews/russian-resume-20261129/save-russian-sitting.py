@@ -78,6 +78,7 @@ resume["currentSitting"] = f"{next_sitting['year']} {next_sitting['level']} next
 resume["next"] = "Re-check the next sitting, commit and push it; open a PR after every four sittings. Check shared STATUS.md for MERGES LANDED before taking main once and regenerating. Then resolve both Atlas directions."
 resume["updatedAt"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
 write(review / "resume.json", resume)
-shutil.copy2(Path(__file__), review / Path(__file__).name)
+if Path(__file__).resolve() != (review / Path(__file__).name).resolve():
+    shutil.copy2(Path(__file__), review / Path(__file__).name)
 print(json.dumps({"sitting": validation["sitting"], "asks": reading["totalAsks"], "changes": len(changes),
                   "testsPassed": int(passed[1]), "remainingSittings": len(resume["remainingSittings"])}, indent=2))
