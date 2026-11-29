@@ -26,6 +26,7 @@ import * as MB from '@/types/markBank';
 import { isPointCard, UNPRINTED_ANSWER, type MarkRow, type SecCard, type SecQuestionCard } from '@/types/markBank';
 import { CARDS as GERMAN_HIGHER } from '@/components/MarkBank/cards/german/higher';
 import { CARDS as BIOLOGY_ORDINARY } from '@/components/MarkBank/cards/biology/ordinary';
+import { CARDS as LCVP_COMMON } from '@/components/MarkBank/cards/lcvp/common';
 
 vi.mock('@/components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new Promise(() => {})) }));
 
@@ -140,6 +141,16 @@ describe('a notice row with no marks is a notice', () => {
       fireEvent.click(screen.getByRole('button', { name }));
     }
     expect(screen.getByText(/That looks like Got it/)).toBeInTheDocument();
+  });
+
+  test.each(['lcvp-2014-cl-a8', 'lcvp-2014-cl-c1d'])('live %s: its 0-mark notice is a notice and Select all claims every printed mark', id => {
+    const c = live(LCVP_COMMON, id);
+    expect(c.rows.at(-1)).toMatchObject({ unprinted: true, marks: 0 });
+    const { grade } = reveal(c);
+    expect(noticeButtons()).toEqual([]);
+    expect(screen.getByRole('region', { name: 'Scheme notice' })).toHaveTextContent(c.rows.at(-1)!.contextNote!);
+    fireEvent.click(screen.getByRole('button', { name: 'Select all — I had them all' }));
+    expect(grade()).toMatchObject({ grade: 'got', marksClaimed: c.totalMarks, marksAvailable: c.totalMarks });
   });
 
   test('a claim saved against a notice adds nothing and completes nothing', () => {
