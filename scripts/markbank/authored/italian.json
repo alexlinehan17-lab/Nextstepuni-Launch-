@@ -109309,7 +109309,7 @@
   "topicId": "italian-5-0",
   "conceptId": "usando-spiegate-qual-differenza-tra-venezia",
   "questionRef": "2011 HL Section A Q2(b)",
-  "questionText": "Usando parole vostre, spiegate qual è la differenza tra Venezia e molte altre città.",
+  "questionText": "Usando parole vostre, spiegate qual è la differenza tra Venezia e molte altre città.\n(seconda sezione)",
   "tariffModel": {
    "kind": "fixed"
   },

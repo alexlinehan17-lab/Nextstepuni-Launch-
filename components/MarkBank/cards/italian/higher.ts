@@ -34464,7 +34464,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2011 Higher Level — © State Examinations Commission.",
     id: "it-2011-hl-a-2-b", topicId: "italian-5-0", conceptId: "usando-spiegate-qual-differenza-tra-venezia",
     section: "A", questionRef: "2011 HL Section A Q2(b)",
-    questionText: "Usando parole vostre, spiegate qual è la differenza tra Venezia e molte altre città.",
+    questionText: "Usando parole vostre, spiegate qual è la differenza tra Venezia e molte altre città.\n(seconda sezione)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Molte altre città vogliono aumentare il turismo,", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “Molte altre città vogliono aumentare il turismo, (3+3) 6 marks” over “mentre Venezia deve limitarlo/” and “Venezia vuole limitare il numero di turisti, le altre città vogliono aumentarne il numero”." },

@@ -1163,6 +1163,8 @@ CARD_FIXES = {
     'it-2011-hl-a-5': {'option_tail': ('No more than three points can be made from Why or From Whom to make a '
                                        'total of four points')},
     'it-2011-hl-a-4-a': {'drop_lines': ['(i)', '(iii)']},
+    # the section hint printed right-aligned under the question, which the row reader drops
+    'it-2011-hl-a-2-b': {'append_line': '(seconda sezione)'},
     'it-2011-hl-b2a-5': {'group': {'claimMax': 4, 'perOption': 8, 'perOptionSteps': [8, 4, 4, 4],
                                    'check': '5. (8+4+4+4) 20 marks'}},
     'it-2011-hl-b2b-5': {'english_column': True,
@@ -1324,6 +1326,14 @@ def _card_fixes(P, cards, year, level):
             if o.get('question'):
                 assert o['question'] in whole, (cid, o['question'])
                 card['questionText'] = o['question']
+        if 'append_line' in o:
+            page = next(pg for sec, it, le, _t, pg in P.asks()
+                        if it_all.card_id(year, level, sec, it, le) == cid)
+            with IP.pymupdf.open(P.path) as doc:
+                text = ' '.join(doc[page - 1].get_text().split())
+            last = card['questionText'].split('\n')[-1]
+            assert f"{last} {o['append_line']}" in text and o['append_line'] not in card['questionText'], (cid, last)
+            card['questionText'] = f"{card['questionText']}\n{o['append_line']}"
         if 'drop_lines' in o:
             lines = card['questionText'].split('\n')
             assert all(lines.count(w) == 1 for w in o['drop_lines']), (cid, lines)
