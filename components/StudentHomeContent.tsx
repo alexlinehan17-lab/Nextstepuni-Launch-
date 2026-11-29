@@ -140,14 +140,14 @@ export default function StudentHomeContent({ uid, userName, userAvatarSeed, hasU
           {course ? <><p className="sh-continue-world">{categoryTitles[course.category]}</p><h2 id="home-current-module">{course.title}</h2><p className="sh-continue-subtitle">{course.subtitle}</p></> : <><h2 id="home-current-module">{allCourses.length ? 'Look how far you’ve come.' : 'A world of ideas.'}</h2><p className="sh-continue-subtitle">{allCourses.length ? 'You’ve completed your available modules. Revisit an idea and put it into practice.' : 'Explore the programme and find your next chapter.'}</p></>}
         </div>
         <div className="sh-continue-actions">
-          {course && <><ReadingProgress done={done} total={course.sectionsCount} /><KobraButton variant="outline" className="nsu-ink-outline" onClick={() => onSelectModule(course.id)}>{done ? 'Continue learning' : 'Begin this module'}<ArrowUpRight size={18} /></KobraButton></>}
+          {course && <><ReadingProgress done={done} total={course.sectionsCount} /><KobraButton variant="outline" className="nsu-ink-outline" onClick={() => onSelectModule(course.id)}>{done ? 'Continue learning' : 'Begin this module'}<ArrowRight size={18} /></KobraButton></>}
           <KobraButton variant={course ? 'ghost' : 'outline'} className={course ? 'sh-worlds-action' : 'nsu-ink-outline sh-worlds-action'} onClick={onGoToModules}>Browse all five module worlds <ArrowRight size={18} /></KobraButton>
         </div>
       </section>
       <div className="sh-destination-grid">{destinations.filter(item => item.go).map(item => <section className="sh-learning-card sh-destination-card" key={item.title} data-coach={item.coach}>
         <span className="sh-destination-art">{item.icon}</span>
         <div className="sh-destination-copy"><h2>{item.title}</h2><p>{item.copy}</p></div>
-        <KobraButton variant="ghost" className="sh-destination-action" onClick={item.go}>{item.action}<ArrowUpRight size={18} /></KobraButton>
+        <KobraButton variant="ghost" className="sh-destination-action" onClick={item.go}>{item.action}<ArrowRight size={18} /></KobraButton>
       </section>)}</div>
     </KobraScope>
   </main>;
