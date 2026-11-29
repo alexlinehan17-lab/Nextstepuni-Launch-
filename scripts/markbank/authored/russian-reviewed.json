@@ -99587,7 +99587,7 @@
         "kind": "point",
         "verbatim": "20.00o'clock",
         "marks": null,
-        "contextNote": "Allocate 2 marks for each correct idea/concept unless otherwise stated (each idea/concept separated by +) and 1 mark for a partially correct idea/concept. Do not deduct marks for incorrect English (spelling, syntax) unless it impedes communication. Do not penalise answers supplied in Russian. Where a candidate uses the same information in response to two or more questions, accept the first answer only. Answer in English or Irish. The scheme explicitly accepts Russian answers. Do not claim the same information again in another question. Source allocation conflict: the scheme gives 6 marks for this question but prints six plus-separated start/end time, date and year entries under its general 2-marks-per-concept rule. All six entries and the published total are retained. No one-mark allocation or choose-three rule is inferred; numeric self-scoring is unavailable for this task."
+        "contextNote": "Allocate 2 marks for each correct idea/concept unless otherwise stated (each idea/concept separated by +) and 1 mark for a partially correct idea/concept. Do not deduct marks for incorrect English (spelling, syntax) unless it impedes communication. Do not penalise answers supplied in Russian. Where a candidate uses the same information in response to two or more questions, accept the first answer only. Answer in English or Irish. The scheme explicitly accepts Russian answers. Do not claim the same information again in another question. Source allocation conflict: the scheme gives 6 marks for this question but prints six plus-separated start/end time, date and year entries under its general 2-marks-per-concept rule. All six entries and the published total are retained. Assess the complete response out of6 using all six printed entries. No one-mark allocation or choose-three rule is inferred."
       },
       {
         "id": "detail-2",
@@ -102684,7 +102684,15 @@
       "schemePages": [
         5
       ],
-      "component": "000"
+      "component": "000",
+      "reviewedAt": "2026-11-19",
+      "noPrintedAnswer": {
+        "fixedLine": "The scheme prints no answer for this part.",
+        "schemePages": [
+          5
+        ],
+        "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2011-ol.json"
+      }
     },
     "kind": "rubric",
     "rubric": {
@@ -102734,7 +102742,7 @@
           "guidance": []
         }
       ],
-      "markingGuideNote": "Find one example of each category in the original text. The scheme supplies no closed answer list or category-specific partial tariff."
+      "markingGuideNote": "The scheme prints no answer for this part. Find one example of each category in the original text. The scheme supplies no closed answer list or category-specific partial tariff."
     }
   },
   {
@@ -103096,7 +103104,15 @@
       "schemePages": [
         9
       ],
-      "component": "000"
+      "component": "000",
+      "reviewedAt": "2026-11-19",
+      "noPrintedAnswer": {
+        "fixedLine": "The scheme prints no answer for this part.",
+        "schemePages": [
+          9
+        ],
+        "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2011-ol.json"
+      }
     },
     "kind": "rubric",
     "rubric": {
@@ -103241,7 +103257,7 @@
           ]
         }
       ],
-      "markingGuideNote": ""
+      "markingGuideNote": "The scheme prints no answer for this part."
     }
   },
   {
@@ -103274,7 +103290,16 @@
         10,
         11
       ],
-      "component": "000"
+      "component": "000",
+      "reviewedAt": "2026-11-19",
+      "noPrintedAnswer": {
+        "fixedLine": "The scheme prints no answer for this part.",
+        "schemePages": [
+          10,
+          11
+        ],
+        "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2011-ol.json"
+      }
     },
     "kind": "rubric",
     "rubric": {
@@ -103450,7 +103475,7 @@
           ]
         }
       ],
-      "markingGuideNote": ""
+      "markingGuideNote": "The scheme prints no answer for this part."
     }
   },
   {
