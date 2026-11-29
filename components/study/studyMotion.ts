@@ -1,21 +1,21 @@
 /**
- * One screen of the study room replacing another (Pause, Back to study, the breathing guide opening and
- * closing, the finish arriving). The owner, 28 Nov 2026: "you can see the previous screen pop up in the
- * background", "a bit after the button is clicked also". The rule since: the old screen is never seen
- * again once the new one has appeared; one short fade at most; with reduced motion, a cut.
- * - The new page fades in over the old one in ENTER ms (or the guide fades off the break in LEAVE ms).
- *   The 850 ms circle bloom left the old page painted around the circle for most of a second.
- * - The animations are cancelled by the caller's effect cleanup, which runs in the same commit that
- *   hides or removes the old page. Cancelling them here first put the old page back at full opacity for
- *   a frame before React hid it: the guide flashed back after "Back to your break".
+ * One screen of the study room replacing another: Pause, Back to study, the breathing guide opening and
+ * closing, the finish arriving when the clock runs out. The owner, 29 Nov 2026: "I miss the animation and
+ * woosh sound effect from before that happens when we switch between these screens." So the change is
+ * main's again: the new page grows in a circle from the pressed button over 850 ms while the old one dims,
+ * its pieces ([data-study-arrive]) rise in one after another, and the character travels between its two
+ * places (850 ms there, 620 ms back); with reduced motion, a 120 ms fade and no travel.
+ * What he asked to be rid of on 28 Nov ("you can see the previous screen pop up in the background", "a bit
+ * after the button is clicked also") stays fixed: the animations are cancelled by the caller's effect
+ * cleanup, in the same commit that hides or removes the old page, never before it (that put the old page
+ * back at full strength for a frame); each page is its own stacking context (study-motion.css); focus
+ * returns without the keyboard ring after a press (useModal's placeFocus, in the callers).
  */
-export const STUDY_CHANGE_ENTER_MS = 240;
-export const STUDY_CHANGE_LEAVE_MS = 200;
-export function animateStudyChange({ from, to, reduced, returning = false, fadeOut = false, mascot, onFinish }: {
+export function animateStudyChange({ from, to, origin, reduced, returning = false, fadeOut = false, mascot, onFinish }: {
   from: HTMLElement;
   to: HTMLElement;
-  /** Where the change was pressed. Kept for the callers; the fade does not grow from it. */
-  origin?: { x: number; y: number };
+  /** Where the change was pressed: the circle grows from here. */
+  origin: { x: number; y: number };
   reduced: boolean;
   returning?: boolean;
   fadeOut?: boolean;
@@ -36,12 +36,21 @@ export function animateStudyChange({ from, to, reduced, returning = false, fadeO
     longest = Math.max(longest, duration + delay);
   };
 
-  if (!reduced) {
-    const duration = returning ? STUDY_CHANGE_LEAVE_MS : STUDY_CHANGE_ENTER_MS;
-    if (returning) animate(from, [{ opacity: 1 }, { opacity: 0 }], duration);
+  if (reduced) {
+    animate(returning ? from : to, [{ opacity: returning ? 1 : 0 }, { opacity: returning ? 0 : 1 }], 120);
+    if (fadeOut) animate(from, [{ opacity: 1 }, { opacity: 0 }], 120);
+  } else {
+    if (returning) animate(from, [{ opacity: 1 }, { opacity: 0 }], 620);
     else {
-      animate(to, [{ opacity: 0 }, { opacity: 1 }], duration);
-      if (fadeOut) animate(from, [{ opacity: 1 }, { opacity: 0 }], duration);
+      const bounds = to.getBoundingClientRect();
+      const x = origin.x - bounds.left, y = origin.y - bounds.top;
+      const radius = Math.ceil(Math.hypot(Math.max(x, bounds.width - x), Math.max(y, bounds.height - y))) + 2;
+      animate(to, [{ clipPath: `circle(0px at ${x}px ${y}px)` }, { clipPath: `circle(${radius}px at ${x}px ${y}px)` }], 850);
+      animate(from, [{ opacity: 1 }, { opacity: fadeOut ? 0 : .65 }], fadeOut ? 850 : 650);
+      to.querySelectorAll<HTMLElement>('[data-study-arrive]').forEach((element, index) => {
+        // Artwork stays sharp throughout: only position and opacity animate.
+        animate(element, [{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'translateY(0)' }], 500, 265 + index * 35);
+      });
     }
     if (mascot && mascotBounds && mascot.from.animate) {
       const a = mascotBounds.from, b = mascotBounds.to;
@@ -58,7 +67,7 @@ export function animateStudyChange({ from, to, reduced, returning = false, fadeO
           mascot.from.style.visibility = visibility[0];
           mascot.to.style.visibility = visibility[1];
         };
-        animate(sprite, [{ transform: `translate(${a.left}px,${a.top}px) scale(1)` }, { transform: `translate(${b.left}px,${b.top}px) scale(${b.width / a.width})` }], duration);
+        animate(sprite, [{ transform: `translate(${a.left}px,${a.top}px) scale(1)` }, { transform: `translate(${b.left}px,${b.top}px) scale(${b.width / a.width})` }], returning ? 620 : 850);
       }
     }
   }

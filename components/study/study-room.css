@@ -185,8 +185,11 @@
 .study-breathe-guide .study-breathe-content { flex: 1; min-height: 0; padding: 0 var(--space-6); }
 .study-breathe-guide .study-breathe-content h2 { margin: 0; font: 400 21px/26px var(--font-ui); letter-spacing: -0.03em; }
 .study-breathe-figure { margin: 18px 0 22px; }
-.study-breathe-guide .study-breathe-character { width: 164px; height: 196px; transform: none; }
-.study-breathe-guide .study-breathe-core { position: static; width: 100%; height: 100%; border: 0; border-radius: 0; background: none; box-shadow: none; transform: none; }
+/* The Snoozer rests where its breath begins (StudyBreak: translateY(5px), scale(.94)), as main's guide did:
+   the travelling copy lands on the pose the page draws, and the first breath starts there, with no jump
+   (owner, 29 Nov 2026: "jaggedly pops down ... goes from large to small"). */
+.study-breathe-guide .study-breathe-character { width: 164px; height: 196px; transform: translateY(5px); }
+.study-breathe-guide .study-breathe-core { position: static; width: 100%; height: 100%; border: 0; border-radius: 0; background: none; box-shadow: none; transform: scale(.94); }
 .study-breathe-guide .study-breathe-guidance { min-height: 88px; margin-top: 0; }
 .study-breathe-guide .study-breathe-phase { margin: 0; font: 400 35px/39px var(--font-ui); letter-spacing: -0.045em; }
 .study-breathe-guide .study-breathe-guidance > p:last-child { margin: 10px 0 0; color: var(--ink-secondary); font-size: 15px; line-height: 21px; }

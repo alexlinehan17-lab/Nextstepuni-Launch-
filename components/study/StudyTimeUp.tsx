@@ -36,7 +36,8 @@ export default function StudyTimeUp({ subject, elapsedSeconds, extendedMinutes, 
   }, [reduced, todos.length]);
   const isDone = (index: number) => ticked[index] ?? (Boolean(todos[index]?.done) && index < filled);
   const count = todos.filter((_, index) => isDone(index)).length;
-  const finish = <Button kind="main" size="lg" block arrow="forward" className="sc-main" onClick={onFinish}>Finish and log</Button>;
+  // Rises in with the page (studyMotion): on a laptop its wrapper carries the mark, on a phone the button does.
+  const finish = <Button kind="main" size="lg" block arrow="forward" className="sc-main" data-study-arrive={phone || undefined} onClick={onFinish}>Finish and log</Button>;
   const bonusNote = extensionBonus > 0 ? `Includes +${extensionBonus} JP for finishing your extra time.` : undefined;
   return <StudyCompletionLayout kind="timeup" title={extendedMinutes > 0 ? 'You kept going.' : 'Time’s up.'}
     description="Keep going for a little longer, or save the work you’ve done."

@@ -1,4 +1,6 @@
 import React, { useEffect } from 'react';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import StudySessionRoom from '../components/study/StudySessionRoom';
@@ -75,9 +77,7 @@ describe('the study room bloom and breathing guide', () => {
     expect(screen.getByTestId('clock')).toHaveTextContent('complete:1500');
     expect(clock).toBeInTheDocument(); // The outgoing timer stays painted during the reveal.
     expect(screen.queryByRole('timer')).not.toBeInTheDocument();
-    // One short fade, never the 850 ms bloom that left the old screen painted around it (owner, 28 Nov).
-    expect(effects.some(effect => effect.frames[0].clipPath)).toBe(false);
-    expect(effects.some(effect => effect.frames[0].opacity === 0 && Number(effect.options.duration) <= 300)).toBe(true);
+    expect(effects.some(effect => effect.frames[0].clipPath)).toBe(true);
     expect(audible).toHaveLength(1);
     expect((play.mock.instances[0] as HTMLAudioElement).src).toContain('study-bloom-pause.wav');
     await advance(1200);
@@ -163,8 +163,7 @@ describe('the study room bloom and breathing guide', () => {
     fireEvent.click(pause); // Ignore a second press during the transition.
     expect(screen.getByTestId('clock')).toHaveTextContent('paused:2');
     expect(audible).toHaveLength(1);
-    expect(effects.some(effect => effect.frames[0].clipPath)).toBe(false);
-    expect(effects.filter(effect => effect.options.iterations !== Infinity).every(effect => Number(effect.options.duration) <= 300)).toBe(true);
+    expect(effects.some(effect => effect.frames[0].clipPath)).toBe(true);
     await advance(1300);
     fireEvent.click(screen.getByRole('button', { name: 'Take a few slow breaths' }));
     await advance(1300);
@@ -181,7 +180,7 @@ describe('the study room bloom and breathing guide', () => {
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Take a few slow breaths' })).toHaveFocus();
     fireEvent.click(screen.getByRole('button', { name: 'Back to study' }));
-    await advance(100);
+    await advance(700);
     expect(screen.getByTestId('clock')).toHaveTextContent('paused:2');
     await advance(500);
     expect(screen.getByTestId('clock')).toHaveTextContent('active:2');
@@ -240,6 +239,44 @@ describe('the study room bloom and breathing guide', () => {
     const fadeCancels = cancels.filter(entry => entry.animation === fadeOut?.animation);
     expect(fadeCancels.length).toBeGreaterThan(0);
     expect(fadeCancels.every(entry => !entry.connected)).toBe(true);
+  });
+
+  it('grows the new page from the pressed button on Pause and on Back to study, its pieces rising in', async () => {
+    // The owner, 29 Nov: "I miss the animation and woosh sound effect from before". The circle, the dimming
+    // of the old page and the staggered pieces are main's; 775f082b had cut them to a 240 ms fade.
+    const view = render(<Harness />);
+    const timerPage = view.container.querySelector<HTMLElement>('.study-room-page:not(.study-room-break-page)')!;
+    const breakPage = view.container.querySelector<HTMLElement>('.study-room-break-page')!;
+    const grew = (page: HTMLElement) => effects.find(effect => effect.target === page && String(effect.frames[0].clipPath).startsWith('circle(0px'));
+    fireEvent.click(screen.getByRole('button', { name: 'Pause study session' }));
+    expect(grew(breakPage)?.options.duration).toBe(850);
+    expect(effects.find(effect => effect.target === timerPage)?.frames.at(-1)?.opacity).toBe(0.65);
+    const rising = effects.filter(effect => breakPage.contains(effect.target) && effect.frames[0].transform === 'translateY(12px)');
+    expect(rising.length).toBeGreaterThanOrEqual(7);
+    expect(rising.map(effect => effect.options.delay)).toEqual(rising.map((_, index) => 265 + index * 35));
+    expect(audible).toEqual(['study-bloom-pause.wav']);
+    await advance(1300);
+    effects.length = 0;
+    fireEvent.click(screen.getByRole('button', { name: 'Back to study' }));
+    expect(grew(timerPage)?.options.duration).toBe(850);
+    expect(effects.some(effect => timerPage.contains(effect.target) && effect.frames[0].transform === 'translateY(12px)')).toBe(true);
+    expect(audible).toEqual(['study-bloom-pause.wav', 'study-bloom-return.wav']);
+  });
+
+  it('starts the breath from the pose the guide draws the Snoozer in, so it lands without a jump', async () => {
+    // "jaggedly pops down ... goes from large to small" (owner, 29 Nov): the copy travelled to the Snoozer drawn
+    // at full size, then the first breath began at scale(.94), 5px lower.
+    const css = readFileSync(resolve(__dirname, '../components/study/study-room.css'), 'utf8');
+    const rest = (selector: string) => css.match(new RegExp(`${selector.replace(/\./g, '\\.')} \\{[^}]*transform: ([^;]+);`))?.[1];
+    render(<Harness />);
+    fireEvent.click(screen.getByRole('button', { name: 'Pause study session' }));
+    await advance(1300);
+    fireEvent.click(screen.getByRole('button', { name: 'Take a few slow breaths' }));
+    await advance(1300);
+    const cycles = effects.filter(effect => effect.options.iterations === Infinity);
+    const start = (name: string) => cycles.find(effect => (effect.target as HTMLElement).classList.contains(name))?.frames[0].transform;
+    expect(start('study-breathe-core')).toBe(rest('.study-breathe-guide .study-breathe-core'));
+    expect(start('study-breathe-character')).toBe(rest('.study-breathe-guide .study-breathe-character'));
   });
 
   it('cancels motion and clock callbacks when the session unmounts', async () => {

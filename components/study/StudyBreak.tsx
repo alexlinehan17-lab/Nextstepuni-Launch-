@@ -75,7 +75,8 @@ export default function StudyBreak({ subject, elapsedSeconds, onResume, onLeave,
         ], { duration: 10000, iterations: Infinity }));
       };
       // One breath in ten seconds, four in and six out, as today; the Snoozer
-      // itself rises and grows, then settles (r5-b1.js, breathe()).
+      // itself rises and grows, then settles (r5-b1.js, breathe()). It starts from
+      // the pose study-room.css rests it in, so the breath begins without a jump.
       cycle(core.current, 'scale(.94)', 'scale(1.05)');
       cycle(character.current, 'translateY(5px)', 'translateY(-7px)');
     }
@@ -91,7 +92,7 @@ export default function StudyBreak({ subject, elapsedSeconds, onResume, onLeave,
   return <section className="study-break-experience">
     <div ref={rest} className="study-break" inert={open} aria-hidden={open}>
       {/* The bar owns the status area: the sound sits in it, below the island (issue 2). */}
-      <TopBar className="study-break-bar" placeLabel="A little room to breathe" action={sound ? <StudySoundToggle muted={sound.muted} /> : undefined} />
+      <TopBar className="study-break-bar" data-study-arrive placeLabel="A little room to breathe" action={sound ? <StudySoundToggle muted={sound.muted} /> : undefined} />
       <div className="study-break-body">
         <div className="study-break-art" data-study-arrive><StudySnoozer artworkRef={restMascot} /></div>
         <h1 id="study-break-title" className="t-title" data-study-arrive>Even stars take a moment.</h1>
