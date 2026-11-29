@@ -55,6 +55,7 @@ describe('the single model: Mark Bank and Topic Atlas, both ways', () => {
     const ungatedQuestions = Object.entries(result.questions).filter(([s]) => !MODEL_ATLAS_IDS.has(s))
       .reduce((n, [, keys]) => n + keys.length, 0);
     console.info(`[atlas model] not yet switched on: ${ungatedCards} cards miss the Atlas, ${ungatedQuestions} Atlas questions have no card`);
+    console.info(`[atlas model] counted only by a card's credit, no card shown in the app: ${Object.entries(result.creditOnly).map(([s, keys]) => `${s} ${keys.length}`).join(', ') || 'none'}`);
     if (process.env.ATLAS_MISSES_WRITE) {
       const next = { cards: gatedCards(result.cards), questions: gated(result.questions) };
       const grows = known && [
@@ -107,6 +108,17 @@ describe('the single model: Mark Bank and Topic Atlas, both ways', () => {
     }
     expect([...ruledKey].filter(k => !missing.has(k)), 'cleared: take these off atlasModelRuledMisses.json and the known-miss list').toEqual([]);
     expect([...ruledKey].filter(k => !listed.has(k)), 'ruled but not on the known-miss list (ATLAS_MISSES_WRITE=1)').toEqual([]);
+  });
+
+  it('a subject on question aliases counts an Atlas question as having a card only where the app shows one', () => {
+    // Its older and duplicate rows are counted through the cards the app lists on them (atlasModel.asksForQuestion),
+    // never through a credit of the card's own (cardAtlasAddress.ts extraCredit).
+    const onAliases = (headings as { subjects: Array<{ subjectId: string; atlasIds: string[] }> }).subjects.filter(s => {
+      const file = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'atlasModel', `${s.subjectId}.json`), 'utf8'));
+      return Array.isArray(file.aliases);
+    });
+    expect(onAliases.map(s => s.subjectId).sort()).toEqual(['japanese', 'russian']);
+    for (const s of onAliases) for (const atlasId of s.atlasIds) expect(result.creditOnly[atlasId] ?? [], atlasId).toEqual([]);
   });
 
   it('the committed topic record of every switched-on subject is the one the model derives today', async () => {
