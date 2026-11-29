@@ -2,7 +2,7 @@ import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useReducedMotion } from '../Motion';
 import { PinnedFooter, TopBar } from '../ui/Bars';
 import { Button, TextButton } from '../ui/Button';
-import { useModal } from '../../hooks/useModal';
+import { placeFocus, useModal } from '../../hooks/useModal';
 import StudySnoozer from './StudySnoozer';
 import StudySoundToggle from './StudySoundToggle';
 import { animateStudyChange, studyControlOrigin } from './studyMotion';
@@ -39,7 +39,8 @@ export default function StudyBreak({ subject, elapsedSeconds, onResume, onLeave,
     if (open) wasOpen.current = true;
     else if (wasOpen.current) {
       wasOpen.current = false;
-      trigger.current?.focus({ preventScroll: true });
+      // Back on the break after a tap: the focus returns without the keyboard's ring (05, 28 Nov).
+      if (trigger.current) placeFocus(trigger.current, { preventScroll: true });
     }
   }, [open]);
 
@@ -50,7 +51,8 @@ export default function StudyBreak({ subject, elapsedSeconds, onResume, onLeave,
     const to = returning ? rest.current : guide.current;
     const fromMascot = returning ? guideMascot.current : restMascot.current;
     const toMascot = returning ? restMascot.current : guideMascot.current;
-    if (!returning) guide.current.querySelector<HTMLButtonElement>('.study-breathe-return')?.focus({ preventScroll: true });
+    const back = returning ? null : guide.current.querySelector<HTMLButtonElement>('.study-breathe-return');
+    if (back) placeFocus(back, { preventScroll: true });
     return animateStudyChange({ from, to, origin: origin.current, reduced: Boolean(reduced), returning,
       mascot: fromMascot && toMascot ? { from: fromMascot, to: toMascot } : undefined,
       onFinish: () => { busy.current = false; setMoving(null); if (returning) setOpen(false); },

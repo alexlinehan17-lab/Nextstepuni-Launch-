@@ -4,6 +4,9 @@
 .study-room-stage { position: relative; min-height: 100dvh; isolation: isolate; }
 .study-room-stage[data-transitioning='true'] { overflow: hidden; }
 .study-room-page { position: absolute; inset: 0; min-height: 100dvh; background: #fff; }
+/* Each page keeps its sticky bar and pinned foot inside it: the page behind could paint them over the one
+   in front (the break's bar and Back to study showed over the clock; owner, 28 Nov 2026). */
+.study-room-page { isolation: isolate; }
 .study-room-page[data-front='true'] { z-index: 2; }
 .study-room-page[hidden] { display: none; }
 .ss-timer-view.ss-timer-complete { position: relative; inset: auto; overflow: visible; }

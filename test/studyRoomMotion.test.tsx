@@ -16,7 +16,9 @@ vi.mock('../components/Motion', async original => ({ ...await original<typeof Mo
 vi.mock('../contexts/ProgressContext', () => ({ useProgress: () => ({ studySessions: preferences.studySessions, progressLoaded: true, updateDemoProgress: preferences.updateDemoProgress }) }));
 
 const audible: string[] = [];
-const effects: { animation: Animation; frames: Keyframe[]; options: KeyframeAnimationOptions }[] = [];
+const effects: { animation: Animation; frames: Keyframe[]; options: KeyframeAnimationOptions; target: Element }[] = [];
+/** For each cancelled animation: whether the element it ran on was still on the page at that moment. */
+const cancels: { animation: Animation; connected: boolean }[] = [];
 let play: ReturnType<typeof vi.spyOn>;
 function Harness() {
   const session = useStudySession(DEMO_STUDENT_UID, {}, []);
@@ -40,12 +42,13 @@ beforeEach(() => {
   play = vi.spyOn(HTMLMediaElement.prototype, 'play').mockImplementation(function (this: HTMLAudioElement) { if (this.volume > 0) audible.push(this.src.split('/').pop()!); return Promise.resolve(); });
   vi.spyOn(HTMLMediaElement.prototype, 'pause').mockImplementation(() => {});
   vi.stubGlobal('Animation', class {});
-  Object.defineProperty(Element.prototype, 'animate', { configurable: true, value: function (frames: Keyframe[], options: KeyframeAnimationOptions) {
+  cancels.length = 0;
+  Object.defineProperty(Element.prototype, 'animate', { configurable: true, value: function (this: Element, frames: Keyframe[], options: KeyframeAnimationOptions) {
     let finish: () => void;
     const finished = new Promise<void>(resolve => { finish = resolve; });
     const timer = options.iterations === Infinity ? undefined : window.setTimeout(() => finish(), Number(options.duration) + Number(options.delay ?? 0));
-    const animation = { finished, cancel: vi.fn(() => { clearTimeout(timer); }), pause: vi.fn(), play: vi.fn() } as unknown as Animation;
-    effects.push({ animation, frames, options });
+    const animation = { finished, cancel: vi.fn(() => { clearTimeout(timer); cancels.push({ animation, connected: this.isConnected }); }), pause: vi.fn(), play: vi.fn() } as unknown as Animation;
+    effects.push({ animation, frames, options, target: this });
     return animation;
   } });
 });
@@ -72,7 +75,9 @@ describe('the study room bloom and breathing guide', () => {
     expect(screen.getByTestId('clock')).toHaveTextContent('complete:1500');
     expect(clock).toBeInTheDocument(); // The outgoing timer stays painted during the reveal.
     expect(screen.queryByRole('timer')).not.toBeInTheDocument();
-    expect(effects.some(effect => effect.frames[0].clipPath)).toBe(true);
+    // One short fade, never the 850 ms bloom that left the old screen painted around it (owner, 28 Nov).
+    expect(effects.some(effect => effect.frames[0].clipPath)).toBe(false);
+    expect(effects.some(effect => effect.frames[0].opacity === 0 && Number(effect.options.duration) <= 300)).toBe(true);
     expect(audible).toHaveLength(1);
     expect((play.mock.instances[0] as HTMLAudioElement).src).toContain('study-bloom-pause.wav');
     await advance(1200);
@@ -158,7 +163,8 @@ describe('the study room bloom and breathing guide', () => {
     fireEvent.click(pause); // Ignore a second press during the transition.
     expect(screen.getByTestId('clock')).toHaveTextContent('paused:2');
     expect(audible).toHaveLength(1);
-    expect(effects.some(effect => effect.frames[0].clipPath)).toBe(true);
+    expect(effects.some(effect => effect.frames[0].clipPath)).toBe(false);
+    expect(effects.filter(effect => effect.options.iterations !== Infinity).every(effect => Number(effect.options.duration) <= 300)).toBe(true);
     await advance(1300);
     fireEvent.click(screen.getByRole('button', { name: 'Take a few slow breaths' }));
     await advance(1300);
@@ -175,7 +181,7 @@ describe('the study room bloom and breathing guide', () => {
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Take a few slow breaths' })).toHaveFocus();
     fireEvent.click(screen.getByRole('button', { name: 'Back to study' }));
-    await advance(700);
+    await advance(100);
     expect(screen.getByTestId('clock')).toHaveTextContent('paused:2');
     await advance(500);
     expect(screen.getByTestId('clock')).toHaveTextContent('active:2');
@@ -215,6 +221,25 @@ describe('the study room bloom and breathing guide', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Back to your break' }));
     await advance(150);
     expect(screen.getByTestId('clock')).toHaveTextContent('paused:0');
+  });
+
+  it('never shows the breathing guide again once the break is back', async () => {
+    // The flash (owner, 28 Nov): the guide faded out, then its fade was cancelled before React removed
+    // it, so it was painted at full strength for a frame over the break.
+    render(<Harness />);
+    fireEvent.click(screen.getByRole('button', { name: 'Pause study session' }));
+    await advance(1300);
+    fireEvent.click(screen.getByRole('button', { name: 'Take a few slow breaths' }));
+    await advance(1300);
+    const guide = screen.getByRole('dialog', { name: 'Take a moment.' });
+    fireEvent.click(screen.getByRole('button', { name: 'Back to your break' }));
+    const fadeOut = effects.find(effect => effect.target === guide && effect.frames[0].opacity === 1 && effect.frames.at(-1)?.opacity === 0);
+    expect(fadeOut).toBeDefined();
+    await advance(1300);
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    const fadeCancels = cancels.filter(entry => entry.animation === fadeOut?.animation);
+    expect(fadeCancels.length).toBeGreaterThan(0);
+    expect(fadeCancels.every(entry => !entry.connected)).toBe(true);
   });
 
   it('cancels motion and clock callbacks when the session unmounts', async () => {

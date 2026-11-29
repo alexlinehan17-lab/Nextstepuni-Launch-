@@ -34,12 +34,14 @@ if (typeof window !== 'undefined') {
 export function quietFocus(): '' | undefined {
   return keyboardLast ? undefined : '';
 }
-function placeFocus(target: HTMLElement) {
+/** Moves focus to a control the student did not press (a dialog's first control, the control a closed
+ *  layer returns to): quietly after a tap, with the ring after a key. */
+export function placeFocus(target: HTMLElement, options?: FocusOptions) {
   if (!keyboardLast) {
     target.setAttribute(QUIET, '');
     target.addEventListener('blur', () => target.removeAttribute(QUIET), { once: true });
   }
-  target.focus();
+  target.focus(options);
 }
 const focusableSelector = 'button:not([disabled]), a[href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
