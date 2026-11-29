@@ -4972,7 +4972,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why did the narrator decide to approach the woman in the park? Refer to the text in support of your answer. (50 words in total)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":6,"options":["The narrator has often seen this woman alone in a park.","He was curious why this woman is always alone.","He wanted to find out why is she always sitting on the same bench and always alone.","He felt guilty that he has never approached her and asked how she is, why is she always alone."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme also prints: “No reference to the text – minus 1 Mark.”", group: {"claimMax":1,"perOption":6,"options":["The narrator has often seen this woman alone in a park.","He was curious why this woman is always alone.","He wanted to find out why is she always sitting on the same bench and always alone.","He felt guilty that he has never approached her and asked how she is, why is she always alone."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5226,7 +5226,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are the benefits of the Kondigno game? Refer to the text in support of your answer. (50 words in total)",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":5,"options":["The game is for everyone.","The game can be played by the sighted and the blind.","Interesting and fun game.","Interactive game, there is a lot of communication while playing.","Have a great time.","Up to 6 players can play."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme also prints: “No reference to the text – minus 1 Mark.”", group: {"claimMax":1,"perOption":5,"options":["The game is for everyone.","The game can be played by the sighted and the blind.","Interesting and fun game.","Interactive game, there is a lot of communication while playing.","Have a great time.","Up to 6 players can play."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
