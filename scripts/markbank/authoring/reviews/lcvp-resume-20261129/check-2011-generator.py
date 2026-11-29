@@ -61,6 +61,14 @@ for entry in inventory['files']:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(data)
     inputs[str(rel)] = {'sha256': sha(data), 'source': entry.get('sourcePath', pin + ':' + str(rel))}
+# PR #436 extracted the deferred-id rules into this module. The historical
+# fixture inventory predates that extraction; copy the unchanged pinned import
+# when the current builder uses it, without changing the application builder.
+if "from './deferredIds.mjs'" in (scratch / 'scripts/markbank/build-deck.mjs').read_text():
+    rel = 'scripts/markbank/deferredIds.mjs'
+    data = git('show', pin + ':' + rel)
+    (scratch / rel).write_bytes(data)
+    inputs[rel] = {'sha256': sha(data), 'source': pin + ':' + rel}
 if args.extra_inputs:
     extra_path = (out / args.extra_inputs).resolve()
     assert extra_path.parent == out

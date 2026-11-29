@@ -1,0 +1,1 @@
+The first isolated check stopped before building cards: the historical fixture inventory omitted scripts/markbank/deferredIds.mjs, newly imported by main after PR #436. The review runner now copies that unchanged file from its pinned main commit. No shared builder or card input changed. These original failure logs are retained before the corrected retry.

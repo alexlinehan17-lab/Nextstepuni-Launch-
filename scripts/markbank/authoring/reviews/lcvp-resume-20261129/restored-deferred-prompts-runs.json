@@ -1,0 +1,16 @@
+[
+  {
+    "year": 2022,
+    "reviewDir": "2022-deferred-restored-prompt-check",
+    "cards": 48,
+    "marks": 230,
+    "candidateSha256": "466544eb8da987b813075b96cb479c22572ad203d3083542ba6683c6f4dd5117"
+  },
+  {
+    "year": 2023,
+    "reviewDir": "2023-deferred-restored-prompt-check",
+    "cards": 52,
+    "marks": 235,
+    "candidateSha256": "d00d4e81b216591cbec36e9c802877f04f583627a195d850eaab4a7acceecea0"
+  }
+]

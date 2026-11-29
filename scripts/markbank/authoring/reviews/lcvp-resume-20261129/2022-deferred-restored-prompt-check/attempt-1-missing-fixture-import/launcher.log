@@ -1,0 +1,5 @@
+{"success": false, "mainPin": "9ade7bcd3a043bded36e6bca946ef43008d417bb", "built": null, "dropped": null, "failure": "AssertionError('Generator exited unsuccessfully')"}
+Traceback (most recent call last):
+  File "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/check-2011-generator.py", line 160, in <module>
+    assert report['success'], 'Inspect generator-result.json before retrying'
+AssertionError: Inspect generator-result.json before retrying
