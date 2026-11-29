@@ -151,6 +151,15 @@
   --space-6: 24px;  /* the page margin on a phone */
   --space-8: 32px;  /* between sections */
   --space-12: 48px; /* between major parts; laptop page margin */
+  /* The laptop page (tokens.md, "The laptop page"; Alex, 29 Nov 2026: "they all look better in the Spread
+     out view"): the room beside the sidebar less 48px at each side, sidebar open or closed, stopping at
+     1280px on a very wide window and centring. A laptop screen takes its width from --page-w (or, where
+     its column pads itself, --page-max with --page-m at each side) and never types its own number
+     (test/laptopPage.guard.test.ts). The room it gains goes to more in a row, never a bigger card. */
+  --page-cap: 1280px;
+  --page-m: var(--space-12);
+  --page-w: min(var(--page-cap), 100% - 2 * var(--page-m));
+  --page-max: calc(var(--page-cap) + 2 * var(--page-m));
   /* Corners. */
   --r-xs: 4px;    /* chart bars, small marks */
   --r-sm: 9px;    /* fields, choice tiles, menu buttons, compact buttons, the selection pill */

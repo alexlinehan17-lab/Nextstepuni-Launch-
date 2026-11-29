@@ -42,6 +42,11 @@ export type ColorToken = keyof typeof COLORS;
  *  index.css --t-step (a flow's step sliding in) and --t-move (the box gliding to its new height). */
 export const MOTION = { stepMs: 320, moveMs: 260 } as const;
 
+/** The laptop page, the mirror of index.css --page-cap and --page-m: the room beside the sidebar less
+ *  48px at each side, up to 1280px, centred. `laptopPageWidth(room)` is the width a laptop page takes. */
+export const LAPTOP_PAGE = { capPx: 1280, marginPx: 48 } as const;
+export const laptopPageWidth = (roomPx: number): number => Math.min(LAPTOP_PAGE.capPx, roomPx - 2 * LAPTOP_PAGE.marginPx);
+
 /** The one orange at an alpha, for places a CSS variable cannot reach (SVG
  *  presentation attributes, canvas). In CSS write rgba(var(--nsu-orange-rgb), a). */
 export const accentRgba = (alpha: number): string => `rgba(235, 105, 42, ${alpha})`;
