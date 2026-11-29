@@ -179,7 +179,9 @@
   .cw7-main { padding-left: 48px; }
   .cw7-first { gap: var(--space-4); }
   .cw7 .cw7-start.ui-btn { max-width: 470px; }
-  .cw7-trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); margin-top: var(--space-8) !important; padding: var(--space-8) 0; border-bottom: 1px solid var(--hairline); }
+  /* Two classes deep: ".cw7 ol { padding: 0 }" outranked this, so on a laptop the numbers sat on the rule
+     above and the last line on the rule below (owner, 28 Nov 2026: "Too close to the top and bottom lines"). */
+  .cw7 .cw7-trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); margin-top: var(--space-8) !important; padding: var(--space-8) 0; border-bottom: 1px solid var(--hairline); }
   .cw7-trio li { grid-template-columns: 1fr; align-content: start; padding: 0; border: 0; }
   .cw7-trio-n { margin-bottom: var(--space-3); font-size: 44px; line-height: 44px; }
   .cw7-store { flex-direction: row; align-items: center; justify-content: space-between; gap: var(--space-6); }
