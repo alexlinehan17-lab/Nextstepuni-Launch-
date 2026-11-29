@@ -479,7 +479,7 @@
   font-size: 14px !important;
 }
 .auth-live-secondary:hover:not(:disabled) {
-  background: var(--al-soft);
+  background-image: linear-gradient(var(--hover-tint), var(--hover-tint));
 }
 .auth-live-welcome-actions {
   display: grid;

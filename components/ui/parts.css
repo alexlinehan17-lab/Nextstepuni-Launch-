@@ -78,7 +78,8 @@
 .ui-btn--waiting,
 .ui-btn--main.ui-btn--waiting:active { background: var(--surface-soft); color: var(--ink-muted); border-color: var(--hairline); box-shadow: none; }
 @media (hover: hover) and (pointer: fine) {
-  .ui-btn:not(.ui-btn--main, .ui-btn--unavailable):hover { background: var(--surface-soft); }
+  /* the hover tint over the button's own paper (index.css --hover-tint: lighter in dark, #f5f5f5 on white) */
+  .ui-btn:not(.ui-btn--main, .ui-btn--unavailable):hover { background-image: linear-gradient(var(--hover-tint), var(--hover-tint)); }
   .ui-btn--main:hover { background: var(--action-press); }
   .ui-btn--main.ui-btn--waiting:hover { background: var(--surface-soft); }
 }
@@ -124,7 +125,7 @@
 }
 .ui-icon-btn:active { transform: scale(0.98); background: var(--surface-soft); }
 @media (hover: hover) and (pointer: fine) {
-  .ui-icon-btn:hover { background: var(--surface-soft); }
+  .ui-icon-btn:hover { background: var(--hover-tint); }
 }
 
 /* A main action that cannot go yet: the sentence above it names what is
@@ -831,7 +832,7 @@ html[data-message-room] .ui-sheet-foot { padding-top: calc(var(--message-room, 0
 }
 :is(button, a).ui-row:active { background: var(--surface-soft); }
 @media (hover: hover) and (pointer: fine) {
-  :is(button, a).ui-row:hover { background: var(--surface-soft); }
+  :is(button, a).ui-row:hover { background: var(--hover-tint); }
 }
 .ui-row-art { width: 40px; height: 40px; flex: none; object-fit: contain; }
 span.ui-row-art { display: block; }

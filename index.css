@@ -25,6 +25,10 @@
   --surface-paper: #ffffff;  /* raised: a sheet, a box you press, a bar over content */
   --surface-soft: #f5f5f5;   /* sunken: a track, a pressed state, a disabled button, a tray */
   --surface-raised: #ffffff; /* overlay: menus, sheets, toasts */
+  /* Under the pointer (a state, not a fifth surface): a tint laid over whatever the row or control sits
+     on, so in dark it is a little lighter, never darker than the page (owner, 28 Nov 2026: "looks so
+     different to the background around it"). On white it is exactly #f5f5f5, as before. */
+  --hover-tint: rgb(0 0 0 / 4%);
   /* Lines: the ink edge (what is chosen), the control line, the hairline. */
   --outline-strong: #383838;
   --outline-soft: #d6d6d6;
@@ -279,6 +283,7 @@
   --surface-paper: #242424;
   --surface-soft: #101010;
   --surface-raised: #2c2c2c;
+  --hover-tint: rgb(255 255 255 / 5%);
   --outline-strong: #f5f5f5;
   --outline-soft: #505050;
   --action: #f5f5f5;
