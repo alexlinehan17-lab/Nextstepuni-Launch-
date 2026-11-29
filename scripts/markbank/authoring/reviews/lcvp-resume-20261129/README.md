@@ -12,4 +12,6 @@ Source-only preparation while Russian batch #434 and the main merge queue await 
 
 The four older June papers total **181 asks counted**, compared with 183 cards in the saved drafts; the two extra cards are the 2011 over-splits above. These are source counts, not a claim that these cards are live.
 
-The full subject denominator is not yet recounted. Remaining preparation: 2022 deferred and 2023 deferred, followed by the approved 2015–2026 corrections. Russian remains the first release priority. See each JSON record for source hashes, exact counts and limits.
+2022 deferred: 48 asks from 44 printed leaves, matching the saved draft, with 230 offered marks. All 40 paper and 20 scheme pages read; eleven contact sheets inspected. The sample letter and its checklist are present; the Section C scheme banner has an error that does not change the printed question totals. All 48 filing methods are prepared. The recording identity still needs checking by the audio-hosting owner; the June CSR video is a source lead, not a verified deferred binding.
+
+The full subject denominator is not yet recounted. Remaining preparation: 2023 deferred, followed by the approved 2015–2026 corrections. Russian remains the first release priority. See each JSON record for source hashes, exact counts and limits.
