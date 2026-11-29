@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-29T20:12:06.541784+00:00",
+  "answerOptions": 1581,
+  "continuousOwnSchemePageMatches": 1567,
+  "visuallyVerifiedSameRowTablePairs": 14,
+  "remainingUntracedOptionStrings": 0,
+  "applicationChanged": false,
+  "limits": [
+    "This covers group.options strings only, not complete answer content, guidance notes, criterion labels, score rules or missing-answer notices.",
+    "The initial screen normalizes Unicode glyph variants, whitespace and case. Original strings are unchanged."
+  ]
+}
