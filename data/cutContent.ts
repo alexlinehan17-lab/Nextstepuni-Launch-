@@ -1810,4 +1810,17 @@ export const CUT_CONTENT: CutContentEntry[] = [
       'Display fault, no word changed. The label was written in the diagram\'s markup as "Group {group} \\u00b7 {valence}e\\u207b", where a code like \\u00b7 is not turned into its character, so students saw the six characters "\\u00b7" where a middle dot belongs. Only those characters were corrected, to the middle dot itself. The "\\u207b" after each count (a superscript minus) is shown the same way and is left for a decision. Recorded in compliance/evidence/applied-sciences.md.',
     date: '2026-11-29',
   },
+  {
+    id: 'applied-sciences-protocol-002',
+    module: 'Mastering Applied Sciences',
+    section: '02 Engineering — Semiconductor Doping (the label under the centre atom, the free electron in N-Type, and the PN Junction line)',
+    action: 'corrected',
+    original:
+      'Group IV · 4e\\u207b / Group V · 5e\\u207b / Group III · 3e\\u207b | the free electron: e\\u207b | When N-type and P-type meet, electrons fill holes at the boundary \\u2014 forming the PN Junction, the foundation of every diode and transistor.',
+    reframedTo:
+      'Group IV · 4e⁻ / Group V · 5e⁻ / Group III · 3e⁻ | the free electron: e⁻ | When N-type and P-type meet, electrons fill holes at the boundary — forming the PN Junction, the foundation of every diode and transistor.',
+    reason:
+      'Display fault, no word changed (Alex, 29 Nov 2026: "FIX"). Three codes were written in the simulator\'s markup, where a code is not turned into its character, so students saw six characters each: "\\u207b" after each valence count in the label and inside the free electron\'s circle in N-Type, where a raised minus belongs (e⁻, an electron), and "\\u2014" in the PN Junction line shown once all three states are seen, where a dash belongs. Only those characters were corrected, to the characters themselves. The module\'s other codes sit inside quoted strings, which do turn into their characters, so students never saw them. Follows applied-sciences-protocol-001. Recorded in compliance/evidence/applied-sciences.md.',
+    date: '2026-11-29',
+  },
 ];

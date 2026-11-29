@@ -125,7 +125,7 @@ const DopingSimulator = () => {
                         <text x={cx} y={cy + 5} textAnchor="middle" fontSize="13" style={svgText} fill={color}>{label}</text>
                     </motion.g>
                     {/* the group line sits on the bond, so a paper-coloured edge keeps it readable */}
-                    <text x={cx} y={cy + ar + 16} textAnchor="middle" fontSize="11" style={{ ...svgText, paintOrder: 'stroke' }} stroke="var(--surface-paper)" strokeWidth="4" fill={color}>Group {group} · {valence}e\u207b</text>
+                    <text x={cx} y={cy + ar + 16} textAnchor="middle" fontSize="11" style={{ ...svgText, paintOrder: 'stroke' }} stroke="var(--surface-paper)" strokeWidth="4" fill={color}>Group {group} · {valence}e⁻</text>
 
                     {/* Free electron (N-type) */}
                     {mode === 'n' && (
@@ -135,7 +135,7 @@ const DopingSimulator = () => {
                                 transition={{ repeat: Infinity, duration: 4, ease: 'easeInOut' }}
                             >
                                 <circle cx={cx + 36} cy={cy - 36} r="9" fill="var(--ink-primary)" />
-                                <text x={cx + 36} y={cy - 32} textAnchor="middle" fontSize="11" style={svgText} fill="var(--surface-paper)">e\u207b</text>
+                                <text x={cx + 36} y={cy - 32} textAnchor="middle" fontSize="11" style={svgText} fill="var(--surface-paper)">e⁻</text>
                             </motion.g>
                             <text x={cx + 58} y={cy - 52} textAnchor="start" fontSize="11" style={svgText} fill="var(--ink-primary)" letterSpacing="0.1em">FREE</text>
                             <text x={cx + 58} y={cy - 39} textAnchor="start" fontSize="11" style={svgText} fill="var(--ink-primary)" letterSpacing="0.1em">ELECTRON</text>
@@ -178,7 +178,7 @@ const DopingSimulator = () => {
             {allViewed && (
                 <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
                     <AnswerLine>
-                    When N-type and P-type meet, electrons fill holes at the boundary \u2014 forming the <b>PN Junction</b>, the foundation of every diode and transistor.
+                    When N-type and P-type meet, electrons fill holes at the boundary — forming the <b>PN Junction</b>, the foundation of every diode and transistor.
                     </AnswerLine>
                 </motion.div>
             )}
