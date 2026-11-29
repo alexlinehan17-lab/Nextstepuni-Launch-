@@ -1590,6 +1590,7 @@ const LITHUANIAN_ADDED_TO_FROZEN: Record<number, { higher: number; ordinary: num
   2022: { higher: 34, ordinary: 32 },
   2021: { higher: 7, ordinary: 0 },
   2020: { higher: 8, ordinary: 0 },
+  2019: { higher: 8, ordinary: 0 },
 };
 /* The listening booklet (sections LA-LE) and Section B's written tasks, which
  * have no live card, by their ids; the reading asks the generator refused, by

@@ -1281,6 +1281,179 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
+    id: "lt-2019-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kokias-siuolaikinio-gyvenimo-vertybes-tendencijas-pateikia",
+    section: "U1", questionRef: "2019 HL Section I Q2",
+    questionText: "Kokias šiuolaikinio gyvenimo vertybes ir tendencijas pateikia autorius?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Mes gyvename skubėjimo, laiko neturėjimo ir visuotinės infliacijos laikmečiu. Neturime laiko sau, mylimoms knygoms ir draugams, neturime laiko gyventi bei džiaugtis kasdienybe. Dirbame daugelį darbų vienu metu. Esame nuolat užimti. Viskas atliekama greitai: greitai valgoma, skaitoma, rašoma, kalbama, bendraujama. Kartu tai ir greitas bei lengvas vartojimas – įskaitant ir meno kūrinių vartojimą. Neįsigilinama į meno kūrinių prasmę, bendraujama paviršutiniškai su draugais. Kiekybės, rezultato ir pasiekimų svarba; reikia daug pagaminti, parašyti daug straipsnių, padaryti daug darbų, turėti daug rekomendacinių laiškų, kad būtum įvertintas, pastebėtas, kad būtum žinomas. Viskas greitai ir nuolat praranda savo vertę.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2019 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
+    id: "lt-2019-hl-i-3", topicId: "lithuanian-2-0", conceptId: "jusu-nuomone-paaiskinkite-sakini-greiti-dalykai",
+    section: "U1", questionRef: "2019 HL Section I Q3",
+    questionText: "Remdamiesi tekstu ir Jūsų nuomone, paaiškinkite sakinį: „Greiti dalykai dažnai esti menkaverčiai“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Autorius teigia, kad greiti dalykai neturi didelės vertės. Greitai pagaminamas ir suvalgomas maistas paranda sujungimo, dalijimosi, bendravimo funkciją. Greitas skaitymas, rašymas, greitas meno kūrinių vartojimas neatveria juose slypinčių prasmės klodų, kultūrinių vertybių. Greitas kalbėjimas susiaurina auditorijos akiratį, nesuteikia galimybės pamąstyti. Greitas bendravimas sunaikina artimus ir šiltus ryšius, tikri draugai pakeičiami virtualiais.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2019 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
+    id: "lt-2019-hl-i-4", topicId: "lithuanian-2-0", conceptId: "jusu-nuomone-paaiskinkite-reiskia-suomijos-gyvenimo",
+    section: "U1", questionRef: "2019 HL Section I Q4",
+    questionText: "Remdamiesi tekstu ir Jūsų nuomone, paaiškinkite, ką reiškia „Suomijos gyvenimo tempas yra amžina sekmadienio popietė, o Baltijos šalių – nuolatinis pirmadienio rytas“? (5 taškai).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Remdamiesi tekstu, galime pasakyti, kad Suomijos gyvenimo tempas atrodo ramus, be streso, mokant džiaugtis ir mėgautis gyvenimu. Baltijos šalių gyvenimo ritmas lyginamas su nuolatiniu pirmadienio rytu. Tai galėtų reikšti nuolatinę konkurenciją, kovą, stresą. Skandinavijos šalyse daug dėmesio skiriama asmenybės vystymuisi, socialinei gerovei. Sauna yra tapusi Skandinavijos šalių kultūros dalimi. Ji suteikia galimybę atsipalaiduoti po dienos darbų. Švedijoje fika – kavos pertrauka su kolegomis, draugais. Kartu tai ir socialinis fenomenas, kurio metu bendraujama, sustojama ir mėgaujamasi akimirka.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2019 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
+    id: "lt-2019-hl-i-5", topicId: "lithuanian-2-0", conceptId: "kas-autoriaus-jusu-nuomone-lemia-vertybiu",
+    section: "U1", questionRef: "2019 HL Section I Q5",
+    questionText: "Kas, autoriaus ir Jūsų nuomone, lemia vertybių nuvertėjimą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Globalizacija yra viena iš vertybių nuvertėjimo priežasčių. Civilizacijos, technologijų pažanga, tarpusavio ryšių intensyvėjimas, keliavimas ne tik palengvina, paspartina, pagerina mūsų gyvenimą, bet tuo pačiu ir pripratina prie lengvai ir greitai pasiekiamo rezultato. Kiekybė nugali kokybę. Nebesuvokiame tikrų vertybių, pasimetame informacijos sraute, nebemokame atsirinkti vertingų straipsnių, knygų, laidų, pašnekovų. Palengvinantis virtualus gyvenimas mus izoliuoja nuo žmogiškų santykių esmės. Draugai paverčiami pseudo draugais, elektroniniai laiškai, internetinės svetainės prigrūstos reklamos, šiukšlių, bevertės informacijos.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2019 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
+    id: "lt-2019-hl-i-6", topicId: "lithuanian-2-0", conceptId: "alternatyva-siulo-autorius-jus-sutinkate",
+    section: "U1", questionRef: "2019 HL Section I Q6",
+    questionText: "Kokią alternatyvą siūlo autorius tekste? Ar Jūs su ja sutinkate? Kodėl?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Autorius siūlo alternatyvą neskubėti, apmąstyti, ką daryti greitai, o ką lėtai. Autorius teigia, kad „greitai reikėtų daryti tą, kas susiję su mūsų veiklos priemonėmis, bet jokiu būdu ne su tikslais ar juolab prasmės šaltiniais“. Autoriaus nuomone, reikėtų retai ir greitai posėdžiauti, greitai rašyti ataskaitas, greitai ir nedaug kalbėti apie darbą. Jis turi būti dirbamas, o ne aptarinėjamas. Reikėtų greitai bendrauti su biurokratais, greitai skaityti laikraščių ir interneto portalų žinias. Mes turėtume visai neskaityti destruktyvios ir lėkštos informacijos. Anot autoriaus, mes turėtume mėgautis lėtu geros literatūros skaitymu nuolat sugrįžtant prie didžiųjų tekstų; pakartotiniu mėgstamų spektaklių ir filmų žiūrėjimu; lėtu bendravimu su draugais ir šeimos nariais. Turėtume neskubant mėgautis mylimais peizažais ir muziejais. Lėtas maistas turi savo vertę. Laikas praleistas prie stalo, sustojant, bendraujant atveria bendravimo, artimesnio ryšio galimybes. Kartu tai dalijimosi metas.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2019 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
+    id: "lt-2019-hl-ii", topicId: "lithuanian-2-2", conceptId: "jusu-patirtimi-pakomentuokite-sia-minti-visa",
+    section: "II", questionRef: "2019 HL Section II",
+    questionText: "Remdamiesi tekstu ir jūsų patirtimi, pakomentuokite šią mintį: „visa gyvenimo prasmė ir vertė slypi startiniame jaudulyje ir finišavime“. Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Gyvenimo prasmė neslypi tik startiniame jaudulyje ir finišavime. Pats bėgimas gali būti svarbesnis už finišo įveikimą. Šiuolaikinio gyvenimo vertybės yra greito ir aukšto rezultato siekimas. Kad būtum pastebėtas, kad užimtum svarbią vietą visuomenėje reikalingi rezultatai, didelis kiekis nuveiktų darbų. Tai turi tokią didelę reikšmę mūsų visuomenėje, kad mes nebegalvojame, kas mums iš tikrųjų svarbu. Ar nuolat skubėdami neprasilenkiame su tikromis vertybėmis, tikrais šiltais tarpusavio santykiais su šeima, bendradarbiais, kaimynais ar nepažįstamais žmonėmis? Nuolatinė konkurencija sukuria įtampą, negalime pasitikėti bendradarbiais, siekiančiais to pačio posto (gali būti ir tų pačių pareigų), pripažinimo. Noras mokytis groti pianinu, sportuoti ar užsiimti kita veikla turi būti lydimas malonumo, o ne tik naudos, pasiekimų tikslų. Ar mes jaučiame malonumą atliekamoje veikloje ar tik darome kažką dėl to, kad reikia pasiekti atitinkamus rezultatus. Mokydamiesi kalbą turėtume pajusti malonumą, norą turėti galimybę bendrauti su ta kalba kalbančiais žmonėmis, o ne tik galvoti apie tai, kad mūsų CV (gyvenimo aprašymas) būtų įspūdingas.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
+    id: "lt-2019-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "imanoma-xxi-amziaus-jaunuoliui-suletinti-gyvenimo",
+    section: "III", questionRef: "2019 HL Section III Q1",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių). Atsakykite į pasirinktą klausimą pateikdami argumentus už ir prieš.",
+    questionText: "Ar įmanoma XXI amžiaus jaunuoliui sulėtinti jo gyvenimo tempą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
+    id: "lt-2019-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "metu-pertrauka-baigus-mokykla-nauda-laiko",
+    section: "III", questionRef: "2019 HL Section III Q2",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių). Atsakykite į pasirinktą klausimą pateikdami argumentus už ir prieš.",
+    questionText: "Metų pertrauka baigus mokyklą – nauda ar laiko švaistymas?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2020, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
