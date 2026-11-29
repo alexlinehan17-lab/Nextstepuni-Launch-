@@ -1330,6 +1330,110 @@ def _card_fixes(P, cards, year, level):
             card['questionText'] = '\n'.join(l for l in lines if l not in o['drop_lines'])
 
 
+# Coordinator ruling 2 (29 Nov 2026): a note the scheme prints for a whole
+# question, which the reader never carried onto the card, is quoted on every
+# card of that question as scheme guidance after the reveal (CARD-STANDARD
+# 10f: the first row's contextNote), in the scheme's own words, adding no mark.
+# Found by a sweep of every Italian sitting 2010-2026 (each scheme line of the
+# listening and reading sections checked against its sitting's cards); each
+# note asserted printed. Section-wide preambles ("Evidence is needed that
+# candidates have understood the text ...") are not question notes and are not
+# carried here. {card id: [printed note, ...]}
+_REFER_NOVEL = 'The candidate must refer both to the passage and to the novel as a whole.'
+_REFER_TEXT = 'The candidate must refer both to the passage and to the text as a whole.'
+_B_SCALE = ('its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, '
+            '“response with some merit (low partial credit)”, “almost correct response (high partial credit)”, '
+            '“correct response (full credit)”; and “An asterisk * indicates elements required.”')
+_B_SCALE_PIECES = ['B-scale / C- scale (four categories)', 'response of no substantial merit (no credit)',
+                   'response with some merit (low partial credit)', 'almost correct response (high partial credit)',
+                   'correct response (full credit)', 'An asterisk * indicates elements required.']
+_EN_2025 = ['If whole point / whole question answered in Italian: mark according to the Marking Scheme, then deduct 50% '
+            'of marks gained.']
+_EN_2026 = ['If whole point/whole question answered in Italian: Mark according to the Marking Scheme, then deduct 50% of '
+            'marks gained.']
+SCHEME_NOTES = {
+    'it-2012-hl-b2a-5': ['The candidate must refer both to the passage and the novel as a whole.'],
+    'it-2012-hl-b2b-5': ['The candidate must refer both to the passage and the novel as a whole.'],
+    'it-2013-hl-b2a-5': [_REFER_NOVEL],
+    'it-2013-hl-b2b-5': ['The candidate must refer both to the passage and to the book as a whole and reference must be '
+                         'made to at least one other story.'],
+    'it-2014-hl-b2a-5': [_REFER_NOVEL],
+    'it-2014-hl-b2b-5': [_REFER_TEXT],
+    'it-2015-hl-b2a-5': [_REFER_NOVEL],
+    'it-2015-hl-b2b-5': [_REFER_TEXT],
+    'it-2016-hl-b2a-5': [_REFER_NOVEL],
+    'it-2016-hl-b2b-5': ['The candidate must refer both to the passage and to the text as a whole'],
+    'it-2017-hl-b2a-5': [_REFER_NOVEL],
+    'it-2017-hl-b2b-5': ['Candidates must refer both to the passage and to the text as a whole'],
+    'it-2021-ol-b1-1-a': ['The answer ‘She provides (online) books and resources’ can only be awarded marks once, either in '
+                          'part (a) or part (b).'],
+    'it-2021-ol-b1-1-b': ['The answer ‘She provides (online) books and resources’ can only be awarded marks once, either in '
+                          'part (a) or part (b).'],
+    'it-2021-ol-b2-3': ['The answer ‘It is a good experience’/ ‘It has many positive features’ can only be awarded a mark '
+                        'if it is the only answer given.'],
+    'it-2021-ol-b3-1-a': ['The answer ‘They have a group of good teachers’ can only be awarded a mark if it is the only '
+                          'answer given referring their teachers)'],
+    'it-2024-ol-a1-1': ['All candidates awarded the 3+3+3 as per the marking scheme due to a spelling error in the name in '
+                        'the text.'],
+    'it-2024-ol-a2-1-a': ['These last two lesser answers will be awarded marks if they are the only answers given'],
+    'it-2024-ol-b3-2-a': ['This lesser answer will be awarded marks only if it is the only answer given'],
+    'it-2025-hl-a-1-c': [('(c) 5 marks (0,1,3,5)*', _B_SCALE)],
+    'it-2025-hl-a-4': [('4. 5 marks (0,1,3,5)*', _B_SCALE)],
+    'it-2025-hl-a-5': [('3 points (0,1,3,5)*', _B_SCALE), 'In question Q5 responses must be written in English.'] + _EN_2025,
+    'it-2025-hl-b1-5': [('4 points (0,1,3,5)*', _B_SCALE),
+                        'In question B1 Q5, B2 A Q5 and B2 B Q5, responses must be written in English.'] + _EN_2025,
+    'it-2025-hl-b2a-1-b': [('(b) 7 marks (0,3,5,7)*', _B_SCALE)],
+    'it-2025-hl-b2a-5': [('4 points (0,1,3,5)*', _B_SCALE),
+                         'In question B1 Q5, B2 A Q5 and B2 B Q5, responses must be written in English.'] + _EN_2025,
+    'it-2025-hl-b2b-5': [('4 points (0,1,3,5)*', _B_SCALE),
+                         'In question B1 Q5, B2 A Q5 and B2 B Q5, responses must be written in English.'] + _EN_2025,
+    'it-2026-hl-a-1': [('1. One of : 5 marks (0,1,3,5) *', _B_SCALE)],
+    'it-2026-hl-a-2-a': [('2. (a) 5 marks (0,1,3,5) *', _B_SCALE)],
+    'it-2026-hl-a-5': [('4 points (0,1,3,5) *', _B_SCALE), 'In question Q5 responses must be written in English.'] + _EN_2026,
+    'it-2026-hl-b1-5': ['In question B1 Q5, B2.A Q5.and B2 B Q5. responses must be written in English.'] + _EN_2026,
+    'it-2026-hl-b2a-5': ['In question B1 Q5, B2.A Q5.and B2 B Q5. responses must be written in English.'] + _EN_2026,
+    'it-2026-hl-b2b-5': ['In question B1 Q5, B2.A Q5.and B2 B Q5. responses must be written in English.'] + _EN_2026,
+}
+# Printed answers the reader took for notes (the line opens "Candidate must ..."):
+# each restored to the card's menu in printed order, after the option it follows.
+MISSED_OPTIONS = {
+    'it-2014-ol-b1-1': [('Candidate can be male or female', 'Candidate must be aged between 18 and 40 years old'),
+                        ('It is a fixed term contract until 31/12/15',
+                         'Candidate must be available to work on feast days, bank holidays and weekends')],
+    'it-2019-ol-b1-1-a': [('Must be available to work weekends', 'The candidate must have good social skills'),
+                          ('The candidate must have good social skills', 'The candidate must be able to work in a team')],
+}
+
+
+def scheme_note_text(entry):
+    if isinstance(entry, tuple):
+        line, key = entry
+        return f'The scheme prints “{line}”; {key}'
+    return f'The scheme also prints: “{entry}”.'
+
+
+def apply_scheme_notes(card, ws):
+    """Ruling 2 on one card (in place); ws is the sitting's it_writing.Scheme. Returns True if it changed."""
+    changed = False
+    for entry in SCHEME_NOTES.get(card['id'], []):
+        printed = entry[0] if isinstance(entry, tuple) else entry
+        ws.check(printed)
+        if isinstance(entry, tuple):
+            ws.check(*_B_SCALE_PIECES)
+        text = scheme_note_text(entry)
+        row = card['rows'][0]
+        if text not in (row.get('contextNote') or ''):
+            row['contextNote'] = f"{row.get('contextNote', '')} {text}".strip()
+            changed = True
+    for after, option in MISSED_OPTIONS.get(card['id'], []):
+        ws.check(option)
+        opts = card['rows'][0]['group']['options']
+        if option not in opts:
+            opts.insert(opts.index(after) + 1, option)
+            changed = True
+    return changed
+
+
 # Asks of several priced parts whose shorter answers belong to different
 # parts: each part's shorter answers go on that part's own row (where they
 # become its printed steps), never all on the first. 2012 Ordinary A2 Q3
@@ -1997,6 +2101,10 @@ def sitting(year, level):
     _question_fixes(P, cards, year, level)
     _card_fixes(P, cards, year, level)
     _same_page_sources(P, cards, year, level)
+    if any(c['id'] in SCHEME_NOTES or c['id'] in MISSED_OPTIONS for c in cards):
+        ws = it_writing.Scheme(year, level)
+        for c in cards:
+            apply_scheme_notes(c, ws)
     cards = [_settle_glyphs(c) for c in cards]
     return cards, refused
 

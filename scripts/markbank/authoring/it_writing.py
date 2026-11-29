@@ -596,8 +596,9 @@ ORDER_MISMATCH = {
 }
 
 
-# Years whose form task carries the examiner's closing line (see ordinary()).
-FORM_NOTE_YEARS = {2010, 2011}
+# Years whose form task carries the examiner's closing line (see ordinary()):
+# every year that prints one (2010-2014; ruling 2, 29 Nov 2026).
+FORM_NOTE_YEARS = {2010, 2011, 2012, 2013, 2014}
 # Years whose form prints a field's name over two lines (see ordinary()).
 FORM_WRAPPED_FIELD = {2010}
 

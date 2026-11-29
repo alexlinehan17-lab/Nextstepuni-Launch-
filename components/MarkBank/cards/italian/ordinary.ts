@@ -344,7 +344,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give two details about Maria.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “She speaks French” 1 mark; “She lives in Rimini” 1 mark.", group: {"claimMax":2,"perOption":2,"options":["She is French","She is a teacher (tutor/professor)","She is (French) native speaker","She has been living in Rimini for (over) 10 years","She has a degree in French","She has taught (French) for over 15 years","She teaches all levels","She teaches online (classes)","She teaches (the class) for 45 minutes","She teaches (classes) throughout the day.","She provides (online) books and resources"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “She speaks French” 1 mark; “She lives in Rimini” 1 mark. The scheme also prints: “The answer ‘She provides (online) books and resources’ can only be awarded marks once, either in part (a) or part (b).”.", group: {"claimMax":2,"perOption":2,"options":["She is French","She is a teacher (tutor/professor)","She is (French) native speaker","She has been living in Rimini for (over) 10 years","She has a degree in French","She has taught (French) for over 15 years","She teaches all levels","She teaches online (classes)","She teaches (the class) for 45 minutes","She teaches (classes) throughout the day.","She provides (online) books and resources"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -367,7 +367,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give one piece of information you will\nfind on the website.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Information/Details on cost/Registration details/On-line lessons” 1 mark.", group: {"claimMax":1,"perOption":2,"options":["The (online) books/ resources she provides","Information about the classes/service","How much the classes/service cost","Ways to register for the classes/ service"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Information/Details on cost/Registration details/On-line lessons” 1 mark. The scheme also prints: “The answer ‘She provides (online) books and resources’ can only be awarded marks once, either in part (a) or part (b).”.", group: {"claimMax":1,"perOption":2,"options":["The (online) books/ resources she provides","Information about the classes/service","How much the classes/service cost","Ways to register for the classes/ service"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -551,7 +551,7 @@ export const CARDS: SecCard[] = [
     questionText: "List three advantages of Turismo Lento.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Environment/ Nature/ healthy eating/ stress/ new friends/ money/ local/ economy” 1 mark; “It is a good experience” 1 mark; “It has many positive features” 1 mark.", group: {"claimMax":3,"options":["It keeps you in contact with the nature","It encourages healthy eating","It reduces stress","It allows more time to make new friends","It is saves you money","It gets you out of the house/ car","It is not costly","It helps the local economy","It is good for the environment"],"perOption":2} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Environment/ Nature/ healthy eating/ stress/ new friends/ money/ local/ economy” 1 mark; “It is a good experience” 1 mark; “It has many positive features” 1 mark. The scheme also prints: “The answer ‘It is a good experience’/ ‘It has many positive features’ can only be awarded a mark if it is the only answer given.”.", group: {"claimMax":3,"options":["It keeps you in contact with the nature","It encourages healthy eating","It reduces stress","It allows more time to make new friends","It is saves you money","It gets you out of the house/ car","It is not costly","It helps the local economy","It is good for the environment"],"perOption":2} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -620,7 +620,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give three details about Piccola\nUniversità Italiana.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Language/culture” 1 mark; “It is small” 1 mark; “They have a group of good teachers” 1 mark.", group: {"claimMax":3,"perOption":2,"options":["It is located/head office is in Tropea/ Calabria","It was founded for the teaching and learning of Italian language and culture","Founded by teaching Professionals","Founded by teachers whose mother tongue is Italian","The teachers who have a university degree","The teachers are experienced in teaching Italian as a second language","The teachers have many years teaching experience","They teach foreign students/workers/ people passionate about the Italian language and culture","The classrooms have a sea view","It is the perfect location for a study holiday"],"perOptionSteps":[2,1,1]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Language/culture” 1 mark; “It is small” 1 mark; “They have a group of good teachers” 1 mark. The scheme also prints: “The answer ‘They have a group of good teachers’ can only be awarded a mark if it is the only answer given referring their teachers)”.", group: {"claimMax":3,"perOption":2,"options":["It is located/head office is in Tropea/ Calabria","It was founded for the teaching and learning of Italian language and culture","Founded by teaching Professionals","Founded by teachers whose mother tongue is Italian","The teachers who have a university degree","The teachers are experienced in teaching Italian as a second language","The teachers have many years teaching experience","They teach foreign students/workers/ people passionate about the Italian language and culture","The classrooms have a sea view","It is the perfect location for a study holiday"],"perOptionSteps":[2,1,1]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2595,7 +2595,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give three details about the writer Erin\nDoom.\n(Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian.", group: {"claimMax":3,"perOption":3,"options":["In 2022 she was Italy’s bestselling/most loved author/novelist (having sold 700,000 copies of her book)","(One of the best) Italian commercial/literary phenomenon (from recent years)","Matilde (her real name) revealed her identity in May, 2023","She does not like to reveal too much about herself","She is about 30 years old","She lives (near) Bologna","She travelled a lot in her life (as her parents took her around the world)","She studied law in university/She has a degree in Law"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also prints: “All candidates awarded the 3+3+3 as per the marking scheme due to a spelling error in the name in the text.”.", group: {"claimMax":3,"perOption":3,"options":["In 2022 she was Italy’s bestselling/most loved author/novelist (having sold 700,000 copies of her book)","(One of the best) Italian commercial/literary phenomenon (from recent years)","Matilde (her real name) revealed her identity in May, 2023","She does not like to reveal too much about herself","She is about 30 years old","She lives (near) Bologna","She travelled a lot in her life (as her parents took her around the world)","She studied law in university/She has a degree in Law"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2756,7 +2756,7 @@ export const CARDS: SecCard[] = [
     questionText: "List three requirements in order to\nbe included in the list of accessible\nbeaches.\n(Par. 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "That the beaches have — the answers the scheme accepts", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Access pathway/Umbrellas/ Parking/Wheelchairs” 1 mark; “Disability/Wheelchair accessibility” 2 marks; “Helpful services” 1 mark. Each answer completes the scheme’s “That the beaches have”.", group: {"claimMax":3,"options":["boardwalks on the sand","accessible toilet facilities","accessible changing rooms","disability parking","designated (sun) umbrellas/ beach wheelchairs"],"perOption":3} },
+    { id: "r-1", kind: "anyN", verbatim: "That the beaches have — the answers the scheme accepts", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Access pathway/Umbrellas/ Parking/Wheelchairs” 1 mark; “Disability/Wheelchair accessibility” 2 marks; “Helpful services” 1 mark. Each answer completes the scheme’s “That the beaches have”. The scheme also prints: “These last two lesser answers will be awarded marks if they are the only answers given”.", group: {"claimMax":3,"options":["boardwalks on the sand","accessible toilet facilities","accessible changing rooms","disability parking","designated (sun) umbrellas/ beach wheelchairs"],"perOption":3} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3170,7 +3170,7 @@ export const CARDS: SecCard[] = [
     questionText: "In advertisement B, give full details\nabout the show.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “There are three shows daily (at set times” 1 mark; “The show is participatory/involves child participation” 1 mark.", group: {"claimMax":2,"perOption":2,"options":["It is set in a castle","It about three hours long,","It is a children’s show,","Children participate in the adventure/in fancy dress,","There are mysterious and magical creatures in the show","It includes an Easter Egg Hunt","Excitement over of the Easter Bunny /The arrival of the Easter Bunny","Games and challenges (for all age groups)"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “There are three shows daily (at set times” 1 mark; “The show is participatory/involves child participation” 1 mark. The scheme also prints: “This lesser answer will be awarded marks only if it is the only answer given”.", group: {"claimMax":2,"perOption":2,"options":["It is set in a castle","It about three hours long,","It is a children’s show,","Children participate in the adventure/in fancy dress,","There are mysterious and magical creatures in the show","It includes an Easter Egg Hunt","Excitement over of the Easter Bunny /The arrival of the Easter Bunny","Games and challenges (for all age groups)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12097,7 +12097,7 @@ export const CARDS: SecCard[] = [
     questionText: "What information is given about the\njob in the first advertisement?\nGive two details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Pizzeria” 1 mark.", group: {"claimMax":2,"perOption":2,"options":["It is for a pizza chef","It is a full time position","It is a seasonal/summer job","Two years [1] minimum (work) experience [1] is required","Must be available to work weekends"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Pizzeria” 1 mark.", group: {"claimMax":2,"perOption":2,"options":["It is for a pizza chef","It is a full time position","It is a seasonal/summer job","Two years [1] minimum (work) experience [1] is required","Must be available to work weekends","The candidate must have good social skills","The candidate must be able to work in a team"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -22380,7 +22380,7 @@ export const CARDS: SecCard[] = [
     questionText: "What information is given about the job in the\nfirst advertisement. Give two details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian.", group: {"claimMax":2,"perOption":2,"options":["It is a job in a ticket office","Candidate can be male or female","Hiring will take place between October and December 2014","It requires knowledge of computer packages","It is a fixed term contract until 31/12/15","It involves afternoon and evening work","Candidate can send in their CV by email"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian.", group: {"claimMax":2,"perOption":2,"options":["It is a job in a ticket office","Candidate can be male or female","Candidate must be aged between 18 and 40 years old","Hiring will take place between October and December 2014","It requires knowledge of computer packages","It is a fixed term contract until 31/12/15","Candidate must be available to work on feast days, bank holidays and weekends","It involves afternoon and evening work","Candidate can send in their CV by email"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -23991,7 +23991,8 @@ export const CARDS: SecCard[] = [
     rubric: {
           "system": "french",
           "taskRequirements": [
-                "Question 2 FORM-FILLING 22 marks"
+                "Question 2 FORM-FILLING 22 marks",
+                "Candidates will be penalised for incorrect verbs, incorrect agreements and spelling mistakes"
           ],
           "criteria": [
                 {
@@ -26048,7 +26049,8 @@ export const CARDS: SecCard[] = [
     rubric: {
           "system": "french",
           "taskRequirements": [
-                "Question 2 QUESTIONARIO 22 marks"
+                "Question 2 QUESTIONARIO 22 marks",
+                "Candidates will be penalised for incorrect verbs, incorrect agreements and spelling mistakes"
           ],
           "criteria": [
                 {
@@ -28167,7 +28169,8 @@ export const CARDS: SecCard[] = [
     rubric: {
           "system": "french",
           "taskRequirements": [
-                "2. QUESTIONARIO 22 marks"
+                "2. QUESTIONARIO 22 marks",
+                "Candidates will be penalised for incorrect verbs, incorrect agreements and spelling mistakes"
           ],
           "criteria": [
                 {

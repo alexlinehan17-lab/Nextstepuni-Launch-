@@ -2169,7 +2169,7 @@
       "She provides (online) books and resources"
      ]
     },
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “She speaks French” 1 mark; “She lives in Rimini” 1 mark."
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “She speaks French” 1 mark; “She lives in Rimini” 1 mark. The scheme also prints: “The answer ‘She provides (online) books and resources’ can only be awarded marks once, either in part (a) or part (b).”."
    }
   ],
   "notes": "The scheme prints the tariff as '4 marks (2+2)'; the paper prints this ask on page 7 of the question booklet.",
@@ -2214,7 +2214,7 @@
       "Ways to register for the classes/ service"
      ]
     },
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Information/Details on cost/Registration details/On-line lessons” 1 mark."
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Information/Details on cost/Registration details/On-line lessons” 1 mark. The scheme also prints: “The answer ‘She provides (online) books and resources’ can only be awarded marks once, either in part (a) or part (b).”."
    }
   ],
   "notes": "The scheme prints the tariff as '2 marks'; the paper prints this ask on page 7 of the question booklet.",
@@ -2545,7 +2545,7 @@
   "totalMarks": 6,
   "rows": [
    {
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Environment/ Nature/ healthy eating/ stress/ new friends/ money/ local/ economy” 1 mark; “It is a good experience” 1 mark; “It has many positive features” 1 mark.",
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Environment/ Nature/ healthy eating/ stress/ new friends/ money/ local/ economy” 1 mark; “It is a good experience” 1 mark; “It has many positive features” 1 mark. The scheme also prints: “The answer ‘It is a good experience’/ ‘It has many positive features’ can only be awarded a mark if it is the only answer given.”.",
     "group": {
      "claimMax": 3,
      "options": [
@@ -2699,7 +2699,7 @@
       1
      ]
     },
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Language/culture” 1 mark; “It is small” 1 mark; “They have a group of good teachers” 1 mark."
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Language/culture” 1 mark; “It is small” 1 mark; “They have a group of good teachers” 1 mark. The scheme also prints: “The answer ‘They have a group of good teachers’ can only be awarded a mark if it is the only answer given referring their teachers)”."
    }
   ],
   "notes": "The scheme prints the tariff as '4 marks (2+1+1)'; the paper prints this ask on page 11 of the question booklet.",
@@ -11051,7 +11051,7 @@
       "She studied law in university/She has a degree in Law"
      ]
     },
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also prints: “All candidates awarded the 3+3+3 as per the marking scheme due to a spelling error in the name in the text.”."
    }
   ],
   "notes": "The scheme prints the tariff as '9 marks (3+3+3)'; the paper prints this ask on page 3 of the question booklet.",
@@ -11338,7 +11338,7 @@
   "totalMarks": 9,
   "rows": [
    {
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Access pathway/Umbrellas/ Parking/Wheelchairs” 1 mark; “Disability/Wheelchair accessibility” 2 marks; “Helpful services” 1 mark. Each answer completes the scheme’s “That the beaches have”.",
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Access pathway/Umbrellas/ Parking/Wheelchairs” 1 mark; “Disability/Wheelchair accessibility” 2 marks; “Helpful services” 1 mark. Each answer completes the scheme’s “That the beaches have”. The scheme also prints: “These last two lesser answers will be awarded marks if they are the only answers given”.",
     "group": {
      "claimMax": 3,
      "options": [
@@ -12117,7 +12117,7 @@
       "Games and challenges (for all age groups)"
      ]
     },
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “There are three shows daily (at set times” 1 mark; “The show is participatory/involves child participation” 1 mark."
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “There are three shows daily (at set times” 1 mark; “The show is participatory/involves child participation” 1 mark. The scheme also prints: “This lesser answer will be awarded marks only if it is the only answer given”."
    }
   ],
   "notes": "The scheme prints the tariff as '4 marks (2+2)'; the paper prints this ask on page 11 of the question booklet.",
@@ -12619,7 +12619,7 @@
     "kind": "point",
     "verbatim": "Non è contro la rimozione delle scritte in generale ma pensa che l’amministrazione avrebbe dovuto organizzare un incontro con artisti di strada prima di agire / pulire / cancellare",
     "marks": 5,
-    "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian."
+    "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “(c) 5 marks (0,1,3,5)*”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.”"
    }
   ],
   "notes": "The scheme prints the tariff as '5 marks'; the paper prints this ask on page 3 of the question booklet.",
@@ -12759,7 +12759,7 @@
     "kind": "point",
     "verbatim": "L’obiettivo è una mostra / galleria / esibizione sull’arte di strada (aperta al pubblico per dimostrare alla gente che fare graffiti aiuta a costruire l’identità della città",
     "marks": 5,
-    "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian."
+    "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “4. 5 marks (0,1,3,5)*”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.”"
    }
   ],
   "notes": "The scheme prints the tariff as '5 marks'; the paper prints this ask on page 3 of the question booklet.",
@@ -12790,7 +12790,7 @@
   "totalMarks": 20,
   "rows": [
    {
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the heading “Serendippo”, 15 of the 20 marks.",
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the heading “Serendippo”, 15 of the 20 marks. The scheme prints “3 points (0,1,3,5)*”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.” The scheme also prints: “In question Q5 responses must be written in English.”. The scheme also prints: “If whole point / whole question answered in Italian: mark according to the Marking Scheme, then deduct 50% of marks gained.”.",
     "group": {
      "claimMax": 3,
      "options": [
@@ -13177,7 +13177,7 @@
   "totalMarks": 20,
   "rows": [
    {
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the heading “Grandfather”; the paper asks for 3 points on it. The scheme prints: “Four points are required”.",
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the heading “Grandfather”; the paper asks for 3 points on it. The scheme prints: “Four points are required”. The scheme prints “4 points (0,1,3,5)*”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.” The scheme also prints: “In question B1 Q5, B2 A Q5 and B2 B Q5, responses must be written in English.”. The scheme also prints: “If whole point / whole question answered in Italian: mark according to the Marking Scheme, then deduct 50% of marks gained.”.",
     "group": {
      "claimMax": 3,
      "options": [
@@ -13300,7 +13300,7 @@
     "kind": "point",
     "verbatim": "È una città negativa, che consiste di parti vuote tra muro e muro, di piccoli spazi prescritte tra due costruzioni dove vivono i gatti",
     "marks": 7,
-    "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian."
+    "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “(b) 7 marks (0,3,5,7)*”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.”"
    }
   ],
   "notes": "The scheme prints the tariff as '7 marks'; the paper prints this ask on page 7 of the question booklet.",
@@ -13528,7 +13528,7 @@
   "totalMarks": 20,
   "rows": [
    {
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the heading “Points from the novel”; the paper does not say how many points it wants under each. The scheme prints: “The candidate must refer both to the passage and to the novel as a whole”.",
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the heading “Points from the novel”; the paper does not say how many points it wants under each. The scheme prints: “The candidate must refer both to the passage and to the novel as a whole”. The scheme prints “4 points (0,1,3,5)*”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.” The scheme also prints: “In question B1 Q5, B2 A Q5 and B2 B Q5, responses must be written in English.”. The scheme also prints: “If whole point / whole question answered in Italian: mark according to the Marking Scheme, then deduct 50% of marks gained.”.",
     "group": {
      "claimMax": 4,
      "options": [
@@ -13923,7 +13923,7 @@
   "totalMarks": 20,
   "rows": [
    {
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Rosello is in love with Luisa” 1 mark. The scheme prints these answers under the heading “Points from the novel, here a few examples”; the paper does not say how many points it wants under each. The scheme prints: “The candidate must refer both to the passage and to the novel as a whole”.",
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Rosello is in love with Luisa” 1 mark. The scheme prints these answers under the heading “Points from the novel, here a few examples”; the paper does not say how many points it wants under each. The scheme prints: “The candidate must refer both to the passage and to the novel as a whole”. The scheme prints “4 points (0,1,3,5)*”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.” The scheme also prints: “In question B1 Q5, B2 A Q5 and B2 B Q5, responses must be written in English.”. The scheme also prints: “If whole point / whole question answered in Italian: mark according to the Marking Scheme, then deduct 50% of marks gained.”.",
     "group": {
      "claimMax": 4,
      "options": [
@@ -15472,7 +15472,7 @@
       "Il nuovo sistema inverte il modello di utilizzo delle IA [Intelligenza Artificiale] Non è il ragazzo a fare domande, è la stessa applicazione che si adatta agli stili di apprendimento dello studente"
      ]
     },
-    "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Book in Progress ai dove IA si fa a misura dello studente” 3 marks."
+    "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme also pays part marks for a shorter answer: “Book in Progress ai dove IA si fa a misura dello studente” 3 marks. The scheme prints “1. One of : 5 marks (0,1,3,5) *”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.”"
    }
   ],
   "notes": "The scheme prints the tariff as '5 marks'; the paper prints this ask on page 3 of the question booklet.",
@@ -15507,7 +15507,7 @@
     "kind": "point",
     "verbatim": "Si basa su una banca dati fatta dai professori non ci sono problemi di fonti, di problemi di rispetto della privacy, o problemi di pregiudizi e preconcetti (a differenza dei comuni chatbot)",
     "marks": 5,
-    "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian."
+    "contextNote": "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “2. (a) 5 marks (0,1,3,5) *”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.”"
    }
   ],
   "notes": "The scheme prints the tariff as '5 marks'; the paper prints this ask on page 3 of the question booklet.",
@@ -15796,7 +15796,7 @@
   "totalMarks": 20,
   "rows": [
    {
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian.",
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “4 points (0,1,3,5) *”; its key reads “B-scale / C- scale (four categories)”: “response of no substantial merit (no credit)”, “response with some merit (low partial credit)”, “almost correct response (high partial credit)”, “correct response (full credit)”; and “An asterisk * indicates elements required.” The scheme also prints: “In question Q5 responses must be written in English.”. The scheme also prints: “If whole point/whole question answered in Italian: Mark according to the Marking Scheme, then deduct 50% of marks gained.”.",
     "group": {
      "claimMax": 4,
      "options": [
@@ -16098,7 +16098,7 @@
   "totalMarks": 20,
   "rows": [
    {
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “The narrator struggles to reveal/explain to her parents her true self” 3 marks; “The narrator didn’t produce any real art” 3 marks. The scheme prints these answers under the heading “Narrator”; the paper asks for 3 points on it.",
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “The narrator struggles to reveal/explain to her parents her true self” 3 marks; “The narrator didn’t produce any real art” 3 marks. The scheme prints these answers under the heading “Narrator”; the paper asks for 3 points on it. The scheme also prints: “In question B1 Q5, B2.A Q5.and B2 B Q5. responses must be written in English.”. The scheme also prints: “If whole point/whole question answered in Italian: Mark according to the Marking Scheme, then deduct 50% of marks gained.”.",
     "group": {
      "claimMax": 3,
      "options": [
@@ -16501,7 +16501,7 @@
   "totalMarks": 20,
   "rows": [
    {
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the headings “Bruno’s Mother”, “Pietro’s father”; the paper does not say how many points it wants under each. The scheme prints: “The candidate must refer both to the passage and to the novel as a whole”. The scheme prints: “Any suitable points from the novel. For example:”. Under each heading the scheme prints its points under “Passage” and “Novel”.",
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the headings “Bruno’s Mother”, “Pietro’s father”; the paper does not say how many points it wants under each. The scheme prints: “The candidate must refer both to the passage and to the novel as a whole”. The scheme prints: “Any suitable points from the novel. For example:”. Under each heading the scheme prints its points under “Passage” and “Novel”. The scheme also prints: “In question B1 Q5, B2.A Q5.and B2 B Q5. responses must be written in English.”. The scheme also prints: “If whole point/whole question answered in Italian: Mark according to the Marking Scheme, then deduct 50% of marks gained.”.",
     "group": {
      "claimMax": 4,
      "options": [
@@ -16805,7 +16805,7 @@
   "totalMarks": 20,
   "rows": [
    {
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the headings “Mother from passage”, “Mother from novel”; the paper does not say how many points it wants under each. The scheme prints: “The candidate must refer both to the passage and to the novel as a whole”. The scheme prints: “Any suitable points from the novel. For example:”.",
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the headings “Mother from passage”, “Mother from novel”; the paper does not say how many points it wants under each. The scheme prints: “The candidate must refer both to the passage and to the novel as a whole”. The scheme prints: “Any suitable points from the novel. For example:”. The scheme also prints: “In question B1 Q5, B2.A Q5.and B2 B Q5. responses must be written in English.”. The scheme also prints: “If whole point/whole question answered in Italian: Mark according to the Marking Scheme, then deduct 50% of marks gained.”.",
     "group": {
      "claimMax": 4,
      "options": [
@@ -55953,7 +55953,9 @@
       "It is a full time position",
       "It is a seasonal/summer job",
       "Two years [1] minimum (work) experience [1] is required",
-      "Must be available to work weekends"
+      "Must be available to work weekends",
+      "The candidate must have good social skills",
+      "The candidate must be able to work in a team"
      ]
     },
     "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Pizzeria” 1 mark."
@@ -67610,7 +67612,7 @@
   "totalMarks": 20,
   "rows": [
    {
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the headings “From the passage”, “From the novel”; the paper does not say how many points it wants under each.",
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the headings “From the passage”, “From the novel”; the paper does not say how many points it wants under each. The scheme also prints: “Candidates must refer both to the passage and to the text as a whole”.",
     "group": {
      "claimMax": 4,
      "options": [
@@ -67647,7 +67649,7 @@
   "totalMarks": 20,
   "rows": [
    {
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the heading “Points from the novel”; the paper does not say how many points it wants under each. The scheme prints: “3 pts from passage + 1 pt from novel; 1 pt from passage + 3 pts from novel*; 2 pts from passage + 2 pts from novel*”. The scheme prints: “*Reference to the fact that Salvatore betrayed Michele ➔ Salvatore aveva venduto il Michele e il suo segreto per una lezione di guida must be made when 2 pts are taken from the novel”.",
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the heading “Points from the novel”; the paper does not say how many points it wants under each. The scheme prints: “3 pts from passage + 1 pt from novel; 1 pt from passage + 3 pts from novel*; 2 pts from passage + 2 pts from novel*”. The scheme prints: “*Reference to the fact that Salvatore betrayed Michele ➔ Salvatore aveva venduto il Michele e il suo segreto per una lezione di guida must be made when 2 pts are taken from the novel”. The scheme also prints: “The candidate must refer both to the passage and to the novel as a whole.”.",
     "group": {
      "claimMax": 4,
      "options": [
@@ -77952,7 +77954,7 @@
       "Points from the novel — He was an accessory to Salvatore’s betrayal of Michele, when Salvatore traded Michele’s secret about Filippo’s kidnapping in exchange for a driving lesson."
      ]
     },
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the headings “Points from the passage”, “Points from the novel”; the paper does not say how many points it wants under each."
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the headings “Points from the passage”, “Points from the novel”; the paper does not say how many points it wants under each. The scheme also prints: “The candidate must refer both to the passage and to the novel as a whole.”."
    }
   ],
   "notes": "The scheme prints the tariff as '20 marks (5+5+5+5)'; the paper prints this ask on page 7 of the question booklet."
@@ -78190,7 +78192,7 @@
       "From the novel — He misinterprets any sign of nature that he sees in the city + example and consequences."
      ]
     },
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the headings “From the passage”, “From the novel”; the paper does not say how many points it wants under each. The scheme prints: “The candidate must refer both to the passage and to the text as a whole”."
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the headings “From the passage”, “From the novel”; the paper does not say how many points it wants under each. The scheme prints: “The candidate must refer both to the passage and to the text as a whole”. The scheme also prints: “The candidate must refer both to the passage and to the text as a whole”."
    }
   ],
   "notes": "The scheme prints the tariff as '20 marks (5+5+5+5)'; the paper prints this ask on page 9 of the question booklet."
@@ -81746,7 +81748,7 @@
       "Michele realises that the house is empty, silent and clam. He imagines the witches have left everything the way it used to be. He is no longer afraid."
      ]
     },
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The paper asks for 3 points on going to the house; the scheme prints these answers for it, before its first heading."
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The paper asks for 3 points on going to the house; the scheme prints these answers for it, before its first heading. The scheme also prints: “The candidate must refer both to the passage and to the novel as a whole.”."
    },
    {
     "id": "r-2",
@@ -82041,7 +82043,7 @@
       "From the passage — They were wandering around the city but they couldn’t see anything else other than houses, no sign of woods, but they were very hesitant to ask any passer-by. So they kept walking until they reached the motorway."
      ]
     },
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the headings “From the novel”, “From the passage”; the paper does not say how many points it wants under each."
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the headings “From the novel”, “From the passage”; the paper does not say how many points it wants under each. The scheme also prints: “The candidate must refer both to the passage and to the text as a whole.”."
    }
   ],
   "notes": "The scheme prints the tariff as '20 marks (5+5+5+5)'; the paper prints this ask on page 9 of the question booklet."
@@ -88639,7 +88641,7 @@
       "He was a respected hired assassin"
      ]
     },
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the heading “Four of the following from the passage and the novel”. The scheme prints: “*Reference to nickname “Zicchinetta” should be made”. The scheme also prints: “(At least one example from the novel is required)”."
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the heading “Four of the following from the passage and the novel”. The scheme prints: “*Reference to nickname “Zicchinetta” should be made”. The scheme also prints: “(At least one example from the novel is required)”. The scheme also prints: “The candidate must refer both to the passage and to the novel as a whole.”."
    }
   ],
   "notes": "The scheme prints the tariff as '20 marks (5+5+5+5)'; the paper prints this ask on page 7 of the question booklet."
@@ -88926,7 +88928,7 @@
       "He’s getting his family involved in his project and adventures (ex: telling stories, gather wood etc.)"
      ]
     },
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also prints: “The candidate must refer both to the passage and to the text as a whole.”."
    }
   ],
   "notes": "The scheme prints the tariff as '20 marks (5+5+5+5)'; the paper prints this ask on page 9 of the question booklet."
@@ -92139,9 +92141,11 @@
      "options": [
       "It is a job in a ticket office",
       "Candidate can be male or female",
+      "Candidate must be aged between 18 and 40 years old",
       "Hiring will take place between October and December 2014",
       "It requires knowledge of computer packages",
       "It is a fixed term contract until 31/12/15",
+      "Candidate must be available to work on feast days, bank holidays and weekends",
       "It involves afternoon and evening work",
       "Candidate can send in their CV by email"
      ]
@@ -94772,7 +94776,8 @@
   "rubric": {
    "system": "french",
    "taskRequirements": [
-    "Question 2 FORM-FILLING 22 marks"
+    "Question 2 FORM-FILLING 22 marks",
+    "Candidates will be penalised for incorrect verbs, incorrect agreements and spelling mistakes"
    ],
    "criteria": [
     {
@@ -95712,7 +95717,7 @@
       "The Nicolosi episode."
      ]
     },
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also prints: “(At least one example from the novel is required)”."
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also prints: “(At least one example from the novel is required)”. The scheme also prints: “The candidate must refer both to the passage and to the novel as a whole.”."
    }
   ],
   "notes": "The scheme prints the tariff as '20 marks (5+5+5+5)'; the paper prints this ask on page 7 of the question booklet."
@@ -95971,7 +95976,7 @@
       "He is always disappointed."
      ]
     },
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also prints: “The candidate must refer both to the passage and to the book as a whole and reference must be made to at least one other story.”."
    }
   ],
   "notes": "The scheme prints the tariff as '20 marks (5+5+5+5)'; the paper prints this ask on page 9 of the question booklet."
@@ -101808,7 +101813,8 @@
   "rubric": {
    "system": "french",
    "taskRequirements": [
-    "Question 2 QUESTIONARIO 22 marks"
+    "Question 2 QUESTIONARIO 22 marks",
+    "Candidates will be penalised for incorrect verbs, incorrect agreements and spelling mistakes"
    ],
    "criteria": [
     {
@@ -102643,7 +102649,7 @@
       "He has a great love for Sicily."
      ]
     },
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also prints: “(At least one example from the novel is required.)”."
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also prints: “(At least one example from the novel is required.)”. The scheme also prints: “The candidate must refer both to the passage and the novel as a whole.”."
    }
   ],
   "notes": "The scheme prints the tariff as '20 marks (5+5+5+5)'; the paper prints this ask on page 7 of the question booklet."
@@ -102874,7 +102880,7 @@
       "Impact — She has to become more mature."
      ]
     },
-    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the headings “Reaction”, “Impact”; the paper does not say how many points it wants under each. The scheme also prints: “(At least one example from the novel is required.)”."
+    "contextNote": "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints these answers under the headings “Reaction”, “Impact”; the paper does not say how many points it wants under each. The scheme also prints: “(At least one example from the novel is required.)”. The scheme also prints: “The candidate must refer both to the passage and the novel as a whole.”."
    }
   ],
   "notes": "The scheme prints the tariff as '20 marks (5+5+5+5)'; the paper prints this ask on page 9 of the question booklet."
@@ -109022,7 +109028,8 @@
   "rubric": {
    "system": "french",
    "taskRequirements": [
-    "2. QUESTIONARIO 22 marks"
+    "2. QUESTIONARIO 22 marks",
+    "Candidates will be penalised for incorrect verbs, incorrect agreements and spelling mistakes"
    ],
    "criteria": [
     {
