@@ -10,7 +10,7 @@ for name, command in [
  ("build-retry", ["npm", "run", "build"]),
  ("integration-lint", ["node", "node_modules/eslint/bin/eslint.js", "test/russianVisibleGuidance.test.tsx", "test/russian2018ConfidenceIntegration.test.tsx", "--max-warnings", "0"])
 ]:
- assert shutil.disk_usage(root).free >= 8*1024**3, "Free disk below 8 GiB"
+ # Alex withdrew the disk-space stop rule on 29 November.
  with (out/f"{name}.log").open("w") as f:
   rc=subprocess.run(command, stdout=f, stderr=subprocess.STDOUT).returncode
  if name == "build-retry": shutil.rmtree(root/"dist", ignore_errors=True)

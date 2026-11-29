@@ -36,7 +36,7 @@ assert not subprocess.check_output(['git', 'diff', '--cached', '--name-only'], t
 power = subprocess.check_output(['pmset', '-g', 'batt'], text=True)
 battery = re.search(r'(\d+)%', power)
 assert 'AC Power' in power or (battery and int(battery.group(1)) > 25), 'AC power or battery above25% required'
-assert shutil.disk_usage(root).free >= 10 * 1024 ** 3
+# Alex withdrew the disk-space stop rule on 29 November.
 copied = []
 
 def copy(relative):

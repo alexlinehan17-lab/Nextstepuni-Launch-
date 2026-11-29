@@ -13,7 +13,7 @@ import re
 assert subprocess.check_output(['git', 'branch', '--show-current'], text=True).strip() == 'codex/russian-completion-20261129'
 
 def run(name, command, allowed=(0,)):
-    assert shutil.disk_usage(root).free > 8 * 1024 ** 3, 'Free disk below 8 GB'
+    # Alex withdrew the disk-space stop rule on 29 November.
     with (out / f'{name}.log').open('w') as log:
         result = subprocess.run(command, stdout=log, stderr=subprocess.STDOUT)
     print(name, result.returncode, flush=True)

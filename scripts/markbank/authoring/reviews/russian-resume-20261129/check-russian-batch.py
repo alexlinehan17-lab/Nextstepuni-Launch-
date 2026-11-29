@@ -12,7 +12,7 @@ out.mkdir(parents=True, exist_ok=True)
 results = []
 
 def run(name, command):
-    assert shutil.disk_usage(root).free >= 8 * 1024 ** 3, 'Free disk below 8 GiB'
+    # Alex withdrew the disk-space stop rule on 29 November.
     with (out / f'{name}.log').open('w') as log:
         result = subprocess.run(command, stdout=log, stderr=subprocess.STDOUT)
     results.append({'check': name, 'exitCode': result.returncode})
