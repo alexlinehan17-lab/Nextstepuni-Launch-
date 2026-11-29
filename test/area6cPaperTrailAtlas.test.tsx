@@ -32,7 +32,8 @@ describe('the milestone celebration', () => {
     expect(sheet.getByText('Milestone reached')).toBeInTheDocument();
     expect(screen.getByRole('dialog', { name: 'Milestone: 7-day streak' }).textContent).not.toMatch(/[\u{1F300}-\u{1FAFF}]/u);
     fireEvent.click(sheet.getByRole('button', { name: 'Share card' }));
-    expect(share).toHaveBeenCalledWith(expect.objectContaining({ id: 'streak-7' }), '2026-11-27');
+    // The card now carries the student's character too (area 11, piece 8): its third argument.
+    expect(share).toHaveBeenCalledWith(expect.objectContaining({ id: 'streak-7' }), '2026-11-27', expect.objectContaining({ src: expect.any(String) }));
     fireEvent.click(sheet.getByRole('button', { name: 'Nice' }));
     expect(onClose).toHaveBeenCalledTimes(1);
   });

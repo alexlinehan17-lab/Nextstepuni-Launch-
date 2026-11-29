@@ -96,7 +96,7 @@ const MilestoneCelebration: React.FC<Props> = ({ milestone, dateIso, onClose }) 
       <Sheet open bare grab title={`Milestone: ${milestone.title}`} onClose={onClose} className="pt-milestone"
         footer={
           <div className="ui-pair">
-            <Button size="lg" onClick={() => downloadMilestoneCard(milestone, dateIso)}>Share card</Button>
+            <Button size="lg" onClick={() => { void downloadMilestoneCard(milestone, dateIso, crew); }}>Share card</Button>
             <Button kind="main" size="lg" onClick={onClose}>Nice</Button>
           </div>
         }>

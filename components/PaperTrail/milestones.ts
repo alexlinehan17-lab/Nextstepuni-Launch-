@@ -11,7 +11,9 @@
 
 import { getStreak } from './streakStore';
 import { masteredCount } from './topicMastery';
-import { COLORS } from '../../design/tokens';
+import { prettyDate } from './receipt';
+import { DARK_ARTWORK } from '../../data/darkArtwork';
+import type { StarCrewArtwork } from '../../data/starCrewTypes';
 
 export interface Milestone {
   id: string;
@@ -83,31 +85,104 @@ export function acknowledgeMilestone(uid: string | undefined, id: string): void 
 const esc = (s: string) =>
   s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
 
-export function buildMilestoneCardHtml(m: Milestone, dateIso: string): string {
+/** What a downloaded card carries inside itself, so it shows as drawn with no connection: the two faces as
+ *  data: URLs and the student's Star Crew character as a data: PNG with a clear background. */
+export interface MilestoneCardAssets {
+  sans?: string;
+  sansBold?: string;
+  mono?: string;
+  crew?: string;
+}
+
+/** The shareable card, in the system's look (before-building 2, the share card): white, the student's
+ *  character, the label, the title and its line in ABC Diatype, a hairline, then the wordmark with its
+ *  orange full stop · Paper Trail · the date in the mono, written "5 July 2026". */
+export function buildMilestoneCardHtml(m: Milestone, dateIso: string, assets: MilestoneCardAssets = {}): string {
+  const face = (name: string, url: string | undefined, weight: number) =>
+    url ? `@font-face { font-family:"${name}"; src:url(${url}) format("woff2"); font-weight:${weight}; font-display:block; }` : '';
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(m.title)} — Nextstepuni</title>
 <style>
-  body { margin:0; min-height:100vh; display:grid; place-items:center; background:#efece6; font-family:system-ui,-apple-system,sans-serif; }
-  .card { width:min(92vw,420px); background:#fff; border:2px solid #1a1a1a; border-radius:20px; box-shadow:6px 6px 0 0 #1a1a1a; padding:34px 30px; text-align:center; }
-  .badge { width:64px; height:64px; margin:0 auto 16px; border-radius:18px; background:#FDEEDF; display:grid; place-items:center; font-size:30px; }
-  .eyebrow { font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#9a8f82; }
-  h1 { font-family:Georgia,serif; font-size:28px; margin:8px 0 10px; color:#1a1a1a; }
-  p { font-size:14.5px; line-height:1.5; color:#5a5550; margin:0 0 18px; }
-  .foot { font-size:11px; color:#9e9186; border-top:1px solid #e0dbd4; padding-top:12px; }
-  .brand { font-weight:700; color:${COLORS.accent}; }
+  ${face('ABC Diatype', assets.sans, 400)}
+  ${face('ABC Diatype', assets.sansBold, 700)}
+  ${face('Departure Mono', assets.mono, 400)}
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { min-height:100vh; display:grid; place-items:center; background:#fff; color:#171717; font-family:"ABC Diatype",system-ui,-apple-system,sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap { position:relative; isolation:isolate; }
+  .card { position:relative; width:min(92vw,420px); padding:28px 30px 22px; border:1px solid #d6d6d6; border-radius:20px; background:#fff; text-align:center;
+    box-shadow:0 2px 3px rgba(0,0,0,.03), 0 13px 25px -9px rgba(0,0,0,.14); }
+  .card::before, .card::after { content:""; position:absolute; inset:0; z-index:-1; border:1px solid #d6d6d6; border-radius:20px; background:#fff; transform:rotate(-1.3deg); }
+  .card::after { transform:rotate(1.3deg); }
+  .crew { display:block; width:120px; height:120px; margin:0 auto 14px; }
+  .label { font-size:11px; line-height:14px; letter-spacing:.1em; text-transform:uppercase; color:#6b6b6b; }
+  h1 { margin-top:8px; font-size:29px; line-height:33px; font-weight:400; letter-spacing:-.04em; }
+  p.line { margin:10px auto 0; max-width:330px; font-size:15px; line-height:21px; color:#575757; text-wrap:balance; }
+  .foot { display:flex; justify-content:center; align-items:baseline; gap:6px; margin-top:20px; padding-top:14px; border-top:1px solid #e5e5e5; font-size:13px; line-height:16px; color:#6b6b6b; }
+  .wordmark { font-size:16px; font-weight:700; letter-spacing:-.043em; color:#171717; white-space:nowrap; }
+  .wordmark i { font-style:normal; color:#eb692a; }
+  .mono { font-family:"Departure Mono",ui-monospace,monospace; font-variant-numeric:tabular-nums; letter-spacing:.02em; }
 </style></head>
-<body><div class="card">
-  <div class="badge">${m.kind === 'streak' ? '🔥' : '🎯'}</div>
-  <div class="eyebrow">Milestone reached</div>
+<body><div class="wrap"><div class="card">
+  ${assets.crew ? `<img class="crew" src="${assets.crew}" alt="">` : ''}
+  <p class="label">Milestone reached</p>
   <h1>${esc(m.title)}</h1>
-  <p>${esc(m.blurb)}</p>
-  <div class="foot"><span class="brand">Nextstepuni</span> · Paper Trail · ${esc(dateIso)}</div>
-</div></body></html>`;
+  <p class="line">${esc(m.blurb)}</p>
+  <p class="foot"><span class="wordmark">nextstepuni<i>.</i></span><span>·</span><span>Paper Trail</span><span>·</span><span class="mono">${esc(prettyDate(dateIso))}</span></p>
+</div></div></body></html>`;
 }
 
-export function downloadMilestoneCard(m: Milestone, dateIso: string): void {
-  const blob = new Blob([buildMilestoneCardHtml(m, dateIso)], { type: 'text/html' });
+/** A same-origin file as a data: URL (the faces), or undefined when it cannot be read. */
+async function asDataUrl(url: string): Promise<string | undefined> {
+  try {
+    const response = await fetch(url);
+    if (!response.ok) return undefined;
+    const blob = await response.blob();
+    return await new Promise<string | undefined>(done => {
+      const reader = new FileReader();
+      reader.onload = () => done(typeof reader.result === 'string' ? reader.result : undefined);
+      reader.onerror = () => done(undefined);
+      reader.readAsDataURL(blob);
+    });
+  } catch {
+    return undefined;
+  }
+}
+
+/** The student's character as a small PNG with a clear background, framed as the app frames it
+ *  (StarCrewArtwork: its frame's size and offsets, its quarter of a shared sheet). */
+async function crewPng(crew: StarCrewArtwork, size = 360): Promise<string | undefined> {
+  try {
+    const image = new Image();
+    image.src = DARK_ARTWORK[crew.src] ?? crew.src;
+    await image.decode();
+    const canvas = document.createElement('canvas');
+    canvas.width = size;
+    canvas.height = size;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return undefined;
+    const { frame } = crew;
+    const box = (size * frame.width) / 100;
+    const tiled = frame.tile !== undefined;
+    const sw = tiled ? image.naturalWidth / 2 : image.naturalWidth;
+    const sh = tiled ? image.naturalHeight / 2 : image.naturalHeight;
+    const sx = tiled && frame.tile! % 2 ? sw : 0;
+    const sy = tiled && frame.tile! > 1 ? sh : 0;
+    ctx.drawImage(image, sx, sy, sw, sh, (size * frame.left) / 100, (size * frame.top) / 100, box, box);
+    return canvas.toDataURL('image/png');
+  } catch {
+    return undefined;
+  }
+}
+
+export async function downloadMilestoneCard(m: Milestone, dateIso: string, crew?: StarCrewArtwork): Promise<void> {
+  const [sans, sansBold, mono, crewUrl] = await Promise.all([
+    asDataUrl('/fonts/abc-diatype-regular.woff2'),
+    asDataUrl('/fonts/abc-diatype-bold.woff2'),
+    asDataUrl('/fonts/departure-mono.woff2'),
+    crew ? crewPng(crew) : Promise.resolve(undefined),
+  ]);
+  const blob = new Blob([buildMilestoneCardHtml(m, dateIso, { sans, sansBold, mono, crew: crewUrl })], { type: 'text/html' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
@@ -115,5 +190,5 @@ export function downloadMilestoneCard(m: Milestone, dateIso: string): void {
   document.body.appendChild(a);
   a.click();
   a.remove();
-  URL.revokeObjectURL(url);
+  setTimeout(() => URL.revokeObjectURL(url), 5000);
 }

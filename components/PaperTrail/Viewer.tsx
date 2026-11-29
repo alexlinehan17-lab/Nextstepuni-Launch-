@@ -1775,7 +1775,7 @@ const Viewer: React.FC<ViewerProps> = ({
           <Sheet open={loopDone} plain title="The full loop · done" onClose={() => setLoopDone(false)} className="pv-summary"
             footer={
               <div className="ui-pair">
-                <UiButton size="lg" onClick={() => { if (downloadReceipt(receiptStats)) setReceiptSaved(true); }}>
+                <UiButton size="lg" onClick={() => { void downloadReceipt(receiptStats).then(saved => { if (saved) setReceiptSaved(true); }); }}>
                   {receiptSaved ? 'Saved' : 'Save image'}
                 </UiButton>
                 <UiButton kind="main" size="lg" onClick={() => setLoopDone(false)}>
