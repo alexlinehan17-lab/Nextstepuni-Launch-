@@ -267,6 +267,22 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
       }
       const q = qnum(ref); return q ? { fileid: fid, cands: [q], cls: 'inferred' } : { fail: 'unreadable-ref', cls: 'inferred' };
     }
+    case 'arabic': {
+      // The Topic Atlas numbers an Arabic paper's rows straight through, ONE ROW PER LITERATURE ALTERNATIVE, so from
+      // 2021 a printed number is not its row (answer-map labels, public/paper-anchors/<year>/LC059*LP000EV.pdf.json):
+      // rows 1-6 are Q1-Q6, rows 7-15 are Q7(أ)-(ج), Q8(أ)-(ج), Q9(أ)-(ج), rows 16-20 are the grammar Q10-Q14, and
+      // row 21 is the composition Q15 (added with its cards, Arabic lane 29 Nov 2026). Reading the printed number
+      // as the row filed every Q10-Q14 card on a literature row (210 live cards; coordinator ruling 29 Nov 2026).
+      // Papers before 2021 number Part 2 another way and have no cards yet: they keep the printed number.
+      const m = /\bQ(\d+)(?:\(([a-e])\))?/.exec(ref); if (!m) return { fail: 'unreadable-ref', cls: 'inferred' };
+      const q = Number(m[1]); const letter = m[2];
+      if (c.year < 2021) return { fileid: fid, cands: [String(q)], cls: 'inferred' };
+      if (q >= 7 && q <= 9) {
+        const k = letter ? 'abc'.indexOf(letter) : -1;
+        return k >= 0 ? { fileid: fid, cands: [String(7 + 3 * (q - 7) + k)], cls: 'inferred' } : { fail: 'unreadable-ref', cls: 'inferred' };
+      }
+      return { fileid: fid, cands: [String(q >= 10 && q <= 14 ? q + 6 : q === 15 ? 21 : q)], cls: 'inferred' };
+    }
     case 'maths': {
       // An option question prints its letter after the number ("Q9A(a)", "Q6B"); the Atlas lists the options as their
       // own rows (9A, 9B) beside the whole question's row (9), so the card opens its option and also counts toward the
