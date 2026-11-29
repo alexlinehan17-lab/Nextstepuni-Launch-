@@ -1,6 +1,7 @@
 """Save checked sitting evidence before its separate commit and push."""
 from pathlib import Path
 import datetime
+import hashlib
 import json
 import re
 import shutil
@@ -23,14 +24,30 @@ before = {c["id"]: c for c in json.loads(subprocess.check_output(["git", "show",
 after = {c["id"]: c for c in json.loads((root / runtime).read_text())}
 body = lambda c: {k: v for k, v in c.items() if k != "qa"}
 changes = []
+approved_total_changes = []
+approval = json.loads((review.parent / 'russian-after-release-20261119/approval.json').read_text())
+proposal_path = review / 'approved-proposal-20261119.json'
+assert hashlib.sha256(proposal_path.read_bytes()).hexdigest() == approval['proposalSha256']
+approved = {c['id']: c for c in json.loads(proposal_path.read_text())['changes']}
 for cid, card in after.items():
     if card["year"] != year or card["level"] != level:
         continue
     if cid not in before:
         changes.append({"id": cid, "newCard": True, "schemeCitation": card["schemeCitation"], "after": card})
     elif body(before[cid]) != body(card):
-        for field in ("id", "conceptId", "totalMarks"):
+        for field in ("id", "conceptId"):
             assert before[cid].get(field) == card.get(field), (cid, field)
+        if before[cid].get('totalMarks') != card.get('totalMarks'):
+            # Only Alex's exact already-approved split is allowed, never a new
+            # marks decision inferred from a source or a blanket exception.
+            allowed = approved[cid]
+            assert body(card) == body(allowed['proposed']), ('Not the approved card', cid)
+            assert before[cid]['totalMarks'] == allowed['before']['totalMarks'], cid
+            assert before[cid]['conceptId'] == allowed['before']['conceptId'], cid
+            approved_total_changes.append({'id': cid, 'before': before[cid]['totalMarks'],
+                'after': card['totalMarks'], 'reason': allowed['reason'],
+                'proposalReviewStatus': allowed['approval'], 'approvedAt': approval['approvedAt'],
+                'proposalSha256': approval['proposalSha256']})
         changes.append({"id": cid, "questionRef": card["questionRef"], "schemeCitation": card["schemeCitation"],
                         "schemePage": card["schemeRegion"]["p"], "before": before[cid], "after": card})
 assert len(changes) == validation["changedExistingCards"] + validation["newCards"]
@@ -38,7 +55,9 @@ def write(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n")
 write(review / f"{year}-{short}-live-card-changes.json", {
     "approval": "../russian-after-release-20261119/approval.json",
-    "base": base, "allExistingIdsConceptIdsAndTotalsUnchanged": True, "cards": changes})
+    "base": base, "allExistingIdsAndConceptIdsUnchanged": True,
+    "allExistingTotalsUnchanged": not approved_total_changes,
+    "previouslyApprovedTotalChanges": approved_total_changes, "cards": changes})
 logs = review / f"{year}-{short}-checks"
 logs.mkdir(exist_ok=True)
 for name in ["source", "source-passages", "cardlint", "required", "changed-lint"]:

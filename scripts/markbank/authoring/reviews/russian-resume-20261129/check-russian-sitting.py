@@ -58,7 +58,7 @@ legacy = {c['id']: c for c in previous('scripts/markbank/authored/russian.json')
 before = {**legacy, **{c['id']: c for c in previous(runtime_path)}}
 after = {**legacy, **{c['id']: c for c in read(runtime_path)}}
 selected = {cid: c for cid, c in after.items() if c['year'] == year and c['level'] == level}
-proposal = {c['id']: c for c in json.loads((plans / 'REVIEW/2026-11-19-russian-after-release/proposed-runtime-cards.json').read_text())}
+proposal = {c['id']: c for c in read('scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/approved-runtime-targets.json')}
 body = lambda card: {k: v for k, v in card.items() if k != 'qa'}
 assert not before.keys() - after.keys()
 for cid, card in before.items():
@@ -100,8 +100,20 @@ else:
 filing_ids = [cid for cid, card in selected.items() if cid not in before or any(
     card.get(field) != before[cid].get(field)
     for field in ['questionText', 'questionRef', 'topicId', 'additionalTopicIds'])]
+# Every newly split ask has an explicit original-paper filing decision. Existing
+# filings (including the third-reader method) stay byte-for-byte as decided.
+decisions = read('scripts/markbank/authoring/reviews/russian-resume-20261129/split-filing-decisions.json')['asks']
 for cid in filing_ids:
-    filing['asks'][cid] = [[after[cid]['topicId']], 'x']
+    decision = decisions[cid]
+    card = after[cid]
+    assert decision['questionRef'] == card['questionRef'], cid
+    assert decision['questionSha256'] == hashlib.sha256(card['questionText'].encode()).hexdigest(), cid
+    chosen = [decision['headings'], decision['how']]
+    if cid in before:
+        assert filing['asks'][cid] == chosen, ('Existing filing would change', cid)
+    else:
+        assert decision['newCard'] and cid not in filing['asks'], cid
+        filing['asks'][cid] = chosen
 filing.pop('releaseScope', None)
 filing_path.parent.mkdir(parents=True, exist_ok=True)
 if filing_ids:
@@ -112,7 +124,7 @@ run('cardlint', ['python3', 'scripts/markbank/authoring/ru_cardlint.py'])
 run('reconcile', ['python3', 'scripts/markbank/authoring/reconcile.py', 'russian', '--baseline', 'write', '--json', str(out / 'ledger.json')], allowed=(0, 1, 120))
 ledger = json.loads((out / 'ledger.json').read_text())
 paper = next(p for p in ledger['papers'] if p['year'] == year and p['level'] == short)
-queue = json.loads((plans / 'codex-continuation-20261106/russian/REPLAY-QUEUE-20261119.json').read_text())
+queue = read('scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/manifest.json')
 expected = next(row for row in queue['sittings'] if row['year'] == year and row['level'] == short)
 assert paper['covered'] == paper['leaves'] == expected['asksCountedFromPapers'], paper
 assert len(selected) == expected['candidateCards'] and not paper['open'] and paper['excluded'] == 0, paper

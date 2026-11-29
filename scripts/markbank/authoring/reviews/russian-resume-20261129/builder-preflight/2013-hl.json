@@ -1,0 +1,14 @@
+{
+  "sitting": "2013-hl",
+  "builtCards": 40,
+  "expectedCards": 40,
+  "savedNoticeNormalization": [
+    "ru-2013-hl-ca1",
+    "ru-2013-hl-se",
+    "ru-2013-hl-gw"
+  ],
+  "differencesFromReviewedAuthoredCards": [],
+  "missingCards": [],
+  "sourceModuleSha256": "52e988e8ff5c05f2cd3b0590dad9a7f849e86bf1ef15551af00dd8e4270e82c3",
+  "ok": true
+}

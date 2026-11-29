@@ -6,13 +6,17 @@ limit. This does not copy generated decks, other sittings or shared UI code.
 from pathlib import Path
 import ast
 import datetime
+import hashlib
 import json
 import shutil
 import subprocess
 import sys
 
 root = Path.cwd()
-old = Path('/Users/alexlinehan/Documents/Nextstepuni-Russian-Continuation-20261106')
+old = root / 'scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs'
+assert (old / 'manifest.json').is_file(), 'Committed replay inputs are required'
+for archived in json.loads((old / 'manifest.json').read_text())['files']:
+    assert hashlib.sha256((old / archived['path']).read_bytes()).hexdigest() == archived['sha256'], archived['path']
 plans = Path('/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104')
 year, short = int(sys.argv[1]), sys.argv[2]
 level = {'hl': 'higher', 'ol': 'ordinary'}[short]
@@ -45,6 +49,24 @@ def write(relative, data):
 
 base = 'scripts/markbank/authoring/'
 copy(base + f'ru_review_{year}_{short}.py')
+
+# The authored save step already adds these exact fixed notices. Return them
+# from build() as well so tests and regeneration inspect the same card object.
+# The read-only thirteen-sitting preflight proves the normalizer matches the
+# previously reviewed authored cards, without introducing new answer wording.
+author_path = root / (base + f'ru_review_{year}_{short}.py')
+author_text = author_path.read_text()
+author_lines = author_text.splitlines(True)
+build_node = next(n for n in ast.parse(author_text).body if isinstance(n, ast.FunctionDef) and n.name == 'build')
+last = build_node.body[-1]
+assert isinstance(last, ast.Return) and last.value is not None
+expression = ast.get_source_segment(author_text, last.value)
+if not expression.startswith('annotate_no_answers('):
+    indent = ' ' * last.col_offset
+    author_lines[last.lineno-1:last.end_lineno] = [
+        f'{indent}from ru_no_answer import annotate_no_answers\n',
+        f'{indent}return annotate_no_answers({expression})\n']
+    author_path.write_text(''.join(author_lines))
 copy(base + 'ru_no_answer.py')
 copy(base + 'ru_verify_review.py')
 source_check = base + f'test_ru_{year}_{short}_sources.py'
