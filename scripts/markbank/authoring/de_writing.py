@@ -44,10 +44,12 @@ def _lines(S, start, stop):
                         if l.strip() and not PAGE.match(l.strip())) if x]
 
 
-# 2014 Ordinary sets a few words in a font whose text layer is shifted into
-# control characters: ",FK\x03KHLȕH\x03\x11\x11.. Ich bin ... Jahre alt." for
-# "Ich heiße .. Ich bin …". Those words cannot be lifted; the line keeps only
-# the words after them, as printed.
+# A run set in a font whose text layer is shifted into control characters
+# cannot be lifted from the text; the line keeps only the words after it, as
+# printed. 2014 Ordinary's point-A line (",FK\x03KHLȕH\x03\x11\x11.. Ich bin
+# ... Jahre alt.") was one: since 29 Nov 2026 its scheme text carries that run
+# read by glyph id ("Ich heiβe ..", lift_card_faults_2_20261129.py), so the
+# whole printed line reaches the card and this rule no longer fires on it.
 SHIFTED = re.compile(r'^.*[\x00-\x08\x0b-\x1f][\s.]*')
 
 
