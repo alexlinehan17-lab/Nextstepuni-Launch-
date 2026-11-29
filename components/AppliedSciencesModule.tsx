@@ -125,7 +125,7 @@ const DopingSimulator = () => {
                         <text x={cx} y={cy + 5} textAnchor="middle" fontSize="13" style={svgText} fill={color}>{label}</text>
                     </motion.g>
                     {/* the group line sits on the bond, so a paper-coloured edge keeps it readable */}
-                    <text x={cx} y={cy + ar + 16} textAnchor="middle" fontSize="11" style={{ ...svgText, paintOrder: 'stroke' }} stroke="var(--surface-paper)" strokeWidth="4" fill={color}>Group {group} \u00b7 {valence}e\u207b</text>
+                    <text x={cx} y={cy + ar + 16} textAnchor="middle" fontSize="11" style={{ ...svgText, paintOrder: 'stroke' }} stroke="var(--surface-paper)" strokeWidth="4" fill={color}>Group {group} · {valence}e\u207b</text>
 
                     {/* Free electron (N-type) */}
                     {mode === 'n' && (

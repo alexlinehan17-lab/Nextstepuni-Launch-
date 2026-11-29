@@ -1797,4 +1797,17 @@ export const CUT_CONTENT: CutContentEntry[] = [
       'Restored the ZPD/Frustration-Zone caveat in the essentials branch so "hard = working" isn\'t unconditional.',
     date: '2026-07-21',
   },
+  {
+    id: 'applied-sciences-protocol-001',
+    module: 'Mastering Applied Sciences',
+    section: '02 Engineering — Semiconductor Doping (the label under the centre atom)',
+    action: 'corrected',
+    original:
+      'Group IV \\u00b7 4e\\u207b / Group V \\u00b7 5e\\u207b / Group III \\u00b7 3e\\u207b',
+    reframedTo:
+      'Group IV \u00b7 4e\\u207b / Group V \u00b7 5e\\u207b / Group III \u00b7 3e\\u207b',
+    reason:
+      'Display fault, no word changed. The label was written in the diagram\'s markup as "Group {group} \\u00b7 {valence}e\\u207b", where a code like \\u00b7 is not turned into its character, so students saw the six characters "\\u00b7" where a middle dot belongs. Only those characters were corrected, to the middle dot itself. The "\\u207b" after each count (a superscript minus) is shown the same way and is left for a decision. Recorded in compliance/evidence/applied-sciences.md.',
+    date: '2026-11-29',
+  },
 ];
