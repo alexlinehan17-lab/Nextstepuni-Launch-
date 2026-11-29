@@ -18,6 +18,7 @@ import { FramePortal } from '../ui/Frame';
 import StarCrewArtwork from '../StarCrewArtwork';
 import { useLoadingCrew } from '../../contexts/LoadingCrewContext';
 import { resolveLoadingCrew } from '../../utils/loadingCrew';
+import { getPersonalStarCrew } from '../../data/personalStarCrew';
 
 /** The burst in the system's colours: ink, and green for something done (no orange on a
  *  passing effect). Read from the tokens so it follows the theme. */
@@ -42,6 +43,8 @@ const MilestoneCelebration: React.FC<Props> = ({ milestone, dateIso, onClose }) 
   const crewContext = useLoadingCrew();
   const [localDraw] = useState(Math.random);
   const crew = resolveLoadingCrew('personal', crewContext?.avatar, crewContext?.draw ?? localDraw);
+  // If its drawing cannot load, another member of the crew, as on the loading screen.
+  const spare = getPersonalStarCrew(crew.id === 'star-crew:skater' ? 'star-crew:maker' : 'star-crew:skater')!;
 
   useEffect(() => {
     if (reduceMotion) return;
@@ -97,7 +100,8 @@ const MilestoneCelebration: React.FC<Props> = ({ milestone, dateIso, onClose }) 
             <Button kind="main" size="lg" onClick={onClose}>Nice</Button>
           </div>
         }>
-        <StarCrewArtwork artwork={crew} className="pt-milestone-crew" loading="eager" transparentBackground />
+        <StarCrewArtwork artwork={crew} className="pt-milestone-crew" loading="eager" transparentBackground
+          fallback={<StarCrewArtwork artwork={spare} className="pt-milestone-crew" loading="eager" transparentBackground fallback={null} />} />
         <p className="t-label pt-milestone-label">Milestone reached</p>
         <h2 className="t-title pt-milestone-title">{milestone.title}</h2>
         <p className="t-sub">{milestone.blurb}</p>
