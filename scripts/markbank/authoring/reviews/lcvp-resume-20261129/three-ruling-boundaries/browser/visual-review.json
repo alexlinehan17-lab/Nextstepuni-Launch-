@@ -1,0 +1,39 @@
+{
+  "reviewedAt": "2026-11-29T17:23:27.235998+00:00",
+  "contactsInspected": [
+    "changed-desktop-dark-answer-01.jpg",
+    "changed-desktop-dark-question-01.jpg",
+    "changed-desktop-light-answer-01.jpg",
+    "changed-desktop-light-question-01.jpg",
+    "original-sources-01.jpg",
+    "phone-dark-answer-01.jpg",
+    "phone-dark-question-01.jpg",
+    "phone-light-answer-01.jpg",
+    "phone-light-question-01.jpg"
+  ],
+  "all9Inspected": true,
+  "manualScoringScenariosPassed": 32,
+  "findings": [
+    "Full printed prompts and source controls remain visible; no horizontal overflow.",
+    "Manual full marks and individual component/criterion reductions match the candidate.",
+    "All eight candidates were inspected in phone/desktop and light/dark views. The printed guidance remains visible.",
+    "The unchanged shared UI still renders partial missing-answer notices as selectable 0m rows; the separate Select all failure remains open."
+  ],
+  "notClaimed": [
+    "Final filings or Atlas links for new IDs",
+    "Recording playback",
+    "Physical-device review",
+    "Release or complete UI acceptance"
+  ],
+  "contactSha256": {
+    "changed-desktop-dark-answer-01.jpg": "3c0885a07968f40538ffda185dda5aa8a6535b182db123116417b7f667ae48c1",
+    "changed-desktop-dark-question-01.jpg": "7f92b9c9ede78a903d7f835b7b1deb982a53de784347370a2bee407b1e74dfbe",
+    "changed-desktop-light-answer-01.jpg": "bc1fdeec570ced4fb7ca28aebe95b19e9c849e6ebd1a065ecdf428d54509ae98",
+    "changed-desktop-light-question-01.jpg": "e15ad50170418634d5fb58321513378f3881ff901d1cd6ceb09043c442903c7d",
+    "original-sources-01.jpg": "55099f40f7a4c884aaf86797b5a24cdc7f234faef3dad2c82163abd69eedd5a5",
+    "phone-dark-answer-01.jpg": "e6d6390edf8ef5d8ad64d47f1516cfa6f594c7a80b865b82cb440ebb6a92735a",
+    "phone-dark-question-01.jpg": "c1afa7887499cadb92f4911d3ca32600c65e4a0d13c7114d97f0fc00322ec4bd",
+    "phone-light-answer-01.jpg": "e8717d9ea58057811fde72175aeac0dcdb1950216804896ffd7b807140fc1201",
+    "phone-light-question-01.jpg": "30fa631ace2fe6610784bef2d66d61f95b576cf18245502f4353af5a04c27103"
+  }
+}

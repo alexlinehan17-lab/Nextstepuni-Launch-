@@ -1,0 +1,213 @@
+{
+  "reviewedAt": "2026-11-29T16:35:01.766151+00:00",
+  "subject": "lcvp",
+  "year": 2026,
+  "level": "common",
+  "sitting": "main",
+  "status": "Original written-paper source recount; no application changes",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+      "sha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+      "pages": 40,
+      "pagesRead": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "sha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+      "pages": 22,
+      "pagesRead": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    }
+  ],
+  "printedLeafLabels": 45,
+  "asksCountedFromPapers": 47,
+  "sections": [
+    {
+      "section": "A",
+      "asks": 8,
+      "marksOffered": 30
+    },
+    {
+      "section": "B",
+      "asks": 7,
+      "marksOffered": 30
+    },
+    {
+      "section": "C",
+      "asks": 32,
+      "marksOffered": 175
+    }
+  ],
+  "examMarksRequired": 160,
+  "allOptionsMarksOffered": 235,
+  "separateMarkedAsks": [
+    {
+      "reference": "C2(c)",
+      "paperPages": [
+        20
+      ],
+      "schemePages": [
+        11,
+        12
+      ],
+      "asks": 2,
+      "marks": [
+        3,
+        6
+      ],
+      "reason": "Three barrier names and their remedies have explicitly named separate marks. Keep paired choices and complete two-page models."
+    },
+    {
+      "reference": "C5(a)(i)/(ii)",
+      "paperPages": [
+        28
+      ],
+      "schemePages": [
+        16
+      ],
+      "asks": 2,
+      "marks": [
+        2,
+        2
+      ],
+      "reason": "Two separately printed roman questions each have 0/2 marks; retain the same chosen career."
+    },
+    {
+      "reference": "C5(c)",
+      "paperPages": [
+        29
+      ],
+      "schemePages": [
+        17
+      ],
+      "asks": 2,
+      "marks": [
+        3,
+        6
+      ],
+      "reason": "Two printed sentences. Name/explain experience is one three-mark ask; two learned facts form the second six-mark ask."
+    }
+  ],
+  "choiceDecisions": [
+    {
+      "reference": "C1(d)",
+      "asks": 1,
+      "marks": 9,
+      "reason": "One identify-and-explain-three obligation instruction; generic 1+1+1 gives no separate labelled naming award."
+    },
+    {
+      "reference": "C7(d)",
+      "asks": 1,
+      "marks": 9,
+      "reason": "One group, one personal and one further group/personal response share one choice. Fixed category splits would lose the flexible third response."
+    }
+  ],
+  "sourceDiscrepancies": [
+    {
+      "reference": "C5(d)",
+      "paperPages": [
+        30
+      ],
+      "schemePages": [
+        17
+      ],
+      "printedTotal": 8,
+      "namedComponents": [
+        4,
+        2
+      ],
+      "countTreatment": "One whole eight-mark task under the existing source ruling; retain both contradictory component lines and all six models. Do not invent two marks or reduce the printed total."
+    }
+  ],
+  "readingNotes": [
+    "All 40 paper and 22 written-scheme pages read; all nine newly rendered contact sheets inspected. Repeated Section C overview and extra-work pages add no asks.",
+    "The full seven-paragraph Slí Abhaile case and Beauty by Lola job advert are essential source context.",
+    "B3(iii) marks two content points, explicitly NO MARKS FOR HEADINGS; no completed action plan is printed. C4(c) supplies eight email criteria and no completed model.",
+    "C7(d) original answer page has clipped edge text; full repeated question is printed on overview page 15. Keep the actual paper source and exact full prompt.",
+    "A2 gives three model reasons and a total of two, without a quota; use the already established whole-question treatment.",
+    "No live SEC request or recording download/playback check. The 2026 video remains for the audio owner."
+  ],
+  "comparison": {
+    "observedMain": "39f8afdc8609af03eb819a35dffbccf805a24834",
+    "mainAuthoredSha256": "fffce0f1e7d347efc6835510377b27cfdc11105d540e8bd416e9556b79ae460f",
+    "existingCards": 44,
+    "separateSingleAskCards": 41,
+    "asksWithinThreeBundledCards": 6,
+    "afterExactAlreadyApprovedSplits": 47,
+    "previousFullSourceCount": 47,
+    "difference": 0,
+    "priorSourceLedger": "approved-inputs/original-integration/paper-ask-ledger.json",
+    "approvalSubset": "approved-inputs/sittings/2026.json"
+  },
+  "visualEvidence": {
+    "folder": "2026-main-contacts",
+    "contactSheetsViewed": 9
+  },
+  "appliedToApplication": false
+}

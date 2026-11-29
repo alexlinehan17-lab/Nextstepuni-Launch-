@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-29",
+  "reader": "Codex",
+  "paperPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "auralPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schemePagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "writtenAsks": 20,
+  "listeningAsks": 20,
+  "totalAsks": 40,
+  "countsBySection": {
+    "C1": 9,
+    "LA1": 1,
+    "C2": 4,
+    "LA2": 1,
+    "LA3": 1,
+    "SD": 1,
+    "GR": 1,
+    "SE": 1,
+    "GW": 1,
+    "L1": 5,
+    "L2": 4,
+    "L3": 6,
+    "L4": 5
+  },
+  "alreadyAnsweredExamples": [],
+  "unchangedBoundaries": "The choose-five adjective/noun task, five-word semantic field, infinitive task, ten-row matching exercise, fifteen-gap grammar passage and each choose-one writing task remain whole cards. Four summaries and all numbered reading/listening subparts retain their printed boundaries.",
+  "changesToReplay": [
+    "ru-2016-hl-gw"
+  ],
+  "approval": "scripts/markbank/authoring/reviews/russian-after-release-20261119/approval.json",
+  "findings": [
+    "Guided writing: scheme PDF pages 12–14 give the task and the C15/E15/coherence10 criteria but no answer; the approved exact missing-answer notice is required.",
+    "Cultural awareness: scheme PDF page10 contains an indicative fact and Russian-word examples. Retain those examples and the full C10/E20 grid; do not add a missing-answer notice (CARD-STANDARD 10a).",
+    "Listening: the scheme gives two marks per correct relevant point. Retain printed one-mark/no-mark examples and cross-credit rules from pages15–17."
+  ],
+  "sources": {
+    "paper": {
+      "pages": 16,
+      "sha256": "37d0b278496335fe827bea49c8f89ccc1c77baa706815493557379e4466012d4"
+    },
+    "aural": {
+      "pages": 8,
+      "sha256": "34402a6c1c8c769f9383e5c93d1c71b5b3e2fac9703ca8045ccb4c89491a623b"
+    },
+    "scheme": {
+      "pages": 20,
+      "sha256": "ec7771b35c2c806b9e0f2cc8a35626cd3a8e85a9c991afc8089f4319decc19e4"
+    }
+  }
+}

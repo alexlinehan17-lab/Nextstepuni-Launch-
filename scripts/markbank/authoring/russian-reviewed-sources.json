@@ -11356,7 +11356,15 @@
     "schemePages": [
       4
     ],
-    "component": "000"
+    "component": "000",
+    "reviewedAt": "2026-11-19",
+    "noPrintedAnswer": {
+      "fixedLine": "The scheme prints no answer for this part.",
+      "schemePages": [
+        4
+      ],
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2018-ol.json"
+    }
   },
   {
     "id": "ru-2018-ol-la2",
@@ -11421,7 +11429,15 @@
     "schemePages": [
       9
     ],
-    "component": "000"
+    "component": "000",
+    "reviewedAt": "2026-11-19",
+    "noPrintedAnswer": {
+      "fixedLine": "The scheme prints no answer for this part.",
+      "schemePages": [
+        9
+      ],
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2018-ol.json"
+    }
   },
   {
     "id": "ru-2018-ol-ew",
@@ -11438,7 +11454,16 @@
       10,
       11
     ],
-    "component": "000"
+    "component": "000",
+    "reviewedAt": "2026-11-19",
+    "noPrintedAnswer": {
+      "fixedLine": "The scheme prints no answer for this part.",
+      "schemePages": [
+        10,
+        11
+      ],
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2018-ol.json"
+    }
   },
   {
     "id": "ru-2018-ol-l1-1",
@@ -18703,7 +18728,16 @@
       10,
       11
     ],
-    "component": "000"
+    "component": "000",
+    "reviewedAt": "2026-11-19",
+    "noPrintedAnswer": {
+      "fixedLine": "The scheme prints no answer for this part.",
+      "schemePages": [
+        10,
+        11
+      ],
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2017-hl.json"
+    }
   },
   {
     "id": "ru-2017-hl-gw",
@@ -18721,7 +18755,17 @@
       13,
       14
     ],
-    "component": "000"
+    "component": "000",
+    "reviewedAt": "2026-11-19",
+    "noPrintedAnswer": {
+      "fixedLine": "The scheme prints no answer for this part.",
+      "schemePages": [
+        12,
+        13,
+        14
+      ],
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2017-hl.json"
+    }
   },
   {
     "id": "ru-2017-hl-l1-1",
@@ -21823,7 +21867,15 @@
     "component": "000",
     "questionPages": [
       14
-    ]
+    ],
+    "reviewedAt": "2026-11-19",
+    "noPrintedAnswer": {
+      "fixedLine": "The scheme prints no answer for this part.",
+      "schemePages": [
+        9
+      ],
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2016-ol.json"
+    }
   },
   {
     "id": "ru-2016-ol-ew",
@@ -21843,7 +21895,16 @@
     "component": "000",
     "questionPages": [
       15
-    ]
+    ],
+    "reviewedAt": "2026-11-19",
+    "noPrintedAnswer": {
+      "fixedLine": "The scheme prints no answer for this part.",
+      "schemePages": [
+        10,
+        11
+      ],
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2016-ol.json"
+    }
   },
   {
     "id": "ru-2016-ol-l1-1-i",
@@ -27614,7 +27675,17 @@
     ],
     "guidancePages": [
       3
-    ]
+    ],
+    "reviewedAt": "2026-11-18",
+    "noPrintedAnswer": {
+      "fixedLine": "The scheme prints no answer for this part.",
+      "schemePages": [
+        12,
+        13,
+        14
+      ],
+      "evidence": "scripts/markbank/authoring/reviews/russian-2018-hl-sec-20261118/archive-recheck.json"
+    }
   },
   {
     "id": "ru-2018-hl-se",
@@ -27634,7 +27705,16 @@
     "component": "000",
     "questionPages": [
       13
-    ]
+    ],
+    "reviewedAt": "2026-11-18",
+    "noPrintedAnswer": {
+      "fixedLine": "The scheme prints no answer for this part.",
+      "schemePages": [
+        10,
+        11
+      ],
+      "evidence": "scripts/markbank/authoring/reviews/russian-2018-hl-sec-20261118/archive-recheck.json"
+    }
   },
   {
     "id": "ru-2018-hl-l1-1-i",

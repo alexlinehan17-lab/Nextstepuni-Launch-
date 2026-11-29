@@ -1,0 +1,609 @@
+{
+  "reviewedAt": "2026-11-29T16:09:58.512089+00:00",
+  "year": 2023,
+  "scope": "Fresh original-page check of unresolved boundaries; earlier full-paper readings preserved with their original dates.",
+  "observedMain": "e076bf0a6de1cc50a29fcf2a186b54e8586cfaf5",
+  "originalFirstCount": 48,
+  "originalSecondCount": 52,
+  "workingSourceCountForCoordinatorReview": 52,
+  "offeredMarks": 235,
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pagesReadThisReview": [
+        26,
+        30
+      ]
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pagesReadThisReview": [
+        15,
+        16,
+        18
+      ]
+    }
+  ],
+  "originalEvidenceHashes": {
+    "census-root-frozen.json": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+    "census-second-reader.json": "dcb976dc673266e290eea8fd88d7a6585afabd484ecf3cddca08db1327f7ac96",
+    "source-before-matching.json": "3b76594c75fc5636aae831b669cade5546d95460e2b341eed38025e6a78cd033",
+    "reader-comparison.json": "a35b875dfaea16f45c5311b6290853d0ecb0c2f92ca8adc4d2df601bcb1cf648",
+    "third-reader-input.json": "6a81a227f08e1863a0e60cdc9385e607dd94d0be7242ad2e63d6a6f5e5880c8b"
+  },
+  "cases": [
+    {
+      "id": "lcvp-2023-cl-c4c",
+      "workingAsks": 4,
+      "workingMarks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "reason": "The paper names four fixed Ps. The scheme gives two marks for each P, with no marks for headings. Final 19 November named-item rule supports four asks.",
+      "currentLiveCard": {
+        "id": "lcvp-2023-cl-c4c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "apply-marketing-mix-product-price-promotion",
+        "level": "common",
+        "year": 2023,
+        "section": "C",
+        "questionRef": "2023 CL Section C Q4(c)",
+        "questionText": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+        "stem": "A business requires many elements to be successful.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "marketing-p-1",
+            "kind": "criterion",
+            "verbatim": "Product/service",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Product/service Name of product USP Description Packaging Quality Good design",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "marketing-p-2",
+            "kind": "criterion",
+            "verbatim": "Price",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Price Pricing/price strategy/Premium penetration/skimming/high price strategy/low price You will be able to sell at a price which customers are willing to pay You can cover your costs (raw materials/staff) as well as make a profit Be in line with competitors",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "marketing-p-3",
+            "kind": "criterion",
+            "verbatim": "Place",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Place Where to sell your product Channels of distribution – how the product gets to market/ wholesalers/retailer/internet/telesales Logistics/transportation of product",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "marketing-p-4",
+            "kind": "criterion",
+            "verbatim": "Promotion",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Promotion Advertise the product/target market Sales promotion Personal selling Public Relations – sponsorship/celebrity endorsement/influencer/giving back to local community",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2023 allocation; historical universal award retained for A6"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            26
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "previousDifference": {
+        "year": 2023,
+        "existingId": "lcvp-2023-cl-c4c",
+        "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2023-full-source-census/third-reader-input.json",
+        "sourceSha256": "6a81a227f08e1863a0e60cdc9385e607dd94d0be7242ad2e63d6a6f5e5880c8b",
+        "caseIndex": 11,
+        "alreadyQueued": false,
+        "previousQueue": null,
+        "remainingKinds": [
+          "R7-boundary"
+        ],
+        "remainingDifferences": [
+          {
+            "kind": "R7-boundary",
+            "rootMarks": [
+              8
+            ],
+            "secondMarks": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "root": [
+              {
+                "ref": "C4c",
+                "marks": 8,
+                "paperPhysicalPages": [
+                  26
+                ],
+                "schemePhysicalPages": [
+                  15,
+                  16
+                ],
+                "headingIds": [
+                  "link-modules-common-2-local-business-enterprises"
+                ],
+                "scope": "Apply four marketing-mix Ps; no marks for headings, two applications each, one linked business answer",
+                "r4": "none"
+              }
+            ],
+            "second": [
+              {
+                "sourceAddress": "C4(c) / source split 1",
+                "marks": 2,
+                "headingCodes": [
+                  "business"
+                ],
+                "headingReason": "Apply Product in the marketing mix.",
+                "literalQuestionSpan": [
+                  "Apply the marketing mix (",
+                  "Product",
+                  ") to a business enterprise that you are familiar with."
+                ],
+                "id": "lcvp-2023-cl-c4c",
+                "conceptId": "apply-marketing-mix-product-price-promotion",
+                "headingIds": [
+                  "link-modules-common-2-local-business-enterprises"
+                ],
+                "identityStatus": "existing live identity preserved",
+                "fullQuestionContext": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+                "precedingSourcePages": [
+                  25
+                ],
+                "paperPages": [
+                  26
+                ],
+                "schemePages": [
+                  15,
+                  16
+                ]
+              },
+              {
+                "sourceAddress": "C4(c) / source split 2",
+                "marks": 2,
+                "headingCodes": [
+                  "business"
+                ],
+                "headingReason": "Apply Price in the marketing mix.",
+                "literalQuestionSpan": [
+                  "Apply the marketing mix (",
+                  "Price",
+                  ") to a business enterprise that you are familiar with."
+                ],
+                "id": "lcvp-2023-cl-c4c-2",
+                "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-2",
+                "headingIds": [
+                  "link-modules-common-2-local-business-enterprises"
+                ],
+                "identityStatus": "new proposal; absent from pinned main",
+                "fullQuestionContext": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+                "precedingSourcePages": [
+                  25
+                ],
+                "paperPages": [
+                  26
+                ],
+                "schemePages": [
+                  15,
+                  16
+                ]
+              },
+              {
+                "sourceAddress": "C4(c) / source split 3",
+                "marks": 2,
+                "headingCodes": [
+                  "business"
+                ],
+                "headingReason": "Apply Promotion in the marketing mix.",
+                "literalQuestionSpan": [
+                  "Apply the marketing mix (",
+                  "Promotion",
+                  ") to a business enterprise that you are familiar with."
+                ],
+                "id": "lcvp-2023-cl-c4c-3",
+                "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-3",
+                "headingIds": [
+                  "link-modules-common-2-local-business-enterprises"
+                ],
+                "identityStatus": "new proposal; absent from pinned main",
+                "fullQuestionContext": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+                "precedingSourcePages": [
+                  25
+                ],
+                "paperPages": [
+                  26
+                ],
+                "schemePages": [
+                  15,
+                  16
+                ]
+              },
+              {
+                "sourceAddress": "C4(c) / source split 4",
+                "marks": 2,
+                "headingCodes": [
+                  "business"
+                ],
+                "headingReason": "Apply Place in the marketing mix.",
+                "literalQuestionSpan": [
+                  "Apply the marketing mix (",
+                  "Place",
+                  ") to a business enterprise that you are familiar with."
+                ],
+                "id": "lcvp-2023-cl-c4c-4",
+                "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-4",
+                "headingIds": [
+                  "link-modules-common-2-local-business-enterprises"
+                ],
+                "identityStatus": "new proposal; absent from pinned main",
+                "fullQuestionContext": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+                "precedingSourcePages": [
+                  25
+                ],
+                "paperPages": [
+                  26
+                ],
+                "schemePages": [
+                  15,
+                  16
+                ]
+              }
+            ],
+            "secondR4": [
+              {
+                "part": 1,
+                "scope": "partial",
+                "finding": "Product/service gives generic Name of product/USP/Description/Packaging/Quality/Good design guidance, but no specific selected-business product application. Retain all guidance and scope the fixed notice only to that unprinted application; the other categories do print indicative strategies/channels/actions, so do not erase those answers.",
+                "askId": "lcvp-2023-cl-c4c",
+                "fixedLine": "The scheme prints no answer for this part.",
+                "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+                "existingFixedNotice": false,
+                "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+              }
+            ],
+            "reason": "Different source-derived task boundaries; neither reading overrides the other or any earlier approval."
+          }
+        ],
+        "rootSha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "secondSha256": "dcb976dc673266e290eea8fd88d7a6585afabd484ecf3cddca08db1327f7ac96"
+      },
+      "includedIn128ApprovedAsks": false,
+      "coordinatorDecision": null,
+      "applicationChange": false
+    },
+    {
+      "id": "lcvp-2023-cl-c5d",
+      "workingAsks": 2,
+      "workingMarks": [
+        3,
+        6
+      ],
+      "reason": "The paper prints the employer-action question and a separate Explain your answers instruction. The scheme distinguishes one statement mark and two expansion marks for each of three answers.",
+      "currentLiveCard": {
+        "id": "lcvp-2023-cl-c5d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-1",
+        "conceptId": "many-employers-having-problems-recruiting-employees",
+        "level": "common",
+        "year": 2023,
+        "section": "C",
+        "questionRef": "2023 CL Section C Q5(d)",
+        "questionText": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+        "stem": "The workplace and its environment are constantly changing and evolving.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers. 9 marks 3 answers 3 x 3 marks (1+1+1) Statement & 2 expansions",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers. 9 marks 3 answers 3 x 3 marks (1+1+1) Statement & 2 expansions Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. Flexible working hours/4 day working week | 5. Holidays | 6. Training / upskilling of existing staff to fill in house positions | 7. Promotion Prospects | 8. Opportunities to travel | 9. Advertise the positions available | 10. recruit from abroad | 11. Head hunt | 12. Offer incentivised work experience/funded courses to 3rd level students | 13. Wellbeing, gym, subsidised canteen, therapists, free food, Yoga sessions | 14. Allow people to work from home | 15. Having a diverse/ inclusive work force",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2023 allocation; historical universal award retained for A6"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            30
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "previousDifference": {
+        "year": 2023,
+        "existingId": "lcvp-2023-cl-c5d",
+        "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2023-full-source-census/third-reader-input.json",
+        "sourceSha256": "6a81a227f08e1863a0e60cdc9385e607dd94d0be7242ad2e63d6a6f5e5880c8b",
+        "caseIndex": 14,
+        "alreadyQueued": true,
+        "previousQueue": "../2026-11-19-lcvp-r7-2023-2024/third-reader-input.json",
+        "remainingKinds": [
+          "R7-boundary"
+        ],
+        "remainingDifferences": [
+          {
+            "kind": "R7-boundary",
+            "rootMarks": [
+              9
+            ],
+            "secondMarks": [
+              3,
+              6
+            ],
+            "root": [
+              {
+                "ref": "C5d",
+                "marks": 9,
+                "paperPhysicalPages": [
+                  30
+                ],
+                "schemePhysicalPages": [
+                  18
+                ],
+                "headingIds": [
+                  "link-modules-common-1-introduction-to-working-life"
+                ],
+                "scope": "Ways to attract employees with elaboration; one remedy task, preserve fifteen printed remedies, no separately allocated reason task",
+                "r4": "none"
+              }
+            ],
+            "second": [
+              {
+                "sourceAddress": "C5(d) / source split 1",
+                "marks": 3,
+                "headingCodes": [
+                  "job"
+                ],
+                "headingReason": "Actions an employer can take to attract applicants.",
+                "literalQuestionSpan": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation?",
+                "id": "lcvp-2023-cl-c5d",
+                "conceptId": "many-employers-having-problems-recruiting-employees",
+                "headingIds": [
+                  "link-modules-common-1-job-seeking-skills"
+                ],
+                "identityStatus": "existing live identity preserved",
+                "fullQuestionContext": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+                "precedingSourcePages": [
+                  28
+                ],
+                "paperPages": [
+                  30
+                ],
+                "schemePages": [
+                  18
+                ]
+              },
+              {
+                "sourceAddress": "C5(d) / source split 2",
+                "marks": 6,
+                "headingCodes": [
+                  "job"
+                ],
+                "headingReason": "Explain how the selected recruitment actions attract applicants.",
+                "literalQuestionSpan": "Explain your answers.",
+                "id": "lcvp-2023-cl-c5d-2",
+                "conceptId": "many-employers-having-problems-recruiting-employees-r7-part-2",
+                "headingIds": [
+                  "link-modules-common-1-job-seeking-skills"
+                ],
+                "identityStatus": "new proposal; absent from pinned main",
+                "fullQuestionContext": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+                "precedingSourcePages": [
+                  28
+                ],
+                "paperPages": [
+                  30
+                ],
+                "schemePages": [
+                  18
+                ]
+              }
+            ],
+            "secondR4": [
+              {
+                "part": 2,
+                "scope": "partial",
+                "finding": "All fifteen action options must remain. Option6 gives Training/upskilling…to fill in house positions, a printed purpose but not two developed expansions. The remaining fourteen options give actions, examples or synonyms without the two required explanations of attraction. Add a scoped final fixed notice for unprinted expansions only; do not replace the printed purpose/examples.",
+                "askId": "lcvp-2023-cl-c5d-2",
+                "fixedLine": "The scheme prints no answer for this part.",
+                "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+                "existingFixedNotice": false,
+                "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+              }
+            ],
+            "reason": "Different source-derived task boundaries; neither reading overrides the other or any earlier approval."
+          }
+        ],
+        "rootSha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "secondSha256": "dcb976dc673266e290eea8fd88d7a6585afabd484ecf3cddca08db1327f7ac96"
+      },
+      "includedIn128ApprovedAsks": false,
+      "coordinatorDecision": null,
+      "applicationChange": false
+    }
+  ],
+  "visualReview": {
+    "allContactSheetsSeen": true,
+    "count": 3
+  },
+  "limits": [
+    "Working source counts are not coordinator decisions or authority to change live marks.",
+    "None of these four cards is in the 128-ask approved correction set.",
+    "Any new live-card split needs a concrete review payload and Alex approval before application under the 29 November instruction.",
+    "QuestionTotal must retain the printed whole-question total; it must never be described as a confidence-only hold."
+  ]
+}

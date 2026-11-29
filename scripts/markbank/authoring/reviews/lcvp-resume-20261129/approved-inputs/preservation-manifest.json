@@ -1,0 +1,1207 @@
+{
+  "main": "e076bf0a6de1cc50a29fcf2a186b54e8586cfaf5",
+  "mainAuthoredSha256": "fffce0f1e7d347efc6835510377b27cfdc11105d540e8bd416e9556b79ae460f",
+  "mainCards": 518,
+  "all81BeforeCardsMatchMain": true,
+  "approvedBeforeCards": 81,
+  "approvedResultingAsks": 128,
+  "sameMarks": 482,
+  "sittings": [
+    {
+      "year": 2015,
+      "beforeCards": 7,
+      "resultingAsks": 10,
+      "sameMarks": 37
+    },
+    {
+      "year": 2016,
+      "beforeCards": 5,
+      "resultingAsks": 9,
+      "sameMarks": 34
+    },
+    {
+      "year": 2017,
+      "beforeCards": 5,
+      "resultingAsks": 8,
+      "sameMarks": 29
+    },
+    {
+      "year": 2018,
+      "beforeCards": 9,
+      "resultingAsks": 15,
+      "sameMarks": 63
+    },
+    {
+      "year": 2019,
+      "beforeCards": 6,
+      "resultingAsks": 10,
+      "sameMarks": 33
+    },
+    {
+      "year": 2020,
+      "beforeCards": 1,
+      "resultingAsks": 2,
+      "sameMarks": 2
+    },
+    {
+      "year": 2021,
+      "beforeCards": 5,
+      "resultingAsks": 8,
+      "sameMarks": 23
+    },
+    {
+      "year": 2022,
+      "beforeCards": 5,
+      "resultingAsks": 9,
+      "sameMarks": 27
+    },
+    {
+      "year": 2023,
+      "beforeCards": 7,
+      "resultingAsks": 12,
+      "sameMarks": 44
+    },
+    {
+      "year": 2024,
+      "beforeCards": 12,
+      "resultingAsks": 19,
+      "sameMarks": 73
+    },
+    {
+      "year": 2025,
+      "beforeCards": 9,
+      "resultingAsks": 13,
+      "sameMarks": 56
+    },
+    {
+      "year": 2026,
+      "beforeCards": 10,
+      "resultingAsks": 13,
+      "sameMarks": 61
+    }
+  ],
+  "files": {
+    "packets/2026-11-19-lcvp-live-linked-parts/SECOND-READER.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/SECOND-READER.md",
+      "sha256": "d6d09c8e8dc87f21ebe82ef1a76a9237ef3e98a21145bc288d5b75ab4716350d",
+      "bytes": 3256
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/alex-approval.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/alex-approval.json",
+      "sha256": "c89f5fb6fb10c899b61351e54a9a24acdc9e3163e39175ee908aff7298610daa",
+      "bytes": 703
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/approval-request.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/approval-request.json",
+      "sha256": "250a13294ec98e600bb2128fbc43a4d87d1978e0cd99d009a83b104d741646d8",
+      "bytes": 641
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/before-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/before-cards.json",
+      "sha256": "b5ae40bf981718ab49d0fc1a2919f768496dc70a434836a89206d120ee5a12b7",
+      "bytes": 12312
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/independent-input.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/independent-input.json",
+      "sha256": "873f73965489d4c0b51b5c418083003cba2da63ea654be70bb3cf0f44ef87854",
+      "bytes": 17378
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/make-review.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/make-review.py",
+      "sha256": "985eb3ba5647510cb81123362798c5e4136a329ef9d5359757c70c63897b3064",
+      "bytes": 7482
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/proposal.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/proposal.json",
+      "sha256": "44c4d7eb683520a7c12810c2b0469acbefde0f9590c38026a0c5bc81aa3fcdca",
+      "bytes": 41174
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/proposed-12-authored-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/proposed-12-authored-cards.json",
+      "sha256": "3c00e330c8924569a57f8005243007e3d8d96009ad7d4ec9cef68bb1ef49eaa2",
+      "bytes": 20153
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/proposed-filings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/proposed-filings.json",
+      "sha256": "6564cb829266d0a5da1951ed2448bf82b3c9b1c4ee80cff7efbd86ed2e71cfd5",
+      "bytes": 1646
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/reader-comparison.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/reader-comparison.json",
+      "sha256": "a620bf16137b6e310103933da3c8ca4fa755f22bd6f2fc3268220c6cd1782041",
+      "bytes": 594
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/root-filings-frozen.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/root-filings-frozen.json",
+      "sha256": "018191f3afe56bd7ee80ccdf12242b6f9c691b22e22304769bd9c92f7bac7510",
+      "bytes": 7258
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/root-reader-frozen.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/root-reader-frozen.json",
+      "sha256": "c2fe15af97933e2f66cd8ec0692d392fe9890bb557f812b3c40f770f78e77e4f",
+      "bytes": 8754
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/second-reader-filing-hints.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-filing-hints.json",
+      "sha256": "c0fc6590f9cd0322d4e15c442d68e58facadf8e993f41fd244d999f1d1500f1f",
+      "bytes": 7492
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/second-reader-filings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-filings.json",
+      "sha256": "922e91d012af6ff5279ff61ace414cf63685516c663a7e985205f8f261fbb531",
+      "bytes": 31642
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/second-reader-frozen.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-frozen.json",
+      "sha256": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+      "bytes": 26979
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/second-reader-manifest.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-manifest.json",
+      "sha256": "9fed1460fc37fa792f8055f90594efcb013ab95a68862eb475d30eb767940d2e",
+      "bytes": 3294
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/second-reader-scheme-introductions.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-scheme-introductions.json",
+      "sha256": "b82a11f0413b594e2e3b51dd03abe6e92d6eea6f3079b3d1692885ad1d5b5026",
+      "bytes": 17578
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/second-reader-source-extracts.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-source-extracts.json",
+      "sha256": "c1dc7c91f5a3e124eed156e572fb9fc9d37006007fac7fceda999ac43d4941db",
+      "bytes": 20506
+    },
+    "packets/2026-11-19-lcvp-live-linked-parts/validation.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/validation.json",
+      "sha256": "35782e67563cb64f0426278e9949eb2143cf01bf725b419f175a529f8ba6c70e",
+      "bytes": 767
+    },
+    "packets/2026-11-19-lcvp-ten-agreed-corrections/alex-approval.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-ten-agreed-corrections/alex-approval.json",
+      "sha256": "bbb6762fdb13263f8179a3c5f35bf0c363964c93f47a357cafcfca418711942b",
+      "bytes": 691
+    },
+    "packets/2026-11-19-lcvp-ten-agreed-corrections/approval-request.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-ten-agreed-corrections/approval-request.json",
+      "sha256": "340c68cb54e3b80bcaa0a2e97ba1f59b64fe761567cdc472524e401d5416e046",
+      "bytes": 415
+    },
+    "packets/2026-11-19-lcvp-ten-agreed-corrections/literal-question-check.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-ten-agreed-corrections/literal-question-check.json",
+      "sha256": "36d520389314f7d866f9e0cf86af047203bfbc5ef7747b5c8911144dbabc9ae9",
+      "bytes": 6867
+    },
+    "packets/2026-11-19-lcvp-ten-agreed-corrections/prepare-review.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-ten-agreed-corrections/prepare-review.py",
+      "sha256": "0379337733da265504ab11d28f43626fef1a5bdbcf4c12f1882bc1a1bcb8a563",
+      "bytes": 8835
+    },
+    "packets/2026-11-19-lcvp-ten-agreed-corrections/proposal.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-ten-agreed-corrections/proposal.json",
+      "sha256": "1ba595b7a8b55bc55c7b584bdff39b8ac1acc037351ebb70e104dbc536f25ea9",
+      "bytes": 154456
+    },
+    "packets/2026-11-19-lcvp-ten-agreed-corrections/proposed-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-ten-agreed-corrections/proposed-cards.json",
+      "sha256": "a89bb610d1c8cc50f203cd6ce924a36e0e9ccde13f35b1ef1d98c569c96cc6b6",
+      "bytes": 76982
+    },
+    "packets/2026-11-19-lcvp-ten-agreed-corrections/proposed-filings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-ten-agreed-corrections/proposed-filings.json",
+      "sha256": "c43ef9736f172eba771875589cc3d15bc6a63196b32fb1010ffa0c0e9ed14c45",
+      "bytes": 2135
+    },
+    "packets/2026-11-19-lcvp-ten-agreed-corrections/validation.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-ten-agreed-corrections/validation.json",
+      "sha256": "286c72185fd3ea2fe22e9b080e1ea74a27c878ee23383b03890189b965a5e8c9",
+      "bytes": 544
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/SECOND-READER-REPORT.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/SECOND-READER-REPORT.md",
+      "sha256": "b8128a9733197f25acb4b54d6164bc6a41952d7c0231c0a6445a9b83109fd08e",
+      "bytes": 3321
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/THIRD-READING.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/THIRD-READING.md",
+      "sha256": "886966904e87e6a015b1c34f0714605c90d3c1499a450ff9e76a451a42706948",
+      "bytes": 712
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/agreed-approval-request.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/agreed-approval-request.json",
+      "sha256": "883681abe6b7a31eaf61a9867a56172eeb613e5c58746e3c870cb8d88f19dd39",
+      "bytes": 531
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/agreed-proposal.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/agreed-proposal.json",
+      "sha256": "760df956914f0cb6a1b76e7b3d787d233b458a17940bcebe45eee434bd4017fb",
+      "bytes": 190786
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/agreed-proposed-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/agreed-proposed-cards.json",
+      "sha256": "10e4924fd08318d1955d720ebd00b951eb94596702cb1479e3f7a8888b5d7248",
+      "bytes": 82743
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/agreed-proposed-filings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/agreed-proposed-filings.json",
+      "sha256": "d16f272dad4bd54c0fc25a19280b16e592c9b2e5e53244c1cf4f8d0b70bcb821",
+      "bytes": 2295
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/agreed-review-validation.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/agreed-review-validation.json",
+      "sha256": "e5f60e09fac9118685d5df04ba0a6c07d55ecc0288703dec3886a91d56a8a23a",
+      "bytes": 432
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/agreed-validation.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/agreed-validation.json",
+      "sha256": "41323fa12a787f0913c7442a605619d4dc18df913ceb5135c9a1ee1be507afc3",
+      "bytes": 4560
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/alex-approval.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/alex-approval.json",
+      "sha256": "01d76f93b85fa0a87a4995020e246fff7d81b46a3911c7c55ac2b988d463db59",
+      "bytes": 708
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/finish-agreed-review.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/finish-agreed-review.py",
+      "sha256": "c7bcae6c74660665c0984959ed43faa79b479d4a37b8da0b11c63e95ed4b7f4c",
+      "bytes": 7465
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/freeze-root-reading.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/freeze-root-reading.py",
+      "sha256": "b789666a6a24bd674b67387dd267ec9f995c59463f1e941fc665f6f0cc2a1408",
+      "bytes": 8996
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/independent-input.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/independent-input.json",
+      "sha256": "40a2644e6a967423472ce224942e9693f439f656ee2995f53e89f686044d823a",
+      "bytes": 95111
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/prepare-agreed-splits.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/prepare-agreed-splits.py",
+      "sha256": "ee98d0b02238e77e66c9b521ed518554443729cde61310b6b4b581451222e4bc",
+      "bytes": 7201
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/prepare-second-reader.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/prepare-second-reader.py",
+      "sha256": "41a1d3f13a3644e97ca91ad3bf3c3921a985c91c1f20ae2713509f43017b1bb1",
+      "bytes": 26633
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/reader-comparison.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/reader-comparison.json",
+      "sha256": "1a771d3471bc7c50c0d644d4852f65e523fb7636e8f1f18c05d76111f7483781",
+      "bytes": 12257
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/root-reader-frozen.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/root-reader-frozen.json",
+      "sha256": "03dbe4ec7fd81a49906394d1dfdc25eb6bfc4da877b2fa8522b232096dabbcaf",
+      "bytes": 23031
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/root-source-extracts.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/root-source-extracts.json",
+      "sha256": "84ac2841158b7d619ae73514bd0797450ddda132a0ca60ca28f415e00e24252e",
+      "bytes": 127407
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/second-reader-evidence-manifest.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/second-reader-evidence-manifest.json",
+      "sha256": "a4bfc2128344a9799f418593775bbf892fcca5af1fd3310e68b2aece88a82d69",
+      "bytes": 5390
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/second-reader-filing-hints.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/second-reader-filing-hints.json",
+      "sha256": "64f29e1b0407a64dbae7a621019655f51a8577095ecb7ba6d448959b766426f2",
+      "bytes": 8469
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/second-reader-source-extracts.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/second-reader-source-extracts.json",
+      "sha256": "142c5824e2511abc4683a89e5ba59febdca1e174e6f04e1c6cb3070632b5991a",
+      "bytes": 94515
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/second-reader-validation.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/second-reader-validation.json",
+      "sha256": "3e4e1305870fbede7d0594b4a221d6defc325bf8989c07b240342602bfae0727",
+      "bytes": 4430
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/second-reader.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/second-reader.json",
+      "sha256": "d94bad4edbc84a76930cada19fefccdff0ca78dd89e1536d0df69c7ef5faf0d1",
+      "bytes": 246455
+    },
+    "packets/2026-11-19-lcvp-r7-2023-2024/third-reader-input.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/third-reader-input.json",
+      "sha256": "868660adc43cfdf15ed2f5df18400115446d6faf52f4dc62df60cb69a038d729",
+      "bytes": 90039
+    },
+    "packets/2026-11-19-lcvp-eight-source-corrections/alex-approval.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-eight-source-corrections/alex-approval.json",
+      "sha256": "b68c09ad1f1a18172e5ce3880fff2f109baa6470caff512d0ffe15efe8e5f359",
+      "bytes": 693
+    },
+    "packets/2026-11-19-lcvp-eight-source-corrections/approval-request.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-eight-source-corrections/approval-request.json",
+      "sha256": "081d46bfcc660deea19c35716157c08339b874bbf1eb5e2818bc42c95c5e8086",
+      "bytes": 952
+    },
+    "packets/2026-11-19-lcvp-eight-source-corrections/literal-question-check.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-eight-source-corrections/literal-question-check.json",
+      "sha256": "c4875a575c22ab4a5e555cd1f19e692d6e840c8d43710489ed94f4593cebe6e3",
+      "bytes": 3275
+    },
+    "packets/2026-11-19-lcvp-eight-source-corrections/prepare-review.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-eight-source-corrections/prepare-review.py",
+      "sha256": "6e5fe94edb4b2151571dd7d7317e84e86b6f399570b9a42815f5d608a91084e1",
+      "bytes": 9083
+    },
+    "packets/2026-11-19-lcvp-eight-source-corrections/proposal.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-eight-source-corrections/proposal.json",
+      "sha256": "a4be6d933226911f52cf0b0c2df6c46d41c7e634ae5a2f1ddf39e9acc033289d",
+      "bytes": 110928
+    },
+    "packets/2026-11-19-lcvp-eight-source-corrections/proposed-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-eight-source-corrections/proposed-cards.json",
+      "sha256": "966251fdb25e3144cbd93f13c802d8d00a245433a788d71c132fd808fbefa728",
+      "bytes": 48254
+    },
+    "packets/2026-11-19-lcvp-eight-source-corrections/proposed-filings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-eight-source-corrections/proposed-filings.json",
+      "sha256": "0e672b99945f256fc821781a68d53bf0dfa12503c8d9c220003749a5426c3d20",
+      "bytes": 1837
+    },
+    "packets/2026-11-19-lcvp-eight-source-corrections/validation.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-eight-source-corrections/validation.json",
+      "sha256": "687f72c1bc83e34609bc314f6a5e724757db977f436d8b00b2c2bd1534e89ece",
+      "bytes": 511
+    },
+    "packets/2026-11-19-lcvp-fifteen-older-corrections/alex-approval.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-fifteen-older-corrections/alex-approval.json",
+      "sha256": "4fb09d3954e85b5cff4ed584b944085a3d6ddbcb40c740deac2c241475aad96e",
+      "bytes": 601
+    },
+    "packets/2026-11-19-lcvp-fifteen-older-corrections/approval-request.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-fifteen-older-corrections/approval-request.json",
+      "sha256": "24eb80a359cd264afc09a745453bf7a4d663afbfa5025e635e6383cbdf5bf42b",
+      "bytes": 855
+    },
+    "packets/2026-11-19-lcvp-fifteen-older-corrections/prepare-review.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-fifteen-older-corrections/prepare-review.py",
+      "sha256": "aa05fde53ee01e8e891688491a248b5439581d490b297ac2741b1ab9c7d9f2f1",
+      "bytes": 9382
+    },
+    "packets/2026-11-19-lcvp-fifteen-older-corrections/proposal.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-fifteen-older-corrections/proposal.json",
+      "sha256": "111fd0329ec200f7aa63eeb9199a8f1c9599daa40a44a72093936f946d14f459",
+      "bytes": 212611
+    },
+    "packets/2026-11-19-lcvp-fifteen-older-corrections/proposed-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-fifteen-older-corrections/proposed-cards.json",
+      "sha256": "f63dec2974bfec4c1e75e863c9facaa65007d4b6dcdaf8a83574553d05e20d77",
+      "bytes": 91259
+    },
+    "packets/2026-11-19-lcvp-fifteen-older-corrections/proposed-filings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-fifteen-older-corrections/proposed-filings.json",
+      "sha256": "1e4aab3f7a400bf0f399802d8123df4fed06fb26b2f1003a960a18c51977a6f9",
+      "bytes": 3696
+    },
+    "packets/2026-11-19-lcvp-fifteen-older-corrections/validation.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-fifteen-older-corrections/validation.json",
+      "sha256": "bc1fa0729be72da929f08c29e935be15e3c75378db830448fc55f38336c4b7fd",
+      "bytes": 513
+    },
+    "packets/2026-11-19-lcvp-four-r4-notices/alex-approval.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-four-r4-notices/alex-approval.json",
+      "sha256": "e0c70f80319bdc3a0b6c225ef9eaca9bea4440d3cc1608dd03dde0d8aa9f7363",
+      "bytes": 594
+    },
+    "packets/2026-11-19-lcvp-four-r4-notices/approval-request.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-four-r4-notices/approval-request.json",
+      "sha256": "595a58e3013ac0954ce19db7a972ad2b293adbc1115763fc904c3704291bb22f",
+      "bytes": 631
+    },
+    "packets/2026-11-19-lcvp-four-r4-notices/prepare-review.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-four-r4-notices/prepare-review.py",
+      "sha256": "acbc6daa299954c90d3b89334aba339f3c9309ed0b7c5647965d2c40e9404c23",
+      "bytes": 7870
+    },
+    "packets/2026-11-19-lcvp-four-r4-notices/proposal.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-four-r4-notices/proposal.json",
+      "sha256": "5b52c0535cbdf67dce8bd42dc98795399847d3fabffb57b4454d6c668117367a",
+      "bytes": 35272
+    },
+    "packets/2026-11-19-lcvp-four-r4-notices/proposed-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-four-r4-notices/proposed-cards.json",
+      "sha256": "cb5ed4cf7e5a4b6c989417bcd34200bf6872296661c65758d717fb358892c894",
+      "bytes": 10360
+    },
+    "packets/2026-11-19-lcvp-four-r4-notices/proposed-filings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-four-r4-notices/proposed-filings.json",
+      "sha256": "982628cfac018551407935a77470a83e9ee70c1d5fc6530acb0ee5b6ffa16b7b",
+      "bytes": 511
+    },
+    "packets/2026-11-19-lcvp-four-r4-notices/validation.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-four-r4-notices/validation.json",
+      "sha256": "74096e120d419df0cae549c2451afbcb6424afa2e5a2f4113fe56a5878b1a28f",
+      "bytes": 418
+    },
+    "packets/2026-11-19-lcvp-five-partial-notices/alex-approval.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-five-partial-notices/alex-approval.json",
+      "sha256": "289b51a6f38fab8b8cc22aca0defe08802093acf69b7d151460fd90b200ca645",
+      "bytes": 594
+    },
+    "packets/2026-11-19-lcvp-five-partial-notices/approval-request.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-five-partial-notices/approval-request.json",
+      "sha256": "f66bbd7da1e73c318b2f08249b8a01384abc9ec3d98a849f742e2a50bc560c1f",
+      "bytes": 491
+    },
+    "packets/2026-11-19-lcvp-five-partial-notices/prepare-review.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-five-partial-notices/prepare-review.py",
+      "sha256": "e5e27b2a178a62f83403eeed92a569ba213672adf53ee242bacb881db4dbadfa",
+      "bytes": 8054
+    },
+    "packets/2026-11-19-lcvp-five-partial-notices/proposal.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-five-partial-notices/proposal.json",
+      "sha256": "61172cc554e4e389f0c6c641440a1f4d57b4af08cfb35dbebe6d1e156a08afb9",
+      "bytes": 83610
+    },
+    "packets/2026-11-19-lcvp-five-partial-notices/proposed-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-five-partial-notices/proposed-cards.json",
+      "sha256": "6ea71ad6d38f4f76c3edddbdc4be857813f17b0a6c31c5a32ad494c4855a6697",
+      "bytes": 29182
+    },
+    "packets/2026-11-19-lcvp-five-partial-notices/proposed-filings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-five-partial-notices/proposed-filings.json",
+      "sha256": "16131049d4ef0522a50dfef095e06be0cd2e4e50cf050b7416a0a02a53f1d84e",
+      "bytes": 633
+    },
+    "packets/2026-11-19-lcvp-five-partial-notices/validation.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-five-partial-notices/validation.json",
+      "sha256": "93e80b3dc09d7e679ffe3d8d4b1790f8d5992e613963523ed175a1c460a7be20",
+      "bytes": 407
+    },
+    "packets/2026-11-20-lcvp-three-no-answer-notices/alex-approval.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-no-answer-notices/alex-approval.json",
+      "sha256": "328caa50e3aa651ccd2abc7113e48e57fae102a3db5345a31ec6eb059cb7b99a",
+      "bytes": 595
+    },
+    "packets/2026-11-20-lcvp-three-no-answer-notices/approval-request.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-no-answer-notices/approval-request.json",
+      "sha256": "b9c9d89b8c2a287acb7e7471e380ae886ab230ac8c93396926b19defae2b9b60",
+      "bytes": 459
+    },
+    "packets/2026-11-20-lcvp-three-no-answer-notices/prepare-review.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-no-answer-notices/prepare-review.py",
+      "sha256": "a5c86bca3618e96640e11a7f344f2fb46bf0ab24913a8d5fa98f95cafe72566b",
+      "bytes": 7097
+    },
+    "packets/2026-11-20-lcvp-three-no-answer-notices/proposal.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-no-answer-notices/proposal.json",
+      "sha256": "7e9cff7f6590a15d28bfe13fbc8141391ce6b3c5d4c901be01cca000d7baf802",
+      "bytes": 41958
+    },
+    "packets/2026-11-20-lcvp-three-no-answer-notices/proposed-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-no-answer-notices/proposed-cards.json",
+      "sha256": "96c531a21ba0a7481e535e62c1358cf6d3c16ddda558f54070aca231275426d5",
+      "bytes": 13890
+    },
+    "packets/2026-11-20-lcvp-three-no-answer-notices/proposed-filings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-no-answer-notices/proposed-filings.json",
+      "sha256": "7eef520e93db93e4f7c0c9b1444d3db20b84ea86b96312a5f485fd6957aba501",
+      "bytes": 397
+    },
+    "packets/2026-11-20-lcvp-three-no-answer-notices/validation.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-no-answer-notices/validation.json",
+      "sha256": "cd7d21e6aff194971ab9087848b9e621600b3299c6312c3f0303bf5f7cdd6856",
+      "bytes": 420
+    },
+    "packets/2026-11-20-lcvp-thirteen-no-answer-notices/SECOND-READER-EXACT-PROPOSAL-AUDIT.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/SECOND-READER-EXACT-PROPOSAL-AUDIT.md",
+      "sha256": "9e8e951098127659db2046d771f4cc6443fd31e81656b79257e5fce51297f6a0",
+      "bytes": 3579
+    },
+    "packets/2026-11-20-lcvp-thirteen-no-answer-notices/alex-approval.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/alex-approval.json",
+      "sha256": "d344d9fbd947cb19ad919234b8d91a4c4db21b1af02e65653e71cd5f56080922",
+      "bytes": 882
+    },
+    "packets/2026-11-20-lcvp-thirteen-no-answer-notices/approval-request.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/approval-request.json",
+      "sha256": "a4a459c75f338cb58b511cac4f61cbd067b6e2430bb155c919b27fe4b0ac3504",
+      "bytes": 821
+    },
+    "packets/2026-11-20-lcvp-thirteen-no-answer-notices/audit-second-reader.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/audit-second-reader.py",
+      "sha256": "75e982260f0f3521fbe1880bee72092f83cdec50cff7e833d6c2b036ca47610f",
+      "bytes": 11938
+    },
+    "packets/2026-11-20-lcvp-thirteen-no-answer-notices/prepare-review.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/prepare-review.py",
+      "sha256": "f7e20fead36c7428f8a477e8e361ef86269063dcd3f8e57f65325b1b5f3114c9",
+      "bytes": 9777
+    },
+    "packets/2026-11-20-lcvp-thirteen-no-answer-notices/proposal.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/proposal.json",
+      "sha256": "e37b242e7f05d78c7c38e1bd2db06f0c6522a19f2242c1a2d7d7cc542ea09997",
+      "bytes": 149906
+    },
+    "packets/2026-11-20-lcvp-thirteen-no-answer-notices/proposed-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/proposed-cards.json",
+      "sha256": "a89d2f6c3ae08c22cdf2e8131f20b19f720014d3961023896bb48b4b7101ada2",
+      "bytes": 47164
+    },
+    "packets/2026-11-20-lcvp-thirteen-no-answer-notices/proposed-filings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/proposed-filings.json",
+      "sha256": "e9a71deaf1c0259e90d49d4c21f8b96aa03d8d656f6b79341beb0d2d9c7b6ccc",
+      "bytes": 1526
+    },
+    "packets/2026-11-20-lcvp-thirteen-no-answer-notices/review-layout-check.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/review-layout-check.json",
+      "sha256": "d6687da7f08c6e317bebd42466717cb100eed634e6f144ebf1c1b322df610b06",
+      "bytes": 342
+    },
+    "packets/2026-11-20-lcvp-thirteen-no-answer-notices/second-reader-audit-manifest.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/second-reader-audit-manifest.json",
+      "sha256": "892ca6abe2d56d2646e24baefe8c027c9da2b484e097a6f78d5573c55d312118",
+      "bytes": 1316
+    },
+    "packets/2026-11-20-lcvp-thirteen-no-answer-notices/second-reader-exact-proposal-audit.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/second-reader-exact-proposal-audit.json",
+      "sha256": "1829cc51658e760eaef6e44a227aefceb807991d6c839410fb430e464458fc2e",
+      "bytes": 43391
+    },
+    "packets/2026-11-20-lcvp-thirteen-no-answer-notices/validation.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/validation.json",
+      "sha256": "0b620d7a403effeb19c398cac8a8f8c14ce0cd292343c4a211b0f34076fd4a44",
+      "bytes": 423
+    },
+    "packets/2026-11-20-lcvp-five-2026-notices-supported/SECOND-READER-EXACT-PROPOSAL-AUDIT.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices-supported/SECOND-READER-EXACT-PROPOSAL-AUDIT.md",
+      "sha256": "9d169d03f03fc1c5218cc99ce7539b819f026fbe204b02ec9da8b6495a3db5cb",
+      "bytes": 3536
+    },
+    "packets/2026-11-20-lcvp-five-2026-notices-supported/alex-approval.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices-supported/alex-approval.json",
+      "sha256": "601e3a8144f83df86f38aee92fdeed73918f851e5c46058371f0eff48389a31c",
+      "bytes": 621
+    },
+    "packets/2026-11-20-lcvp-five-2026-notices-supported/approval-request.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices-supported/approval-request.json",
+      "sha256": "1777dafac45f793ade92f5049e482feaa1d0b82c995371f30f82e5f970654b8e",
+      "bytes": 772
+    },
+    "packets/2026-11-20-lcvp-five-2026-notices-supported/audit-second-reader.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices-supported/audit-second-reader.py",
+      "sha256": "d186b3516d272c1b92db1defb139f8596862f40cac7eec4a16176f2a99708b69",
+      "bytes": 15270
+    },
+    "packets/2026-11-20-lcvp-five-2026-notices-supported/prepare-review.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices-supported/prepare-review.py",
+      "sha256": "2f17a289596c0ece0775d7a36989ce1e91f64c083519456dd72f53874f8ef4a9",
+      "bytes": 8839
+    },
+    "packets/2026-11-20-lcvp-five-2026-notices-supported/proposal.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices-supported/proposal.json",
+      "sha256": "144fa08b3f21cb0f210cba2280f644355688cfc18447d4fcacf7c30ebe193c8d",
+      "bytes": 61566
+    },
+    "packets/2026-11-20-lcvp-five-2026-notices-supported/proposed-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices-supported/proposed-cards.json",
+      "sha256": "e2d694170d4532935603c6dcdfa537843f39289453a82cf596e17c3b500e8c37",
+      "bytes": 19490
+    },
+    "packets/2026-11-20-lcvp-five-2026-notices-supported/proposed-filings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices-supported/proposed-filings.json",
+      "sha256": "44363a0e0093750b251a9898d77f42d46b3d1cc5862e3688137e733475aedafb",
+      "bytes": 617
+    },
+    "packets/2026-11-20-lcvp-five-2026-notices-supported/review-layout-check.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices-supported/review-layout-check.json",
+      "sha256": "2cce1da3876e965167028145f1231a4db8430a84b3322df6871e45ab8344ab5d",
+      "bytes": 340
+    },
+    "packets/2026-11-20-lcvp-five-2026-notices-supported/second-reader-audit-manifest.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices-supported/second-reader-audit-manifest.json",
+      "sha256": "22235c8596fa3fafd3a64eba1fceaf381e36aeb3aa4c4f4b0efdd905abe420d5",
+      "bytes": 1219
+    },
+    "packets/2026-11-20-lcvp-five-2026-notices-supported/second-reader-exact-proposal-audit.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices-supported/second-reader-exact-proposal-audit.json",
+      "sha256": "e650771e00d91db9a0b95c605a0c358d1d215dbea1e551b81f27d809afda61d4",
+      "bytes": 30956
+    },
+    "packets/2026-11-20-lcvp-five-2026-notices-supported/validation.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices-supported/validation.json",
+      "sha256": "54fc2308a76c5ba1563de272c3d6bd029c2e5cad1c03a38c34af710fae53e35c",
+      "bytes": 419
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/GENERATOR-ISOLATION-PLAN.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/GENERATOR-ISOLATION-PLAN.md",
+      "sha256": "ac2b80aa3add392c593841d68f7c9b24393229e9597dc0f1a1972e79dcbb9b7f",
+      "bytes": 446
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/SECOND-READER-AUDIT.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/SECOND-READER-AUDIT.md",
+      "sha256": "f1c79ec291e1b8f138e0a4a433d9481e88d19e7011c110a4cdc56fb4ffb4317f",
+      "bytes": 2872
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/alex-approval.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/alex-approval.json",
+      "sha256": "17b85d1aabbc684bccf350ca6a11c3d76f25b80406654621b740cabe3bfe4360",
+      "bytes": 750
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/approval-request.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/approval-request.json",
+      "sha256": "2f2cfe13016be3b685782a1855ec62d122ae197b5abbf8c0c806d8c7e012c7e7",
+      "bytes": 1056
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/generated-three-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/generated-three-cards.json",
+      "sha256": "763c5f614d450aa60b0f4f28f79e005e360e88ab761f3b12186d9647e4692ea7",
+      "bytes": 9177
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/result.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/result.json",
+      "sha256": "00429bd1ec060868a39a4118984546901399f2ec17af2a8ef50cf0097d9097c2",
+      "bytes": 4015
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/components/MarkBank/cards/sizes.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/components/MarkBank/cards/sizes.json",
+      "sha256": "dcbd1567553f53ef125114906192927f80325afffdbbf1b1da5619d48b5d657a",
+      "bytes": 2772
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/examiner-reports/lcvp/schemes/2016-cl.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/examiner-reports/lcvp/schemes/2016-cl.md",
+      "sha256": "eb6d03bba376a583b36c31145a1cb8ce18e1426e298d0a38f5bea0d23984f0b6",
+      "bytes": 35467
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/examiner-reports/lcvp/schemes/2018-cl.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/examiner-reports/lcvp/schemes/2018-cl.md",
+      "sha256": "91d1940fb150f391a482a10ee3a266f9805f4d5e984d5e42df0417a77e8dd1ec",
+      "bytes": 37665
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/examiner-reports/lcvp/schemes/2026-cl.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/examiner-reports/lcvp/schemes/2026-cl.md",
+      "sha256": "c90e5f86636efa5c2aa392ff9dbba26b993e0b0880b3eee3516247daa9c24d8a",
+      "bytes": 42655
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/review-three-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/review-three-cards.json",
+      "sha256": "8b8c3b32daedad6f42f1a6a05bdc02af7fd6934277b2727a2e08f24ff5023fa4",
+      "bytes": 9952
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/scripts/markbank/authoring/glyphmap.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/scripts/markbank/authoring/glyphmap.json",
+      "sha256": "a0e32f8c0233f1cb2499a8b0e7538c79406d9b9552b3e2318159a77bfeadadeb",
+      "bytes": 4212
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/scripts/markbank/authoring/ligature_words.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/scripts/markbank/authoring/ligature_words.json",
+      "sha256": "798f9eb4bc037127c376f8592042179d7823cd625451cc201baf794989d88f5a",
+      "bytes": 85459
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/scripts/markbank/card-corrections.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/scripts/markbank/card-corrections.json",
+      "sha256": "e4cef703f43ac2a65bc1a5e9974d92151b07a6c44eb0a37d0cbb3ace35cfcb97",
+      "bytes": 1671767
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/scripts/markbank/card-source-bindings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/scripts/markbank/card-source-bindings.json",
+      "sha256": "23eee78402bf3de0cdeccbe33f76dbd6a167e3d56e7ac55e66f13b2e60328913",
+      "bytes": 269113
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/scripts/markbank/live-concept-ids.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T111256Z-04f90576/scratch/scripts/markbank/live-concept-ids.json",
+      "sha256": "7349161fe4ff60770020a9794b2b7cfaf01747282ede0324d9af419368628a39",
+      "bytes": 6766
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/generated-three-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/generated-three-cards.json",
+      "sha256": "763c5f614d450aa60b0f4f28f79e005e360e88ab761f3b12186d9647e4692ea7",
+      "bytes": 9177
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/result.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/result.json",
+      "sha256": "f4e92fbd039932928c58ba6e283c5091b92965c9021a2b5e39a82bef0178e34c",
+      "bytes": 3888
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/components/MarkBank/cards/sizes.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/components/MarkBank/cards/sizes.json",
+      "sha256": "dcbd1567553f53ef125114906192927f80325afffdbbf1b1da5619d48b5d657a",
+      "bytes": 2772
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/examiner-reports/lcvp/schemes/2016-cl.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/examiner-reports/lcvp/schemes/2016-cl.md",
+      "sha256": "eb6d03bba376a583b36c31145a1cb8ce18e1426e298d0a38f5bea0d23984f0b6",
+      "bytes": 35467
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/examiner-reports/lcvp/schemes/2018-cl.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/examiner-reports/lcvp/schemes/2018-cl.md",
+      "sha256": "91d1940fb150f391a482a10ee3a266f9805f4d5e984d5e42df0417a77e8dd1ec",
+      "bytes": 37665
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/examiner-reports/lcvp/schemes/2026-cl.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/examiner-reports/lcvp/schemes/2026-cl.md",
+      "sha256": "c90e5f86636efa5c2aa392ff9dbba26b993e0b0880b3eee3516247daa9c24d8a",
+      "bytes": 42655
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/review-three-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/review-three-cards.json",
+      "sha256": "8b8c3b32daedad6f42f1a6a05bdc02af7fd6934277b2727a2e08f24ff5023fa4",
+      "bytes": 9952
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/scripts/markbank/authoring/glyphmap.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/scripts/markbank/authoring/glyphmap.json",
+      "sha256": "a0e32f8c0233f1cb2499a8b0e7538c79406d9b9552b3e2318159a77bfeadadeb",
+      "bytes": 4212
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/scripts/markbank/authoring/ligature_words.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/scripts/markbank/authoring/ligature_words.json",
+      "sha256": "798f9eb4bc037127c376f8592042179d7823cd625451cc201baf794989d88f5a",
+      "bytes": 85459
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/scripts/markbank/card-corrections.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/scripts/markbank/card-corrections.json",
+      "sha256": "e4cef703f43ac2a65bc1a5e9974d92151b07a6c44eb0a37d0cbb3ace35cfcb97",
+      "bytes": 1671767
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/scripts/markbank/card-source-bindings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/scripts/markbank/card-source-bindings.json",
+      "sha256": "23eee78402bf3de0cdeccbe33f76dbd6a167e3d56e7ac55e66f13b2e60328913",
+      "bytes": 269113
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/scripts/markbank/live-concept-ids.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/generator-isolation/run-20261120T113240Z-e15ced6f/scratch/scripts/markbank/live-concept-ids.json",
+      "sha256": "7349161fe4ff60770020a9794b2b7cfaf01747282ede0324d9af419368628a39",
+      "bytes": 6766
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/index-preservation-investigation.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/index-preservation-investigation.json",
+      "sha256": "f53027c1f2f33f695ceccd401e5240da71831572289753a58c3d112e48ed9e5b",
+      "bytes": 1217
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/prepare-review.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/prepare-review.py",
+      "sha256": "7fb7cb9804039e0aa29441fdfb607966d5dd8034ba40707f1605f5932f203e44",
+      "bytes": 8023
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/prepare-run-isolated-three-generator.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/prepare-run-isolated-three-generator.py",
+      "sha256": "b1275c5ce1efcc5b666358b4a86a5c638150dae71eceedbd7df87b605fb8f170",
+      "bytes": 9724
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/proposal.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/proposal.json",
+      "sha256": "336cf5e24694b17a242b1ebd264fecd2a0cf70cdd92b0e57797078ccb0f7eae8",
+      "bytes": 36398
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/proposed-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/proposed-cards.json",
+      "sha256": "8b8c3b32daedad6f42f1a6a05bdc02af7fd6934277b2727a2e08f24ff5023fa4",
+      "bytes": 9952
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/proposed-filings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/proposed-filings.json",
+      "sha256": "f154b1b7701ed0aa88659a3b6513c9d4fbf117c9e7ceab0c3ea2d8d8abd3837d",
+      "bytes": 382
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/review-layout-check.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/review-layout-check.json",
+      "sha256": "eb42eb3b4cba82aeaa2a73f76a5b6cd7497a71de63918c9989547be8098c550b",
+      "bytes": 338
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/second-reader-audit-manifest.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/second-reader-audit-manifest.json",
+      "sha256": "eddbfe492ae18fe29e9e355ea00ed0318d51737cd83cc8d0c739450b235c8cf3",
+      "bytes": 856
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/second-reader-exact-audit.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/second-reader-exact-audit.json",
+      "sha256": "5ff89cf08497a9c80fc8dc6b9901ec60067aa1dac4f728293810504af1629d00",
+      "bytes": 30437
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/static-review-final-visual.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/static-review-final-visual.json",
+      "sha256": "3e386193a565d8e5cc269e7da8055e22e2d7d6bbd3ea022dff8b14e63dea2114",
+      "bytes": 1985
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/static-review-first-visual.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/static-review-first-visual.json",
+      "sha256": "9d883e6b3575dae5def17fc5c2540b8adba9ca025aacc1d9c353d0fc5297628a",
+      "bytes": 571
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/three-generator-input-inventory.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/three-generator-input-inventory.json",
+      "sha256": "6db9a6209902afa43b88b667836af47955364eecedda283fb98a774d4ae91844",
+      "bytes": 6723
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/validation-current.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/validation-current.json",
+      "sha256": "75da82b8ebf19dc82a1531451e71dd7c70d9269215fd7de5ede6d5deb0ec9c7c",
+      "bytes": 1126
+    },
+    "packets/2026-11-20-lcvp-three-supplemental-notices/validation.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/validation.json",
+      "sha256": "b71490c5bb20a4ed100beefe7c1eb1c575ebcb323e6a2691b133e566b5aa8060",
+      "bytes": 465
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/GENERATOR-ISOLATION-PLAN.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/GENERATOR-ISOLATION-PLAN.md",
+      "sha256": "ce8981bc16a15a853a68917059169e7c3ffa5641455a2b5f67fe2b88cf53887b",
+      "bytes": 4863
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/SECOND-READER-EXACT-AMENDMENT-AUDIT.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/SECOND-READER-EXACT-AMENDMENT-AUDIT.md",
+      "sha256": "aa560039c4b0c792646c9e536dde22462daa3579c29a440030b6605e0264862b",
+      "bytes": 2394
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/alex-approval.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/alex-approval.json",
+      "sha256": "0bbaf5f369090360fac08b05179b134ea8fececd447bf90ef05b2387a0376c73",
+      "bytes": 618
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/approval-request.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/approval-request.json",
+      "sha256": "64d8a07c052eaec71152d4471426c13055959ecd32da556cdaaa374b115b040e",
+      "bytes": 773
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/audit-second-reader.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/audit-second-reader.py",
+      "sha256": "533c1e1b02fbe02b791a364fceb1176c2b79b5d1825022773f056dfd04789b2b",
+      "bytes": 9354
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/generated-seven-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/generated-seven-cards.json",
+      "sha256": "509ae39eb0800bd8e9fbadb16026b79e9cc124c81876f101df60145d1cf52ec3",
+      "bytes": 22724
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/result.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/result.json",
+      "sha256": "3e2a5289f5e955ca733a3d50b939c047fcd3c7325a3fff68ab6ba8bdbf4005f7",
+      "bytes": 4107
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/components/MarkBank/cards/sizes.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/components/MarkBank/cards/sizes.json",
+      "sha256": "87a995d26224e83999bebfc84cf223ab7b2436374e010fb379b4025949ba0840",
+      "bytes": 2772
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/examiner-reports/lcvp/schemes/2015-cl.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/examiner-reports/lcvp/schemes/2015-cl.md",
+      "sha256": "be0b5c19c7dd3ab556a6e20a09c7977ec76ec438e5871fb91860d0bae29ffc72",
+      "bytes": 39426
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/examiner-reports/lcvp/schemes/2024-cl.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/examiner-reports/lcvp/schemes/2024-cl.md",
+      "sha256": "0cf87597b016f20f409f44b0b003f7e6f20f2ff53c3b0c41a1e596fda6581ab1",
+      "bytes": 38678
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/examiner-reports/lcvp/schemes/2026-cl.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/examiner-reports/lcvp/schemes/2026-cl.md",
+      "sha256": "c90e5f86636efa5c2aa392ff9dbba26b993e0b0880b3eee3516247daa9c24d8a",
+      "bytes": 42655
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/review-seven-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/review-seven-cards.json",
+      "sha256": "36f7a937066ee99082e8c30f70ecb50a686eb8abe0a416fc0c4f93d3c7e46c71",
+      "bytes": 27554
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/scripts/markbank/authoring/glyphmap.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/scripts/markbank/authoring/glyphmap.json",
+      "sha256": "a0e32f8c0233f1cb2499a8b0e7538c79406d9b9552b3e2318159a77bfeadadeb",
+      "bytes": 4212
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/scripts/markbank/authoring/ligature_words.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/scripts/markbank/authoring/ligature_words.json",
+      "sha256": "798f9eb4bc037127c376f8592042179d7823cd625451cc201baf794989d88f5a",
+      "bytes": 85459
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/scripts/markbank/card-corrections.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/scripts/markbank/card-corrections.json",
+      "sha256": "e4cef703f43ac2a65bc1a5e9974d92151b07a6c44eb0a37d0cbb3ace35cfcb97",
+      "bytes": 1671767
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/scripts/markbank/card-source-bindings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/scripts/markbank/card-source-bindings.json",
+      "sha256": "23eee78402bf3de0cdeccbe33f76dbd6a167e3d56e7ac55e66f13b2e60328913",
+      "bytes": 269113
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/scripts/markbank/live-concept-ids.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/generator-isolation/run-20261120T103904Z-8c7a6e8f/scratch/scripts/markbank/live-concept-ids.json",
+      "sha256": "7349161fe4ff60770020a9794b2b7cfaf01747282ede0324d9af419368628a39",
+      "bytes": 6766
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/prepare-review.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/prepare-review.py",
+      "sha256": "a5cb360ce2929b0de870fb8a0d2dccb511d741a22dc0c5be40ba7aeb2cbfb0cb",
+      "bytes": 6200
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/prepare-run-isolated-seven-generator.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/prepare-run-isolated-seven-generator.py",
+      "sha256": "9294cc422e2c69bf3a63845178cb0a6987dfd74d516f69abca8c26de70786dd3",
+      "bytes": 9946
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/proposal.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/proposal.json",
+      "sha256": "0e24c184b623e9957e985bf8cc12959dee318d35054fc99d291d0a52e394ddfd",
+      "bytes": 33478
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/proposed-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/proposed-cards.json",
+      "sha256": "60f8e48f343ada070377df13d792f4623ed15cbf7375f305eebafb58b135556b",
+      "bytes": 8067
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/proposed-filings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/proposed-filings.json",
+      "sha256": "8260b779306d7c5537745fbce6711bc1ca93ead19f017aa3cae5d80b4e668bcf",
+      "bytes": 264
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/review-layout-check.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/review-layout-check.json",
+      "sha256": "0734e450f5a211499ca4a97f68db3e3ef58b171d42899f0cc4be7b5a177489bd",
+      "bytes": 338
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/review-screenshot-cleanup.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/review-screenshot-cleanup.json",
+      "sha256": "e906c787c93dd90554b2b90d0b3215fda5f0338e1d5e862719087c283f2367c7",
+      "bytes": 2778
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/second-reader-amendment-audit-manifest.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/second-reader-amendment-audit-manifest.json",
+      "sha256": "fd8fbd58019b3c8673f30bb1a8d234f6b0957cdb0a3e84a085ea5a3d23861a71",
+      "bytes": 1024
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/second-reader-exact-amendment-audit.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/second-reader-exact-amendment-audit.json",
+      "sha256": "3e450bb56b2b8695c03d030f948d9cdb895d61df04c63f8024e4a9971bc01371",
+      "bytes": 8178
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/seven-generator-input-inventory.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/seven-generator-input-inventory.json",
+      "sha256": "ff0ce358f1feb5de8336007d52082320f50556d41bbd2ac60732f69e0f9238de",
+      "bytes": 6755
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/seven-generator-preparation-manifest.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/seven-generator-preparation-manifest.json",
+      "sha256": "64fd08ef948765b74b6010efbf7a34e8ed188370182bacbdbd9717f8f8581b50",
+      "bytes": 678
+    },
+    "packets/2026-11-20-lcvp-two-notice-amendments/validation.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/validation.json",
+      "sha256": "14ab80a4b2785fa60b264f2cac3b2e63b78002a4e8ca525f5a15304260593d16",
+      "bytes": 326
+    },
+    "original-integration/approved_packets.py": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-approved-integration/approved_packets.py",
+      "sha256": "3b850febd764a4db216facf1f505fd350f3b83c480124db2d71936d7eb72324e",
+      "bytes": 4194
+    },
+    "original-integration/approval-register.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-approved-integration/approval-register.json",
+      "sha256": "f8e91b166b99fcd954203ddb8bd8e5da1f3e25493c37b2bc78499a88d23d5e03",
+      "bytes": 10019
+    },
+    "original-integration/source-bindings.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-approved-integration/source-bindings.json",
+      "sha256": "3764809b5eeea56cf51901a4b1cb413ee3765c4686510b0845ab5c8181e59148",
+      "bytes": 89682
+    },
+    "original-integration/paper-ask-ledger.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-approved-integration/paper-ask-ledger.json",
+      "sha256": "13c5e5998e2e5af07c3b77117317da128a59651507b6eec913392ccff8623b14",
+      "bytes": 448907
+    },
+    "original-integration/paper-ask-main-comparison.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-approved-integration/paper-ask-main-comparison.json",
+      "sha256": "e63100f6b5137f57a3ea30298201dd645c4a396eda815f84e65f970be06d6ece",
+      "bytes": 12666
+    },
+    "original-builder-diagnosis/2018-scheme-09.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2018-scheme-09.txt",
+      "sha256": "fa43a1a3bf3ae5d7d592afc74fff3bcec73c88b012698968a4013931b3708231",
+      "bytes": 2268
+    },
+    "original-builder-diagnosis/2018-scheme-10.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2018-scheme-10.txt",
+      "sha256": "6caed9c7c495d440cc481668eebdcc8e780e426c834c51a2dbe3c4862cbe4d9d",
+      "bytes": 531
+    },
+    "original-builder-diagnosis/2018-scheme-13.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2018-scheme-13.txt",
+      "sha256": "494310904091c6c945d7ab56ecdda1233583a03e3836096f002a2bfff712bee4",
+      "bytes": 1985
+    },
+    "original-builder-diagnosis/2019-scheme-16.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2019-scheme-16.txt",
+      "sha256": "ec861e5e1c16a200d2be830a32bd3bbb29be2ce53a1c89f36abe9976f1210392",
+      "bytes": 1457
+    },
+    "original-builder-diagnosis/2022-scheme-17.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2022-scheme-17.txt",
+      "sha256": "cf1644e9d254109a204923a0a667df52a25999a9f3e2bb73964d3f85d0127ce6",
+      "bytes": 1319
+    },
+    "original-builder-diagnosis/2022-scheme-20.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2022-scheme-20.txt",
+      "sha256": "b8ea4d77abd82faf444ee7203b275905905bcdd6a7d8e85b5fc1da0725e6ecc9",
+      "bytes": 2146
+    },
+    "original-builder-diagnosis/2022-scheme-21.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2022-scheme-21.txt",
+      "sha256": "0d5eb19ddcbc40f061f31d9ea2e5647424d4043fa534d293700018acca277784",
+      "bytes": 2133
+    },
+    "original-builder-diagnosis/2023-scheme-07.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2023-scheme-07.txt",
+      "sha256": "fdb02c5cab50f5594c9d164efff962080877cdbdbf835733c660975665c63c8b",
+      "bytes": 1819
+    },
+    "original-builder-diagnosis/2023-scheme-16.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2023-scheme-16.txt",
+      "sha256": "4d11fa4d46f16db70a8438c1d3d56feb0106a3b995c3a1ae736b91241dc92377",
+      "bytes": 1753
+    },
+    "original-builder-diagnosis/2024-scheme-08.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2024-scheme-08.txt",
+      "sha256": "b166e78195890cc87b140afa05aff036c1e082fc60a81b35c80c0268dfd4a757",
+      "bytes": 2662
+    },
+    "original-builder-diagnosis/2024-scheme-09.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2024-scheme-09.txt",
+      "sha256": "2ff5eb3f17a196ea6d46040bade7dad730459ced54d8c876e11561c7e0ab1648",
+      "bytes": 1688
+    },
+    "original-builder-diagnosis/2024-scheme-10.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2024-scheme-10.txt",
+      "sha256": "5cc19f1a21fc7eb3e9bb4c506e29d69230472d2db10a55d79a5b2232e3eec371",
+      "bytes": 1771
+    },
+    "original-builder-diagnosis/2024-scheme-13.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2024-scheme-13.txt",
+      "sha256": "870d931c1960b363bfc1f2f4d829c86a52f3d468e6d6882c8658f900e786b158",
+      "bytes": 2364
+    },
+    "original-builder-diagnosis/2025-scheme-11.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2025-scheme-11.txt",
+      "sha256": "d93a73db973018d2f8586b7d17e43e33e707dd41aa6ec8739a85bb3b296dc3f8",
+      "bytes": 2550
+    },
+    "original-builder-diagnosis/2025-scheme-14.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2025-scheme-14.txt",
+      "sha256": "edac6945d3aaf7f9ea1f999e5c74374d65773699017f105016115fccb1d98d72",
+      "bytes": 2642
+    },
+    "original-builder-diagnosis/2026-scheme-11.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2026-scheme-11.txt",
+      "sha256": "12e2484d3c701a941330b2985b8c249579be0cd883cac6cfa30391d5217e7fae",
+      "bytes": 2320
+    },
+    "original-builder-diagnosis/2026-scheme-12.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/2026-scheme-12.txt",
+      "sha256": "49d96232199503f8a29dafce6a69fff301363e8c94266bce95573c75c6956929",
+      "bytes": 2819
+    },
+    "original-builder-diagnosis/REPORT.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/REPORT.md",
+      "sha256": "1ba099fc452c323d36df61793fa5069000de6a2f4ca52436dd6748b547fbb10a",
+      "bytes": 6584
+    },
+    "original-builder-diagnosis/check-predicates-only.mjs": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/check-predicates-only.mjs",
+      "sha256": "cbfbe5e14294d86c09ec9cf0f2c7de20178d4577fa936b9ae1c27c5a8e7d3378",
+      "bytes": 3504
+    },
+    "original-builder-diagnosis/exact-parts-predicate.js.txt": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/exact-parts-predicate.js.txt",
+      "sha256": "8a9f61b2bb357920a5aa3922c26ee5c75c75c02a78f5272ad92bdb04889f51e1",
+      "bytes": 767
+    },
+    "original-builder-diagnosis/live-vs-new-label-addendum.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/live-vs-new-label-addendum.json",
+      "sha256": "2dce59a9e1b1b764f734e5a68e1540853ceffb24d6b8c918205e170c13f7d951",
+      "bytes": 1550
+    },
+    "original-builder-diagnosis/manifest.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/manifest.json",
+      "sha256": "bf5fcb52bc2f4cc6c64b17e10f9f880ce840d8a98af589e455874638a1a18d23",
+      "bytes": 5093
+    },
+    "original-builder-diagnosis/new-id-wording-implementation.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/new-id-wording-implementation.json",
+      "sha256": "7ff4c36e9f18ed066e29a17782136c4e81f886028ad84a0b66003266ce5825f5",
+      "bytes": 24131
+    },
+    "original-builder-diagnosis/original-dropped-20-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/original-dropped-20-cards.json",
+      "sha256": "353690af939749d038efca7050f7fe42e4406fbc21827f531d1b4e1ae19a00bb",
+      "bytes": 98361
+    },
+    "original-builder-diagnosis/per-card-diagnosis.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/per-card-diagnosis.json",
+      "sha256": "51b8317f70b028658f9d8a22a5a91f265c80b56a02f5e8d5d4dece9eb663c129",
+      "bytes": 47086
+    },
+    "original-builder-diagnosis/proposed-source-labels-4-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/proposed-source-labels-4-cards.json",
+      "sha256": "8d40d97baa607150d2f799b6650ff5dff8ee34ed5136b17a95e298d8cfb6ec4a",
+      "bytes": 17464
+    },
+    "original-builder-diagnosis/pure-predicate-proof.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/pure-predicate-proof.json",
+      "sha256": "ae94484058e233399d9858441fbd7d770859ee7a74e999e6dbc526044eb0ec22",
+      "bytes": 29391
+    },
+    "original-builder-diagnosis/representation-alternative-16-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/representation-alternative-16-cards.json",
+      "sha256": "c613d3bbd935fed0dc2c27b4e9803460b7a9d1a2bf7f6cd022a0f7ff654503d8",
+      "bytes": 70408
+    },
+    "original-builder-diagnosis/runtime-code-evidence.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/runtime-code-evidence.json",
+      "sha256": "23a3adf3d824b5c28fb4c9ff49b256e3d80029cedf527b0e520a36f217a04a19",
+      "bytes": 8283
+    },
+    "original-builder-diagnosis/singleton-standard-proposal.patch": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/singleton-standard-proposal.patch",
+      "sha256": "ba5f3f12bf12e8466838a7850256bf5faad430f60c2abdd6b6c831f1a60b1ac8",
+      "bytes": 1454
+    },
+    "original-builder-diagnosis/source-extract-manifest.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/source-extract-manifest.json",
+      "sha256": "0d87734f1600ac8f72e5cd32233ff80d338f2d43f34d65cce0a9e1bb2ffee599",
+      "bytes": 10114
+    },
+    "original-builder-diagnosis/visual-source-evidence.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/visual-source-evidence.json",
+      "sha256": "f7dc4650422dd68e1625ad8f2efa77b6e2b73e4b75b561fd727f9058110a60e1",
+      "bytes": 1551
+    },
+    "wording-review/proposal.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-source-wording-amendments/proposal.json",
+      "sha256": "d72ff3f0a21f21ce08b109052ae99cee85a56727aad0e5aef8f5d429e43db73c",
+      "bytes": 51237
+    },
+    "wording-review/proposed-cards.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-source-wording-amendments/proposed-cards.json",
+      "sha256": "de25f7e021a4e1d31cd993ed76c4cdd8a80f30f9f475f86c049e2904e3e7a633",
+      "bytes": 13241
+    },
+    "wording-review/approval-request.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-source-wording-amendments/approval-request.json",
+      "sha256": "11b9b8fa8bb200bb1bfb09faf7c631d4e27cb9d4b2d9b2c04bb4db6e0f8a1f19",
+      "bytes": 804
+    },
+    "wording-review/second-reader-exact-audit.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-source-wording-amendments/second-reader-exact-audit.json",
+      "sha256": "0a811af00de65534e6e2b3bc8d6acbb0eec6fb5965161e83c66970010bacf88a",
+      "bytes": 7618
+    },
+    "wording-review/SECOND-READER-AUDIT.md": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-source-wording-amendments/SECOND-READER-AUDIT.md",
+      "sha256": "15c83646180cbb22f2c267039141e445ab5a1f563259fdbcd7c6a2c064d58ce3",
+      "bytes": 1232
+    }
+  },
+  "appliedToApplication": false,
+  "limits": [
+    "This is preservation and current-main comparison, not whole-generator or UI clearance.",
+    "Historical reading records retain their dates; no new independent-reader claim.",
+    "The source wording drafts are preserved separately and are not applied to approved payloads.",
+    "Shared criterion-parts validation, filing evidence and current source/UI checks remain to be resolved."
+  ]
+}

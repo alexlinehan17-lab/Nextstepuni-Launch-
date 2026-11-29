@@ -1,0 +1,4 @@
+case 'lcvp': {
+      const q = qnum(ref); const off = ({ A: 0, B: 8, C: 11 } as Record<string, number>)[c.section];
+      return q && off !== undefined ? { fileid: fid, cands: [String(off + Number(q))], cls: 'inferred' } : { fail: 'unreadable-ref', cls: 'inferred' };
+    }

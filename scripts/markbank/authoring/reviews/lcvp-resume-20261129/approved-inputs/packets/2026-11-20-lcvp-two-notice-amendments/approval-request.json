@@ -1,0 +1,17 @@
+{
+  "askedAt": "2026-11-20T10:28:47.149548+00:00",
+  "requestTool": "functions.request_user_input_async",
+  "questionIndex": 0,
+  "status": "pending",
+  "proposal": "proposal.json",
+  "proposalSha256": "0e24c184b623e9957e985bf8cc12959dee318d35054fc99d291d0a52e394ddfd",
+  "cards": "proposed-cards.json",
+  "cardsSha256": "60f8e48f343ada070377df13d792f4623ed15cbf7375f305eebafb58b135556b",
+  "reviewSha256": "a8c83810d7f7816c742998e1a79d12c815933c4c0da4c60dece0f5dcbf1898ec",
+  "verifiedBackupReceipts": [
+    "codex-secure-20261118/codex-lcvp-full-census-notice-amendments-20261120-010701.json",
+    "codex-secure-20261118/codex-lcvp-approval-delta-20261120-102812.json"
+  ],
+  "sourceAndPreservationAudit": "second-reader-exact-amendment-audit.json",
+  "applied": false
+}

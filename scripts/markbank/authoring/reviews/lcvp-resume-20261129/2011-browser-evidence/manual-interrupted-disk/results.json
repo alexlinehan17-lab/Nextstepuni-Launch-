@@ -1,0 +1,555 @@
+{
+  "selected": [
+    "lcvp-2011-cl-a1",
+    "lcvp-2011-cl-a6",
+    "lcvp-2011-cl-b1",
+    "lcvp-2011-cl-b2i",
+    "lcvp-2011-cl-b2ii",
+    "lcvp-2011-cl-b3i",
+    "lcvp-2011-cl-b3ii",
+    "lcvp-2011-cl-b3iii",
+    "lcvp-2011-cl-c1a",
+    "lcvp-2011-cl-c1b",
+    "lcvp-2011-cl-c2b",
+    "lcvp-2011-cl-c3a",
+    "lcvp-2011-cl-c3d",
+    "lcvp-2011-cl-c4d",
+    "lcvp-2011-cl-c5c",
+    "lcvp-2011-cl-c6a"
+  ],
+  "results": [
+    {
+      "id": "lcvp-2011-cl-a1",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        3
+      ],
+      "changedCard": false,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 1,
+      "grade": {
+        "cardId": "lcvp-2011-cl-a1",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2011-cl-a6",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        5
+      ],
+      "changedCard": false,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Why does ‘HELP IRELAND’ encourage young people to act as volunteers in their organisations? 0m of 4m Complete printed support notes and allocation: 1. Young people are energetic/enthusiastic. Clients find them uplifting and optimistic. 2. They have many areas/practical aspects in which they can work e.g. helping in the hostels/the coffee shop/soup runs/generally interacting with clients. 2 @ 2m (1 + 1) Response 1 0 1 2 Response 2 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 4,
+      "grade": {
+        "cardId": "lcvp-2011-cl-a6",
+        "grade": "got",
+        "marksClaimed": 4,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2011-cl-b1",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        8
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "State and explain three enterprising characteristics/skills shown by Sara. 0m of 3m Explain the same three chosen characteristics. No repetition. Complete printed support notes and allocation: 1. Innovative/Creative: She has come up with new ideas or found ways to improve existing ideas. 2. Motivated: She is a self starter/enthuastic to get going. She wants to give herself personal satisfaction. 3. Realistic: She knows what needs to be done without being too overly ambitious. 4. Risktaker: She i",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "descriptions",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "descriptions",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "descriptions",
+          "partId": "response-3",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 6,
+      "grade": {
+        "cardId": "lcvp-2011-cl-b1",
+        "grade": "got",
+        "marksClaimed": 6,
+        "marksAvailable": 6
+      },
+      "printedMarks": 6,
+      "expectedNumericMarks": 6,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2011-cl-b2i",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        8
+      ],
+      "changedCard": false,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 4,
+      "grade": {
+        "cardId": "lcvp-2011-cl-b2i",
+        "grade": "got",
+        "marksClaimed": 4,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2011-cl-b2ii",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        8
+      ],
+      "changedCard": false,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Sara will be running this business on her own (sole trader). What impact will Information and Communications Technology (ICT) have on Sweet Dreams? 0m of 8m No marks for headings. No repetition of points. Preserve all six full ICT pools and their examples. Complete printed support notes and allocation: Impact of ICT 1. Internet/ Email/ Website/Social networking sites Website to advertise the products/take orders. To check out what competitors are doing. Online payment(paypal) To do market resear",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 2
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 2
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-4",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 8,
+      "grade": {
+        "cardId": "lcvp-2011-cl-b2ii",
+        "grade": "got",
+        "marksClaimed": 8,
+        "marksAvailable": 8
+      },
+      "printedMarks": 8,
+      "expectedNumericMarks": 8,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2011-cl-b3i",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        8
+      ],
+      "changedCard": false,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 4,
+      "grade": {
+        "cardId": "lcvp-2011-cl-b3i",
+        "grade": "got",
+        "marksClaimed": 4,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2011-cl-b3ii",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        8
+      ],
+      "changedCard": false,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Discuss, under relevant headings, the main issues that Sara must consider for in her new enterprise start-up. 0m of 6m No marks for headings. Preserve all seven full start-up issue pools, including each question and example. Complete printed support notes and allocation: 1. Premises/Location Where will she set up? How much rent she has to pay? Will she have renovation/alteration costs? Proximity to market/infrastructure. Is the premises fitted out with equipment? 2. Finances What capital will sh",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 2
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 6,
+      "grade": {
+        "cardId": "lcvp-2011-cl-b3ii",
+        "grade": "got",
+        "marksClaimed": 6,
+        "marksAvailable": 6
+      },
+      "printedMarks": 6,
+      "expectedNumericMarks": 6,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2011-cl-b3iii",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        8
+      ],
+      "changedCard": false,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "The scheme prints no answer for this part. Any relevant comment to the case study: two marks. No model answer or intermediate mark is printed. Complete printed support notes and allocation: Any relevant comment to the case study. 2m 0 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2011-cl-b3iii",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2011-cl-c1a",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        14
+      ],
+      "changedCard": false,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "The scheme prints no answer for this part. Complete printed support notes and allocation: Any career mentioned 1m 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 1,
+      "grade": {
+        "cardId": "lcvp-2011-cl-c1a",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2011-cl-c1b",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "State 0m of 3m Three distinct skills, one mark each. The three printed examples end with Etc.; they are examples rather than three compulsory answers. Complete printed support notes and allocation: 1. Teamwork skills 2. Communication skills 3. Confidence Etc. State 1m Explain 1m 3 @ 2m (1 +1) Response 1 0 1 Response 2 0 1 Response 3 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "characteristics",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "characteristics",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "characteristics",
+          "partId": "response-3",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-3",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 6,
+      "grade": {
+        "cardId": "lcvp-2011-cl-c1b",
+        "grade": "got",
+        "marksClaimed": 6,
+        "marksAvailable": 6
+      },
+      "printedMarks": 6,
+      "expectedNumericMarks": 6,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2011-cl-c2b",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        17
+      ],
+      "changedCard": false,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 4,
+      "grade": {
+        "cardId": "lcvp-2011-cl-c2b",
+        "grade": "got",
+        "marksClaimed": 4,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2011-cl-c3a",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        20
+      ],
+      "changedCard": false,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 1,
+      "grade": {
+        "cardId": "lcvp-2011-cl-c3a",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "originals": {
+    "paper-trail-corpus/exampapers/2011/LC462CLP000EV.pdf": "29ae5c3837408a0de0881d46a6871d1e0f1dae7c4915049becba3a43537570e4"
+  },
+  "blocked": [
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2011/LC462CLP031EV.mp4",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2011/LC462CLP031EV.mp4",
+      "reason": "SEC access and recording downloads disabled for this check"
+    }
+  ],
+  "recordingPlaybackChecked": false,
+  "physicalDeviceChecked": false
+}

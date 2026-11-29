@@ -1,0 +1,1523 @@
+{
+  "recordedAt": "2026-11-19T19:35:07.271502+00:00",
+  "mainCommit": "21f14aa243a10a9ff2d4d3520ef4b24b6d0825a8",
+  "method": "R1 evidence agreement only. Require exactly one common content heading independently in the card crosswalk, pre-existing main Atlas listing and recorded first reading. Multiple Atlas headings are not collapsed to a matching intersection.",
+  "exposure": "The reviewer authored the 2014 first reading and saw the parent’s six initial 2013 choices. This is an automatic evidence comparison, not an independent second source reading.",
+  "mainSources": [
+    {
+      "path": "data/examTopics/registry.ts",
+      "commit": "21f14aa243a10a9ff2d4d3520ef4b24b6d0825a8",
+      "gitBlob": "9fa57a48155063d7c2a99d46332fccfb779254e3",
+      "sha256": "81d8ce4e52b364e9ec982b25b5d5d580a412a7e38663af23d9496540bbc90eeb"
+    },
+    {
+      "path": "data/examTopics/link-modules.json",
+      "commit": "21f14aa243a10a9ff2d4d3520ef4b24b6d0825a8",
+      "gitBlob": "5100681b6b8302cc6ba072d164a71e594598235f",
+      "sha256": "3857cadc55c9273b80f8aed04652012f1e123016647476cab60322fdf4c64cf3"
+    },
+    {
+      "path": "data/examTopics/link-modules-local-crosswalk.json",
+      "commit": "21f14aa243a10a9ff2d4d3520ef4b24b6d0825a8",
+      "gitBlob": "3ab5aa85026cc8397ae8382926f92089a7feb4d8",
+      "sha256": "f67346a0124cb8763a11c9b55874548c9d62326da50f80e35e5148a466469758"
+    },
+    {
+      "path": "scripts/paper-trail/topic-tags/tags/link-modules.json",
+      "commit": "21f14aa243a10a9ff2d4d3520ef4b24b6d0825a8",
+      "gitBlob": "803d01b67134e4c5d05e6c3818b22d44843d3712",
+      "sha256": "056357f8bc49e4aaab5852ec8f90a4bf7db866b893ecd4c6d149099ee4c63568"
+    }
+  ],
+  "candidateSources": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/scripts/markbank/authored/lcvp.json",
+      "sha256": "ec9b66c7f8df202949e864e01908503a43b94be73d5b5681b825fb60e6c30df6"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2013-source-reading/proposed-authored-cards.json",
+      "sha256": "873162dad707b5e62b48b623194a693c433ff710c1e1e90d6ca38204ca2dc96b"
+    }
+  ],
+  "firstReadingSources": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-release/45-new-ask-filing-handoff.json",
+      "sha256": "acf404ed5a873c9b7934d8fa8d8b99d7731e2f42da9dab5791647246e0ac24bc"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2013-source-reading/first-topic-proposals.json",
+      "sha256": "e248c636a19a156a45ad2d08d8152471dc5adb325b4abb24e85ae689786097b4"
+    }
+  ],
+  "summary": {
+    "r1": 21,
+    "followup": 5,
+    "byYear": {
+      "2014": {
+        "r1": 20,
+        "followup": 0
+      },
+      "2013": {
+        "r1": 1,
+        "followup": 5
+      }
+    }
+  },
+  "items": [
+    {
+      "cardId": "lcvp-2014-cl-c1a",
+      "year": 2014,
+      "printedQuestion": "Section C Q1",
+      "oldAtlasPhysicalId": "12",
+      "firstReaderHeadingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "internalTopicId": "lcvp-link-modules-0-2",
+      "internalCrosswalkAll": [
+        "link-modules-common-1-career-investigation",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "12",
+        "primary": "lcvp-link-modules-0-2"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-1-career-investigation",
+          "heading": "2014 - Section C - Question 1",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "12"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "Name the career you investigated as part of your LCVP Link Modules.",
+      "stem": "Career Investigation introduces the skills of research and planning.",
+      "sourcePages": [
+        14
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c1b",
+      "year": 2014,
+      "printedQuestion": "Section C Q1",
+      "oldAtlasPhysicalId": "12",
+      "firstReaderHeadingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "internalTopicId": "lcvp-link-modules-0-2",
+      "internalCrosswalkAll": [
+        "link-modules-common-1-career-investigation",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "12",
+        "primary": "lcvp-link-modules-0-2"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-1-career-investigation",
+          "heading": "2014 - Section C - Question 1",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "12"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "As part of your Career Investigation you interviewed a person working in this career area. Explain how you prepared for this interview.",
+      "stem": "Career Investigation introduces the skills of research and planning. Name the career you investigated as part of your LCVP Link Modules.",
+      "sourcePages": [
+        14
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c1d",
+      "year": 2014,
+      "printedQuestion": "Section C Q1",
+      "oldAtlasPhysicalId": "12",
+      "firstReaderHeadingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "internalTopicId": "lcvp-link-modules-0-2",
+      "internalCrosswalkAll": [
+        "link-modules-common-1-career-investigation",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "12",
+        "primary": "lcvp-link-modules-0-2"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-1-career-investigation",
+          "heading": "2014 - Section C - Question 1",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "12"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "Evaluate the different methods of research used in your Career Investigation.",
+      "stem": "Career Investigation introduces the skills of research and planning. Name the career you investigated as part of your LCVP Link Modules.",
+      "sourcePages": [
+        16
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c2b",
+      "year": 2014,
+      "printedQuestion": "Section C Q2",
+      "oldAtlasPhysicalId": "13",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-1",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-local-business-enterprises",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "13",
+        "primary": "lcvp-link-modules-1-1"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-2-local-business-enterprises",
+          "heading": "2014 - Section C - Question 2",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "13"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "Outline the benefits to an LCVP class of visiting a local business.",
+      "stem": "A visit out to a local business is a valuable learning experience for LCVP students. Name the business your LCVP class visited. Outline the type of work carried out by this business.",
+      "sourcePages": [
+        17
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c2d",
+      "year": 2014,
+      "printedQuestion": "Section C Q2",
+      "oldAtlasPhysicalId": "13",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-1",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-local-business-enterprises",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "13",
+        "primary": "lcvp-link-modules-1-1"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-2-local-business-enterprises",
+          "heading": "2014 - Section C - Question 2",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "13"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "Describe the steps the business owner/manager can take to ensure the LCVP student visit is a success.",
+      "stem": "A visit out to a local business is a valuable learning experience for LCVP students. Name the business your LCVP class visited. Outline the type of work carried out by this business.",
+      "sourcePages": [
+        19
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c3a",
+      "year": 2014,
+      "printedQuestion": "Section C Q3",
+      "oldAtlasPhysicalId": "14",
+      "firstReaderHeadingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "internalTopicId": "lcvp-link-modules-0-0",
+      "internalCrosswalkAll": [
+        "link-modules-common-1-introduction-to-working-life",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "14",
+        "primary": "lcvp-link-modules-0-0"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-1-introduction-to-working-life",
+          "heading": "2014 - Section C - Question 3",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "14"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "Explain what is meant by the term ‘Upskilling’.",
+      "stem": "Upskilling, JobBridge and Teamwork are part of modern working life.",
+      "sourcePages": [
+        20
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c3b",
+      "year": 2014,
+      "printedQuestion": "Section C Q3",
+      "oldAtlasPhysicalId": "14",
+      "firstReaderHeadingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "internalTopicId": "lcvp-link-modules-0-0",
+      "internalCrosswalkAll": [
+        "link-modules-common-1-introduction-to-working-life",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "14",
+        "primary": "lcvp-link-modules-0-0"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-1-introduction-to-working-life",
+          "heading": "2014 - Section C - Question 3",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "14"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "Outline the reasons why it is important for a worker to engage in upskilling.",
+      "stem": "Upskilling, JobBridge and Teamwork are part of modern working life.",
+      "sourcePages": [
+        20
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c3c",
+      "year": 2014,
+      "printedQuestion": "Section C Q3",
+      "oldAtlasPhysicalId": "14",
+      "firstReaderHeadingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "internalTopicId": "lcvp-link-modules-0-0",
+      "internalCrosswalkAll": [
+        "link-modules-common-1-introduction-to-working-life",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "14",
+        "primary": "lcvp-link-modules-0-0"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-1-introduction-to-working-life",
+          "heading": "2014 - Section C - Question 3",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "14"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "‘JobBridge, the National Internship Scheme, provides work experience opportunities for unemployed people’. Explain the benefits for a job seeker of participating in the ‘JobBridge’ scheme.",
+      "stem": "Upskilling, JobBridge and Teamwork are part of modern working life.",
+      "sourcePages": [
+        21
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c3d",
+      "year": 2014,
+      "printedQuestion": "Section C Q3",
+      "oldAtlasPhysicalId": "14",
+      "firstReaderHeadingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "internalTopicId": "lcvp-link-modules-0-0",
+      "internalCrosswalkAll": [
+        "link-modules-common-1-introduction-to-working-life",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "14",
+        "primary": "lcvp-link-modules-0-0"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-1-introduction-to-working-life",
+          "heading": "2014 - Section C - Question 3",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "14"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "Describe the ways in which an employer can ensure effective teamwork in his/her organisation.",
+      "stem": "Upskilling, JobBridge and Teamwork are part of modern working life.",
+      "sourcePages": [
+        22
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c4a",
+      "year": 2014,
+      "printedQuestion": "Section C Q4",
+      "oldAtlasPhysicalId": "15",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-3",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-an-enterprise-activity",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "15",
+        "primary": "lcvp-link-modules-1-3"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-2-an-enterprise-activity",
+          "heading": "2014 - Section C - Question 4",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "15"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "Draft the agenda for the first meeting held to plan this activity.",
+      "stem": "Your LCVP class has decided to run a mini company making plant pot holders.",
+      "sourcePages": [
+        23
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c4b",
+      "year": 2014,
+      "printedQuestion": "Section C Q4",
+      "oldAtlasPhysicalId": "15",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-3",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-an-enterprise-activity",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "15",
+        "primary": "lcvp-link-modules-1-3"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-2-an-enterprise-activity",
+          "heading": "2014 - Section C - Question 4",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "15"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "An Action Plan will help ensure the success of this activity. Outline the benefits of having an Action Plan for this activity.",
+      "stem": "Your LCVP class has decided to run a mini company making plant pot holders.",
+      "sourcePages": [
+        23
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c5b",
+      "year": 2014,
+      "printedQuestion": "Section C Q5",
+      "oldAtlasPhysicalId": "16",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-2",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "16",
+        "primary": "lcvp-link-modules-1-2"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-2-local-voluntarycommunity-enterprises",
+          "heading": "2014 - Section C - Question 5",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "16"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "A young person wishes to engage in volunteering. Outline the factors must be considered when choosing an organisation to volunteer with.",
+      "stem": "Voluntary groups/organisations carry out important work in local communities. Name a voluntary group/organisation that operates in your locality. Outline the type of work carried out by this voluntary group/organisation.",
+      "sourcePages": [
+        26
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c5ci",
+      "year": 2014,
+      "printedQuestion": "Section C Q5",
+      "oldAtlasPhysicalId": "16",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-2",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "16",
+        "primary": "lcvp-link-modules-1-2"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-2-local-voluntarycommunity-enterprises",
+          "heading": "2014 - Section C - Question 5",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "16"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "Voluntary groups/organisations should carry out a SWOT analysis. Explain why a SWOT analysis is beneficial to a voluntary group/organisation.",
+      "stem": "Voluntary groups/organisations carry out important work in local communities. Name a voluntary group/organisation that operates in your locality. Outline the type of work carried out by this voluntary group/organisation.",
+      "sourcePages": [
+        27
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c5cii",
+      "year": 2014,
+      "printedQuestion": "Section C Q5",
+      "oldAtlasPhysicalId": "16",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-2",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "16",
+        "primary": "lcvp-link-modules-1-2"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-2-local-voluntarycommunity-enterprises",
+          "heading": "2014 - Section C - Question 5",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "16"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "Complete a SWOT analysis of the voluntary group/organisation referred to in part (a).",
+      "stem": "Voluntary groups/organisations carry out important work in local communities. Name a voluntary group/organisation that operates in your locality. Outline the type of work carried out by this voluntary group/organisation.",
+      "sourcePages": [
+        27
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c5di",
+      "year": 2014,
+      "printedQuestion": "Section C Q5",
+      "oldAtlasPhysicalId": "16",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-2",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "16",
+        "primary": "lcvp-link-modules-1-2"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-2-local-voluntarycommunity-enterprises",
+          "heading": "2014 - Section C - Question 5",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "16"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "Describe two ways a local business can support a voluntary group/organisation in its community.",
+      "stem": "Voluntary groups/organisations carry out important work in local communities. Name a voluntary group/organisation that operates in your locality. Outline the type of work carried out by this voluntary group/organisation.",
+      "sourcePages": [
+        28
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c5dii",
+      "year": 2014,
+      "printedQuestion": "Section C Q5",
+      "oldAtlasPhysicalId": "16",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-2",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "16",
+        "primary": "lcvp-link-modules-1-2"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-2-local-voluntarycommunity-enterprises",
+          "heading": "2014 - Section C - Question 5",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "16"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "Analyse the reasons why a business might support a local voluntary group/organisation.",
+      "stem": "Voluntary groups/organisations carry out important work in local communities. Name a voluntary group/organisation that operates in your locality. Outline the type of work carried out by this voluntary group/organisation.",
+      "sourcePages": [
+        28
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c6a",
+      "year": 2014,
+      "printedQuestion": "Section C Q6",
+      "oldAtlasPhysicalId": "17",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-0",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "17",
+        "primary": "lcvp-link-modules-1-0"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-2-enterprise-skills",
+          "heading": "2014 - Section C - Question 6",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "17"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "State and explain four personal characteristics of an entrepreneur.",
+      "stem": "Enterprise",
+      "sourcePages": [
+        29
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c6b",
+      "year": 2014,
+      "printedQuestion": "Section C Q6",
+      "oldAtlasPhysicalId": "17",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-0",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "17",
+        "primary": "lcvp-link-modules-1-0"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-2-enterprise-skills",
+          "heading": "2014 - Section C - Question 6",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "17"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "Discuss three benefits entrepreneurs bring to society.",
+      "stem": "Enterprise",
+      "sourcePages": [
+        29
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c6c",
+      "year": 2014,
+      "printedQuestion": "Section C Q6",
+      "oldAtlasPhysicalId": "17",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-0",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "17",
+        "primary": "lcvp-link-modules-1-0"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-2-enterprise-skills",
+          "heading": "2014 - Section C - Question 6",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "17"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "Describe three possible problems that an entrepreneur may face when starting a business for the first time.",
+      "stem": "Enterprise",
+      "sourcePages": [
+        30
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2014-cl-c6d",
+      "year": 2014,
+      "printedQuestion": "Section C Q6",
+      "oldAtlasPhysicalId": "17",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-0",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "17",
+        "primary": "lcvp-link-modules-1-0"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-2-enterprise-skills",
+          "heading": "2014 - Section C - Question 6",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2014,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "17"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "Explain how the role of an entrepreneur differs from that of a manager in a business.",
+      "stem": "Enterprise",
+      "sourcePages": [
+        31
+      ],
+      "schemePages": null,
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2013-cl-c3a",
+      "year": 2013,
+      "printedQuestion": "Section C Q3",
+      "oldAtlasPhysicalId": "14",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-2",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-1-work-placement"
+      ],
+      "atlasMethod": "Pre-existing registry content fallback from old canonical tags; no explicit reference association exists.",
+      "oldAtlasTag": {
+        "n": "14",
+        "primary": "lcvp-link-modules-1-4"
+      },
+      "referenceAssociations": [],
+      "method": "third-reader-follow-up-required",
+      "questionText": "Outline the benefits of recreational facilities and organised activities for teenagers in local areas.",
+      "stem": "My Own Place activity is a valuable way to learn about your local area.",
+      "sourcePages": [
+        20
+      ],
+      "schemePages": [
+        12
+      ],
+      "rows": [
+        {
+          "id": "responses",
+          "kind": "anyN",
+          "verbatim": "Outline the benefits of recreational facilities and organised activities for teenagers in local areas.",
+          "marks": 4,
+          "openList": true,
+          "group": {
+            "claimMax": 2,
+            "perOption": 2,
+            "options": [
+              "Young people will not get into trouble/antisocial behaviour.",
+              "Training/personal development aspect/positive use of their time, from the activities which is good.",
+              "It is good for the young people to socialise outside home/school/social aspect.",
+              "It allows young people who live in different areas/go to different schools to meet and get to know each other.",
+              "It is cheaper on families than young people looking for money to go out etc.",
+              "They will be positive towards their area so they may come up with ideas to improve it.",
+              "Better physical/mental health."
+            ]
+          },
+          "contextNote": "The scheme gives 2 responses 2 or 0 marks each. Keep all original alternatives."
+        }
+      ]
+    },
+    {
+      "cardId": "lcvp-2013-cl-c3b",
+      "year": 2013,
+      "printedQuestion": "Section C Q3",
+      "oldAtlasPhysicalId": "14",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-0",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-1-work-placement"
+      ],
+      "atlasMethod": "Pre-existing registry content fallback from old canonical tags; no explicit reference association exists.",
+      "oldAtlasTag": {
+        "n": "14",
+        "primary": "lcvp-link-modules-1-4"
+      },
+      "referenceAssociations": [],
+      "method": "third-reader-follow-up-required",
+      "questionText": "The accompanying graph shows the results of part of a survey of teenagers about their preferred choice of recreational facilities in a small town. Explain the steps involved in the successful completion of a survey.",
+      "stem": "My Own Place activity is a valuable way to learn about your local area.",
+      "sourcePages": [
+        20
+      ],
+      "schemePages": [
+        12
+      ],
+      "rows": [
+        {
+          "id": "responses",
+          "kind": "criterion",
+          "verbatim": "The accompanying graph shows the results of part of a survey of teenagers preferred choice of recreational facilities in a small town. Explain the steps involved in the successful completion of a survey.",
+          "marks": 6,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "contextNote": "The scheme gives 3 responses 2 marks each in printed one-mark components. Keep each response distinct and credit it only once. Complete original guidance: Be clear on what information is required/clear instruction/good layout. | Decide on your target audience/group. | Prepare clear questions that are quick and easy to answer/variety of question styles. Do not have too many questions in the survey/no personal/biased/leading questions. | Decide when and where you want to carry out the survey. | Decide how you are going to gather/count the results. Make sure that all the class know how to collate the results/record the results accurately | Present the results in a clear manner. | Use the results to inform action/analyse results",
+          "parts": [
+            {
+              "id": "response-1",
+              "verbatim": "Response 1",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-2",
+              "verbatim": "Response 2",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-3",
+              "verbatim": "Response 3",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cardId": "lcvp-2013-cl-c3c",
+      "year": 2013,
+      "printedQuestion": "Section C Q3",
+      "oldAtlasPhysicalId": "14",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-2",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-1-work-placement"
+      ],
+      "atlasMethod": "Pre-existing registry content fallback from old canonical tags; no explicit reference association exists.",
+      "oldAtlasTag": {
+        "n": "14",
+        "primary": "lcvp-link-modules-1-4"
+      },
+      "referenceAssociations": [],
+      "method": "third-reader-follow-up-required",
+      "questionText": "Name a voluntary organisation or a community enterprise in your local area.",
+      "stem": "My Own Place activity is a valuable way to learn about your local area.",
+      "sourcePages": [
+        21
+      ],
+      "schemePages": [
+        13
+      ],
+      "rows": [
+        {
+          "id": "name",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "contextNote": "Name of organisation. 1m. No particular organisation is printed.",
+          "unprinted": true
+        }
+      ]
+    },
+    {
+      "cardId": "lcvp-2013-cl-c3c-2",
+      "year": 2013,
+      "printedQuestion": "Section C Q3",
+      "oldAtlasPhysicalId": "14",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-2",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-1-work-placement"
+      ],
+      "atlasMethod": "Pre-existing registry content fallback from old canonical tags; no explicit reference association exists.",
+      "oldAtlasTag": {
+        "n": "14",
+        "primary": "lcvp-link-modules-1-4"
+      },
+      "referenceAssociations": [],
+      "method": "third-reader-follow-up-required",
+      "questionText": "Write a detailed account of the above body under four relevant headings.",
+      "stem": "My Own Place activity is a valuable way to learn about your local area. Name a voluntary organisation or a community enterprise in your local area.",
+      "sourcePages": [
+        21
+      ],
+      "schemePages": [
+        13
+      ],
+      "rows": [
+        {
+          "id": "account",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 8,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "contextNote": "The scheme gives 4 @ 2m (1 + 1). No Marks for headings. Use the same organisation selected in the first ask and four relevant headings. No chosen-organisation account is printed. Complete original guidance: Outline of activity/Aims and Objectives. What the organisation does. Who they help. Why they were set up. | History of the organisation. | Finances and Fundraising. How they are financed? Fundraising activities. Problems with finance/recession. | Staffing/Volunteers What staff are needed? How they are recruited? Training offered. Benefit of working in the organisation. | Marketing and Promotion How they get publicity? | Development Plans and Future Plans",
+          "parts": [
+            {
+              "id": "response-1",
+              "verbatim": "Response 1",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-2",
+              "verbatim": "Response 2",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-3",
+              "verbatim": "Response 3",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-4",
+              "verbatim": "Response 4",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            }
+          ],
+          "unprinted": true
+        }
+      ]
+    },
+    {
+      "cardId": "lcvp-2013-cl-c5c",
+      "year": 2013,
+      "printedQuestion": "Section C Q5",
+      "oldAtlasPhysicalId": "16",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-3",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-an-enterprise-activity",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "atlasMethod": "Pre-existing official-question heading associations (reference audit and local target agree).",
+      "oldAtlasTag": {
+        "n": "16",
+        "primary": "lcvp-link-modules-1-3"
+      },
+      "referenceAssociations": [
+        {
+          "topicId": "link-modules-common-2-an-enterprise-activity",
+          "heading": "2013 - Section C - Question 5",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2013,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "16"
+            }
+          ]
+        }
+      ],
+      "method": "r1",
+      "questionText": "Draft the Resources and Costs (financial) section of an Action Plan using the information provided. • 200 items sold at €5 each • sponsorship €100 • advertising €75 • raw materials €300 • telephone calls €8.50 • stationery €18",
+      "stem": "As part of the Leaving Certificate Vocational Programme you are required to organise a class enterprise activity.",
+      "sourcePages": [
+        27
+      ],
+      "schemePages": [
+        15
+      ],
+      "rows": null
+    },
+    {
+      "cardId": "lcvp-2013-cl-c6c",
+      "year": 2013,
+      "printedQuestion": "Section C Q6",
+      "oldAtlasPhysicalId": "17",
+      "firstReaderHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "internalTopicId": "lcvp-link-modules-1-0",
+      "internalCrosswalkAll": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-audio-visual",
+        "link-modules-common-case-study"
+      ],
+      "internalContentHeadings": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "preExistingAtlasHeadings": [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "atlasMethod": "Pre-existing registry content fallback from old canonical tags; no explicit reference association exists.",
+      "oldAtlasTag": {
+        "n": "17",
+        "primary": "lcvp-link-modules-1-1",
+        "secondary": "lcvp-link-modules-1-0"
+      },
+      "referenceAssociations": [],
+      "method": "third-reader-follow-up-required",
+      "questionText": "Draft an email to the manager of a local business/community organisation inviting him/her to speak to the LCVP class.",
+      "stem": "Visitors into the classroom are a valuable way of learning about local businesses/community organisations.",
+      "sourcePages": [
+        30
+      ],
+      "schemePages": [
+        17
+      ],
+      "rows": [
+        {
+          "id": "email-1",
+          "kind": "point",
+          "verbatim": "To",
+          "marks": 1,
+          "contextNote": "Complete original email and printed marking directions:\nTo: \nEmail address \nSubject: \nClass visit. \nDear Ms ................ \nI am writing on behalf of my 5th year class in .................... School.  As part of our Link Modules \ncourse we want to learn about .................... \nWe would like to invite you to speak to our class on the work \nof your organisation.  We have a double class on Tuesday \nNovember 15th at 2:30pm.  There are 30 students in the class.  \nIf this time and date do not suit you we can arrange an \nalternative. \nI look forward to hearing from you. \nYours sincerely, \nMark Smith  \n5th year LCVP Student. \n\nSummary of Marks \nTo \n   1m \nSubject Line \n1m \nOpening \n1m \nPurpose of email \n1m \nArrangements \n1m \nClosing \n1m \nNeatness/Presentation/Layout 1m \nTotal \n7m"
+        },
+        {
+          "id": "email-2",
+          "kind": "point",
+          "verbatim": "Subject Line",
+          "marks": 1
+        },
+        {
+          "id": "email-3",
+          "kind": "point",
+          "verbatim": "Opening",
+          "marks": 1
+        },
+        {
+          "id": "email-4",
+          "kind": "point",
+          "verbatim": "Purpose of email",
+          "marks": 1
+        },
+        {
+          "id": "email-5",
+          "kind": "point",
+          "verbatim": "Arrangements",
+          "marks": 1
+        },
+        {
+          "id": "email-6",
+          "kind": "point",
+          "verbatim": "Closing",
+          "marks": 1
+        },
+        {
+          "id": "email-7",
+          "kind": "point",
+          "verbatim": "Neatness/Presentation/Layout",
+          "marks": 1
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "No newly generated lane crosswalk or topic tags are used as Atlas corroboration.",
+    "The pre-existing Atlas often groups a whole question; r1 is used only for exact single-heading agreement under CARD-STANDARD section9.",
+    "No canonical filing or production source has been changed."
+  ]
+}

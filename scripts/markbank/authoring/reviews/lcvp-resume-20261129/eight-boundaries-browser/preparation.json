@@ -1,0 +1,31 @@
+{
+  "main": "510e3d1ad466bbc4ed2cc49c3321f8674efa3646",
+  "sourceFiles": [
+    {
+      "path": "components/MarkBank/SessionScreen.tsx",
+      "localSha256": "7e6fdefb3d1b61f8de145da1e1b851c665e407b3a5f475f2f72cfa73f2e3b600",
+      "mainSha256": "7e6fdefb3d1b61f8de145da1e1b851c665e407b3a5f475f2f72cfa73f2e3b600",
+      "same": true
+    },
+    {
+      "path": "components/PaperTrail/atlasModel.ts",
+      "localSha256": "9122f58fc2a8f7fa59f7ce7c944a463c8888699baf545a0fc86ce856e9817bf9",
+      "mainSha256": "9122f58fc2a8f7fa59f7ce7c944a463c8888699baf545a0fc86ce856e9817bf9",
+      "same": true
+    },
+    {
+      "path": "index.css",
+      "localSha256": "bf968f4d185da50c90b953e09b09aeb82fd54781f4cc4f3bbc448f16dcf6cf96",
+      "mainSha256": "bf968f4d185da50c90b953e09b09aeb82fd54781f4cc4f3bbc448f16dcf6cf96",
+      "same": true
+    }
+  ],
+  "fixture": "../eight-live-boundaries/generated-17.json",
+  "cards": 17,
+  "scenarios": 68,
+  "sourcePDFs": "Original cached PDFs served in place of the exact storage URLs",
+  "SECRequests": "blocked",
+  "recordings": "not downloaded or played",
+  "manualControls": "maximum in light; independent criterion/component zero in dark when present; separate known Select all failure remains open",
+  "scope": "Review of proposed cards only; no canonical filings or live integration"
+}

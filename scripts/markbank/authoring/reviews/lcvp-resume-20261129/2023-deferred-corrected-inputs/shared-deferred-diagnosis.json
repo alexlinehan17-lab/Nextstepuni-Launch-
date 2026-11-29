@@ -1,0 +1,17 @@
+{
+  "diagnosedAt": "2026-11-29T17:29:57.679347+00:00",
+  "mainPin": "a2c2c1025d4682a4aed9a07ec4d8ce8297402199",
+  "buildDeckSha256": "68ee57664a107babbc8f5b7188c420ac6c55da0c70e6a463780f7aec4c2572cf",
+  "failure": "file:///Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/tmp/lcvp-release-review/2023-deferred-corrected-inputs-generator-20261129T172828Z/scripts/markbank/build-deck.mjs:2305\n    throw new Error(`${c.id}: its reviewed source sitting (${reviewedSource.sitting}) disagrees with its id`);\n          ^\n\nError: lcvp-2023-cl-deferred-a1: its reviewed source sitting (deferred) disagrees with its id\n    at file:///Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/tmp/lcvp-release-review/2023-deferred-corrected-inputs-generator-20261129T172828Z/scripts/markbank/build-deck.mjs:2305:11\n    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)\n    at async node:internal/modules/esm/loader:643:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.19.0\n",
+  "sourceSnippet": "const DEFERRED_ID = {\n  economics: /^econ-\\d{4}-(?:hl|ol)-deferred-/,\n  engineering: /^eng-\\d{4}-(?:hl|ol)-deferred-/,\n  history: /^hist-\\d{4}-(?:hl|ol)-deferred-/,\n  spanish: /^es-\\d{4}-(?:hl|ol)-deferred-/,\n  dcg: /^dcg-\\d{4}-(?:hl|ol)-deferred-/,\n  german: /^de-\\d{4}-(?:hl|ol)-deferred-/,\n  biology: /^bio-\\d{4}-(?:hl|ol)-deferred-/,\n  physics: /^phys-\\d{4}-(?:hl|ol)-deferred-/,\n  'home-economics': /^he-\\d{4}-(?:hl|ol)-deferred-/,\n  maths: /^maths-\\d{4}-(?:hl|ol|fl)-deferred-/,\n  music: /^mus-\\d{4}-(?:hl|ol)-deferred-/,\n};\nconst deferredCard = (subjectId, card) =>\n  Boolean(DEFERRED_ID[subjectId]?.test(String(card?.id ?? '')));",
+  "cause": "The shared builder has reviewed deferred sources for LCVP, but its DEFERRED_ID recognizer has no LCVP entry. The recognized reviewed source says deferred while deferredCard(lcvp, card) is false. The first card is rejected before output.",
+  "candidateAffected": "lcvp-2023-cl-deferred-a1; all deferred LCVP IDs use the same family",
+  "coordinatorProposal": {
+    "file": "scripts/markbank/build-deck.mjs",
+    "addition": "lcvp: /^lcvp-\\d{4}-cl-deferred-/,",
+    "requiredProof": "Coordinator-owned shared fix: every other subject byte-identical; deferred LCVP source binding and missing-transcript rejection remain strict."
+  },
+  "sharedCodeChanged": false,
+  "builderPassClaimed": false,
+  "candidateChangedToBypassFailure": false
+}

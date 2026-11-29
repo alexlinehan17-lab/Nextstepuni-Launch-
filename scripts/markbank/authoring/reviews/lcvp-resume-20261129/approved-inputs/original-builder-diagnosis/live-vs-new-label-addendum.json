@@ -1,0 +1,35 @@
+{
+  "at": "2026-11-20T11:49:44.735359+00:00",
+  "reviewer": "Codex second reader /root/russian_independent_review",
+  "observedOriginMain": "c369eabcd0156424cf604783dd399d0c5cf64fd2",
+  "mainAuthoredSha256": "fffce0f1e7d347efc6835510377b27cfdc11105d540e8bd416e9556b79ae460f",
+  "mainRuntimeSha256": "ddbace4e97e0b7560bb02e7e11c0db75daff5c1325e28b3b4b853e8d896fedba",
+  "exactFourCardDraftSha256": "8d40d97baa607150d2f799b6650ff5dff8ee34ed5136b17a95e298d8cfb6ec4a",
+  "scope": "Separate classification addendum; frozen20 diagnosis, original approvals and four-label draft unchanged. No approval request or application.",
+  "cards": [
+    {
+      "id": "lcvp-2023-cl-c4d",
+      "authoredLive": true,
+      "runtimeLive": true,
+      "classification": "Existing live card: exact source-label amendment review required"
+    },
+    {
+      "id": "lcvp-2024-cl-c3d-2",
+      "authoredLive": false,
+      "runtimeLive": false,
+      "classification": "New ID absent from main: implementation source-label correction, retaining immutable original approved packet; no new live-card change"
+    },
+    {
+      "id": "lcvp-2022-cl-c7c-2",
+      "authoredLive": false,
+      "runtimeLive": false,
+      "classification": "New ID absent from main: implementation source-label correction, retaining immutable original approved packet; no new live-card change"
+    },
+    {
+      "id": "lcvp-2018-cl-c2d",
+      "authoredLive": true,
+      "runtimeLive": true,
+      "classification": "Existing live card: exact source-label amendment review required"
+    }
+  ]
+}

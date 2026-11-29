@@ -1,0 +1,612 @@
+[
+  {
+    "id": "lcvp-2021-cl-c2a",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-3",
+    "conceptId": "c2a",
+    "level": "common",
+    "year": 2021,
+    "section": "C",
+    "questionRef": "2021 CL Section C Q2(a)(i)",
+    "questionText": "(i) Identify an employer/placement where you would like to do work experience.",
+    "stem": "Work experience/shadowing is an important first step into the world of work.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Printed criterion: Name of employer/placement. Printed allocation: Name of employer/placement     2 marks. The source gives marking criteria but no personal answer. No personal example is supplied."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2021 allocation for printed part (i)."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        21
+      ],
+      "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2021-cl-c2aii",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-3",
+    "conceptId": "c2aii",
+    "level": "common",
+    "year": 2021,
+    "section": "C",
+    "questionRef": "2021 CL Section C Q2(a)(ii)",
+    "questionText": "(ii) List two reasons why you chose this employer to carry out your work experience/ shadowing.",
+    "stem": "Work experience/shadowing is an important first step into the world of work.\n(i) Identify an employer/placement where you would like to do work experience.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Printed criterion: Two valid reasons. Printed allocation: Two valid reasons     2 x 1 mark. Both reasons must concern the same employer/placement selected in (i). The source gives marking criteria but no personal answer. No personal example is supplied.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2021 allocation for printed part (ii)."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        21
+      ],
+      "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2022-cl-c2a",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "c2a",
+    "level": "common",
+    "year": 2022,
+    "section": "C",
+    "questionRef": "2022 CL Section C Q2(a)(i)",
+    "questionText": "(i) Name the career you would like to investigate.",
+    "stem": "A career investigation is useful when making a choice about your future career.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 1,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "unprinted": true,
+        "contextNote": "Printed criterion: One valid career. Printed allocation: One valid career     1 mark. The source gives marking criteria but no personal answer. No personal example is supplied."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2022 allocation for printed part (i)."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        21
+      ],
+      "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2022-cl-c2aii",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "c2aii",
+    "level": "common",
+    "year": 2022,
+    "section": "C",
+    "questionRef": "2022 CL Section C Q2(a)(ii)",
+    "questionText": "(ii) Outline three duties that would be involved in the above named career.",
+    "stem": "A career investigation is useful when making a choice about your future career.\n(i) Name the career you would like to investigate.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "unprinted": true,
+        "contextNote": "Printed criterion: Three relevant duties. Printed allocation: Three relevant duties     3 marks (3 x 1m). All three duties concern the career selected in (i). The source gives marking criteria but no personal answer. No personal example is supplied.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2022 allocation for printed part (ii)."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        21
+      ],
+      "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c2a",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "c2a",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q2(a)(i)",
+    "questionText": "(i) Name the business enterprise you invited to your school.",
+    "stem": "Your Link Modules class is organising a visit in from a business enterprise.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Printed criterion: Name of any business. Printed allocation: Name of any business     2 mark (0/2). The source gives marking criteria but no personal answer. No personal example is supplied."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2024 allocation for printed part (i)."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        19
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c2aii",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "c2aii",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q2(a)(ii)",
+    "questionText": "(ii) Explain why you chose to invite this business to your school.",
+    "stem": "Your Link Modules class is organising a visit in from a business enterprise.\n(i) Name the business enterprise you invited to your school.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Printed criterion: Any valid reason. Printed allocation: Any valid reason     2 marks (0/2). The reason concerns the same business enterprise invited to school in (i). The source gives marking criteria but no personal answer. No personal example is supplied."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2024 allocation for printed part (ii)."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        19
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c7ai",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "c7ai",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q7(a)(i)",
+    "questionText": "(i) Name one LCVP team activity in which you participated.",
+    "stem": "Teamwork is an important part of any enterprise.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Printed criterion: Name of the activity. Printed allocation: Name of the activity     2 marks (0/2). The source gives marking criteria but no personal answer. No personal example is supplied."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2024 allocation for printed part (i)."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        34
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c7aii",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "brief-overview-role-activity",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q7(a)(ii)",
+    "questionText": "(ii) Give a brief overview of your role in this activity.",
+    "stem": "Teamwork is an important part of any enterprise.\n(i) Name one LCVP team activity in which you participated.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Printed criterion: Brief explanation of the role. Printed allocation: Brief explanation of the role     2 marks (0/2). The student’s role must be in the same LCVP team activity selected in (i). The source gives marking criteria but no personal answer. No personal example is supplied."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2024 allocation for printed part (ii)."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        34
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2025-cl-c2a",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "c2a",
+    "level": "common",
+    "year": 2025,
+    "section": "C",
+    "questionRef": "2025 CL Section C Q2(a)(i)",
+    "questionText": "(i) Name two Leaving Certificate subjects you are studying.",
+    "stem": "You have been asked to complete an investigation on a career of your choice.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Printed criterion: Two subjects. Printed allocation: (i) Two subjects     2 marks     2@1m. The source gives marking criteria but no personal answer. No personal example is supplied.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2025 allocation for printed part (i)."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        19
+      ],
+      "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2025-cl-c2aii",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-3",
+    "conceptId": "c2aii",
+    "level": "common",
+    "year": 2025,
+    "section": "C",
+    "questionRef": "2025 CL Section C Q2(a)(ii)",
+    "questionText": "(ii) Outline how these subjects have helped in completing your work experience.",
+    "stem": "You have been asked to complete an investigation on a career of your choice.\n(i) Name two Leaving Certificate subjects you are studying.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Printed criterion: Outline. Printed allocation: (ii) Outline     2 marks     2@1m. The two one-mark outlines refer to the two Leaving Certificate subjects named in (i), in relation to the student’s work experience. The source gives marking criteria but no personal answer. No personal example is supplied.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2025 allocation for printed part (ii)."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        19
+      ],
+      "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2026-cl-c5a",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "c5a",
+    "level": "common",
+    "year": 2026,
+    "section": "C",
+    "questionRef": "2026 CL Section C Q5(a)(i)",
+    "questionText": "(i) What job would you like to do when you leave school?",
+    "stem": "Career Investigation.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Printed criterion: Any career mentioned. Printed allocation: Any career mentioned     (0/2m). The source gives marking criteria but no personal answer. No personal example is supplied."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2026 allocation for printed part (i)."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        28
+      ],
+      "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2026-cl-c5aii",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "c5aii",
+    "level": "common",
+    "year": 2026,
+    "section": "C",
+    "questionRef": "2026 CL Section C Q5(a)(ii)",
+    "questionText": "(ii) What qualification would help you to achieve this career?",
+    "stem": "Career Investigation.\n(i) What job would you like to do when you leave school?",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Printed criterion: One valid qualification/training. Printed allocation: One valid qualification/training     (0/2m). The qualification/training in (ii) must help achieve the career/job selected in (i). The source gives marking criteria but no personal answer. No personal example is supplied."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2026 allocation for printed part (ii)."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        28
+      ],
+      "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  }
+]

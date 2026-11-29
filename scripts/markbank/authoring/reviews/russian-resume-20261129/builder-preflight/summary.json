@@ -1,0 +1,199 @@
+{
+  "date": "2026-11-29T14:47:47.413392+00:00",
+  "mode": "read-only builders; no save_reviewed, no runtime regeneration, no existing card files written",
+  "results": [
+    {
+      "sitting": "2016-hl",
+      "builtCards": 40,
+      "expectedCards": 40,
+      "savedNoticeNormalization": [
+        "ru-2016-hl-gw"
+      ],
+      "differencesFromReviewedAuthoredCards": [],
+      "missingCards": [],
+      "sourceModuleSha256": "0739001e6d90372caf622eaf2aea077a85bbb8bfbeed3329ea71da6431f52152",
+      "ok": true
+    },
+    {
+      "sitting": "2015-ol",
+      "builtCards": 54,
+      "expectedCards": 54,
+      "savedNoticeNormalization": [
+        "ru-2015-ol-la1",
+        "ru-2015-ol-sa",
+        "ru-2015-ol-ew"
+      ],
+      "differencesFromReviewedAuthoredCards": [],
+      "missingCards": [],
+      "sourceModuleSha256": "9c8d952c5755e831c428811a0812ad43eca69d53e43227c2a7adc859092669eb",
+      "ok": true
+    },
+    {
+      "sitting": "2015-hl",
+      "builtCards": 43,
+      "expectedCards": 43,
+      "savedNoticeNormalization": [
+        "ru-2015-hl-se",
+        "ru-2015-hl-gw"
+      ],
+      "differencesFromReviewedAuthoredCards": [],
+      "missingCards": [],
+      "sourceModuleSha256": "60d1a458d5eab5ffba58ecbe457db1fa61ebe7755eb59944071dca5b7033a9ce",
+      "ok": true
+    },
+    {
+      "sitting": "2014-ol",
+      "builtCards": 50,
+      "expectedCards": 50,
+      "savedNoticeNormalization": [
+        "ru-2014-ol-la1",
+        "ru-2014-ol-sa",
+        "ru-2014-ol-ew"
+      ],
+      "differencesFromReviewedAuthoredCards": [],
+      "missingCards": [],
+      "sourceModuleSha256": "936624446a2fbcd1e023e61ba2641ff9c92f0f62abb2f621a2eb76801f25f7a4",
+      "ok": true
+    },
+    {
+      "sitting": "2014-hl",
+      "builtCards": 40,
+      "expectedCards": 40,
+      "savedNoticeNormalization": [
+        "ru-2014-hl-ca1",
+        "ru-2014-hl-se",
+        "ru-2014-hl-gw"
+      ],
+      "differencesFromReviewedAuthoredCards": [],
+      "missingCards": [],
+      "sourceModuleSha256": "3f93c3a9f982b0f50a098b10b50d999ce637b2f75f6f067a79d414a951593f5d",
+      "ok": true
+    },
+    {
+      "sitting": "2013-ol",
+      "builtCards": 42,
+      "expectedCards": 42,
+      "savedNoticeNormalization": [
+        "ru-2013-ol-ir1-iii",
+        "ru-2013-ol-la1",
+        "ru-2013-ol-sa",
+        "ru-2013-ol-ew"
+      ],
+      "differencesFromReviewedAuthoredCards": [],
+      "missingCards": [],
+      "sourceModuleSha256": "b71325761f6b46b99c08bc17014fb75342a87c324322c290cd5e595dde432224",
+      "ok": true
+    },
+    {
+      "sitting": "2013-hl",
+      "builtCards": 40,
+      "expectedCards": 40,
+      "savedNoticeNormalization": [
+        "ru-2013-hl-ca1",
+        "ru-2013-hl-se",
+        "ru-2013-hl-gw"
+      ],
+      "differencesFromReviewedAuthoredCards": [],
+      "missingCards": [],
+      "sourceModuleSha256": "52e988e8ff5c05f2cd3b0590dad9a7f849e86bf1ef15551af00dd8e4270e82c3",
+      "ok": true
+    },
+    {
+      "sitting": "2012-ol",
+      "builtCards": 42,
+      "expectedCards": 42,
+      "savedNoticeNormalization": [
+        "ru-2012-ol-ir1-iv-a",
+        "ru-2012-ol-ir1-iv-b",
+        "ru-2012-ol-ir1-iv-c",
+        "ru-2012-ol-ir1-iv-d",
+        "ru-2012-ol-la2",
+        "ru-2012-ol-sa",
+        "ru-2012-ol-ew"
+      ],
+      "differencesFromReviewedAuthoredCards": [],
+      "missingCards": [],
+      "sourceModuleSha256": "20bda7993dbc3eec8c54f5cca640b9dc1dd1730b728fea5608d728aca6575750",
+      "ok": true
+    },
+    {
+      "sitting": "2012-hl",
+      "builtCards": 42,
+      "expectedCards": 42,
+      "savedNoticeNormalization": [
+        "ru-2012-hl-la1",
+        "ru-2012-hl-la1-ii",
+        "ru-2012-hl-la1-iii",
+        "ru-2012-hl-ca1",
+        "ru-2012-hl-la2-1",
+        "ru-2012-hl-se",
+        "ru-2012-hl-gw"
+      ],
+      "differencesFromReviewedAuthoredCards": [],
+      "missingCards": [],
+      "sourceModuleSha256": "b1467e367255f1511391c7b54d8758238717bfee6508906bab82f7e47d14d56d",
+      "ok": true
+    },
+    {
+      "sitting": "2011-ol",
+      "builtCards": 42,
+      "expectedCards": 42,
+      "savedNoticeNormalization": [
+        "ru-2011-ol-la2",
+        "ru-2011-ol-sa",
+        "ru-2011-ol-ew"
+      ],
+      "differencesFromReviewedAuthoredCards": [],
+      "missingCards": [],
+      "sourceModuleSha256": "4d0f5a71ced139788812861dde01707a98db08837d9387738c432dffdcf33038",
+      "ok": true
+    },
+    {
+      "sitting": "2011-hl",
+      "builtCards": 39,
+      "expectedCards": 39,
+      "savedNoticeNormalization": [
+        "ru-2011-hl-se"
+      ],
+      "differencesFromReviewedAuthoredCards": [],
+      "missingCards": [],
+      "sourceModuleSha256": "a2fc59e606d5bc3c10590beeef599a13c7e8e77226896cf1910aee1e8994a796",
+      "ok": true
+    },
+    {
+      "sitting": "2010-ol",
+      "builtCards": 42,
+      "expectedCards": 42,
+      "savedNoticeNormalization": [
+        "ru-2010-ol-la1",
+        "ru-2010-ol-sa",
+        "ru-2010-ol-ew"
+      ],
+      "differencesFromReviewedAuthoredCards": [],
+      "missingCards": [],
+      "sourceModuleSha256": "7fb3abe4c34afd0813e274144bcbc8827bd9388e557d5a4c6c082ba0927fe6d8",
+      "ok": true
+    },
+    {
+      "sitting": "2010-hl",
+      "builtCards": 43,
+      "expectedCards": 43,
+      "savedNoticeNormalization": [
+        "ru-2010-hl-la1",
+        "ru-2010-hl-la1-1-ii",
+        "ru-2010-hl-la1-2-i",
+        "ru-2010-hl-la1-2-ii",
+        "ru-2010-hl-la1-3",
+        "ru-2010-hl-la1-4",
+        "ru-2010-hl-se",
+        "ru-2010-hl-gw",
+        "ru-2010-hl-l1-1-i"
+      ],
+      "differencesFromReviewedAuthoredCards": [],
+      "missingCards": [],
+      "sourceModuleSha256": "5ee7a0bbb4dd435125804ba1abb3aae29fdf0f20473b4e8045b8b8f7050bf78f",
+      "ok": true
+    }
+  ],
+  "allPassed": true
+}

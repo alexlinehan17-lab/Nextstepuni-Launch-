@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-19T23:08:54.773288+00:00",
+  "status": "Question submitted; no response yet; unapplied",
+  "question": "Approve fifteen live-card corrections:31asks,84marks,all existing identities/internal topics preserved",
+  "proposalSha256": "111fd0329ec200f7aa63eeb9199a8f1c9599daa40a44a72093936f946d14f459",
+  "cardsSha256": "f63dec2974bfec4c1e75e863c9facaa65007d4b6dcdaf8a83574553d05e20d77",
+  "review": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-fifteen-older-corrections/review.html",
+  "backups": [
+    "1q6xlnXfmkIU2Oo01mExFqgX4DUVnZagP",
+    "10Q6_Jsn8YfmDUuVhEhZUgSg4L1Wq0SAx"
+  ],
+  "requiredBy": "Alex live-card stop rule",
+  "pending": [
+    "Fresh archive check when SEC access returns",
+    "Current-main preservation check",
+    "Source-range integration",
+    "Application checks"
+  ]
+}

@@ -1,0 +1,761 @@
+{
+  "frozenAt": "2026-11-19T21:35:16.911042+00:00",
+  "reader": "Codex second worker",
+  "scope": "12 proposed parts of six live combined cards; R9 filing only. No filing, card, topicId or lane edits.",
+  "mainForHints": "dbe3664e06128076a08624fdd89a00f66cb1a6b6",
+  "rulesRead": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/CARD-STANDARD.md",
+      "section": "9",
+      "sha256": "5be10274233150b25dc3a5516737e344aecb9b8a084c2cbb9c3f64e331ae6b50"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/standard-model/stage1/READING.md",
+      "sha256": "842d99ccdebbac7471f47f9dd1fe1972e0f480d9b46228de32df69560a304349"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/standard-model/stage1r/lists/lcvp.json",
+      "sha256": "f3a0231c2f60d7f08faaa83607fb4c8327a38d06ba2ea91c17903a67eec72668"
+    }
+  ],
+  "exposure": "The existing combined live cards, previous LCVP source work and this worker’s own frozen split review were known. Existing curriculum crosswalk and original whole-question Atlas associations/tags were read as allowed evidence. No root-reader, root-filings, stage1/stage1r reader results, stage1r export decisions or other new reader choices were opened. This is not pristine blindness.",
+  "sourceMethod": "The six original paper/scheme blocks were actually viewed in 12 cached images in the immediately preceding source review. Their full extracted source text and this worker’s frozen context were re-read for these decisions; no new images were rendered.",
+  "count": 12,
+  "unfiled": 0,
+  "invalidHeadingIds": 0,
+  "oneHeadingPerPart": true,
+  "items": [
+    {
+      "partKey": "lcvp-2021-cl-c2a::i",
+      "partAddress": "2021 CL Section C Q2(a)(i)",
+      "existingCombinedId": "lcvp-2021-cl-c2a",
+      "printedPart": "i",
+      "suggestedCardId": "lcvp-2021-cl-c2a",
+      "suggestedIdIsCreated": false,
+      "preservesLiveIdAndConcept": true,
+      "liveConceptIdIfRetained": "c2a",
+      "questionText": "Identify an employer/placement where you would like to do work experience.",
+      "precedingContext": "Work experience/shadowing is an important first step into the world of work.",
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "reason": "Identifies the employer or placement for personal work experience.",
+      "method": "independent source reading; awaiting root comparison, not a final filing",
+      "evidence": {
+        "paperPhysicalPage": 21,
+        "schemePhysicalPage": 13,
+        "schemePrintedPage": 13,
+        "paperSha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+        "schemeSha256": "3ac15fb1ca2dc4c37401c3f5d9472323c51d07e04e285bd16905469efe37ca98",
+        "sourceImages": [
+          "2021-main/paper-06.png",
+          "2021-main/scheme-13-full.png"
+        ],
+        "sourceReviewSha256": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+        "hints": {
+          "liveId": "lcvp-2021-cl-c2a",
+          "existingCombinedCardTopicId": "lcvp-link-modules-0-3",
+          "existingCardTopicCrosswalkHeadings": [
+            "link-modules-common-1-work-placement"
+          ],
+          "wholePrintedQuestionAtlasAssociations": [
+            {
+              "topicId": "link-modules-common-1-work-placement",
+              "heading": "2021 - Section C - Question 2",
+              "resolution": "matched",
+              "targets": [
+                {
+                  "level": "common",
+                  "lang": "ev",
+                  "year": 2021,
+                  "paperKey": "single",
+                  "fileid": "LC462CLP000EV.pdf",
+                  "n": "13"
+                }
+              ]
+            }
+          ],
+          "wholePrintedQuestionLegacyTags": [
+            {
+              "n": "13",
+              "primary": "lcvp-link-modules-0-0",
+              "secondary": "lcvp-link-modules-0-3"
+            }
+          ],
+          "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+        }
+      }
+    },
+    {
+      "partKey": "lcvp-2021-cl-c2a::ii",
+      "partAddress": "2021 CL Section C Q2(a)(ii)",
+      "existingCombinedId": "lcvp-2021-cl-c2a",
+      "printedPart": "ii",
+      "suggestedCardId": "lcvp-2021-cl-c2aii",
+      "suggestedIdIsCreated": false,
+      "preservesLiveIdAndConcept": false,
+      "liveConceptIdIfRetained": null,
+      "questionText": "List two reasons why you chose this employer to carry out your work experience/ shadowing.",
+      "precedingContext": "Work experience/shadowing is an important first step into the world of work.\n(i) Identify an employer/placement where you would like to do work experience.",
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "reason": "Justifies choosing the employer for the same work placement.",
+      "method": "independent source reading; awaiting root comparison, not a final filing",
+      "evidence": {
+        "paperPhysicalPage": 21,
+        "schemePhysicalPage": 13,
+        "schemePrintedPage": 13,
+        "paperSha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+        "schemeSha256": "3ac15fb1ca2dc4c37401c3f5d9472323c51d07e04e285bd16905469efe37ca98",
+        "sourceImages": [
+          "2021-main/paper-06.png",
+          "2021-main/scheme-13-full.png"
+        ],
+        "sourceReviewSha256": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+        "hints": {
+          "liveId": "lcvp-2021-cl-c2a",
+          "existingCombinedCardTopicId": "lcvp-link-modules-0-3",
+          "existingCardTopicCrosswalkHeadings": [
+            "link-modules-common-1-work-placement"
+          ],
+          "wholePrintedQuestionAtlasAssociations": [
+            {
+              "topicId": "link-modules-common-1-work-placement",
+              "heading": "2021 - Section C - Question 2",
+              "resolution": "matched",
+              "targets": [
+                {
+                  "level": "common",
+                  "lang": "ev",
+                  "year": 2021,
+                  "paperKey": "single",
+                  "fileid": "LC462CLP000EV.pdf",
+                  "n": "13"
+                }
+              ]
+            }
+          ],
+          "wholePrintedQuestionLegacyTags": [
+            {
+              "n": "13",
+              "primary": "lcvp-link-modules-0-0",
+              "secondary": "lcvp-link-modules-0-3"
+            }
+          ],
+          "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+        }
+      }
+    },
+    {
+      "partKey": "lcvp-2022-cl-c2a::i",
+      "partAddress": "2022 CL Section C Q2(a)(i)",
+      "existingCombinedId": "lcvp-2022-cl-c2a",
+      "printedPart": "i",
+      "suggestedCardId": "lcvp-2022-cl-c2a",
+      "suggestedIdIsCreated": false,
+      "preservesLiveIdAndConcept": true,
+      "liveConceptIdIfRetained": "c2a",
+      "questionText": "Name the career you would like to investigate.",
+      "precedingContext": "A career investigation is useful when making a choice about your future career.",
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "reason": "Selects the career to investigate.",
+      "method": "independent source reading; awaiting root comparison, not a final filing",
+      "evidence": {
+        "paperPhysicalPage": 21,
+        "schemePhysicalPage": 10,
+        "schemePrintedPage": 10,
+        "paperSha256": "aed2d4bfd2d92123bb891bf3d139f0e256472209385b5884811ab1e1ef729600",
+        "schemeSha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+        "sourceImages": [
+          "2022-main/paper-06.png",
+          "2022-main/scheme-03.png"
+        ],
+        "sourceReviewSha256": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+        "hints": {
+          "liveId": "lcvp-2022-cl-c2a",
+          "existingCombinedCardTopicId": "lcvp-link-modules-0-2",
+          "existingCardTopicCrosswalkHeadings": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "wholePrintedQuestionAtlasAssociations": [
+            {
+              "topicId": "link-modules-common-1-career-investigation",
+              "heading": "2022 - Paper - Section C - Question 2",
+              "resolution": "matched",
+              "targets": [
+                {
+                  "level": "common",
+                  "lang": "ev",
+                  "year": 2022,
+                  "paperKey": "single",
+                  "fileid": "LC462CLP000EV.pdf",
+                  "n": "13"
+                }
+              ]
+            }
+          ],
+          "wholePrintedQuestionLegacyTags": [
+            {
+              "n": "13",
+              "primary": "lcvp-link-modules-0-0",
+              "secondary": "lcvp-link-modules-0-2"
+            }
+          ],
+          "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+        }
+      }
+    },
+    {
+      "partKey": "lcvp-2022-cl-c2a::ii",
+      "partAddress": "2022 CL Section C Q2(a)(ii)",
+      "existingCombinedId": "lcvp-2022-cl-c2a",
+      "printedPart": "ii",
+      "suggestedCardId": "lcvp-2022-cl-c2aii",
+      "suggestedIdIsCreated": false,
+      "preservesLiveIdAndConcept": false,
+      "liveConceptIdIfRetained": null,
+      "questionText": "Outline three duties that would be involved in the above named career.",
+      "precedingContext": "A career investigation is useful when making a choice about your future career.\n(i) Name the career you would like to investigate.",
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "reason": "Identifies duties of the career being investigated.",
+      "method": "independent source reading; awaiting root comparison, not a final filing",
+      "evidence": {
+        "paperPhysicalPage": 21,
+        "schemePhysicalPage": 10,
+        "schemePrintedPage": 10,
+        "paperSha256": "aed2d4bfd2d92123bb891bf3d139f0e256472209385b5884811ab1e1ef729600",
+        "schemeSha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+        "sourceImages": [
+          "2022-main/paper-06.png",
+          "2022-main/scheme-03.png"
+        ],
+        "sourceReviewSha256": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+        "hints": {
+          "liveId": "lcvp-2022-cl-c2a",
+          "existingCombinedCardTopicId": "lcvp-link-modules-0-2",
+          "existingCardTopicCrosswalkHeadings": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "wholePrintedQuestionAtlasAssociations": [
+            {
+              "topicId": "link-modules-common-1-career-investigation",
+              "heading": "2022 - Paper - Section C - Question 2",
+              "resolution": "matched",
+              "targets": [
+                {
+                  "level": "common",
+                  "lang": "ev",
+                  "year": 2022,
+                  "paperKey": "single",
+                  "fileid": "LC462CLP000EV.pdf",
+                  "n": "13"
+                }
+              ]
+            }
+          ],
+          "wholePrintedQuestionLegacyTags": [
+            {
+              "n": "13",
+              "primary": "lcvp-link-modules-0-0",
+              "secondary": "lcvp-link-modules-0-2"
+            }
+          ],
+          "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+        }
+      }
+    },
+    {
+      "partKey": "lcvp-2024-cl-c2a::i",
+      "partAddress": "2024 CL Section C Q2(a)(i)",
+      "existingCombinedId": "lcvp-2024-cl-c2a",
+      "printedPart": "i",
+      "suggestedCardId": "lcvp-2024-cl-c2a",
+      "suggestedIdIsCreated": false,
+      "preservesLiveIdAndConcept": true,
+      "liveConceptIdIfRetained": "c2a",
+      "questionText": "Name the business enterprise you invited to your school.",
+      "precedingContext": "Your Link Modules class is organising a visit in from a business enterprise.",
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "reason": "Identifies the business enterprise invited to school.",
+      "method": "independent source reading; awaiting root comparison, not a final filing",
+      "evidence": {
+        "paperPhysicalPage": 19,
+        "schemePhysicalPage": 7,
+        "schemePrintedPage": 6,
+        "paperSha256": "59764baea4b1a88cfbe2be04276a3be6b21ff324ae113ec6da6bf1c4e9fecf74",
+        "schemeSha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+        "sourceImages": [
+          "2024-main/paper-05.png",
+          "2024-main/scheme-02.png"
+        ],
+        "sourceReviewSha256": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+        "hints": {
+          "liveId": "lcvp-2024-cl-c2a",
+          "existingCombinedCardTopicId": "lcvp-link-modules-1-1",
+          "existingCardTopicCrosswalkHeadings": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "wholePrintedQuestionAtlasAssociations": [
+            {
+              "topicId": "link-modules-common-2-local-business-enterprises",
+              "heading": "2024 - Section C - Question 2",
+              "resolution": "matched",
+              "targets": [
+                {
+                  "level": "common",
+                  "lang": "ev",
+                  "year": 2024,
+                  "paperKey": "single",
+                  "fileid": "LC462CLP000EV.pdf",
+                  "n": "13"
+                }
+              ]
+            }
+          ],
+          "wholePrintedQuestionLegacyTags": [
+            {
+              "n": "13",
+              "primary": "lcvp-link-modules-1-1"
+            }
+          ],
+          "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+        }
+      }
+    },
+    {
+      "partKey": "lcvp-2024-cl-c2a::ii",
+      "partAddress": "2024 CL Section C Q2(a)(ii)",
+      "existingCombinedId": "lcvp-2024-cl-c2a",
+      "printedPart": "ii",
+      "suggestedCardId": "lcvp-2024-cl-c2aii",
+      "suggestedIdIsCreated": false,
+      "preservesLiveIdAndConcept": false,
+      "liveConceptIdIfRetained": null,
+      "questionText": "Explain why you chose to invite this business to your school.",
+      "precedingContext": "Your Link Modules class is organising a visit in from a business enterprise.\n(i) Name the business enterprise you invited to your school.",
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "reason": "Justifies selecting that business for the school visit.",
+      "method": "independent source reading; awaiting root comparison, not a final filing",
+      "evidence": {
+        "paperPhysicalPage": 19,
+        "schemePhysicalPage": 7,
+        "schemePrintedPage": 6,
+        "paperSha256": "59764baea4b1a88cfbe2be04276a3be6b21ff324ae113ec6da6bf1c4e9fecf74",
+        "schemeSha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+        "sourceImages": [
+          "2024-main/paper-05.png",
+          "2024-main/scheme-02.png"
+        ],
+        "sourceReviewSha256": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+        "hints": {
+          "liveId": "lcvp-2024-cl-c2a",
+          "existingCombinedCardTopicId": "lcvp-link-modules-1-1",
+          "existingCardTopicCrosswalkHeadings": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "wholePrintedQuestionAtlasAssociations": [
+            {
+              "topicId": "link-modules-common-2-local-business-enterprises",
+              "heading": "2024 - Section C - Question 2",
+              "resolution": "matched",
+              "targets": [
+                {
+                  "level": "common",
+                  "lang": "ev",
+                  "year": 2024,
+                  "paperKey": "single",
+                  "fileid": "LC462CLP000EV.pdf",
+                  "n": "13"
+                }
+              ]
+            }
+          ],
+          "wholePrintedQuestionLegacyTags": [
+            {
+              "n": "13",
+              "primary": "lcvp-link-modules-1-1"
+            }
+          ],
+          "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+        }
+      }
+    },
+    {
+      "partKey": "lcvp-2024-cl-c7aii::i",
+      "partAddress": "2024 CL Section C Q7(a)(i)",
+      "existingCombinedId": "lcvp-2024-cl-c7aii",
+      "printedPart": "i",
+      "suggestedCardId": "lcvp-2024-cl-c7ai",
+      "suggestedIdIsCreated": false,
+      "preservesLiveIdAndConcept": false,
+      "liveConceptIdIfRetained": null,
+      "questionText": "Name one LCVP team activity in which you participated.",
+      "precedingContext": "Teamwork is an important part of any enterprise.",
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "reason": "Names the student’s own LCVP team activity.",
+      "method": "independent source reading; awaiting root comparison, not a final filing",
+      "evidence": {
+        "paperPhysicalPage": 34,
+        "schemePhysicalPage": 15,
+        "schemePrintedPage": 14,
+        "paperSha256": "59764baea4b1a88cfbe2be04276a3be6b21ff324ae113ec6da6bf1c4e9fecf74",
+        "schemeSha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+        "sourceImages": [
+          "2024-main/paper-09.png",
+          "2024-main/scheme-04.png"
+        ],
+        "sourceReviewSha256": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+        "hints": {
+          "liveId": "lcvp-2024-cl-c7aii",
+          "existingCombinedCardTopicId": "lcvp-link-modules-1-3",
+          "existingCardTopicCrosswalkHeadings": [
+            "link-modules-common-2-an-enterprise-activity"
+          ],
+          "wholePrintedQuestionAtlasAssociations": [
+            {
+              "topicId": "link-modules-common-2-an-enterprise-activity",
+              "heading": "2024 - Section C - Question 7",
+              "resolution": "matched",
+              "targets": [
+                {
+                  "level": "common",
+                  "lang": "ev",
+                  "year": 2024,
+                  "paperKey": "single",
+                  "fileid": "LC462CLP000EV.pdf",
+                  "n": "18"
+                }
+              ]
+            }
+          ],
+          "wholePrintedQuestionLegacyTags": [
+            {
+              "n": "18",
+              "primary": "lcvp-link-modules-0-0",
+              "secondary": "lcvp-link-modules-1-3"
+            }
+          ],
+          "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+        }
+      }
+    },
+    {
+      "partKey": "lcvp-2024-cl-c7aii::ii",
+      "partAddress": "2024 CL Section C Q7(a)(ii)",
+      "existingCombinedId": "lcvp-2024-cl-c7aii",
+      "printedPart": "ii",
+      "suggestedCardId": "lcvp-2024-cl-c7aii",
+      "suggestedIdIsCreated": false,
+      "preservesLiveIdAndConcept": true,
+      "liveConceptIdIfRetained": "brief-overview-role-activity",
+      "questionText": "Give a brief overview of your role in this activity.",
+      "precedingContext": "Teamwork is an important part of any enterprise.\n(i) Name one LCVP team activity in which you participated.",
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "reason": "Reviews the student’s role in that specific team activity.",
+      "method": "independent source reading; awaiting root comparison, not a final filing",
+      "evidence": {
+        "paperPhysicalPage": 34,
+        "schemePhysicalPage": 15,
+        "schemePrintedPage": 14,
+        "paperSha256": "59764baea4b1a88cfbe2be04276a3be6b21ff324ae113ec6da6bf1c4e9fecf74",
+        "schemeSha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+        "sourceImages": [
+          "2024-main/paper-09.png",
+          "2024-main/scheme-04.png"
+        ],
+        "sourceReviewSha256": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+        "hints": {
+          "liveId": "lcvp-2024-cl-c7aii",
+          "existingCombinedCardTopicId": "lcvp-link-modules-1-3",
+          "existingCardTopicCrosswalkHeadings": [
+            "link-modules-common-2-an-enterprise-activity"
+          ],
+          "wholePrintedQuestionAtlasAssociations": [
+            {
+              "topicId": "link-modules-common-2-an-enterprise-activity",
+              "heading": "2024 - Section C - Question 7",
+              "resolution": "matched",
+              "targets": [
+                {
+                  "level": "common",
+                  "lang": "ev",
+                  "year": 2024,
+                  "paperKey": "single",
+                  "fileid": "LC462CLP000EV.pdf",
+                  "n": "18"
+                }
+              ]
+            }
+          ],
+          "wholePrintedQuestionLegacyTags": [
+            {
+              "n": "18",
+              "primary": "lcvp-link-modules-0-0",
+              "secondary": "lcvp-link-modules-1-3"
+            }
+          ],
+          "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+        }
+      }
+    },
+    {
+      "partKey": "lcvp-2025-cl-c2a::i",
+      "partAddress": "2025 CL Section C Q2(a)(i)",
+      "existingCombinedId": "lcvp-2025-cl-c2a",
+      "printedPart": "i",
+      "suggestedCardId": "lcvp-2025-cl-c2a",
+      "suggestedIdIsCreated": false,
+      "preservesLiveIdAndConcept": true,
+      "liveConceptIdIfRetained": "c2a",
+      "questionText": "Name two Leaving Certificate subjects you are studying.",
+      "precedingContext": "You have been asked to complete an investigation on a career of your choice.",
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "reason": "Identifies the student’s subject profile within their career investigation.",
+      "method": "independent source reading; awaiting root comparison, not a final filing",
+      "evidence": {
+        "paperPhysicalPage": 19,
+        "schemePhysicalPage": 10,
+        "schemePrintedPage": 9,
+        "paperSha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+        "schemeSha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+        "sourceImages": [
+          "2025-main/paper-05.png",
+          "2025-main/scheme-03.png"
+        ],
+        "sourceReviewSha256": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+        "hints": {
+          "liveId": "lcvp-2025-cl-c2a",
+          "existingCombinedCardTopicId": "lcvp-link-modules-0-2",
+          "existingCardTopicCrosswalkHeadings": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "wholePrintedQuestionAtlasAssociations": [
+            {
+              "topicId": "link-modules-common-1-career-investigation",
+              "heading": "2025 - Section C - Question 2",
+              "resolution": "matched",
+              "targets": [
+                {
+                  "level": "common",
+                  "lang": "ev",
+                  "year": 2025,
+                  "paperKey": "single",
+                  "fileid": "LC462CLP000EV.pdf",
+                  "n": "13"
+                }
+              ]
+            }
+          ],
+          "wholePrintedQuestionLegacyTags": [
+            {
+              "n": "13",
+              "primary": "lcvp-link-modules-0-1",
+              "secondary": "lcvp-link-modules-0-2"
+            }
+          ],
+          "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+        }
+      }
+    },
+    {
+      "partKey": "lcvp-2025-cl-c2a::ii",
+      "partAddress": "2025 CL Section C Q2(a)(ii)",
+      "existingCombinedId": "lcvp-2025-cl-c2a",
+      "printedPart": "ii",
+      "suggestedCardId": "lcvp-2025-cl-c2aii",
+      "suggestedIdIsCreated": false,
+      "preservesLiveIdAndConcept": false,
+      "liveConceptIdIfRetained": null,
+      "questionText": "Outline how these subjects have helped in completing your work experience.",
+      "precedingContext": "You have been asked to complete an investigation on a career of your choice.\n(i) Name two Leaving Certificate subjects you are studying.",
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "reason": "Explains how school subjects helped complete work experience.",
+      "method": "independent source reading; awaiting root comparison, not a final filing",
+      "evidence": {
+        "paperPhysicalPage": 19,
+        "schemePhysicalPage": 10,
+        "schemePrintedPage": 9,
+        "paperSha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+        "schemeSha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+        "sourceImages": [
+          "2025-main/paper-05.png",
+          "2025-main/scheme-03.png"
+        ],
+        "sourceReviewSha256": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+        "hints": {
+          "liveId": "lcvp-2025-cl-c2a",
+          "existingCombinedCardTopicId": "lcvp-link-modules-0-2",
+          "existingCardTopicCrosswalkHeadings": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "wholePrintedQuestionAtlasAssociations": [
+            {
+              "topicId": "link-modules-common-1-career-investigation",
+              "heading": "2025 - Section C - Question 2",
+              "resolution": "matched",
+              "targets": [
+                {
+                  "level": "common",
+                  "lang": "ev",
+                  "year": 2025,
+                  "paperKey": "single",
+                  "fileid": "LC462CLP000EV.pdf",
+                  "n": "13"
+                }
+              ]
+            }
+          ],
+          "wholePrintedQuestionLegacyTags": [
+            {
+              "n": "13",
+              "primary": "lcvp-link-modules-0-1",
+              "secondary": "lcvp-link-modules-0-2"
+            }
+          ],
+          "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+        }
+      }
+    },
+    {
+      "partKey": "lcvp-2026-cl-c5a::i",
+      "partAddress": "2026 CL Section C Q5(a)(i)",
+      "existingCombinedId": "lcvp-2026-cl-c5a",
+      "printedPart": "i",
+      "suggestedCardId": "lcvp-2026-cl-c5a",
+      "suggestedIdIsCreated": false,
+      "preservesLiveIdAndConcept": true,
+      "liveConceptIdIfRetained": "c5a",
+      "questionText": "What job would you like to do when you leave school?",
+      "precedingContext": "Career Investigation.",
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "reason": "Chooses the career the student wants after school.",
+      "method": "independent source reading; awaiting root comparison, not a final filing",
+      "evidence": {
+        "paperPhysicalPage": 28,
+        "schemePhysicalPage": 16,
+        "schemePrintedPage": 15,
+        "paperSha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+        "schemeSha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+        "sourceImages": [
+          "2026-main/paper-07.png",
+          "2026-main/scheme-04.png"
+        ],
+        "sourceReviewSha256": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+        "hints": {
+          "liveId": "lcvp-2026-cl-c5a",
+          "existingCombinedCardTopicId": "lcvp-link-modules-0-2",
+          "existingCardTopicCrosswalkHeadings": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "wholePrintedQuestionAtlasAssociations": [
+            {
+              "topicId": "link-modules-common-1-career-investigation",
+              "heading": "2026 - Section C - Question 5",
+              "resolution": "matched",
+              "targets": [
+                {
+                  "level": "common",
+                  "lang": "ev",
+                  "year": 2026,
+                  "paperKey": "single",
+                  "fileid": "LC462CLP000EV.pdf",
+                  "n": "16"
+                }
+              ]
+            }
+          ],
+          "wholePrintedQuestionLegacyTags": [
+            {
+              "n": "16",
+              "primary": "lcvp-link-modules-0-0",
+              "secondary": "lcvp-link-modules-0-2"
+            }
+          ],
+          "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+        }
+      }
+    },
+    {
+      "partKey": "lcvp-2026-cl-c5a::ii",
+      "partAddress": "2026 CL Section C Q5(a)(ii)",
+      "existingCombinedId": "lcvp-2026-cl-c5a",
+      "printedPart": "ii",
+      "suggestedCardId": "lcvp-2026-cl-c5aii",
+      "suggestedIdIsCreated": false,
+      "preservesLiveIdAndConcept": false,
+      "liveConceptIdIfRetained": null,
+      "questionText": "What qualification would help you to achieve this career?",
+      "precedingContext": "Career Investigation.\n(i) What job would you like to do when you leave school?",
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "reason": "Identifies a qualification or training route into that chosen career.",
+      "method": "independent source reading; awaiting root comparison, not a final filing",
+      "evidence": {
+        "paperPhysicalPage": 28,
+        "schemePhysicalPage": 16,
+        "schemePrintedPage": 15,
+        "paperSha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+        "schemeSha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+        "sourceImages": [
+          "2026-main/paper-07.png",
+          "2026-main/scheme-04.png"
+        ],
+        "sourceReviewSha256": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+        "hints": {
+          "liveId": "lcvp-2026-cl-c5a",
+          "existingCombinedCardTopicId": "lcvp-link-modules-0-2",
+          "existingCardTopicCrosswalkHeadings": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "wholePrintedQuestionAtlasAssociations": [
+            {
+              "topicId": "link-modules-common-1-career-investigation",
+              "heading": "2026 - Section C - Question 5",
+              "resolution": "matched",
+              "targets": [
+                {
+                  "level": "common",
+                  "lang": "ev",
+                  "year": 2026,
+                  "paperKey": "single",
+                  "fileid": "LC462CLP000EV.pdf",
+                  "n": "16"
+                }
+              ]
+            }
+          ],
+          "wholePrintedQuestionLegacyTags": [
+            {
+              "n": "16",
+              "primary": "lcvp-link-modules-0-0",
+              "secondary": "lcvp-link-modules-0-2"
+            }
+          ],
+          "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+        }
+      }
+    }
+  ],
+  "validation": "All 12 source part addresses unique; every heading occurs in the specified common-level list; every reason has at most 12 words; source review and hint files hashed. No production builder/check invoked because these are review artifacts.",
+  "pending": "Root compares independently frozen choices, then a third reader resolves any difference. No disagreement report or application approval is asserted here."
+}

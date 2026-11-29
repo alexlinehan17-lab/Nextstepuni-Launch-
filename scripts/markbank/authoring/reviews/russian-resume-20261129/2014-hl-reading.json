@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-29",
+  "reader": "Codex",
+  "paperPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "auralPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schemePagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "writtenAsks": 20,
+  "listeningAsks": 20,
+  "totalAsks": 40,
+  "countsBySection": {
+    "C1": 8,
+    "LA1": 1,
+    "CA1": 1,
+    "C2": 4,
+    "LA2": 1,
+    "LA3": 1,
+    "SD": 1,
+    "GR": 1,
+    "SE": 1,
+    "GW": 1,
+    "L1": 5,
+    "L2": 4,
+    "L3": 6,
+    "L4": 5
+  },
+  "changesToReplay": [
+    "ru-2014-hl-ca1",
+    "ru-2014-hl-se",
+    "ru-2014-hl-gw"
+  ],
+  "approval": "scripts/markbank/authoring/reviews/russian-after-release-20261119/approval.json",
+  "findings": [
+    "Cultural awareness: paper page 5 asks for three details on one of transport, weather or Moscow. Scheme PDF page 5 repeats the question and gives six marks without answer content. Retain the exact missing-answer notice.",
+    "Short essay: scheme PDF pages 10–11 give C10/E20 without answer content. Guided writing pages 12–14 give C15/E15/coherence10 without an answer. Both receive the approved notice.",
+    "Language awareness 1: three nominative singular tasks, six marks. Scheme PDF page 5 gives one mark for the noun and one for the modifier; full marks also for correct translations because the question did not specify the language. Preserve that permission.",
+    "The comprehension paper header states forty marks; the scheme explicitly gives 38 + 12 = 50, including LA6 and CA6. Preserve existing card totals from the scheme.",
+    "Scheme PDF page 8 accepts alternate structure-of-discourse headings in rows 1, 2, 4, 6 and 9. Preserve all printed alternatives.",
+    "Summary writing scheme PDF pages 6–7 permits the Russian-language exception for discretionary marks. Listening pages 15–17 contain one-mark examples and Section III question 4 cross-credit. Preserve these printed conditions."
+  ],
+  "sources": {
+    "paper": {
+      "pages": 16,
+      "sha256": "2260a53d30344848d06148108aac814aa7b99616d68dddec815ce79604877b91"
+    },
+    "aural": {
+      "pages": 8,
+      "sha256": "3cf21d1f34576eda4ce0b6bc126152ea7f8b289c105cd5e7e711774bf10f1f66"
+    },
+    "scheme": {
+      "pages": 20,
+      "sha256": "fb5cfc36f2f64fc1a8fc068bbad392ff99eb2ff5792c37267dfcabc0d0ad1f48"
+    }
+  }
+}

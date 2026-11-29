@@ -1,0 +1,414 @@
+[
+  {
+    "id": "lcvp-2023-cl-c4d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "methods-business-may-use-evaluate-its",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q4(d) — Explain three evaluation methods",
+    "questionText": "Explain three methods a business may use to evaluate its success.",
+    "stem": "A business requires many elements to be successful.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Method",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Explain three evaluation methods. Three method-and-explanation responses at 2 marks, 1+1. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context. Complete original guidance: Profits/turnover/sales - increased from previous years. Meeting targeted profits/Improved share price | Comparisons with competitors/market share/being the dominant business in a particular industry or for a particular product | Winning awards/recognition from the industry/ISO awards | Good staff relations/no strikes/low staff turnover/committed hardworking staff | Customer loyalty/customers stay with the business, keep coming back/customer feedback | Size of the business/expansion/gaining new markets/new products/diversification | Continuity/length of time in business | Evaluate the success by comparing your business plan to your progress/achieving aims",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Method",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "Explanation of Method",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Method",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Explain three evaluation methods. Three method-and-explanation responses at 2 marks, 1+1. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Method",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "Explanation of Method",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "Method",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Explain three evaluation methods. Three method-and-explanation responses at 2 marks, 1+1. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Method",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "Explanation of Method",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Three methods explained | 3 x 3 marks (1+1+1) | No repetition of reasons | 1 for Method | 1 for Explanation of Method | 1 for reason of choosing Method"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        27
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c3d-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-4",
+    "conceptId": "issues-might-arise-local-communities-these-r7-part-2",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q3(d) — Ways to overcome each issue",
+    "questionText": "Explain how these issues may be overcome.",
+    "stem": "My Own Place encourages change for the future.\n\nIdentify three issues that might arise in local communities.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "2 ways to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Ways to overcome each issue. Two distinct ways for each of the same three issues, one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions. Complete original guidance: Challenge/Issue → Way to overcome (Examples) | Housing/homelessness → Discussion with council/politicians | Employment/availability of jobs/lack of workers → Attract new employers to the local areas/work with education partners to provide training to attract certain industries | Transport/Infrastructure → Lobby transport companies/council to provide infrastructure/local link buses | Education/school places → Contact Dept. of Education to increase places | Environment/Litter/pollution → Promote environmental awareness in the local area/voluntary groups/clean ups/electric car charging points | Lack of facilities → Politicians/Local Authority/Funding/Fundraise/Donations | Social issues (vandalism/crime/gangs/addiction) → Community groups /cameras/available funding | Any other relevant point",
+        "parts": [
+          {
+            "id": "component-2",
+            "verbatim": "First way to overcome",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-3",
+            "verbatim": "Second way to overcome",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "2 ways to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Ways to overcome each issue. Two distinct ways for each of the same three issues, one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions.",
+        "parts": [
+          {
+            "id": "component-2",
+            "verbatim": "First way to overcome",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-3",
+            "verbatim": "Second way to overcome",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "2 ways to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Ways to overcome each issue. Two distinct ways for each of the same three issues, one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions.",
+        "parts": [
+          {
+            "id": "component-2",
+            "verbatim": "First way to overcome",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-3",
+            "verbatim": "Second way to overcome",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: For Education/school places the only model is Contact Dept. of Education to increase places. A second way is not printed. Retain this model and every other table row; scope the notice to the missing additional way. The existing printed criteria carry the marks; this notice adds no marks."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "9 marks 3@3m (1 + 1 + 1) | Challenge/Issue 1m + 2 ways to overcome 1m, 1m"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        24
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2022-cl-c7c-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-1",
+    "conceptId": "ways-prepare-job-interview-stating-each-r7-part-2",
+    "level": "common",
+    "year": 2022,
+    "section": "C",
+    "questionRef": "2022 CL Section C Q7(c) — Reasons for those four preparations",
+    "questionText": "Describe four ways you would prepare for a job interview, stating why in each case.",
+    "stem": "A rigorous recruitment process is essential to select the right candidate for the job.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Four valid points",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "contextNote": "Practice scope: Reasons for those four preparations. One matched reason per same way, one mark each. Select the same four preparations across both asks. The scheme gives 1m (way) + 1m (why) for each pair. Complete original guidance: 1. Carefully examine the job description, the more you can align yourself to these details, there is more chance of you getting this job. | 2. Research the company, their products or services online/in the newspapers/trade magazines. This shows you are interested in the business, you will have questions to ask the interviewer and you will know the answers to their questions. | 3. Do an interview preparation course/practice questions/do a mock interview with a friend or family member. This will help to improve your confidence, give you a chance to practice your interview. | 4. Interview etiquette - proper handshake/maintaining eye contact/sitting up straight/gestures/ diction, so you come across well in the interview. | 5. Pick appropriate clothes to wear for the interview/make sure your clothes are clean and appropriate for the interview/you should also be well groomed. This will make a good first impression. | 6. Plan your transport to the interview/do a dry run the day before to make sure you know where to go and how long it will take to get there. This will ensure you will arrive on time for the interview/be early. | 7. Reread your application form or CV, to refresh your memory and prepare for potential questions on them. | 8. Prepare in advance additional documents you may have been asked to bring to the interview/ safe pass/certification, so as to not be looking for these minutes before your interview. | 9. Prepare questions you would like to ask at the end of you interview, shows you have given some thought to the job/contract/duties etc. | 10. Mentally prepare, good night’s sleep, eat well before the interview so you’re not tired, hungry - there is less stress on you and you are ready for the interview. Each response must pair the preparation WAY with its matching WHY, 1+1.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Reason 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Reason 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Reason 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-4",
+            "verbatim": "Reason 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Four valid points | 4 x 2 marks (1m (way) + 1m (why))"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        37
+      ],
+      "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2018-cl-c2d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "c2d",
+    "level": "common",
+    "year": 2018,
+    "section": "C",
+    "questionRef": "2018 CL Section C Q2(d) — Influence of work experience",
+    "questionText": "Describe how your work experience/shadowing has influenced you in your choice of career.",
+    "stem": "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "evaluation",
+        "kind": "criterion",
+        "verbatim": "Describe how the work experience/shadowing has influenced you in your choice of career.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "contextNote": "Practice scope: Influence of work experience. Two influence responses at two marks each, 1+1. Both the original paper page21 and scheme give8marks for the complete question. This ask carries the separate4marks for influence on career choice, two responses at2 (1+1). Complete original guidance: Helped to make a decision regarding their career choice/does or does not want to pursue it after they leave school. | Experienced the type of work involved in the career/enjoyed it or did not enjoy what was involved in this particular job. | Realised what skills are required for this career/have or do not have these skills. | Motivated the student to work harder in school to get the necessary points/entry requirements to study a course in college. | Found out about the job prospects/good/poor/salary.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "2@ 2m (1+1) | Two Career Paths-2 routes to same profession | 2@2m (1+1)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        21
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  }
+]

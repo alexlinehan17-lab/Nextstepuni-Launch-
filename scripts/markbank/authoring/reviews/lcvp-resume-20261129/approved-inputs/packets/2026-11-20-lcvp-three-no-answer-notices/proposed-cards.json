@@ -1,0 +1,292 @@
+[
+  {
+    "id": "lcvp-2019-cl-b3ii",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "b3ii",
+    "level": "common",
+    "year": 2019,
+    "section": "B",
+    "questionRef": "2019 CL Section B Q3(ii)",
+    "questionText": "Outline the proposal or plan they would submit to the co‐op. Set out your proposal or plan under three headings.",
+    "stem": "Ballytiernan Community Co-operative Ballytiernan is a picturesque village situated on the banks of a river. It is located twenty kilometres from the nearest city and has an adequate bus service. Agriculture is the main economic activity while tourism is also important to the local economy. The village is popular with anglers and has hosted many angling competitions in the past. It has two primary schools and a co‐educational community college which offers Post Leaving Certificate (PLC) courses. An active local development group is in existence. The Local Development Group has been working on concerns raised by anglers about illegal dumping at a number of locations along the banks of the river and in the river. The group is afraid this could ruin the reputation of the town as a clean and beautiful area. A farm set on fifty acres of land at the edge of the town was bequeathed to the community of Ballytiernan by a local farmer. His express wish was that the farm should be used for the benefit of the community and in particular to teach young people the art of horticulture, gardening and sustainable animal husbandry. He had always been an advocate for sustainable and ethical business practices. The farm has been given to the Local Development Group to manage. The Local Development Group in Ballytiernan formed the Ballytiernan Community Co‐operative (Co‐op) to manage the 50 acre farm. Its aim is to establish community based enterprises operating from the farm site. It has received assistance from the County Council, The Irish Co‐ operative Organisation Society, and Teagasc. The Co‐op runs the farm itself, using organic and sustainable farming practices. It has established a farm shop which sells farm produce and local crafts and a café which uses locally sourced produce. Space is available for other appropriate local enterprises. The farm is also being used by Leaving Certificate students and college students, particularly those doing courses in agriculture and horticulture for work experience and to complete the practical components of their courses. Allotments have been created which the local community can use for a small fee. A large tract of land has been designated for use by local clubs, schools and organisations. The local Foróige club and the Men’s Shed group have already been using the farm buildings. Schools in the area have been invited to submit proposals / plans for how they would use the designated land. The Co‐Op is aware of the huge potential of the site both for the local and the extended community and it has drawn up a plan to manage current projects. The Co‐op is also assessing the economic viability of a number of projects, including glamping in luxury yurts, a weekend music festival and an open farm. One of the local schools is interested in using the land. Name a suitable enterprise for the site. Explain why.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "plan",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "contextNote": "Printed criterion: Set it out under three headings.. THREE distinct relevant headings, each 3 marks (1+1+1). Keep the plan applied to the SAME school enterprise and site. Retain ALL FOUR printed heading models; the paper requires three headings but does not restrict them to a named list. The general scheme accepts other valid responses. Original complete heading pool: Product / service | Financial details | Management/People | Marketing The scheme gives marks for the response but supplies no model answer.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "unprinted": true
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2019 allocation; C6(b) conflicting count held"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Ballytiernan Community Co-operative — complete case study",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2019-cl-c6c",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-0",
+    "conceptId": "ict-could-be-used-effectively-business",
+    "level": "common",
+    "year": 2019,
+    "section": "C",
+    "questionRef": "2019 CL Section C Q6(c)",
+    "questionText": "Describe how ICT could be used effectively by a business.",
+    "stem": "Information and Communications Technology (ICT) is the driving force of the world of work in the 21st century.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 8,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Describe how ICT could be used effectively by a business. Four valid descriptions 4 x 2 marks (1+1)",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "contextNote": "Choose any 4 distinct responses across the full pool. Original allocation: Describe how ICT could be used effectively by a business. Four valid descriptions 4 x 2 marks (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. The internet/website/online - could be used to source and order raw materials at the lowest possible cost/advertisement/marketing/recruitment of staff | 2. A social media presence could be created such as Facebook or Twitter to provide information and updates about the company’s products. It could also be used to take orders/Apps. | 3. Email could be used to contact customers/suppliers/staff | 4. Word processing could be used to create invoices and other necessary documents. The mail merge facility could be used for sending letters to customers | 5. A database programme could be used to set up the details for all customers / suppliers / staff / stock control | 6. File management – ease of access to information | 7. Spreadsheets could be used for budgeting purposes as well as presenting financial statements. | 8. CAD/CAM- product design and manufacture | 9. Desk-top publishing could be used for creating brochures to showcase the company’s products/printing labels/posters | 10. Allows for flexible work options/staff are always connected/working from home/video conferencing | 11. Online shopping/money transfers/banking | 12. Provide free WiFi to attract customers | 13. Observe if employees are using their time effectively/Monitoring employees/GPS | 14. Powerpoint keynote presentations The source also prints “Etc.”.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-4",
+            "verbatim": "Response 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: the scheme names Powerpoint keynote presentations in option 14 but prints no description of its effective business use. Every printed model remains above. This notice adds no marks."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2019 allocation; C6(b) conflicting count held"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        32
+      ],
+      "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2021-cl-c7d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "detail-challenges-business-wants-move-online",
+    "level": "common",
+    "year": 2021,
+    "section": "C",
+    "questionRef": "2021 CL Section C Q7(d)",
+    "questionText": "Describe in detail three challenges for a business that wants to move to online sales.",
+    "stem": "A business wants to expand into online sales .",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Describe in detail three challenges for a business that wants to move to online sales. Three challenges 3 x 3 marks (1+1+1)",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Describe in detail three challenges for a business that wants to move to online sales. Three challenges 3 x 3 marks (1+1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Secure online sales/processing of payments | 2. Developing a website | 3. Managing the website | 4. Lack of skills\\upskilling in order to establish a website | 5. Using social media\\marketing | 6. Communicating with customers /retaining loyal customers – newsletters, discounts | 7. Refunds and returns | 8. Product display and information | 9. Competition | 10. Data security | 11. Delivery/cost of shipping | 12. Finance | 13. Availability of broadband | 14. Workers don’t know how to use it/resist change | 15. Extra expenses - shipping/boxes/equipment/location/warehousing/space/storage | 16. Getting the supplies/stock in – pandemic/Brexit",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: options 1–3, 5 and 7–13 name challenges but give no detailed account. The scheme prints context, examples or causes for options 4, 6 and 14–16. Every printed model remains above. This notice adds no marks."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2021 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        38
+      ],
+      "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  }
+]

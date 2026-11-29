@@ -1,0 +1,568 @@
+{
+  "checkedAt": "2026-11-29T16:41:28.444295+00:00",
+  "observedMain": "39f8afdc8609af03eb819a35dffbccf805a24834",
+  "scope": "All 17 June English written papers 2010–2026 and the available 2022/2023 deferred papers. Source reading coverage is distinct from settled counts, card coverage, filings, and playback.",
+  "workingAsksCounted": 905,
+  "workingJuneAsks": 805,
+  "workingDeferredAsks": 100,
+  "availableSittings": 19,
+  "unreadAvailablePapers": 0,
+  "unsettledCountSittings": [
+    "2023-main",
+    "2025-main",
+    "2023-deferred"
+  ],
+  "coordinatorLegacyDenominator": 730,
+  "legacyDifferenceIsNotNewlyCardedProgress": 175,
+  "archiveScopeLimit": "Saved 9 November 2024/2025 deferred lists have no LCVP entry; see deferred-listing-evidence.json. This is dated archive evidence, not a fresh SEC completeness claim.",
+  "liveAuthoredSha256": "fffce0f1e7d347efc6835510377b27cfdc11105d540e8bd416e9556b79ae460f",
+  "approvedBeforeCardsStillMatchMain": true,
+  "sittings": [
+    {
+      "year": 2010,
+      "sitting": "main",
+      "asks": 48,
+      "offeredMarks": 210,
+      "status": "Fresh full source recount",
+      "originalReadAt": "2026-11-29T15:41:56.529113+00:00",
+      "evidence": "2010-main-reading.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 0,
+      "cardsAfterPreservedApprovedSubset": 0,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2011,
+      "sitting": "main",
+      "asks": 45,
+      "offeredMarks": 210,
+      "status": "Fresh full source recount",
+      "originalReadAt": "2026-11-29T15:35:57.851070+00:00",
+      "evidence": "2011-main-reading.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 0,
+      "cardsAfterPreservedApprovedSubset": 0,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2012,
+      "sitting": "main",
+      "asks": 47,
+      "offeredMarks": 210,
+      "status": "Fresh full source recount",
+      "originalReadAt": "2026-11-29T15:33:55.401704+00:00",
+      "evidence": "2012-main-reading.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 0,
+      "cardsAfterPreservedApprovedSubset": 0,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2013,
+      "sitting": "main",
+      "asks": 41,
+      "offeredMarks": 210,
+      "status": "Fresh full source recount",
+      "originalReadAt": "2026-11-29T15:31:20.600523+00:00",
+      "evidence": "2013-main-reading.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 0,
+      "cardsAfterPreservedApprovedSubset": 0,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2014,
+      "sitting": "main",
+      "asks": 45,
+      "offeredMarks": 210,
+      "status": "Authored in PR #386; source reading and 29 November filing checks preserved",
+      "evidence": "scripts/markbank/authoring/lcvp/2014-release-evidence.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 0,
+      "cardsAfterPreservedApprovedSubset": 0,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2015,
+      "sitting": "main",
+      "asks": 47,
+      "offeredMarks": 210,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-19T23:11:31.461055+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2015/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 43,
+      "cardsAfterPreservedApprovedSubset": 46,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2016,
+      "sitting": "main",
+      "asks": 44,
+      "offeredMarks": 210,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-19T23:19:18.120043+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2016/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 39,
+      "cardsAfterPreservedApprovedSubset": 43,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2017,
+      "sitting": "main",
+      "asks": 43,
+      "offeredMarks": 210,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-19T23:26:10.801023+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2017/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 38,
+      "cardsAfterPreservedApprovedSubset": 41,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2018,
+      "sitting": "main",
+      "asks": 48,
+      "offeredMarks": 210,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-19T23:36:06.056398+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2018/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 40,
+      "cardsAfterPreservedApprovedSubset": 46,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2019,
+      "sitting": "main",
+      "asks": 49,
+      "offeredMarks": 210,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-19T23:49:47.415345+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2019/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 45,
+      "cardsAfterPreservedApprovedSubset": 49,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2020,
+      "sitting": "main",
+      "asks": 47,
+      "offeredMarks": 210,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-19T23:55:15.349268+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2020/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 46,
+      "cardsAfterPreservedApprovedSubset": 47,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2021,
+      "sitting": "main",
+      "asks": 49,
+      "offeredMarks": 230,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-20T00:11:24.246947+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2021/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 45,
+      "cardsAfterPreservedApprovedSubset": 48,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2022,
+      "sitting": "main",
+      "asks": 49,
+      "offeredMarks": 230,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-20T00:14:55.507917+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2022/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 45,
+      "cardsAfterPreservedApprovedSubset": 49,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2022,
+      "sitting": "deferred",
+      "asks": 48,
+      "offeredMarks": 230,
+      "status": "Fresh full source recount",
+      "originalReadAt": "2026-11-29T15:47:34.099748+00:00",
+      "evidence": "2022-deferred-reading.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 0,
+      "cardsAfterPreservedApprovedSubset": 0,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2023,
+      "sitting": "main",
+      "asks": 52,
+      "offeredMarks": 235,
+      "status": "Working count; coordinator boundary review remains",
+      "originalReadAt": "2026-11-20T00:28:26.068354+00:00",
+      "boundaryReadAt": "2026-11-29T16:09:58.512089+00:00",
+      "evidence": "2023-june-boundary-review/source-boundary-review.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 43,
+      "cardsAfterPreservedApprovedSubset": 48,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2023,
+      "sitting": "deferred",
+      "asks": 52,
+      "offeredMarks": 235,
+      "status": "Working count; C4(b) coordinator review remains",
+      "originalReadAt": "2026-11-29T15:50:36.277418+00:00",
+      "evidence": "2023-deferred-reading.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 0,
+      "cardsAfterPreservedApprovedSubset": 0,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2024,
+      "sitting": "main",
+      "asks": 52,
+      "offeredMarks": 235,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-20T00:32:15.501412+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2024/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 45,
+      "cardsAfterPreservedApprovedSubset": 52,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2025,
+      "sitting": "main",
+      "asks": 52,
+      "offeredMarks": 235,
+      "status": "Working count; coordinator boundary review remains",
+      "originalReadAt": "2026-11-20T00:37:31.722923+00:00",
+      "boundaryReadAt": "2026-11-29T16:09:58.526243+00:00",
+      "evidence": "2025-june-boundary-review/source-boundary-review.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 45,
+      "cardsAfterPreservedApprovedSubset": 49,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2026,
+      "sitting": "main",
+      "asks": 47,
+      "offeredMarks": 235,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-20T00:47:45.082535+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2026/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "freshConfirmation": "2026-main-reading.json",
+      "existingAuthoredCards": 44,
+      "cardsAfterPreservedApprovedSubset": 47,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    }
+  ],
+  "verifiedSources": {
+    "paper-trail-corpus/exampapers/2015/LC462CLP000EV.pdf": {
+      "sha256": "535d587fe354959c1a99a6155032a2931f6307095c09ed9701df0cff3d2f26e6",
+      "pages": 32
+    },
+    "paper-trail-corpus/markingschemes/2015/LC462CLP000EV.pdf": {
+      "sha256": "6905321d42cfa0d8da3e9b167a1441fb5bb328eb033a169addcb5cdbbe3288a1",
+      "pages": 20
+    },
+    "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf": {
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+      "pages": 32
+    },
+    "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf": {
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pages": 20
+    },
+    "paper-trail-corpus/exampapers/2016/LC462CLPO16EV.pdf": {
+      "sha256": "53eb749b342da6cc2a30322ee095edf6a32c215162d7abc6a2393eb3c380f213",
+      "pages": 2
+    },
+    "paper-trail-corpus/exampapers/2017/LC462CLPO00EV.pdf": {
+      "sha256": "9a37c1d576ef1166a0343814c53d69ba9583d0bd0ac1ffbc22b1a712e56fca71",
+      "pages": 32
+    },
+    "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf": {
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pages": 16
+    },
+    "paper-trail-corpus/exampapers/2018/LC462CLP000EV.pdf": {
+      "sha256": "3e7b2a2c14343b958d854641b637afca191a22ba6ae674e7d0fcfc81cd9c1276",
+      "pages": 36
+    },
+    "paper-trail-corpus/markingschemes/2018/LC462CLP000EV.pdf": {
+      "sha256": "90aa2988c3fb84ca6fcea3ee15a371cb77b9b97da18ee1aad7dd3838c3ad7006",
+      "pages": 20
+    },
+    "paper-trail-corpus/exampapers/2019/LC462CLP000EV.pdf": {
+      "sha256": "187deb870b2768baa94a541da83c0d0447a167bc7f0d7ed94fe80659007cd752",
+      "pages": 36
+    },
+    "paper-trail-corpus/markingschemes/2019/LC462CLP000EV.pdf": {
+      "sha256": "a342ee8e6a4394b8bb3e49e2809f165ebfb951dabe272783ee58129147037259",
+      "pages": 20
+    },
+    "paper-trail-corpus/exampapers/2020/LC462CLP000EV.pdf": {
+      "sha256": "2834437686d332ead96ce729989f46b8018dd2b3348914b5e55c45a9beeeef37",
+      "pages": 36
+    },
+    "paper-trail-corpus/markingschemes/2020/LC462CLP000EV.pdf": {
+      "sha256": "64a81c98ffb5ac3bd511c23e4f0215c8c5a06430c7332496123d8adcd9cf90c4",
+      "pages": 22
+    },
+    "paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf": {
+      "sha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+      "pages": 40
+    },
+    "paper-trail-corpus/markingschemes/2021/LC462CLP000EV.pdf": {
+      "sha256": "3ac15fb1ca2dc4c37401c3f5d9472323c51d07e04e285bd16905469efe37ca98",
+      "pages": 24
+    },
+    "paper-trail-corpus/exampapers/2022/LC462CLP000EV.pdf": {
+      "sha256": "aed2d4bfd2d92123bb891bf3d139f0e256472209385b5884811ab1e1ef729600",
+      "pages": 40
+    },
+    "paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf": {
+      "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+      "pages": 23
+    },
+    "paper-trail-corpus/exampapers/2024/LC462CLP000EV.pdf": {
+      "sha256": "59764baea4b1a88cfbe2be04276a3be6b21ff324ae113ec6da6bf1c4e9fecf74",
+      "pages": 40
+    },
+    "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf": {
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "pages": 16
+    },
+    "paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf": {
+      "sha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+      "pages": 40
+    },
+    "paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf": {
+      "sha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+      "pages": 22
+    },
+    "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf": {
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pages": 40
+    },
+    "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf": {
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pages": 24
+    },
+    "paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf": {
+      "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+      "pages": 40
+    },
+    "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf": {
+      "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+      "pages": 20
+    },
+    "paper-trail-corpus/exampapers/2010/LC462CLP000EV.pdf": {
+      "sha256": "4669535c42a2604efb2288fef4d1e814e52949af561cef5ee04f93b3e86935a7",
+      "pages": 32
+    },
+    "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf": {
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pages": 20
+    },
+    "paper-trail-corpus/exampapers/2011/LC462CLP000EV.pdf": {
+      "sha256": "29ae5c3837408a0de0881d46a6871d1e0f1dae7c4915049becba3a43537570e4",
+      "pages": 32
+    },
+    "paper-trail-corpus/exampapers/2011/LC462CLP016EV.pdf": {
+      "sha256": "87b9b66203f2fdfcb7ce97b274f2ffd0f264a3b6fe57b6447a9afcb19a5f0f51",
+      "pages": 4
+    },
+    "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf": {
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pages": 28
+    },
+    "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf": {
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pages": 32
+    },
+    "paper-trail-corpus/exampapers/2012/LC462CLP016EV.pdf": {
+      "sha256": "9ee1fa88948caf8b453fbde59d0ec4ea9e75eb2e7f1491c9ad83fdee978e8e74",
+      "pages": 2
+    },
+    "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf": {
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pages": 20
+    },
+    "paper-trail-corpus/exampapers/2013/LC462CLP000EV.pdf": {
+      "sha256": "7c3a6eaa8ed56a8d3ebddc4d804ad4e23d8975a8959c5f75b9cef2ac979e39ae",
+      "pages": 32
+    },
+    "paper-trail-corpus/exampapers/2013/LC462CLP016EV.pdf": {
+      "sha256": "887e61fc2f8ed9186f117ea1b1fe975182dce995e9342e5a7b53e01e743d8a58",
+      "pages": 2
+    },
+    "paper-trail-corpus/markingschemes/2013/LC462CLP000EV.pdf": {
+      "sha256": "845f04a8a1ba044fa372deed3e6c16f8aad714fe0bff0af2c069eaeb7f378aa4",
+      "pages": 20
+    },
+    "paper-trail-corpus/deferredexams/2022/LC462CLP000EV.pdf": {
+      "sha256": "e345113703ad6ab2ed12634e6f6cba9b71795cc89cb20437fe61529443096835",
+      "pages": 40
+    },
+    "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf": {
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pages": 20
+    },
+    "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf": {
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pages": 40
+    },
+    "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf": {
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pages": 20
+    },
+    "paper-trail-corpus/exampapers/2014/LC462CLP000EV.pdf": {
+      "sha256": "0ab57a643775584bec9477d433825260b70cfbd9e39b007a56d678cbaf209d37",
+      "pages": 32
+    },
+    "paper-trail-corpus/exampapers/2014/LC462CLP016EV.pdf": {
+      "sha256": "a0e783d3a0b2e1d9d241088edd78223d7346fc4e10866214f0de45cdf5848ff2",
+      "pages": 2
+    },
+    "paper-trail-corpus/markingschemes/2014/LC462CLP000EV.pdf": {
+      "sha256": "eb92d0d5926e3af0053800e7ae1c911a4ee6403a201078e1b85d47fbe60b27f8",
+      "pages": 16
+    }
+  },
+  "preservedReadings": {
+    "earlier-full-readings/2015/census-root-frozen.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2015-full-source-census/census-root-frozen.json",
+      "sha256": "bb9ba5f30d8bac126c2acd7ff6dcec711359b6579fad9cf59ca0f19b8abc6533"
+    },
+    "earlier-full-readings/2015/second-source-before-matching.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2015-full-source-census/second-source-before-matching.json",
+      "sha256": "df9d294c1a594e765e120b693c0fed9a1963742ebb8479f048e7f344d86f24de"
+    },
+    "earlier-full-readings/2015/census-second-reader.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2015-full-source-census/census-second-reader.json",
+      "sha256": "75f081d27d664772f8d90c8d1eefbc6135b832743ca5ae629437fd18c6678b5a"
+    },
+    "earlier-full-readings/2016/census-root-frozen.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2016-full-source-census/census-root-frozen.json",
+      "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c"
+    },
+    "earlier-full-readings/2016/source-before-matching.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2016-full-source-census/source-before-matching.json",
+      "sha256": "a6bf1471248e84362bbf8c9fea338e6e81127718537e90cecb8985fabee2c750"
+    },
+    "earlier-full-readings/2016/census-second-reader.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2016-full-source-census/census-second-reader.json",
+      "sha256": "1ecf69e4b3063be9e3146205c5aff6432585a5f593040e1478a9c0d3fc075354"
+    },
+    "earlier-full-readings/2017/census-root-frozen.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2017-full-source-census/census-root-frozen.json",
+      "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23"
+    },
+    "earlier-full-readings/2017/source-before-matching.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2017-full-source-census/source-before-matching.json",
+      "sha256": "d619967d413d34921aa29f7a7924a9d3d435411e556af4dc237bdeb65589d190"
+    },
+    "earlier-full-readings/2017/census-second-reader.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2017-full-source-census/census-second-reader.json",
+      "sha256": "f62759f984d390cea2432c67741e61713bdd33f246a6e1b361e44fbffe1f21d0"
+    },
+    "earlier-full-readings/2018/census-root-frozen.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2018-full-source-census/census-root-frozen.json",
+      "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9"
+    },
+    "earlier-full-readings/2018/source-before-matching.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2018-full-source-census/source-before-matching.json",
+      "sha256": "8648134a321fd0befa625c6cb62d43b6146ff79a73bc7b99cc6425955c832825"
+    },
+    "earlier-full-readings/2018/census-second-reader.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2018-full-source-census/census-second-reader.json",
+      "sha256": "7093570c4d86b4c917810af293b3c752812057f8683e4a3bbfa33bfa3c02ef53"
+    },
+    "earlier-full-readings/2019/census-root-frozen.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2019-full-source-census/census-root-frozen.json",
+      "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908"
+    },
+    "earlier-full-readings/2019/source-before-matching.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2019-full-source-census/source-before-matching.json",
+      "sha256": "a25f95ea78c4e7795fa1e18fd9b400859d8c60b6d306aec5b137205b431702b0"
+    },
+    "earlier-full-readings/2019/census-second-reader.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2019-full-source-census/census-second-reader.json",
+      "sha256": "3817a88f8eb2e9bb03529f74e3c56bbf882b230c284bb27cfaf51589a495b667"
+    },
+    "earlier-full-readings/2020/census-root-frozen.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2020-full-source-census/census-root-frozen.json",
+      "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467"
+    },
+    "earlier-full-readings/2020/source-before-matching.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2020-full-source-census/source-before-matching.json",
+      "sha256": "534100cc19c849d05fcd5d73468af3910c792b7af807bd30736083000e809a20"
+    },
+    "earlier-full-readings/2020/census-second-reader.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2020-full-source-census/census-second-reader.json",
+      "sha256": "22bf6bedb7221fcfdee40a4db73f0026ebac7c7365e7608b450fbff83382b99a"
+    },
+    "earlier-full-readings/2021/census-root-frozen.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2021-full-source-census/census-root-frozen.json",
+      "sha256": "f36016f57f6eebcb0adebe38f7975129b792f3d7a93f0826ac69712112b71448"
+    },
+    "earlier-full-readings/2021/source-before-matching.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2021-full-source-census/source-before-matching.json",
+      "sha256": "42ff73365371e839626252f3029b026c56bdab7f76bf8d0692af11210bfac390"
+    },
+    "earlier-full-readings/2021/census-second-reader.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2021-full-source-census/census-second-reader.json",
+      "sha256": "0d638f21cd38eb70e0b63fd0efd56bc3bd3eafd6d3b1d7d3ce88dc29804e4645"
+    },
+    "earlier-full-readings/2022/census-root-frozen.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2022-full-source-census/census-root-frozen.json",
+      "sha256": "d6081dfdd7f18083f5f1d47c05692df9e0ae92bda1a4a92c13f595fe83413696"
+    },
+    "earlier-full-readings/2022/source-before-matching.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2022-full-source-census/source-before-matching.json",
+      "sha256": "8b19bcc5cc5ad816ce9ca2fbe1f73126d1a50810643654f319ef1237f90d9f08"
+    },
+    "earlier-full-readings/2022/census-second-reader.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2022-full-source-census/census-second-reader.json",
+      "sha256": "90c7d12a1b71d99ddb41c61d8a5ddffbd9b0e05ed322816045c3e9ee6d794b33"
+    },
+    "earlier-full-readings/2024/census-root-frozen.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2024-full-source-census/census-root-frozen.json",
+      "sha256": "147a0e3b2dc6f6b4982400b68f5b92ced3a7ebeed42d7cb498476fe0eec0658f"
+    },
+    "earlier-full-readings/2024/source-before-matching.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2024-full-source-census/source-before-matching.json",
+      "sha256": "7ef538a590948a66707979f669efe92228f8d87cddf48344df86400be3d4bb14"
+    },
+    "earlier-full-readings/2024/census-second-reader.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2024-full-source-census/census-second-reader.json",
+      "sha256": "734a300ef2045a250031d332a404aa4a25645fb039a2c3e48db9467efa590584"
+    },
+    "earlier-full-readings/2026/census-root-frozen.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2026-full-source-census/census-root-frozen.json",
+      "sha256": "5d76756b2d1263f198ff6211115bbe726b1dd577053f215a34c65f064a3f5797"
+    },
+    "earlier-full-readings/2026/source-before-matching.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2026-full-source-census/source-before-matching.json",
+      "sha256": "d006fe98035bc1513e2c644c1dd088bce59c7539e237eeaa3880869f2243b008"
+    },
+    "earlier-full-readings/2026/census-second-reader.json": {
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2026-full-source-census/census-second-reader.json",
+      "sha256": "8d224aacf1b32bcd27cb30dc8e186ea4b75c4984f83567a450d441cf2e13655e"
+    }
+  },
+  "applicationChanged": false
+}

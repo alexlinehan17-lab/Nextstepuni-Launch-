@@ -1,0 +1,172 @@
+{
+  "preparedAt": "2026-11-20T10:41:52.066675+00:00",
+  "pin": "749f2609bfe556888c4a36bf698e5fc199e6b103",
+  "executed": false,
+  "staticMjsDependencies": 16,
+  "files": [
+    {
+      "path": "components/MarkBank/cards/sizes.json",
+      "bytes": 2774,
+      "sha256": "27e3b1c481c67a38b9034cd151b449a34b1f329edaf6e27118f085f1152c2811",
+      "role": "unaltered static read asset or isolated sizes seed"
+    },
+    {
+      "path": "examiner-reports/lcvp/schemes/2026-cl.md",
+      "bytes": 42655,
+      "sha256": "c90e5f86636efa5c2aa392ff9dbba26b993e0b0880b3eee3516247daa9c24d8a",
+      "role": "unaltered static read asset or isolated sizes seed"
+    },
+    {
+      "path": "paperTrailData.ts",
+      "bytes": 1272185,
+      "sha256": "7665a5a7ec807fdc8372d4129ae787454fada01b29bb4ffd133538188230d364",
+      "role": "unaltered static read asset or isolated sizes seed"
+    },
+    {
+      "path": "scripts/markbank/audioMaterial.mjs",
+      "bytes": 2578,
+      "sha256": "154341273ca4a2179731f53f09bbafc33db4dc33410473d048aa258a73d589d8",
+      "role": "unaltered generator/module dependency"
+    },
+    {
+      "path": "scripts/markbank/authoring/glyphmap.json",
+      "bytes": 4212,
+      "sha256": "a0e32f8c0233f1cb2499a8b0e7538c79406d9b9552b3e2318159a77bfeadadeb",
+      "role": "unaltered static read asset or isolated sizes seed"
+    },
+    {
+      "path": "scripts/markbank/authoring/ligature_words.json",
+      "bytes": 85459,
+      "sha256": "798f9eb4bc037127c376f8592042179d7823cd625451cc201baf794989d88f5a",
+      "role": "unaltered static read asset or isolated sizes seed"
+    },
+    {
+      "path": "scripts/markbank/build-deck.mjs",
+      "bytes": 154432,
+      "sha256": "b7cdf40b63bdec99ef25d83b7d928497dc879bfac6ee3c8790db46ad1526db78",
+      "role": "unaltered generator/module dependency"
+    },
+    {
+      "path": "scripts/markbank/card-corrections.json",
+      "bytes": 1671767,
+      "sha256": "e4cef703f43ac2a65bc1a5e9974d92151b07a6c44eb0a37d0cbb3ace35cfcb97",
+      "role": "unaltered static read asset or isolated sizes seed"
+    },
+    {
+      "path": "scripts/markbank/card-source-bindings.json",
+      "bytes": 269113,
+      "sha256": "23eee78402bf3de0cdeccbe33f76dbd6a167e3d56e7ac55e66f13b2e60328913",
+      "role": "unaltered static read asset or isolated sizes seed"
+    },
+    {
+      "path": "scripts/markbank/contentFree.mjs",
+      "bytes": 2690,
+      "sha256": "60d344e30b18bea538f827f4a371d10a1f887f71c1fe3460a4e66a9e0811f034",
+      "role": "unaltered generator/module dependency"
+    },
+    {
+      "path": "scripts/markbank/economicsEditions.mjs",
+      "bytes": 2731,
+      "sha256": "7abe7b4ee8b71fed375198ccd31a393f9697b0379108a95f767d533a552e8950",
+      "role": "unaltered generator/module dependency"
+    },
+    {
+      "path": "scripts/markbank/homeEconomicsSources.mjs",
+      "bytes": 3637,
+      "sha256": "2854aff2c4e3c484ac05e8ab327f2e3490a44c64442c8b686c034e166c6f9400",
+      "role": "unaltered generator/module dependency"
+    },
+    {
+      "path": "scripts/markbank/lcvpSources.mjs",
+      "bytes": 4783,
+      "sha256": "c0cd8dc948f35470ec0cb9071747f357350f04c8c03b90c6a4c4c09ba616c397",
+      "role": "unaltered generator/module dependency"
+    },
+    {
+      "path": "scripts/markbank/live-concept-ids.json",
+      "bytes": 6766,
+      "sha256": "7349161fe4ff60770020a9794b2b7cfaf01747282ede0324d9af419368628a39",
+      "role": "unaltered static read asset or isolated sizes seed"
+    },
+    {
+      "path": "scripts/markbank/liveConceptIds.mjs",
+      "bytes": 1285,
+      "sha256": "5077537c3cdfda19a0a424f53a66cf4917815b932c4e308f1a667bc2692845b1",
+      "role": "unaltered generator/module dependency"
+    },
+    {
+      "path": "scripts/markbank/mathematics/marking-rules.mjs",
+      "bytes": 3435,
+      "sha256": "c06160901362fedb2a556a8e84bc56db4cf2a643f439e8e2917e80459e0cda24",
+      "role": "unaltered generator/module dependency"
+    },
+    {
+      "path": "scripts/markbank/mathematics/review.mjs",
+      "bytes": 4455,
+      "sha256": "90a1593efb49487f5c8a02a69e8197dffd24fe871245aff4c56e8d6feb01c175",
+      "role": "unaltered generator/module dependency"
+    },
+    {
+      "path": "scripts/markbank/optionCap.mjs",
+      "bytes": 2774,
+      "sha256": "a64eed3732dcf6edf59ad7cd6d58ee2a448e9caa514843234151bc7e0d59833f",
+      "role": "unaltered generator/module dependency"
+    },
+    {
+      "path": "scripts/markbank/paperIndex.mjs",
+      "bytes": 21083,
+      "sha256": "197dccfd3c8a19c557dee57dce40366958fd82c254fe1653ce9ecfbd748e5fd8",
+      "role": "unaltered generator/module dependency"
+    },
+    {
+      "path": "scripts/markbank/physicsSources.mjs",
+      "bytes": 3366,
+      "sha256": "2093f298fddab316d980edd470cf571323790ed0fa3169efc4cf09cdbcf1b36c",
+      "role": "unaltered generator/module dependency"
+    },
+    {
+      "path": "scripts/markbank/questionText.mjs",
+      "bytes": 3122,
+      "sha256": "fc25d8f19c5601ffac2c066bd3133e1ff1540b9ba67fa9cbe59b8e1a91edba52",
+      "role": "unaltered generator/module dependency"
+    },
+    {
+      "path": "scripts/markbank/schemeText.mjs",
+      "bytes": 19926,
+      "sha256": "0c0c581cd84b00c9a58fc2df2a0a1d1e99985cc45038279b6e88f0d51190b518",
+      "role": "unaltered generator/module dependency"
+    },
+    {
+      "path": "scripts/markbank/taskGroups.mjs",
+      "bytes": 7937,
+      "sha256": "c0a5b15cda0770afbdf1afa08b511116f497e68eb8e522d47f7a9d99564821b9",
+      "role": "unaltered generator/module dependency"
+    },
+    {
+      "path": "scripts/markbank/videoMaterial.mjs",
+      "bytes": 2061,
+      "sha256": "aa630cf448a2b81d81fe67dd9ebbfe80b402c757b692e4cd12a0f2275a89635e",
+      "role": "unaltered generator/module dependency"
+    },
+    {
+      "path": "examiner-reports/lcvp/schemes/2016-cl.md",
+      "bytes": 35467,
+      "sha256": "eb6d03bba376a583b36c31145a1cb8ce18e1426e298d0a38f5bea0d23984f0b6",
+      "role": "unaltered static scheme transcript"
+    },
+    {
+      "path": "examiner-reports/lcvp/schemes/2018-cl.md",
+      "bytes": 37665,
+      "sha256": "91d1940fb150f391a482a10ee3a266f9805f4d5e984d5e42df0417a77e8dd1ec",
+      "role": "unaltered static scheme transcript"
+    }
+  ],
+  "totalBytes": 3668358,
+  "omittedByScope": [
+    "Full-deck reconcile.py callback: deliberately unavailable in three-card scratch; no reconciliation clearance claimed.",
+    "No figure assets/manifest: all three cards have empty figureKey/labelKey and no questionFigure.",
+    "No deferred sources: all three are June English.",
+    "No node_modules or package manager; all module imports are local .mjs or Node built-ins.",
+    "No original PDF copies needed by this June generator; original PDF/text hashes are established separately in source audits."
+  ]
+}

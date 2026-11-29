@@ -1,0 +1,1039 @@
+{
+  "at": "2026-11-20T00:33:21.738093+00:00",
+  "rootSha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+  "secondSha256": "dcb976dc673266e290eea8fd88d7a6585afabd484ecf3cddca08db1327f7ac96",
+  "sourceAsks": null,
+  "rootSourceAsks": 48,
+  "secondSourceAsks": 52,
+  "printedLeaves": 43,
+  "offeredMarks": 235,
+  "examMarks": 160,
+  "allTaskBoundariesAndMarksAgree": false,
+  "disputedBoundaries": [
+    "C4(c)",
+    "C5(d)"
+  ],
+  "existingCards": 43,
+  "headingAgreements": 34,
+  "settledHeadingReuses": 1,
+  "wholeR4ScopesAgree": 4,
+  "thirdReaderCases": 19,
+  "newThirdReaderCases": 14,
+  "noLaneWrites": true,
+  "comparisons": [
+    {
+      "printedLeaf": "A1",
+      "existingId": "lcvp-2023-cl-a1",
+      "rootMarks": [
+        1
+      ],
+      "secondMarks": [
+        1
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "A2",
+      "existingId": "lcvp-2023-cl-a2",
+      "rootMarks": [
+        2
+      ],
+      "secondMarks": [
+        2
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "A3",
+      "existingId": "lcvp-2023-cl-a3",
+      "rootMarks": [
+        3
+      ],
+      "secondMarks": [
+        3
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2023-cl-a3",
+          "root": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "second": [
+            "link-modules-common-audio-visual"
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "A4",
+      "existingId": "lcvp-2023-cl-a4",
+      "rootMarks": [
+        2
+      ],
+      "secondMarks": [
+        2
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2023-cl-a4",
+          "root": [
+            "link-modules-common-1-job-seeking-skills"
+          ],
+          "second": [
+            "link-modules-common-audio-visual"
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "A5",
+      "existingId": "lcvp-2023-cl-a5",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "A6",
+      "existingId": "lcvp-2023-cl-a6",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2023-cl-a6",
+          "root": [
+            "link-modules-common-1-work-placement"
+          ],
+          "second": [
+            "link-modules-common-audio-visual"
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "A7",
+      "existingId": "lcvp-2023-cl-a7",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2023-cl-a7",
+          "root": [
+            "link-modules-common-1-introduction-to-working-life"
+          ],
+          "second": [
+            "link-modules-common-2-enterprise-skills"
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "A8",
+      "existingId": "lcvp-2023-cl-a8",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "B1",
+      "existingId": "lcvp-2023-cl-b1",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2023-cl-b1",
+          "root": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "second": [
+            "link-modules-common-1-introduction-to-working-life"
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "B2(i)",
+      "existingId": "lcvp-2023-cl-b2i",
+      "rootMarks": [
+        3
+      ],
+      "secondMarks": [
+        3
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "B2(ii)",
+      "existingId": "lcvp-2023-cl-b2ii",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "B3(i)",
+      "existingId": "lcvp-2023-cl-b3i",
+      "rootMarks": [
+        2,
+        2,
+        2
+      ],
+      "secondMarks": [
+        2,
+        2,
+        2
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "B3(ii)",
+      "existingId": "lcvp-2023-cl-b3ii",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2023-cl-b3ii",
+          "root": [
+            "link-modules-common-2-an-enterprise-activity"
+          ],
+          "second": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "B3(iii)",
+      "existingId": "lcvp-2023-cl-b3iii",
+      "rootMarks": [
+        3
+      ],
+      "secondMarks": [
+        3
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "R4-scope",
+          "askId": "lcvp-2023-cl-b3iii",
+          "root": "none",
+          "second": [
+            {
+              "part": 1,
+              "scope": "partial",
+              "finding": "Option3 Get ideas from the local community/Brainstorm supplies a reason and synonymous method but no two developed expansions; option4 Get volunteers/assess to the different skill sets in the community supplies one elaboration but no second. Preserve both printed options and scope the fixed notice only to their unprinted expansions.",
+              "askId": "lcvp-2023-cl-b3iii",
+              "fixedLine": "The scheme prints no answer for this part.",
+              "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+              "existingFixedNotice": false,
+              "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C1(a)",
+      "existingId": "lcvp-2023-cl-c1a",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C1(b)",
+      "existingId": "lcvp-2023-cl-c1b",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "R4-scope",
+          "askId": "lcvp-2023-cl-c1b",
+          "root": "partial: options1 Mentoring services and2 Gives advice lack the requested descriptions; preserve all six supports",
+          "second": "No missing-answer notice"
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C1(c)",
+      "existingId": "lcvp-2023-cl-c1c",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C1(d)",
+      "existingId": "lcvp-2023-cl-c1d",
+      "rootMarks": [
+        9
+      ],
+      "secondMarks": [
+        9
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C2(a)",
+      "existingId": "lcvp-2023-cl-c2a",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C2(b)",
+      "existingId": "lcvp-2023-cl-c2b",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C2(c)",
+      "existingId": "lcvp-2023-cl-c2c",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C2(d)",
+      "existingId": "lcvp-2023-cl-c2d",
+      "rootMarks": [
+        9
+      ],
+      "secondMarks": [
+        9
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C3(a)",
+      "existingId": "lcvp-2023-cl-c3a",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C3(b)",
+      "existingId": "lcvp-2023-cl-c3b",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2023-cl-c3b",
+          "root": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "second": [
+            "link-modules-common-2-local-business-enterprises"
+          ]
+        },
+        {
+          "kind": "R4-scope",
+          "askId": "lcvp-2023-cl-c3b",
+          "root": "partial: options4 Cyber and Data Security,7 Product Return and Refund Policies,10 Online Identity verification,11 Availability of broadband,13 Customer loyalty and14 Cross border tariffs are named without requested outlines; preserve all16 models",
+          "second": "No missing-answer notice"
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C3(c)",
+      "existingId": "lcvp-2023-cl-c3c",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2023-cl-c3c",
+          "root": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "second": [
+            "link-modules-common-2-local-business-enterprises"
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C3(d)",
+      "existingId": "lcvp-2023-cl-c3d",
+      "rootMarks": [
+        9
+      ],
+      "secondMarks": [
+        9
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2023-cl-c3d",
+          "root": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "second": [
+            "link-modules-common-2-local-business-enterprises"
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C4(a)",
+      "existingId": "lcvp-2023-cl-c4a",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C4(b)",
+      "existingId": "lcvp-2023-cl-c4b",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C4(c)",
+      "existingId": "lcvp-2023-cl-c4c",
+      "rootMarks": [
+        8
+      ],
+      "secondMarks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "boundariesAgree": false,
+      "differences": [
+        {
+          "kind": "R7-boundary",
+          "rootMarks": [
+            8
+          ],
+          "secondMarks": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "root": [
+            {
+              "ref": "C4c",
+              "marks": 8,
+              "paperPhysicalPages": [
+                26
+              ],
+              "schemePhysicalPages": [
+                15,
+                16
+              ],
+              "headingIds": [
+                "link-modules-common-2-local-business-enterprises"
+              ],
+              "scope": "Apply four marketing-mix Ps; no marks for headings, two applications each, one linked business answer",
+              "r4": "none"
+            }
+          ],
+          "second": [
+            {
+              "sourceAddress": "C4(c) / source split 1",
+              "marks": 2,
+              "headingCodes": [
+                "business"
+              ],
+              "headingReason": "Apply Product in the marketing mix.",
+              "literalQuestionSpan": [
+                "Apply the marketing mix (",
+                "Product",
+                ") to a business enterprise that you are familiar with."
+              ],
+              "id": "lcvp-2023-cl-c4c",
+              "conceptId": "apply-marketing-mix-product-price-promotion",
+              "headingIds": [
+                "link-modules-common-2-local-business-enterprises"
+              ],
+              "identityStatus": "existing live identity preserved",
+              "fullQuestionContext": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+              "precedingSourcePages": [
+                25
+              ],
+              "paperPages": [
+                26
+              ],
+              "schemePages": [
+                15,
+                16
+              ]
+            },
+            {
+              "sourceAddress": "C4(c) / source split 2",
+              "marks": 2,
+              "headingCodes": [
+                "business"
+              ],
+              "headingReason": "Apply Price in the marketing mix.",
+              "literalQuestionSpan": [
+                "Apply the marketing mix (",
+                "Price",
+                ") to a business enterprise that you are familiar with."
+              ],
+              "id": "lcvp-2023-cl-c4c-2",
+              "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-2",
+              "headingIds": [
+                "link-modules-common-2-local-business-enterprises"
+              ],
+              "identityStatus": "new proposal; absent from pinned main",
+              "fullQuestionContext": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+              "precedingSourcePages": [
+                25
+              ],
+              "paperPages": [
+                26
+              ],
+              "schemePages": [
+                15,
+                16
+              ]
+            },
+            {
+              "sourceAddress": "C4(c) / source split 3",
+              "marks": 2,
+              "headingCodes": [
+                "business"
+              ],
+              "headingReason": "Apply Promotion in the marketing mix.",
+              "literalQuestionSpan": [
+                "Apply the marketing mix (",
+                "Promotion",
+                ") to a business enterprise that you are familiar with."
+              ],
+              "id": "lcvp-2023-cl-c4c-3",
+              "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-3",
+              "headingIds": [
+                "link-modules-common-2-local-business-enterprises"
+              ],
+              "identityStatus": "new proposal; absent from pinned main",
+              "fullQuestionContext": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+              "precedingSourcePages": [
+                25
+              ],
+              "paperPages": [
+                26
+              ],
+              "schemePages": [
+                15,
+                16
+              ]
+            },
+            {
+              "sourceAddress": "C4(c) / source split 4",
+              "marks": 2,
+              "headingCodes": [
+                "business"
+              ],
+              "headingReason": "Apply Place in the marketing mix.",
+              "literalQuestionSpan": [
+                "Apply the marketing mix (",
+                "Place",
+                ") to a business enterprise that you are familiar with."
+              ],
+              "id": "lcvp-2023-cl-c4c-4",
+              "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-4",
+              "headingIds": [
+                "link-modules-common-2-local-business-enterprises"
+              ],
+              "identityStatus": "new proposal; absent from pinned main",
+              "fullQuestionContext": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+              "precedingSourcePages": [
+                25
+              ],
+              "paperPages": [
+                26
+              ],
+              "schemePages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "secondR4": [
+            {
+              "part": 1,
+              "scope": "partial",
+              "finding": "Product/service gives generic Name of product/USP/Description/Packaging/Quality/Good design guidance, but no specific selected-business product application. Retain all guidance and scope the fixed notice only to that unprinted application; the other categories do print indicative strategies/channels/actions, so do not erase those answers.",
+              "askId": "lcvp-2023-cl-c4c",
+              "fixedLine": "The scheme prints no answer for this part.",
+              "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+              "existingFixedNotice": false,
+              "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+            }
+          ],
+          "reason": "Different source-derived task boundaries; neither reading overrides the other or any earlier approval."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C4(d)",
+      "existingId": "lcvp-2023-cl-c4d",
+      "rootMarks": [
+        6,
+        3
+      ],
+      "secondMarks": [
+        6,
+        3
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "R4-scope",
+          "askId": "lcvp-2023-cl-c4d",
+          "root": "none",
+          "second": [
+            {
+              "part": 1,
+              "scope": "partial",
+              "finding": "Option7 Continuity/length of time in business supplies the method but no developed explanation. Preserve it and scope the notice to its unprinted explanation.",
+              "askId": "lcvp-2023-cl-c4d",
+              "fixedLine": "The scheme prints no answer for this part.",
+              "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+              "existingFixedNotice": false,
+              "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C5(a)",
+      "existingId": "lcvp-2023-cl-c5a",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C5(b)",
+      "existingId": "lcvp-2023-cl-c5b",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2023-cl-c5b",
+          "root": [
+            "link-modules-common-1-introduction-to-working-life"
+          ],
+          "second": [
+            "link-modules-common-1-job-seeking-skills"
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C5(c)(i)",
+      "existingId": "lcvp-2023-cl-c5ci",
+      "rootMarks": [
+        3
+      ],
+      "secondMarks": [
+        3
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C5(c)(ii)",
+      "existingId": "lcvp-2023-cl-c5cii",
+      "rootMarks": [
+        3
+      ],
+      "secondMarks": [
+        3
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C5(d)",
+      "existingId": "lcvp-2023-cl-c5d",
+      "rootMarks": [
+        9
+      ],
+      "secondMarks": [
+        3,
+        6
+      ],
+      "boundariesAgree": false,
+      "differences": [
+        {
+          "kind": "R7-boundary",
+          "rootMarks": [
+            9
+          ],
+          "secondMarks": [
+            3,
+            6
+          ],
+          "root": [
+            {
+              "ref": "C5d",
+              "marks": 9,
+              "paperPhysicalPages": [
+                30
+              ],
+              "schemePhysicalPages": [
+                18
+              ],
+              "headingIds": [
+                "link-modules-common-1-introduction-to-working-life"
+              ],
+              "scope": "Ways to attract employees with elaboration; one remedy task, preserve fifteen printed remedies, no separately allocated reason task",
+              "r4": "none"
+            }
+          ],
+          "second": [
+            {
+              "sourceAddress": "C5(d) / source split 1",
+              "marks": 3,
+              "headingCodes": [
+                "job"
+              ],
+              "headingReason": "Actions an employer can take to attract applicants.",
+              "literalQuestionSpan": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation?",
+              "id": "lcvp-2023-cl-c5d",
+              "conceptId": "many-employers-having-problems-recruiting-employees",
+              "headingIds": [
+                "link-modules-common-1-job-seeking-skills"
+              ],
+              "identityStatus": "existing live identity preserved",
+              "fullQuestionContext": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+              "precedingSourcePages": [
+                28
+              ],
+              "paperPages": [
+                30
+              ],
+              "schemePages": [
+                18
+              ]
+            },
+            {
+              "sourceAddress": "C5(d) / source split 2",
+              "marks": 6,
+              "headingCodes": [
+                "job"
+              ],
+              "headingReason": "Explain how the selected recruitment actions attract applicants.",
+              "literalQuestionSpan": "Explain your answers.",
+              "id": "lcvp-2023-cl-c5d-2",
+              "conceptId": "many-employers-having-problems-recruiting-employees-r7-part-2",
+              "headingIds": [
+                "link-modules-common-1-job-seeking-skills"
+              ],
+              "identityStatus": "new proposal; absent from pinned main",
+              "fullQuestionContext": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+              "precedingSourcePages": [
+                28
+              ],
+              "paperPages": [
+                30
+              ],
+              "schemePages": [
+                18
+              ]
+            }
+          ],
+          "secondR4": [
+            {
+              "part": 2,
+              "scope": "partial",
+              "finding": "All fifteen action options must remain. Option6 gives Training/upskilling…to fill in house positions, a printed purpose but not two developed expansions. The remaining fourteen options give actions, examples or synonyms without the two required explanations of attraction. Add a scoped final fixed notice for unprinted expansions only; do not replace the printed purpose/examples.",
+              "askId": "lcvp-2023-cl-c5d-2",
+              "fixedLine": "The scheme prints no answer for this part.",
+              "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+              "existingFixedNotice": false,
+              "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+            }
+          ],
+          "reason": "Different source-derived task boundaries; neither reading overrides the other or any earlier approval."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C6(a)",
+      "existingId": "lcvp-2023-cl-c6a",
+      "rootMarks": [
+        2,
+        2
+      ],
+      "secondMarks": [
+        2,
+        2
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C6(b)",
+      "existingId": "lcvp-2023-cl-c6b",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C6(c)",
+      "existingId": "lcvp-2023-cl-c6c",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "R4-scope",
+          "askId": "lcvp-2023-cl-c6c",
+          "root": "none",
+          "second": [
+            {
+              "part": 1,
+              "scope": "partial",
+              "finding": "Options1 Inform the community about their organisation,2 To improve their image/enhance reputation and4 Identify future employees provide statements without developed expansions. Preserve all five models, including the printed CSR and sales links in3/5, and scope the fixed notice only to the unprinted expansions.",
+              "askId": "lcvp-2023-cl-c6c",
+              "fixedLine": "The scheme prints no answer for this part.",
+              "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+              "existingFixedNotice": false,
+              "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C6(d)",
+      "existingId": "lcvp-2023-cl-c6d",
+      "rootMarks": [
+        9
+      ],
+      "secondMarks": [
+        9
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2023-cl-c6d",
+          "root": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "second": [
+            "link-modules-common-2-an-enterprise-activity"
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C7(a)",
+      "existingId": "lcvp-2023-cl-c7a",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C7(b)",
+      "existingId": "lcvp-2023-cl-c7b",
+      "rootMarks": [
+        1,
+        6
+      ],
+      "secondMarks": [
+        1,
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C7(c)",
+      "existingId": "lcvp-2023-cl-c7c",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "R4-detail",
+          "askId": "lcvp-2023-cl-c7c",
+          "root": "partial: option1 Increases profits for the employer gives the statement but no explicitly marked expansion; preserve all seven models",
+          "second": [
+            {
+              "part": 1,
+              "scope": "partial",
+              "finding": "Option1 Increases profits for the employer contains no expansion. Options3 Less conflict/better industrial relations and4 Improves productivity/engagement give related outcomes but no developed expansion. Preserve every printed phrase; scope the last fixed notice to those unprinted expansions.",
+              "askId": "lcvp-2023-cl-c7c",
+              "fixedLine": "The scheme prints no answer for this part.",
+              "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+              "existingFixedNotice": false,
+              "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+            }
+          ],
+          "reason": "Root identifies option1; second additionally identifies options3 and4."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C7(d)",
+      "existingId": "lcvp-2023-cl-c7d",
+      "rootMarks": [
+        8
+      ],
+      "secondMarks": [
+        8
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "R4-scope",
+          "askId": "lcvp-2023-cl-c7d",
+          "root": "none",
+          "second": [
+            {
+              "part": 1,
+              "scope": "partial",
+              "finding": "Options3–11 and13 are concise action statements without the required expansion (Pay equity; Mix up teams; Wheel chair accessibility; cultural holidays; multilingual signage; fair recognition; participation in decisions; breastfeeding areas; workplace crèche; work placements from national learning network). Preserve all thirteen options, including fuller wording in1/2/12, and add a scoped last notice only for unprinted expansions.",
+              "askId": "lcvp-2023-cl-c7d",
+              "fixedLine": "The scheme prints no answer for this part.",
+              "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+              "existingFixedNotice": false,
+              "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,855 @@
+{
+  "preparedAt": "2026-11-20T01:01:07.248635+00:00",
+  "status": "Unapplied amendment requiring Alex approval; original packets immutable",
+  "pairs": [
+    {
+      "before": {
+        "id": "lcvp-2015-cl-c5d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "two-career-pathways",
+        "level": "common",
+        "year": 2015,
+        "section": "C",
+        "questionRef": "2015 CL Section C Q5(d)",
+        "questionText": "Describe two pathways into your chosen career, using suitable headings.",
+        "stem": "You have been asked to complete an investigation on a career of your choice. Name a career you investigated.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 12,
+        "rows": [
+          {
+            "id": "pathway-1",
+            "kind": "criterion",
+            "verbatim": "Describe two pathways into your chosen career, using suitable headings.",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "parts": [
+              {
+                "id": "heading-1",
+                "verbatim": "Course Title",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-2",
+                "verbatim": "Duration",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-3",
+                "verbatim": "College name/location",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-4",
+                "verbatim": "Entry points/requirements",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-5",
+                "verbatim": "Details of course",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-6",
+                "verbatim": "End qualification/name of qualification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ],
+            "contextNote": "Pathway 1 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced."
+          },
+          {
+            "id": "pathway-2",
+            "kind": "criterion",
+            "verbatim": "Describe two pathways into your chosen career, using suitable headings.",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "parts": [
+              {
+                "id": "heading-1",
+                "verbatim": "Course Title",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-2",
+                "verbatim": "Duration",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-3",
+                "verbatim": "College name/location",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-4",
+                "verbatim": "Entry points/requirements",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-5",
+                "verbatim": "Details of course",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-6",
+                "verbatim": "End qualification/name of qualification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ],
+            "contextNote": "Pathway 2 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2015 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            27,
+            28
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2015-cl-c5d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "two-career-pathways",
+          "level": "common",
+          "year": 2015,
+          "section": "C",
+          "questionRef": "2015 CL Section C Q5(d)",
+          "questionText": "Describe two pathways into your chosen career, using suitable headings.",
+          "stem": "You have been asked to complete an investigation on a career of your choice. Name a career you investigated.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 12,
+          "rows": [
+            {
+              "id": "pathway-1",
+              "kind": "criterion",
+              "verbatim": "Describe two pathways into your chosen career, using suitable headings.",
+              "marks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "parts": [
+                {
+                  "id": "heading-1",
+                  "verbatim": "Course Title",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-2",
+                  "verbatim": "Duration",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-3",
+                  "verbatim": "College name/location",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-4",
+                  "verbatim": "Entry points/requirements",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-5",
+                  "verbatim": "Details of course",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-6",
+                  "verbatim": "End qualification/name of qualification",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ],
+              "contextNote": "Pathway 1 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced."
+            },
+            {
+              "id": "pathway-2",
+              "kind": "criterion",
+              "verbatim": "Describe two pathways into your chosen career, using suitable headings.",
+              "marks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "parts": [
+                {
+                  "id": "heading-1",
+                  "verbatim": "Course Title",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-2",
+                  "verbatim": "Duration",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-3",
+                  "verbatim": "College name/location",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-4",
+                  "verbatim": "Entry points/requirements",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-5",
+                  "verbatim": "Details of course",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-6",
+                  "verbatim": "End qualification/name of qualification",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ],
+              "contextNote": "Pathway 2 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced."
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "The scheme prints the headings and marking criteria but no completed career pathway. All original scoring rows remain unchanged; this final notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2015 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              27,
+              28
+            ],
+            "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The earlier proposal replaced two scoring rows with repeated no-answer lines. The card builder permits one final no-answer notice. This amendment preserves every original scoring row and adds that single notice, worth no extra marks.",
+      "scope": "whole",
+      "paperPhysicalPages": [
+        27,
+        28
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "sourceImages": [
+        "evidence/2015-2015-paper-07.png",
+        "evidence/2015-2015-scheme-04.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 14\n12 \nQ.5 \nYou have been asked to complete an investigation on a career of your choice. \n(a) \nWhat is a career investigation?  \n2 marks \n \nA career investigation is/research carried out to get information about a particular \njob/career/including the skills and qualities necessary to carry out the job/as well as the entry \npathways into the job/career. \n \n2m \n \n(1 + 1) \n \n(b) \n(i) \nName a career you investigated.   \n \n(ii) \nList the steps that could be used to investigate this career. \n \n \n5 marks \n \n(i) \nName of career. \n1m \n \n(ii) \nThe steps used to investigate this career: \n \n1. Description of the career/duties involved \n2. Skills/qualities required for the career \n3. Careers Guidance Teacher \n4. Self-assessment stage/skills interests/DATS/LC subjects \n5. Course search/education options e.g. Careers Portal, Qualifax \n6. Out of class learning-interview a person in the career/attend open days/work place learning \n7. Evaluation \n \n4 @ 1m \n \n \n(c) \nState two Leaving Certificate subjects required for this career. \n \nExplain the relevance of these subjects to your career choice. \n6 marks \n \nState the two subjects \n2 @ 1m \nExplain the relevance of the subjects \n2 @ 2m \n \n \n(1 + 1) \n \n(d) \nDescribe two pathways into your chosen career using suitable headings. \n12 marks \nCourse Title \nDuration \nCollege name/location \nEntry points/requirements \nDetails of course \nEnd qualification/name of qualification \n \n \n[6 @ 1m] x 2 \n",
+      "supersedes": {
+        "proposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-four-r4-notices/proposal.json",
+        "proposalSha256": "5b52c0535cbdf67dce8bd42dc98795399847d3fabffb57b4454d6c668117367a",
+        "cardId": "lcvp-2015-cl-c5d",
+        "earlierProposedCard": {
+          "id": "lcvp-2015-cl-c5d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "two-career-pathways",
+          "level": "common",
+          "year": 2015,
+          "section": "C",
+          "questionRef": "2015 CL Section C Q5(d)",
+          "questionText": "Describe two pathways into your chosen career, using suitable headings.",
+          "stem": "You have been asked to complete an investigation on a career of your choice. Name a career you investigated.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 12,
+          "rows": [
+            {
+              "id": "pathway-1",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "parts": [
+                {
+                  "id": "heading-1",
+                  "verbatim": "Course Title",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-2",
+                  "verbatim": "Duration",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-3",
+                  "verbatim": "College name/location",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-4",
+                  "verbatim": "Entry points/requirements",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-5",
+                  "verbatim": "Details of course",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-6",
+                  "verbatim": "End qualification/name of qualification",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ],
+              "contextNote": "Printed criterion: Describe two pathways into your chosen career, using suitable headings.. Pathway 1 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced. The scheme gives marks for the response but supplies no model answer.",
+              "unprinted": true
+            },
+            {
+              "id": "pathway-2",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "parts": [
+                {
+                  "id": "heading-1",
+                  "verbatim": "Course Title",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-2",
+                  "verbatim": "Duration",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-3",
+                  "verbatim": "College name/location",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-4",
+                  "verbatim": "Entry points/requirements",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-5",
+                  "verbatim": "Details of course",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-6",
+                  "verbatim": "End qualification/name of qualification",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ],
+              "contextNote": "Printed criterion: Describe two pathways into your chosen career, using suitable headings.. Pathway 2 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced. The scheme gives marks for the response but supplies no model answer.",
+              "unprinted": true
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2015 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              27,
+              28
+            ],
+            "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        "scope": "Only this card in the earlier packet; all other approved or pending proposals remain unchanged."
+      }
+    },
+    {
+      "before": {
+        "id": "lcvp-2024-cl-c4dii",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-3",
+        "conceptId": "evaluation-prepared-part-work-experience-shadowing",
+        "level": "common",
+        "year": 2024,
+        "section": "C",
+        "questionRef": "2024 CL Section C Q4(d)(ii)",
+        "questionText": "Outline the evaluation you prepared as part of your work experience/shadowing diary.",
+        "stem": "Work experience/shadowing helps students to make decisions about career choices.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "career",
+            "kind": "criterion",
+            "verbatim": "Career aspiration/future studies - Do they still want/does not want to pursue the career and why. How are they going to achieve the career/career plan/course? * Compulsory point.",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "COMPULSORY career aspirations/future studies response, 2 marks (1+1). Explain YOUR evaluation; no completed personal model is invented."
+          },
+          {
+            "id": "other-applications",
+            "kind": "criterion",
+            "verbatim": "How what is learnt can be applied",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "contextNote": "TWO other applications, each 2 marks (1+1). These cannot replace the compulsory career/future studies point. Full original guidance: How what is learnt can be applied at - home? | How what is learnt can be applied at - school? | How what is learnt can be applied in the - community?",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2024 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            27
+          ],
+          "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2024-cl-c4dii",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-3",
+          "conceptId": "evaluation-prepared-part-work-experience-shadowing",
+          "level": "common",
+          "year": 2024,
+          "section": "C",
+          "questionRef": "2024 CL Section C Q4(d)(ii)",
+          "questionText": "Outline the evaluation you prepared as part of your work experience/shadowing diary.",
+          "stem": "Work experience/shadowing helps students to make decisions about career choices.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "career",
+              "kind": "criterion",
+              "verbatim": "Career aspiration/future studies - Do they still want/does not want to pursue the career and why. How are they going to achieve the career/career plan/course? * Compulsory point.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "COMPULSORY career aspirations/future studies response, 2 marks (1+1). Explain YOUR evaluation; no completed personal model is invented."
+            },
+            {
+              "id": "other-applications",
+              "kind": "criterion",
+              "verbatim": "How what is learnt can be applied",
+              "marks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "contextNote": "TWO other applications, each 2 marks (1+1). These cannot replace the compulsory career/future studies point. Full original guidance: How what is learnt can be applied at - home? | How what is learnt can be applied at - school? | How what is learnt can be applied in the - community?",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "The scheme prints career and application criteria but no completed personal evaluation. All original scoring rows remain unchanged; this final notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2024 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              27
+            ],
+            "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The earlier proposal replaced two scoring rows with repeated no-answer lines. The card builder permits one final no-answer notice. This amendment preserves every original scoring row and adds that single notice, worth no extra marks.",
+      "scope": "whole",
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "sourceImages": [
+        "evidence/2024-2024-paper-07.png",
+        "evidence/2024-2024-scheme-03.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 12\n11 \n \n(d) \n(i) \nWhy is it important to evaluate your work experience/shadowing placement? \n \n \n \n3 marks 3 @ 1m \n \n \n \n \n1. Evaluation is important as you can reflect on what you have learned/met aims or \nobjectives \n2. It helps you in the future e.g. decide on the career you want/don’t want \n3. Evaluation will identify if you have areas you need to improve for the future/ what      \nwent well or not well \n4. To see if the experience can help in any of your Leaving Certificate subjects \n5. To review how you coped with challenges and problems during your placement \n6. Feedback for other students/teacher \n7. To identify how skills and knowledge can help you in your School/Home/ \nCommunity/Future \n \n \n     (ii) Outline the evaluation you prepared as part of your work experience/shadowing diary. \n \n \n \n \n \n \n \n \n6 marks 3@2m (1 + 1) \n \n \n \n1. \nCareer aspiration/future studies - Do they still want/does not want to pursue the \ncareer and why. How are they going to achieve the career/career plan/course? * \nCompulsory point. \n \n2. \nHow what is learnt can be applied at - home?  \n3. \nHow what is learnt can be applied at - school? \n4. \nHow what is learnt can be applied in the - community? \n \n \n \nQ.5 \nYour Link Modules class has decided to run an Apprenticeship Fair for the students in your school. \n(a) \nList four careers in which apprenticeships can be completed.  \n4 marks 4@1m \nAgriculture and Horticulture \nBioPharma \nMotor \nPlumbing \nElectrical \nProperty Services \nEngineering \nFinance/Accounting \nRecruitment \nHairdressing  \nHealthcare \nSales  \nHospitality & Food \nICT \nPublic Sector \nInsurance \nLogistics  \nCarpentry \n \n \n \n \n",
+      "supersedes": {
+        "proposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/proposal.json",
+        "proposalSha256": "e37b242e7f05d78c7c38e1bd2db06f0c6522a19f2242c1a2d7d7cc542ea09997",
+        "cardId": "lcvp-2024-cl-c4dii",
+        "earlierProposedCard": {
+          "id": "lcvp-2024-cl-c4dii",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-3",
+          "conceptId": "evaluation-prepared-part-work-experience-shadowing",
+          "level": "common",
+          "year": 2024,
+          "section": "C",
+          "questionRef": "2024 CL Section C Q4(d)(ii)",
+          "questionText": "Outline the evaluation you prepared as part of your work experience/shadowing diary.",
+          "stem": "Work experience/shadowing helps students to make decisions about career choices.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "career",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Printed criterion: Career aspiration/future studies - Do they still want/does not want to pursue the career and why. How are they going to achieve the career/career plan/course? * Compulsory point. COMPULSORY career aspirations/future studies response, 2 marks (1+1). Explain YOUR evaluation; no completed personal model is invented. The scheme gives marks for the response but supplies no model answer.",
+              "unprinted": true
+            },
+            {
+              "id": "other-applications",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "contextNote": "Printed criterion: How what is learnt can be applied TWO other applications, each 2 marks (1+1). These cannot replace the compulsory career/future studies point. Full original guidance: How what is learnt can be applied at - home? | How what is learnt can be applied at - school? | How what is learnt can be applied in the - community? The scheme gives marks for the response but supplies no model answer.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "unprinted": true
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2024 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              27
+            ],
+            "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        "scope": "Only this card in the earlier packet; all other approved or pending proposals remain unchanged."
+      }
+    }
+  ],
+  "totals": {
+    "beforeCards": 2,
+    "afterAsks": 2,
+    "beforeMarks": 18,
+    "afterMarks": 18,
+    "newCards": 0
+  },
+  "supersedesOnlyListedCards": [
+    {
+      "folder": "2026-11-19-lcvp-four-r4-notices",
+      "proposalSha256": "5b52c0535cbdf67dce8bd42dc98795399847d3fabffb57b4454d6c668117367a"
+    },
+    {
+      "folder": "2026-11-20-lcvp-thirteen-no-answer-notices",
+      "proposalSha256": "e37b242e7f05d78c7c38e1bd2db06f0c6522a19f2242c1a2d7d7cc542ea09997"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "preparation.json": "b0196f4d40dc6a08f6e27ba9b354da529d1c58348353a23b1d533661c7676b89",
+  "results.json": "000df130e31c07985cc1b45956a01b63b0017f3d55a9062e3b292c3dbf643723",
+  "README.md": "0081f6fd447416db97b36083bdedaaf883297655962dd61d14dc5ee91ee0e17d",
+  "capture-validation.json": "bcaeba90244f5ba05324bf7250fddd651d572cd18f85cb98990548792e1dae33",
+  "contacts/phone-dark-question-01.jpg": "f40505c2be028b633912f86b18c40fb338a22ea10db776cb16c165f352cc4979",
+  "contacts/phone-dark-question-02.jpg": "19ddf5b5b251bfdcdbfbd84cfec3f6ff96e1f18b8c4598205972446b47ab4746",
+  "contacts/phone-light-question-01.jpg": "7db710437579ec5d2ad77060149e0c56d3d40602c88a4fc2b436c58bb88abc8b",
+  "contacts/phone-light-question-02.jpg": "f088b0106a74eb94838fd3db736cdaa738014a1d9679d1fb7ac6f241db7981fb",
+  "contacts/changed-desktop-dark-question-01.jpg": "d1596880bb495d76c142e3a2e0be98770130994342df7385520828273b44ea50",
+  "contacts/changed-desktop-light-question-01.jpg": "6c59b393fea4810d97dbf81ff23d1e789ecb38cba715eb01ba8a64486684f0d3",
+  "contacts/manifest.json": "cd6d04d885ddecb923329736fc6647cce8467ebb908d245b1653a847234b187f",
+  "contacts/original-sources-01.jpg": "c964e9ec4c286eabb669efabe389ac1f86c747d40e9506aa375eeabf3f974188",
+  "contacts/changed-desktop-light-answer-01.jpg": "f004bfc4e753498dd43eff4dee54f34411764005265836000a9a11fe8e6cfd43",
+  "contacts/changed-desktop-dark-answer-01.jpg": "ccea0884379e061dd08d56939554c2a7e8e6d3039c4fb24ff053aa0bcd7ded00",
+  "contacts/phone-dark-answer-01.jpg": "56c9ac0e23f38f8808cb9c7f5891dea32e58c33ac757c4e7022dada9ae9b043f",
+  "contacts/phone-light-answer-02.jpg": "1833877fdd189160580e87c747848ef403aaa8a4e8132829ae03aa05ba185cb4",
+  "contacts/phone-dark-answer-02.jpg": "579bcac06add3ee2745ad09d6c8fe7cea5dd56de0e68dc5746b68d9fd76396ad",
+  "contacts/phone-light-answer-01.jpg": "e649c7041fae8e312d23a26b3b282de03ed4dff02c3eb1da862d18fa79b496e8"
+}
