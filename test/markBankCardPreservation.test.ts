@@ -1577,6 +1577,57 @@ const isPortugueseAdded = (id: string) => /^por-\d{4}-/.test(id) && (Number(id.s
 const portugueseAddedTotal = [...Object.values(PORTUGUESE_ADDED), ...Object.values(PORTUGUESE_ADDED_TO_FROZEN)]
   .reduce((sum, counts) => sum + counts.higher + counts.ordinary, 0);
 
+/* Lithuanian (the languages-q3 lane, from 2026-11-20): additions on top of
+ * the frozen 306 cards of every sitting, never a replacement: each sitting's
+ * Listening Comprehension Test (sections LA-LE, CARD-STANDARD 10g), and then
+ * the asks the shared generator refused, each named. */
+const LITHUANIAN_ADDED_TO_FROZEN: Record<number, { higher: number; ordinary: number }> = {
+  2026: { higher: 41, ordinary: 47 },
+  2025: { higher: 37, ordinary: 40 },
+  2024: { higher: 36, ordinary: 41 },
+  2023: { higher: 35, ordinary: 32 },
+  2022: { higher: 34, ordinary: 32 },
+};
+/* The listening booklet (sections LA-LE) and Section B's written tasks, which
+ * have no live card, by their ids; the reading asks the generator refused, by
+ * name, since their ids share the live cards' form. */
+const LITHUANIAN_ADDED_TO_FROZEN_ID = /^lt-202[2-6]-(?:hl|ol)-(?:l[a-e]-|b-)/;
+const LITHUANIAN_ADDED_TO_FROZEN_READING = new Set<string>([
+  'lt-2022-ol-a-1-h',
+  'lt-2022-ol-a-3-f',
+  'lt-2023-hl-a-1-a',
+  'lt-2023-ol-a-1-h',
+  'lt-2024-ol-a-1-e-ii',
+  'lt-2024-ol-a-1-e-iii',
+  'lt-2024-ol-a-1-e-iv',
+  'lt-2024-ol-a-1-e-v',
+  'lt-2024-ol-a-1-g',
+  'lt-2024-ol-a-2-e',
+  'lt-2024-ol-a-2-h',
+  'lt-2024-ol-a-3-e',
+  'lt-2025-ol-a-1-f',
+  'lt-2025-ol-a-1-i',
+  'lt-2025-ol-a-2-h',
+  'lt-2025-ol-a-3-g',
+  'lt-2026-hl-a-2-a',
+  'lt-2026-ol-a-1-e-ii',
+  'lt-2026-ol-a-1-e-iii',
+  'lt-2026-ol-a-1-e-iv',
+  'lt-2026-ol-a-1-e-v',
+  'lt-2026-ol-a-1-g',
+  'lt-2026-ol-a-2-a',
+  'lt-2026-ol-a-2-h-ii',
+  'lt-2026-ol-a-2-h-iii',
+  'lt-2026-ol-a-2-h-iv',
+  'lt-2026-ol-a-2-h-v',
+  'lt-2026-ol-a-3-g',
+]);
+const isLithuanianAdded = (id: string) => /^lt-\d{4}-/.test(id)
+  && Number(id.slice(3, 7)) in LITHUANIAN_ADDED_TO_FROZEN
+  && (LITHUANIAN_ADDED_TO_FROZEN_ID.test(id) || LITHUANIAN_ADDED_TO_FROZEN_READING.has(id));
+const lithuanianAddedTotal = Object.values(LITHUANIAN_ADDED_TO_FROZEN)
+  .reduce((sum, counts) => sum + counts.higher + counts.ordinary, 0);
+
 /* Technology (the 2010-2019 lane, from 2026-11-04): every 2010-2019 card is an
  * addition on top of the frozen 2020-2026 set, never a replacement -- those
  * sittings had no card at all before. Pinned per level, count and id hash,
@@ -2867,6 +2918,7 @@ const frozenIds = (name: string, cards: readonly { id: string }[]) => {
   if (name.split(':')[0] in smallLanguageAdditions) return ids.filter(id => !smallLanguageAddedIds.has(id));
   if (name.startsWith('polish:')) return ids.filter(id => !isPolishAdded(id));
   if (name.startsWith('portuguese:')) return ids.filter(id => !isPortugueseAdded(id));
+  if (name.startsWith('lithuanian:')) return ids.filter(id => !isLithuanianAdded(id));
   if (name.startsWith('engineering:')) return ids.filter(id => !engineeringAdditionIds.has(id));
   if (name.startsWith('biology:')) {
     const level = name.endsWith(':higher') ? '-hl-' : '-ol-';
@@ -2933,8 +2985,8 @@ const technologyAdditions = {
   ordinary: [TECHNOLOGY_ORDINARY, 600, '08bec3e9d34162f043903934b63c8ba8a91a25c57ebe1f76264e3c4b79054a9b'],
 } as const;
 const italianAdditions = {
-  higher: [ITALIAN_HIGHER, 504, 'ee6281632adf4f9d97a15549ba06d413df80cf84b4f06ef778666013053ce7e7'],
-  ordinary: [ITALIAN_ORDINARY, 465, '8ed9802011754a0fe21aa3c7802709d9ac4aa0aaaafee620f309bbdf52de78c6'],
+  higher: [ITALIAN_HIGHER, 708, '45895480e480637c9d69a7144f5e526bca6e14d421850b13399a1c4fbd3fd047'],
+  ordinary: [ITALIAN_ORDINARY, 594, '9066ee51202bc70844c40804b6cdbf9e656e713dc0a83e3149d4bb44bfacc9bc'],
 } as const;
 const dcgAdditions = {
   higher: [DCG_HIGHER, 460, 'f3f80dccc2dbf842c64db715d43b83169290d4cb7315d9eb2087ad8b29c0a4c1'],
@@ -3071,7 +3123,10 @@ describe('Mark Bank card preservation', () => {
     // Higher added whole, 68 cards for its 68 asks; 2018 Ordinary added whole,
     // 63 cards for its 69 asks; 2017 Higher added whole, 68 cards for its 68
     // asks; 2017 Ordinary added whole, 65 cards for its 71 asks; 2016
-    // Ordinary added whole, 68 cards for its 68 asks.
+    // Ordinary added whole, 68 cards for its 68 asks; 2016 Higher added whole,
+    // 68 cards for its 68 asks; 2015 Higher added whole, 68 cards for its 68
+    // asks; 2015 Ordinary added whole, 62 cards for its 62 asks; 2014 Higher
+    // added whole, 68 cards for its 68 asks.
     const additions = cards.map(card => card.id).filter(isItalianAdded);
     expect(additions).toHaveLength(count);
     expect(additions.filter(id => id in CARD_ID_ALIASES)).toEqual([]);
@@ -3486,6 +3541,16 @@ describe('Mark Bank card preservation', () => {
       .toBe(true);
   });
 
+  it('adds Lithuanian listening, reading and written cards on top of the frozen 306 cards', () => {
+    const cards = [...LITHUANIAN_HIGHER, ...LITHUANIAN_ORDINARY];
+    for (const [year, counts] of Object.entries(LITHUANIAN_ADDED_TO_FROZEN)) {
+      const added = cards.filter(card => card.year === Number(year) && isLithuanianAdded(card.id));
+      expect(added.filter(card => card.level === 'higher'), year).toHaveLength(counts.higher);
+      expect(added.filter(card => card.level === 'ordinary'), year).toHaveLength(counts.ordinary);
+    }
+    expect(cards.filter(card => !isLithuanianAdded(card.id))).toHaveLength(306);
+  });
+
   /* A German card's conceptId is its level-independent identity, the key a
    * student's progress is carried on between Higher and Ordinary
    * (types/markBank.ts: it "cannot be retrofitted"), so it is held like the
@@ -3713,6 +3778,7 @@ describe('Mark Bank card preservation', () => {
         : name.startsWith('german:') ? cards.filter(card => isGermanAdded(card.id)).length
         : name.startsWith('polish:') ? cards.filter(card => isPolishAdded(card.id)).length
         : name.startsWith('portuguese:') ? cards.filter(card => isPortugueseAdded(card.id)).length
+        : name.startsWith('lithuanian:') ? cards.filter(card => isLithuanianAdded(card.id)).length
         // Technology's 2010-2019 and DCG's 2010-2018 additions count on top of the bank the same way.
         : name.startsWith('technology:') ? cards.filter(card => isTechnologyAdded(card.id)).length
         : name.startsWith('engineering:') ? cards.filter(card => engineeringAdditionIds.has(card.id)).length
@@ -3763,8 +3829,8 @@ describe('Mark Bank card preservation', () => {
         + treatmentAdditionIds.size
         // Italian (classics-italian lane): every card on top of the frozen 350.
         + italianAddedCount
-        // Polish and Portuguese additions (languages-q3 lane).
-        + polishAddedTotal + portugueseAddedTotal
+        // Polish, Portuguese and Lithuanian additions (languages-q3 lane).
+        + polishAddedTotal + portugueseAddedTotal + lithuanianAddedTotal
         // Accounting's and Applied Mathematics' carded deferred sittings (deferred lane), on top of their frozen decks.
         + accountingDeferredTotal + appliedMathsDeferredTotal
         // Physical Education's carded deferred sittings (deferred lane), beside its pinned June additions.

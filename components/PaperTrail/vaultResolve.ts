@@ -564,6 +564,26 @@ export const VAULT_PREFER_ANCHORS = new Map<string, (fileid: string) => boolean>
   ['religious-education', () => true],
 ]);
 
+/**
+ * Single papers (subject|year|fileid) whose Storage sidecar is numbered against a
+ * different run than their Atlas rows, where the same file id is right in other
+ * years, so a per-fileid rule cannot name them. Lithuanian: the Atlas lists the
+ * 2022-2026 written papers by printed question (Higher 1-5, Ordinary 1-5); the 2024
+ * and 2025 Higher sidecars number the 21 reading sub-parts and the 2022 and 2024
+ * Ordinary sidecars five regions inside the reading texts, so row 3 (Question 3, a
+ * written task) would open "Reading Comprehension 1 (c)". Their hosted anchors
+ * (scripts/paper-trail/lithuanian_anchors.py) carry the printed starts.
+ */
+export const VAULT_PREFER_ANCHOR_PAPERS = new Set([
+  'lithuanian|2022|LC550GLP000EV.pdf',
+  'lithuanian|2022|LC550GLP000IV.pdf',
+  'lithuanian|2024|LC550ALP000EV.pdf',
+  'lithuanian|2024|LC550ALP000IV.pdf',
+  'lithuanian|2024|LC550GLP000EV.pdf',
+  'lithuanian|2025|LC550ALP000EV.pdf',
+  'lithuanian|2025|LC550ALP000IV.pdf',
+]);
+
 /** Ordered answer-map candidates. Normally the verified Storage sidecar first
  *  (it may carry scheme crops), then the hosted paper-only anchors. But for a
  *  numbering-conflict subject (VAULT_PREFER_ANCHORS) the classic Storage sidecar
@@ -675,7 +695,8 @@ export function resolveSibling(t: TopicSibling): ResolvedSibling | null {
         anchorsUrl: hostedAnchorsUrl(t.year, item.doc.f),
         paperLabel: item.label,
         preferAnchors: !HOSTED_ANSWER_OVERRIDES.has(`${t.subjectId}|${t.year}|${item.doc.f}`)
-          && (VAULT_PREFER_ANCHORS.get(t.subjectId)?.(item.doc.f) ?? false),
+          && ((VAULT_PREFER_ANCHORS.get(t.subjectId)?.(item.doc.f) ?? false)
+            || VAULT_PREFER_ANCHOR_PAPERS.has(`${t.subjectId}|${t.year}|${item.doc.f}`)),
       }
     : null;
   memo.set(key, out);

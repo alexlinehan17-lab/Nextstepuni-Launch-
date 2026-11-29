@@ -307,7 +307,8 @@ def _heading_counts(groups, question):
             spots.append(None)
             continue
         words = [w for w in reversed(re.findall(r"[^\W\d_]+", head.lower()))
-                 if len(w) > 2 and w not in COUNT_PRINTED and w not in SKIP_WORDS]
+                 if len(w) > 2 and w not in COUNT_PRINTED and w not in SKIP_WORDS] or [
+            w for w in re.findall(r"[^\W\d_]+", head.lower()) if len(w) > 2]   # "What" alone
         at = None
         for w in words:
             stem = w[:6] if len(w) >= 6 else w
@@ -332,8 +333,12 @@ def _heading_counts(groups, question):
             if not m:
                 return None
             m = m[-1]
-            lead = q[:m.start()].rstrip(' ,')
-            label = ' '.join(re.split(r'\s+', re.split(r'\babout\b|\bof\b|,', lead)[-1].strip())[-3:])
+            # The paper's words before the count, without the bracket that
+            # opens it: 2015 Higher B2A Q5 "... about going to the house?
+            # (Give three points.)" is about "going to the house".
+            lead = re.sub(r'[\s?]*\(\s*(?:give|name|mention)?\s*$', '', q[:m.start()], flags=re.I).rstrip(' ,?')
+            tail = re.split(r'\s+', re.split(r'\babout\b|\bof\b|,', lead)[-1].strip())
+            label = ' '.join(tail if len(tail) <= 4 else tail[-3:])
             out.append((label, COUNT_PRINTED[m.group(1) or m.group(2)]))
             continue
         after = AFTER_COUNT.search(low, at, nxt)

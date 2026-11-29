@@ -220,8 +220,12 @@ def section_a_key(year, level):
                     if not spans:
                         continue
                     y = round(line['bbox'][3], 1)
+                    # So may a question's number and a lone letter ("1." and
+                    # "(d)", 2014 Ordinary's key), and nothing else.
                     if (rows and abs(rows[-1][0] - y) < 2
-                            and re.fullmatch(r'\(\s*[a-e]\s*\)', _join(rows[-1][1]))):
+                            and (re.fullmatch(r'\(\s*[a-e]\s*\)', _join(rows[-1][1]))
+                                 or (re.fullmatch(r'\d\s*\.', _join(rows[-1][1]))
+                                     and re.fullmatch(r'\(\s*[a-e]\s*\)', _join(spans))))):
                         rows[-1][1].extend(spans)
                     else:
                         rows.append([y, spans])
@@ -371,6 +375,16 @@ def _sentences(text):
 # Listening asks whose split prices separate answers in the order they are
 # given, not the printed pieces of one answer (review, 20 Nov).
 ORDER_FREE = {(2019, 'hl', 3, 3)}
+
+
+def _combined(subs):
+    """One booklet ask the scheme prices as (a), (b), ...: a stand-in ask whose
+    total is the parts' and whose parts are theirs, in printed order."""
+    faults = [s.fault for s in subs if s.fault]
+    total = sum(s.total for s in subs) if all(s.total for s in subs) else None
+    return type('Combined', (), {'total': total, 'fault': faults[0] if faults else None,
+                                 'parts': [p for s in subs for p in (s.parts or [])],
+                                 'item': subs[0].item, 'subs': subs})()
 
 
 def _line_starts(S):
@@ -589,8 +603,19 @@ def cards(year, level, refuse, row_for, concept_for):
         priced = scheme.get(d, [])
         head = ' '.join(B.dialogues[d]['title'])
         by_item = {a.item: a for a in priced}
+        # One booklet ask the scheme prices in lettered parts, "1. (a) Nursing 3
+        # marks" over "(b) Wednesday 2marks" (2014 Ordinary): one card, its
+        # parts in order. An OVERRIDES entry, where there is one, wins.
+        multi = {}
+        for a in priced:
+            multi.setdefault(a.item, []).append(a)
+        for item, subs in multi.items():
+            if len(subs) > 1 and (year, level, d, item) not in OVERRIDES:
+                by_item[item] = _combined(subs)
         missing = [n for n in sorted(asks) if n not in by_item]
-        if len(asks) < len(priced):
+        # Counted by printed number: 2014 Higher Dialogue 3 prices one booklet
+        # ask as 5(a) and 5(b), two priced asks under one number.
+        if len(asks) < len(by_item):
             for n in sorted(by_item):
                 refuse('the booklet prints fewer asks in this dialogue than the scheme '
                        'prices, so the booklet reader lost one', f'{year} {lvl} Section LB{d} Q{n}',
@@ -623,7 +648,9 @@ def cards(year, level, refuse, row_for, concept_for):
             ref = f'{year} {lvl} Section LB{d} Q{n}'
             text = ' '.join(' '.join(asks[n]['text']).split())
             if ask is None or 'total' in (OVERRIDES.get((year, level, d, n)) or {}):
-                # An override's printed total wins over a misread ask.
+                # An override's printed total wins over a misread ask (2016
+                # Higher prints its tariffs as "4m (2 + 2)", which the reader
+                # cannot price).
                 o = OVERRIDES[(year, level, d, n)]
                 ask = type('Lost', (), {'total': o['total'], 'fault': None, 'parts': [],
                                         'item': n})()
@@ -636,7 +663,7 @@ def cards(year, level, refuse, row_for, concept_for):
                 confirm_headings(part, text)
             if ask.parts:
                 _repair_bullets(S, ask)
-            ladder = None if (override or not ask.parts) else _ladder_rows(S, ask)
+            ladder = None if (override or not ask.parts or hasattr(ask, 'subs')) else _ladder_rows(S, ask)
             tariff = {'kind': 'fixed'}
             rows = []
             bad = None
@@ -652,6 +679,8 @@ def cards(year, level, refuse, row_for, concept_for):
                                       for a in part0.answers[:1]))
             if override:
                 rows = _override_rows(S, override, ref)
+                if override.get('tariff'):
+                    tariff = {'kind': override['tariff']}
             elif components and all(len(a.split()) <= 2 for a in part0.answers) \
                     and (year, level, d, n) in ORDER_FREE:
                 # Separate one-word answers, not pieces of one: "German 5 marks"
@@ -671,7 +700,7 @@ def cards(year, level, refuse, row_for, concept_for):
                         for k, (a, m) in enumerate(zip(part0.answers, part0.split), start=1)]
             elif ladder:
                 rows, tariff = ladder, {'kind': 'questionTotal'}
-            for k, part in enumerate([] if (override or ladder or components)
+            for k, part in enumerate([] if (override or ladder or components or hasattr(ask, 'subs'))
                                      else ask.parts, start=1):
                 row = row_for(part, k, ask, text)
                 if isinstance(row, str):
@@ -680,11 +709,31 @@ def cards(year, level, refuse, row_for, concept_for):
                 for r in (row if isinstance(row, list) else [row]):
                     r.pop('_trimmed', None)
                     rows.append(r)
+            for sub in (ask.subs if hasattr(ask, 'subs') and not override else []):
+                mine = []
+                for k, part in enumerate(sub.parts, start=1):
+                    row = row_for(part, k, sub, text)
+                    if isinstance(row, str):
+                        bad = row
+                        break
+                    for r in (row if isinstance(row, list) else [row]):
+                        r.pop('_trimmed', None)
+                        r['verbatim'] = f'({sub.letter}) — {r["verbatim"]}'
+                        mine.append(r)
+                if bad:
+                    break
+                if mine:
+                    # Each part's shorter answers on that part's own first row.
+                    mine[0]['contextNote'] = (mine[0].get('contextNote', '') + _lesser_notes(S, sub, mine)).strip()
+                rows += mine
+            if hasattr(ask, 'subs') and rows:
+                rows = [dict(r, id=f'r-{k}') for k, r in enumerate(rows, start=1)]
             if bad:
                 refuse(bad, ref, f'{year} {lvl} scheme, Dialogue {d} ask {ask.item}: '
                                  f'{ask.parts[0].notation!r}')
                 continue
-            rows[0]['contextNote'] = (rows[0].get('contextNote', '') + _lesser_notes(S, ask, rows)
+            rows[0]['contextNote'] = (rows[0].get('contextNote', '')
+                                      + ('' if hasattr(ask, 'subs') else _lesser_notes(S, ask, rows))
                                       + (' ' + SCHEME_SLIPS[(year, level, d, n)]
                                          if (year, level, d, n) in SCHEME_SLIPS else '')).strip()
             rows[0]['contextNote'] = (rows[0].get('contextNote', '') +
@@ -795,6 +844,63 @@ OVERRIDES = {
     # prices as 6(a) "2 marks(1+1)" and 6(b) "2 marks"; and it prints Q8's
     # "4 marks (2+2)" on the line above "8.". Each ask is read here from its
     # own printed lines.
+    # 2014 Higher Dialogue 3: the booklet prints Q5 as one ask, "(a) In what
+    # venues did Simone's band start playing? (b) Why were Simone's parents
+    # worried about him?", which the scheme prices as 5(a) "In small bars in
+    # the centre 4 marks (1+1+2)" over "that were frequented by young people",
+    # and 5(b) "He may have given up his studies 4 marks (2+2)" over "He
+    # wouldn't find a steady job". 5(a)'s three pieces (1+1+2) are read as
+    # "In small bars", "in the centre" and the line under them.
+    (2014, 'hl', 3, 5): {
+        'total': 8,
+        'rows': [{'kind': 'point', 'verbatim': '(a) — In small bars', 'marks': 1,
+                  'contextNote': ('The scheme prints “In small bars in the centre 4 marks (1+1+2)” over “that were '
+                                  'frequented by young people”.')},
+                 {'kind': 'point', 'verbatim': '(a) — in the centre', 'marks': 1},
+                 {'kind': 'point', 'verbatim': '(a) — that were frequented by young people', 'marks': 2},
+                 {'kind': 'point', 'verbatim': '(b) — He may have given up his studies', 'marks': 2},
+                 {'kind': 'point', 'verbatim': '(b) — He wouldn’t find a steady job', 'marks': 2}]},
+    # 2014 Higher Dialogue 3 Q7 "Two of 3 marks" prices each answer on its own,
+    # unevenly: "(2 marks)", "(1 mark) … (1mark)", "(1 mark)". The scheme does
+    # not say what one answer is worth, so the card is judged against the 3
+    # marks (CARD-STANDARD section 5), the answers its criteria and the printed
+    # lines quoted.
+    (2014, 'hl', 3, 7): {
+        'total': 3, 'tariff': 'questionTotal',
+        'rows': [{'kind': 'criterion', 'verbatim': 'He heard them at the festival of Mediterranean music',
+                  'marks': None,
+                  'contextNote': ('The scheme prints “Two of 3 marks” over three answers it prices one by one: '
+                                  '“He heard them at the festival of Mediterranean music (2 marks)”; “He promoted '
+                                  'their album/cd/them (1 mark) on his radio programme (1mark)”; “He interviewed '
+                                  'them (1 mark)”. Judge your two answers against the 3 marks.')},
+                 {'kind': 'criterion', 'verbatim': 'He promoted their album/cd/them', 'marks': None},
+                 {'kind': 'criterion', 'verbatim': 'He interviewed them', 'marks': None}]},
+    # 2014 Ordinary Dialogue 3 Q2: "(a) 12 2 marks" and "(b) The piano, the
+    # classical guitar and the (electric) guitar 4 mark (2+2)" for "What two
+    # instruments did he become interested in?": any two of the three.
+    (2014, 'ol', 3, 2): {
+        'total': 6,
+        'rows': [{'kind': 'point', 'verbatim': '(a) — 12', 'marks': 2},
+                 {'kind': 'anyN', 'verbatim': 'The answers the scheme accepts in full', 'marks': None,
+                  'group': {'claimMax': 2, 'perOption': 2, 'options': [
+                      'The piano', 'the classical guitar', 'the (electric) guitar']},
+                  'contextNote': ('(b): the scheme prints “The piano, the classical guitar and the (electric) guitar '
+                                  '4 mark (2+2)”.')}]},
+    # 2014 Ordinary Dialogue 1 Q4 "Give two details about the apartment and one
+    # about the area": "Two of 4 marks (2+2)" over the apartment's answers,
+    # then "One of 2 marks" over the area's, inside one block.
+    (2014, 'ol', 1, 4): {
+        'total': 6,
+        'rows': [{'kind': 'anyN', 'verbatim': 'The answers the scheme accepts in full', 'marks': None,
+                  'group': {'claimMax': 2, 'perOption': 2, 'options': [
+                      'It has two bedrooms', 'It has two bathrooms', 'It has a (big) sitting room',
+                      'It has a kitchenette', 'It is big']},
+                  'contextNote': 'The apartment: the scheme prints “Two of 4 marks (2+2)”.'},
+                 {'kind': 'anyN', 'verbatim': 'The answers the scheme accepts in full', 'marks': None,
+                  'group': {'claimMax': 1, 'perOption': 2, 'options': ['A residential area', 'Quiet/not noisy']},
+                  'contextNote': ('The area: the scheme prints “One of 2 marks”, and “Answers from Q2(b) will be '
+                                  'accepted as answers for Q4(iii) if it they have not been mentioned in Q2(b) but '
+                                  'will only carry two marks for a full answer and 1 mark for a partial answer”.')}]},
     (2017, 'hl', 3, 6): {
         'total': 4,
         'rows': [{'kind': 'point', 'verbatim': '(a) — The Centre', 'marks': 1},
@@ -816,6 +922,95 @@ OVERRIDES = {
         'note': ['4 marks (2+2)', 'She will write a book 1m'],
         'contextNote': ('The scheme prints this ask’s “4 marks (2+2)” on the line above its number. '
                         'The scheme also pays part marks for a shorter answer: “She will write a book” 1 mark.')},
+    # 2016 Higher prints every listening tariff as "4m (2 + 2)", "2m + 4m",
+    # "Any three of: 2m+2m+2m", often on the line after the ask's number, which
+    # the reader cannot price; each ask is read here from its printed lines,
+    # its total the one printed (the dialogue totals 16, 17 and 31 check).
+    (2016, 'hl', 1, 1): {
+        'total': 4, 'groups': [2, 2],
+        'points': [('Has to study to repeat', 1), ('the Chemistry exam', 1), ('Has to find a job', 1),
+                   ('(to pay ) for her grinds/private lessons', 1)],
+        'note': ['4m (2 + 2)', '(at the end of August)'],
+        'contextNote': 'The scheme prints “4m (2 + 2)”: two answers, each in two pieces; it adds “(at the end of August)” to the first.'},
+    (2016, 'hl', 1, 2): {
+        'total': 4, 'claimMax': 2, 'perOption': 2,
+        'options': ['Wanted to stay/ be nearer her family/she wants to spend time with her family',
+                    'Wants to find a (permanent) job (1m) in her city/Bologna (1m)',
+                    'Wants to start planning for her wedding'],
+        'note': ['Any two of 4m (2 + 2)', 'She is getting married 1mark'],
+        'contextNote': ('The scheme prints “Any two of 4m (2 + 2)”. The scheme also pays part marks for a '
+                        'shorter answer: “She is getting married” 1 mark.')},
+    (2016, 'hl', 1, 3): {
+        'total': 4, 'tariff': 'questionTotal',
+        'rows': [{'kind': 'criterion', 'verbatim': v, 'marks': None} for v in (
+            'He is a chemistry teacher (2m)', 'He is retired (1m)', 'He has a lot of free time (1m)',
+            'He is a (very) experienced (1m)', 'He will not charge her (1m)')],
+        'note': ['3. 4m (2 + 2)'],
+        'contextNote': ('The scheme prints “4m (2 + 2)” over these five answers, each priced as printed: '
+                        'judge your answer against the 4 marks.')},
+    (2016, 'hl', 1, 4): {
+        'total': 4, 'claimMax': 2, 'perOption': 2,
+        'options': ['Help clean the car port/garage',
+                    'Help collecting fruit and/veg (1) from his orchard/ garden (1)',
+                    'Look after their cat (1) when they are on holidays (1)'],
+        'note': ['Any two of 4m (2 + 2)'], 'contextNote': 'The scheme prints “Any two of 4m (2 + 2)”.'},
+    (2016, 'hl', 2, 1): {
+        'total': 4, 'groups': [4],
+        'points': [('To be among the first', 1), ('50 customers', 1), ('to queue', 1), ('for the tablet offer', 1)],
+        'note': ['To be at the shop before the opening time 1mark'],
+        'contextNote': 'The scheme also pays part marks for a shorter answer: “To be at the shop before the opening time” 1 mark.'},
+    (2016, 'hl', 2, 2): {
+        'total': 3,
+        'points': [('His wallet had been stolen/ he was robbed', 2), ('He hadn’t forgot his wallet', 1)]},
+    (2016, 'hl', 2, 3): {
+        'total': 6, 'groups': [2, 4],
+        'points': [('What? — He offered him the tablet', 1), ('What? — with 80% discount', 1),
+                   ('Why? — He is a good', 1), ('Why? — customer', 1),
+                   ('Why? — and it would reflect poorly', 1), ('Why? — on the shop', 1)],
+        'note': ['2m + 4m'],
+        'contextNote': 'The scheme prices this ask “2m + 4m”: “What?” 2 marks and “Why?” 4 marks.'},
+    (2016, 'hl', 2, 4): {
+        'total': 4, 'groups': [2, 1, 1],
+        'points': [('Two people/guys (in the queue)', 1), ('were talking loud and /laughing', 1),
+                   ('He was sleepy and/ tired', 1), ('He was playing (videogames) games on his mobile', 1)]},
+    (2016, 'hl', 3, 1): {
+        'total': 3, 'groups': [1, 2], 'points': [('His father', 1), ('His older', 1), ('brother', 1)]},
+    (2016, 'hl', 3, 2): {
+        'total': 2, 'claimMax': 2, 'perOption': 1,
+        'options': ['He should never give up', 'He should accept his own limits', 'He should be optimistic'],
+        'note': ['Any two of 1m + 1m'], 'contextNote': 'The scheme prints “Any two of 1m + 1m”.'},
+    (2016, 'hl', 3, 3): {
+        'total': 3, 'claimMax': 1, 'perOption': 3,
+        'options': ['Encourage the team (2) in difficult times (1)',
+                    'Being diplomatic (2) in conflict resolution (1)'],
+        'note': ['in difficult times (1)/'],
+        'contextNote': 'The scheme prints these two answers joined by “/”: either one, priced 2 + 1, earns the 3 marks.'},
+    (2016, 'hl', 3, 4): {
+        'total': 4, 'groups': [2], 'points': [('She makes cakes', 2), ('for the team', 2)]},
+    (2016, 'hl', 3, 5): {
+        'total': 6, 'claimMax': 3, 'perOption': 2,
+        'options': ['Commitment', 'Team work', 'Calm', 'Charismatic', 'Not self-centred', 'Approachable',
+                    'Not to get angry easily/ not to lose temper easily',
+                    'Not to take disappointment too seriously', 'Have fun'],
+        'note': ['Any three of: 2m+2m+2m'], 'contextNote': 'The scheme prints “Any three of: 2m+2m+2m”.'},
+    (2016, 'hl', 3, 6): {
+        'total': 4, 'groups': [2, 1, 1],
+        'points': [('Being away', 1), ('from the family, girlfriend and friends', 1), ('Following a diet', 1),
+                   ('Pay attention to hours kept (going to bed early)/Go to bed early at the weekend '
+                    '(if there is a match)', 1)]},
+    (2016, 'hl', 3, 7): {
+        'total': 4, 'points': [('Broke his leg', 4)],
+        'note': ['Broke his leg 4m', 'He didn’t play the final 2m'],
+        'contextNote': 'The scheme also pays part marks for a shorter answer: “He didn’t play the final” 2 marks.'},
+    (2016, 'hl', 3, 8): {
+        'total': 5,
+        'rows': [{'kind': 'anyN', 'verbatim': 'The answers the scheme accepts in full', 'marks': None,
+                  'group': {'claimMax': 3, 'perOption': 2, 'perOptionSteps': [2, 2, 1], 'options': [
+                      'He wants to have other professional opportunities',
+                      'He wants to study veterinary science (He is passionate about animals)',
+                      'He does not want to limit himself to sport/the life of a sportsman is unstable and competitive']},
+                  'contextNote': ('The scheme prints “5m (2+2+1)” over three answers: 2, 2 and 1 marks for '
+                                  'the first, second and third answer given.')}]},
     (2026, 'ol', 2, 4): {
         'claimMax': 4, 'perOption': 2,
         'options': ['A (prizewinning) app', 'to practice/learn', 'their verbs',
@@ -832,13 +1027,21 @@ def _override_rows(S, o, ref):
                 if piece and piece != 'The answers the scheme accepts in full':
                     assert _flat(piece) in text, f'{ref}: {piece!r} is not in the scheme'
         return [dict(r, id=f'r-{k}') for k, r in enumerate(o['rows'], start=1)]
-    for piece in o.get('options', []) + o.get('note', []) + [p for p, _m in o.get('points', [])]:
+    for piece in o.get('options', []) + o.get('note', []) + [p.split(' — ')[-1] for p, _m in o.get('points', [])]:
         assert _flat(piece) in text, f'{ref}: {piece!r} is not in the scheme'
     # A composed note quotes only pieces listed (and checked) in 'note'.
     note = o.get('contextNote') or ' '.join(o.get('note', []))
     if 'points' in o:
-        rows = [{'id': f'r-{k}', 'kind': 'point', 'verbatim': p, 'marks': m}
-                for k, (p, m) in enumerate(o['points'], start=1)]
+        # 'groups' counts the printed pieces of each answer, in order: an
+        # answer the scheme cuts into priced pieces ("To be among the first (1)
+        # 50 customers (1) …") keeps them together as r-<answer>-<piece>.
+        ids = [f'r-{k}' for k in range(1, len(o['points']) + 1)]
+        if o.get('groups'):
+            assert sum(o['groups']) == len(o['points']), ref
+            ids = [f'r-{a}' if g == 1 else f'r-{a}-{k}'
+                   for a, g in enumerate(o['groups'], start=1) for k in range(1, g + 1)]
+        rows = [{'id': i, 'kind': 'point', 'verbatim': p, 'marks': m}
+                for i, (p, m) in zip(ids, o['points'])]
         if note:
             rows[0]['contextNote'] = note
         return rows
