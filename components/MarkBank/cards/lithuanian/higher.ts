@@ -321,6 +321,158 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2011 Higher Level — © State Examinations Commission.",
+    id: "lt-2011-hl-i-3", topicId: "lithuanian-2-0", conceptId: "kokiu-vertybiu-pasak-autoriaus-truksta-siandienos",
+    section: "U1", questionRef: "2011 HL Section I Q3",
+    questionText: "Kokių vertybių, pasak autoriaus, trūksta šiandienos Lietuvos piliečiui, kurios „galėtų pažadinti panašią atsakomybę, kokią daugelis turėjo anuomet?“",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "„gyvas tikėjimas į Dievą ir meilė“", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "„pagarba šalia mūsų esančiam žmogui“", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2011 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2011 Higher Level — © State Examinations Commission.",
+    id: "lt-2011-hl-i-4", topicId: "lithuanian-2-0", conceptId: "autoriaus-nuomone-daugelis-nusivyle-net-laisve",
+    section: "U1", questionRef: "2011 HL Section I Q4",
+    questionText: "Kodėl, autoriaus nuomone, „daugelis yra nusivylę net laisve“?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "„Daugelis naiviai vylėsi, kad laisvoje Lietuvoje bus galima dirbti kaip kolūkyje – šiek tiek darbuotis, šį tą pasivogti, o gyventi kaip laisvame pasaulyje, kur nors Amerikoje, Švedijoje ar Vokietijoje“.", marks: null, contextNote: "For “Todėl, kad:”: The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "„Atrodo, daugelis manė, kad laisvė beveik stebuklingai sunaikins blogį: nesąžiningumą, veidmainystę ir savanaudiškumą.“", marks: null },
+    { id: "r-3", kind: "point", verbatim: "„Daug kam atrodė, kad pasikeitus Lietuvai greitai keisis ir žmonių mąstymas.“", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2011 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2011 Higher Level — © State Examinations Commission.",
+    id: "lt-2011-hl-i-5", topicId: "lithuanian-2-0", conceptId: "autoriaus-alkoholio-problema-siandienos-lietuvoje-jus",
+    section: "U1", questionRef: "2011 HL Section I Q5",
+    questionText: "Kokia, anot autoriaus, yra alkoholio problema šiandienos Lietuvoje? Ar jūs sutinkate?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Autorius sako, kad „Lietuva yra girdoma todėl, kad lengviau būtų galima ją valdyti“, kad „alkoholis yra aukso gysla“. Jo nuomone, valdžios atstovai nesiima jokių veiksmų tam užkirsti. Anot autoriaus, jei nebus užtvenkta alkoholio upė, mes išsigimsime, sunyksime.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2011 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2011 Higher Level — © State Examinations Commission.",
+    id: "lt-2011-hl-i-6", topicId: "lithuanian-2-0", conceptId: "kokias-autoriaus-minimas-vertybes-turinti-zmogu",
+    section: "U1", questionRef: "2011 HL Section I Q6",
+    questionText: "Kokias autoriaus minimas vertybes turintį žmogų galėtume pavadinti patriotu? Ar jūs su juo sutinkate? Paaiškinkite, kodėl.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Anot autoriaus, patriotizmas - tai „noras savarankiškai tvarkyti savo tautos gyvenimą, viltis, kad tai įmanoma pasiekti, ir atsakomybės už Lietuvos dabartį bei ateitį prisiėmimas.“ Tai ginantis, bandantis kuo nors padėti Tėvynei, tikintis žmogus. Jis nėra vergiškos mąstysenos žmogus, kuris gali už dešimt litų balsuoti nors už velnią, kuris savo ar savo partijos interesus gali iškelti aukščiau už Lietuvos ateitį, jis nėra aklas kitų vargui ir kančiai. Tai pilietis, turintis atsakomybę už savo Tėvynę, gyvą tikėjimą ir meilę Dievui, gerbiantis šalia esantį žmogų.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2011 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2011 Higher Level — © State Examinations Commission.",
+    id: "lt-2011-hl-ii", topicId: "lithuanian-2-2", conceptId: "pakomentuokite-sia-istrauka-savo-teiginius-argumentuokite",
+    section: "II", questionRef: "2011 HL Section II",
+    questionText: "Pakomentuokite šią ištrauką. Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių). „Kristus žinojo, kad žmogui reikės nuolat budėti, idant blogis neįleistų šaknų į mūsų sielą.“",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "„Atrodė, kad savo laisvei ir nepriklausomybei turime visus saugiklius ir ramiai galėsime statyti laisvės namą. Atrodė, nebereikės Sausio 13-osios barikadų, jau niekas negresia, galime atsipalaiduoti... Netiesa, barikados visada bus reikalingos, kol gyvuos šis pasaulis.“ Žmogus turi nuolat saugotis, nepasiduoti neigiamai įtakai, žalingiems įpročiams. Visada reikia budėti, ginti įgytas vertybes, jas puoselėti.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbine raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiauda-mas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2011 Higher Level — © State Examinations Commission.",
+    id: "lt-2011-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "pagarba-kitam",
+    section: "III", questionRef: "2011 HL Section III Q1",
+    stem: "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių).",
+    questionText: "Pagarba kitam.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbine raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiauda-mas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2011 Higher Level — © State Examinations Commission.",
+    id: "lt-2011-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "dauguma-zmoniu-laimingi-tiek-kiek-nusprendzia",
+    section: "III", questionRef: "2011 HL Section III Q2",
+    stem: "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių).",
+    questionText: "Dauguma žmonių yra laimingi tiek, kiek nusprendžia tokie būti. (Abraomas Linkolnas - 16-asis Jungtinių Amerikos Valstijų prezidentas)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbine raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiauda-mas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2012, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2012 Higher Level — © State Examinations Commission.",
