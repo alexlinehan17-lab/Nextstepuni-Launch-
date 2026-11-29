@@ -193,6 +193,13 @@
 .study-breathe-guide .ui-foot.study-breathe-footer { position: sticky; bottom: 0; left: auto; right: auto; align-items: stretch; gap: var(--space-2); }
 @media (min-width: 768px) {
   .study-break-foot.ui-foot, .study-breathe-guide .ui-foot.study-breathe-footer { width: min(420px, 100%); margin: 0 auto; }
+  /* Pause and the breathing guide keep the room's laptop margin, the clock screen's 28px: "A LITTLE ROOM
+     TO BREATHE" started at the window's edge, cut off, and the guide's Close sat on it (owner, 28 Nov
+     2026). The shared bar pulls its first slot 10px left to line a Back glyph up with a column; a label
+     has no glyph, so it is not pulled. */
+  .study-room-stage :is(.study-break-bar, .study-breathe-bar) .ui-bar-row { padding: 0 28px; }
+  .study-room-stage .study-break-bar .ui-bar-row > .ui-bar-slot:first-child { margin-left: 0; }
+  .study-break-body { padding: 0 28px; }
 }
 
 /* ── Finish for now: the shared sheet, plain head ── */
