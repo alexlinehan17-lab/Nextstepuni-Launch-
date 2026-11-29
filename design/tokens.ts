@@ -38,6 +38,10 @@ export const COLORS = {
 
 export type ColorToken = keyof typeof COLORS;
 
+/** Motion durations for Web Animations, which cannot read a CSS variable's time: the mirror of
+ *  index.css --t-step (a flow's step sliding in) and --t-move (the box gliding to its new height). */
+export const MOTION = { stepMs: 320, moveMs: 260 } as const;
+
 /** The one orange at an alpha, for places a CSS variable cannot reach (SVG
  *  presentation attributes, canvas). In CSS write rgba(var(--nsu-orange-rgb), a). */
 export const accentRgba = (alpha: number): string => `rgba(235, 105, 42, ${alpha})`;

@@ -71,12 +71,3 @@
 .nsu-module-reader .mr-prose > :is(p,ul,ol) { max-width:72ch; }
 .nsu-module-reader .mr-citation,.nsu-module-reader .mr-page-footer small { color:var(--ink-muted); }
 
-/* The notebook is portalled outside the reader; identify it by its editor. */
-.dark .signature-card:has(.sc-notes-editor) {
-  --sc-paper:var(--surface-paper);
-  --sc-ink:var(--ink-primary);
-  --sc-muted:var(--ink-muted);
-  --sc-line:var(--outline-soft);
-  --sc-outline:var(--outline-soft);
-  box-shadow:0 8px 32px #00000070;
-}

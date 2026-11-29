@@ -118,7 +118,7 @@ describe('LCA subject changes', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
     expect(within(screen.getByRole('group', { name: `${maths} level` })).getByRole('button', { name: 'Ordinary' })).toHaveAttribute('aria-pressed','true');
     expect(screen.queryByRole('group', { name: 'French current grade' })).not.toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Save Changes' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Save changes' }));
     const saved = JSON.parse(JSON.stringify(save.mock.calls[0][0]));
     expect(saved.subjects).toEqual(profile().subjects);
     view.unmount();
@@ -132,9 +132,9 @@ describe('LCA subject changes', () => {
     value.subjects[1] = { subjectName: maths, level: 'common' };
     render(<ChangeSubjectsModal isOpen onClose={vi.fn()} onSave={save} currentProfile={value} />);
     fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
-    expect(screen.getByRole('button', { name: 'Save Changes' })).toBeDisabled();
+    expect(screen.getByText('Choose a level for each subject.')).toBeInTheDocument(); // Save says what is missing (it was disabled)
     fireEvent.click(within(screen.getByRole('group', { name: `${maths} level` })).getByRole('button', { name: 'Foundation' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Save Changes' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Save changes' }));
     expect(save.mock.calls[0][0].subjects[1]).toEqual({ subjectName: maths, level: 'foundation' });
   });
 });
@@ -144,13 +144,13 @@ describe('Launchpad subject setup', () => {
   it('uses the LCA catalogue and preserves Maths through its existing edit flow', () => {
     const save = vi.fn();
     render(<SubjectOnboarding user={{ uid, yearGroup: 'LCA1' }} existingProfile={profile()} onComplete={save} onClose={vi.fn()} />);
-    expect(screen.getByRole('button', { name: 'Mathematical Applications' })).toBeInTheDocument();
-    expect(screen.queryByRole('button', { name: 'Mathematics' })).not.toBeInTheDocument();
+    expect(screen.getByRole('checkbox', { name: 'Mathematical Applications' })).toBeInTheDocument();
+    expect(screen.queryByRole('checkbox', { name: 'Mathematics' })).not.toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
     expect(within(screen.getByRole('group', { name: `${maths} level` })).getByRole('button', { name: 'Ordinary' })).toHaveAttribute('aria-pressed', 'true');
     for (let step = 3; step < 6; step++) fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
     expect(screen.queryByText('Projected CAO points gain')).not.toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Update & Save' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Update & save' }));
     expect(save.mock.calls[0][0].subjects).toEqual(profile().subjects);
     expect(save.mock.calls[0][0].yearGroup).toBe('LCA1');
   });
@@ -159,13 +159,13 @@ describe('Launchpad subject setup', () => {
 it('offers the LCA catalogue for first-time Launchpad setup from the signed-in year', () => {
   const save = vi.fn();
   render(<SubjectOnboarding user={{ uid, yearGroup: 'LCA2' }} onComplete={save} onClose={vi.fn()} />);
-  fireEvent.click(screen.getByRole('button', { name: 'Get Started' }));
-  fireEvent.click(screen.getByRole('button', { name: 'Science' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Get started' }));
+  fireEvent.click(screen.getByRole('checkbox', { name: 'Science' }));
   fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
   expect(screen.queryByRole('group', { name: 'Science current grade' })).not.toBeInTheDocument();
   expect(screen.getByText('Common level · LCA credits')).toBeInTheDocument();
   for (let step = 3; step < 6; step++) fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
-  fireEvent.click(screen.getByRole('button', { name: 'Save & Continue' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Save & continue' }));
   expect(save.mock.calls[0][0].subjects).toStrictEqual([{ subjectName: 'Science', level: 'common' }]);
   expect(save.mock.calls[0][0].yearGroup).toBe('LCA2');
 });

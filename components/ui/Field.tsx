@@ -14,7 +14,8 @@
  *   <SearchField label="Search topics" placeholder="Search topics" />
  *
  * Set `autoComplete`, `inputMode` and `enterKeyHint` for every use.
- * Migration: FormControls (TextField, SelectField, FieldShell) and the Kobra
+ * Migration: FormControls (TextField, SelectField, FieldShell) left with the old pop-up card in area 12
+ * (29 Nov 2026); the Kobra
  * Input keep today's look; forms move onto this part screen by screen.
  */
 import React, { useId, type InputHTMLAttributes, type ReactNode, type TextareaHTMLAttributes } from 'react';

@@ -240,7 +240,7 @@
    "tailwind [#…]": 3
   },
   "components/PaperTrail/milestones.ts": {
-   "hex": 10
+   "hex": 8
   },
   "components/PaperTrail/paper-kobra.css": {
    "hex": 5
@@ -569,7 +569,7 @@
    "hex": 1
   },
   "components/learning/reader.css": {
-   "hex": 6
+   "hex": 5
   },
   "components/learning/sidebar-directions.css": {
    "hex": 4
@@ -651,9 +651,6 @@
    "hex": 3,
    "tailwind [#…]": 3
   },
-  "components/ui/FormControls.tsx": {
-   "tailwind [#…]": 2
-  },
   "components/ui/ModalFrame.tsx": {
    "tailwind [#…]": 1
   },
@@ -667,9 +664,6 @@
   },
   "components/ui/controls.css": {
    "hex": 17
-  },
-  "components/ui/signature-card.css": {
-   "hex": 8
   },
   "components/war-room/CoveragePanel.tsx": {
    "hex": 2

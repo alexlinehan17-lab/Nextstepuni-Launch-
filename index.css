@@ -170,6 +170,7 @@
   --t-move: 260ms;      /* a sliding indicator, a dialog */
   --t-sheet-out: 320ms; /* a sheet leaving */
   --t-sheet: 420ms;     /* a sheet rising */
+  --t-step: 320ms;      /* a step of a flow sliding in, as a pushed page (the Sheet's `flow`) */
 }
 
 /* Named surfaces: the deliberate exceptions to the four (tokens.md, "Surfaces").

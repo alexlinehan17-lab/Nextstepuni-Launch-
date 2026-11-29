@@ -121,15 +121,15 @@ describe('existing subject editor flows', () => {
   it('saves two French courses separately and starts a Higher-only LCE language at its only level', () => {
     const save = vi.fn();
     render(<ChangeSubjectsModal isOpen onClose={vi.fn()} onSave={save} currentProfile={{ ...jcProfile(), yearGroup: 'LCA1', curriculumLevel: 'senior', subjects: [] }} />);
-    for (const name of ['French', 'Leaving Cert French', 'Leaving Cert Ukrainian']) fireEvent.click(screen.getByRole('button', { name }));
+    for (const name of ['French', 'Leaving Cert French', 'Leaving Cert Ukrainian']) fireEvent.click(screen.getByRole('checkbox', { name }));
     fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
-    expect(screen.getByRole('button', { name: 'Save Changes' })).toBeDisabled();
+    expect(screen.getByText('Choose a level for each subject.')).toBeInTheDocument(); // Save says what is missing (it was disabled)
     expect(screen.queryByRole('group', { name: 'French current grade' })).not.toBeInTheDocument();
     fireEvent.click(within(screen.getByRole('group', { name: 'Leaving Cert French level' })).getByRole('button', { name: 'Ordinary' }));
     fireEvent.click(within(screen.getByRole('group', { name: 'Leaving Cert French current grade' })).getByRole('button', { name: 'O3' }));
     fireEvent.click(within(screen.getByRole('group', { name: 'Leaving Cert French target grade' })).getByRole('button', { name: 'H3' }));
     fireEvent.click(within(screen.getByRole('group', { name: 'Leaving Cert Ukrainian current grade' })).getByRole('button', { name: 'H4' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Save Changes' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Save changes' }));
     expect(save.mock.calls[0][0].subjects).toEqual([
       { subjectName: 'French', level: 'common' },
       { subjectName: 'Leaving Cert French', level: 'ordinary', currentGrade: 'O3', targetGrade: 'H3' },
@@ -141,15 +141,15 @@ describe('existing subject editor flows', () => {
     const save = vi.fn();
     const view = render(<ChangeSubjectsModal isOpen onClose={vi.fn()} onSave={save} currentProfile={jcProfile()} />);
     expect(screen.queryByRole('button', { name: 'Biology' })).not.toBeInTheDocument();
-    expect(screen.getByRole('button', { name: 'Applied Technology' })).toHaveAttribute('aria-pressed', 'true');
-    fireEvent.click(screen.getByRole('button', { name: 'Jewish Studies' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Coding' }));
+    expect(screen.getByRole('checkbox', { name: 'Applied Technology' })).toHaveAttribute('aria-checked', 'true');
+    fireEvent.click(screen.getByRole('checkbox', { name: 'Jewish Studies' }));
+    fireEvent.click(screen.getByRole('checkbox', { name: 'Coding' }));
     fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
     expect(screen.queryByRole('group', { name: 'Coding current grade' })).not.toBeInTheDocument();
     expect(screen.queryByRole('group', { name: 'Coding current band' })).not.toBeInTheDocument();
     fireEvent.click(within(screen.getByRole('group', { name: 'Jewish Studies current band' })).getByRole('button', { name: 'Merit' }));
     fireEvent.click(within(screen.getByRole('group', { name: 'Irish level' })).getByRole('button', { name: 'Higher' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Save Changes' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Save changes' }));
     const saved = JSON.parse(JSON.stringify(save.mock.calls[0][0]));
     expect(saved.subjects).toEqual([
       { ...jcProfile().subjects[0], level: 'higher' }, jcProfile().subjects[1],
@@ -158,18 +158,18 @@ describe('existing subject editor flows', () => {
     ]);
     view.unmount();
     render(<ChangeSubjectsModal isOpen onClose={vi.fn()} onSave={save} currentProfile={saved} />);
-    expect(screen.getByRole('button', { name: 'Coding' })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByRole('checkbox', { name: 'Coding' })).toHaveAttribute('aria-checked', 'true');
   });
 
   it('uses the JC catalogue in first-time Launchpad setup, with no LC points or invented short-course bands', () => {
     const save = vi.fn();
     render(<SubjectOnboarding user={{ uid: 'junior', yearGroup: '2nd' }} onComplete={save} onClose={vi.fn()} />);
-    fireEvent.click(screen.getByRole('button', { name: 'Get Started' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Get started' }));
     expect(screen.queryByRole('button', { name: 'Biology' })).not.toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Digital Media Literacy' }));
+    fireEvent.click(screen.getByRole('checkbox', { name: 'Digital Media Literacy' }));
     for (let step = 2; step < 6; step++) fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
     expect(screen.queryByText('Projected CAO points gain')).not.toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Save & Continue' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Save & continue' }));
     expect(save.mock.calls[0][0]).toMatchObject({ yearGroup: '2nd', curriculumLevel: 'junior', examStartDate: null,
       subjects: [{ subjectName: 'Digital Media Literacy', level: 'common' }] });
   });
@@ -177,11 +177,11 @@ describe('existing subject editor flows', () => {
   it('does not assign LCVP points to LC non-exam subjects', () => {
     const save = vi.fn();
     render(<ChangeSubjectsModal isOpen onClose={vi.fn()} onSave={save} currentProfile={{ ...jcProfile(), yearGroup: '5th', curriculumLevel: 'senior', subjects: [] }} />);
-    fireEvent.click(screen.getByRole('button', { name: 'Physical Education (non-exam)' }));
-    fireEvent.click(screen.getByRole('button', { name: 'SPHE' }));
+    fireEvent.click(screen.getByRole('checkbox', { name: 'Physical Education (non-exam)' }));
+    fireEvent.click(screen.getByRole('checkbox', { name: 'SPHE' }));
     fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
     expect(screen.queryByRole('button', { name: 'Distinction' })).not.toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Save Changes' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Save changes' }));
     expect(save.mock.calls[0][0].subjects).toEqual([{ subjectName: 'Physical Education (non-exam)', level: 'common' }, { subjectName: 'SPHE', level: 'common' }]);
   });
 });

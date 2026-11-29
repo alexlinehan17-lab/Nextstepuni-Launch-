@@ -320,9 +320,6 @@
   "components/StudyDebrief.tsx": {
    "button": 10
   },
-  "components/StudyJournalModal.tsx": {
-   "button": 2
-  },
   "components/StudyPassportModal.tsx": {
    "button": 4,
    "pop-up": 2
@@ -527,7 +524,7 @@
    "button": 1
   },
   "components/shared/SubjectProfileCards.tsx": {
-   "button": 3
+   "button": 2
   },
   "components/shared/SubjectTilePicker.tsx": {
    "button": 1
@@ -566,7 +563,7 @@
    "button": 1
   },
   "components/topics/TopicDetailCard.tsx": {
-   "button": 3,
+   "button": 2,
    "dropdown": 1
   },
   "components/war-room/CoveragePanel.tsx": {

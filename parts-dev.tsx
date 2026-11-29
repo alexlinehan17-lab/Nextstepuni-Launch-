@@ -305,6 +305,7 @@ function OverSection() {
   const [open, setOpen] = useState<string | null>(OPEN);
   const [subject, setSubject] = useState<string | null>('mathematics');
   const [goal, setGoal] = useState('10');
+  const [flowStep, setFlowStep] = useState(2);
   const close = () => setOpen(null);
   React.useEffect(() => { if (OPEN === 'toast') showMessage('Saved to your plan', { action: { label: 'Undo', onPress: () => {} }, duration: 600000 }); }, []);
   return (
@@ -322,11 +323,18 @@ function OverSection() {
           <Button onClick={() => setOpen('card')}>Sheet with its own headline (a tile's card)</Button>
           <Button onClick={() => setOpen('notes')}>Sheet with its title at the left and a status (a module's Notes)</Button>
           <Button onClick={() => setOpen('steps')}>Sheet with controls in its head (a marking scheme)</Button>
+          <Button onClick={() => setOpen('flow')}>Sheet as a flow of steps (Study profile)</Button>
           <Button onClick={() => setOpen('confirm')}>Confirm</Button>
           <Button onClick={() => setOpen('confirm-check')}>Confirm with a typed check</Button>
           <Button onClick={() => showMessage('Saved to your plan', { action: { label: 'Undo', onPress: () => {} } })}>Toast</Button>
         </Line>
       </Spec>
+      <Sheet open={open === 'flow'} onClose={close} title="Study profile" titleSize="small" flow={{ step: flowStep, total: 4 }}
+        footer={<><Button kind="main" size="lg" block arrow="forward" onClick={() => setFlowStep(step => (step < 4 ? step + 1 : 1))}>Continue</Button>
+          <TextButton tone="quiet" onClick={() => (flowStep > 1 ? setFlowStep(step => step - 1) : close())}>{flowStep > 1 ? 'Back' : 'Do this later'}</TextButton></>}>
+        <h3 className="t-title">{['Set up your subjects', 'Select your subjects', 'When do exams start?', 'Rest days'][flowStep - 1]}</h3>
+        <p className="t-sub">Each step slides in from the right; Back slides the other way. On a phone this is a full-screen task.</p>
+      </Sheet>
       <Sheet open={open === 'sheet'} onClose={close} title="What are you studying?"
         footer={<Button kind="main" size="lg" block arrow="forward" onClick={close}>Choose {SUBJECTS.find(s => s.value === subject)?.label ?? 'a subject'}</Button>}>
         <ChoiceGroup legend={<span className="sr-only">Subject</span>} value={subject} onChange={setSubject}
