@@ -65,6 +65,25 @@ for (const { headings } of bySubject.values()) for (const h of headings) if (!he
 /** A heading's name from the one list, for a heading no question is tagged with yet. */
 export const modelHeadingLabel = (topicId: string): string | undefined => headingById.get(topicId)?.label;
 
+/**
+ * The Paper Trail subject a Mark Bank card's documents are filed under: the folder in papers/lc/<subject>/ in
+ * Storage, and the `subject=` of a Paper Trail link. It is the Atlas id this manifest gives the card's subject
+ * (`home-economics` is filed as `home-economics-s-and-s`, `lcvp` as `link-modules`, `maths` as `mathematics`,
+ * `applied-maths` as `applied-mathematics`, `dcg` as `design-and-communication-graphics`), as the deck build
+ * reads the archive (scripts/markbank/paperIndex.mjs, CORPUS_KEY). History is examined as two papers, Later
+ * Modern and Early Modern, filed as two subjects: an Early Modern card names its field in its citation
+ * (paperIndex.mjs corpusSubjectFor), and its paper is filed as `history-early-modern`. The one History marking
+ * scheme marks both fields and is filed under `history`. An id outside the manifest (a Paper Trail id already)
+ * comes back unchanged.
+ */
+export function archiveSubjectId(subjectId: string, document: { questionRef?: string; scheme?: boolean } = {}): string {
+  const ids = bySubject.get(subjectId)?.entry.atlasIds;
+  if (!ids?.length) return subjectId;
+  if (subjectId === 'history' && !document.scheme && /\bEarly Modern\b/.test(document.questionRef ?? '')
+      && ids.includes('history-early-modern')) return 'history-early-modern';
+  return ids[0];
+}
+
 /** The model subject (Mark Bank id) behind a Mark Bank or Atlas subject id. */
 const modelSubjectOf = (id: string): string | undefined => (bySubject.has(id) ? id : subjectOfAtlas.get(id));
 

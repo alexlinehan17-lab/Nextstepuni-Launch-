@@ -1,0 +1,14 @@
+{
+  "sitting": "2011-ol",
+  "builtCards": 42,
+  "expectedCards": 42,
+  "savedNoticeNormalization": [
+    "ru-2011-ol-la2",
+    "ru-2011-ol-sa",
+    "ru-2011-ol-ew"
+  ],
+  "differencesFromReviewedAuthoredCards": [],
+  "missingCards": [],
+  "sourceModuleSha256": "4d0f5a71ced139788812861dde01707a98db08837d9387738c432dffdcf33038",
+  "ok": true
+}

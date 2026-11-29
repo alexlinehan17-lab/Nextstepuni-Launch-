@@ -1,0 +1,440 @@
+{
+  "reviewedAt": "2026-11-29T16:09:58.526243+00:00",
+  "year": 2025,
+  "scope": "Fresh original-page check of unresolved boundaries; earlier full-paper readings preserved with their original dates.",
+  "observedMain": "e076bf0a6de1cc50a29fcf2a186b54e8586cfaf5",
+  "originalFirstCount": 55,
+  "originalSecondCount": 51,
+  "workingSourceCountForCoordinatorReview": 52,
+  "offeredMarks": 235,
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+      "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+      "pagesReadThisReview": [
+        10,
+        19
+      ]
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+      "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+      "pagesReadThisReview": [
+        6,
+        10
+      ]
+    }
+  ],
+  "originalEvidenceHashes": {
+    "census-root-frozen.json": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+    "census-second-reader.json": "55c463edae2b56ba380d510fd062807e348966745d9801df69d0ed13e4268701",
+    "source-before-matching.json": "76711d6900eaa72379b7c21d340589fbc6bf59b1221e8f2638f710dc98bdade4",
+    "reader-comparison.json": "853a74609f7d361ba242b6e496b7797e22cc6230fc9d9ec2b1707ca1d4d85f3a",
+    "third-reader-input.json": "1d91d4d2163114fc40033cb4c07295077b6819b9ed59d1ab4d43a61fe99b17a2"
+  },
+  "cases": [
+    {
+      "id": "lcvp-2025-cl-b1",
+      "workingAsks": 1,
+      "workingMarks": [
+        6
+      ],
+      "reason": "All four named SWOT categories are required, but the scheme prints only the unassigned vector (2+2+1+1). Retain a whole six-mark question unless the coordinator can establish category-specific allocation from the original source. Do not invent best-two scoring or preserve confidence-only hold wording.",
+      "currentLiveCard": {
+        "id": "lcvp-2025-cl-b1",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-4",
+        "conceptId": "swot-analysis-study-undertaken-strengths-weaknessess",
+        "level": "common",
+        "year": 2025,
+        "section": "B",
+        "questionRef": "2025 CL Section B Q1",
+        "questionText": "A SWOT analysis is a study undertaken to identify Strengths, Weaknessess, Opportunities and Threats of an organisation or an area. Using the case study, identify one strength, one weakness, one opportunity and one threat of the town of Glenhale.",
+        "stem": "Glenhale Glenhale, a market town, is located in the midlands of Ireland with easy access to a motorway offering connectivity to two large cities. It is steeped in architectural and historical heritage with a castle and gardens attracting tourists during the summer months. The town has a very active historical society who have identified a number of sites which, if developed, could increase the town's tourism potential. Glenhale has a business and innovation park on the outskirts of the town. There is potential for growth in the pharmaceutical and food sectors. Enterprise Ireland and the IDA are actively seeking appropriate enterprises to occupy the last remaining business units to ensure there are adequate job opportunities for local people. The local education and training centres are offering courses relevant to the pharmaceutical and food sectors, attracting students from outside the town. The town has five primary schools and one large co-educational secondary school. Three of the primary schools are located in the town centre. During school drop off and collection times there is major traffic congestion and the town is inaccessible to the local people trying to get to work or use the businesses in the town. Business owners have complained that it is affecting footfall, sales and ability to recruit staff. Fewer businesses are setting up in the town centre due to issues with traffic congestion, including major international retailers who chose alternative towns. To maintain the vibrancy and vitality of the town centre, the Glenhale Improvement Team was formed which consisted of all local major stakeholders. At its inaugural meeting many issues were identified including the areas of traffic congestion in the town. Developing tourism potential and securing suitable industry for the area were also discussed. The Glenhale Improvement Team set about undertaking a public consultation process to identify the concerns and suggestions of the local community in relation to the development of the town centre. Locals were surveyed for their thoughts. After analysing the suggestions put forward the Glenhale Improvement Team have prioritised and costed some of the suggestions made and created a number of action plans to put these projects in place. They communicate with the local townspeople about their progress via an email mailing list, a dedicated website and social media accounts. They also use these channels to appeal for volunteers to assist with certain aspects of the projects. They have appealed to local businesses to stay open while the traffic congestion solutions are being put in place. The Glenhale Improvement Team model is a collaborative approach which has promoted genuine solutions to sustain and revive the town centre.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "swot-i",
+            "kind": "point",
+            "verbatim": "Strength: location, tourism, education facilities, active committee in the town, active historical society, connectivity by motorway to two large towns, business/innovation park",
+            "marks": null,
+            "contextNote": "Numeric scoring held: the source prints 6 marks (2+2+1+1) for the whole SWOT and requires ONE strength, ONE weakness, ONE opportunity and ONE threat. It does not label the category weights or prescribe best-two scoring. This is an allocation ambiguity, not an arithmetical contradiction. All four complete category pools remain visible; compare the whole response using confidence only pending authoritative clarification."
+          },
+          {
+            "id": "swot-ii",
+            "kind": "point",
+            "verbatim": "Weakness: traffic congestion, filling the business units, declining business activity in the units/dependency on external agencies",
+            "marks": null
+          },
+          {
+            "id": "swot-iii",
+            "kind": "point",
+            "verbatim": "Opportunity: potential for growth in the pharmaceutical/food/ sector/disused railway line, age friendly town, development of historical sites, events and festivals, opportunity for IDA/EI to source appropriate enterprises for the business units/develop other educational opportunities like apprenticeships/get ideas from the public consultation",
+            "marks": null
+          },
+          {
+            "id": "swot-iv",
+            "kind": "point",
+            "verbatim": "Threat: competition from other towns, funding, aging population, effect of traffic congestion/ the town being inaccessible/decline in footfall, sales and staff recruitment/ uncertain economic conditions",
+            "marks": null
+          }
+        ],
+        "tariffModel": {
+          "kind": "questionTotal",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Glenhale — complete case study",
+          "pages": [
+            9
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              10
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "previousDifference": {
+        "year": 2025,
+        "existingId": "lcvp-2025-cl-b1",
+        "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2025-full-source-census/third-reader-input.json",
+        "sourceSha256": "1d91d4d2163114fc40033cb4c07295077b6819b9ed59d1ab4d43a61fe99b17a2",
+        "caseIndex": 1,
+        "alreadyQueued": false,
+        "previousQueue": null,
+        "remainingKinds": [
+          "R7-boundary"
+        ],
+        "remainingDifferences": [
+          {
+            "kind": "R7-boundary",
+            "rootMarks": [
+              2,
+              2,
+              1,
+              1
+            ],
+            "secondMarks": [
+              6
+            ],
+            "root": [
+              {
+                "ref": "B1.1",
+                "marks": 2,
+                "paperPhysicalPages": [
+                  9,
+                  10
+                ],
+                "schemePhysicalPages": [
+                  6
+                ],
+                "headingIds": [
+                  "link-modules-common-2-enterprise-skills"
+                ],
+                "scope": "One SWOT strength of Glenhale; printed first2-mark award",
+                "r4": "none"
+              },
+              {
+                "ref": "B1.2",
+                "marks": 2,
+                "paperPhysicalPages": [
+                  9,
+                  10
+                ],
+                "schemePhysicalPages": [
+                  6
+                ],
+                "headingIds": [
+                  "link-modules-common-2-enterprise-skills"
+                ],
+                "scope": "One SWOT weakness; printed second2-mark award",
+                "r4": "none"
+              },
+              {
+                "ref": "B1.3",
+                "marks": 1,
+                "paperPhysicalPages": [
+                  9,
+                  10
+                ],
+                "schemePhysicalPages": [
+                  6
+                ],
+                "headingIds": [
+                  "link-modules-common-2-enterprise-skills"
+                ],
+                "scope": "One SWOT opportunity; printed1-mark award",
+                "r4": "none"
+              },
+              {
+                "ref": "B1.4",
+                "marks": 1,
+                "paperPhysicalPages": [
+                  9,
+                  10
+                ],
+                "schemePhysicalPages": [
+                  6
+                ],
+                "headingIds": [
+                  "link-modules-common-2-enterprise-skills"
+                ],
+                "scope": "One SWOT threat; printed1-mark award",
+                "r4": "none"
+              }
+            ],
+            "second": [
+              {
+                "sourceAddress": "B1",
+                "marks": 6,
+                "headingCodes": [
+                  "skills"
+                ],
+                "headingReason": "Apply SWOT analysis to the town.",
+                "literalQuestionSpan": "A SWOT analysis is a study undertaken to identify Strengths, Weaknessess, Opportunities and Threats of an organisation or an area. Using the case study, identify one strength, one weakness, one opportunity and one threat of the town of Glenhale.",
+                "id": "lcvp-2025-cl-b1",
+                "conceptId": "swot-analysis-study-undertaken-strengths-weaknessess",
+                "headingIds": [
+                  "link-modules-common-2-enterprise-skills"
+                ],
+                "identityStatus": "existing live identity preserved",
+                "fullQuestionContext": "A SWOT analysis is a study undertaken to identify Strengths, Weaknessess, Opportunities and Threats of an organisation or an area. Using the case study, identify one strength, one weakness, one opportunity and one threat of the town of Glenhale.",
+                "precedingSourcePages": [
+                  9
+                ],
+                "paperPages": [
+                  10
+                ],
+                "schemePages": [
+                  6
+                ]
+              }
+            ],
+            "secondR4": [],
+            "reason": "Different source-derived boundaries; no reading or existing review is silently overwritten."
+          }
+        ],
+        "rootSha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+        "secondSha256": "55c463edae2b56ba380d510fd062807e348966745d9801df69d0ed13e4268701"
+      },
+      "includedIn128ApprovedAsks": false,
+      "coordinatorDecision": null,
+      "applicationChange": false
+    },
+    {
+      "id": "lcvp-2025-cl-c2b",
+      "workingAsks": 2,
+      "workingMarks": [
+        3,
+        3
+      ],
+      "reason": "The paper prints separate List and Explain instructions. The scheme gives 3@2m (1+1) and supplies some importance explanations; retain all printed material and scope the fixed missing-answer notice to the unsupplied explanations.",
+      "currentLiveCard": {
+        "id": "lcvp-2025-cl-c2b",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-1",
+        "conceptId": "characteristics-employers-look-potential-employees-think",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q2(b)",
+        "questionText": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+        "stem": "You have been asked to complete an investigation on a career of your choice.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "List three characteristics that employers look for in potential employees. Explain why you think each is important. 6 marks 3@2m (1+1)",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: List three characteristics that employers look for in potential employees. Explain why you think each is important. 6 marks 3@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not steal from employer/loyal | 3. A good communicator/ individual need to be able to communicate with managers/ other workers and customers | 4. Adaptability | 5. Reliable/punctual | 6. Shows initiative: employers need workers who can work on their own and do not need constant direction/positive attitude | 7. Problem solving abilities/how they handle challenges | 8. A team player/major feature of a workplace/perform assigned tasks within a team/ Willing to do their share The source also prints “Etc.”.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            19
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "previousDifference": {
+        "year": 2025,
+        "existingId": "lcvp-2025-cl-c2b",
+        "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2025-full-source-census/third-reader-input.json",
+        "sourceSha256": "1d91d4d2163114fc40033cb4c07295077b6819b9ed59d1ab4d43a61fe99b17a2",
+        "caseIndex": 3,
+        "alreadyQueued": false,
+        "previousQueue": null,
+        "remainingKinds": [
+          "R7-boundary"
+        ],
+        "remainingDifferences": [
+          {
+            "kind": "R7-boundary",
+            "rootMarks": [
+              3,
+              3
+            ],
+            "secondMarks": [
+              6
+            ],
+            "root": [
+              {
+                "ref": "C2b.1",
+                "marks": 3,
+                "paperPhysicalPages": [
+                  19
+                ],
+                "schemePhysicalPages": [
+                  10
+                ],
+                "headingIds": [
+                  "link-modules-common-1-introduction-to-working-life"
+                ],
+                "scope": "List three employer-valued characteristics; three1-mark names",
+                "r4": "none"
+              },
+              {
+                "ref": "C2b.2",
+                "marks": 3,
+                "paperPhysicalPages": [
+                  19
+                ],
+                "schemePhysicalPages": [
+                  10
+                ],
+                "headingIds": [
+                  "link-modules-common-1-introduction-to-working-life"
+                ],
+                "scope": "Explain importance of each chosen characteristic; paired1+1 for each; retain chosen names",
+                "r4": "partial: options4 Adaptability and5 Reliable/punctual have no explanation of importance"
+              }
+            ],
+            "second": [
+              {
+                "sourceAddress": "C2(b)",
+                "marks": 6,
+                "headingCodes": [
+                  "job"
+                ],
+                "headingReason": "Characteristics sought by employers in candidates.",
+                "literalQuestionSpan": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+                "id": "lcvp-2025-cl-c2b",
+                "conceptId": "characteristics-employers-look-potential-employees-think",
+                "headingIds": [
+                  "link-modules-common-1-job-seeking-skills"
+                ],
+                "identityStatus": "existing live identity preserved",
+                "fullQuestionContext": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+                "precedingSourcePages": [
+                  19
+                ],
+                "paperPages": [
+                  19
+                ],
+                "schemePages": [
+                  10
+                ]
+              }
+            ],
+            "secondR4": [
+              {
+                "part": 1,
+                "scope": "partial",
+                "finding": "Options4 Adaptability and5 Reliable/punctual are names without explaining their importance. Option7 Problem solving abilities/how they handle challenges describes a skill but gives no importance reason. Preserve all printed text and actual reasons in1/2/3/6/8; scope the notice to the unprinted importance explanations.",
+                "askId": "lcvp-2025-cl-c2b",
+                "fixedLine": "The scheme prints no answer for this part.",
+                "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+                "existingFixedNotice": false,
+                "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+              }
+            ],
+            "reason": "Different source-derived boundaries; no reading or existing review is silently overwritten."
+          }
+        ],
+        "rootSha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+        "secondSha256": "55c463edae2b56ba380d510fd062807e348966745d9801df69d0ed13e4268701"
+      },
+      "includedIn128ApprovedAsks": false,
+      "coordinatorDecision": null,
+      "applicationChange": false
+    }
+  ],
+  "visualReview": {
+    "allContactSheetsSeen": true,
+    "count": 2
+  },
+  "limits": [
+    "Working source counts are not coordinator decisions or authority to change live marks.",
+    "None of these four cards is in the 128-ask approved correction set.",
+    "Any new live-card split needs a concrete review payload and Alex approval before application under the 29 November instruction.",
+    "QuestionTotal must retain the printed whole-question total; it must never be described as a confidence-only hold."
+  ]
+}

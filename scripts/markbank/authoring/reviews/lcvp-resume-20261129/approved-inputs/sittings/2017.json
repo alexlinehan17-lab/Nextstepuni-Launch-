@@ -1,0 +1,1414 @@
+{
+  "year": 2017,
+  "scope": "Approved correction subset only; not the whole sitting denominator.",
+  "beforeCards": 5,
+  "resultingAsks": 8,
+  "sameMarks": 29,
+  "pairs": [
+    {
+      "packet": "2026-11-19-lcvp-fifteen-older-corrections",
+      "before": {
+        "id": "lcvp-2017-cl-c1a",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "career-choice-reason",
+        "level": "common",
+        "year": 2017,
+        "section": "C",
+        "questionRef": "2017 CL Section C Q1(a)",
+        "questionText": "Name a career you have investigated and outline one reason why you chose to investigate this career.",
+        "stem": "The Career Investigation is a core LCVP activity.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "component-1",
+            "kind": "point",
+            "verbatim": "Name the career",
+            "marks": 2,
+            "contextNote": "Name 2 marks and reason 2 marks. The source supplies criteria for the personal response; no model career or unprinted internal 1-mark split is invented."
+          },
+          {
+            "id": "component-2",
+            "kind": "point",
+            "verbatim": "Outline of reason career was chosen",
+            "marks": 2,
+            "contextNote": "Name 2 marks and reason 2 marks. The source supplies criteria for the personal response; no model career or unprinted internal 1-mark split is invented."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2017 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            14
+          ],
+          "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2017-cl-c1a",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "career-choice-reason",
+          "level": "common",
+          "year": 2017,
+          "section": "C",
+          "questionRef": "2017 CL Section C Q1(a) — Career name",
+          "questionText": "Name a career you have investigated and outline one reason why you chose to investigate this career.",
+          "stem": "The Career Investigation is a core LCVP activity.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Career name. Name the career, two marks. Printed directions: Name the career 2 marks | Outline of reason career was chosen 2 marks. Original criterion: Name the career. Name 2 marks and reason 2 marks. The source supplies criteria for the personal response; no model career or unprinted internal 1-mark split is invented."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Name the career 2 marks | Outline of reason career was chosen 2 marks"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              14
+            ],
+            "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2017-cl-c1a-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "career-choice-reason-r7-part-2",
+          "level": "common",
+          "year": 2017,
+          "section": "C",
+          "questionRef": "2017 CL Section C Q1(a) — Reason for investigating it",
+          "questionText": "Name a career you have investigated and outline one reason why you chose to investigate this career.",
+          "stem": "The Career Investigation is a core LCVP activity.\n\nName a career you have investigated and outline one reason why you chose to investigate this career.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Reason for investigating it. One outlined reason, two marks. Printed directions: Name the career 2 marks | Outline of reason career was chosen 2 marks. Original criterion: Outline of reason career was chosen. Name 2 marks and reason 2 marks. The source supplies criteria for the personal response; no model career or unprinted internal 1-mark split is invented."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Name the career 2 marks | Outline of reason career was chosen 2 marks"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              14
+            ],
+            "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Naming the investigated career and outlining the choice reason are independently marked two-mark tasks. Split 2+2, preserving the chosen-career context.",
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "schemePrintedPages": [
+        7
+      ],
+      "fullSchemeBlock": "Scheme physical page 9\n7 \nSection C \nGeneral Questions \n100 marks \nQ.1 The career investigation is a core LCVP activity.                 \n       \n  \n(a) Name a career you have investigated and outline one reason why you chose to investigate this \ncareer.                                                                                                                    4 mark \n \nName the career     \n 2 marks \nOutline of reason career was chosen  \n 2 marks \n \n \n \n \n(b) Explain one skill and one quality you have that make you suitable for this career.   \n4 marks \n \nSkill \n \nCommunication skills, interpersonal skills, a technical skill, leadership,.... \n \n2m(1+1) \nQuality \n \nPatience, caring, committment, perseverance,.... \n2m(1+1) \n \n \n(c) \nOutline four sources of information you used to investigate this career. \n8 marks \n \n1. Review books/trade journals/college prospectus about specific careers/newspapers.  \n2. Self-assessment/DATs tests.  \n3. Careers portal/Qualifax/career search online/media clips. \n4. Work experience/work shadowing.  \n5. Interview someone in the career area/networking.  \n6. Go to career fairs/college open days.  \n7. Career guidance teacher/subject teacher. \n \n \n \n \n4 @ 2m (1+1)  \n \n (d)     Describe three methods of evaluating your career investigation. \n9 marks \n                                                                                                                          \n1. Review information received.  Has this information helped you to make an informed decision about \nyour future career. \n2. Review the quantity of information.  Did you get enough information to complete the portfolio \nitem/get answers to a range of questions. \n3. Ask for feedback from teachers/interviewee on the information/details you got/ how well did you \nwork. \n4. Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be \nmore realistic in your goals. \n5. Review of skills improved or new skills learned from doing the career investigation. \n \n \n                                                                                                                    3@3m(1 + 2(0/2)) \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2017-paper-04.png",
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2017-scheme-03.png"
+      ],
+      "readerExposure": "Existing live card questions, stems, identities, topics and some authored answer rows were exposed when the input was printed. Prior related reviews are known. All selected original paper/scheme pages and continuations were then directly read. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after original-page reading. This is independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2017-2018/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-fifteen-older-corrections",
+      "before": {
+        "id": "lcvp-2017-cl-c1b",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "career-skill-quality",
+        "level": "common",
+        "year": 2017,
+        "section": "C",
+        "questionRef": "2017 CL Section C Q1(b)",
+        "questionText": "Explain one skill and one quality you have that make you suitable for this career.",
+        "stem": "The Career Investigation is a core LCVP activity. Name a career you have investigated and outline one reason why you chose to investigate this career.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "skill",
+            "kind": "criterion",
+            "verbatim": "Skill",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "ONE skill and ONE quality are required, each 2m(1+1), linked to the same career. Preserve the complete original example pool and its open ellipsis. Keep each response distinct and credit it only once. Complete original guidance: Communication skills, interpersonal skills, a technical skill, leadership,...."
+          },
+          {
+            "id": "quality",
+            "kind": "criterion",
+            "verbatim": "Quality",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "ONE skill and ONE quality are required, each 2m(1+1), linked to the same career. Preserve the complete original example pool and its open ellipsis. Keep each response distinct and credit it only once. Complete original guidance: Patience, caring, committment, perseverance,...."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2017 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            14,
+            15
+          ],
+          "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2017-cl-c1b",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "career-skill-quality",
+          "level": "common",
+          "year": 2017,
+          "section": "C",
+          "questionRef": "2017 CL Section C Q1(b) — Skill explained",
+          "questionText": "Explain one skill and one quality you have that make you suitable for this career.",
+          "stem": "The Career Investigation is a core LCVP activity. Name a career you have investigated and outline one reason why you chose to investigate this career.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "skill",
+              "kind": "criterion",
+              "verbatim": "Skill",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: Skill explained. One skill with explanation, two marks, 1+1. ONE skill and ONE quality are required, each 2m(1+1), linked to the same career. Preserve the complete original example pool and its open ellipsis. Keep each response distinct and credit it only once. Complete original guidance: Communication skills, interpersonal skills, a technical skill, leadership,...."
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: The skill pool names Communication skills, interpersonal skills, a technical skill and leadership, but supplies no explanation of how any makes the student suitable for the chosen career. Retain every name and open ellipsis; scope the fixed notice to the missing personal/career explanation. The existing printed criteria carry the marks; this notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Skill | Communication skills, interpersonal skills, a technical skill, leadership,.... | 2m(1+1) | Quality | Patience, caring, committment, perseverance,...."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              14,
+              15
+            ],
+            "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2017-cl-c1b-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "career-skill-quality-r7-part-2",
+          "level": "common",
+          "year": 2017,
+          "section": "C",
+          "questionRef": "2017 CL Section C Q1(b) — Quality explained",
+          "questionText": "Explain one skill and one quality you have that make you suitable for this career.",
+          "stem": "The Career Investigation is a core LCVP activity. Name a career you have investigated and outline one reason why you chose to investigate this career.\n\nExplain one skill and one quality you have that make you suitable for this career.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "quality",
+              "kind": "criterion",
+              "verbatim": "Quality",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: Quality explained. One quality with explanation, two marks, 1+1. ONE skill and ONE quality are required, each 2m(1+1), linked to the same career. Preserve the complete original example pool and its open ellipsis. Keep each response distinct and credit it only once. Complete original guidance: Patience, caring, committment, perseverance,...."
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: The quality pool names Patience, caring, committment and perseverance, but supplies no explanation linking a quality to the chosen career. Retain every name and open ellipsis; scope the fixed notice to the missing explanation. The existing printed criteria carry the marks; this notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Skill | Communication skills, interpersonal skills, a technical skill, leadership,.... | 2m(1+1) | Quality | Patience, caring, committment, perseverance,...."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              14,
+              15
+            ],
+            "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "One skill and one quality are two mandatory named categories. The scheme gives each its own 2m(1+1), supporting two two-mark asks. Do not replace the requirement with an any-two skills/qualities pool.",
+      "paperPhysicalPages": [
+        14,
+        15
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "schemePrintedPages": [
+        7
+      ],
+      "fullSchemeBlock": "Scheme physical page 9\n7 \nSection C \nGeneral Questions \n100 marks \nQ.1 The career investigation is a core LCVP activity.                 \n       \n  \n(a) Name a career you have investigated and outline one reason why you chose to investigate this \ncareer.                                                                                                                    4 mark \n \nName the career     \n 2 marks \nOutline of reason career was chosen  \n 2 marks \n \n \n \n \n(b) Explain one skill and one quality you have that make you suitable for this career.   \n4 marks \n \nSkill \n \nCommunication skills, interpersonal skills, a technical skill, leadership,.... \n \n2m(1+1) \nQuality \n \nPatience, caring, committment, perseverance,.... \n2m(1+1) \n \n \n(c) \nOutline four sources of information you used to investigate this career. \n8 marks \n \n1. Review books/trade journals/college prospectus about specific careers/newspapers.  \n2. Self-assessment/DATs tests.  \n3. Careers portal/Qualifax/career search online/media clips. \n4. Work experience/work shadowing.  \n5. Interview someone in the career area/networking.  \n6. Go to career fairs/college open days.  \n7. Career guidance teacher/subject teacher. \n \n \n \n \n4 @ 2m (1+1)  \n \n (d)     Describe three methods of evaluating your career investigation. \n9 marks \n                                                                                                                          \n1. Review information received.  Has this information helped you to make an informed decision about \nyour future career. \n2. Review the quantity of information.  Did you get enough information to complete the portfolio \nitem/get answers to a range of questions. \n3. Ask for feedback from teachers/interviewee on the information/details you got/ how well did you \nwork. \n4. Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be \nmore realistic in your goals. \n5. Review of skills improved or new skills learned from doing the career investigation. \n \n \n                                                                                                                    3@3m(1 + 2(0/2)) \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2017-paper-04.png",
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2017-scheme-03.png"
+      ],
+      "readerExposure": "The parent supplied the four candidate identities, noting discovery from source reading, but no decisions. Current live card prompts, stems, topics, answer rows and marking notes were read. Some original pages were already seen in the immediately preceding independent pass. Root result files were not opened. Independent judgement, not pristine blindness; source-discovery selection is an exposure cue, not assumed split proof.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2017-2018/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-fifteen-older-corrections",
+      "before": {
+        "id": "lcvp-2017-cl-c3a",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-2",
+        "conceptId": "local-voluntary-organisation",
+        "level": "common",
+        "year": 2017,
+        "section": "C",
+        "questionRef": "2017 CL Section C Q3(a)",
+        "questionText": "Name a voluntary organisation in your local area and outline the type of work they carry out.",
+        "stem": "Volunteers play a key role in the delivery of services both locally and nationally.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "name",
+            "kind": "point",
+            "verbatim": "Name of organisation",
+            "marks": 1
+          },
+          {
+            "id": "activity",
+            "kind": "point",
+            "verbatim": "Activity of organisation",
+            "marks": 2,
+            "contextNote": "Original activity 2m(0/2); no 1-mark step. Use the same named local organisation; no personal model is invented."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2017 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            20
+          ],
+          "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2017-cl-c3a",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-2",
+          "conceptId": "local-voluntary-organisation",
+          "level": "common",
+          "year": 2017,
+          "section": "C",
+          "questionRef": "2017 CL Section C Q3(a) — Organisation name",
+          "questionText": "Name a voluntary organisation in your local area and outline the type of work they carry out.",
+          "stem": "Volunteers play a key role in the delivery of services both locally and nationally.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Organisation name. Name of organisation at one mark. Printed directions: Name of organisation 1m | Activity of organisation 2m(0/2). Original criterion: Name of organisation. "
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Name of organisation 1m | Activity of organisation 2m(0/2)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              20
+            ],
+            "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2017-cl-c3a-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-2",
+          "conceptId": "local-voluntary-organisation-r7-part-2",
+          "level": "common",
+          "year": 2017,
+          "section": "C",
+          "questionRef": "2017 CL Section C Q3(a) — Work it carries out",
+          "questionText": "Name a voluntary organisation in your local area and outline the type of work they carry out.",
+          "stem": "Volunteers play a key role in the delivery of services both locally and nationally.\n\nName a voluntary organisation in your local area and outline the type of work they carry out.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Work it carries out. Activity of organisation, two or zero marks. Printed directions: Name of organisation 1m | Activity of organisation 2m(0/2). Original criterion: Activity of organisation. Original activity 2m(0/2); no 1-mark step. Use the same named local organisation; no personal model is invented."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Name of organisation 1m | Activity of organisation 2m(0/2)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              20
+            ],
+            "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Organisation naming and outlining its work are separate instructions with explicit one-mark and two-mark allocations. Split 1+2, preserving the same chosen local organisation.",
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "schemePrintedPages": [
+        9
+      ],
+      "fullSchemeBlock": "Scheme physical page 11\n9 \nQ.3   Volunteers play a key role in the delivery of services both locally and nationally.       \n         \n(a) \nName a voluntary organisation in your local area and outline the type of work they carry out.\n \n3 marks \n \nName of organisation  \n1m \nActivity of organisation  \n2m(0/2)  \n \n(b) \nList three questions you might ask on a first meeting or visit to a voluntary organisation that you \nwould like to join. \n6 marks \n \n1. What type of work will I do? \n2. Any specific skills/qualities required? \n3. Number of hours that they need a volunteer for each week? \n4. Minimum age for volunteers? \n5. Do I need to be garda vetted? \n6. How long do they need the volunteer for/number of weeks? \n7. Will training be provided? \n8. Will I be working on my own or with other volunteers? \n \n \n \n \n \n \n \n \n \n \n \n       3@2m(0/2) \n \n (c) Discuss what a voluntary organisation will expect from a volunteer.  Four points should be made.  \n \n8 marks \n \n1. Reliability and committment: Punctual/they  need to turn up on time each day/ Aspire to do the tasks \nto the best of their ability. \n2. Attend induction/training: opportunity for volunteer to meet fellow staff and to train/become familiar \nwith the work of the organisation/policies and procedures/health and safety/first aid. \n3. Confidentiality: volunteers need to be discreet when dealing with clients/data protection/data access/ \nvolunteers should agree not to disclose information acquired while volunteering. \n4. Flexibility:  You may be needed to turn your hand to several jobs. \n5. Client respect: Obligations to the client/members - respect/treat them with dignity/refrain from \ndiscrimination.  \n6. Refusal to accept benefits - volunteers should not benefit in any way from the voluntary \nbodies/clients/any other person. \n7. Reporting unethical behaviour- including misappropriation of funds/unlawful conduct. \n8. Be trustworthy/respect the voluntary body’s property/protect the voluntary body’s good \nstanding/honest.                                                                                                                4 @ 2m(1+1) \n \n (d) State and explain four ways you would promote volunteering in your community.    8 marks \n \n1. Flyers/notices- Hand out flyers at school/ local shopping centre.  Put up notices in \nshops/school/community centres etc. These can include the organisations name and a brief \ndescription of what is needed as well as a contact number. \n2. Speak or speaking about the work to other classes/at masses/other schools.  You can take questions to \nexplain their work further. \n3. Design a website/facebook page and link it to community/local sites.  This would be good as many \nyoung people use social media. \n4. Give an interview on local radio/ Send in notice to be read out over the radio.  This will reach many \nage groups in the locality.  \n5. Create good publicity - Letter/Photo or  article in local paper requesting volunteers/ \nfundraising/celebrity endorsement. \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2017-paper-05.png",
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2017-scheme-03.png"
+      ],
+      "readerExposure": "Existing live card questions, stems, identities, topics and some authored answer rows were exposed when the input was printed. Prior related reviews are known. All selected original paper/scheme pages and continuations were then directly read. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after original-page reading. This is independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2017-2018/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-five-partial-notices",
+      "before": {
+        "id": "lcvp-2017-cl-c1d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "career-investigation-evaluation",
+        "level": "common",
+        "year": 2017,
+        "section": "C",
+        "questionRef": "2017 CL Section C Q1(d)",
+        "questionText": "Describe three methods of evaluating your career investigation.",
+        "stem": "The Career Investigation is a core LCVP activity. Name a career you have investigated and outline one reason why you chose to investigate this career.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "response-1",
+            "kind": "criterion",
+            "verbatim": "Describe three methods of evaluating your career investigation.",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Response 1 of 3. THREE distinct responses. Original 3@3m(1+2(0/2)): each has a 1-mark component and a separately controlled binary 0/2 component; no 1-of-2 award. Complete original guidance: Review information received. Has this information helped you to make an informed decision about your future career. | Review the quantity of information. Did you get enough information to complete the portfolio item/get answers to a range of questions. | Ask for feedback from teachers/interviewee on the information/details you got/ how well did you work. | Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be more realistic in your goals. | Review of skills improved or new skills learned from doing the career investigation.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "1m",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "2m",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "response-2",
+            "kind": "criterion",
+            "verbatim": "Describe three methods of evaluating your career investigation.",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Response 2 of 3. THREE distinct responses. Original 3@3m(1+2(0/2)): each has a 1-mark component and a separately controlled binary 0/2 component; no 1-of-2 award. Complete original guidance: Review information received. Has this information helped you to make an informed decision about your future career. | Review the quantity of information. Did you get enough information to complete the portfolio item/get answers to a range of questions. | Ask for feedback from teachers/interviewee on the information/details you got/ how well did you work. | Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be more realistic in your goals. | Review of skills improved or new skills learned from doing the career investigation.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "1m",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "2m",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "response-3",
+            "kind": "criterion",
+            "verbatim": "Describe three methods of evaluating your career investigation.",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Response 3 of 3. THREE distinct responses. Original 3@3m(1+2(0/2)): each has a 1-mark component and a separately controlled binary 0/2 component; no 1-of-2 award. Complete original guidance: Review information received. Has this information helped you to make an informed decision about your future career. | Review the quantity of information. Did you get enough information to complete the portfolio item/get answers to a range of questions. | Ask for feedback from teachers/interviewee on the information/details you got/ how well did you work. | Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be more realistic in your goals. | Review of skills improved or new skills learned from doing the career investigation.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "1m",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "2m",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2017 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            16
+          ],
+          "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2017-cl-c1d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "career-investigation-evaluation",
+          "level": "common",
+          "year": 2017,
+          "section": "C",
+          "questionRef": "2017 CL Section C Q1(d)",
+          "questionText": "Describe three methods of evaluating your career investigation.",
+          "stem": "The Career Investigation is a core LCVP activity. Name a career you have investigated and outline one reason why you chose to investigate this career.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 9,
+          "rows": [
+            {
+              "id": "response-1",
+              "kind": "criterion",
+              "verbatim": "Describe three methods of evaluating your career investigation.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Response 1 of 3. THREE distinct responses. Original 3@3m(1+2(0/2)): each has a 1-mark component and a separately controlled binary 0/2 component; no 1-of-2 award. Complete original guidance: Review information received. Has this information helped you to make an informed decision about your future career. | Review the quantity of information. Did you get enough information to complete the portfolio item/get answers to a range of questions. | Ask for feedback from teachers/interviewee on the information/details you got/ how well did you work. | Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be more realistic in your goals. | Review of skills improved or new skills learned from doing the career investigation.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "1m",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "2m",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "response-2",
+              "kind": "criterion",
+              "verbatim": "Describe three methods of evaluating your career investigation.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Response 2 of 3. THREE distinct responses. Original 3@3m(1+2(0/2)): each has a 1-mark component and a separately controlled binary 0/2 component; no 1-of-2 award. Complete original guidance: Review information received. Has this information helped you to make an informed decision about your future career. | Review the quantity of information. Did you get enough information to complete the portfolio item/get answers to a range of questions. | Ask for feedback from teachers/interviewee on the information/details you got/ how well did you work. | Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be more realistic in your goals. | Review of skills improved or new skills learned from doing the career investigation.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "1m",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "2m",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "response-3",
+              "kind": "criterion",
+              "verbatim": "Describe three methods of evaluating your career investigation.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Response 3 of 3. THREE distinct responses. Original 3@3m(1+2(0/2)): each has a 1-mark component and a separately controlled binary 0/2 component; no 1-of-2 award. Complete original guidance: Review information received. Has this information helped you to make an informed decision about your future career. | Review the quantity of information. Did you get enough information to complete the portfolio item/get answers to a range of questions. | Ask for feedback from teachers/interviewee on the information/details you got/ how well did you work. | Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be more realistic in your goals. | Review of skills improved or new skills learned from doing the career investigation.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "1m",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "2m",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: model 5 names a review of skills improved or learned but prints no developed evaluation. Keep that model, all other printed guidance and the original nine marks. This notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2017 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              16
+            ],
+            "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Notice scope: model 5 names a review of skills improved or learned but prints no developed evaluation. Keep that model, all other printed guidance and the original nine marks. This notice adds no marks.",
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "schemePrintedPages": [
+        7
+      ],
+      "sourceImages": [
+        "evidence/2017-paper-04.png",
+        "evidence/2017-scheme-03.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 9\n7 \nSection C \nGeneral Questions \n100 marks \nQ.1 The career investigation is a core LCVP activity.                 \n       \n  \n(a) Name a career you have investigated and outline one reason why you chose to investigate this \ncareer.                                                                                                                    4 mark \n \nName the career     \n 2 marks \nOutline of reason career was chosen  \n 2 marks \n \n \n \n \n(b) Explain one skill and one quality you have that make you suitable for this career.   \n4 marks \n \nSkill \n \nCommunication skills, interpersonal skills, a technical skill, leadership,.... \n \n2m(1+1) \nQuality \n \nPatience, caring, committment, perseverance,.... \n2m(1+1) \n \n \n(c) \nOutline four sources of information you used to investigate this career. \n8 marks \n \n1. Review books/trade journals/college prospectus about specific careers/newspapers.  \n2. Self-assessment/DATs tests.  \n3. Careers portal/Qualifax/career search online/media clips. \n4. Work experience/work shadowing.  \n5. Interview someone in the career area/networking.  \n6. Go to career fairs/college open days.  \n7. Career guidance teacher/subject teacher. \n \n \n \n \n4 @ 2m (1+1)  \n \n (d)     Describe three methods of evaluating your career investigation. \n9 marks \n                                                                                                                          \n1. Review information received.  Has this information helped you to make an informed decision about \nyour future career. \n2. Review the quantity of information.  Did you get enough information to complete the portfolio \nitem/get answers to a range of questions. \n3. Ask for feedback from teachers/interviewee on the information/details you got/ how well did you \nwork. \n4. Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be \nmore realistic in your goals. \n5. Review of skills improved or new skills learned from doing the career investigation. \n \n \n                                                                                                                    3@3m(1 + 2(0/2)) \n",
+      "independentReadings": {
+        "root": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2017-full-source-census/census-root-frozen.json",
+        "rootSha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+        "rootFinding": "partial: item5 names review of skills but no developed evaluation",
+        "second": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2017-full-source-census/census-second-reader.json",
+        "secondSha256": "f62759f984d390cea2432c67741e61713bdd33f246a6e1b361e44fbffe1f21d0",
+        "secondFinding": "Model 5 names Review of skills improved or new skills learned from doing the career investigation, without a developed evaluation description like models 1–4. Preserve it and scope a last notice to the unprinted elaboration."
+      }
+    },
+    {
+      "packet": "2026-11-19-lcvp-five-partial-notices",
+      "before": {
+        "id": "lcvp-2017-cl-c5d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-1",
+        "conceptId": "recruitment-factors",
+        "level": "common",
+        "year": 2017,
+        "section": "C",
+        "questionRef": "2017 CL Section C Q5(d)",
+        "questionText": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+        "stem": "Businesses are committed to employing the best candidate for all their vacancies.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "response-1",
+            "kind": "criterion",
+            "verbatim": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Response 1 of 3. THREE distinct factors, original 3@3m(1+2). Keep the separate 1-mark and 2-mark components; no unprinted subdivision of the latter. Complete original guidance: Education/Qualifications, do they have the basic requirements for the job. | Relevent work experience | Personal traits such as confidence, committment,willing to learn on the job, hard- working/productive, shows initiative, honest/trustworthy, reliable. | Good communicator/ good personality, customer orientated employee, people person/ individuals need to be able to communicate with managers, other workers and customers. | Skill set, do they have the necessary skills/variety of skills to do the job | Team-player – teamwork is a major feature of any work place. Workers need to get on with other team members and also perform their assigned tasks.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "1m",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "2m",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "response-2",
+            "kind": "criterion",
+            "verbatim": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Response 2 of 3. THREE distinct factors, original 3@3m(1+2). Keep the separate 1-mark and 2-mark components; no unprinted subdivision of the latter. Complete original guidance: Education/Qualifications, do they have the basic requirements for the job. | Relevent work experience | Personal traits such as confidence, committment,willing to learn on the job, hard- working/productive, shows initiative, honest/trustworthy, reliable. | Good communicator/ good personality, customer orientated employee, people person/ individuals need to be able to communicate with managers, other workers and customers. | Skill set, do they have the necessary skills/variety of skills to do the job | Team-player – teamwork is a major feature of any work place. Workers need to get on with other team members and also perform their assigned tasks.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "1m",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "2m",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "response-3",
+            "kind": "criterion",
+            "verbatim": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Response 3 of 3. THREE distinct factors, original 3@3m(1+2). Keep the separate 1-mark and 2-mark components; no unprinted subdivision of the latter. Complete original guidance: Education/Qualifications, do they have the basic requirements for the job. | Relevent work experience | Personal traits such as confidence, committment,willing to learn on the job, hard- working/productive, shows initiative, honest/trustworthy, reliable. | Good communicator/ good personality, customer orientated employee, people person/ individuals need to be able to communicate with managers, other workers and customers. | Skill set, do they have the necessary skills/variety of skills to do the job | Team-player – teamwork is a major feature of any work place. Workers need to get on with other team members and also perform their assigned tasks.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "1m",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "2m",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2017 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            28
+          ],
+          "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2017-cl-c5d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-1",
+          "conceptId": "recruitment-factors",
+          "level": "common",
+          "year": 2017,
+          "section": "C",
+          "questionRef": "2017 CL Section C Q5(d)",
+          "questionText": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+          "stem": "Businesses are committed to employing the best candidate for all their vacancies.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 9,
+          "rows": [
+            {
+              "id": "response-1",
+              "kind": "criterion",
+              "verbatim": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Response 1 of 3. THREE distinct factors, original 3@3m(1+2). Keep the separate 1-mark and 2-mark components; no unprinted subdivision of the latter. Complete original guidance: Education/Qualifications, do they have the basic requirements for the job. | Relevent work experience | Personal traits such as confidence, committment,willing to learn on the job, hard- working/productive, shows initiative, honest/trustworthy, reliable. | Good communicator/ good personality, customer orientated employee, people person/ individuals need to be able to communicate with managers, other workers and customers. | Skill set, do they have the necessary skills/variety of skills to do the job | Team-player – teamwork is a major feature of any work place. Workers need to get on with other team members and also perform their assigned tasks.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "1m",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "2m",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "response-2",
+              "kind": "criterion",
+              "verbatim": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Response 2 of 3. THREE distinct factors, original 3@3m(1+2). Keep the separate 1-mark and 2-mark components; no unprinted subdivision of the latter. Complete original guidance: Education/Qualifications, do they have the basic requirements for the job. | Relevent work experience | Personal traits such as confidence, committment,willing to learn on the job, hard- working/productive, shows initiative, honest/trustworthy, reliable. | Good communicator/ good personality, customer orientated employee, people person/ individuals need to be able to communicate with managers, other workers and customers. | Skill set, do they have the necessary skills/variety of skills to do the job | Team-player – teamwork is a major feature of any work place. Workers need to get on with other team members and also perform their assigned tasks.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "1m",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "2m",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "response-3",
+              "kind": "criterion",
+              "verbatim": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Response 3 of 3. THREE distinct factors, original 3@3m(1+2). Keep the separate 1-mark and 2-mark components; no unprinted subdivision of the latter. Complete original guidance: Education/Qualifications, do they have the basic requirements for the job. | Relevent work experience | Personal traits such as confidence, committment,willing to learn on the job, hard- working/productive, shows initiative, honest/trustworthy, reliable. | Good communicator/ good personality, customer orientated employee, people person/ individuals need to be able to communicate with managers, other workers and customers. | Skill set, do they have the necessary skills/variety of skills to do the job | Team-player – teamwork is a major feature of any work place. Workers need to get on with other team members and also perform their assigned tasks.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "1m",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "2m",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: model 2 prints “Relevent work experience” without the requested detailed description. Keep that exact source wording, every other model and the original nine marks. This notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2017 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              28
+            ],
+            "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Notice scope: model 2 prints “Relevent work experience” without the requested detailed description. Keep that exact source wording, every other model and the original nine marks. This notice adds no marks.",
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        13,
+        14
+      ],
+      "schemePrintedPages": [
+        11,
+        12
+      ],
+      "sourceImages": [
+        "evidence/2017-paper-07.png",
+        "evidence/2017-scheme-04.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 13\n11 \n5. Develops a sense of ownership in tasks, the responsibility is shared so no one person is under \ntoo much pressure. \n6. Work gets done faster, more work is done as more than one person is working on the task. \n7. Students can develop new friendships with students they haven’t interacted with before. \n8. Communication/interpersonal skills are improved. \n3 @ 2m(1+1) \nQ.5 Businesses are committed to employing the best candidates for all their vacancies. \n  \n \n(a) \nWhat does having a good work ethic and being a responsible employee mean?                  4 marks \n \nBeing hardworking/reliable/trustworthy/diligent/you can be trusted to do your work to a high \nstandard/committed to the organisation  \n \n2m + 2m \n(b) \nList the benefits that are brought to a business when employees have a good work ethic. 6 marks \n \n1. Increased profits as sales will increase. \n2. Staff will turn up on time. \n3. Reputation of business will improve. \n4. Output can improve/productivity/quality of work. \n5. They may win prizes which will improve reputation/win awards. \n6. Good place to work which means employees will not move on. \n7. Good industrial relations/low absenteeism. \n8. Less supervision/can be trusted. \n \n \n \n \n \n \n6@1m \n \n(c) \nList six pieces of information that should be included in a contract of employment given to a new \nemployee. \n \n \n6 marks \n \n1. Details of employer & employee clearly stated. \n2. The contract should show the start date or duration of contract for employees. \n3. Pay-  It shows details on wages/salary, how much should be paid/when payments are made/ the \nmethod of payment/overtime and bonus payments/pension. \n4. Holiday entitlements- no of day allowed/ when holidays can be taken. \n5. Sick leave entitlements - no of days/details on sick pay. \n6. Job description- The details of the job to be carried out/job title are clearly outlined/hours of \nwork. \n7. Code of conduct/grievance procedure e.g. the individual who deals with complaints and how a \ncomplaint should be made. \n8. Details on statutory leave - parental leave/maternity leave. \n9. The employee & employer must sign the contract. \n \n6 @ 1m  \n (d) Describe in detail three important recruitment factors that employers look for in a potential \nemployee. \n9 Marks \n             \n1. Education/Qualifications, do they have the basic requirements for the job. \n2. Relevent work experience \n3. Personal traits such as confidence, committment,willing to learn on the job, hard-\nworking/productive, shows initiative, honest/trustworthy, reliable.  \n4. Good communicator/ good personality, customer orientated employee, people person/ \nindividuals need to be able to communicate with managers, other workers and customers. \n5. Skill set, do they have the necessary skills/variety of skills to do the job \n\n\nScheme physical page 14\n12 \n6. Team-player – teamwork is a major feature of any work place.  Workers need to get on with \nother team members and also perform their assigned tasks. \n3 @3m(1 + 2) \n \nQ.6  Your class is planning to organise a career exhibition evening in your school. \n              \n \n \n (a) Why have a career exhibition? \n2 marks \n \n1. To inform students about the opportunities available to them to further their \nstudies/careers/all information in the one place.  \n2. The class get experience of organising an event. \n3. Teamwork skills are put into action. \n4. They can build relationships with colleges. Helps with CAO applications. \n5. To enable them to prepare a portfolio item.  \n \n \n \n \n \n \n \n \n \n                                                                              2 @1m each  \n(b) Set out, under three headings, a plan to organise a careers exhibition. \n6 marks \n \n1. Aims/Objectives \n2. Research Methods \n3. Analysis of Research \n4. Action Steps \n5. Schedule of Time  \n \n \n \n \nany two valid points under three headings \n6. Schedule of Costs \n \n \n \n \nno marks for headings. \n \n7. Evaluation Methods                                                                                             3 @ 2m(1+1)  \n \n(c) \nOutline four challenges you and your class might encounter when organising the night. \n8 marks \n  \n1. Financing the exhibition, where will the money required to run/set-up the exhibition come \nfrom? \n2. Teamwork within the class, is everyone doing their jobs on time? \n3. Organising/confirmation  of exhibitors/speakers. Delays in colleges or employers confirming \ntheir attendance, so you do not know who will be in attendance. Exhibitors pulling out at the \nlast minute.   \n4. Marketing the event. \n5. Location/ Venue/ Parking issues \n6. Health and Safety issues \n7. Finding suitable resources. e.g. tables, chairs, display stands etc. \n \n \n \n \n \n \n       \n \n \n \n \n \n \n        4 @ 2m (1+1)  \n \n  \n(d) Describe three ways the success of the careers exhibition night could be measured. \n \n \n9 marks \n \n1. Class discussion: Review how the class worked together to organise the exhibition.  \nWere there any issues prior to the event and on the night. \n2. Questionnaire to students: did they meet a large number of exhibitors and were \narrangements satisfactory for them. \n3. Feedback from Exhibitors/Principal/Teachers.  \n4. Were the aims objectives for the exhibition met: did the activity come in on \nbudget/were problems overcome easily. \n5. Large turnout to the exhibition. \n \n                                                                                                                                  3@3m (1+1+1) \n \n \n \nMethod +2 statements. \n",
+      "independentReadings": {
+        "root": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2017-full-source-census/census-root-frozen.json",
+        "rootSha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+        "rootFinding": "partial: item2 Relevant work experience has no detailed description",
+        "second": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2017-full-source-census/census-second-reader.json",
+        "secondSha256": "f62759f984d390cea2432c67741e61713bdd33f246a6e1b361e44fbffe1f21d0",
+        "secondFinding": "Option2 prints only Relevent work experience, with no detailed description. Retain this source spelling and scope a last notice to the unprinted detail."
+      }
+    }
+  ],
+  "filings": {
+    "lcvp-2017-cl-c1a": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2017-cl-c1a-2": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2017-cl-c3a": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2017-cl-c3a-2": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2017-cl-c1b": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2017-cl-c1b-2": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2017-cl-c1d": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2017-cl-c5d": [
+      [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "r2"
+    ]
+  },
+  "sourceBindings": [
+    {
+      "cardId": "lcvp-2017-cl-c1a",
+      "beforeId": "lcvp-2017-cl-c1a",
+      "year": 2017,
+      "paperFileid": "LC462CLPO00EV.pdf",
+      "n": "12",
+      "answerMap": "scripts/paper-trail/answers/2017/LC462CLPO00EV.pdf.json",
+      "paperPages": [
+        14
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        14,
+        15,
+        16
+      ],
+      "expectedSchemePages": [
+        9
+      ],
+      "mapSchemePages": [
+        9
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2017-cl-c1a-2",
+      "beforeId": "lcvp-2017-cl-c1a",
+      "year": 2017,
+      "paperFileid": "LC462CLPO00EV.pdf",
+      "n": "12",
+      "answerMap": "scripts/paper-trail/answers/2017/LC462CLPO00EV.pdf.json",
+      "paperPages": [
+        14
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        14,
+        15,
+        16
+      ],
+      "expectedSchemePages": [
+        9
+      ],
+      "mapSchemePages": [
+        9
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2017-cl-c1b",
+      "beforeId": "lcvp-2017-cl-c1b",
+      "year": 2017,
+      "paperFileid": "LC462CLPO00EV.pdf",
+      "n": "12",
+      "answerMap": "scripts/paper-trail/answers/2017/LC462CLPO00EV.pdf.json",
+      "paperPages": [
+        14,
+        15
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        14,
+        15,
+        16
+      ],
+      "expectedSchemePages": [
+        9
+      ],
+      "mapSchemePages": [
+        9
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2017-cl-c1b-2",
+      "beforeId": "lcvp-2017-cl-c1b",
+      "year": 2017,
+      "paperFileid": "LC462CLPO00EV.pdf",
+      "n": "12",
+      "answerMap": "scripts/paper-trail/answers/2017/LC462CLPO00EV.pdf.json",
+      "paperPages": [
+        14,
+        15
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        14,
+        15,
+        16
+      ],
+      "expectedSchemePages": [
+        9
+      ],
+      "mapSchemePages": [
+        9
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2017-cl-c3a",
+      "beforeId": "lcvp-2017-cl-c3a",
+      "year": 2017,
+      "paperFileid": "LC462CLPO00EV.pdf",
+      "n": "14",
+      "answerMap": "scripts/paper-trail/answers/2017/LC462CLPO00EV.pdf.json",
+      "paperPages": [
+        20
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        20,
+        21,
+        22
+      ],
+      "expectedSchemePages": [
+        11
+      ],
+      "mapSchemePages": [
+        11,
+        12
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2017-cl-c3a-2",
+      "beforeId": "lcvp-2017-cl-c3a",
+      "year": 2017,
+      "paperFileid": "LC462CLPO00EV.pdf",
+      "n": "14",
+      "answerMap": "scripts/paper-trail/answers/2017/LC462CLPO00EV.pdf.json",
+      "paperPages": [
+        20
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        20,
+        21,
+        22
+      ],
+      "expectedSchemePages": [
+        11
+      ],
+      "mapSchemePages": [
+        11,
+        12
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2017-cl-c1d",
+      "beforeId": "lcvp-2017-cl-c1d",
+      "year": 2017,
+      "paperFileid": "LC462CLPO00EV.pdf",
+      "n": "12",
+      "answerMap": "scripts/paper-trail/answers/2017/LC462CLPO00EV.pdf.json",
+      "paperPages": [
+        16
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        14,
+        15,
+        16
+      ],
+      "expectedSchemePages": [
+        9
+      ],
+      "mapSchemePages": [
+        9
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2017-cl-c5d",
+      "beforeId": "lcvp-2017-cl-c5d",
+      "year": 2017,
+      "paperFileid": "LC462CLPO00EV.pdf",
+      "n": "16",
+      "answerMap": "scripts/paper-trail/answers/2017/LC462CLPO00EV.pdf.json",
+      "paperPages": [
+        28
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        26,
+        27,
+        28
+      ],
+      "expectedSchemePages": [
+        13,
+        14
+      ],
+      "mapSchemePages": [
+        13,
+        14
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-job-seeking-skills"
+        ],
+        "r2"
+      ]
+    }
+  ],
+  "appliedToApplication": false
+}

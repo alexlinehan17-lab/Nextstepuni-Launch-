@@ -1,0 +1,8 @@
+{
+  "recordedAt": "2026-11-29T17:32:35.852788+00:00",
+  "commandUsedHeavyWrapper": true,
+  "power": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=7209059)\t100%; discharging; 10:45 remaining present: true\n",
+  "generatorStarted": false,
+  "reason": "The existing AC-power assertion stopped before the generator; no builder pass or failure of these cards is claimed.",
+  "sourceInputsPrepared": true
+}

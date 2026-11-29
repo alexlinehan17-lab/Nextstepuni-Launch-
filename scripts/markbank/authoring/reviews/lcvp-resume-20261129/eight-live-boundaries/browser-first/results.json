@@ -1,0 +1,2900 @@
+{
+  "selected": [
+    "lcvp-2015-cl-c1a",
+    "lcvp-2015-cl-c1a-2",
+    "lcvp-2016-cl-b2a",
+    "lcvp-2016-cl-b2aii",
+    "lcvp-2017-cl-a5",
+    "lcvp-2017-cl-a5-2",
+    "lcvp-2017-cl-c4a",
+    "lcvp-2017-cl-c4a-2",
+    "lcvp-2018-cl-c1d",
+    "lcvp-2018-cl-c1d-2",
+    "lcvp-2018-cl-c1d-3",
+    "lcvp-2021-cl-a6i",
+    "lcvp-2021-cl-a6i-2",
+    "lcvp-2025-cl-b3ii",
+    "lcvp-2025-cl-b3ii-2",
+    "lcvp-2025-cl-c6c",
+    "lcvp-2025-cl-c6c-2"
+  ],
+  "results": [
+    {
+      "id": "lcvp-2015-cl-c1a",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-an-enterprise-activity&year=2015&level=common&q=12",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Activity name. Original criterion: Name. Practice scope: Activity name. Name 2m has no internal 1-mark split. 0 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2015-cl-c1a",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2015-cl-c1a-2",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Activity outline. Original criterion: Outline of activity. Practice scope: Activity outline. Original Outline of activity 2m (1+1). Use the same named activity; no personal example is invented. 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2015-cl-c1a-2",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2016-cl-b2a",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        8
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-voluntarycommunity-enterprises&year=2016&level=common&q=10",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2016-cl-b2a",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2016-cl-b2aii",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        8
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "Give two benefits to this stakeholder of becoming involved with the committee. 0m of 4m The scheme gives marks for 2 distinct benefits at 2 marks each, in printed 1 + 1 components (2 @ 2m). Keep the same chosen stakeholder for both parts. The original scheme also says: (If not linked; mark both and disallow the lower mark) Apply that printed instruction manually when assessing the original linked response. These practice cards record each part separately; no deduction across cards is calculated.",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "benefits",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "benefits",
+          "partId": "response-2",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 4,
+      "grade": {
+        "cardId": "lcvp-2016-cl-b2aii",
+        "grade": "got",
+        "marksClaimed": 4,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-a5",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        4,
+        5
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-audio-visual&year=2017&level=common&q=5",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 1,
+      "grade": {
+        "cardId": "lcvp-2017-cl-a5",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-a5-2",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        4,
+        5
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2017-cl-a5-2",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-c4a",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        23
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-business-enterprises&year=2017&level=common&q=15",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Business name. Original criterion: Name. Practice scope: Business name. 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 1,
+      "grade": {
+        "cardId": "lcvp-2017-cl-c4a",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-c4a-2",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        23
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2017-cl-c4a-2",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2018-cl-c1d",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        18
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-enterprise-skills&year=2018&level=common&q=12",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2018-cl-c1d",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2018-cl-c1d-2",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        18
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2018-cl-c1d-2",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2018-cl-c1d-3",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        18
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2018-cl-c1d-3",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2021-cl-a6i",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        6
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-1-job-seeking-skills&year=2021&level=common&q=6",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "one skill Practice scope: Skill. ONE skill, name1 + explanation1; keep the explanation tied to Mark’s interview. Complete original skill pool: Communication | Organisation | Planning | Research | Teamwork | Problem solving | Leadership | Ability to work under pressure. | 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "skill",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2021-cl-a6i",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2021-cl-a6i-2",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        6
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "one quality Practice scope: Quality. ONE quality, name1 + explanation1; both skill and quality are required. Complete original quality pool: Honest | Flexible | Friendly | Hardworking | Patient | Motivated | Takes initiative | Dependable 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "quality",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2021-cl-a6i-2",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-b3ii",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        9
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-voluntarycommunity-enterprises&year=2025&level=common&q=11",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Suggestion Practice scope: Suggestion. Choose ONE specific suggestion and develop the same suggestion in the action plan. Original models: Reduction in traffic congestion | Becoming an age friendly town | Organising events/festivals | Active Travel promotion/ pedestrian/cycle friendly/infrastructure improvements | Promotes local businesses-Introducing a town voucher scheme | Enhanced public places | Attracting businesses/residents to vacant properties | Relocate the schools outside the town | Et",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "suggestion",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 1,
+      "grade": {
+        "cardId": "lcvp-2025-cl-b3ii",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-b3ii-2",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        9
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. 0m of 5m Practice scope: Action Plan. Original criterion: Action Plan. Practice scope: Action Plan. Five CONTENT points, 5 @ 1m; NO MARKS FOR HEADINGS. Original scaffold: Aims/Objectives | Research methods | Analysis of research | Resources/action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none is invented. Response 1 0 1 Response 2 0 1 Response 3 0 1 Response 4 0 1 Response 5 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-3",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-4",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-5",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 5,
+      "grade": {
+        "cardId": "lcvp-2025-cl-b3ii-2",
+        "grade": "got",
+        "marksClaimed": 5,
+        "marksAvailable": 5
+      },
+      "printedMarks": 5,
+      "expectedNumericMarks": 5,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-c6c",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        32
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-business-enterprises&year=2025&level=common&q=17",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Advantages 0m of 4m Practice scope: Advantages. TWO advantages are required, each 2 marks (1+1); they cannot replace either required disadvantage. Complete original pool: Work life balance/flexible work schedules/time with family/increased employee satisfaction/reducing commute times/distractions of a busy work place | Easy to communicate with the office/customers/suppliers/video conferencing tools/regardless of location | Ease of collaboration remotely/online collaboration platforms/google docs",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "advantages",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "advantages",
+          "partId": "response-2",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 4,
+      "grade": {
+        "cardId": "lcvp-2025-cl-c6c",
+        "grade": "got",
+        "marksClaimed": 4,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-c6c-2",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        32
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Disadvantages 0m of 4m Practice scope: Disadvantages. TWO disadvantages are required, each 2 marks (1+1); they cannot replace either required advantage. Complete original pool: Reliance on internet stability/glitches | Reliance on equipment e.g. laptop/printer/workstation | Cybersecurity risks e.g. hacking | Always available leading to inability to switch off/overworked employee/lead to burn out/stress | Distractions and lack of focus/other household activities compete for attention/difficult to",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "disadvantages",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "disadvantages",
+          "partId": "response-2",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 4,
+      "grade": {
+        "cardId": "lcvp-2025-cl-c6c-2",
+        "grade": "got",
+        "marksClaimed": 4,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2015-cl-c1a",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-an-enterprise-activity&year=2015&level=common&q=12",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Activity name. Original criterion: Name. Practice scope: Activity name. Name 2m has no internal 1-mark split. 0 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "unprinted-answer",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2015-cl-c1a",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2015-cl-c1a-2",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Activity outline. Original criterion: Outline of activity. Practice scope: Activity outline. Original Outline of activity 2m (1+1). Use the same named activity; no personal example is invented. 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "unprinted-answer",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2015-cl-c1a-2",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2016-cl-b2a",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        8
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-voluntarycommunity-enterprises&year=2016&level=common&q=10",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2016-cl-b2a",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2016-cl-b2aii",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        8
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "Give two benefits to this stakeholder of becoming involved with the committee. 0m of 4m The scheme gives marks for 2 distinct benefits at 2 marks each, in printed 1 + 1 components (2 @ 2m). Keep the same chosen stakeholder for both parts. The original scheme also says: (If not linked; mark both and disallow the lower mark) Apply that printed instruction manually when assessing the original linked response. These practice cards record each part separately; no deduction across cards is calculated.",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "benefits",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "benefits",
+          "partId": "response-2",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "independentComponentZeroed": {
+        "rowId": "benefits",
+        "partId": "response-1",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2016-cl-b2aii",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-a5",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        4,
+        5
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-audio-visual&year=2017&level=common&q=5",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 1,
+      "grade": {
+        "cardId": "lcvp-2017-cl-a5",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-a5-2",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        4,
+        5
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2017-cl-a5-2",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-c4a",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        23
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-business-enterprises&year=2017&level=common&q=15",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Business name. Original criterion: Name. Practice scope: Business name. 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "unprinted-answer",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2017-cl-c4a",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-c4a-2",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        23
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2017-cl-c4a-2",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2018-cl-c1d",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        18
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-enterprise-skills&year=2018&level=common&q=12",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2018-cl-c1d",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2018-cl-c1d-2",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        18
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2018-cl-c1d-2",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2018-cl-c1d-3",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        18
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2018-cl-c1d-3",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2021-cl-a6i",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        6
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-1-job-seeking-skills&year=2021&level=common&q=6",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "one skill Practice scope: Skill. ONE skill, name1 + explanation1; keep the explanation tied to Mark’s interview. Complete original skill pool: Communication | Organisation | Planning | Research | Teamwork | Problem solving | Leadership | Ability to work under pressure. | 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "skill",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "skill",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2021-cl-a6i",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2021-cl-a6i-2",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        6
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "one quality Practice scope: Quality. ONE quality, name1 + explanation1; both skill and quality are required. Complete original quality pool: Honest | Flexible | Friendly | Hardworking | Patient | Motivated | Takes initiative | Dependable 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "quality",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "quality",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2021-cl-a6i-2",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-b3ii",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        9
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-voluntarycommunity-enterprises&year=2025&level=common&q=11",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Suggestion Practice scope: Suggestion. Choose ONE specific suggestion and develop the same suggestion in the action plan. Original models: Reduction in traffic congestion | Becoming an age friendly town | Organising events/festivals | Active Travel promotion/ pedestrian/cycle friendly/infrastructure improvements | Promotes local businesses-Introducing a town voucher scheme | Enhanced public places | Attracting businesses/residents to vacant properties | Relocate the schools outside the town | Et",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "suggestion",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "suggestion",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2025-cl-b3ii",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-b3ii-2",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        9
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. 0m of 5m Practice scope: Action Plan. Original criterion: Action Plan. Practice scope: Action Plan. Five CONTENT points, 5 @ 1m; NO MARKS FOR HEADINGS. Original scaffold: Aims/Objectives | Research methods | Analysis of research | Resources/action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none is invented. Response 1 0 1 Response 2 0 1 Response 3 0 1 Response 4 0 1 Response 5 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-3",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-4",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-5",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 4,
+      "independentComponentZeroed": {
+        "rowId": "unprinted-answer",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2025-cl-b3ii-2",
+        "grade": "got",
+        "marksClaimed": 4,
+        "marksAvailable": 5
+      },
+      "printedMarks": 5,
+      "expectedNumericMarks": 5,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-c6c",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        32
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-business-enterprises&year=2025&level=common&q=17",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Advantages 0m of 4m Practice scope: Advantages. TWO advantages are required, each 2 marks (1+1); they cannot replace either required disadvantage. Complete original pool: Work life balance/flexible work schedules/time with family/increased employee satisfaction/reducing commute times/distractions of a busy work place | Easy to communicate with the office/customers/suppliers/video conferencing tools/regardless of location | Ease of collaboration remotely/online collaboration platforms/google docs",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "advantages",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "advantages",
+          "partId": "response-2",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "independentComponentZeroed": {
+        "rowId": "advantages",
+        "partId": "response-1",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2025-cl-c6c",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-c6c-2",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        32
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Disadvantages 0m of 4m Practice scope: Disadvantages. TWO disadvantages are required, each 2 marks (1+1); they cannot replace either required advantage. Complete original pool: Reliance on internet stability/glitches | Reliance on equipment e.g. laptop/printer/workstation | Cybersecurity risks e.g. hacking | Always available leading to inability to switch off/overworked employee/lead to burn out/stress | Distractions and lack of focus/other household activities compete for attention/difficult to",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "disadvantages",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "disadvantages",
+          "partId": "response-2",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "independentComponentZeroed": {
+        "rowId": "disadvantages",
+        "partId": "response-1",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2025-cl-c6c-2",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2015-cl-c1a",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-an-enterprise-activity&year=2015&level=common&q=12",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Activity name. Original criterion: Name. Practice scope: Activity name. Name 2m has no internal 1-mark split. 0 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2015-cl-c1a",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2015-cl-c1a-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Activity outline. Original criterion: Outline of activity. Practice scope: Activity outline. Original Outline of activity 2m (1+1). Use the same named activity; no personal example is invented. 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2015-cl-c1a-2",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2016-cl-b2a",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        8
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-voluntarycommunity-enterprises&year=2016&level=common&q=10",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2016-cl-b2a",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2016-cl-b2aii",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        8
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "Give two benefits to this stakeholder of becoming involved with the committee. 0m of 4m The scheme gives marks for 2 distinct benefits at 2 marks each, in printed 1 + 1 components (2 @ 2m). Keep the same chosen stakeholder for both parts. The original scheme also says: (If not linked; mark both and disallow the lower mark) Apply that printed instruction manually when assessing the original linked response. These practice cards record each part separately; no deduction across cards is calculated.",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "benefits",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "benefits",
+          "partId": "response-2",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 4,
+      "grade": {
+        "cardId": "lcvp-2016-cl-b2aii",
+        "grade": "got",
+        "marksClaimed": 4,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-a5",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        4,
+        5
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-audio-visual&year=2017&level=common&q=5",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 1,
+      "grade": {
+        "cardId": "lcvp-2017-cl-a5",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-a5-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        4,
+        5
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2017-cl-a5-2",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-c4a",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        23
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-business-enterprises&year=2017&level=common&q=15",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Business name. Original criterion: Name. Practice scope: Business name. 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 1,
+      "grade": {
+        "cardId": "lcvp-2017-cl-c4a",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-c4a-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        23
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2017-cl-c4a-2",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2018-cl-c1d",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        18
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-enterprise-skills&year=2018&level=common&q=12",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2018-cl-c1d",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2018-cl-c1d-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        18
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2018-cl-c1d-2",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2018-cl-c1d-3",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        18
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2018-cl-c1d-3",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2021-cl-a6i",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        6
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-1-job-seeking-skills&year=2021&level=common&q=6",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "one skill Practice scope: Skill. ONE skill, name1 + explanation1; keep the explanation tied to Mark’s interview. Complete original skill pool: Communication | Organisation | Planning | Research | Teamwork | Problem solving | Leadership | Ability to work under pressure. | 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "skill",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2021-cl-a6i",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2021-cl-a6i-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        6
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "one quality Practice scope: Quality. ONE quality, name1 + explanation1; both skill and quality are required. Complete original quality pool: Honest | Flexible | Friendly | Hardworking | Patient | Motivated | Takes initiative | Dependable 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "quality",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2021-cl-a6i-2",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-b3ii",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        9
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-voluntarycommunity-enterprises&year=2025&level=common&q=11",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Suggestion Practice scope: Suggestion. Choose ONE specific suggestion and develop the same suggestion in the action plan. Original models: Reduction in traffic congestion | Becoming an age friendly town | Organising events/festivals | Active Travel promotion/ pedestrian/cycle friendly/infrastructure improvements | Promotes local businesses-Introducing a town voucher scheme | Enhanced public places | Attracting businesses/residents to vacant properties | Relocate the schools outside the town | Et",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "suggestion",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 1,
+      "grade": {
+        "cardId": "lcvp-2025-cl-b3ii",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-b3ii-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        9
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. 0m of 5m Practice scope: Action Plan. Original criterion: Action Plan. Practice scope: Action Plan. Five CONTENT points, 5 @ 1m; NO MARKS FOR HEADINGS. Original scaffold: Aims/Objectives | Research methods | Analysis of research | Resources/action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none is invented. Response 1 0 1 Response 2 0 1 Response 3 0 1 Response 4 0 1 Response 5 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-3",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-4",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-5",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 5,
+      "grade": {
+        "cardId": "lcvp-2025-cl-b3ii-2",
+        "grade": "got",
+        "marksClaimed": 5,
+        "marksAvailable": 5
+      },
+      "printedMarks": 5,
+      "expectedNumericMarks": 5,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-c6c",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        32
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-business-enterprises&year=2025&level=common&q=17",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Advantages 0m of 4m Practice scope: Advantages. TWO advantages are required, each 2 marks (1+1); they cannot replace either required disadvantage. Complete original pool: Work life balance/flexible work schedules/time with family/increased employee satisfaction/reducing commute times/distractions of a busy work place | Easy to communicate with the office/customers/suppliers/video conferencing tools/regardless of location | Ease of collaboration remotely/online collaboration platforms/google docs",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "advantages",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "advantages",
+          "partId": "response-2",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 4,
+      "grade": {
+        "cardId": "lcvp-2025-cl-c6c",
+        "grade": "got",
+        "marksClaimed": 4,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-c6c-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        32
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Disadvantages 0m of 4m Practice scope: Disadvantages. TWO disadvantages are required, each 2 marks (1+1); they cannot replace either required advantage. Complete original pool: Reliance on internet stability/glitches | Reliance on equipment e.g. laptop/printer/workstation | Cybersecurity risks e.g. hacking | Always available leading to inability to switch off/overworked employee/lead to burn out/stress | Distractions and lack of focus/other household activities compete for attention/difficult to",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "disadvantages",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "disadvantages",
+          "partId": "response-2",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 4,
+      "grade": {
+        "cardId": "lcvp-2025-cl-c6c-2",
+        "grade": "got",
+        "marksClaimed": 4,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2015-cl-c1a",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-an-enterprise-activity&year=2015&level=common&q=12",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Activity name. Original criterion: Name. Practice scope: Activity name. Name 2m has no internal 1-mark split. 0 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "unprinted-answer",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2015-cl-c1a",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2015-cl-c1a-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Activity outline. Original criterion: Outline of activity. Practice scope: Activity outline. Original Outline of activity 2m (1+1). Use the same named activity; no personal example is invented. 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "unprinted-answer",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2015-cl-c1a-2",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2016-cl-b2a",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        8
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-voluntarycommunity-enterprises&year=2016&level=common&q=10",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2016-cl-b2a",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2016-cl-b2aii",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        8
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "Give two benefits to this stakeholder of becoming involved with the committee. 0m of 4m The scheme gives marks for 2 distinct benefits at 2 marks each, in printed 1 + 1 components (2 @ 2m). Keep the same chosen stakeholder for both parts. The original scheme also says: (If not linked; mark both and disallow the lower mark) Apply that printed instruction manually when assessing the original linked response. These practice cards record each part separately; no deduction across cards is calculated.",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "benefits",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "benefits",
+          "partId": "response-2",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "independentComponentZeroed": {
+        "rowId": "benefits",
+        "partId": "response-1",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2016-cl-b2aii",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-a5",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        4,
+        5
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-audio-visual&year=2017&level=common&q=5",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 1,
+      "grade": {
+        "cardId": "lcvp-2017-cl-a5",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-a5-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        4,
+        5
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2017-cl-a5-2",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-c4a",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        23
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-business-enterprises&year=2017&level=common&q=15",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Business name. Original criterion: Name. Practice scope: Business name. 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "unprinted-answer",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2017-cl-c4a",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-c4a-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        23
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2017-cl-c4a-2",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2018-cl-c1d",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        18
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-enterprise-skills&year=2018&level=common&q=12",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2018-cl-c1d",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2018-cl-c1d-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        18
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2018-cl-c1d-2",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2018-cl-c1d-3",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        18
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2018-cl-c1d-3",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2021-cl-a6i",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        6
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-1-job-seeking-skills&year=2021&level=common&q=6",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "one skill Practice scope: Skill. ONE skill, name1 + explanation1; keep the explanation tied to Mark’s interview. Complete original skill pool: Communication | Organisation | Planning | Research | Teamwork | Problem solving | Leadership | Ability to work under pressure. | 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "skill",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "skill",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2021-cl-a6i",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2021-cl-a6i-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        6
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "one quality Practice scope: Quality. ONE quality, name1 + explanation1; both skill and quality are required. Complete original quality pool: Honest | Flexible | Friendly | Hardworking | Patient | Motivated | Takes initiative | Dependable 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "quality",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "quality",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2021-cl-a6i-2",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-b3ii",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        9
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-voluntarycommunity-enterprises&year=2025&level=common&q=11",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Suggestion Practice scope: Suggestion. Choose ONE specific suggestion and develop the same suggestion in the action plan. Original models: Reduction in traffic congestion | Becoming an age friendly town | Organising events/festivals | Active Travel promotion/ pedestrian/cycle friendly/infrastructure improvements | Promotes local businesses-Introducing a town voucher scheme | Enhanced public places | Attracting businesses/residents to vacant properties | Relocate the schools outside the town | Et",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "suggestion",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "suggestion",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2025-cl-b3ii",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-b3ii-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        9
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. 0m of 5m Practice scope: Action Plan. Original criterion: Action Plan. Practice scope: Action Plan. Five CONTENT points, 5 @ 1m; NO MARKS FOR HEADINGS. Original scaffold: Aims/Objectives | Research methods | Analysis of research | Resources/action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none is invented. Response 1 0 1 Response 2 0 1 Response 3 0 1 Response 4 0 1 Response 5 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-3",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-4",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-5",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 4,
+      "independentComponentZeroed": {
+        "rowId": "unprinted-answer",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2025-cl-b3ii-2",
+        "grade": "got",
+        "marksClaimed": 4,
+        "marksAvailable": 5
+      },
+      "printedMarks": 5,
+      "expectedNumericMarks": 5,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-c6c",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        32
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-business-enterprises&year=2025&level=common&q=17",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Advantages 0m of 4m Practice scope: Advantages. TWO advantages are required, each 2 marks (1+1); they cannot replace either required disadvantage. Complete original pool: Work life balance/flexible work schedules/time with family/increased employee satisfaction/reducing commute times/distractions of a busy work place | Easy to communicate with the office/customers/suppliers/video conferencing tools/regardless of location | Ease of collaboration remotely/online collaboration platforms/google docs",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "advantages",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "advantages",
+          "partId": "response-2",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "independentComponentZeroed": {
+        "rowId": "advantages",
+        "partId": "response-1",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2025-cl-c6c",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-c6c-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        32
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Disadvantages 0m of 4m Practice scope: Disadvantages. TWO disadvantages are required, each 2 marks (1+1); they cannot replace either required advantage. Complete original pool: Reliance on internet stability/glitches | Reliance on equipment e.g. laptop/printer/workstation | Cybersecurity risks e.g. hacking | Always available leading to inability to switch off/overworked employee/lead to burn out/stress | Distractions and lack of focus/other household activities compete for attention/difficult to",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "disadvantages",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "disadvantages",
+          "partId": "response-2",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "independentComponentZeroed": {
+        "rowId": "disadvantages",
+        "partId": "response-1",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2025-cl-c6c-2",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "originals": {
+    "paper-trail-corpus/exampapers/2015/LC462CLP000EV.pdf": "535d587fe354959c1a99a6155032a2931f6307095c09ed9701df0cff3d2f26e6",
+    "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+    "paper-trail-corpus/exampapers/2017/LC462CLPO00EV.pdf": "9a37c1d576ef1166a0343814c53d69ba9583d0bd0ac1ffbc22b1a712e56fca71",
+    "paper-trail-corpus/exampapers/2018/LC462CLP000EV.pdf": "3e7b2a2c14343b958d854641b637afca191a22ba6ae674e7d0fcfc81cd9c1276",
+    "paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+    "paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce"
+  },
+  "blocked": [
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2017/LC462CLP031EV.mp4",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2017/LC462CLP031EV.mp4",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2017/LC462CLP031EV.mp4",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2017/LC462CLP031EV.mp4",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2017/LC462CLP031EV.mp4",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2017/LC462CLP031EV.mp4",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2017/LC462CLP031EV.mp4",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2017/LC462CLP031EV.mp4",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+      "reason": "SEC access and recording downloads disabled for this check"
+    }
+  ],
+  "recordingPlaybackChecked": false,
+  "physicalDeviceChecked": false
+}

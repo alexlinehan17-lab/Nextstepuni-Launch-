@@ -1,0 +1,18 @@
+{
+  "askedAt": "2026-11-20T12:13:58.014111+00:00",
+  "requestTool": "functions.request_user_input_async",
+  "questionIndex": 0,
+  "status": "pending",
+  "proposal": "proposal.json",
+  "proposalSha256": "d72ff3f0a21f21ce08b109052ae99cee85a56727aad0e5aef8f5d429e43db73c",
+  "cards": "proposed-cards.json",
+  "cardsSha256": "de25f7e021a4e1d31cd993ed76c4cdd8a80f30f9f475f86c049e2904e3e7a633",
+  "reviewSha256": "190a9d19ab5efe81a4098b3149ec008115fd9d598f78b7e4c2cef19fc673acb3",
+  "sourceAndPreservationAudit": "second-reader-exact-audit.json",
+  "currentValidation": "validation-current.json",
+  "verifiedBackupReceipts": [
+    "codex-secure-20261118/codex-lcvp-split-delta-20261120-121152-part1.json",
+    "codex-secure-20261118/codex-lcvp-split-delta-20261120-121152-part2.json"
+  ],
+  "applied": false
+}

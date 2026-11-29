@@ -1,0 +1,15 @@
+{
+  "status": "awaiting Alex",
+  "liveCardChanges": 1,
+  "newCards": 1,
+  "preservedLiveId": "lcvp-2016-cl-b2a",
+  "preservedLiveConceptId": "linked-stakeholder-contributions-benefits",
+  "proposedNewId": "lcvp-2016-cl-b2aii",
+  "sourceMarks": [
+    2,
+    4
+  ],
+  "decision": "Approve the source-backed split of the live6-mark card into2-mark part(i) and4-mark part(ii), with the printed linkage instruction and manual assessment; no automated deduction across cards.",
+  "rootRequestedAt": "2026-11-19T15:10:34.779873+00:00",
+  "frozenProposedCardsFileSha256": "38c37598180fa8709258573e759a31acfd63c95108c2ec42ec2ce23553920617"
+}

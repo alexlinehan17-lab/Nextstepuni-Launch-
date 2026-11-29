@@ -1,0 +1,552 @@
+{
+  "frozenDraftCommit": "8166f87df23e23d7f6f363ee910d4ec3cb32a77b",
+  "frozenDraftPath": "docs/markbank/review/lcvp/2026-11-19/2011/candidate.json",
+  "frozenDraftSha256": "fa712f9f9970c683acaced3e58be644b26e497ef35ce5bd3130fdecd7e1eb085",
+  "observedMain": "e076bf0a6de1cc50a29fcf2a186b54e8586cfaf5",
+  "allDraftIdsAbsentFromMain": true,
+  "beforeDraftCards": 47,
+  "sourceAsksAndCorrectedCards": 45,
+  "offeredMarksBeforeAndAfter": 210,
+  "untouchedOtherDraftCards": 43,
+  "rule": "Final 19 November coordinator ruling: one state-and-explain instruction stays one card; internal 1+1 marks do not create another instruction.",
+  "changes": [
+    {
+      "before": [
+        {
+          "id": "lcvp-2011-cl-b1",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-0",
+          "conceptId": "b1-2011-source",
+          "level": "common",
+          "year": 2011,
+          "section": "B",
+          "questionRef": "2011 CL Section B Q1 — characteristics",
+          "questionText": "State three enterprising characteristics/skills shown by Sara.",
+          "stem": "SWEET DREAMS BY SARA Sara Ryan was always interested in cooking and baking. From a young age she made cakes and desserts for family and friends. Following her Leaving Certificate she did a catering course in the local Institute of Technology and three years later qualified with a Degree in Culinary Arts. She moved to Dublin where she got a job as an assistant chef in a top city centre restaurant. She impressed the head chef with her technical skills and positive attitude. Sara loved experimenting with ingredients and impressed the restaurant’s head chef with her exciting dessert recipes. She was quickly promoted to head pastry chef, with full responsibility for the dessert menu in the restaurant. After four years working in Dublin she decided to move home. She got a job as the head chef in a local restaurant. As head chef she had responsibility for setting the menus, ordering in ingredients, negotiating prices with suppliers and managing two assistant chefs. She really enjoyed the decision-making power of being head chef. However, this restaurant only opened between the months of March and October. During the winter months Sara kept busy. She enrolled on a web design course so that she could upskill herself. She supported herself by baking cakes for birthdays, weddings, christenings and other occasions for friends and neighbours. When the local town council started a farmers’ market on Saturday mornings Sara rented a stall where she sold a selection of baked goods. Her produce was hugely popular and she often sold everything within a few hours. Sara is considering asking the restaurant owner for the use of the restaurant premises for the following winter. She has prepared a Business Plan and has decided this is feasible. Her aim is to run a café from the premises during the day and use the kitchen to bake the ‘special occasion’ cakes in the evening. Sara believes that running a café during the winter months is a viable business idea. The town is the main shopping area for local people from the surrounding countryside. The local hotel ‘Annerly Hall’ is in the process of developing its spa facilities and is also planning a wedding fair in 2011. Besides the hotel there is no other place for local people to meet for lunch. She has also noticed that there is not much traditional tourism in the winter months. The area, like many others, is very popular with hiking and walking groups (see table). Sara is concerned that she does not have the relevant business experience to run the café and is considering approaching the local county enterprise board for support.\n\nActivities Engaged in by Domestic Holidaymakers (%)\nNational Parks — 2008: 26; 2009: 23\nWater Sports — 2008: 26; 2009: 27\nHouses Castles — 2008: 25; 2009: 24\nHiking Walking — 2008: 25; 2009: 21\nVisits to Spas — 2008: 20; 2009: 24\nGardens — 2008: 19; 2009: 20\nHeritage Interpretive Centres — 2008: 15; 2009: 21\nMuseums Art Galleries — 2008: 14; 2009: 14\nGolf — 2008: 11; 2009: 10\nSource: Fáilte Ireland 2009 State and explain three enterprising characteristics/skills shown by Sara.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "characteristics",
+              "kind": "anyN",
+              "verbatim": "State",
+              "marks": 3,
+              "openList": true,
+              "group": {
+                "claimMax": 3,
+                "perOption": 1,
+                "options": [
+                  "Innovative/Creative",
+                  "Motivated",
+                  "Realistic",
+                  "Risktaker",
+                  "Decisive",
+                  "Flexible",
+                  "Hardworking"
+                ]
+              },
+              "contextNote": " Complete printed support notes and allocation: 1. Innovative/Creative: She has come up with new ideas or found ways to improve existing ideas. 2. Motivated: She is a self starter/enthuastic to get going. She wants to give herself personal satisfaction. 3. Realistic: She knows what needs to be done without being too overly ambitious. 4. Risktaker: She is willing to set up on her own and is willing to manage the risks both personal and financial. 5. Decisive: She is good at making decisions. She makes them quickly and definitely. 6. Flexible: She is willing to change her career path as the need arises. 7. Hardworking: She is willing to put in a huge effort/hours/work. 3 @ 2m (1 + 1) 1m for stating +1m for description No repetition"
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2011 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Sweet Dreams by Sara — complete case and table",
+            "pages": [
+              8
+            ],
+            "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                9
+              ],
+              "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        },
+        {
+          "id": "lcvp-2011-cl-b1-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-0",
+          "conceptId": "b1-2011-source-second-ask",
+          "level": "common",
+          "year": 2011,
+          "section": "B",
+          "questionRef": "2011 CL Section B Q1 — explanations",
+          "questionText": "explain three enterprising characteristics/skills shown by Sara.",
+          "stem": "SWEET DREAMS BY SARA Sara Ryan was always interested in cooking and baking. From a young age she made cakes and desserts for family and friends. Following her Leaving Certificate she did a catering course in the local Institute of Technology and three years later qualified with a Degree in Culinary Arts. She moved to Dublin where she got a job as an assistant chef in a top city centre restaurant. She impressed the head chef with her technical skills and positive attitude. Sara loved experimenting with ingredients and impressed the restaurant’s head chef with her exciting dessert recipes. She was quickly promoted to head pastry chef, with full responsibility for the dessert menu in the restaurant. After four years working in Dublin she decided to move home. She got a job as the head chef in a local restaurant. As head chef she had responsibility for setting the menus, ordering in ingredients, negotiating prices with suppliers and managing two assistant chefs. She really enjoyed the decision-making power of being head chef. However, this restaurant only opened between the months of March and October. During the winter months Sara kept busy. She enrolled on a web design course so that she could upskill herself. She supported herself by baking cakes for birthdays, weddings, christenings and other occasions for friends and neighbours. When the local town council started a farmers’ market on Saturday mornings Sara rented a stall where she sold a selection of baked goods. Her produce was hugely popular and she often sold everything within a few hours. Sara is considering asking the restaurant owner for the use of the restaurant premises for the following winter. She has prepared a Business Plan and has decided this is feasible. Her aim is to run a café from the premises during the day and use the kitchen to bake the ‘special occasion’ cakes in the evening. Sara believes that running a café during the winter months is a viable business idea. The town is the main shopping area for local people from the surrounding countryside. The local hotel ‘Annerly Hall’ is in the process of developing its spa facilities and is also planning a wedding fair in 2011. Besides the hotel there is no other place for local people to meet for lunch. She has also noticed that there is not much traditional tourism in the winter months. The area, like many others, is very popular with hiking and walking groups (see table). Sara is concerned that she does not have the relevant business experience to run the café and is considering approaching the local county enterprise board for support.\n\nActivities Engaged in by Domestic Holidaymakers (%)\nNational Parks — 2008: 26; 2009: 23\nWater Sports — 2008: 26; 2009: 27\nHouses Castles — 2008: 25; 2009: 24\nHiking Walking — 2008: 25; 2009: 21\nVisits to Spas — 2008: 20; 2009: 24\nGardens — 2008: 19; 2009: 20\nHeritage Interpretive Centres — 2008: 15; 2009: 21\nMuseums Art Galleries — 2008: 14; 2009: 14\nGolf — 2008: 11; 2009: 10\nSource: Fáilte Ireland 2009 State and explain three enterprising characteristics/skills shown by Sara.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "descriptions",
+              "kind": "criterion",
+              "verbatim": "State and explain three enterprising characteristics/skills shown by Sara.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Explain the same three chosen characteristics. No repetition. Complete printed support notes and allocation: 1. Innovative/Creative: She has come up with new ideas or found ways to improve existing ideas. 2. Motivated: She is a self starter/enthuastic to get going. She wants to give herself personal satisfaction. 3. Realistic: She knows what needs to be done without being too overly ambitious. 4. Risktaker: She is willing to set up on her own and is willing to manage the risks both personal and financial. 5. Decisive: She is good at making decisions. She makes them quickly and definitely. 6. Flexible: She is willing to change her career path as the need arises. 7. Hardworking: She is willing to put in a huge effort/hours/work. 3 @ 2m (1 + 1) 1m for stating +1m for description No repetition",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2011 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Sweet Dreams by Sara — complete case and table",
+            "pages": [
+              8
+            ],
+            "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                9
+              ],
+              "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "after": {
+        "id": "lcvp-2011-cl-b1",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-0",
+        "conceptId": "b1-2011-source",
+        "level": "common",
+        "year": 2011,
+        "section": "B",
+        "questionRef": "2011 CL Section B Q1",
+        "questionText": "State and explain three enterprising characteristics/skills shown by Sara.",
+        "stem": "SWEET DREAMS BY SARA Sara Ryan was always interested in cooking and baking. From a young age she made cakes and desserts for family and friends. Following her Leaving Certificate she did a catering course in the local Institute of Technology and three years later qualified with a Degree in Culinary Arts. She moved to Dublin where she got a job as an assistant chef in a top city centre restaurant. She impressed the head chef with her technical skills and positive attitude. Sara loved experimenting with ingredients and impressed the restaurant’s head chef with her exciting dessert recipes. She was quickly promoted to head pastry chef, with full responsibility for the dessert menu in the restaurant. After four years working in Dublin she decided to move home. She got a job as the head chef in a local restaurant. As head chef she had responsibility for setting the menus, ordering in ingredients, negotiating prices with suppliers and managing two assistant chefs. She really enjoyed the decision-making power of being head chef. However, this restaurant only opened between the months of March and October. During the winter months Sara kept busy. She enrolled on a web design course so that she could upskill herself. She supported herself by baking cakes for birthdays, weddings, christenings and other occasions for friends and neighbours. When the local town council started a farmers’ market on Saturday mornings Sara rented a stall where she sold a selection of baked goods. Her produce was hugely popular and she often sold everything within a few hours. Sara is considering asking the restaurant owner for the use of the restaurant premises for the following winter. She has prepared a Business Plan and has decided this is feasible. Her aim is to run a café from the premises during the day and use the kitchen to bake the ‘special occasion’ cakes in the evening. Sara believes that running a café during the winter months is a viable business idea. The town is the main shopping area for local people from the surrounding countryside. The local hotel ‘Annerly Hall’ is in the process of developing its spa facilities and is also planning a wedding fair in 2011. Besides the hotel there is no other place for local people to meet for lunch. She has also noticed that there is not much traditional tourism in the winter months. The area, like many others, is very popular with hiking and walking groups (see table). Sara is concerned that she does not have the relevant business experience to run the café and is considering approaching the local county enterprise board for support.\n\nActivities Engaged in by Domestic Holidaymakers (%)\nNational Parks — 2008: 26; 2009: 23\nWater Sports — 2008: 26; 2009: 27\nHouses Castles — 2008: 25; 2009: 24\nHiking Walking — 2008: 25; 2009: 21\nVisits to Spas — 2008: 20; 2009: 24\nGardens — 2008: 19; 2009: 20\nHeritage Interpretive Centres — 2008: 15; 2009: 21\nMuseums Art Galleries — 2008: 14; 2009: 14\nGolf — 2008: 11; 2009: 10\nSource: Fáilte Ireland 2009 State and explain three enterprising characteristics/skills shown by Sara.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "characteristics",
+            "kind": "anyN",
+            "verbatim": "State",
+            "marks": 3,
+            "openList": true,
+            "group": {
+              "claimMax": 3,
+              "perOption": 1,
+              "options": [
+                "Innovative/Creative",
+                "Motivated",
+                "Realistic",
+                "Risktaker",
+                "Decisive",
+                "Flexible",
+                "Hardworking"
+              ]
+            },
+            "contextNote": " Complete printed support notes and allocation: 1. Innovative/Creative: She has come up with new ideas or found ways to improve existing ideas. 2. Motivated: She is a self starter/enthuastic to get going. She wants to give herself personal satisfaction. 3. Realistic: She knows what needs to be done without being too overly ambitious. 4. Risktaker: She is willing to set up on her own and is willing to manage the risks both personal and financial. 5. Decisive: She is good at making decisions. She makes them quickly and definitely. 6. Flexible: She is willing to change her career path as the need arises. 7. Hardworking: She is willing to put in a huge effort/hours/work. 3 @ 2m (1 + 1) 1m for stating +1m for description No repetition"
+          },
+          {
+            "id": "descriptions",
+            "kind": "criterion",
+            "verbatim": "State and explain three enterprising characteristics/skills shown by Sara.",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Explain the same three chosen characteristics. No repetition. Complete printed support notes and allocation: 1. Innovative/Creative: She has come up with new ideas or found ways to improve existing ideas. 2. Motivated: She is a self starter/enthuastic to get going. She wants to give herself personal satisfaction. 3. Realistic: She knows what needs to be done without being too overly ambitious. 4. Risktaker: She is willing to set up on her own and is willing to manage the risks both personal and financial. 5. Decisive: She is good at making decisions. She makes them quickly and definitely. 6. Flexible: She is willing to change her career path as the need arises. 7. Hardworking: She is willing to put in a huge effort/hours/work. 3 @ 2m (1 + 1) 1m for stating +1m for description No repetition",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2011 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Sweet Dreams by Sara — complete case and table",
+          "pages": [
+            8
+          ],
+          "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              9
+            ],
+            "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "paperPage": 9,
+      "schemePage": 7,
+      "liveIdsAffected": []
+    },
+    {
+      "before": [
+        {
+          "id": "lcvp-2011-cl-c1b",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c1b-2011-source",
+          "level": "common",
+          "year": 2011,
+          "section": "C",
+          "questionRef": "2011 CL Section C Q1(b) — characteristics",
+          "questionText": "State three qualities/skills relevant to this career.",
+          "stem": "A career investigation is helpful when making a career choice. Name the career you investigated as part of your LCVP Link Modules. State and explain three qualities/skills relevant to this career.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "characteristics",
+              "kind": "criterion",
+              "verbatim": "State",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Three distinct skills, one mark each. The three printed examples end with Etc.; they are examples rather than three compulsory answers. Complete printed support notes and allocation: 1. Teamwork skills 2. Communication skills 3. Confidence Etc. State 1m Explain 1m 3 @ 2m (1 +1)",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2011 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              14
+            ],
+            "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2011-cl-c1b-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c1b-2011-source-second-ask",
+          "level": "common",
+          "year": 2011,
+          "section": "C",
+          "questionRef": "2011 CL Section C Q1(b) — explanations",
+          "questionText": "explain three qualities/skills relevant to this career.",
+          "stem": "A career investigation is helpful when making a career choice. Name the career you investigated as part of your LCVP Link Modules. State and explain three qualities/skills relevant to this career.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Explain the same three chosen characteristics. No repetition. Complete printed support notes and allocation: 1. Teamwork skills 2. Communication skills 3. Confidence Etc. State 1m Explain 1m 3 @ 2m (1 +1)",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ],
+              "unprinted": true
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2011 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              14
+            ],
+            "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "after": {
+        "id": "lcvp-2011-cl-c1b",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "c1b-2011-source",
+        "level": "common",
+        "year": 2011,
+        "section": "C",
+        "questionRef": "2011 CL Section C Q1(b)",
+        "questionText": "State and explain three qualities/skills relevant to this career.",
+        "stem": "A career investigation is helpful when making a career choice. Name the career you investigated as part of your LCVP Link Modules. State and explain three qualities/skills relevant to this career.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "characteristics",
+            "kind": "criterion",
+            "verbatim": "State",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Three distinct skills, one mark each. The three printed examples end with Etc.; they are examples rather than three compulsory answers. Complete printed support notes and allocation: 1. Teamwork skills 2. Communication skills 3. Confidence Etc. State 1m Explain 1m 3 @ 2m (1 +1)",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "unprinted-answer",
+            "kind": "criterion",
+            "verbatim": "The scheme prints no answer for this part.",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Explain the same three chosen characteristics. No repetition. Complete printed support notes and allocation: 1. Teamwork skills 2. Communication skills 3. Confidence Etc. State 1m Explain 1m 3 @ 2m (1 +1)",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ],
+            "unprinted": true
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2011 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            14
+          ],
+          "attribution": "SEC LCVP Link Modules 2011 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "paperPage": 14,
+      "schemePage": 11,
+      "liveIdsAffected": []
+    }
+  ],
+  "appliedToApplication": false,
+  "limits": [
+    "Source-input correction only; generator, browser and source-route checks remain.",
+    "No live identity, concept or marks changed.",
+    "All original rows, accepted text, scoring parts, notes and the scoped missing-answer constant are preserved exactly."
+  ]
+}

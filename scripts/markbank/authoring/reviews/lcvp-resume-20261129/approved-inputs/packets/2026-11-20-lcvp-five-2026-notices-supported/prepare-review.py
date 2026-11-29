@@ -1,0 +1,57 @@
+from pathlib import Path
+from datetime import datetime,timezone
+from html.parser import HTMLParser
+import json,hashlib,shutil,re,html,subprocess,copy
+P=Path(__file__).parent;sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
+assert not (P/'approval-request.json').exists() and not (P/'alex-approval.json').exists()
+main=subprocess.check_output(['git','rev-parse','origin/main'],cwd='/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119',text=True).strip()
+base=json.loads(subprocess.check_output(['git','show',main+':scripts/markbank/authored/lcvp.json'],cwd='/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119'));byid={c['id']:c for c in base}
+chosen={2026:['a8','b2ii','c2b','c4c','c4d']}
+scopes={
+'lcvp-2026-cl-a8':'Options 3, 5, 6, 7 and 8 name business-success factors or synonyms without developed descriptions. Keep all printed factors and expansions; the notice applies to these unprinted expansions.',
+'lcvp-2026-cl-b2ii':'Options 1–5 name stakeholder benefits or parallel alternatives without the required developed expansions. Keep all eight options and every printed detail.',
+'lcvp-2026-cl-c2b':'Options 1 and 3 do not explain how to understand enterprise skills or use a personal development plan. Keep every printed option and all actual methods or examples.'}
+pairs=[];filings={}
+for year,refs in chosen.items():
+ d=P.parent/f'2026-11-19-lcvp-{year}-full-source-census';second=json.loads((d/'census-second-reader.json').read_text());r4={r['cardId']:r for r in json.loads((d/'agreed-r4.json').read_text())};heads={r['cardId']:r['topicIds'] for r in json.loads((d/'agreed-filings.json').read_text())}
+ for ref in refs:
+  cid=f'lcvp-{year}-cl-{ref}';b=byid[cid];a=copy.deepcopy(b);finding=r4[cid];sr=next(r for r in second['rows'] if r['existingId']==cid);assert len(sr['asks'])==1 and sr['asks'][0]['marks']==b['totalMarks'];assert 'The scheme prints no answer for this part.' not in json.dumps(b)
+  if finding['scope']=='partial' or len(b['rows'])>1:
+   reason='Notice scope: '+(scopes[cid] if finding['scope']=='partial' else 'The scheme prints the required email components and their marks but no model email. Every original component row is retained; this final notice adds no marks.')
+   a['rows'].append(dict(id='unprinted-answer',kind='criterion',verbatim='The scheme prints no answer for this part.',marks=0,unprinted=True,contextNote=reason));assert a['rows'][:-1]==b['rows']
+  else:
+   assert finding['scope']=='whole';reason=f'The scheme gives {b["totalMarks"]} marks for this response but supplies criteria or prompts without a model answer. The fixed no-answer line is added while all printed guidance and score steps remain.'
+   for row in a['rows']:
+    original=row['verbatim'];oldnote=row.get('contextNote','');row.update(verbatim='The scheme prints no answer for this part.',unprinted=True,contextNote=f'Printed criterion: {original} {oldnote} The scheme gives marks for the response but supplies no model answer.')
+   for old,new in zip(b['rows'],a['rows']):
+    assert new['marks']==old['marks'] and new.get('parts')==old.get('parts') and new.get('permittedMarks')==old.get('permittedMarks');assert old['verbatim'] in new['contextNote'] and old.get('contextNote','') in new['contextNote']
+  assert {k:v for k,v in b.items() if k!='rows'}=={k:v for k,v in a.items() if k!='rows'};assert sum(r['marks'] for r in a['rows'])==b['totalMarks']
+  images=[];contacts=Path(f'/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/{year}-main')
+  for kind,pages in [('paper',sr['paperPhysicalPages']),('scheme',sr['schemePhysicalPages'])]:
+   for i in sorted({(n-1)//4+1 for n in pages}):
+    source=contacts/f'{kind}-{i:02}.png';rel=f'evidence/{year}-{kind}-{i:02}.png';dst=P/rel;dst.parent.mkdir(exist_ok=True);shutil.copyfile(source,dst);images.append(rel)
+  pairs.append(dict(before=b,after=[a],reason=reason,scope=finding['scope'],paperPhysicalPages=sr['paperPhysicalPages'],schemePhysicalPages=sr['schemePhysicalPages'],sourceImages=images,fullSchemeBlock='\n\n'.join(f"Scheme physical page {s['physicalPage']}\n{s['text']}" for s in sr['fullSchemePages']),independentReadings=finding,sourceCensus=str(d),rootSha256=sha(d/'census-root-frozen.json'),secondSha256=sha(d/'census-second-reader.json')));filings[cid]=[heads[cid],'r2']
+cards=[p['after'][0] for p in pairs];ids={c['id'] for c in cards};assert len(ids)==5 and sum(c['totalMarks'] for c in cards)==33
+folders=['2026-11-19-'+x for x in ['lcvp-live-linked-parts','lcvp-ten-agreed-corrections','lcvp-r7-2023-2024','lcvp-eight-source-corrections','lcvp-fifteen-older-corrections','lcvp-four-r4-notices','lcvp-whole-question','lcvp-2016-linked-split','lcvp-five-partial-notices']]+['2026-11-20-lcvp-three-no-answer-notices','2026-11-20-lcvp-thirteen-no-answer-notices']
+for folder in folders:
+ for f in (P.parent/folder).glob('*proposed*cards.json'):assert not ids & {c['id'] for c in json.loads(f.read_text())},f
+def dump(n,v):(P/n).write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
+
+for card in cards:
+ for i,row in enumerate(card['rows']):
+  if row.get('unprinted'):assert row['kind']=='criterion' and (len(card['rows'])==1 or i==len(card['rows'])-1 and all(not r.get('unprinted') and not r.get('ask') for r in card['rows'][:i]))
+dump('proposal.json',dict(preparedAt=datetime.now(timezone.utc).isoformat(),status='Unapplied; Alex live-card approval required',main=main,pairs=pairs,totals=dict(beforeCards=5,afterAsks=5,beforeMarks=33,afterMarks=33,newCards=0,unchangedOtherCards=len(base)-5)))
+dump('proposed-cards.json',cards);dump('proposed-filings.json',dict(subject='lcvp',asks=filings));dump('validation.json',dict(allQuestionsIdentitiesAndInternalTopicsUnchanged=True,allPrintedModelsAndScoreStepsPreserved=True,partialNoticeCardsKeepEveryOriginalRow=True,allFiveFindingsAndHeadingsAgreed=True,noOverlapWithEarlierRequests=True,noLaneWrites=True,pending=['Alex approval','Fresh archive check when SEC access returns','Current-main comparison','Application checks']))
+src=(P.parent/'2026-11-19-lcvp-fifteen-older-corrections/prepare-review.py').read_text();exec(src[src.index('labels='):src.index('sections=[]')],globals());sections=[]
+for i,p in enumerate(pairs,1):
+ imgs=''.join('<figure><a href="'+e(f)+'"><img loading="lazy" src="'+e(f)+'" alt="Original source pages"></a></figure>' for f in p['sourceImages'])
+ sections.append('<section id="change-'+str(i)+'"><h2>'+e(p['before']['questionRef'])+'</h2><p>'+e(p['reason'])+'</p><div class="comparison"><div><h3>Live card</h3>'+render(p['before'])+'</div><div><h3>Proposed</h3>'+render(p['after'][0],p['before']['id'])+'</div></div><details><summary>Original source evidence</summary><pre>'+e(p['fullSchemeBlock'])+'</pre>'+imgs+'</details></section>')
+style=re.search(r'<style>(.*?)</style>',(P.parent/'2026-11-19-lcvp-unlettered-asks/review.html').read_text(),re.S).group(1);assert 'border-left' not in style
+page='<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Five Link Modules no-answer notices</title><style>'+style+'</style><main><p class="eyebrow">NextStepUni · 20 November 2026 · source review</p><h1>Five missing-answer notices</h1><p><b>Five existing cards keep their questions, identities, internal topics and the same 33 marks.</b> Two responses gain the fixed no-answer line while retaining all printed criteria. Three cards keep every existing answer row and gain a final notice for specific missing explanations, adding no marks. No card is split.</p><p>Both independent full-paper readers agree on these findings and headings. These notices are separate from every earlier approval request.</p><div class="note"><b>Approval required by Alex’s live-card stop rule.</b> Nothing is applied. Fresh archive checks remain outstanding during the SEC block. Current-main comparison and application checks will follow. This is a content review, not an application screenshot.</div>'+''.join(sections)+'<section><h2>Exact evidence</h2><p>Five 2026 cards. All other baseline cards remain unchanged.</p><p class="links"><a href="proposal.json">Complete before and after</a><a href="proposed-cards.json">Five proposed cards</a><a href="proposed-filings.json">Agreed headings</a><a href="validation.json">Preservation checks</a></p></section></main></html>'
+(P/'review.html').write_text(page)
+class Links(HTMLParser):
+ def handle_starttag(self,tag,attrs):
+  for k,v in attrs:
+   if k in ['src','href'] and not v.startswith('#'):assert (P/v).is_file(),v
+Links().feed(page);assert page.count('<article>')==10
+print(json.dumps(dict(cards=5,marks=33,wholeNotices=sum(x['scope']=='whole' for x in pairs),proposalSha256=sha(P/'proposal.json'),cardsSha256=sha(P/'proposed-cards.json'),sourceLinksChecked=True,noApplicationClaim=True)))

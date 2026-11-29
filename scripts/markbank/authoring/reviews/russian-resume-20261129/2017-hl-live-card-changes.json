@@ -1,0 +1,1483 @@
+{
+  "approval": "../russian-after-release-20261119/approval.json",
+  "base": "86e94d296477d0bf5077a3c7bb1ccb859e70cb27",
+  "allExistingIdsConceptIdsAndTotalsUnchanged": true,
+  "cards": [
+    {
+      "id": "ru-2017-hl-se",
+      "questionRef": "2017 HL Section SE Q2",
+      "schemeCitation": "SEC Russian 2017 Higher Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+      "schemePage": 10,
+      "before": {
+        "id": "ru-2017-hl-se",
+        "subjectId": "russian",
+        "level": "higher",
+        "year": 2017,
+        "section": "SE",
+        "topicId": "russian-3-8",
+        "conceptId": "short-essay-words-russian-following-topics",
+        "questionRef": "2017 HL Section SE Q2",
+        "questionText": "Write a short essay (50 words) in Russian on one of the following topics. Supply five factual details. Marks are awarded for relevant content, expression and structure (organisation of ideas). Indicate which essay you are writing by supplying the essay title. (30 marks)\n\nНапишите небольшую статью по–русски размером 50 слов на одну из следующих тем. В свою статью \nвключите пять страноведческих фактов. \n \n1. Cultúr na n‐óg i gCónaidhm na Rúise / Youth culture in the Russian Federation/ Молодежная культура \nв Российской Федерации  \n \n2. Fána (fiadhúlra) i gCónaidhm na Rúise / Fauna (wild life) in the Russian Federation / Фауна (животный \nмир) в Российской Федерации \n \n3. Cúrsaí spóirt i gCónaidhm na Rúise / Sport in the Russian Federation / Спорт в Российской Федерации \n \n4. An córas oideachais i gCónaidhm na Rúise / The education system in the Russian Federation/ Система \nобразования в Российской Федерации \n \n5. Ionaid saoire i gCónaidhm na Rúise / Tourist resorts in the Russian Federation / Туристические \nкурорты в Российской Федерации \n \n",
+        "totalMarks": 30,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2017 Higher Russian — SE",
+          "pages": [
+            11
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 10, 11.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [],
+          "markingGuideNote": "",
+          "criteria": [
+            {
+              "id": "content",
+              "label": "Communication/content (C)",
+              "maxMarks": 10,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "guidance": [
+                "Award content marks first (ex 10). No marks are awarded for irrelevant information/ content: use square brackets to bracket off irrelevant material [ … ]; exclude when judging the expression mark. Answers which are completely irrelevant or contain no rewardable material for content will be awarded no marks for language. Award a maximum of two content marks for an introductory/contextual remark or judgment (not a factual detail). Award a single mark for a fact which is posited, but not illustrated or substantiated). Award two marks for each relevant content detail (up to a maximum of 10 marks). Candidates are required to indicate which question they are answering. If a candidate does not indicate which question they are answering deduct ONE penalty mark from the overall content score."
+              ]
+            },
+            {
+              "id": "title-penalty",
+              "label": "Essay title penalty",
+              "kind": "deduction",
+              "deductFrom": "content",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": [
+                "Candidates are required to indicate which question they are answering. If a candidate does not indicate which question they are answering deduct ONE penalty mark from the overall content score."
+              ]
+            },
+            {
+              "id": "expression",
+              "label": "Language + expression (E)",
+              "maxMarks": 20,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "guidance": [
+                "Take a global view of the language use (E = Expression) to locate the candidate’s work in the most appropriate category.",
+                "Put a square box around repeated errors, do not re-penalise. Use wavy line for spelling mistakes and errors of vocabulary. Underline serious mistakes.",
+                "Reasonable Accommodations: Where a spelling/grammar waiver has been granted, the mark awarded within a category will be based on the vocabulary and idiom, tone and register, fluency, complexity of syntactic structures, degree of sophistication in manipulation of the language, including the use of aspects, tenses and word order and NOT on spelling."
+              ],
+              "bands": [
+                {
+                  "label": "18-20",
+                  "marks": [
+                    18,
+                    19,
+                    20
+                  ],
+                  "guidance": [
+                    "Rich and complex language, employing a wide range of appropriate lexis. Tone and register wholly suited to chosen task. Almost flawless in terms of accuracy. Fluent, showing a high degree of sophistication in the manipulation of the structures of the language."
+                  ]
+                },
+                {
+                  "label": "14-17",
+                  "marks": [
+                    14,
+                    15,
+                    16,
+                    17
+                  ],
+                  "guidance": [
+                    "Uses a good range of appropriate lexis, with minor lexical errors only. Tone and register usually suited to task. A few errors, mostly of a minor nature. Successful manipulation of the language. Adventurous use of complex structures, with the occasional lapse."
+                  ]
+                },
+                {
+                  "label": "10-13",
+                  "marks": [
+                    10,
+                    11,
+                    12,
+                    13
+                  ],
+                  "guidance": [
+                    "Uses an adequate but predictable range of lexis. A number of significant lexical errors. A number of major grammatical errors made, without impairing communication significantly. Satisfactory to good manipulation of the language. Attempts to handle complex structures not always successful."
+                  ]
+                },
+                {
+                  "label": "6-9",
+                  "marks": [
+                    6,
+                    7,
+                    8,
+                    9
+                  ],
+                  "guidance": [
+                    "Some basic knowledge of lexis but lacks variety. Lexis often inappropriate with frequent anglicisms and wrong words. Communication often impaired by basic error eg. agreements, verb forms. Limited ability to manipulate language; mainly simple 'translated' language, which impedes communication."
+                  ]
+                },
+                {
+                  "label": "1-5",
+                  "marks": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ],
+                  "guidance": [
+                    "Very limited knowledge and range of lexis. Very basic, inappropriate or wrong words. Many anglicisms. Accuracy only in the simplest forms. A high incidence of basic error. Very little ability to manipulate language."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Knowledge and range so limited that no mark can be awarded"
+                  ]
+                }
+              ],
+              "limits": [
+                {
+                  "id": "lower-e",
+                  "scaleLabel": "Lower E",
+                  "maxMarks": 14,
+                  "when": {
+                    "any": [
+                      {
+                        "criterionIds": [
+                          "content"
+                        ],
+                        "atMost": 5,
+                        "ignoreDeductions": true
+                      },
+                      {
+                        "length": "words",
+                        "below": 25
+                      }
+                    ]
+                  },
+                  "bands": [
+                    {
+                      "label": "12-14",
+                      "marks": [
+                        12,
+                        13,
+                        14
+                      ],
+                      "guidance": [
+                        "Rich and complex language, employing a wide range of appropriate lexis. Tone and register wholly suited to chosen task. Almost flawless in terms of accuracy. Fluent, showing a high degree of sophistication in the manipulation of the structures of the language."
+                      ]
+                    },
+                    {
+                      "label": "10-11",
+                      "marks": [
+                        10,
+                        11
+                      ],
+                      "guidance": [
+                        "Uses a good range of appropriate lexis, with minor lexical errors only. Tone and register usually suited to task. A few errors, mostly of a minor nature. Successful manipulation of the language. Adventurous use of complex structures, with the occasional lapse."
+                      ]
+                    },
+                    {
+                      "label": "7-9",
+                      "marks": [
+                        7,
+                        8,
+                        9
+                      ],
+                      "guidance": [
+                        "Uses an adequate but predictable range of lexis. A number of significant lexical errors. A number of major grammatical errors made, without impairing communication significantly. Satisfactory to good manipulation of the language. Attempts to handle complex structures not always successful."
+                      ]
+                    },
+                    {
+                      "label": "4-6",
+                      "marks": [
+                        4,
+                        5,
+                        6
+                      ],
+                      "guidance": [
+                        "Some basic knowledge of lexis but lacks variety. Lexis often inappropriate with frequent anglicisms and wrong words. Communication often impaired by basic error eg. agreements, verb forms. Limited ability to manipulate language; mainly simple 'translated' language, which impedes communication."
+                      ]
+                    },
+                    {
+                      "label": "1-3",
+                      "marks": [
+                        1,
+                        2,
+                        3
+                      ],
+                      "guidance": [
+                        "Very limited knowledge and range of lexis. Very basic, inappropriate or wrong words. Many anglicisms. Accuracy only in the simplest forms. A high incidence of basic error. Very little ability to manipulate language."
+                      ]
+                    },
+                    {
+                      "label": "0",
+                      "marks": [
+                        0
+                      ],
+                      "guidance": [
+                        "Knowledge and range so limited that no mark can be awarded"
+                      ]
+                    }
+                  ],
+                  "guidance": [
+                    "If the content mark is 5 or less [excepting where a penalty mark has been deducted and brought the content marks down to 5], or the question is too short (fewer than 25 words), mark expression out of 14 and write ‘lower E’ to indicate this."
+                  ]
+                },
+                {
+                  "id": "lower-a",
+                  "scaleLabel": "Lower A",
+                  "minMarks": 9,
+                  "maxMarks": 14,
+                  "when": {
+                    "any": [
+                      {
+                        "flag": "lower-a",
+                        "prompt": "If the expression is very fluent, with a high degree of lexical, syntactic and idiomatic variety but serious problems with basic accuracy (spelling, word boundaries + inflectional morphology); error in every 2nd or 3rd word, mark expression between 9 and 14 (9+10; 11+12; 13+14) and write ‘lower A’ to indicate this."
+                      }
+                    ]
+                  },
+                  "bands": [
+                    {
+                      "label": "13-14",
+                      "marks": [
+                        13,
+                        14
+                      ],
+                      "guidance": [
+                        "Rich and complex language, employing a wide range of appropriate lexis. Tone and register wholly suited to chosen task. Almost flawless in terms of accuracy. Fluent, showing a high degree of sophistication in the manipulation of the structures of the language."
+                      ]
+                    },
+                    {
+                      "label": "11-12",
+                      "marks": [
+                        11,
+                        12
+                      ],
+                      "guidance": [
+                        "Uses a good range of appropriate lexis, with minor lexical errors only. Tone and register usually suited to task. A few errors, mostly of a minor nature. Successful manipulation of the language. Adventurous use of complex structures, with the occasional lapse."
+                      ]
+                    },
+                    {
+                      "label": "9-10",
+                      "marks": [
+                        9,
+                        10
+                      ],
+                      "guidance": [
+                        "Uses an adequate but predictable range of lexis. A number of significant lexical errors. A number of major grammatical errors made, without impairing communication significantly. Satisfactory to good manipulation of the language. Attempts to handle complex structures not always successful."
+                      ]
+                    }
+                  ],
+                  "guidance": [
+                    "If the expression is very fluent, with a high degree of lexical, syntactic and idiomatic variety but serious problems with basic accuracy (spelling, word boundaries + inflectional morphology); error in every 2nd or 3rd word, mark expression between 9 and 14 (9+10; 11+12; 13+14) and write ‘lower A’ to indicate this."
+                  ]
+                },
+                {
+                  "id": "no-content",
+                  "maxMarks": 0,
+                  "when": {
+                    "any": [
+                      {
+                        "criterionIds": [
+                          "content"
+                        ],
+                        "atMost": 0,
+                        "ignoreDeductions": true
+                      }
+                    ]
+                  },
+                  "guidance": [
+                    "Answers which are completely irrelevant or contain no rewardable material for content will be awarded no marks for language."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "soft-sign-penalty",
+              "label": "Soft sign penalty",
+              "kind": "deduction",
+              "deductFrom": "expression",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": [
+                "Penalise students who randomly use/fail to use soft signs in present tense forms or infinitives (– 1)."
+              ]
+            }
+          ]
+        },
+        "answerLanguageRule": {
+          "otherLanguageMultiplier": 0,
+          "sourceText": "Language of answer: If an answer is supplied in the wrong language: When it should be English (Сибирский газ): award NO marks (except in the listening comprehension where there is no penalty for answering in the wrong language) When it should be Russian: award NO marks Use of Latin alphabet instead of Cyrillic In continuous writing exercises: Assign expression mark using the Lower A category where a candidate has a high degree of fluency. In grammar/language awareness exercises: Assign no marks (as these are either right or wrong and the marking scheme penalises minor orthographical error in other candidates).",
+          "schemePages": [
+            3
+          ]
+        },
+        "source": "sec",
+        "paperFileid": "LC099ALP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2017 Higher Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099ALP000EV.pdf",
+          "p": 10,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      },
+      "after": {
+        "id": "ru-2017-hl-se",
+        "subjectId": "russian",
+        "level": "higher",
+        "year": 2017,
+        "section": "SE",
+        "topicId": "russian-3-8",
+        "conceptId": "short-essay-words-russian-following-topics",
+        "questionRef": "2017 HL Section SE Q2",
+        "questionText": "Write a short essay (50 words) in Russian on one of the following topics. Supply five factual details. Marks are awarded for relevant content, expression and structure (organisation of ideas). Indicate which essay you are writing by supplying the essay title. (30 marks)\n\nНапишите небольшую статью по–русски размером 50 слов на одну из следующих тем. В свою статью \nвключите пять страноведческих фактов. \n \n1. Cultúr na n‐óg i gCónaidhm na Rúise / Youth culture in the Russian Federation/ Молодежная культура \nв Российской Федерации  \n \n2. Fána (fiadhúlra) i gCónaidhm na Rúise / Fauna (wild life) in the Russian Federation / Фауна (животный \nмир) в Российской Федерации \n \n3. Cúrsaí spóirt i gCónaidhm na Rúise / Sport in the Russian Federation / Спорт в Российской Федерации \n \n4. An córas oideachais i gCónaidhm na Rúise / The education system in the Russian Federation/ Система \nобразования в Российской Федерации \n \n5. Ionaid saoire i gCónaidhm na Rúise / Tourist resorts in the Russian Federation / Туристические \nкурорты в Российской Федерации \n \n",
+        "totalMarks": 30,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2017 Higher Russian — SE",
+          "pages": [
+            11
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 10, 11.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [],
+          "markingGuideNote": "The scheme prints no answer for this part.",
+          "criteria": [
+            {
+              "id": "content",
+              "label": "Communication/content (C)",
+              "maxMarks": 10,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "guidance": [
+                "Award content marks first (ex 10). No marks are awarded for irrelevant information/ content: use square brackets to bracket off irrelevant material [ … ]; exclude when judging the expression mark. Answers which are completely irrelevant or contain no rewardable material for content will be awarded no marks for language. Award a maximum of two content marks for an introductory/contextual remark or judgment (not a factual detail). Award a single mark for a fact which is posited, but not illustrated or substantiated). Award two marks for each relevant content detail (up to a maximum of 10 marks). Candidates are required to indicate which question they are answering. If a candidate does not indicate which question they are answering deduct ONE penalty mark from the overall content score."
+              ]
+            },
+            {
+              "id": "title-penalty",
+              "label": "Essay title penalty",
+              "kind": "deduction",
+              "deductFrom": "content",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": [
+                "Candidates are required to indicate which question they are answering. If a candidate does not indicate which question they are answering deduct ONE penalty mark from the overall content score."
+              ]
+            },
+            {
+              "id": "expression",
+              "label": "Language + expression (E)",
+              "maxMarks": 20,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "guidance": [
+                "Take a global view of the language use (E = Expression) to locate the candidate’s work in the most appropriate category.",
+                "Put a square box around repeated errors, do not re-penalise. Use wavy line for spelling mistakes and errors of vocabulary. Underline serious mistakes.",
+                "Reasonable Accommodations: Where a spelling/grammar waiver has been granted, the mark awarded within a category will be based on the vocabulary and idiom, tone and register, fluency, complexity of syntactic structures, degree of sophistication in manipulation of the language, including the use of aspects, tenses and word order and NOT on spelling."
+              ],
+              "bands": [
+                {
+                  "label": "18-20",
+                  "marks": [
+                    18,
+                    19,
+                    20
+                  ],
+                  "guidance": [
+                    "Rich and complex language, employing a wide range of appropriate lexis. Tone and register wholly suited to chosen task. Almost flawless in terms of accuracy. Fluent, showing a high degree of sophistication in the manipulation of the structures of the language."
+                  ]
+                },
+                {
+                  "label": "14-17",
+                  "marks": [
+                    14,
+                    15,
+                    16,
+                    17
+                  ],
+                  "guidance": [
+                    "Uses a good range of appropriate lexis, with minor lexical errors only. Tone and register usually suited to task. A few errors, mostly of a minor nature. Successful manipulation of the language. Adventurous use of complex structures, with the occasional lapse."
+                  ]
+                },
+                {
+                  "label": "10-13",
+                  "marks": [
+                    10,
+                    11,
+                    12,
+                    13
+                  ],
+                  "guidance": [
+                    "Uses an adequate but predictable range of lexis. A number of significant lexical errors. A number of major grammatical errors made, without impairing communication significantly. Satisfactory to good manipulation of the language. Attempts to handle complex structures not always successful."
+                  ]
+                },
+                {
+                  "label": "6-9",
+                  "marks": [
+                    6,
+                    7,
+                    8,
+                    9
+                  ],
+                  "guidance": [
+                    "Some basic knowledge of lexis but lacks variety. Lexis often inappropriate with frequent anglicisms and wrong words. Communication often impaired by basic error eg. agreements, verb forms. Limited ability to manipulate language; mainly simple 'translated' language, which impedes communication."
+                  ]
+                },
+                {
+                  "label": "1-5",
+                  "marks": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ],
+                  "guidance": [
+                    "Very limited knowledge and range of lexis. Very basic, inappropriate or wrong words. Many anglicisms. Accuracy only in the simplest forms. A high incidence of basic error. Very little ability to manipulate language."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Knowledge and range so limited that no mark can be awarded"
+                  ]
+                }
+              ],
+              "limits": [
+                {
+                  "id": "lower-e",
+                  "scaleLabel": "Lower E",
+                  "maxMarks": 14,
+                  "when": {
+                    "any": [
+                      {
+                        "criterionIds": [
+                          "content"
+                        ],
+                        "atMost": 5,
+                        "ignoreDeductions": true
+                      },
+                      {
+                        "length": "words",
+                        "below": 25
+                      }
+                    ]
+                  },
+                  "bands": [
+                    {
+                      "label": "12-14",
+                      "marks": [
+                        12,
+                        13,
+                        14
+                      ],
+                      "guidance": [
+                        "Rich and complex language, employing a wide range of appropriate lexis. Tone and register wholly suited to chosen task. Almost flawless in terms of accuracy. Fluent, showing a high degree of sophistication in the manipulation of the structures of the language."
+                      ]
+                    },
+                    {
+                      "label": "10-11",
+                      "marks": [
+                        10,
+                        11
+                      ],
+                      "guidance": [
+                        "Uses a good range of appropriate lexis, with minor lexical errors only. Tone and register usually suited to task. A few errors, mostly of a minor nature. Successful manipulation of the language. Adventurous use of complex structures, with the occasional lapse."
+                      ]
+                    },
+                    {
+                      "label": "7-9",
+                      "marks": [
+                        7,
+                        8,
+                        9
+                      ],
+                      "guidance": [
+                        "Uses an adequate but predictable range of lexis. A number of significant lexical errors. A number of major grammatical errors made, without impairing communication significantly. Satisfactory to good manipulation of the language. Attempts to handle complex structures not always successful."
+                      ]
+                    },
+                    {
+                      "label": "4-6",
+                      "marks": [
+                        4,
+                        5,
+                        6
+                      ],
+                      "guidance": [
+                        "Some basic knowledge of lexis but lacks variety. Lexis often inappropriate with frequent anglicisms and wrong words. Communication often impaired by basic error eg. agreements, verb forms. Limited ability to manipulate language; mainly simple 'translated' language, which impedes communication."
+                      ]
+                    },
+                    {
+                      "label": "1-3",
+                      "marks": [
+                        1,
+                        2,
+                        3
+                      ],
+                      "guidance": [
+                        "Very limited knowledge and range of lexis. Very basic, inappropriate or wrong words. Many anglicisms. Accuracy only in the simplest forms. A high incidence of basic error. Very little ability to manipulate language."
+                      ]
+                    },
+                    {
+                      "label": "0",
+                      "marks": [
+                        0
+                      ],
+                      "guidance": [
+                        "Knowledge and range so limited that no mark can be awarded"
+                      ]
+                    }
+                  ],
+                  "guidance": [
+                    "If the content mark is 5 or less [excepting where a penalty mark has been deducted and brought the content marks down to 5], or the question is too short (fewer than 25 words), mark expression out of 14 and write ‘lower E’ to indicate this."
+                  ]
+                },
+                {
+                  "id": "lower-a",
+                  "scaleLabel": "Lower A",
+                  "minMarks": 9,
+                  "maxMarks": 14,
+                  "when": {
+                    "any": [
+                      {
+                        "flag": "lower-a",
+                        "prompt": "If the expression is very fluent, with a high degree of lexical, syntactic and idiomatic variety but serious problems with basic accuracy (spelling, word boundaries + inflectional morphology); error in every 2nd or 3rd word, mark expression between 9 and 14 (9+10; 11+12; 13+14) and write ‘lower A’ to indicate this."
+                      }
+                    ]
+                  },
+                  "bands": [
+                    {
+                      "label": "13-14",
+                      "marks": [
+                        13,
+                        14
+                      ],
+                      "guidance": [
+                        "Rich and complex language, employing a wide range of appropriate lexis. Tone and register wholly suited to chosen task. Almost flawless in terms of accuracy. Fluent, showing a high degree of sophistication in the manipulation of the structures of the language."
+                      ]
+                    },
+                    {
+                      "label": "11-12",
+                      "marks": [
+                        11,
+                        12
+                      ],
+                      "guidance": [
+                        "Uses a good range of appropriate lexis, with minor lexical errors only. Tone and register usually suited to task. A few errors, mostly of a minor nature. Successful manipulation of the language. Adventurous use of complex structures, with the occasional lapse."
+                      ]
+                    },
+                    {
+                      "label": "9-10",
+                      "marks": [
+                        9,
+                        10
+                      ],
+                      "guidance": [
+                        "Uses an adequate but predictable range of lexis. A number of significant lexical errors. A number of major grammatical errors made, without impairing communication significantly. Satisfactory to good manipulation of the language. Attempts to handle complex structures not always successful."
+                      ]
+                    }
+                  ],
+                  "guidance": [
+                    "If the expression is very fluent, with a high degree of lexical, syntactic and idiomatic variety but serious problems with basic accuracy (spelling, word boundaries + inflectional morphology); error in every 2nd or 3rd word, mark expression between 9 and 14 (9+10; 11+12; 13+14) and write ‘lower A’ to indicate this."
+                  ]
+                },
+                {
+                  "id": "no-content",
+                  "maxMarks": 0,
+                  "when": {
+                    "any": [
+                      {
+                        "criterionIds": [
+                          "content"
+                        ],
+                        "atMost": 0,
+                        "ignoreDeductions": true
+                      }
+                    ]
+                  },
+                  "guidance": [
+                    "Answers which are completely irrelevant or contain no rewardable material for content will be awarded no marks for language."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "soft-sign-penalty",
+              "label": "Soft sign penalty",
+              "kind": "deduction",
+              "deductFrom": "expression",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": [
+                "Penalise students who randomly use/fail to use soft signs in present tense forms or infinitives (– 1)."
+              ]
+            }
+          ]
+        },
+        "answerLanguageRule": {
+          "otherLanguageMultiplier": 0,
+          "sourceText": "Language of answer: If an answer is supplied in the wrong language: When it should be English (Сибирский газ): award NO marks (except in the listening comprehension where there is no penalty for answering in the wrong language) When it should be Russian: award NO marks Use of Latin alphabet instead of Cyrillic In continuous writing exercises: Assign expression mark using the Lower A category where a candidate has a high degree of fluency. In grammar/language awareness exercises: Assign no marks (as these are either right or wrong and the marking scheme penalises minor orthographical error in other candidates).",
+          "schemePages": [
+            3
+          ]
+        },
+        "source": "sec",
+        "paperFileid": "LC099ALP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2017 Higher Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099ALP000EV.pdf",
+          "p": 10,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      }
+    },
+    {
+      "id": "ru-2017-hl-gw",
+      "questionRef": "2017 HL Section GW Q3",
+      "schemeCitation": "SEC Russian 2017 Higher Level marking scheme, pages 12, 13, 14 — © State Examinations Commission.",
+      "schemePage": 12,
+      "before": {
+        "id": "ru-2017-hl-gw",
+        "subjectId": "russian",
+        "level": "higher",
+        "year": 2017,
+        "section": "GW",
+        "topicId": "russian-3-9",
+        "conceptId": "piece-continuous-prose-russian-140-words",
+        "questionRef": "2017 HL Section GW Q3",
+        "questionText": "Write a piece of continuous prose in Russian (140 words) in answer to ONE of the following. In your answer make sure to include ALL the points listed. No marks are awarded for material taken directly from other Sections of this examination paper. 1. Letter You spent last summer with your pen pal’s family in Russia. Write a letter to his/her parents, thanking them for their hospitality and mentioning the moments of your visit which you remember most fondly. 2. Narrative Tell the story of your favourite book or film. 3. Discussion What is friendship? Discuss.",
+        "totalMarks": 40,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2017 Higher Russian — GW",
+          "pages": [
+            12
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 12, 13, 14.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [],
+          "markingGuideNote": "",
+          "criteria": [
+            {
+              "id": "content",
+              "label": "Communication/content (C)",
+              "maxMarks": 15,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "guidance": [
+                "Award content marks first (ex 15). Use the letters (A - D) when showing individual content points and, where applicable, superscript numbers for successive points within that content area (A1, A2, A3); at the end of the exercise display total content points (C = …). No marks are awarded for additional information/content: use square brackets to bracket off irrelevant material […]; exclude when judging the expression mark. Award 1 mark for each content detail/phrase/concept/idea. Ensure that at least ONE detail is provided from each of the categories A – D"
+              ]
+            },
+            {
+              "id": "expression",
+              "label": "Language + expression (E)",
+              "maxMarks": 15,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "guidance": [
+                "Take a global view of the language use (E = Expression) to locate the candidate’s work in the most appropriate category.",
+                "Put square box around repeated errors, do not re-penalise. Use wavy line for spelling mistakes and errors of vocabulary. Underline serious mistakes.",
+                "Reasonable Accommodations: Where a spelling/grammar waiver has been granted, the mark awarded within a category will be based on the vocabulary and idiom, tone and register, fluency, complexity of syntactic structures, degree of sophistication in manipulation of the language, including the use of aspects, tenses and word order and NOT on spelling. When marking the work of candidates with a spelling and grammar waiver follow the descriptors in italics above only. The complete descriptors above apply in the case of all other candidates."
+              ],
+              "bands": [
+                {
+                  "label": "11 - 15",
+                  "marks": [
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "guidance": [
+                    "Vocabulary use good – rich, idiomatic and appropriate. No problem with use of tense, aspect and case. No difficulty with complex syntactical structures. Tone and register appropriate. Spelling mistakes rare; good level of accuracy in verb, noun and adjectival endings, agreements"
+                  ]
+                },
+                {
+                  "label": "6 – 10",
+                  "marks": [
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "guidance": [
+                    "Vocabulary use quite good – generally adequate and appropriate, with perhaps some Russian idiom. Few complex syntactical structures. Tone and register not appropriate. OK use of aspect and tense. Not too many spelling mistakes. Verb forms and agreements correct more often than not, especially at the upper end of the category."
+                  ]
+                },
+                {
+                  "label": "0 – 5",
+                  "marks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ],
+                  "guidance": [
+                    "Vocabulary very inadequate, possibly with English words and interference from English syntax. Serious errors with syntax. Use of tense and aspect inconsistent, inappropriate. Many spelling mistakes, Verb forms generally incorrect, few correct agreements."
+                  ]
+                }
+              ],
+              "limits": [
+                {
+                  "id": "lower-e",
+                  "scaleLabel": "Lower E",
+                  "maxMarks": 10,
+                  "when": {
+                    "any": [
+                      {
+                        "criterionIds": [
+                          "content"
+                        ],
+                        "atMost": 7
+                      },
+                      {
+                        "length": "words",
+                        "below": 60
+                      }
+                    ]
+                  },
+                  "bands": [
+                    {
+                      "label": "7 – 10",
+                      "marks": [
+                        7,
+                        8,
+                        9,
+                        10
+                      ],
+                      "guidance": [
+                        "Vocabulary use good – rich, idiomatic and appropriate. No problem with use of tense, aspect and case. No difficulty with complex syntactical structures. Tone and register appropriate. Spelling mistakes rare; good level of accuracy in verb, noun and adjectival endings, agreements"
+                      ]
+                    },
+                    {
+                      "label": "4 – 6",
+                      "marks": [
+                        4,
+                        5,
+                        6
+                      ],
+                      "guidance": [
+                        "Vocabulary use quite good – generally adequate and appropriate, with perhaps some Russian idiom. Few complex syntactical structures. Tone and register not appropriate. OK use of aspect and tense. Not too many spelling mistakes. Verb forms and agreements correct more often than not, especially at the upper end of the category."
+                      ]
+                    },
+                    {
+                      "label": "0 – 3",
+                      "marks": [
+                        0,
+                        1,
+                        2,
+                        3
+                      ],
+                      "guidance": [
+                        "Vocabulary very inadequate, possibly with English words and interference from English syntax. Serious errors with syntax. Use of tense and aspect inconsistent, inappropriate. Many spelling mistakes, Verb forms generally incorrect, few correct agreements."
+                      ]
+                    }
+                  ],
+                  "guidance": [
+                    "If the content mark is 7 or less, or the question is too short (fewer than 60 words), mark expression out of 10 and write ‘lower E’ to indicate this."
+                  ]
+                },
+                {
+                  "id": "lower-a",
+                  "scaleLabel": "Lower A",
+                  "minMarks": 7,
+                  "maxMarks": 12,
+                  "when": {
+                    "any": [
+                      {
+                        "flag": "lower-a",
+                        "prompt": "If the expression is very fluent, with a high degree of lexical, syntactic and idiomatic variety but serious problems with basic accuracy (spelling, word boundaries + inflectional morphology)// errors in every 2nd or 3rd word, mark expression between 7 and 12 (7/8 + 9/10 + 11/12) and write ‘lower A’ to indicate this."
+                      }
+                    ]
+                  },
+                  "bands": [
+                    {
+                      "label": "11 – 12",
+                      "marks": [
+                        11,
+                        12
+                      ],
+                      "guidance": [
+                        "Vocabulary use good – rich, idiomatic and appropriate. No problem with use of tense, aspect and case. No difficulty with complex syntactical structures. Tone and register appropriate. Spelling mistakes common, problems with word boundaries"
+                      ]
+                    },
+                    {
+                      "label": "9 – 10",
+                      "marks": [
+                        9,
+                        10
+                      ],
+                      "guidance": [
+                        "Vocabulary use quite good – generally adequate and appropriate, with perhaps some Russian idiom. Few complex syntactical structures. Tone and register not appropriate. OK use of aspect and tense."
+                      ]
+                    },
+                    {
+                      "label": "7 – 8",
+                      "marks": [
+                        7,
+                        8
+                      ],
+                      "guidance": [
+                        "Vocabulary use OK and idiomatic, though some interference form English. Interference from English language syntactical constructions. Problems with tense, aspect and case"
+                      ]
+                    }
+                  ],
+                  "guidance": [
+                    "If the expression is very fluent, with a high degree of lexical, syntactic and idiomatic variety but serious problems with basic accuracy (spelling, word boundaries + inflectional morphology)// errors in every 2nd or 3rd word, mark expression between 7 and 12 (7/8 + 9/10 + 11/12) and write ‘lower A’ to indicate this."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "coherence",
+              "label": "Textual coherence (TC)",
+              "maxMarks": 10,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "9-10",
+                  "marks": [
+                    9,
+                    10
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "7-8",
+                  "marks": [
+                    7,
+                    8
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "5-6",
+                  "marks": [
+                    5,
+                    6
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "3-4",
+                  "marks": [
+                    3,
+                    4
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                },
+                {
+                  "label": "1-2",
+                  "marks": [
+                    1,
+                    2
+                  ],
+                  "guidance": [
+                    "Very limited ability to organise material and develop ideas. Structure almost wholly lacking in coherence."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "So ill-organised and lacking coherence that no credit can be given."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "soft-sign-penalty",
+              "label": "Soft sign penalty",
+              "kind": "deduction",
+              "deductFrom": "expression",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": [
+                "Penalise students who randomly use/fail to use soft sign in present tense forms or infinitives (– 1)."
+              ]
+            }
+          ]
+        },
+        "answerLanguageRule": {
+          "otherLanguageMultiplier": 0,
+          "sourceText": "Language of answer: If an answer is supplied in the wrong language: When it should be English (Сибирский газ): award NO marks (except in the listening comprehension where there is no penalty for answering in the wrong language) When it should be Russian: award NO marks Use of Latin alphabet instead of Cyrillic In continuous writing exercises: Assign expression mark using the Lower A category where a candidate has a high degree of fluency. In grammar/language awareness exercises: Assign no marks (as these are either right or wrong and the marking scheme penalises minor orthographical error in other candidates).",
+          "schemePages": [
+            3
+          ]
+        },
+        "source": "sec",
+        "paperFileid": "LC099ALP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2017 Higher Level marking scheme, pages 12, 13, 14 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099ALP000EV.pdf",
+          "p": 12,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      },
+      "after": {
+        "id": "ru-2017-hl-gw",
+        "subjectId": "russian",
+        "level": "higher",
+        "year": 2017,
+        "section": "GW",
+        "topicId": "russian-3-9",
+        "conceptId": "piece-continuous-prose-russian-140-words",
+        "questionRef": "2017 HL Section GW Q3",
+        "questionText": "Write a piece of continuous prose in Russian (140 words) in answer to ONE of the following. In your answer make sure to include ALL the points listed. No marks are awarded for material taken directly from other Sections of this examination paper. 1. Letter You spent last summer with your pen pal’s family in Russia. Write a letter to his/her parents, thanking them for their hospitality and mentioning the moments of your visit which you remember most fondly. 2. Narrative Tell the story of your favourite book or film. 3. Discussion What is friendship? Discuss.",
+        "totalMarks": 40,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2017 Higher Russian — GW",
+          "pages": [
+            12
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 12, 13, 14.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "taskRequirements": [],
+          "markingGuideNote": "The scheme prints no answer for this part.",
+          "criteria": [
+            {
+              "id": "content",
+              "label": "Communication/content (C)",
+              "maxMarks": 15,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "guidance": [
+                "Award content marks first (ex 15). Use the letters (A - D) when showing individual content points and, where applicable, superscript numbers for successive points within that content area (A1, A2, A3); at the end of the exercise display total content points (C = …). No marks are awarded for additional information/content: use square brackets to bracket off irrelevant material […]; exclude when judging the expression mark. Award 1 mark for each content detail/phrase/concept/idea. Ensure that at least ONE detail is provided from each of the categories A – D"
+              ]
+            },
+            {
+              "id": "expression",
+              "label": "Language + expression (E)",
+              "maxMarks": 15,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "guidance": [
+                "Take a global view of the language use (E = Expression) to locate the candidate’s work in the most appropriate category.",
+                "Put square box around repeated errors, do not re-penalise. Use wavy line for spelling mistakes and errors of vocabulary. Underline serious mistakes.",
+                "Reasonable Accommodations: Where a spelling/grammar waiver has been granted, the mark awarded within a category will be based on the vocabulary and idiom, tone and register, fluency, complexity of syntactic structures, degree of sophistication in manipulation of the language, including the use of aspects, tenses and word order and NOT on spelling. When marking the work of candidates with a spelling and grammar waiver follow the descriptors in italics above only. The complete descriptors above apply in the case of all other candidates."
+              ],
+              "bands": [
+                {
+                  "label": "11 - 15",
+                  "marks": [
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "guidance": [
+                    "Vocabulary use good – rich, idiomatic and appropriate. No problem with use of tense, aspect and case. No difficulty with complex syntactical structures. Tone and register appropriate. Spelling mistakes rare; good level of accuracy in verb, noun and adjectival endings, agreements"
+                  ]
+                },
+                {
+                  "label": "6 – 10",
+                  "marks": [
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "guidance": [
+                    "Vocabulary use quite good – generally adequate and appropriate, with perhaps some Russian idiom. Few complex syntactical structures. Tone and register not appropriate. OK use of aspect and tense. Not too many spelling mistakes. Verb forms and agreements correct more often than not, especially at the upper end of the category."
+                  ]
+                },
+                {
+                  "label": "0 – 5",
+                  "marks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ],
+                  "guidance": [
+                    "Vocabulary very inadequate, possibly with English words and interference from English syntax. Serious errors with syntax. Use of tense and aspect inconsistent, inappropriate. Many spelling mistakes, Verb forms generally incorrect, few correct agreements."
+                  ]
+                }
+              ],
+              "limits": [
+                {
+                  "id": "lower-e",
+                  "scaleLabel": "Lower E",
+                  "maxMarks": 10,
+                  "when": {
+                    "any": [
+                      {
+                        "criterionIds": [
+                          "content"
+                        ],
+                        "atMost": 7
+                      },
+                      {
+                        "length": "words",
+                        "below": 60
+                      }
+                    ]
+                  },
+                  "bands": [
+                    {
+                      "label": "7 – 10",
+                      "marks": [
+                        7,
+                        8,
+                        9,
+                        10
+                      ],
+                      "guidance": [
+                        "Vocabulary use good – rich, idiomatic and appropriate. No problem with use of tense, aspect and case. No difficulty with complex syntactical structures. Tone and register appropriate. Spelling mistakes rare; good level of accuracy in verb, noun and adjectival endings, agreements"
+                      ]
+                    },
+                    {
+                      "label": "4 – 6",
+                      "marks": [
+                        4,
+                        5,
+                        6
+                      ],
+                      "guidance": [
+                        "Vocabulary use quite good – generally adequate and appropriate, with perhaps some Russian idiom. Few complex syntactical structures. Tone and register not appropriate. OK use of aspect and tense. Not too many spelling mistakes. Verb forms and agreements correct more often than not, especially at the upper end of the category."
+                      ]
+                    },
+                    {
+                      "label": "0 – 3",
+                      "marks": [
+                        0,
+                        1,
+                        2,
+                        3
+                      ],
+                      "guidance": [
+                        "Vocabulary very inadequate, possibly with English words and interference from English syntax. Serious errors with syntax. Use of tense and aspect inconsistent, inappropriate. Many spelling mistakes, Verb forms generally incorrect, few correct agreements."
+                      ]
+                    }
+                  ],
+                  "guidance": [
+                    "If the content mark is 7 or less, or the question is too short (fewer than 60 words), mark expression out of 10 and write ‘lower E’ to indicate this."
+                  ]
+                },
+                {
+                  "id": "lower-a",
+                  "scaleLabel": "Lower A",
+                  "minMarks": 7,
+                  "maxMarks": 12,
+                  "when": {
+                    "any": [
+                      {
+                        "flag": "lower-a",
+                        "prompt": "If the expression is very fluent, with a high degree of lexical, syntactic and idiomatic variety but serious problems with basic accuracy (spelling, word boundaries + inflectional morphology)// errors in every 2nd or 3rd word, mark expression between 7 and 12 (7/8 + 9/10 + 11/12) and write ‘lower A’ to indicate this."
+                      }
+                    ]
+                  },
+                  "bands": [
+                    {
+                      "label": "11 – 12",
+                      "marks": [
+                        11,
+                        12
+                      ],
+                      "guidance": [
+                        "Vocabulary use good – rich, idiomatic and appropriate. No problem with use of tense, aspect and case. No difficulty with complex syntactical structures. Tone and register appropriate. Spelling mistakes common, problems with word boundaries"
+                      ]
+                    },
+                    {
+                      "label": "9 – 10",
+                      "marks": [
+                        9,
+                        10
+                      ],
+                      "guidance": [
+                        "Vocabulary use quite good – generally adequate and appropriate, with perhaps some Russian idiom. Few complex syntactical structures. Tone and register not appropriate. OK use of aspect and tense."
+                      ]
+                    },
+                    {
+                      "label": "7 – 8",
+                      "marks": [
+                        7,
+                        8
+                      ],
+                      "guidance": [
+                        "Vocabulary use OK and idiomatic, though some interference form English. Interference from English language syntactical constructions. Problems with tense, aspect and case"
+                      ]
+                    }
+                  ],
+                  "guidance": [
+                    "If the expression is very fluent, with a high degree of lexical, syntactic and idiomatic variety but serious problems with basic accuracy (spelling, word boundaries + inflectional morphology)// errors in every 2nd or 3rd word, mark expression between 7 and 12 (7/8 + 9/10 + 11/12) and write ‘lower A’ to indicate this."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "coherence",
+              "label": "Textual coherence (TC)",
+              "maxMarks": 10,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "9-10",
+                  "marks": [
+                    9,
+                    10
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "7-8",
+                  "marks": [
+                    7,
+                    8
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "5-6",
+                  "marks": [
+                    5,
+                    6
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "3-4",
+                  "marks": [
+                    3,
+                    4
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                },
+                {
+                  "label": "1-2",
+                  "marks": [
+                    1,
+                    2
+                  ],
+                  "guidance": [
+                    "Very limited ability to organise material and develop ideas. Structure almost wholly lacking in coherence."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "So ill-organised and lacking coherence that no credit can be given."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "soft-sign-penalty",
+              "label": "Soft sign penalty",
+              "kind": "deduction",
+              "deductFrom": "expression",
+              "maxMarks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "guidance": [
+                "Penalise students who randomly use/fail to use soft sign in present tense forms or infinitives (– 1)."
+              ]
+            }
+          ]
+        },
+        "answerLanguageRule": {
+          "otherLanguageMultiplier": 0,
+          "sourceText": "Language of answer: If an answer is supplied in the wrong language: When it should be English (Сибирский газ): award NO marks (except in the listening comprehension where there is no penalty for answering in the wrong language) When it should be Russian: award NO marks Use of Latin alphabet instead of Cyrillic In continuous writing exercises: Assign expression mark using the Lower A category where a candidate has a high degree of fluency. In grammar/language awareness exercises: Assign no marks (as these are either right or wrong and the marking scheme penalises minor orthographical error in other candidates).",
+          "schemePages": [
+            3
+          ]
+        },
+        "source": "sec",
+        "paperFileid": "LC099ALP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2017 Higher Level marking scheme, pages 12, 13, 14 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099ALP000EV.pdf",
+          "p": 12,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      }
+    }
+  ]
+}

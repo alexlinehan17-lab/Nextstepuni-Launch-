@@ -1,0 +1,9 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119
+
+
+ Test Files  11 passed (11)
+      Tests  4429 passed (4429)
+   Start at  13:47:09
+   Duration  99.93s (transform 27.60s, setup 495ms, import 28.53s, tests 65.61s, environment 4.32s)
+

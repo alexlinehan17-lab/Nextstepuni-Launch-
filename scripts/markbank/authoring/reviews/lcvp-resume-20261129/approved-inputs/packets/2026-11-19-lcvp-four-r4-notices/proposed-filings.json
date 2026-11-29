@@ -1,0 +1,29 @@
+{
+  "subject": "lcvp",
+  "asks": {
+    "lcvp-2015-cl-c2ai": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2015-cl-c5bi": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2015-cl-c5d": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2016-cl-c1b": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  }
+}
