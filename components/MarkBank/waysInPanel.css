@@ -1011,7 +1011,7 @@
   .mb-wi-read-button:hover,
   .mb-wi-plan-actions button:hover:not(:disabled),
   .mb-wi-kp-fallback button:hover {
-    background: var(--surface-soft);
+    background: var(--hover-tint);
   }
 }
 

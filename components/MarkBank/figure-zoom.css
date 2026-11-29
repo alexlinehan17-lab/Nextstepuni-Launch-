@@ -41,7 +41,7 @@
 }
 .mb-figzoom-tools button + button { border-left: 1px solid var(--outline-soft); }
 .mb-figzoom-tools .mb-figzoom-level { font: 400 13px/16px 'Departure Mono', 'Apercu Mono Pro', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
-.mb-figzoom-tools button:hover:not(:disabled) { background: var(--surface-soft); }
+.mb-figzoom-tools button:hover:not(:disabled) { background: var(--hover-tint); }
 .mb-figzoom-tools button:disabled { cursor: default; color: var(--ink-muted); opacity: .55; }
 .mb-figzoom-tools .mb-figzoom-level:disabled { opacity: 1; color: var(--ink-secondary); }
 .mb-figzoom-stage {

@@ -302,5 +302,5 @@
 .dark .ls7-qsheet :is(.mb-source-material-copy > span) { color: var(--mb-ink); }
 .dark .ls7-qsheet .mb-source-material-icon { color: var(--mb-muted); }
 @media (hover: hover) and (pointer: fine) {
-  .ls7-qsheet .mb-source-material-trigger:hover { background: var(--surface-soft); }
+  .ls7-qsheet .mb-source-material-trigger:hover { background: var(--hover-tint); }
 }

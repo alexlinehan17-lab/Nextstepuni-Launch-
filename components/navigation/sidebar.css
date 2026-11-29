@@ -42,7 +42,7 @@
 .nsu-kobra-nav .nsu-nav-collapse { width:36px; height:36px; padding:8px; border-radius:var(--r-sm); background:transparent !important; color:var(--ink-muted); flex-shrink:0; }
 .nsu-kobra-nav .nsu-nav-collapse::before { display:none; }
 .nsu-kobra-nav .nsu-nav-collapse svg { width:20px; height:20px; }
-.nsu-kobra-nav .nsu-nav-collapse:is(:active, :hover) { color:var(--ink-primary); background:var(--surface-soft) !important; }
+.nsu-kobra-nav .nsu-nav-collapse:is(:active, :hover) { color:var(--ink-primary); background:var(--hover-tint) !important; }
 .nsu-kobra-nav .nsu-nav-content { position:relative; overflow-x:hidden; gap:0; padding:22px 14px 0; scrollbar-width:thin; scrollbar-color:var(--hairline) transparent; }
 .nsu-kobra-nav .nsu-nav-content nav { position:relative; z-index:1; }
 .nsu-kobra-nav .nsu-nav-group { padding:0; }
@@ -60,13 +60,13 @@
 .nsu-nav-button[data-active] .nsu-nav-symbol { color:var(--ink-primary); }
 .nsu-nav-symbol svg { width:20px; height:20px; }
 .nsu-nav-label { min-width:0; flex:1; white-space:nowrap; transition:opacity 200ms cubic-bezier(.23,1,.32,1),translate 200ms,filter 200ms; }
-.nsu-nav-hover { position:absolute; top:0; left:0; border-radius:var(--r-sm); pointer-events:none; background:var(--surface-soft); }
+.nsu-nav-hover { position:absolute; top:0; left:0; border-radius:var(--r-sm); pointer-events:none; background:var(--hover-tint); }
 /* Foot: Updates once, then the student's name, a box you press (a line, no
    lift) that opens the menu under their name. */
 .nsu-kobra-nav .nsu-nav-footer { padding:12px 14px 14px; border-top:1px solid var(--hairline); gap:8px; }
 .nsu-nav-account { position:relative; display:flex; align-items:center; gap:10px; width:100%; padding:10px; border:1px solid var(--outline-soft); border-radius:var(--r-ctl); background:var(--surface-paper); box-shadow:var(--lift-ctl); text-align:left; color:var(--ink-primary); outline:none; font-family:var(--font-ui); transition:border-color 200ms,background 200ms,transform 120ms; }
 .nsu-nav-account[data-popup-open] { border-color:var(--outline-strong); }
-.nsu-nav-account:hover { background:var(--surface-soft); }
+.nsu-nav-account:hover { background:var(--hover-tint); }
 .nsu-nav-account:focus-visible { outline:2px solid var(--nsu-focus-edge); outline-offset:2px; }
 .nsu-nav-account[data-pressed] { transform:scale(.98); }
 /* The student's character stands bare: no circle, no tile (Alex, 25 Nov 2026). */
@@ -82,7 +82,7 @@
 .nsu-nav-updates[data-unread] { color:var(--ink-primary); }
 .nsu-nav-updates[data-unread] > svg { color:var(--ink-primary); }
 .nsu-nav-updates:active { background:var(--surface-soft); }
-.nsu-nav-updates:hover { background:var(--surface-soft); color:var(--ink-primary); }
+.nsu-nav-updates:hover { background:var(--hover-tint); color:var(--ink-primary); }
 .nsu-nav-updates:focus-visible { outline:2px solid var(--nsu-focus-edge); outline-offset:-2px; }
 /* An unread count is a readout, not a badge. */
 .nsu-nav-updates-count { font-family:'Departure Mono','Apercu Mono Pro',ui-monospace,monospace; font-size:13px; line-height:16px; letter-spacing:.02em; color:var(--ink-primary); white-space:nowrap; font-variant-numeric:tabular-nums; }
@@ -91,7 +91,7 @@
 .nsu-kobra-nav .nsu-nav-account-menu [data-slot=dropdown-menu-separator] { height:1px; margin:5px 6px; background:var(--hairline); }
 .nsu-kobra-nav .nsu-nav-account-menu :is([role=menuitem],[data-slot=dropdown-menu-sub-trigger]) { display:flex; align-items:center; gap:10px; min-height:36px; padding:0 12px; border-radius:var(--r-sm); font:400 14.5px/20px var(--font-ui); color:var(--ink-primary); }
 .nsu-kobra-nav .nsu-nav-account-menu :is([role=menuitem],[data-slot=dropdown-menu-sub-trigger]) > svg:first-child { width:20px; height:20px; color:var(--ink-secondary); }
-.nsu-kobra-nav .nsu-nav-account-menu :is([role=menuitem],[data-slot=dropdown-menu-sub-trigger]):is([data-highlighted],:focus-visible) { background:var(--surface-soft); }
+.nsu-kobra-nav .nsu-nav-account-menu :is([role=menuitem],[data-slot=dropdown-menu-sub-trigger]):is([data-highlighted],:focus-visible) { background:var(--hover-tint); }
 .nsu-kobra-nav .nsu-nav-account-menu [role=menuitem][data-variant=destructive], .nsu-kobra-nav .nsu-nav-account-menu [role=menuitem][data-variant=destructive] > svg:first-child { color:var(--danger-tint-ink); }
 .nsu-nav-menu-end { margin-left:auto; color:var(--ink-muted); }
 .nsu-nav-readout { font-family:'Departure Mono','Apercu Mono Pro',ui-monospace,monospace; font-size:13px; line-height:16px; letter-spacing:.02em; font-variant-numeric:tabular-nums; }

@@ -19,4 +19,4 @@
 .pt-pe-task .mb-source-material-copy small { color: var(--ink-muted); font: 400 13px/18px var(--font-ui); }
 .pt-pe-task .mb-source-material-open { width: 20px; height: 20px; border: 0; background: none; color: var(--ink-muted); }
 .pt-pe-task .mb-pe-rubric .mb-source-material-trigger { margin-bottom: var(--space-5); }
-@media (hover: hover) and (pointer: fine) { .pt-pe-task .mb-source-material-trigger:hover { background: var(--surface-soft); } }
+@media (hover: hover) and (pointer: fine) { .pt-pe-task .mb-source-material-trigger:hover { background: var(--hover-tint); } }

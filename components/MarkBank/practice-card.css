@@ -77,7 +77,7 @@
 .mb-practice .mb-source-material-open { width: 20px; height: 20px; border: 0; background: none; color: var(--ink-muted); }
 .dark .mb-practice :is(.mb-source-material-copy > span, .mb-source-material-icon) { color: var(--ink-muted); }
 @media (hover: hover) and (pointer: fine) {
-  .mb-practice .mb-source-material-trigger:hover { background: var(--surface-soft); }
+  .mb-practice .mb-source-material-trigger:hover { background: var(--hover-tint); }
 }
 
 

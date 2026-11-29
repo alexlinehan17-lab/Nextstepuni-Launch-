@@ -53,7 +53,7 @@
 .cr7-word[data-wrong] { color: var(--ink-muted); text-decoration: line-through; }
 .cr7-hit { margin: 0 1px; padding: 2px 6px; border-radius: 6px; background: var(--action); color: var(--action-ink); }
 @media (hover: hover) and (pointer: fine) {
-  .cr7-play[data-phase='spot'] .cr7-word:hover { background: var(--surface-soft); }
+  .cr7-play[data-phase='spot'] .cr7-word:hover { background: var(--hover-tint); }
 }
 .cr7-reveal { display: flex; flex-direction: column; gap: 14px; padding-top: 6px; }
 .cr7-got { display: flex; align-items: center; gap: 6px; color: var(--ink-primary); font-size: 14px; line-height: 20px; }

@@ -169,4 +169,4 @@
 .pt-politics-feed .mb-source-material-copy strong { color: var(--ink-primary); font: 400 16px/21px var(--font-ui); letter-spacing: -0.015em; }
 .pt-politics-feed .mb-source-material-copy small { color: var(--ink-muted); font: 400 13px/18px var(--font-ui); }
 .pt-politics-feed .mb-source-material-open { width: 20px; height: 20px; border: 0; background: none; color: var(--ink-muted); }
-@media (hover: hover) and (pointer: fine) { .pt-politics-feed .mb-source-material-trigger:hover { background: var(--surface-soft); } }
+@media (hover: hover) and (pointer: fine) { .pt-politics-feed .mb-source-material-trigger:hover { background: var(--hover-tint); } }

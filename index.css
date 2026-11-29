@@ -1422,7 +1422,7 @@ html:not(.dark) [class*="text-[#A0978D]"] {
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .mb-source-material-trigger:hover { background: var(--surface-soft); }
+  .mb-source-material-trigger:hover { background: var(--hover-tint); }
 }
 
 /* Scheme links sit between rubric paragraphs: a rule above and below. */
@@ -2069,3 +2069,7 @@ html:not(.dark) [class*="text-[#A0978D]"] {
 
 /* Page scroll lock behind modals, readers and drawers: components/ui/frame.css,
    section 9 (utils/bodyScrollLock.ts marks the page). */
+
+/* Under the pointer, a filled utility hover is the hover tint, not the sunken colour: the same #f5f5f5 on
+   white, a little lighter in dark, never darker than the page (area 9 Part 2, kind b; owner 28 Nov 2026). */
+.hover\:bg-surface-soft:hover, .dark .dark\:hover\:bg-surface-soft:hover { background-color: var(--hover-tint); }

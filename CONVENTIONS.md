@@ -195,7 +195,9 @@ the top of `index.css`, mirrored for TypeScript in `design/tokens.ts` and for Ta
 **Colour.** The page is white (`--surface-canvas`; dark `#181818`), never grey or cream. Four surfaces:
 canvas, `--surface-paper` (a box you press, the one raised sheet), `--surface-soft` (a track, a pressed
 moment, a disabled button, the selection-bar tray; never the fill of a control), `--surface-raised` (menus,
-sheets, messages). Ink `--ink-primary` / `--ink-secondary` / `--ink-muted`; lines `--hairline`,
+sheets, messages). Under the pointer a row or control takes `--hover-tint` (a tint over what it sits on: `#f5f5f5`
+on white, a little lighter in dark, never darker than the page; owner, 28 Nov 2026), not `--surface-soft`,
+which is darker than the page in dark. Ink `--ink-primary` / `--ink-secondary` / `--ink-muted`; lines `--hairline`,
 `--outline-soft` (a control's line), `--outline-strong` (the ink edge of what is chosen). The main button is
 charcoal, `--action`. **Orange `--nsu-orange` (`#eb692a`) is for the artwork only** (the Star Crew, a tool's
 drawing, the wordmark's full stop, one live word, the student's own value in a graph); onboarding's own
