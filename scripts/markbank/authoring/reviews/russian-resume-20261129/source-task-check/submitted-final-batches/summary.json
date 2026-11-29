@@ -1,0 +1,96 @@
+{
+  "at": "2026-11-29T23:41:14.709542+00:00",
+  "fixedPins": {
+    "base-main": "a7ff7d6b1eb90b0247e5a1313cfbcce2dae5dcf8",
+    "batch6": "4368ac1b6b10d24523ced435c378d16f0e2844f8",
+    "batch7": "a2fcfca015c8461a672245ae12e104b20488b9e0",
+    "batch8": "a58ac986e63d852eaae6ce4b60c6d28dec88c633",
+    "batch9": "43f3ddf3e1ba5203e4eecf99be056856f55e3f35"
+  },
+  "actualExportResults": {
+    "base-main": {
+      "countedAsks": 560,
+      "coveredAsks": 547,
+      "openAsks": 13,
+      "gapCards": 13
+    },
+    "batch6": {
+      "countedAsks": 560,
+      "coveredAsks": 547,
+      "openAsks": 13,
+      "gapCards": 13
+    },
+    "batch7": {
+      "countedAsks": 560,
+      "coveredAsks": 547,
+      "openAsks": 13,
+      "gapCards": 13
+    },
+    "batch8": {
+      "countedAsks": 560,
+      "coveredAsks": 554,
+      "openAsks": 6,
+      "gapCards": 6
+    },
+    "batch9": {
+      "countedAsks": 560,
+      "coveredAsks": 553,
+      "openAsks": 7,
+      "gapCards": 7
+    }
+  },
+  "originalBindingSha256": "8b32b16f5085e9f18d4e3fe1f4e4e2965a923271e7b8427c1163b1323a25e71d",
+  "fontAmendmentSha256": "f65c5500b07c485e9c827989ea5a2749a24b3ac36f403cf408d4c63c8280c8f1",
+  "submittedChangedTaskFields": {
+    "ru-2012-hl-la1": [
+      "batch8"
+    ],
+    "ru-2011-hl-c2": [
+      "batch8"
+    ],
+    "ru-2012-hl-la1-ii": [
+      "batch8"
+    ],
+    "ru-2012-hl-la1-iii": [
+      "batch8"
+    ],
+    "ru-2011-hl-c2-2": [
+      "batch8"
+    ],
+    "ru-2011-hl-c2-3": [
+      "batch8"
+    ],
+    "ru-2011-hl-c2-4": [
+      "batch8"
+    ],
+    "ru-2010-hl-la1": [
+      "batch9"
+    ],
+    "ru-2010-hl-gw": [
+      "batch9"
+    ],
+    "ru-2010-hl-la1-1-ii": [
+      "batch9"
+    ],
+    "ru-2010-hl-la1-2-i": [
+      "batch9"
+    ],
+    "ru-2010-hl-la1-2-ii": [
+      "batch9"
+    ],
+    "ru-2010-hl-la1-3": [
+      "batch9"
+    ],
+    "ru-2010-hl-la1-4": [
+      "batch9"
+    ]
+  },
+  "prospectiveUnion": {
+    "countedAsks": 560,
+    "coveredAsks": 560,
+    "openAsks": 0
+  },
+  "prospectiveUnionIsMergedRuntime": false,
+  "wholeSubjectCompletion": false,
+  "scope": "Thirteen older sittings and exact task identity/boundary fields only. The union is a read-only projection, not a merged, live, answer, heading, recording or scoring verification."
+}
