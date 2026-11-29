@@ -1730,7 +1730,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator and his mother live in two different worlds. Do you agree? Refer to the text in support of your answer. (Answer in English, two points, about 50 words in total.)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme lists 2 further accepted answer(s) for this ask. The scheme closes its list with \"Etc.\", so an answer it does not print may still be right.", openList: true, group: {"claimMax":2,"perOption":5,"options":["Candidates may choose to agree or disagree using the following points.","Agree:","The narrator His mother","Lives in a town, independent, loner Lives in the country, family orientated","Represents a traditional world, stuck in the","Represents a modern world past","His life is chaotic Her life is stable","He is very familiar with the infrastructure of His mother looks lost – walking in the the town middle of the road","He is very surprised to meet his mother She’s not surprised at all","He is hanging around with no reason, walks","She is focused on finding her son, walks fast slowly","She is quiet, sullen, caring, modest,","He is a show off/boaster, dishonest forgiving","He is poor She is wealthy","Disagree:","Both wander around the town in an unknown direction"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme lists 2 further accepted answer(s) for this ask. The scheme closes its list with \"Etc.\", so an answer it does not print may still be right. The scheme also prints: “No reference to the text – minus 1 Mark”", openList: true, group: {"claimMax":2,"perOption":5,"options":["Candidates may choose to agree or disagree using the following points.","Agree:","The narrator His mother","Lives in a town, independent, loner Lives in the country, family orientated","Represents a traditional world, stuck in the","Represents a modern world past","His life is chaotic Her life is stable","He is very familiar with the infrastructure of His mother looks lost – walking in the the town middle of the road","He is very surprised to meet his mother She’s not surprised at all","He is hanging around with no reason, walks","She is focused on finding her son, walks fast slowly","She is quiet, sullen, caring, modest,","He is a show off/boaster, dishonest forgiving","He is poor She is wealthy","Disagree:","Both wander around the town in an unknown direction"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -1955,7 +1955,7 @@ export const CARDS: SecCard[] = [
     questionText: "Volunteering can change your life. Discuss. Refer to the text in support of your answer. (Answer in English, two points, about 50 words in total).",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":5,"options":["helps to find your own path","helps to get to know yourself better","helps to gain practical every-day skills","clarifies your career choices","helps to gain new skills and competences","helps with employment","gives additional marks when entering university","gives an opportunity to learn a new language","helps to find friends","helps to meet new people","gives a feeling of belonging and being wanted"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme also prints: “No reference to the text – minus 1 Mark”", group: {"claimMax":2,"perOption":5,"options":["helps to find your own path","helps to get to know yourself better","helps to gain practical every-day skills","clarifies your career choices","helps to gain new skills and competences","helps with employment","gives additional marks when entering university","gives an opportunity to learn a new language","helps to find friends","helps to meet new people","gives a feeling of belonging and being wanted"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -1992,6 +1992,1995 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Lithuanian 2022 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2022 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2022-hl-b-3-a", topicId: "lithuanian-2-4", conceptId: "suauge-vaikai-tevai-visada-gerai-sutaria",
+    section: "B", questionRef: "2022 HL Section B Q3(a)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Suaugę vaikai ir tėvai ne visada gerai sutaria. Ar svarbu palaikyti gerus santykius su šeimos nariais? (apie 200 žodžių)",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TREČIA UŽDUOTIS",
+          "title": "Trečia užduotis (a) — answer in Lithuanian",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2022 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2022-hl-b-3-b", topicId: "lithuanian-2-4", conceptId: "klaidu-darome-visi-sunku-pripazinti-klydus",
+    section: "B", questionRef: "2022 HL Section B Q3(b)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Klaidų darome visi. Ar sunku pripažinti klydus? Kaip ištaisyti savo klaidas? (apie 200 žodžių)",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TREČIA UŽDUOTIS",
+          "title": "Trečia užduotis (b) — answer in Lithuanian",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2022 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2022-hl-b-3-c", topicId: "lithuanian-2-4", conceptId: "daznai-zmones-padeda-vieni-kitiems-kokius",
+    section: "B", questionRef: "2022 HL Section B Q3(c)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Dažnai žmonės padeda vieni kitiems. Kokius gerus darbus esate padarę jūs? (Istorija gali būti reali arba išgalvota). (apie 200 žodžių)",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TREČIA UŽDUOTIS",
+          "title": "Trečia užduotis (c) — answer in Lithuanian",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2022 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2022-hl-b-4-a", topicId: "lithuanian-2-4", conceptId: "savanoriaujate-gyvunu-prieglaudoje-kuriai-labai-truksta",
+    section: "B", questionRef: "2022 HL Section B Q4(a)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Savanoriaujate gyvūnų prieglaudoje, kuriai labai trūksta pinigų būtiniausioms prekėms. Parašykite elektroninę žinutę savo draugams. • Paprašykite paaukoti. • Paaiškinkite, kam ir kodėl bus skiriami pinigai. (apie 200 žodžių)",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "KETVIRTA UŽDUOTIS",
+          "title": "Ketvirta užduotis (a) — answer in Lithuanian",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2022 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2022-hl-b-4-b", topicId: "lithuanian-2-4", conceptId: "dalyvaujate-mokyklos-studentu-atstovybes-rinkimuose-laiska",
+    section: "B", questionRef: "2022 HL Section B Q4(b)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Dalyvaujate mokyklos studentų atstovybės rinkimuose. Parašykite laišką savo draugams ir pakvieskite balsuoti už jus. • Kodėl jūs esate tinkamiausias kandidatas į šias pareigas? • Ką mokykloje pakeisite? (apie 200 žodžių)",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "KETVIRTA UŽDUOTIS",
+          "title": "Ketvirta užduotis (b) — answer in Lithuanian",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2022 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2022-hl-b-4-c", topicId: "lithuanian-2-4", conceptId: "mokykloje-vyksta-kulturos-naktis-papasakokite-savo",
+    section: "B", questionRef: "2022 HL Section B Q4(c)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Mokykloje vyksta kultūros naktis. Papasakokite apie savo kilmės šalį: maistą, gamtą, orą, ką žmonės veikia.",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "KETVIRTA UŽDUOTIS",
+          "title": "Ketvirta užduotis (c) — answer in Lithuanian",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2022 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2022-hl-b-5-a", topicId: "lithuanian-2-4", conceptId: "gyvename-globaliame-pasaulyje-jusu-nuomone-jaunimas",
+    section: "B", questionRef: "2022 HL Section B Q5(a)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Gyvename globaliame pasaulyje. Jūsų nuomone, ar jaunimas turėtų studijuoti, gyventi ir dirbti kitose šalyse ar likti savo šalyje? (apie 150 žodžių)",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PENKTA UŽDUOTIS",
+          "title": "Penkta užduotis (a) — answer in Lithuanian",
+          "pages": [
+                16
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2022 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2022-hl-b-5-b", topicId: "lithuanian-2-4", conceptId: "dabar-ypac-daug-kalbama-dvikalbystes-daugiakalbystes",
+    section: "B", questionRef: "2022 HL Section B Q5(b)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Dabar ypač daug kalbama apie dvikalbystės, daugiakalbystės naudą. Jūsų nuomone, ar kalbų mokėjimas yra teigiamas dalykas ir kodėl? (apie 150 žodžių)",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PENKTA UŽDUOTIS",
+          "title": "Penkta užduotis (b) — answer in Lithuanian",
+          "pages": [
+                16
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2022 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2022-hl-b-5-c", topicId: "lithuanian-2-4", conceptId: "amziuje-daug-senu-zmoniu-jauciasi-vienisi",
+    section: "B", questionRef: "2022 HL Section B Q5(c)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "21 amžiuje daug senų žmonių jaučiasi vieniši. Jūsų nuomone, ką daryti, kad senjorai jaustųsi bendruomenės dalimi? (apie 150 žodžių)",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PENKTA UŽDUOTIS",
+          "title": "Penkta užduotis (c) — answer in Lithuanian",
+          "pages": [
+                17
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-la-1-a", topicId: "lithuanian-0-0", conceptId: "koki-egzamina-laike-gediminas",
+    section: "LA", questionRef: "2022 HL Section LA Q1(a)",
+    stem: "You will hear a conversation between two friends Jūratė and Gediminas. Answer the questions in Lithuanian.",
+    questionText: "Kokį egzaminą laikė Gediminas?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Anglų kalbos", marks: 4, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(a)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-la-1-b", topicId: "lithuanian-0-0", conceptId: "gediminas-ilgai-neskambino-juratei",
+    section: "LA", questionRef: "2022 HL Section LA Q1(b)",
+    stem: "You will hear a conversation between two friends Jūratė and Gediminas. Answer the questions in Lithuanian.",
+    questionText: "Kodėl Gediminas ilgai neskambino Jūratei?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["Buvo užsiėmęs","Ruošėsi egzaminui","Mokėsi"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(b)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-la-2-a", topicId: "lithuanian-0-0", conceptId: "kur-gediminas-kviecia-jurate",
+    section: "LA", questionRef: "2022 HL Section LA Q2(a)",
+    stem: "You will hear a conversation between two friends Jūratė and Gediminas. Answer the questions in Lithuanian.",
+    questionText: "Kur Gediminas kviečia Jūratę?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Į koncertą", marks: 4, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(a)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-la-2-b", topicId: "lithuanian-0-0", conceptId: "kuria-savaites-diena-jurate-gediminas-susitiks",
+    section: "LA", questionRef: "2022 HL Section LA Q2(b)",
+    stem: "You will hear a conversation between two friends Jūratė and Gediminas. Answer the questions in Lithuanian.",
+    questionText: "Kurią savaitės dieną Jūratė ir Gediminas susitiks?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Šeštadienį", marks: 4, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(b)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-la-3-a", topicId: "lithuanian-0-0", conceptId: "kelinta-valanda-vyks-koncertas",
+    section: "LA", questionRef: "2022 HL Section LA Q3(a)",
+    stem: "You will hear a conversation between two friends Jūratė and Gediminas. Answer the questions in Lithuanian.",
+    questionText: "Kelintą valandą vyks koncertas?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Septintą / 7 valandą / 19 valandą", marks: 4, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 3(a)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-la-3-b", topicId: "lithuanian-0-0", conceptId: "kur-vakarieniaus-jurate-gediminu",
+    section: "LA", questionRef: "2022 HL Section LA Q3(b)",
+    stem: "You will hear a conversation between two friends Jūratė and Gediminas. Answer the questions in Lithuanian.",
+    questionText: "Kur vakarieniaus Jūratė su Gediminu?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme allows “Restorane” for 3 marks, in place of “Lietuviškų patiekalų restorane”, never beside it.", group: {"claimMax":1,"perOption":4,"options":["Lietuviškų patiekalų restorane","Restorane"],"optionMarks":[4,3],"optionOf":[null,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 3(b)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-lb-1-a", topicId: "lithuanian-0-0", conceptId: "kaip-vadinasi-giedres-zickytes-filmas",
+    section: "LB", questionRef: "2022 HL Section LB Q1(a)",
+    stem: "You will hear a conversation in which film recommendations are given. Answer the questions in Lithuanian.",
+    questionText: "Kaip vadinasi Giedrės Žickytės filmas?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Šuolis", marks: 4, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-lb-1-b", topicId: "lithuanian-0-0", conceptId: "kas-tapo-zmogaus-laisviu-pazeidimo-simboliu",
+    section: "LB", questionRef: "2022 HL Section LB Q1(b)",
+    stem: "You will hear a conversation in which film recommendations are given. Answer the questions in Lithuanian.",
+    questionText: "Kas tapo žmogaus laisvių pažeidimo simboliu?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Lietuvis / Lietuvis iš Griškabūdžio /Jūreivis / S.Kudirka", marks: 4, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-lb-2-a", topicId: "lithuanian-0-0", conceptId: "kas-filme-landsbergi-atskleidzia-lietuvos-laisves",
+    section: "LB", questionRef: "2022 HL Section LB Q2(a)",
+    stem: "You will hear a conversation in which film recommendations are given. Answer the questions in Lithuanian.",
+    questionText: "Kas filme apie Landsbergį atskleidžia Lietuvos laisvės istoriją? (Paminėkite vieną)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme allows “Pasakojimas” for 3 marks, in place of “Landsbergio pasakojimas”, never beside it. The scheme allows “Kadrai” for 3 marks, in place of “Archyviniai kadrai”, never beside it.", group: {"claimMax":1,"perOption":4,"options":["Landsbergio pasakojimas","Archyviniai kadrai","Pasakojimas","Kadrai"],"optionMarks":[4,4,3,3],"optionOf":[null,null,0,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-lb-2-b", topicId: "lithuanian-0-0", conceptId: "kelintais-metais-lietuvos-buvo-isvesti-rusu",
+    section: "LB", questionRef: "2022 HL Section LB Q2(b)",
+    stem: "You will hear a conversation in which film recommendations are given. Answer the questions in Lithuanian.",
+    questionText: "Kelintais metais iš Lietuvos buvo išvesti rusų kariai?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "1993", marks: 4, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-lb-3", topicId: "lithuanian-0-0", conceptId: "kur-feliksas-gruodis-pasiule-ikurti-nauja",
+    section: "LB", questionRef: "2022 HL Section LB Q3",
+    stem: "You will hear a conversation in which film recommendations are given. Answer the questions in Lithuanian.",
+    questionText: "Kur Feliksas Gruodis pasiūlė įkurti naują Lietuvą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Afrika", marks: 4, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 3",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-lc-1-a", topicId: "lithuanian-0-0", conceptId: "sea-ginte-vaisvilaite-research",
+    section: "LC", questionRef: "2022 HL Section LC Q1(a)",
+    stem: "You will hear three stories about different occupations. Each story will be played three times. Answer the questions in English.",
+    questionText: "Which sea does Gintė Vaišvilaitė research?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Baltic sea / Baltic", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-lc-1-b", topicId: "lithuanian-0-0", conceptId: "measurements-ginte-take",
+    section: "LC", questionRef: "2022 HL Section LC Q1(b)",
+    stem: "You will hear three stories about different occupations. Each story will be played three times. Answer the questions in English.",
+    questionText: "What measurements does Gintė take? (Give one detail)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["Water temperature","Current speed"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-lc-2", topicId: "lithuanian-0-0", conceptId: "jurgis-vilnius",
+    section: "LC", questionRef: "2022 HL Section LC Q2",
+    stem: "You will hear three stories about different occupations. Each story will be played three times. Answer the questions in English.",
+    questionText: "What did Jurgis do in Vilnius?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme prices “Lived there” at 3 marks, as an answer of its own.", group: {"claimMax":1,"perOption":4,"options":["Studied (business administration)","Established various business companies","Lived there"],"optionMarks":[4,4,3],"optionOf":[null,null,null]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-lc-3", topicId: "lithuanian-0-0", conceptId: "janina-snail-farm-like",
+    section: "LC", questionRef: "2022 HL Section LC Q3",
+    stem: "You will hear three stories about different occupations. Each story will be played three times. Answer the questions in English.",
+    questionText: "What is Janina’s snail farm like? (Give two details)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":2,"options":["It’s next to her house","It’s small","It’s hard to see","It houses many snails","It’s only a few acres","There is cabbage and horseradish on the farm","There are wooden planks on the farm"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 3",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-ld-1-a", topicId: "lithuanian-0-0", conceptId: "product-keliauk-ragauk-advertises",
+    section: "LD", questionRef: "2022 HL Section LD Q1(a)",
+    stem: "You will hear an advertisement about gastronomic tourism. Answer the questions in English.",
+    questionText: "Name one product that “Keliauk ir ragauk” advertises?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme prices “Gastronomic itineraries” at 3 marks, as an answer of its own.", group: {"claimMax":1,"perOption":4,"options":["Ice – cream","Ice – cream map","Gastronomic itineraries"],"optionMarks":[4,4,3],"optionOf":[null,null,null]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-ld-1-b", topicId: "lithuanian-0-0", conceptId: "first-lithuanian-dessert",
+    section: "LD", questionRef: "2022 HL Section LD Q1(b)",
+    stem: "You will hear an advertisement about gastronomic tourism. Answer the questions in English.",
+    questionText: "What was the first Lithuanian dessert?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Cucumbers with honey", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-ld-1-c", topicId: "lithuanian-0-0", conceptId: "flavours-first-lithuanian-ice-creams-flavours",
+    section: "LD", questionRef: "2022 HL Section LD Q1(c)",
+    stem: "You will hear an advertisement about gastronomic tourism. Answer the questions in English.",
+    questionText: "What were the flavours of the first Lithuanian ice-creams? Name two flavours.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":2,"options":["Cherry","Currant","Orange blossom","Violet","Coffee","Cloves","Carnations"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(c)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-ld-2-a", topicId: "lithuanian-0-0", conceptId: "important-create-gastronomic-tourist-routes",
+    section: "LD", questionRef: "2022 HL Section LD Q2(a)",
+    stem: "You will hear an advertisement about gastronomic tourism. Answer the questions in English.",
+    questionText: "Why is it important to create gastronomic tourist routes?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["It attracts tourists","It encourages tourists to find cafes in different regions","Tourists spend half of their budget"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-ld-2-b", topicId: "lithuanian-0-0", conceptId: "many-types-cold-beetroot-soup-feature",
+    section: "LD", questionRef: "2022 HL Section LD Q2(b)",
+    stem: "You will hear an advertisement about gastronomic tourism. Answer the questions in English.",
+    questionText: "How many types of cold beetroot soup feature on the map?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "32", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-ld-2-c", topicId: "lithuanian-0-0", conceptId: "communication-campaign-take-place",
+    section: "LD", questionRef: "2022 HL Section LD Q2(c)",
+    stem: "You will hear an advertisement about gastronomic tourism. Answer the questions in English.",
+    questionText: "Where does the communication campaign take place?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["Abroad / in foreign countries","Vilnius Airport"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(c)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-le-1-a", topicId: "lithuanian-0-0", conceptId: "weather-forecast-february",
+    section: "LE", questionRef: "2022 HL Section LE Q1(a)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "What is the weather forecast for February? (Give one detail)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "It’s cold / very cold / cold is back / getting colder", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-le-1-b", topicId: "lithuanian-0-0", conceptId: "coldest-temperature-expected-sunday",
+    section: "LE", questionRef: "2022 HL Section LE Q1(b)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "What is the coldest temperature expected on Sunday?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["-27 (during the night)","-15 (during the day)"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-le-2-a", topicId: "lithuanian-0-0", conceptId: "treasure-dates-back-period-duke",
+    section: "LE", questionRef: "2022 HL Section LE Q2(a)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "The treasure dates back to the period of which Duke?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Jogaila", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
+    id: "lt-2022-hl-le-2-b", topicId: "lithuanian-0-0", conceptId: "kind-person-might-treasure-belonged",
+    section: "LE", questionRef: "2022 HL Section LE Q2(b)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "What kind of person might the treasure have belonged to?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["Rich","Noble","Royal"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2022 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2022 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-a-1-a", topicId: "lithuanian-2-1", conceptId: "kokiu-buna-dzinsu-dvi",
+    section: "U1", questionRef: "2023 HL Section A Q1(a)",
+    stem: "Pirma užduotis",
+    questionText: "Kokių būna džinsų? Parašykite dvi detales. (1 dalis)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":2,"options":["Šviesiai mėlyni","Suplyšę per kelius","Juodi","Siauri","Aptempti","Raudoni","Žali","Platėjantys","Apsmukę","Puošti „Swarovski“ kristalais","Margingti leopardo kailio raštais","Auksiniai","Su prisiūta prie liemens trumpikių imitacija","Su klynu vos virš kelių (rytietiški)"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PIRMA UŽDUOTIS",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                4,
+                5
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language."
     },
   } as SecCard,
   {
@@ -2205,7 +4194,7 @@ export const CARDS: SecCard[] = [
     questionText: "According to the narrator, jeans are more than just a pair of trousers. Do you agree? What do jeans represent for her? What does she find special about them and why? Refer to the text in support of your answer. (Answer in English, two points, about 50 words in total.)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":5,"options":["Candidates may choose to agree or disagree using the following points.","Freedom","Personality","Higher social class","High status","Friendship","Summer","Travel / journey","Love","Mythology / mystery","Connection with her father","Personal growth"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme also prints: “No reference to the text – minus 1 Mark”", group: {"claimMax":2,"perOption":5,"options":["Candidates may choose to agree or disagree using the following points.","Freedom","Personality","Higher social class","High status","Friendship","Summer","Travel / journey","Love","Mythology / mystery","Connection with her father","Personal growth"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2455,7 +4444,7 @@ export const CARDS: SecCard[] = [
     questionText: "Although there are already some successful ecological projects in Lithuania, other projects are currently being considered. Discuss. Refer to the text in support of your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":5,"options":["one project.","Successful ecological projects: machines for plastic / glass bottles and cans / birds saving project.","Projects under consideration: zero waste shops / machines for tetrapacks."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme also prints: “No reference to the text – minus 1 Mark” “Candidates must discuss any of following details and provide their own point of view of at least one project.” “If no point of view provided award 3 marks.”", group: {"claimMax":1,"perOption":5,"options":["one project.","Successful ecological projects: machines for plastic / glass bottles and cans / birds saving project.","Projects under consideration: zero waste shops / machines for tetrapacks."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2480,7 +4469,7 @@ export const CARDS: SecCard[] = [
     questionText: "In what way do these ecological projects rely on peoples’ social‐mindedness, awareness and values? Discuss. Refer to the text in support of your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":5,"options":["for a project be successful people have to be aware of it and comply with it","people have to be aware of nature’s rhythm","living in harmony benefits for both: nature and people","should be a natural thing to care for ecology","government grants"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme also prints: “No reference to the text – minus 1 Mark” “If no point of view provided award 3 marks.”", group: {"claimMax":1,"perOption":5,"options":["for a project be successful people have to be aware of it and comply with it","people have to be aware of nature’s rhythm","living in harmony benefits for both: nature and people","should be a natural thing to care for ecology","government grants"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2492,6 +4481,1974 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Lithuanian 2023 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2023-hl-b-3-a", topicId: "lithuanian-2-4", conceptId: "apsirengimo-stilius-drabuziai-suteikia-laisves-padeda",
+    section: "B", questionRef: "2023 HL Section B Q3(a)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Apsirengimo stilius, drabužiai suteikia laisvės, padeda išreikšti save. Aptarkite. (apie 200 žodžių)",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TREČIA UŽDUOTIS",
+          "title": "Trečia užduotis (a) — answer in Lithuanian",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2023-hl-b-3-b", topicId: "lithuanian-2-4", conceptId: "muzika-svarbi-jusu-gyvenime-pagriskite-savo",
+    section: "B", questionRef: "2023 HL Section B Q3(b)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Ar muzika svarbi jūsų gyvenime? Kodėl? Pagrįskite savo nuomonę. (apie 200 žodžių)",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TREČIA UŽDUOTIS",
+          "title": "Trečia užduotis (b) — answer in Lithuanian",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2023-hl-b-3-c", topicId: "lithuanian-2-4", conceptId: "aplinkos-uzterstumas-didele-sio-amziaus-problema",
+    section: "B", questionRef: "2023 HL Section B Q3(c)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Aplinkos užterštumas yra didelė šio amžiaus problema. Ar sutinkate su šiuo teiginiu? Kaip prisidėti prie ekologinių problemų sprendimo? Ar vienas žmogus gali ką nors pakeisti? (apie 200 žodžių)",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TREČIA UŽDUOTIS",
+          "title": "Trečia užduotis (c) — answer in Lithuanian",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2023-hl-b-4-a", topicId: "lithuanian-2-4", conceptId: "jusu-mokykla-organizuoja-pazintine-isvyka-uzsieni",
+    section: "B", questionRef: "2023 HL Section B Q4(a)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Jūsų mokykla organizuoja pažintinę išvyką į užsienį. Parašykite motyvacinį laišką: • Kodėl norėtumėte vykti į kelionę? • Kokiomis kalbomis kalbate? • Ką norėtumėte pamatyti? • Kokį transportą pasirinksite? (apie 200 žodžių)",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "KETVIRTA UŽDUOTIS",
+          "title": "Ketvirta užduotis (a) — answer in Lithuanian",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2023-hl-b-4-b", topicId: "lithuanian-2-4", conceptId: "jums-metu-mokate-anglu-lietuviu-kalbas",
+    section: "B", questionRef: "2023 HL Section B Q4(b)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Jums 18 metų? Mokate anglų ir lietuvių kalbas? Esate atsakingas / ‐a ir kūrybingas / ‐a? Kviečiame savanoriauti vaikų vasaros stovykloje. Parašykite laišką stovyklos organizatoriams ir pasiūlykite savo kandidatūrą: • Kodėl norite savanoriauti stovykloje? • Kokios darbo patirties turite? • Kiek laiko mokotės lietuvių kalbos, ar mokate kitų kalbų? • Paklauskite apie gyvenimo sąlygas stovykloje. (apie 200 žodžių)",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "KETVIRTA UŽDUOTIS",
+          "title": "Ketvirta užduotis (b) — answer in Lithuanian",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2023-hl-b-4-c", topicId: "lithuanian-2-4", conceptId: "jusu-miesto-jaunimo-klubas-rengia-konkursa",
+    section: "B", questionRef: "2023 HL Section B Q4(c)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Jūsų miesto jaunimo klubas rengia konkursą „Mano herojus”. Originaliausias rašinys bus apdovanotas prizu. Papasakokite:",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "KETVIRTA UŽDUOTIS",
+          "title": "Ketvirta užduotis (c) — answer in Lithuanian",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2023-hl-b-5-a", topicId: "lithuanian-2-4", conceptId: "ismokti-lietuviu-kalbos-gyvenant-airijoje-misija",
+    section: "B", questionRef: "2023 HL Section B Q5(a)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Išmokti lietuvių kalbos gyvenant Airijoje yra misija neįmanoma. Pagrįskite arba paneikite šį teiginį. (apie 150 žodžių)",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PENKTA UŽDUOTIS",
+          "title": "Penkta užduotis (a) — answer in Lithuanian",
+          "pages": [
+                16
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2023-hl-b-5-b", topicId: "lithuanian-2-4", conceptId: "hibridinis-mokymasis-vyksta-tada-kai-vieni",
+    section: "B", questionRef: "2023 HL Section B Q5(b)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Hibridinis mokymasis vyksta tada, kai vieni tos pačios klasės mokiniai mokosi klasėje, o kiti jungiasi iš namų. Jūsų nuomone, kokie yra hibridinio mokymosi privalumai ir trūkumai? (apie 150 žodžių)",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PENKTA UŽDUOTIS",
+          "title": "Penkta užduotis (b) — answer in Lithuanian",
+          "pages": [
+                16
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2023 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2023-hl-b-5-c", topicId: "lithuanian-2-4", conceptId: "turizmas-brangus-malonumas-jusu-nuomone-galima",
+    section: "B", questionRef: "2023 HL Section B Q5(c)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Turizmas – brangus malonumas. Jūsų nuomone, ar galima keliauti pigiai? Pagrįskite savo nuomonę. (apie 150 žodžių)",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PENKTA UŽDUOTIS",
+          "title": "Penkta užduotis (c) — answer in Lithuanian",
+          "pages": [
+                17
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-la-1-a", topicId: "lithuanian-0-0", conceptId: "kur-buvo-linas",
+    section: "LA", questionRef: "2023 HL Section LA Q1(a)",
+    stem: "You will hear a conversation between two friends, Linas and Marija. Answer the questions in Lithuanian.",
+    questionText: "Kur buvo Linas?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme allows “Mokslo parodoje” for 3 marks, in place of “Mokslo ir technologijų parodoje”, never beside it. The scheme allows “Technologijų parodoje” for 3 marks, in place of “Mokslo ir technologijų parodoje”, never beside it. The scheme allows “Parodoje” for 2 marks, in place of “Mokslo ir technologijų parodoje”, never beside it.", group: {"claimMax":1,"perOption":4,"options":["Mokslo ir technologijų parodoje","Mokslo parodoje","Technologijų parodoje","Parodoje"],"optionMarks":[4,3,3,2],"optionOf":[null,0,0,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(a)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-la-1-b", topicId: "lithuanian-0-0", conceptId: "kuo-ypatingas-robotas-azuolas",
+    section: "LA", questionRef: "2023 HL Section LA Q1(b)",
+    stem: "You will hear a conversation between two friends, Linas and Marija. Answer the questions in Lithuanian.",
+    questionText: "Kuo ypatingas robotas Ąžuolas?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":5,"options":["Kalba lietuviškai","Su juo galima bendrauti lietuviškai"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(b)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-la-2-a", topicId: "lithuanian-0-0", conceptId: "kas-marijai-egle-jonas",
+    section: "LA", questionRef: "2023 HL Section LA Q2(a)",
+    stem: "You will hear a conversation between two friends, Linas and Marija. Answer the questions in Lithuanian.",
+    questionText: "Kas Marijai yra Eglė ir Jonas?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Eglė – sesuo, sesė", marks: 2, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme prints “Brolis – no marks awarded”." },
+    { id: "r-2", kind: "point", verbatim: "Jonas – pusbrolis", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(a)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-la-2-b", topicId: "lithuanian-0-0", conceptId: "linas-seniai-nori-apsilankyti-kavineje",
+    section: "LA", questionRef: "2023 HL Section LA Q2(b)",
+    stem: "You will hear a conversation between two friends, Linas and Marija. Answer the questions in Lithuanian.",
+    questionText: "Kodėl Linas seniai nori apsilankyti kavinėje?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme allows “Nes kavinė nauja/naujai atidaryta” for 2 marks, in place of “Nes kavinė naujai atidaryta ir jaunimas ją mėgsta”, never beside it. The scheme allows “Nes jaunimas ją mėgsta” for 2 marks, in place of “Nes kavinė naujai atidaryta ir jaunimas ją mėgsta”, never beside it.", group: {"claimMax":1,"perOption":4,"options":["Nes kavinė naujai atidaryta ir jaunimas ją mėgsta","Nes kavinė nauja/naujai atidaryta","Nes jaunimas ją mėgsta"],"optionMarks":[4,2,2],"optionOf":[null,0,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(b)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-la-3-a", topicId: "lithuanian-0-0", conceptId: "kiek-kainuoja-kava",
+    section: "LA", questionRef: "2023 HL Section LA Q3(a)",
+    stem: "You will hear a conversation between two friends, Linas and Marija. Answer the questions in Lithuanian.",
+    questionText: "Kiek kainuoja kava?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["2.50","Du eurai penkiasdešimt"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 3(a)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-la-3-b", topicId: "lithuanian-0-0", conceptId: "kur-linas-nori-nusifotografuoti",
+    section: "LA", questionRef: "2023 HL Section LA Q3(b)",
+    stem: "You will hear a conversation between two friends, Linas and Marija. Answer the questions in Lithuanian.",
+    questionText: "Kur Linas nori nusifotografuoti?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme allows “Prie sienos” for 3 marks, in place of “Prie grafičių (išmargintos) sienos”, never beside it. The scheme allows “Prie grafičių” for 3 marks, in place of “Prie grafičių (išmargintos) sienos”, never beside it.", group: {"claimMax":1,"perOption":4,"options":["Prie grafičių (išmargintos) sienos","Prie sienos","Prie grafičių"],"optionMarks":[4,3,3],"optionOf":[null,0,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 3(b)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-lb-1-a", topicId: "lithuanian-0-0", conceptId: "kuriame-amziuje-gyveno-tadas-blinda",
+    section: "LB", questionRef: "2023 HL Section LB Q1(a)",
+    stem: "You will hear a story about the Lithuanian legendary person Tadas Blinda. Answer the questions in Lithuanian.",
+    questionText: "Kuriame amžiuje gyveno Tadas Blinda?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "19 amžiuje / devynioliktame amžiuje / XIXa.", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-lb-1-b", topicId: "lithuanian-0-0", conceptId: "suzinome-tado-blindos-seima-dvi",
+    section: "LB", questionRef: "2023 HL Section LB Q1(b)",
+    stem: "You will hear a story about the Lithuanian legendary person Tadas Blinda. Answer the questions in Lithuanian.",
+    questionText: "Ką sužinome apie Tado Blindos šeimą? Parašykite dvi detales.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":2,"options":["Tėvai valdė didelį ūkį","Žmona Barbora","3 dukterys"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-lb-1-c", topicId: "lithuanian-0-0", conceptId: "kaip-blinda-padedavo-vargsams",
+    section: "LB", questionRef: "2023 HL Section LB Q1(c)",
+    stem: "You will hear a story about the Lithuanian legendary person Tadas Blinda. Answer the questions in Lithuanian.",
+    questionText: "Kaip Blinda padėdavo vargšams?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme allows “Duodavo pinigų” for 2 marks, in place of “Duodavo pinigų ir nupirkdavo maisto”, never beside it. The scheme allows “Nupirkdavo maisto” for 2 marks, in place of “Duodavo pinigų ir nupirkdavo maisto”, never beside it.", group: {"claimMax":1,"perOption":4,"options":["Duodavo pinigų ir nupirkdavo maisto","Duodavo pinigų","Nupirkdavo maisto"],"optionMarks":[4,2,2],"optionOf":[null,0,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(c)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-lb-2-a", topicId: "lithuanian-0-0", conceptId: "suzinome-tado-blindos-isvaizda",
+    section: "LB", questionRef: "2023 HL Section LB Q2(a)",
+    stem: "You will hear a story about the Lithuanian legendary person Tadas Blinda. Answer the questions in Lithuanian.",
+    questionText: "Ką sužinome apie Tado Blindos išvaizdą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Aukštas", marks: 2, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-2", kind: "point", verbatim: "stiprus", marks: 2 },
+    { id: "r-3", kind: "point", verbatim: "gražus", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-lb-2-b", topicId: "lithuanian-0-0", conceptId: "kas-buvo-tadas-blinda-naslys-arkliu",
+    section: "LB", questionRef: "2023 HL Section LB Q2(b)",
+    stem: "You will hear a story about the Lithuanian legendary person Tadas Blinda. Answer the questions in Lithuanian.",
+    questionText: "Kas buvo Tadas Blinda? Našlys Arklių vagis Batsiuvys Ūkininkas",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Arklių vagis", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-lc-1-a", topicId: "lithuanian-0-0", conceptId: "inspired-inga-fish",
+    section: "LC", questionRef: "2023 HL Section LC Q1(a)",
+    stem: "You will hear two people talk about their hobbies. Answer the questions in English.",
+    questionText: "Who inspired Inga to fish? Give two details.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Father / daddy / dad", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-2", kind: "point", verbatim: "Grandfather / grandad", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-lc-1-b", topicId: "lithuanian-0-0", conceptId: "inga-fishing",
+    section: "LC", questionRef: "2023 HL Section LC Q1(b)",
+    stem: "You will hear two people talk about their hobbies. Answer the questions in English.",
+    questionText: "How does Inga describe fishing? Give two details.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":3,"options":["Relaxation","Hobby","Sport","Creativity"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-lc-1-c", topicId: "lithuanian-0-0", conceptId: "inga-recommend-beginners-fishing",
+    section: "LC", questionRef: "2023 HL Section LC Q1(c)",
+    stem: "You will hear two people talk about their hobbies. Answer the questions in English.",
+    questionText: "What does Inga recommend for beginners about fishing?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme allows “Buy a good rod” for 2 marks, in place of “Buy a good rod / gear and buy appropriate clothes”, never beside it. The scheme allows “Buy appropriate clothes” for 2 marks, in place of “Buy a good rod / gear and buy appropriate clothes”, never beside it.", group: {"claimMax":1,"perOption":4,"options":["Buy a good rod / gear and buy appropriate clothes","Buy a good rod","Buy appropriate clothes"],"optionMarks":[4,2,2],"optionOf":[null,0,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(c)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-lc-2-a", topicId: "lithuanian-0-0", conceptId: "martynas-specialist-bank-officer-farmer-policeman",
+    section: "LC", questionRef: "2023 HL Section LC Q2(a)",
+    stem: "You will hear two people talk about their hobbies. Answer the questions in English.",
+    questionText: "What does Martynas do? An IT specialist A bank officer A farmer A policeman",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "An IT specialist", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-lc-2-b", topicId: "lithuanian-0-0", conceptId: "beekeeping-martynas-family-tradition-true-false",
+    section: "LC", questionRef: "2023 HL Section LC Q2(b)",
+    stem: "You will hear two people talk about their hobbies. Answer the questions in English.",
+    questionText: "Beekeeping is Martynas’s family tradition. True False",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-lc-2-c", topicId: "lithuanian-0-0", conceptId: "martynas-learn-beekeeping",
+    section: "LC", questionRef: "2023 HL Section LC Q2(c)",
+    stem: "You will hear two people talk about their hobbies. Answer the questions in English.",
+    questionText: "Where did Martynas learn beekeeping?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme allows “Countryside” for 3 marks, in place of “At his grandmother’s village / farm”, never beside it. The scheme allows “Village” for 3 marks, in place of “At his grandmother’s village / farm”, never beside it. The scheme allows “At a farm” for 3 marks, in place of “At his grandmother’s village / farm”, never beside it. The scheme allows “At his grandmother’s” for 2 marks, in place of “At his grandmother’s village / farm”, never beside it.", group: {"claimMax":1,"perOption":4,"options":["At his grandmother’s village / farm","Countryside","Village","At a farm","At his grandmother’s"],"optionMarks":[4,3,3,3,2],"optionOf":[null,0,0,0,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(c)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-ld-1", topicId: "lithuanian-0-0", conceptId: "season-mentioned-text",
+    section: "LD", questionRef: "2023 HL Section LD Q1",
+    stem: "You will hear Tomas Dirgėla, the author of childrens’ books, talk about his childhood summer Answer the questions in English.",
+    questionText: "Name the season mentioned in the text.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Summer", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-ld-2", topicId: "lithuanian-0-0", conceptId: "tomas-dirgela-not-big-reader",
+    section: "LD", questionRef: "2023 HL Section LD Q2",
+    stem: "You will hear Tomas Dirgėla, the author of childrens’ books, talk about his childhood summer Answer the questions in English.",
+    questionText: "Tomas Dirgėla was not a big reader.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-ld-3-a", topicId: "lithuanian-0-0", conceptId: "tomas-dirgela-discover-reading-later",
+    section: "LD", questionRef: "2023 HL Section LD Q3(a)",
+    stem: "You will hear Tomas Dirgėla, the author of childrens’ books, talk about his childhood summer Answer the questions in English.",
+    questionText: "What did Tomas Dirgėla discover about reading later on?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "That reading gives pleasure / enjoyment / satisfaction", marks: 4, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 3(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-ld-3-b", topicId: "lithuanian-0-0", conceptId: "tomas-dirgela-enjoy-libraries-child",
+    section: "LD", questionRef: "2023 HL Section LD Q3(b)",
+    stem: "You will hear Tomas Dirgėla, the author of childrens’ books, talk about his childhood summer Answer the questions in English.",
+    questionText: "What did Tomas Dirgėla enjoy about libraries as a child? Give one detail.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["Walking among aisles / book shelves","Taking 5 books and returning them on the same day"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 3(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-le-1-a", topicId: "lithuanian-0-0", conceptId: "meda-surdokaite-researcher-physics-true-false",
+    section: "LE", questionRef: "2023 HL Section LE Q1(a)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "Meda Surdokaitė is a researcher in physics. True False",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "False", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-le-1-b", topicId: "lithuanian-0-0", conceptId: "meda-research-help",
+    section: "LE", questionRef: "2023 HL Section LE Q1(b)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "Meda’s research will help to do what? Give one detail.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["Reduce / minimise microplastic in the ocean","Treat serious illnesses / diseases","Create more ecological everyday living"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-le-2-a", topicId: "lithuanian-0-0", conceptId: "long-rimantas-spend-mushroom-picking",
+    section: "LE", questionRef: "2023 HL Section LE Q2(a)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "How long did Rimantas spend mushroom picking?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["Half an hour","30 min/ thirty minutes"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2023 Higher Level — © State Examinations Commission.",
+    id: "lt-2023-hl-le-2-b", topicId: "lithuanian-0-0", conceptId: "rimantas-mushrooms-grow",
+    section: "LE", questionRef: "2023 HL Section LE Q2(b)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "According to Rimantas where do mushrooms grow?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme prices “In the forest / woods” at 2 marks, as an answer of its own.", group: {"claimMax":1,"perOption":4,"options":["Beside roads","In the moss","In the forest / woods"],"optionMarks":[4,4,2],"optionOf":[null,null,null]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2023 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2023 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
     },
   } as SecCard,
   {
@@ -2730,7 +6687,7 @@ export const CARDS: SecCard[] = [
     questionText: "Moving to a new country can be exciting and challenging. Discuss. Refer to the text in support of your answer. (Answer in English, two points, about 50 words in total.)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme closes its list with \"Etc.\", so an answer it does not print may still be right.", openList: true, group: {"claimMax":2,"perOption":5,"options":["Moving to a new city can be exciting because you meet many new and interesting people.","The narrator meets her new neighbours in Sydney.","Or learn a language that you thought you knew much better or differently. The narrator could speak English but she was having trouble with the Australian accent and a different way of speaking English in Australia.","You get to experience a new way of life, e.g. the narrator gets to live in a bay area, experiences a new climate, different fauna, e.g. the parrots.","It can also be challenging for almost all the reaons enumared above. You don‘t know anyone, so you have to make new friends, meet new people, which is a lot of effort and not everyone likes doing that.","The language barrier. Even if you can speak the language, you are still a non-native speaker and might struggle with the accent, specific vocabulary and a different way of seeing the world that is also inscribed in a language.","Dealing with climate you are not used to, e.g. it is very hot in Australia and it can be difficult.","Sleepless, vibrant city seems alive and that exites newcommers."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme closes its list with \"Etc.\", so an answer it does not print may still be right. The scheme also prints: “Candidates must discuss any of following details and provide their own point of view.” “If no point of view provided award 3 marks.” “No reference to the text – minus 1 Mark”", openList: true, group: {"claimMax":2,"perOption":5,"options":["Moving to a new city can be exciting because you meet many new and interesting people.","The narrator meets her new neighbours in Sydney.","Or learn a language that you thought you knew much better or differently. The narrator could speak English but she was having trouble with the Australian accent and a different way of speaking English in Australia.","You get to experience a new way of life, e.g. the narrator gets to live in a bay area, experiences a new climate, different fauna, e.g. the parrots.","It can also be challenging for almost all the reaons enumared above. You don‘t know anyone, so you have to make new friends, meet new people, which is a lot of effort and not everyone likes doing that.","The language barrier. Even if you can speak the language, you are still a non-native speaker and might struggle with the accent, specific vocabulary and a different way of seeing the world that is also inscribed in a language.","Dealing with climate you are not used to, e.g. it is very hot in Australia and it can be difficult.","Sleepless, vibrant city seems alive and that exites newcommers."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2980,7 +6937,7 @@ export const CARDS: SecCard[] = [
     questionText: "Mobile youth centers offer a range of activities, but some suggestions also come from the youngsters themselves. Why is this important? Discuss. Refer to the text in support of your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "The youth centre aims to motivate young adults, teenagers to do something with their lives, to keep them busy, to give them more confidence in themselves, therefore, it is important that they figure out what they want, what they are good at, what interests them. It gives them confidence, encourages them to voice their opinion.", marks: 5, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "The youth centre aims to motivate young adults, teenagers to do something with their lives, to keep them busy, to give them more confidence in themselves, therefore, it is important that they figure out what they want, what they are good at, what interests them. It gives them confidence, encourages them to voice their opinion.", marks: 5, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme also prints: “Candidates must discuss any of following details and provide their own point of view.” “If no point of view provided award 3 marks.” “No reference to the text – minus 1 Mark”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3005,7 +6962,7 @@ export const CARDS: SecCard[] = [
     questionText: "Mobile youth centers are vital for some people. Why? Discuss. Refer to the text in support of your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "They keep them busy, offer activities. They offer a safe space where they can relax. They help youth learn essential life skills and make decisions about their future careers.", marks: 5, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "They keep them busy, offer activities. They offer a safe space where they can relax. They help youth learn essential life skills and make decisions about their future careers.", marks: 5, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme also prints: “Candidates must discuss any of following details and provide their own point of view.” “If no point of view provided award 3 marks.” “No reference to the text – minus 1 Mark”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3017,6 +6974,2065 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Lithuanian 2024 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2024-hl-b-3-a", topicId: "lithuanian-2-4", conceptId: "siuolaikiniame-pasaulyje-naudinga-mokytis-uzsienio-kalbu",
+    section: "B", questionRef: "2024 HL Section B Q3(a)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Šiuolaikiniame pasaulyje naudinga mokytis užsienio kalbų. Aptarkite. (apie 200 žodžių)",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TREČIA UŽDUOTIS",
+          "title": "Trečia užduotis (a) — answer in Lithuanian",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2024-hl-b-3-b", topicId: "lithuanian-2-4", conceptId: "sportas-svarbi-zmogaus-gyvenimo-aptarkite-200",
+    section: "B", questionRef: "2024 HL Section B Q3(b)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Sportas – svarbi žmogaus gyvenimo dalis. Aptarkite. (apie 200 žodžių)",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TREČIA UŽDUOTIS",
+          "title": "Trečia užduotis (b) — answer in Lithuanian",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2024-hl-b-3-c", topicId: "lithuanian-2-4", conceptId: "jauniems-zmonems-svarbu-tureti-aplinka-kur",
+    section: "B", questionRef: "2024 HL Section B Q3(c)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Jauniems žmonėms svarbu turėti aplinką, kur galėtų būti savimi. Ar sutinkate su šiuo teiginiu? Pagrįskite savo nuomonę. (apie 200 žodžių)",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TREČIA UŽDUOTIS",
+          "title": "Trečia užduotis (c) — answer in Lithuanian",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2024-hl-b-4-a", topicId: "lithuanian-2-4", conceptId: "planuojate-savaitgalio-isvyka-draugui-pakvieskite-vykti",
+    section: "B", questionRef: "2024 HL Section B Q4(a)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Planuojate savaitgalio išvyką. Parašykite draugui / ‐ei ir pakvieskite vykti kartu. • Kur vyksite ir kodėl? • Kaip ten nuvyksite? • Kur nakvosite? • Kiek reikės pinigų ir kam?",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "KETVIRTA UŽDUOTIS",
+          "title": "Ketvirta užduotis (a) — answer in Lithuanian",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2024-hl-b-4-b", topicId: "lithuanian-2-4", conceptId: "jusu-mokykloje-statomas-miuziklas-jam-reikia",
+    section: "B", questionRef: "2024 HL Section B Q4(b)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Jūsų mokykloje statomas miuziklas. Jam reikia finansų. Parašykite laišką jūsų miesto verslo įmonėms ir paprašykite paremti. • Prisistatykite. • Papasakokite apie miuziklą. • Kaip išleisite pinigus? • Kokią naudą gaus įmonė? (apie 200 žodžių)",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "KETVIRTA UŽDUOTIS",
+          "title": "Ketvirta užduotis (b) — answer in Lithuanian",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2024-hl-b-4-c", topicId: "lithuanian-2-4", conceptId: "jusu-miestelyje-rengiama-miesto-svente-pasiulykite",
+    section: "B", questionRef: "2024 HL Section B Q4(c)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Jūsų miestelyje rengiama miesto šventė. Pasiūlykite suorganizuoti vieną veiklą. • Kokia tai bus veikla? • Kas gali joje dalyvauti? • Ko reikia jai surengti? • Kur ji vyks?",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "KETVIRTA UŽDUOTIS",
+          "title": "Ketvirta užduotis (c) — answer in Lithuanian",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2024-hl-b-5-a", topicId: "lithuanian-2-4", conceptId: "dirbtinis-intelektas-naujas-issukis-visuomenei-privalumai",
+    section: "B", questionRef: "2024 HL Section B Q5(a)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Dirbtinis intelektas – naujas iššūkis visuomenei? Kokie jo privalumai ir trūkumai? (apie 150 žodžių)",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PENKTA UŽDUOTIS",
+          "title": "Penkta užduotis (a) — answer in Lithuanian",
+          "pages": [
+                16
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2024-hl-b-5-b", topicId: "lithuanian-2-4", conceptId: "nasa-naujausioje-klimato-tyrimu-ataskaitoje-pranesa",
+    section: "B", questionRef: "2024 HL Section B Q5(b)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "NASA naujausioje klimato tyrimų ataskaitoje praneša, kad 2023 metų liepa buvo karščiausias mėnuo nuo 1880‐ųjų. Ką galime ir turime padaryti dėl klimato kaitos?",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PENKTA UŽDUOTIS",
+          "title": "Penkta užduotis (b) — answer in Lithuanian",
+          "pages": [
+                16
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2024 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "lt-2024-hl-b-5-c", topicId: "lithuanian-2-4", conceptId: "socialines-medijos-daro-dideli-poveiki-jaunu",
+    section: "B", questionRef: "2024 HL Section B Q5(c)",
+    stem: "Atsakykite į (a) arba (b), arba (c).",
+    questionText: "Socialinės medijos daro didelį poveikį jaunų žmonių psichinei sveikatai. Kaip apsisaugoti nuo neigiamo jų poveikio? (apie 150 žodžių)",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PENKTA UŽDUOTIS",
+          "title": "Penkta užduotis (c) — answer in Lithuanian",
+          "pages": [
+                17
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-la-1-a", topicId: "lithuanian-0-0", conceptId: "kur-vaziuoja-domas-kristina",
+    section: "LA", questionRef: "2024 HL Section LA Q1(a)",
+    stem: "You will hear a conversation between two friends, Domas and Kristina. Answer the questions in Lithuanian.",
+    questionText: "Kur važiuoja Domas su Kristina?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Į Vilnių", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(a)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-la-1-b", topicId: "lithuanian-0-0", conceptId: "kristina-neturi-studento-pazymejimo-teisingai-neteisingai",
+    section: "LA", questionRef: "2024 HL Section LA Q1(b)",
+    stem: "You will hear a conversation between two friends, Domas and Kristina. Answer the questions in Lithuanian.",
+    questionText: "Kristina neturi studento pažymėjimo. Teisingai Neteisingai",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Neteisingai", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(b)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-la-1-c", topicId: "lithuanian-0-0", conceptId: "kaip-kristina-moka-bilieta",
+    section: "LA", questionRef: "2024 HL Section LA Q1(c)",
+    stem: "You will hear a conversation between two friends, Domas and Kristina. Answer the questions in Lithuanian.",
+    questionText: "Kaip Kristina moka už bilietą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Kortele", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(c)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-la-2-a", topicId: "lithuanian-0-0", conceptId: "dvi-krepsinio-rungtynes",
+    section: "LA", questionRef: "2024 HL Section LA Q2(a)",
+    stem: "You will hear a conversation between two friends, Domas and Kristina. Answer the questions in Lithuanian.",
+    questionText: "Parašykite dvi detales apie krepšinio rungtynes.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Žaidžia Lietuva", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme prints “Any two of:” and 6 marks for the question, and no mark for each answer. The scheme prices “Lietuvos komanda” at 1 mark. The scheme prices “JAV komanda” at 1 mark." },
+    { id: "r-2", kind: "point", verbatim: "Lietuva žaidžia su JAV / Amerika", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Istorinės varžybos", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Pasaulio čempionatas", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Lietuva vs JAV / Amerika", marks: null },
+    { id: "r-6", kind: "point", verbatim: "Lietuvos komanda", marks: null },
+    { id: "r-7", kind: "point", verbatim: "JAV komanda", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(a)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-la-2-b", topicId: "lithuanian-0-0", conceptId: "kur-kristina-domas-stebes-krepsini",
+    section: "LA", questionRef: "2024 HL Section LA Q2(b)",
+    stem: "You will hear a conversation between two friends, Domas and Kristina. Answer the questions in Lithuanian.",
+    questionText: "Kur Kristina ir Domas stebės krepšinį?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Bernardinų sode", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(b)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-la-2-c", topicId: "lithuanian-0-0", conceptId: "kelinta-valanda-prasides-rungtynes",
+    section: "LA", questionRef: "2024 HL Section LA Q2(c)",
+    stem: "You will hear a conversation between two friends, Domas and Kristina. Answer the questions in Lithuanian.",
+    questionText: "Kelintą valandą prasidės rungtynės?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Trečią valandą / 3 valandą / 15 valandą", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(c)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lb-1-a", topicId: "lithuanian-0-0", conceptId: "sieke-baltijos-kelio-dalyviai",
+    section: "LB", questionRef: "2024 HL Section LB Q1(a)",
+    stem: "You will hear a story about the Baltic Way. Answer the questions in Lithuanian.",
+    questionText: "Ko siekė Baltijos kelio dalyviai?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["Laisvės","Nepriklausomybės","Taikiai kovoti","Pasiruošę kovoti","Pasauliui parodyti savo siekius"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lb-1-b", topicId: "lithuanian-0-0", conceptId: "virs-baltijos-kelio-mete-lektuvo",
+    section: "LB", questionRef: "2024 HL Section LB Q1(b)",
+    stem: "You will hear a story about the Baltic Way. Answer the questions in Lithuanian.",
+    questionText: "Ką virš Baltijos kelio mėtė iš lėktuvo?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Gėles", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lb-2-a", topicId: "lithuanian-0-0", conceptId: "kiek-metu-buvo-nomedai-kai-stojo",
+    section: "LB", questionRef: "2024 HL Section LB Q2(a)",
+    stem: "You will hear a story about the Baltic Way. Answer the questions in Lithuanian.",
+    questionText: "Kiek metų buvo Nomedai, kai ji stojo į Baltijos kelią?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":3,"options":["24 / Dvidešimt ketveri","Dvidešimt ketverių metų"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lb-2-b", topicId: "lithuanian-0-0", conceptId: "zmones-atvaziavo-baltijos-kelia-dvi",
+    section: "LB", questionRef: "2024 HL Section LB Q2(b)",
+    stem: "You will hear a story about the Baltic Way. Answer the questions in Lithuanian.",
+    questionText: "Kokie žmonės atvažiavo į Baltijos kelią? Parašykite dvi detales.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Seni", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme prints “Any two of:” and 4 marks for the question, and no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Jauni", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Sergantys", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Su negalia", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lb-3-a", topicId: "lithuanian-0-0", conceptId: "baltijos-kelia-vytaras-atvyko-seima",
+    section: "LB", questionRef: "2024 HL Section LB Q3(a)",
+    stem: "You will hear a story about the Baltic Way. Answer the questions in Lithuanian.",
+    questionText: "Į Baltijos kelią Vytaras atvyko su šeima.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Neteisingas", marks: 4, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 3(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lb-3-b", topicId: "lithuanian-0-0", conceptId: "vytaras-jaute-stovedamas-baltijos-kelyje-viena",
+    section: "LB", questionRef: "2024 HL Section LB Q3(b)",
+    stem: "You will hear a story about the Baltic Way. Answer the questions in Lithuanian.",
+    questionText: "Ką Vytaras jautė stovėdamas Baltijos kelyje? Parašykite vieną detalę.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["Elektros srovę","Emocijos spaudė gerklę","Laisvę","Galimybę spręsti kaip gyventi"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 3(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lc-1-a", topicId: "lithuanian-0-0", conceptId: "month-festival-take-place",
+    section: "LC", questionRef: "2024 HL Section LC Q1(a)",
+    stem: "You will hear an invitation to Lithuanian food festivals. Answer the questions in English.",
+    questionText: "What month does the festival take place?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "July", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lc-1-b", topicId: "lithuanian-0-0", conceptId: "people-bread-festival",
+    section: "LC", questionRef: "2024 HL Section LC Q1(b)",
+    stem: "You will hear an invitation to Lithuanian food festivals. Answer the questions in English.",
+    questionText: "What can people do at the bread festival? Give one detail.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["To see the path / journey of bread from dough to a table","To bake their own bread"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lc-1-c", topicId: "lithuanian-0-0", conceptId: "bread-ingredients",
+    section: "LC", questionRef: "2024 HL Section LC Q1(c)",
+    stem: "You will hear an invitation to Lithuanian food festivals. Answer the questions in English.",
+    questionText: "Name two of the bread ingredients.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(Lithuanian) flour", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme prints “Any two of:” and 4 marks for the question, and no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Hemp seeds", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Dough", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Linen seeds", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Apples", marks: null },
+    { id: "r-6", kind: "point", verbatim: "Wheat / rye", marks: null },
+    { id: "r-7", kind: "point", verbatim: "Carraway seeds", marks: null },
+    { id: "r-8", kind: "point", verbatim: "Seeds", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(c)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lc-2-a", topicId: "lithuanian-0-0", conceptId: "often-cherry-festival-zagare-take-place",
+    section: "LC", questionRef: "2024 HL Section LC Q2(a)",
+    stem: "You will hear an invitation to Lithuanian food festivals. Answer the questions in English.",
+    questionText: "How often does the cherry festival in Žagarė take place?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Every year / once a year", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lc-2-b", topicId: "lithuanian-0-0", conceptId: "buy-cherry-pie-festival-true-false",
+    section: "LC", questionRef: "2024 HL Section LC Q2(b)",
+    stem: "You will hear an invitation to Lithuanian food festivals. Answer the questions in English.",
+    questionText: "You can buy a cherry pie at the festival. True False",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-lc-2-c", topicId: "lithuanian-0-0", conceptId: "scarecrow-kaliause-important-part-cherry-festival",
+    section: "LC", questionRef: "2024 HL Section LC Q2(c)",
+    stem: "You will hear an invitation to Lithuanian food festivals. Answer the questions in English.",
+    questionText: "The scarecrow (kaliausė) is an important part of the cherry festival. Give two details about the scarecrow.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "It’s a tall handmade doll", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme prints “Any two of:” and 6 marks for the question, and no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Its purpose – to scare off the birds", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Its purpose – to scare off the birds from cherries", marks: null },
+    { id: "r-4", kind: "point", verbatim: "The town is decorated with scarecrows", marks: null },
+    { id: "r-5", kind: "point", verbatim: "It’s the main symbol of the festival", marks: null },
+    { id: "r-6", kind: "point", verbatim: "There will be the scarecrows’ swimming competition", marks: null },
+    { id: "r-7", kind: "point", verbatim: "There will be a 12 meter high scarecrow in the town square", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(c)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-ld-1-a", topicId: "lithuanian-0-0", conceptId: "coffee-beans-grown-africa-taste-like",
+    section: "LD", questionRef: "2024 HL Section LD Q1(a)",
+    stem: "You will hear an interview with Eskedar Tilahun, a refugee living in Lithuania. Answer the questions in English.",
+    questionText: "What do coffee beans grown in Africa taste like? Give two details.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The paper asks “Give two details”; the scheme prints “Any one of:”.", group: {"claimMax":1,"perOption":4,"options":["Floral / flowers","Fruit","Sour"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-ld-1-b", topicId: "lithuanian-0-0", conceptId: "request-eskedar-fulfill",
+    section: "LD", questionRef: "2024 HL Section LD Q1(b)",
+    stem: "You will hear an interview with Eskedar Tilahun, a refugee living in Lithuania. Answer the questions in English.",
+    questionText: "What request did Eskedar fulfill?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Let the refugee lady play the piano", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-ld-2-a", topicId: "lithuanian-0-0", conceptId: "requirements-becoming-citizen-lithuania",
+    section: "LD", questionRef: "2024 HL Section LD Q2(a)",
+    stem: "You will hear an interview with Eskedar Tilahun, a refugee living in Lithuania. Answer the questions in English.",
+    questionText: "Name two requirements for becoming a citizen of Lithuania.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Pass / Take the Lithuanian language exam", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme prints “Any two of:” and 6 marks for the question, and no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Pass / Take the Constitution exam", marks: null },
+    { id: "r-3", kind: "point", verbatim: "At least 10 years residency in the country", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-ld-2-b", topicId: "lithuanian-0-0", conceptId: "long-eskedar-been-living-lithuania",
+    section: "LD", questionRef: "2024 HL Section LD Q2(b)",
+    stem: "You will hear an interview with Eskedar Tilahun, a refugee living in Lithuania. Answer the questions in English.",
+    questionText: "How long has Eskedar been living in Lithuania?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":3,"options":["14 years /","Fourteen years"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-ld-2-c", topicId: "lithuanian-0-0", conceptId: "helps-eskedar-deal-lithuanian-winters",
+    section: "LD", questionRef: "2024 HL Section LD Q2(c)",
+    stem: "You will hear an interview with Eskedar Tilahun, a refugee living in Lithuania. Answer the questions in English.",
+    questionText: "What helps Eskedar to deal with Lithuanian winters? Give one detail.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme prices “Swiming” at 1 mark, as an answer of its own.", group: {"claimMax":1,"perOption":3,"options":["Warm clothes","Swiming in a lake","Cold water","Swiming in a cold water","Swiming"],"optionMarks":[3,3,3,3,1],"optionOf":[null,null,null,null,null]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(c)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-le-1-a", topicId: "lithuanian-0-0", conceptId: "aurimas-valujavicius-swimmer-plane-pilot-cook",
+    section: "LE", questionRef: "2024 HL Section LE Q1(a)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "Aurimas Valujavičius is a swimmer plane pilot cook rower",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rower", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-le-1-b", topicId: "lithuanian-0-0", conceptId: "came-meet-aurimas-valujavicius-miami",
+    section: "LE", questionRef: "2024 HL Section LE Q1(b)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "Who came to meet Aurimas Valujavičius in Miami? Give two details.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Family", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The paper asks “Give two details”; the scheme prints 4 marks for the question and no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Local Lithuanians / Lithuanians / group of Lithuanians", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-le-2-a", topicId: "lithuanian-0-0", conceptId: "might-meet-bison-forest-dzukija",
+    section: "LE", questionRef: "2024 HL Section LE Q2(a)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "Why might you meet a bison in a forest in Dzūkija?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["The bisons were released into the forest","The bisons were rehomed","The bisons were freed"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2024 Higher Level — © State Examinations Commission.",
+    id: "lt-2024-hl-le-2-b", topicId: "lithuanian-0-0", conceptId: "should-see-bison",
+    section: "LE", questionRef: "2024 HL Section LE Q2(b)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "What should you do if you see a bison? Give one detail.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["Do not scare him off","Stay / act calm","Wait for the bison to go"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2024 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2024 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
     },
   } as SecCard,
   {
@@ -3255,7 +9271,7 @@ export const CARDS: SecCard[] = [
     questionText: "The narrator adapts well to difficult situations. Do you agree? Discuss. Refer to the text in support of your answer. (Answer in English, two points, about 50 words in total.)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":5,"options":["AGREE. He gets used to running faster, develops strategies to immobilise the competitors and to get advantage over them. Feels good about himself after the invitation to play in Poland. Etc.","DISAGREE. He doesn‘t get the ball. He falls down a lot still, he feels invisible, he is sent off to the side. He is afraid of the coach and other team members. Etc."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme also prints: “Candidates must discuss any of following details and provide their own point of view.” “If no point of view provided award 3 marks.” “No reference to the text – minus 1 mark”", group: {"claimMax":2,"perOption":5,"options":["AGREE. He gets used to running faster, develops strategies to immobilise the competitors and to get advantage over them. Feels good about himself after the invitation to play in Poland. Etc.","DISAGREE. He doesn‘t get the ball. He falls down a lot still, he feels invisible, he is sent off to the side. He is afraid of the coach and other team members. Etc."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3505,7 +9521,7 @@ export const CARDS: SecCard[] = [
     questionText: "Big music and dance festivals unite people. Do you agree? Discuss. Refer to the text in support of your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme closes its list with \"Etc.\", so an answer it does not print may still be right.", openList: true, group: {"claimMax":1,"perOption":5,"options":["Lithuanian Song and Dance Festival is a good example","People travel from Lithuania and all around the world to take part in the festival","People sing and dance in unison that gives a sense of togetherness","People get involved emotionally, e.g. cry while singing or listening to a song","People experience the same emotions together, it brings a sense of unity"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme closes its list with \"Etc.\", so an answer it does not print may still be right. The scheme also prints: “Candidates must discuss any of following details and provide their own point of view.” “If no point of view provided award 3 marks.” “No reference to the text – minus 1 Mark”", openList: true, group: {"claimMax":1,"perOption":5,"options":["Lithuanian Song and Dance Festival is a good example","People travel from Lithuania and all around the world to take part in the festival","People sing and dance in unison that gives a sense of togetherness","People get involved emotionally, e.g. cry while singing or listening to a song","People experience the same emotions together, it brings a sense of unity"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3530,7 +9546,7 @@ export const CARDS: SecCard[] = [
     questionText: "Jolita believes that Lithuania has a lot to be proud of. Do you agree with her? Discuss. Refer to the text in support of your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme closes its list with \"Etc.\", so an answer it does not print may still be right.", openList: true, group: {"claimMax":1,"perOption":5,"options":["The Song and Dance Festival is unique","The festival has been going since 1924","Lithuanians from all around the world participate","It is on the UNESCO list of cultural heritage"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme closes its list with \"Etc.\", so an answer it does not print may still be right. The scheme also prints: “Candidates must discuss any of following details and provide their own point of view.” “If no point of view provided award 3 marks.” “No reference to the text – minus 1 Mark”", openList: true, group: {"claimMax":1,"perOption":5,"options":["The Song and Dance Festival is unique","The festival has been going since 1924","Lithuanians from all around the world participate","It is on the UNESCO list of cultural heritage"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3542,6 +9558,2113 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Lithuanian 2025 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2025-hl-b-3-a", topicId: "lithuanian-2-4", conceptId: "svarbu-buti-komandos-dalimi-sutinkate-siuo",
+    section: "B", questionRef: "2025 HL Section B Q3(a)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 200 žodžių.",
+    questionText: "Svarbu būti komandos dalimi. Ar sutinkate su šiuo teiginiu? Pagrįskite savo nuomonę.",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TREČIA UŽDUOTIS",
+          "title": "Trečia užduotis (a) — answer in Lithuanian",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2025-hl-b-3-b", topicId: "lithuanian-2-4", conceptId: "jauni-zmones-gali-buti-geri-lyderiai",
+    section: "B", questionRef: "2025 HL Section B Q3(b)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 200 žodžių.",
+    questionText: "Ar jauni žmonės gali būti geri lyderiai? Aptarkite.",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TREČIA UŽDUOTIS",
+          "title": "Trečia užduotis (b) — answer in Lithuanian",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2025-hl-b-3-c", topicId: "lithuanian-2-4", conceptId: "abiejuose-tekstuose-herojai-kalba-tai-kad",
+    section: "B", questionRef: "2025 HL Section B Q3(c)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 200 žodžių.",
+    questionText: "Abiejuose tekstuose herojai kalba apie tai, kad užsiima sportu, dainavimu arba šokiais. Kodėl svarbu užsiimti panašia veikla?",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TREČIA UŽDUOTIS",
+          "title": "Trečia užduotis (c) — answer in Lithuanian",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2025-hl-b-4-a", topicId: "lithuanian-2-4", conceptId: "stojate-universiteta-koledza-motyvacini-laiska-paminekite",
+    section: "B", questionRef: "2025 HL Section B Q4(a)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 200 žodžių.",
+    questionText: "Stojate į universitetą / koledžą. Parašykite motyvacinį laišką. Paminėkite: • Ką norite studijuoti? • Kodėl norite tai studijuoti? • Kodėl pasirinkote būtent šį universitetą / koledžą? • Kodėl esate tinkamas kandidatas / -ė? Languagesim.com",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "KETVIRTA UŽDUOTIS",
+          "title": "Ketvirta užduotis (a) — answer in Lithuanian",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2025-hl-b-4-b", topicId: "lithuanian-2-4", conceptId: "jusu-mokykloje-vyksta-atviru-duru-diena",
+    section: "B", questionRef: "2025 HL Section B Q4(b)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 200 žodžių.",
+    questionText: "Jūsų mokykloje vyksta atvirų durų diena. Papasakokite lankytojams: • Apie mokyklos pastatą arba mokyklos istoriją. • Apie savo mėgstamiausią pamoką. • Kuo galima užsiimti po pamokų? • Kodėl rekomenduotumėte savo mokyklą? Sekunde.lt",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "KETVIRTA UŽDUOTIS",
+          "title": "Ketvirta užduotis (b) — answer in Lithuanian",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2025-hl-b-4-c", topicId: "lithuanian-2-4", conceptId: "jusu-draugas-ruosiasi-vykti-lietuva-elektronini",
+    section: "B", questionRef: "2025 HL Section B Q4(c)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 200 žodžių.",
+    questionText: "Jūsų draugas / -ė ruošiasi vykti į Lietuvą. Parašykite elektroninį laišką ir papasakokite: • Apie orą Lietuvoje. • Apie maistą Lietuvoje. • Apie lankytinas vietas. • Kodėl verta aplankyti Lietuvą?",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "KETVIRTA UŽDUOTIS",
+          "title": "Ketvirta užduotis (c) — answer in Lithuanian",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2025-hl-b-5-a", topicId: "lithuanian-2-4", conceptId: "mananciu-kad-berniukams-labiau-patinka-sportas",
+    section: "B", questionRef: "2025 HL Section B Q5(a)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 150 žodžių.",
+    questionText: "Yra manančių, kad berniukams labiau patinka sportas, o mergaitėms – menas ir muzika. Ar sutinkate su šiuo požiūriu? Pagrįskite savo nuomonę.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PENKTA UŽDUOTIS",
+          "title": "Penkta užduotis (a) — answer in Lithuanian",
+          "pages": [
+                16
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2025-hl-b-5-b", topicId: "lithuanian-2-4", conceptId: "gyvenime-buna-sunkumu-taciau-svarbu-islikti",
+    section: "B", questionRef: "2025 HL Section B Q5(b)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 150 žodžių.",
+    questionText: "Gyvenime būna sunkumų, tačiau svarbu išlikti optimistais. Pagrįskite arba paneikite šį teiginį.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PENKTA UŽDUOTIS",
+          "title": "Penkta užduotis (b) — answer in Lithuanian",
+          "pages": [
+                16
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2025 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2025-hl-b-5-c", topicId: "lithuanian-2-4", conceptId: "gyvenant-airijoje-sunku-islaikyti-rysi-lietuva",
+    section: "B", questionRef: "2025 HL Section B Q5(c)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 150 žodžių.",
+    questionText: "Gyvenant Airijoje sunku išlaikyti ryšį su Lietuva. Pagrįskite arba paneikite šį teiginį.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PENKTA UŽDUOTIS",
+          "title": "Penkta užduotis (c) — answer in Lithuanian",
+          "pages": [
+                17
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-la-1-a", topicId: "lithuanian-0-0", conceptId: "kada-mindaugas-vaziuos-lietuva",
+    section: "LA", questionRef: "2025 HL Section LA Q1(a)",
+    stem: "You will hear a conversation between Mindaugas and a travel agent. Answer the questions in Lithuanian.",
+    questionText: "Kada Mindaugas važiuos į Lietuvą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":2,"options":["Rudenį","Rugsėjį","Šeštadienį"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(a)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-la-1-b", topicId: "lithuanian-0-0", conceptId: "kelioniu-agentura-uzsakys-mindaugui-lektuvo-bilieta",
+    section: "LA", questionRef: "2025 HL Section LA Q1(b)",
+    stem: "You will hear a conversation between Mindaugas and a travel agent. Answer the questions in Lithuanian.",
+    questionText: "Kelionių agentūra užsakys Mindaugui lėktuvo bilietą. Teisingai Neteisingai",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Neteisingai", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(b)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-la-1-c", topicId: "lithuanian-0-0", conceptId: "kiek-laiko-mindaugas-praleis-lietuvoje",
+    section: "LA", questionRef: "2025 HL Section LA Q1(c)",
+    stem: "You will hear a conversation between Mindaugas and a travel agent. Answer the questions in Lithuanian.",
+    questionText: "Kiek laiko Mindaugas praleis Lietuvoje?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Savaitę", marks: 2, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(c)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-la-2", topicId: "lithuanian-0-0", conceptId: "dvi-laisves-aleja",
+    section: "LA", questionRef: "2025 HL Section LA Q2",
+    stem: "You will hear a conversation between Mindaugas and a travel agent. Answer the questions in Lithuanian.",
+    questionText: "Parašykite dvi detales apie Laisvės alėją.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Tai pagrindinė gatvė", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme prints “Any two of:” and 6 marks for the question, and no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Tai pėsčiųjų gatvė", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Viena ilgiausių Europoje", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Beveik 2 km / dviejų kilometrų", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Yra dviračių takas", marks: null },
+    { id: "r-6", kind: "point", verbatim: "Kaunas", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-la-3-a", topicId: "lithuanian-0-0", conceptId: "viena-nida",
+    section: "LA", questionRef: "2025 HL Section LA Q3(a)",
+    stem: "You will hear a conversation between Mindaugas and a travel agent. Answer the questions in Lithuanian.",
+    questionText: "Parašykite vieną detalę apie Nidą.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":3,"options":["Mažas miestelis","Pušų miškas","Prie jūros","Didelė kopa","Unikali gamta","Viena gražiausių vietų Lietuvoje","Saulės laikrodis"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 3(a)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-la-3-b", topicId: "lithuanian-0-0", conceptId: "kada-kur-mindaugas-isvyks-nida",
+    section: "LA", questionRef: "2025 HL Section LA Q3(b)",
+    stem: "You will hear a conversation between Mindaugas and a travel agent. Answer the questions in Lithuanian.",
+    questionText: "Kada ir iš kur Mindaugas išvyks į Nidą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme prices “Pirmadienį / 10 val / Kaunas / Pilis” at 1 mark, as an answer of its own.", group: {"claimMax":1,"perOption":4,"options":["Kada? Pirmadienį 10 val","Iš kur? Nuo Kauno pilies","Pirmadienį / 10 val / Kaunas / Pilis"],"optionMarks":[4,4,1],"optionOf":[null,null,null]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 3(b)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-lb-1-a", topicId: "lithuanian-0-0", conceptId: "kur-laikrodziu-muziejus-dvi",
+    section: "LB", questionRef: "2025 HL Section LB Q1(a)",
+    stem: "You will hear a story about the Clock Museum. Answer the questions in Lithuanian.",
+    questionText: "Kur yra laikrodžių muziejus? Parašykite dvi detales.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rytų Europoje", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme prints “Any two of:” and 4 marks for the question, and no mark for each answer. The scheme prices “Europoje” at 1 mark. The scheme prices “Miesto centre” at 1 mark." },
+    { id: "r-2", kind: "point", verbatim: "Klaipėdoje", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Klaipėdos centre", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Liepų gatvėje", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Europoje", marks: null },
+    { id: "r-6", kind: "point", verbatim: "Miesto centre", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-lb-1-b", topicId: "lithuanian-0-0", conceptId: "skirtingos-kulturos-laika-suprato-vienodai-teisingai",
+    section: "LB", questionRef: "2025 HL Section LB Q1(b)",
+    stem: "You will hear a story about the Clock Museum. Answer the questions in Lithuanian.",
+    questionText: "Skirtingos kultūros laiką suprato vienodai. Teisingai Neteisingai",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Neteisingai", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-lb-2-a", topicId: "lithuanian-0-0", conceptId: "kokiu-laikrodziu-laikrodziu-muziejuje-dvi",
+    section: "LB", questionRef: "2025 HL Section LB Q2(a)",
+    stem: "You will hear a story about the Clock Museum. Answer the questions in Lithuanian.",
+    questionText: "Kokių laikrodžių yra laikrodžių muziejuje? Parašykite dvi detales.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Originalių", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme prints “Any two of:” and 4 marks for the question, and no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Vandens", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Retų", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Smėlio", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Saulės", marks: null },
+    { id: "r-6", kind: "point", verbatim: "Mechaninių", marks: null },
+    { id: "r-7", kind: "point", verbatim: "Ugnies", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-lb-2-b", topicId: "lithuanian-0-0", conceptId: "kiek-kainuoja-audiogidas",
+    section: "LB", questionRef: "2025 HL Section LB Q2(b)",
+    stem: "You will hear a story about the Clock Museum. Answer the questions in Lithuanian.",
+    questionText: "Kiek kainuoja audiogidas?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":3,"options":["Nemokamas","Nieko nekainuoja","Galima naudotis nemokamai","0 eurų / už dyką"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-lb-3-a", topicId: "lithuanian-0-0", conceptId: "galima-rasti-muziejaus-kieme-viena",
+    section: "LB", questionRef: "2025 HL Section LB Q3(a)",
+    stem: "You will hear a story about the Clock Museum. Answer the questions in Lithuanian.",
+    questionText: "Ką galima rasti muziejaus kieme? Parašykite vieną detalę.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme allows “Parką” for 1 mark, in place of “Saulės laikrodžių parką”, never beside it. The scheme prices “Aikštelę” at 1 mark, as an answer of its own. The scheme allows “Dirbtuves” for 1 mark, in place of “Edukacines dirbtuves”, never beside it.", group: {"claimMax":1,"perOption":3,"options":["Saulės laikrodžių parką","Žaidimų aikšteles / aštuonias žaidimų aikšteles","Edukacines dirbtuves","Parką","Aikštelę","Dirbtuves"],"optionMarks":[3,3,3,1,1,1],"optionOf":[null,null,null,0,null,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 3(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-lb-3-b", topicId: "lithuanian-0-0", conceptId: "muzieju-galite-aplankyti-pirmadieni",
+    section: "LB", questionRef: "2025 HL Section LB Q3(b)",
+    stem: "You will hear a story about the Clock Museum. Answer the questions in Lithuanian.",
+    questionText: "Muziejų galite aplankyti pirmadienį.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Neteisingai", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 3(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-lc-1-a", topicId: "lithuanian-0-0", conceptId: "potato-pancakes-remind-egle",
+    section: "LC", questionRef: "2025 HL Section LC Q1(a)",
+    stem: "You will hear a conversation about people‘s favourite meals. Answer the questions in English.",
+    questionText: "What do potato pancakes remind Eglė of? Give two details.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Childhood", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The paper asks “Give two details”; the scheme prints 6 marks for the question and no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Summers", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Grandmother", marks: null },
+    { id: "r-4", kind: "point", verbatim: "The countryside / village", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Grandmother’s pancakes", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-lc-1-b", topicId: "lithuanian-0-0", conceptId: "used-eat-pancakes-sour-cream-apple",
+    section: "LC", questionRef: "2025 HL Section LC Q1(b)",
+    stem: "You will hear a conversation about people‘s favourite meals. Answer the questions in English.",
+    questionText: "They used to eat pancakes with sour cream apple jam potatoes butter",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Apple jam", marks: 2, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-lc-2-a", topicId: "lithuanian-0-0", conceptId: "cheese-ingredients",
+    section: "LC", questionRef: "2025 HL Section LC Q2(a)",
+    stem: "You will hear a conversation about people‘s favourite meals. Answer the questions in English.",
+    questionText: "Name two of the cheese ingredients.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Cottage cheese", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The paper asks “Name two of the cheese ingredients”; the scheme prints 4 marks for the question and no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Salt", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Sour cream", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Caraway seeds / cumin", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Garlic", marks: null },
+    { id: "r-6", kind: "point", verbatim: "Curd", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-lc-2-b", topicId: "lithuanian-0-0", conceptId: "meal-jonas-cheese",
+    section: "LC", questionRef: "2025 HL Section LC Q2(b)",
+    stem: "You will hear a conversation about people‘s favourite meals. Answer the questions in English.",
+    questionText: "For what meal does Jonas have cheese?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Breakfast", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-lc-3-a", topicId: "lithuanian-0-0", conceptId: "sakotis-sweet-true-false",
+    section: "LC", questionRef: "2025 HL Section LC Q3(a)",
+    stem: "You will hear a conversation about people‘s favourite meals. Answer the questions in English.",
+    questionText: "Šakotis is sweet. True False",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 3(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-lc-3-b", topicId: "lithuanian-0-0", conceptId: "elena-eats-sakotis-traditional-holidays-holiday",
+    section: "LC", questionRef: "2025 HL Section LC Q3(b)",
+    stem: "You will hear a conversation about people‘s favourite meals. Answer the questions in English.",
+    questionText: "Elena eats šakotis on traditional holidays. Name one holiday.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Easter / Christmas", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 3(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-ld-1-a", topicId: "lithuanian-0-0", conceptId: "nationality-birute-galdikas",
+    section: "LD", questionRef: "2025 HL Section LD Q1(a)",
+    stem: "You will hear an interview with Birutė Marija Galdikas, a scientist researching orangutans. Answer the questions in English.",
+    questionText: "What is the nationality of Birutė Galdikas?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme allows “Lithuanian” for 2 marks, in place of “Lithuanian and Canadian”, never beside it. The scheme allows “Canadian” for 2 marks, in place of “Lithuanian and Canadian”, never beside it.", group: {"claimMax":1,"perOption":4,"options":["Lithuanian and Canadian","Lithuanian","Canadian"],"optionMarks":[4,2,2],"optionOf":[null,0,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-ld-1-b", topicId: "lithuanian-0-0", conceptId: "birute-galdikas-still-working-island-borneo",
+    section: "LD", questionRef: "2025 HL Section LD Q1(b)",
+    stem: "You will hear an interview with Birutė Marija Galdikas, a scientist researching orangutans. Answer the questions in English.",
+    questionText: "Birutė Galdikas is still working on the island of Borneo.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-ld-1-c", topicId: "lithuanian-0-0", conceptId: "birute-galdikas-help-orangutans-survive",
+    section: "LD", questionRef: "2025 HL Section LD Q1(c)",
+    stem: "You will hear an interview with Birutė Marija Galdikas, a scientist researching orangutans. Answer the questions in English.",
+    questionText: "How does Birutė Galdikas help orangutans survive? Give one detail.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":3,"options":["Established the research centre","Buys land","Plants / grows trees"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(c)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-ld-2-a", topicId: "lithuanian-0-0", conceptId: "birute-parents-teach",
+    section: "LD", questionRef: "2025 HL Section LD Q2(a)",
+    stem: "You will hear an interview with Birutė Marija Galdikas, a scientist researching orangutans. Answer the questions in English.",
+    questionText: "What did Birutė’s parents teach her? Give one detail.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":3,"options":["To know trees / plants / mushrooms","Taught her about trees / plants / mushrooms","To tell apart trees / plants / mushrooms"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-ld-2-b", topicId: "lithuanian-0-0", conceptId: "characteristics-orangutans",
+    section: "LD", questionRef: "2025 HL Section LD Q2(b)",
+    stem: "You will hear an interview with Birutė Marija Galdikas, a scientist researching orangutans. Answer the questions in English.",
+    questionText: "Give two characteristics of orangutans.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Patience", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme prints “Any two of:” and 6 marks for the question, and no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Thoughtfulness", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Wisdom", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Thinking before doing", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Intelligence", marks: null },
+    { id: "r-6", kind: "point", verbatim: "Not impulsive", marks: null },
+    { id: "r-7", kind: "point", verbatim: "Don’t do anything fast", marks: null },
+    { id: "r-8", kind: "point", verbatim: "Evaluates situation", marks: null },
+    { id: "r-9", kind: "point", verbatim: "Human emotions – thinking / anger / fear / love / ability to think / be angry / be afraid / to love.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-ld-2-c", topicId: "lithuanian-0-0", conceptId: "birute-galdikas-feel-close-orangutans",
+    section: "LD", questionRef: "2025 HL Section LD Q2(c)",
+    stem: "You will hear an interview with Birutė Marija Galdikas, a scientist researching orangutans. Answer the questions in English.",
+    questionText: "Why does Birutė Galdikas feel so close to orangutans?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "They are like humans", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(c)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-le-1-a", topicId: "lithuanian-0-0", conceptId: "train-leave-vilnius",
+    section: "LE", questionRef: "2025 HL Section LE Q1(a)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "When will the train leave Vilnius?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "In the morning", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-le-1-b", topicId: "lithuanian-0-0", conceptId: "month-date-train-tickets-purchased",
+    section: "LE", questionRef: "2025 HL Section LE Q1(b)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "For what month and date can the train tickets be purchased?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["Month: December","Date: 18th"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-le-2-a", topicId: "lithuanian-0-0", conceptId: "special-race",
+    section: "LE", questionRef: "2025 HL Section LE Q2(a)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "What is special about this race? Give two details.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "It’s meant purely for pleasure", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme prints “Any two of:” and 6 marks for the question, and no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "It‘s pleasure not result oriented", marks: null },
+    { id: "r-3", kind: "point", verbatim: "It happens at night", marks: null },
+    { id: "r-4", kind: "point", verbatim: "More than a thousand participants", marks: null },
+    { id: "r-5", kind: "point", verbatim: "2 km distance with pets", marks: null },
+    { id: "r-6", kind: "point", verbatim: "Ran on illuminated tracks", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2025 Higher Level — © State Examinations Commission.",
+    id: "lt-2025-hl-le-2-b", topicId: "lithuanian-0-0", conceptId: "participants",
+    section: "LE", questionRef: "2025 HL Section LE Q2(b)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "Give one detail about the participants.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":4,"options":["They wore luminous / glowing clothes","Lit up lights","Pets participated"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2025 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2025 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
     },
   } as SecCard,
   {
@@ -3780,7 +11903,7 @@ export const CARDS: SecCard[] = [
     questionText: "According to the narrator, bicycles are more than just a means of transportation. Do you agree? Discuss. Refer to the text in support of your answer. (Answer in English, two points, about 50 words in total.)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":5,"options":["AGREE. Bicycles have sentimental value / they have names / she loves them as people / sense of freedom and love / she is attached to them / she is upset / heartbroken when the bike is stolen / puts a lot of effort to get the bike back. Etc.","DISAGREE. It‘s only a mean of transportation / affordable transport / she can‘t afford to lose a bike / she bought a new bike after Drata‘s was stolen / Dratas was one of many bikes. Etc."]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme also prints: “Candidates must discuss any of following details and provide their own point of view.” “If no point of view provided award 3 marks.” “No reference to the text – minus 1 mark”", group: {"claimMax":2,"perOption":5,"options":["AGREE. Bicycles have sentimental value / they have names / she loves them as people / sense of freedom and love / she is attached to them / she is upset / heartbroken when the bike is stolen / puts a lot of effort to get the bike back. Etc.","DISAGREE. It‘s only a mean of transportation / affordable transport / she can‘t afford to lose a bike / she bought a new bike after Drata‘s was stolen / Dratas was one of many bikes. Etc."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3792,6 +11915,30 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Lithuanian 2026 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-a-2-a", topicId: "lithuanian-2-1", conceptId: "kas-justinas-jarutis-dvi",
+    section: "U2", questionRef: "2026 HL Section A Q2(a)",
+    stem: "Antra užduotis",
+    questionText: "Kas yra Justinas Jarutis? Parašykite dvi detales. (1 dalis)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":2,"options":["Dainininkas","Aktorius","Kompozitorius","„Lietuvos balso“ mokytojas","Grupės „Freaks On Floor“ vienas iš įkūrėjų","Gitaristas"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "ANTRA UŽDUOTIS",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language."
     },
   } as SecCard,
   {
@@ -3997,7 +12144,7 @@ export const CARDS: SecCard[] = [
     questionText: "It is important to try your hand at many things to find your own path. Discuss. Refer to the text in support of your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "J. Jarutis tried himself in basketball, football, running, construction, retail, acting. He fitted windows, mowed the lawns, laid paving stones, worked in a restaurant and in a few bars, worked as an event assistant and cowboy impersonator, sold flowers, studied music. Trying himself in various fields allowed him to get to know himself better and to identify his true interests and passions.", marks: 5, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    { id: "r-1", kind: "point", verbatim: "J. Jarutis tried himself in basketball, football, running, construction, retail, acting. He fitted windows, mowed the lawns, laid paving stones, worked in a restaurant and in a few bars, worked as an event assistant and cowboy impersonator, sold flowers, studied music. Trying himself in various fields allowed him to get to know himself better and to identify his true interests and passions.", marks: 5, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme also prints: “Candidates must discuss any of following details and provide their own point of view.” “If no point of view provided award 3 marks.” “No reference to the text – minus 1 Mark”" },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4021,7 +12168,7 @@ export const CARDS: SecCard[] = [
     questionText: "Hobbies are part of a fulfilling life. Why? Discuss. Refer to the text in support of your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme closes its list with \"Etc.\", so an answer it does not print may still be right.", openList: true, group: {"claimMax":1,"perOption":5,"options":["You need to recharge","Justinas’s work involves a lot of noise and people","He needs some quiet space","Golf gives him physical activity / adrenalin","Gives an appetite for life","Golf makes his life interesting","Passion / love / emotions / relaxation"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme closes its list with \"Etc.\", so an answer it does not print may still be right. The scheme also prints: “Candidates must discuss any of following details and provide their own point of view.” “If no point of view provided award 3 marks.” “No reference to the text – minus 1 Mark”", openList: true, group: {"claimMax":1,"perOption":5,"options":["You need to recharge","Justinas’s work involves a lot of noise and people","He needs some quiet space","Golf gives him physical activity / adrenalin","Gives an appetite for life","Golf makes his life interesting","Passion / love / emotions / relaxation"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4032,6 +12179,2180 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Lithuanian 2026 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2026-hl-b-3-a", topicId: "lithuanian-2-4", conceptId: "dviratis-naudinga-transporto-priemone-sutinkate-siuo",
+    section: "B", questionRef: "2026 HL Section B Q3(a)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 200 žodžių.",
+    questionText: "Dviratis – naudinga transporto priemonė. Ar sutinkate su šiuo teiginiu? Pagrįskite savo nuomonę.",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TREČIA UŽDUOTIS",
+          "title": "Trečia užduotis (a) — answer in Lithuanian",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2026-hl-b-3-b", topicId: "lithuanian-2-4", conceptId: "buvimas-gamtoje-sveikatos-saltinis-aptarkite",
+    section: "B", questionRef: "2026 HL Section B Q3(b)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 200 žodžių.",
+    questionText: "Ar buvimas gamtoje yra sveikatos šaltinis? Aptarkite.",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TREČIA UŽDUOTIS",
+          "title": "Trečia užduotis (b) — answer in Lithuanian",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2026-hl-b-3-c", topicId: "lithuanian-2-4", conceptId: "televizija-geras-budas-pazinti-pasauli-sutinkate",
+    section: "B", questionRef: "2026 HL Section B Q3(c)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 200 žodžių.",
+    questionText: "Televizija – geras būdas pažinti pasaulį. Ar sutinkate su šiuo teiginiu? Pagrįskite savo nuomonę.",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TREČIA UŽDUOTIS",
+          "title": "Trečia užduotis (c) — answer in Lithuanian",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2026-hl-b-4-a", topicId: "lithuanian-2-4", conceptId: "planuojate-dviraciu-zygi-draugui-zinute-pakvieskite",
+    section: "B", questionRef: "2026 HL Section B Q4(a)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 200 žodžių.",
+    questionText: "Planuojate dviračių žygį. Parašykite draugui / ‐ei žinutę. • Pakvieskite vykti kartu. • Kur važiuosite ir kodėl? • Kur nakvosite? • Ką pasiimti?",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "KETVIRTA UŽDUOTIS",
+          "title": "Ketvirta užduotis (a) — answer in Lithuanian",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2026-hl-b-4-b", topicId: "lithuanian-2-4", conceptId: "rengiate-temini-vakareli-tema-ieji-elektronini",
+    section: "B", questionRef: "2026 HL Section B Q4(b)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 200 žodžių.",
+    questionText: "Rengiate teminį vakarėlį. Jo tema – 80‐ieji. Parašykite elektroninį laišką draugams ir paaiškinkite. • Kur ir kada ateiti? • Kokio maisto ir gėrimų atsinešti? • Kaip apsirengti? • Kiek laiko truks vakarėlis? www.mrbananahead.com",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "KETVIRTA UŽDUOTIS",
+          "title": "Ketvirta užduotis (b) — answer in Lithuanian",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2026-hl-b-4-c", topicId: "lithuanian-2-4", conceptId: "draugui-paprasykite-pasirupinti-jusu-suniuku-kai",
+    section: "B", questionRef: "2026 HL Section B Q4(c)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 200 žodžių.",
+    questionText: "Parašykite draugui / ‐ei ir paprašykite pasirūpinti jūsų šuniuku, kai atostogausite. • Kada reikės draugo / ‐ės pagalbos? • Kokia yra šuns rutina? • Ką reikės daryti? • Kaip atsilyginsite?",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "KETVIRTA UŽDUOTIS",
+          "title": "Ketvirta užduotis (c) — answer in Lithuanian",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2026-hl-b-5-a", topicId: "lithuanian-2-4", conceptId: "tingeti-sveika-butina-sutinkate-siuo-teiginiu",
+    section: "B", questionRef: "2026 HL Section B Q5(a)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 150 žodžių.",
+    questionText: "Tingėti sveika ir būtina. Ar sutinkate su šiuo teiginiu? Pagrįskite savo nuomonę.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PENKTA UŽDUOTIS",
+          "title": "Penkta užduotis (a) — answer in Lithuanian",
+          "pages": [
+                16
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2026-hl-b-5-b", topicId: "lithuanian-2-4", conceptId: "airija-lietuva-turi-daug-panasumu-pagriskite",
+    section: "B", questionRef: "2026 HL Section B Q5(b)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 150 žodžių.",
+    questionText: "Airija ir Lietuva turi daug panašumų. Pagrįskite arba paneikite šį teiginį.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PENKTA UŽDUOTIS",
+          "title": "Penkta užduotis (b) — answer in Lithuanian",
+          "pages": [
+                16
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Lithuanian 2026 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "lt-2026-hl-b-5-c", topicId: "lithuanian-2-4", conceptId: "saldus-melas-geriau-nei-karti-tiesa",
+    section: "B", questionRef: "2026 HL Section B Q5(c)",
+    stem: "Atsakykite į (a) arba (b), arba (c). Parašykite apie 150 žodžių.",
+    questionText: "Saldus melas – geriau nei karti tiesa. Ar galima kartais meluoti? Pagrįskite savo nuomonę.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and Communication",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good or excellent achievement of the task/s",
+                                        "High level of textual coherence",
+                                        "Clear argumentation",
+                                        "Full completion of communicative task",
+                                        "Little or no irrelevant material",
+                                        "Few mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Adequate achievement of the task/s",
+                                        "Reasonable level of textual coherence",
+                                        "Reasonably clear argumentation",
+                                        "Almost full completion of communicative task",
+                                        "Some irrelevant material",
+                                        "Not too many mistakes in register"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Barely adequate or inadequate achievement of the task/s",
+                                        "Lack of textual coherence",
+                                        "Argumentation not always clear or unclear",
+                                        "Communicative task barely fulfilled or not fulfilled at all",
+                                        "A lot of irrelevant material",
+                                        "Mistakes in register"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "TOP",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Very good range of vocabulary, appropriate words and phrases used",
+                                        "Verb endings, tenses, agreements nearly always correct",
+                                        "Grammar generally correct, cases nearly always correct",
+                                        "Spelling mistakes are rare, good level of accuracy in word formation",
+                                        "Punctuation nearly always correct",
+                                        "Almost all sentences constructed in a clear and logical manner with a clear meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "MIDDLE",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Vocabulary use quite good, generally adequate and appropriate, some phrases used",
+                                        "Verb endings, tenses, agreements correct more often than not",
+                                        "Minor grammar errors, cases generally correct",
+                                        "At least half the words spelt correctly, only occasional word formation mistakes",
+                                        "Good attention to punctuation",
+                                        "Most sentences constructed in a clear and logical manner, the meaning is clear"
+                                  ]
+                            },
+                            {
+                                  "label": "BOTTOM",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Vocabulary very inadequate, possibly with English words and interference from English syntax, direct translation from English can be detected",
+                                        "Most verb endings, tenses, agreements incorrect",
+                                        "Serious grammar errors, cases generally incorrect",
+                                        "Most words misspelt, wrong word formation",
+                                        "Poor attention to punctuation",
+                                        "Majority of sentences constructed in an unclear and illogical manner, the meaning isn’t clear"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Lithuanian, then place it on the published grid: content and communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "PENKTA UŽDUOTIS",
+          "title": "Penkta užduotis (c) — answer in Lithuanian",
+          "pages": [
+                17
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-la-1-a", topicId: "lithuanian-0-0", conceptId: "jonas-apsistos-justinos-viloje",
+    section: "LA", questionRef: "2026 HL Section LA Q1(a)",
+    stem: "You will hear a conversation between Milda and Jonas. Answer the questions in Lithuanian.",
+    questionText: "Kodėl Jonas apsistos Justinos Viloje?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme allows “Netoli jūros” for 2 marks, in place of “Netoli jūros ir gera kaina”, never beside it. The scheme allows “Gera kaina” for 2 marks, in place of “Netoli jūros ir gera kaina”, never beside it.", group: {"claimMax":1,"perOption":4,"options":["Netoli jūros ir gera kaina","Netoli jūros","Gera kaina"],"optionMarks":[4,2,2],"optionOf":[null,0,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(a)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-la-1-b", topicId: "lithuanian-0-0", conceptId: "milda-jonui-pinigus-atiduos-grynais-teisingai",
+    section: "LA", questionRef: "2026 HL Section LA Q1(b)",
+    stem: "You will hear a conversation between Milda and Jonas. Answer the questions in Lithuanian.",
+    questionText: "Milda Jonui pinigus atiduos grynais. Teisingai Neteisingai",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Teisingai", marks: 2, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(b)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-la-1-c", topicId: "lithuanian-0-0", conceptId: "kur-jonas-atvyks-lietuva",
+    section: "LA", questionRef: "2026 HL Section LA Q1(c)",
+    stem: "You will hear a conversation between Milda and Jonas. Answer the questions in Lithuanian.",
+    questionText: "Iš kur Jonas atvyks į Lietuvą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Dublino", marks: 2, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(c)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-la-2-a", topicId: "lithuanian-0-0", conceptId: "kada-jonas-milda-susitinka-palangoje",
+    section: "LA", questionRef: "2026 HL Section LA Q2(a)",
+    stem: "You will hear a conversation between Milda and Jonas. Answer the questions in Lithuanian.",
+    questionText: "Kada Jonas ir Milda susitinka Palangoje?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Dieną", marks: 2, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(a)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-la-2-b", topicId: "lithuanian-0-0", conceptId: "galima-suzinoti-gintara-gintaro-muziejuje-dvi",
+    section: "LA", questionRef: "2026 HL Section LA Q2(b)",
+    stem: "You will hear a conversation between Milda and Jonas. Answer the questions in Lithuanian.",
+    questionText: "Ką galima sužinoti apie gintarą Gintaro muziejuje? Parašykite dvi detales.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":2,"options":["Kaip jis atsirado","Kam jis naudojamas","Kas iš jo gaminama"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(b)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-la-2-c", topicId: "lithuanian-0-0", conceptId: "kuo-ypatingas-saules-akmuo",
+    section: "LA", questionRef: "2026 HL Section LA Q2(c)",
+    stem: "You will hear a conversation between Milda and Jonas. Answer the questions in Lithuanian.",
+    questionText: "Kuo ypatingas Saulės akmuo?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme allows “Didžiausias gintaras” for 1 mark, in place of “Didžiausias gintaras Lietuvoje”, never beside it.", group: {"claimMax":1,"perOption":2,"options":["Didžiausias gintaras Lietuvoje","Didžiausias gintaras"],"optionMarks":[2,1],"optionOf":[null,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(c)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-la-2-d", topicId: "lithuanian-0-0", conceptId: "jonas-milda-veiks-palangoje-vakarais",
+    section: "LA", questionRef: "2026 HL Section LA Q2(d)",
+    stem: "You will hear a conversation between Milda and Jonas. Answer the questions in Lithuanian.",
+    questionText: "Ką Jonas su Milda veiks Palangoje vakarais?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language. The scheme allows “Eis ant tilto” for 2 marks, in place of “Eis ant tilto ir stebės saulėlydį”, never beside it. The scheme allows “Stebės saulėlydį” for 2 marks, in place of “Eis ant tilto ir stebės saulėlydį”, never beside it.", group: {"claimMax":1,"perOption":4,"options":["Eis ant tilto ir stebės saulėlydį","Eis ant tilto","Stebės saulėlydį"],"optionMarks":[4,2,2],"optionOf":[null,0,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(d)",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-lb-1-a", topicId: "lithuanian-0-0", conceptId: "kas-buvo-mikalojus-konstantinas-ciurlionis-dvi",
+    section: "LB", questionRef: "2026 HL Section LB Q1(a)",
+    stem: "You will hear a story about Mikalojus Konstantinas Čiurlionis. Answer the questions in Lithuanian.",
+    questionText: "Kas buvo Mikalojus Konstantinas Čiurlionis? Parašykite dvi detales.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":2,"options":["detales.","Dailininkas","Kompozitorius","Lietuvos patriotas","Lietuvis"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-lb-1-b", topicId: "lithuanian-0-0", conceptId: "dvi-ciurlionio-buta",
+    section: "LB", questionRef: "2026 HL Section LB Q1(b)",
+    stem: "You will hear a story about Mikalojus Konstantinas Čiurlionis. Answer the questions in Lithuanian.",
+    questionText: "Parašykite dvi detales apie Čiurlionio butą.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":2,"options":["Mažas","Tamsus","Šaltas","Nebuvo būtiniausių daiktų","Ant sienos kabojo kartonas"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-lb-1-c", topicId: "lithuanian-0-0", conceptId: "buvo-ciurlionio-finansine-padetis",
+    section: "LB", questionRef: "2026 HL Section LB Q1(c)",
+    stem: "You will hear a story about Mikalojus Konstantinas Čiurlionis. Answer the questions in Lithuanian.",
+    questionText: "Kokia buvo Čiurlionio finansinė padėtis?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Bloga / prasta / ją reikėjo gerinti / neturėjo pinigų", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(c)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-lb-2-a", topicId: "lithuanian-0-0", conceptId: "kokiu-instrumentu-grojo-ciurlionis",
+    section: "LB", questionRef: "2026 HL Section LB Q2(a)",
+    stem: "You will hear a story about Mikalojus Konstantinas Čiurlionis. Answer the questions in Lithuanian.",
+    questionText: "Kokiu instrumentu grojo Čiurlionis?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Pianinu", marks: 2, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-lb-2-b", topicId: "lithuanian-0-0", conceptId: "kaip-ciurlionio-grojimas-paveike-zmones",
+    section: "LB", questionRef: "2026 HL Section LB Q2(b)",
+    stem: "You will hear a story about Mikalojus Konstantinas Čiurlionis. Answer the questions in Lithuanian.",
+    questionText: "Kaip Čiurlionio grojimas paveikė žmones?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":3,"options":["Privertė pamiršti realų gyvenimą","Nukėlė į gamtos / paslaptingą pasaulį","Girdėjo kaip kyla bangos","Girdėjo kaip ošia medžiai"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-lb-3-a", topicId: "lithuanian-0-0", conceptId: "sofija-konstantinas-valgydavo-valanda",
+    section: "LB", questionRef: "2026 HL Section LB Q3(a)",
+    stem: "You will hear a story about Mikalojus Konstantinas Čiurlionis. Answer the questions in Lithuanian.",
+    questionText: "Ką Sofija ir Konstantinas valgydavo 9 valandą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Pusryčius", marks: 2, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 3(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-lb-3-b", topicId: "lithuanian-0-0", conceptId: "sestadieniais-konstantinas-skaitydavo-sofijai-parases",
+    section: "LB", questionRef: "2026 HL Section LB Q3(b)",
+    stem: "You will hear a story about Mikalojus Konstantinas Čiurlionis. Answer the questions in Lithuanian.",
+    questionText: "Šeštadieniais Konstantinas skaitydavo Sofijai ką parašęs.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Neteisingai", marks: 3, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 3(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-lc-1-a", topicId: "lithuanian-0-0", conceptId: "students-preparation-adventure",
+    section: "LC", questionRef: "2026 HL Section LC Q1(a)",
+    stem: "You will hear a story about a students’ end of school adventure. Answer the questions in English.",
+    questionText: "What did students have to do in preparation for the adventure? Give two details.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":2,"options":["Give two details.","Build a raft","Screw","Plan a trip","Tie","Find sponsors","Drill","Draw"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-lc-1-b", topicId: "lithuanian-0-0", conceptId: "students-spent-weeks-preparation-trip-true",
+    section: "LC", questionRef: "2026 HL Section LC Q1(b)",
+    stem: "You will hear a story about a students’ end of school adventure. Answer the questions in English.",
+    questionText: "The students spent 8 weeks in preparation for the trip. True False",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "False", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-lc-1-c", topicId: "lithuanian-0-0", conceptId: "raft-made",
+    section: "LC", questionRef: "2026 HL Section LC Q1(c)",
+    stem: "You will hear a story about a students’ end of school adventure. Answer the questions in English.",
+    questionText: "What was the raft made of?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme allows “Wood” for 2 marks, in place of “Wood and plastic”, never beside it. The scheme allows “Plastic” for 2 marks, in place of “Wood and plastic”, never beside it. The scheme allows “Trees” for 1 mark, in place of “Wood and plastic”, never beside it.", group: {"claimMax":1,"perOption":4,"options":["Wood and plastic","Wood","Plastic","Trees"],"optionMarks":[4,2,2,1],"optionOf":[null,0,0,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(c)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-lc-2-a", topicId: "lithuanian-0-0", conceptId: "students-bulk-work-before-exams-true",
+    section: "LC", questionRef: "2026 HL Section LC Q2(a)",
+    stem: "You will hear a story about a students’ end of school adventure. Answer the questions in English.",
+    questionText: "The students did the bulk of the work before the exams. True False",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-lc-2-b", topicId: "lithuanian-0-0", conceptId: "couldn-students-sailing-trial-planned",
+    section: "LC", questionRef: "2026 HL Section LC Q2(b)",
+    stem: "You will hear a story about a students’ end of school adventure. Answer the questions in English.",
+    questionText: "Why couldn’t the students do the sailing trial as planned?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":3,"options":["They couldn’t lift the raft","The raft was too heavy"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-lc-2-c", topicId: "lithuanian-0-0", conceptId: "students-sailing-trial-lake-river-sea",
+    section: "LC", questionRef: "2026 HL Section LC Q2(c)",
+    stem: "You will hear a story about a students’ end of school adventure. Answer the questions in English.",
+    questionText: "Where did the students do the sailing trial? in a lake in a river in the sea in a pond",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "In a lake", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(c)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-ld-1-a", topicId: "lithuanian-0-0", conceptId: "exhibition-propose-look-dogs",
+    section: "LD", questionRef: "2026 HL Section LD Q1(a)",
+    stem: "You will hear an interview about an exhibition at the Lithuanian National Museum. Answer the questions in English.",
+    questionText: "How does the exhibition propose to look at dogs?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme allows “As partners” for 1 mark, in place of “As equal partners”, never beside it.", group: {"claimMax":1,"perOption":3,"options":["As equal partners","As partners"],"optionMarks":[3,1],"optionOf":[null,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-ld-1-b", topicId: "lithuanian-0-0", conceptId: "dogs-developed-white-wolves",
+    section: "LD", questionRef: "2026 HL Section LD Q1(b)",
+    stem: "You will hear an interview about an exhibition at the Lithuanian National Museum. Answer the questions in English.",
+    questionText: "Dogs developed from white wolves.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "False", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-ld-1-c", topicId: "lithuanian-0-0", conceptId: "dogs-come-into-peoples-lives",
+    section: "LD", questionRef: "2026 HL Section LD Q1(c)",
+    stem: "You will hear an interview about an exhibition at the Lithuanian National Museum. Answer the questions in English.",
+    questionText: "How did dogs come into peoples’ lives? Give two details.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":3,"options":["People took wolf pups","Wolves stopped being afraid of people","Wolves came to people themselves"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(c)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-ld-2-a", topicId: "lithuanian-0-0", conceptId: "long-ago-people-start-hunting-dogs",
+    section: "LD", questionRef: "2026 HL Section LD Q2(a)",
+    stem: "You will hear an interview about an exhibition at the Lithuanian National Museum. Answer the questions in English.",
+    questionText: "How long ago did people start hunting with dogs?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme allows “5000” for 1 mark, in place of “5000 years”, never beside it.", group: {"claimMax":1,"perOption":3,"options":["5000 years","5000"],"optionMarks":[3,1],"optionOf":[null,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-ld-2-b", topicId: "lithuanian-0-0", conceptId: "except-hunting-functions-dogs-fulfilled",
+    section: "LD", questionRef: "2026 HL Section LD Q2(b)",
+    stem: "You will hear an interview about an exhibition at the Lithuanian National Museum. Answer the questions in English.",
+    questionText: "Except for hunting, what functions have dogs fulfilled? Give two details.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":2,"perOption":2,"options":["Guarded the house","Played with children","Carried out the special tasks","Helped partisans","Always were beside people","Police dogs","Border guard","Therapy dogs","Reading buddy"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-ld-2-c", topicId: "lithuanian-0-0", conceptId: "know-even-past-people-cared-dogs",
+    section: "LD", questionRef: "2026 HL Section LD Q2(c)",
+    stem: "You will hear an interview about an exhibition at the Lithuanian National Museum. Answer the questions in English.",
+    questionText: "How do we know that even in the past people cared for dogs?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":3,"options":["dogs?","Treated a broken leg","The dog survived"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(c)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-le-1-a", topicId: "lithuanian-0-0", conceptId: "month-juneta-krylovaite-cross-french-channel",
+    section: "LE", questionRef: "2026 HL Section LE Q1(a)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "What month did Juneta Krylovaitė cross the French Channel?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "August", marks: 3, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-le-1-b", topicId: "lithuanian-0-0", conceptId: "juneta-wearing-while-swimming-across-french",
+    section: "LE", questionRef: "2026 HL Section LE Q1(b)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "What was Juneta wearing while swimming across the French Channel?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language.", group: {"claimMax":1,"perOption":3,"options":["Channel?","A swimming suit"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-le-1-c", topicId: "lithuanian-0-0", conceptId: "long-juneta-take-swim-french-channel",
+    section: "LE", questionRef: "2026 HL Section LE Q1(c)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "How long did Juneta take to swim the French Channel?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme allows “13 hours” for 1 mark, in place of “More than 13 hours”, never beside it.", group: {"claimMax":1,"perOption":3,"options":["More than 13 hours","13 hours"],"optionMarks":[3,1],"optionOf":[null,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(c)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-le-2-a", topicId: "lithuanian-0-0", conceptId: "bears-become-extinct-lithuania",
+    section: "LE", questionRef: "2026 HL Section LE Q2(a)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "Why had the bears become extinct in Lithuania?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme allows “Hunting” for 2 marks, in place of “Hunting and deforestation”, never beside it. The scheme allows “Deforestation” for 2 marks, in place of “Hunting and deforestation”, never beside it.", group: {"claimMax":1,"perOption":4,"options":["Hunting and deforestation","Hunting","Deforestation"],"optionMarks":[4,2,2],"optionOf":[null,0,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC550ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2026 Higher Level — © State Examinations Commission.",
+    id: "lt-2026-hl-le-2-b", topicId: "lithuanian-0-0", conceptId: "bears-eat-come-peoples-estates",
+    section: "LE", questionRef: "2026 HL Section LE Q2(b)",
+    stem: "You will hear two news items. Each item will be played three times. Answer the questions in English.",
+    questionText: "What do the bears eat when they come to the peoples’ estates?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian. The scheme awards half marks for an answer given in the wrong language. The scheme allows “Apples” for 2 marks, in place of “Apples and honey”, never beside it. The scheme allows “Honey” for 2 marks, in place of “Apples and honey”, never beside it.", group: {"claimMax":1,"perOption":4,"options":["Apples and honey","Apples","Honey"],"optionMarks":[4,2,2],"optionOf":[null,0,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Lithuanian 2026 Higher Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC550ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2026 Lithuanian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "secFileid": "LC550ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC550ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
     },
   } as SecCard,
 ];
