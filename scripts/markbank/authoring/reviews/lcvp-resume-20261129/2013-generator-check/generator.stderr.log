@@ -1,0 +1,4 @@
+Link Modules: built 40 cards, dropped 1
+LEDGER unavailable (python3 missing?) — run reconcile.py by hand
+  DROPPED lcvp-2013-cl-c2c: invalid criterion row parts
+  common: 40 cards -> components/MarkBank/cards/lcvp/common.ts
