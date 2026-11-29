@@ -1,0 +1,710 @@
+{
+  "scope": "Four batch seven sittings",
+  "changedIds": [
+    "ru-2013-ol-ir1-iii",
+    "ru-2013-ol-la1",
+    "ru-2013-ol-sa",
+    "ru-2013-ol-ew",
+    "ru-2012-ol-ir1-iv-a",
+    "ru-2012-ol-ir1-iv-b",
+    "ru-2012-ol-ir1-iv-c",
+    "ru-2012-ol-ir1-iv-d",
+    "ru-2012-ol-la2",
+    "ru-2012-ol-sa",
+    "ru-2012-ol-ew",
+    "ru-2014-hl-ca1",
+    "ru-2014-hl-se",
+    "ru-2014-hl-gw",
+    "ru-2013-hl-se",
+    "ru-2013-hl-gw",
+    "ru-2013-hl-ca1"
+  ],
+  "allChangedCardsInPriorPreview": true,
+  "evidence": "scripts/markbank/authoring/reviews/russian-resume-20261129/future-browser-evidence",
+  "newBrowserRun": false,
+  "recordingPlaybackChecked": false,
+  "physicalDeviceChecked": false,
+  "scenariosPassed": 68,
+  "scenarios": [
+    {
+      "id": "ru-2014-hl-ca1",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2014-hl-gw",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2014-hl-se",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-ol-ew",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-ol-ir1-iii",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-ol-la1",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-ol-sa",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-hl-ca1",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-hl-gw",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-hl-se",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ew",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-a",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-b",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-c",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-d",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-la2",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-sa",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2014-hl-ca1",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2014-hl-gw",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2014-hl-se",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-ol-ew",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-ol-ir1-iii",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-ol-la1",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-ol-sa",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-hl-ca1",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-hl-gw",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-hl-se",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ew",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-a",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-b",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-c",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-d",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-la2",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-sa",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2014-hl-ca1",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2014-hl-gw",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2014-hl-se",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-ol-ew",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-ol-ir1-iii",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-ol-la1",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-ol-sa",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-hl-ca1",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-hl-gw",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-hl-se",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ew",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-a",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-b",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-c",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-d",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-la2",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-sa",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2014-hl-ca1",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2014-hl-gw",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2014-hl-se",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-ol-ew",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-ol-ir1-iii",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-ol-la1",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-ol-sa",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-hl-ca1",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-hl-gw",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2013-hl-se",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ew",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-a",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-b",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-c",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-d",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-la2",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    },
+    {
+      "id": "ru-2012-ol-sa",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "ok": true,
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "originalPageRendered": true
+    }
+  ]
+}

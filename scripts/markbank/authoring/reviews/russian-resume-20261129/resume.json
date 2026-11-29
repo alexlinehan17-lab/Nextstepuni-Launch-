@@ -2,15 +2,8 @@
   "status": "active",
   "branch": "codex/russian-batch7-20261129",
   "base": "15ef7d378ce8261a8a869e23a6329f357c5c4dfe",
-  "currentSitting": "2012 ol next",
+  "currentSitting": "Batch seven four sitting replays complete; PR and batch checks next",
   "remainingSittings": [
-    {
-      "year": 2012,
-      "level": "ol",
-      "asksCountedFromPapers": 42,
-      "candidateCards": 42,
-      "note": ""
-    },
     {
       "year": 2012,
       "level": "hl",
@@ -66,7 +59,7 @@
       "sourceReview": 43
     }
   ],
-  "next": "Re-check the next sitting, commit and push it; open a PR after every four sittings. Check shared STATUS.md for MERGES LANDED before taking main once and regenerating. Then resolve both Atlas directions.",
+  "next": "Open the four-sitting PR; complete batch checks. Five unsubmitted sittings remain (208 asks), next 2012 Higher. #446 remains separate and pending main.",
   "otherActiveWork": "LCVP complete 905-card draft/source coverage verified and pushed at 074a89fd7; actual main coverage 505/905. Russian task-boundary evidence pushed at 61f7731da.",
   "constraints": [
     "No main merge or deploy",
@@ -137,9 +130,18 @@
       "changedCards": 3,
       "newCards": 0,
       "checksPassed": 4446
+    },
+    {
+      "year": 2012,
+      "level": "ol",
+      "asksCarded": 42,
+      "asksCountedFromPapers": 42,
+      "changedCards": 7,
+      "newCards": 0,
+      "checksPassed": 4442
     }
   ],
-  "updatedAt": "2026-11-29T22:10:10.513382+00:00",
+  "updatedAt": "2026-11-29T22:12:15.091662+00:00",
   "pullRequest": {
     "number": 434,
     "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/434",
