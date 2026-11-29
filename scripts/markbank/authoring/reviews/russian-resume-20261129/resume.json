@@ -1,0 +1,158 @@
+{
+  "status": "active",
+  "branch": "codex/russian-completion-20261129",
+  "base": "ca12634f41ab551ec4774f85835c252c8a854428",
+  "currentSitting": "2018 Higher next",
+  "remainingSittings": [
+    {
+      "year": 2018,
+      "level": "hl",
+      "asksCountedFromPapers": 39,
+      "candidateCards": 39,
+      "note": ""
+    },
+    {
+      "year": 2017,
+      "level": "hl",
+      "asksCountedFromPapers": 39,
+      "candidateCards": 39,
+      "note": ""
+    },
+    {
+      "year": 2016,
+      "level": "ol",
+      "asksCountedFromPapers": 73,
+      "candidateCards": 73,
+      "note": ""
+    },
+    {
+      "year": 2016,
+      "level": "hl",
+      "asksCountedFromPapers": 40,
+      "candidateCards": 40,
+      "note": ""
+    },
+    {
+      "year": 2015,
+      "level": "ol",
+      "asksCountedFromPapers": 54,
+      "candidateCards": 54,
+      "note": ""
+    },
+    {
+      "year": 2015,
+      "level": "hl",
+      "asksCountedFromPapers": 44,
+      "candidateCards": 43,
+      "note": "Two printed listening asks share one unsplit 8-mark award; retain the source evidence."
+    },
+    {
+      "year": 2014,
+      "level": "ol",
+      "asksCountedFromPapers": 50,
+      "candidateCards": 50,
+      "note": ""
+    },
+    {
+      "year": 2014,
+      "level": "hl",
+      "asksCountedFromPapers": 40,
+      "candidateCards": 40,
+      "note": ""
+    },
+    {
+      "year": 2013,
+      "level": "ol",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": ""
+    },
+    {
+      "year": 2013,
+      "level": "hl",
+      "asksCountedFromPapers": 40,
+      "candidateCards": 40,
+      "note": ""
+    },
+    {
+      "year": 2012,
+      "level": "ol",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": ""
+    },
+    {
+      "year": 2012,
+      "level": "hl",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": ""
+    },
+    {
+      "year": 2011,
+      "level": "ol",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": ""
+    },
+    {
+      "year": 2011,
+      "level": "hl",
+      "asksCountedFromPapers": 39,
+      "candidateCards": 39,
+      "note": ""
+    },
+    {
+      "year": 2010,
+      "level": "ol",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": ""
+    },
+    {
+      "year": 2010,
+      "level": "hl",
+      "asksCountedFromPapers": 43,
+      "candidateCards": 43,
+      "note": ""
+    }
+  ],
+  "mainMeasuredAsks": 1489,
+  "mainMeasuredCovered": 1489,
+  "mainCardCount": 1485,
+  "savedSourceTargetAsks": 1496,
+  "savedSourceTargetCards": 1495,
+  "countDifferences": [
+    {
+      "year": 2012,
+      "level": "hl",
+      "main": 40,
+      "sourceReview": 42
+    },
+    {
+      "year": 2010,
+      "level": "hl",
+      "main": 38,
+      "sourceReview": 43
+    }
+  ],
+  "next": "2018 Higher, 2017 Higher and 2016 Ordinary; commit and push each, then open the four-sitting PR. Re-read shared STATUS.md for MERGES LANDED and take main once then.",
+  "otherActiveWork": "#386 refreshed and pushed at 66244332255d9e2906510dedeaea9d4af3845ad9; 45 approved filings; final main refresh after MERGES LANDED.",
+  "constraints": [
+    "No main merge or deploy",
+    "One worker; every heavy command uses tools/heavy.sh",
+    "No SEC scripted requests or recording downloads",
+    "No closed subject changes",
+    "Commit and push each sitting"
+  ],
+  "completedSittings": [
+    {
+      "year": 2018,
+      "level": "ol",
+      "asksCarded": 43,
+      "asksCountedFromPapers": 43,
+      "changedCards": 4,
+      "checksPassed": 4429
+    }
+  ]
+}
