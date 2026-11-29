@@ -1,0 +1,90 @@
+{
+  "at": "2026-11-20T11:12:56.548446+00:00",
+  "scope": "Three-candidate source-generator review only, not app/Atlas/whole-deck clearance.",
+  "pin": "749f2609bfe556888c4a36bf698e5fc199e6b103",
+  "inputHashes": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/proposed-cards.json": "8b8c3b32daedad6f42f1a6a05bdc02af7fd6934277b2727a2e08f24ff5023fa4"
+  },
+  "inventorySha256": "6db9a6209902afa43b88b667836af47955364eecedda283fb98a774d4ae91844",
+  "lock": {
+    "holder": 78696,
+    "ancestorChain": [
+      2309,
+      78696,
+      71009,
+      70682,
+      70681,
+      94271,
+      1
+    ]
+  },
+  "guards": [
+    {
+      "stage": "after-lock-before-preparation",
+      "at": "2026-11-20T11:12:55.835603+00:00",
+      "batteryText": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=7209059)\t61%; charging; 1:03 remaining present: true\n",
+      "batteryPercent": 61,
+      "freeBytes": 21393936384
+    },
+    {
+      "stage": "before-generator",
+      "at": "2026-11-20T11:12:56.806830+00:00",
+      "batteryText": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=7209059)\t61%; charging; 1:03 remaining present: true\n",
+      "batteryPercent": 61,
+      "freeBytes": 21389045760
+    },
+    {
+      "stage": "before-generated-output-verification",
+      "at": "2026-11-20T11:12:56.924319+00:00",
+      "batteryText": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=7209059)\t61%; charging; 1:03 remaining present: true\n",
+      "batteryPercent": 61,
+      "freeBytes": 21389017088
+    }
+  ],
+  "laneBefore": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119": {
+      "head": "df5fbf698a833ca620636c1a2d0e4b0f9fc270e1",
+      "indexSha256": "4778cfad8745b462ab5dee1ff12ebeb2a4de0855c5631ddf027ba83eb2d98163",
+      "diffSha256": "32f0d1c8b9c474b0f0da4fc4986b3948d5822257ca696988cd25cd01fb71c72b",
+      "statusSha256": "d8852d38e568efd5341276a75c8b3cbe13bc7aecc8f9f5fe78fad50b5e70d12f"
+    },
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119": {
+      "head": "643c083238209e7ed2c334935584e27cf62ab2de",
+      "indexSha256": "7b85ef7f0d9c1f07d3f01f2e0218d816d893f6e50864882436386b3ab962c9b7",
+      "diffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "statusSha256": "9d997dbcaafa6e4e396a3a7518e90d1fd02ab6717c261dd40d2e1e3055963e01"
+    }
+  },
+  "executed": true,
+  "success": false,
+  "node": "v24.19.0",
+  "generatorExit": 0,
+  "built": 3,
+  "dropped": 0,
+  "marks": 19,
+  "generatedFieldsExactlyMatchCandidate": true,
+  "allPaperBindingsPresent": true,
+  "scratchWrites": [
+    "components/MarkBank/cards/lcvp/common.ts",
+    "components/MarkBank/cards/sizes.json"
+  ],
+  "generatorMetadataNote": "Generator emits its existing fixed QA metadata; this review does not grant runtime/Atlas/production clearance.",
+  "wholeDeckLedger": "Intentionally unavailable in minimal three-card fixture. Not a reconciliation pass.",
+  "laneAfter": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119": {
+      "head": "df5fbf698a833ca620636c1a2d0e4b0f9fc270e1",
+      "indexSha256": "7c324019f5be6fe7780ea1e4ceb899d120adc89821838ae2d716f98359c005a3",
+      "diffSha256": "32f0d1c8b9c474b0f0da4fc4986b3948d5822257ca696988cd25cd01fb71c72b",
+      "statusSha256": "d8852d38e568efd5341276a75c8b3cbe13bc7aecc8f9f5fe78fad50b5e70d12f"
+    },
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119": {
+      "head": "643c083238209e7ed2c334935584e27cf62ab2de",
+      "indexSha256": "7b85ef7f0d9c1f07d3f01f2e0218d816d893f6e50864882436386b3ab962c9b7",
+      "diffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "statusSha256": "9d997dbcaafa6e4e396a3a7518e90d1fd02ab6717c261dd40d2e1e3055963e01"
+    }
+  },
+  "laneSnapshotsUnchanged": false,
+  "inputHashesUnchanged": true,
+  "preservationFailure": "Observed input/lane snapshot difference. Do not restore or retry automatically; report to root."
+}

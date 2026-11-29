@@ -1,0 +1,240 @@
+{
+  "updatedAt": "2026-11-29T17:46:37.773529+00:00",
+  "status": "active",
+  "russian": {
+    "pullRequest": 434,
+    "head": "518a6b6b151b748aba22089fc0c4018ee5a0b86b",
+    "isDraft": false,
+    "asksCarded": 194,
+    "asksCountedFromPapers": 194,
+    "replaysRemaining": 13,
+    "sourceRechecksRemaining": 0,
+    "next": "Coordinator Atlas review and batch release; refresh after MERGES LANDED, then thirteen sitting replays",
+    "waitingFor": "MERGES LANDED, then one main refresh and regeneration",
+    "totalSourceAsks": 1496,
+    "atlasProposal": "REVIEW/2026-11-29-russian-atlas-links",
+    "replayInputsPushed": true
+  },
+  "lcvp": {
+    "pullRequest": 386,
+    "head": "56105c73db7843f1d97697bc80638acde322c5b2",
+    "next": "After MERGES LANDED refresh #386 once; coordinator review of final filings, notice/word list and shared repairs; resume heavy verification on AC",
+    "draftCorrections": {
+      "2011-main": "47 draft cards to 45 source asks: combine B1 and C1(b) single state-and-explain instructions under the final coordinator ruling",
+      "2023-deferred": "52 source asks versus 50 draft: C4(b) three named two-mark sections under the final named-item rule"
+    },
+    "approvedInputs": {
+      "existingCards": 81,
+      "resultingAsks": 128,
+      "sameMarks": 482,
+      "pushed": true,
+      "currentPartsFailures": 16,
+      "sourceLabelDrafts": 4,
+      "applied": false
+    },
+    "corrected2011": {
+      "asks": 45,
+      "offeredMarks": 210,
+      "builderBuilt": 45,
+      "builderDropped": 0,
+      "pushed": true,
+      "applied": false
+    },
+    "filingReview": {
+      "cases": 11,
+      "pushed": true,
+      "path": "REVIEW/2026-11-29-lcvp-source-counts/filing-review/eleven-source-cases.json"
+    },
+    "june2023WorkingCount": 52,
+    "june2025WorkingCount": 52,
+    "juneCountStatus": "2023 June, 2025 June and 2023 deferred: 52 asks each under existing final rules; source evidence and earlier differences preserved",
+    "deferredArchiveEvidence": "deferred-listing-evidence.json: dated 9 Nov lists 2023 deferred recording and no 2024/2025 Link Modules subject",
+    "selectAllFailure": {
+      "fixture": "lcvp-2011-cl-a6",
+      "expected": 4,
+      "observed": 0,
+      "pushed": true,
+      "sharedCodeChanged": false
+    },
+    "manual2011Preview": {
+      "scenariosPassed": 64,
+      "sampledCards": 16,
+      "visuallyReviewedContacts": 13,
+      "selectAllFailureStillOpen": true,
+      "applied": false
+    },
+    "sourceMeasurement": {
+      "workingAsks": 905,
+      "juneAsks": 805,
+      "deferredAsks": 100,
+      "availableSittings": 19,
+      "unreadAvailablePapers": 0,
+      "unsettledSittings": [],
+      "remainingLiveBoundaryCards": 11,
+      "remainingLiveBoundaryAsks": 25,
+      "remainingLiveBoundaryMarks": 67,
+      "approved": false,
+      "countedAsks": 905,
+      "countStatus": "Applied existing final 19 November rules; source count, not live-mark approval",
+      "liveMarkProposalApproved": true
+    },
+    "communicationFix": {
+      "id": "lcvp-2021-cl-a6i",
+      "sourcePage": 5,
+      "exactWord": "Communication",
+      "coordinatorReviewRequired": true,
+      "applied": false
+    },
+    "eightLiveBoundaries": {
+      "existingCards": 8,
+      "proposedAsks": 17,
+      "sameMarks": 44,
+      "pushed": true,
+      "applied": false,
+      "coordinatorReviewPending": true,
+      "alexApprovalRequested": true,
+      "builderBuilt": 17,
+      "builderDropped": 0,
+      "completeGeneratorVerification": true,
+      "retry": "Complete",
+      "browser": "68 current scenarios passed; 34 contact sheets inspected",
+      "markAllocationsApproved": true,
+      "approvalReference": "remaining-eleven-live-review/approval.json"
+    },
+    "remainingElevenReview": {
+      "existingCards": 11,
+      "proposedAsks": 25,
+      "sameMarks": 67,
+      "builderBuilt": 25,
+      "dropped": 0,
+      "manualScenariosPassed": 100,
+      "contactsInspected": 43,
+      "alexApprovalRequested": true,
+      "applied": false,
+      "path": "REVIEW/2026-11-29-lcvp-source-counts/remaining-eleven-live-review/README.md",
+      "pushed": true,
+      "head": "0970dd1e5f63a10a0cd0abbf713d7ca5b80297bc",
+      "approvalRequestAt": "2026-11-29T17:28:28.681435+00:00",
+      "approvalStatus": "Approved exact listed mark allocations",
+      "approvalRecordedAt": "2026-11-29T17:29:57.679347+00:00",
+      "approvalPayloadSha256": "07eb51a461bd54b64b3b2fd52e969f1fb79f0c5598e42e549cda6e85c88b1273",
+      "approvalPushedAtHead": "d9910f80502a46eb14da023b256ecc5dd0576268"
+    },
+    "corrected2023Deferred": {
+      "asks": 52,
+      "offeredMarks": 235,
+      "other49CardsUnchanged": true,
+      "allIdsAbsentFromMain": true,
+      "builder": "Failed: shared DEFERRED_ID lacks LCVP; coordinator-owned repair required",
+      "applied": false,
+      "builderMain": "a2c2c1025d4682a4aed9a07ec4d8ce8297402199",
+      "sharedCodeChanged": false,
+      "pushed": true,
+      "head": "d9910f80502a46eb14da023b256ecc5dd0576268"
+    },
+    "juneReplayInputs": {
+      "2010": {
+        "asks": 48,
+        "marks": 210,
+        "filingMethodsPending": 1,
+        "pushed": true,
+        "builder": "Not started: AC preflight"
+      },
+      "2012": {
+        "asks": 47,
+        "marks": 210,
+        "filingMethodsPending": 2,
+        "pushed": true,
+        "builder": "Not started on battery"
+      },
+      "2013": {
+        "asks": 41,
+        "marks": 210,
+        "filingMethodsPending": 6,
+        "pushed": true,
+        "builder": "Not started on battery"
+      }
+    },
+    "deferred2022Inputs": {
+      "asks": 48,
+      "marks": 230,
+      "filingMethodsPending": 0,
+      "pushed": true,
+      "builder": "Not repeated while known shared recognizer omits LCVP"
+    },
+    "sixFutureSittings": {
+      "asksCounted": 281,
+      "asksPrepared": 281,
+      "appliedToRuntime": 0
+    },
+    "completeInputProjection": {
+      "sourceAsks": 905,
+      "preparedAsks": 905,
+      "sittings": 19,
+      "liveIdsPreserved": 518,
+      "unaffectedLiveCardsIdentical": 426,
+      "approvedBeforeCards": 92,
+      "approvedAfterAsks": 153,
+      "applicationChanged": false,
+      "pushed": true,
+      "head": "56105c73db7843f1d97697bc80638acde322c5b2"
+    },
+    "atlasAddressReview": {
+      "mainPin": "a2c2c1025d4682a4aed9a07ec4d8ce8297402199",
+      "existingCardAddressesMatched": 518,
+      "existingQuestionGaps": 85,
+      "allExistingQuestionGapsHavePreparedCards": true,
+      "deferredAsksMissingAtlasRows": 100,
+      "requiredDeferredQuestionRows": 36,
+      "sittings": [
+        2022,
+        2023
+      ],
+      "headingsVerified": false,
+      "actualModelExecuted": false,
+      "applicationChanged": false
+    }
+  },
+  "review": "scripts/markbank/authoring/reviews/russian-resume-20261129/",
+  "russianHead": "518a6b6b151b748aba22089fc0c4018ee5a0b86b",
+  "russianFuturePreview": {
+    "sittings": 13,
+    "sampledCards": 159,
+    "scenariosPassed": 636,
+    "visuallyReviewedContacts": 83,
+    "appliedToRuntime": false
+  },
+  "russianAtlasProjection": "0 card gaps and 0 question gaps after approved future cards and coordinator shared-model changes; current live gaps remain",
+  "lcvpHead": "56105c73db7843f1d97697bc80638acde322c5b2",
+  "lcvpSourceRecounts": {
+    "2013-main": 41,
+    "2012-main": 47,
+    "2011-main": 45,
+    "2010-main": 48,
+    "2022-deferred": 48,
+    "2023-deferred": 52,
+    "2026-main": 47
+  },
+  "diskHold": {
+    "active": false,
+    "withdrawnBy": "Alex",
+    "instruction": "Forget the disk rule lol, keep going",
+    "at": "2026-11-29T17:07:58.893403+00:00"
+  },
+  "power": {
+    "lastChecked": "2026-11-29T17:32:58.595850+00:00",
+    "status": "Battery Power, 100%",
+    "lightSourcePreparationContinues": true,
+    "diskRuleStillWithdrawn": true
+  },
+  "releaseQueue": {
+    "coordinatorPid": 24724,
+    "coordinatorVerifiedLive": true,
+    "pullRequest": 412,
+    "runId": 46289116706,
+    "jobId": 141428418728,
+    "status": "in_progress",
+    "step": "Test",
+    "checkedAt": "2026-11-29T17:46:37.773529+00:00"
+  }
+}

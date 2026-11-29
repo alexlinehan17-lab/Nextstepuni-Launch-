@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-29",
+  "reader": "Codex",
+  "paperPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "auralPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schemePagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "writtenAsks": 25,
+  "listeningAsks": 18,
+  "totalAsks": 43,
+  "countsBySection": {
+    "C1": 7,
+    "CA1": 1,
+    "LA1": 6,
+    "C2": 5,
+    "LA2": 1,
+    "LA3": 1,
+    "SD": 1,
+    "GR": 1,
+    "SE": 1,
+    "GW": 1,
+    "L1": 5,
+    "L2": 5,
+    "L3": 5,
+    "L4": 3
+  },
+  "changesToReplay": [
+    "ru-2010-hl-la1",
+    "ru-2010-hl-se",
+    "ru-2010-hl-gw",
+    "ru-2010-hl-l1-1-i",
+    "ru-2010-hl-la1-1-ii",
+    "ru-2010-hl-la1-2-i",
+    "ru-2010-hl-la1-2-ii",
+    "ru-2010-hl-la1-3",
+    "ru-2010-hl-la1-4"
+  ],
+  "approval": "scripts/markbank/authoring/reviews/russian-after-release-20261119/approval.json",
+  "findings": [
+    "The old 38-ask count becomes 43. Paper page 5 prints six distinct language-awareness prompts under four section headings, previously represented as one ask. Scheme PDF pages 5–6 gives two marks per prompt, twelve in total. The approved replay keeps the existing ID and concept for the first prompt and adds five new IDs; its mark change is explicitly in the 19 November approval.",
+    "The scheme prints no answers for those language-awareness prompts. It accepts appropriate English translations or base/dictionary forms. For Section 2’s plural noun in the dative it awards two marks to all because the text contains no such noun; preserve the automatic award even for a blank response.",
+    "Cultural awareness, scheme PDF page 5, gives two marks for each of seven details with at least two traditional and two modern details; preserve one-mark partial answers and the full pools.",
+    "Five summary questions on paper pages 7–8 have eight marks each. Scheme PDF pages 7–8 gives six for details plus two discretionary marks, requires both elements in Section 1 and limits discretion when sections are omitted. Retain the explicit Russian-language exception.",
+    "Language awareness 2 and 3 have answers on scheme page 8. The swimming-word instruction allows relevant words beyond the source, excluding sailing/boating; do not add a missing-answer notice.",
+    "Structured discourse scheme page 9 has ten matches, two marks each. Grammar page 10 has fifteen two-mark forms, the infinitive alternative and strict letter-case/spelling rules.",
+    "Short essay scheme PDF pages 11–12 and guided writing pages 13–15 have full rubrics and no example answers. Preserve the approved fixed notices and the complete content, language, expression and coherence conditions.",
+    "The first listening question asks two details about Yaroslavl. The English paper labels it 1; Irish labels it 1(i). Scheme page 16 begins with the different visitors question 1(ii), so the approved missing-answer notice is necessary. Do not borrow Ordinary-level answers. Its four marks derive from two requested details and the general two-mark rule.",
+    "Listening has eighteen asks, with forty scoring points over four sections. Scheme PDF pages 16–19 allows Russian answers and prints partial-credit and no-credit conditions. Retain these with the answer pools."
+  ],
+  "sources": {
+    "paper": {
+      "pages": 16,
+      "sha256": "b31909e020b82ba2a6748f8b2ff59aa6bc5b0fc2c9351e7290d54c7e2215b475"
+    },
+    "aural": {
+      "pages": 8,
+      "sha256": "98d9cd466281c69324f32e244a4734d9075c880d3d3850859dcc301120be03db"
+    },
+    "scheme": {
+      "pages": 20,
+      "sha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c"
+    }
+  }
+}

@@ -1,0 +1,669 @@
+{
+  "signedAt": "2026-11-20T01:02:03.228223+00:00",
+  "signedBy": "Codex /root/russian_independent_review",
+  "signatureType": "Named reviewer attestation with SHA256 file integrity; no private-key signature claimed.",
+  "auditType": "Exact supported revision audit after independent full-source reading; not a new census.",
+  "result": "SOURCE/PRESERVATION/OVERLAP/GENERATOR-PREDICATE PASS; narrow standard interpretation flagged for coordinator record.",
+  "proposalMain": "749f2609bfe556888c4a36bf698e5fc199e6b103",
+  "baselineAuthoredSha256": "fffce0f1e7d347efc6835510377b27cfdc11105d540e8bd416e9556b79ae460f",
+  "immutableInputs": {
+    "proposal.json": "144fa08b3f21cb0f210cba2280f644355688cfc18447d4fcacf7c30ebe193c8d",
+    "proposed-cards.json": "e2d694170d4532935603c6dcdfa537843f39289453a82cf596e17c3b500e8c37",
+    "proposed-filings.json": "44363a0e0093750b251a9898d77f42d46b3d1cc5862e3688137e733475aedafb",
+    "review.html": "71da8e12a48a9544e8d8ad4abbf45946c9d22eca10ddf2276be9ade859c42c9c",
+    "prepare-review.py": "2f17a289596c0ece0775d7a36989ce1e91f64c083519456dd72f53874f8ef4a9",
+    "validation.json": "54fc2308a76c5ba1563de272c3d6bd029c2e5cad1c03a38c34af710fae53e35c"
+  },
+  "cards": [
+    {
+      "id": "lcvp-2026-cl-a8",
+      "marks": 6,
+      "scope": "partial",
+      "noticeScopeMatchesOwnFrozenFinding": true,
+      "ownFinding": "Options3 Interest in your project/passions,5 Customer loyalty/support from the community,6 Resilience/Ability to adapt/innovation,7 Open communication and8 Marketing/sales name factors without a developed description. Preserve all names and actual developed models elsewhere; scope the notice to the missing expansions required by the printed no-repetition-of-expansions instruction.",
+      "proposalScope": "Notice scope: Options 3, 5, 6, 7 and 8 name business-success factors or synonyms without developed descriptions. Keep all printed factors and expansions; the notice applies to these unprinted expansions.",
+      "allOriginalIdentityQuestionContextAndInternalTopicFieldsUnchanged": true,
+      "allPrintedModelsCriteriaAndGuidancePreserved": true,
+      "allScoreControlsUnchanged": true,
+      "sourcePaperPages": [
+        8
+      ],
+      "sourceSchemePages": [
+        5
+      ],
+      "headingMatchesOwnFrozenReading": true,
+      "exactChanges": [
+        "One final zero-mark unprinted notice; every existing row byte-equivalent as JSON values."
+      ]
+    },
+    {
+      "id": "lcvp-2026-cl-b2ii",
+      "marks": 6,
+      "scope": "partial",
+      "noticeScopeMatchesOwnFrozenFinding": true,
+      "ownFinding": "Options1–5 supply short benefit labels or parallel alternatives (influence decisions/have a voice; trust and goodwill; reputation/tax breaks/CV; networking; skills development) but no developed expansion for the selected stakeholder. The scheme explicitly requires valid expansion. Keep all printed text and fuller detail in6–8; scope the notice to missing expansions in1–5.",
+      "proposalScope": "Notice scope: Options 1–5 name stakeholder benefits or parallel alternatives without the required developed expansions. Keep all eight options and every printed detail.",
+      "allOriginalIdentityQuestionContextAndInternalTopicFieldsUnchanged": true,
+      "allPrintedModelsCriteriaAndGuidancePreserved": true,
+      "allScoreControlsUnchanged": true,
+      "sourcePaperPages": [
+        11
+      ],
+      "sourceSchemePages": [
+        6
+      ],
+      "headingMatchesOwnFrozenReading": true,
+      "exactChanges": [
+        "One final zero-mark unprinted notice; every existing row byte-equivalent as JSON values."
+      ]
+    },
+    {
+      "id": "lcvp-2026-cl-c2b",
+      "marks": 4,
+      "scope": "partial",
+      "noticeScopeMatchesOwnFrozenFinding": true,
+      "ownFinding": "Option1 says to understand personal enterprise skills but does not explain how to do so; option3 names a personal development plan without explaining its contents or use. Keep both and all actual methods/examples in the other options; scoped notice for those missing explanations.",
+      "proposalScope": "Notice scope: Options 1 and 3 do not explain how to understand enterprise skills or use a personal development plan. Keep every printed option and all actual methods or examples.",
+      "allOriginalIdentityQuestionContextAndInternalTopicFieldsUnchanged": true,
+      "allPrintedModelsCriteriaAndGuidancePreserved": true,
+      "allScoreControlsUnchanged": true,
+      "sourcePaperPages": [
+        19
+      ],
+      "sourceSchemePages": [
+        11
+      ],
+      "headingMatchesOwnFrozenReading": true,
+      "exactChanges": [
+        "One final zero-mark unprinted notice; every existing row byte-equivalent as JSON values."
+      ]
+    },
+    {
+      "id": "lcvp-2026-cl-c4c",
+      "marks": 8,
+      "scope": "whole",
+      "noticeScopeMatchesOwnFrozenFinding": true,
+      "ownFinding": "Only the eight criterion labels and marks are printed, not a model email, addresses, salutation, dates or closing. Preserve every criterion and fixed no-answer line.",
+      "proposalScope": "Notice scope: The scheme prints the required email components and their marks but no model email. Every original component row is retained; this final notice adds no marks.",
+      "allOriginalIdentityQuestionContextAndInternalTopicFieldsUnchanged": true,
+      "allPrintedModelsCriteriaAndGuidancePreserved": true,
+      "allScoreControlsUnchanged": true,
+      "sourcePaperPages": [
+        26
+      ],
+      "sourceSchemePages": [
+        15
+      ],
+      "headingMatchesOwnFrozenReading": true,
+      "exactChanges": [
+        "One final zero-mark unprinted notice; every existing row byte-equivalent as JSON values."
+      ]
+    },
+    {
+      "id": "lcvp-2026-cl-c4d",
+      "marks": 9,
+      "scope": "whole",
+      "noticeScopeMatchesOwnFrozenFinding": true,
+      "ownFinding": "The five entries are evaluation criteria and prompts, not a completed personal evaluation. No accomplishments, chosen career decision or home/school/community applications are supplied. Preserve all criteria, three responses and fixed no-answer line.",
+      "proposalScope": "The scheme gives 9 marks for this response but supplies criteria or prompts without a model answer. The fixed no-answer line is added while all printed guidance and score steps remain.",
+      "allOriginalIdentityQuestionContextAndInternalTopicFieldsUnchanged": true,
+      "allPrintedModelsCriteriaAndGuidancePreserved": true,
+      "allScoreControlsUnchanged": true,
+      "sourcePaperPages": [
+        27
+      ],
+      "sourceSchemePages": [
+        16
+      ],
+      "headingMatchesOwnFrozenReading": true,
+      "exactChanges": [
+        "Row responses: fixed notice replaces criterion display; exact old criterion and guidance retained in contextNote; all controls unchanged."
+      ]
+    }
+  ],
+  "counts": {
+    "cards": 5,
+    "marks": 33,
+    "partialNoticeCards": 3,
+    "wholeNoticeCards": 2,
+    "cardsWithFinalZeroMarkNotice": 4,
+    "singleUnprintedCriterionCards": 1,
+    "newCards": 0,
+    "baselineOtherCards": 513,
+    "earlierApprovalPacketsChecked": 11,
+    "overlappingCards": 0,
+    "originalPDFsHashChecked": 2,
+    "schemePhysicalPagesTextRechecked": 5,
+    "evidenceImagesHashChecked": 7
+  },
+  "originals": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+      "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+      "sha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+      "kind": "exampapers",
+      "pages": 40
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "sha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+      "kind": "markingschemes",
+      "pages": 22
+    }
+  ],
+  "sourcePagesTextRechecked": [
+    {
+      "source": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "physicalPage": 5,
+      "extractedTextSha256": "bbc350e3fbf7b112a07acc7c25c6da5b2bb167c1805e256f1aee0483d3f2a6c2"
+    },
+    {
+      "source": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "physicalPage": 6,
+      "extractedTextSha256": "1d92248748eb02926d419b91c44fc8b1671f258c0b3682bb84675a5a5e18ac74"
+    },
+    {
+      "source": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "physicalPage": 11,
+      "extractedTextSha256": "12e2484d3c701a941330b2985b8c249579be0cd883cac6cfa30391d5217e7fae"
+    },
+    {
+      "source": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "physicalPage": 15,
+      "extractedTextSha256": "7fbf92f02a24b10d1cbfd7a56f4bc43482dabfbc21821e169a71f6ceffb872c3"
+    },
+    {
+      "source": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "physicalPage": 16,
+      "extractedTextSha256": "014c5271295aec32b4a930a36786d0320f5ed900230f0651e46ade453f682511"
+    }
+  ],
+  "originalReadingFiles": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2026-full-source-census/census-second-reader.json": {
+      "sha256": "8d224aacf1b32bcd27cb30dc8e186ea4b75c4984f83567a450d441cf2e13655e",
+      "kind": "own original frozen full-source census"
+    },
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2026-full-source-census/census-root-frozen.json": {
+      "sha256": "5d76756b2d1263f198ff6211115bbe726b1dd577053f215a34c65f064a3f5797",
+      "kind": "other reader hash checked only, not needed for original-scope decision"
+    }
+  },
+  "evidenceImages": {
+    "evidence/2026-paper-02.png": {
+      "sha256": "a5a3f276ba00e581cdd7e4985ec0cc8792337976563fa324a31eb46dc4075ef6",
+      "bytes": 86948,
+      "matchesPreviouslyViewedOriginalContact": true
+    },
+    "evidence/2026-scheme-02.png": {
+      "sha256": "81c2de5ceb7020adfc7b379d9706c45c736aff9934716e072a6bae05037d81c0",
+      "bytes": 500877,
+      "matchesPreviouslyViewedOriginalContact": true
+    },
+    "evidence/2026-paper-03.png": {
+      "sha256": "85523c4162c74f80ac7c259d319fe1d9dc80abe237d4da20ff8131235ea5865d",
+      "bytes": 291102,
+      "matchesPreviouslyViewedOriginalContact": true
+    },
+    "evidence/2026-paper-05.png": {
+      "sha256": "caf773f3d1d5f8d4ebaa279b662c5ec99b211f9f215e5d9303ede0e335720ded",
+      "bytes": 91542,
+      "matchesPreviouslyViewedOriginalContact": true
+    },
+    "evidence/2026-scheme-03.png": {
+      "sha256": "fc25c33d7426d2c755a5bf722dc1eb91636abb2425084e56830da5f11b4a9b0c",
+      "bytes": 695411,
+      "matchesPreviouslyViewedOriginalContact": true
+    },
+    "evidence/2026-paper-07.png": {
+      "sha256": "9e1426734470425f074124426d385abea2a29ef59d1ab77848f7262dde2be04a",
+      "bytes": 126021,
+      "matchesPreviouslyViewedOriginalContact": true
+    },
+    "evidence/2026-scheme-04.png": {
+      "sha256": "7b6005ddf39d32e252ec7de8feb59ed878ec3159f52bc1ff8c039263ebfceee3",
+      "bytes": 614523,
+      "matchesPreviouslyViewedOriginalContact": true
+    }
+  },
+  "earlierApprovalPacketCheck": [
+    {
+      "directory": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2016-linked-split",
+      "approvalEvidence": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2016-linked-split/approval-request.json",
+          "sha256": "fe518e8f4f17288133bf63a7bbcf4046f2d10bc2cee39637e7f955138b5885e1"
+        }
+      ],
+      "candidateFiles": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2016-linked-split/proposed-cards.json",
+          "sha256": "38c37598180fa8709258573e759a31acfd63c95108c2ec42ec2ce23553920617",
+          "cards": 2
+        }
+      ],
+      "candidateIds": [
+        "lcvp-2016-cl-b2a",
+        "lcvp-2016-cl-b2aii"
+      ],
+      "overlap": []
+    },
+    {
+      "directory": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-eight-source-corrections",
+      "approvalEvidence": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-eight-source-corrections/alex-approval.json",
+          "sha256": "b68c09ad1f1a18172e5ce3880fff2f109baa6470caff512d0ffe15efe8e5f359"
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-eight-source-corrections/approval-request.json",
+          "sha256": "081d46bfcc660deea19c35716157c08339b874bbf1eb5e2818bc42c95c5e8086"
+        }
+      ],
+      "candidateFiles": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-eight-source-corrections/proposed-cards.json",
+          "sha256": "966251fdb25e3144cbd93f13c802d8d00a245433a788d71c132fd808fbefa728",
+          "cards": 15
+        }
+      ],
+      "candidateIds": [
+        "lcvp-2019-cl-b3i",
+        "lcvp-2019-cl-b3i-2",
+        "lcvp-2019-cl-c1a",
+        "lcvp-2019-cl-c1a-2",
+        "lcvp-2019-cl-c4a",
+        "lcvp-2019-cl-c4a-2",
+        "lcvp-2019-cl-c5d",
+        "lcvp-2019-cl-c5d-2",
+        "lcvp-2020-cl-c4ai",
+        "lcvp-2020-cl-c4ai-2",
+        "lcvp-2021-cl-a6ii",
+        "lcvp-2022-cl-c5d",
+        "lcvp-2022-cl-c5d-2",
+        "lcvp-2022-cl-c7c",
+        "lcvp-2022-cl-c7c-2"
+      ],
+      "overlap": []
+    },
+    {
+      "directory": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-fifteen-older-corrections",
+      "approvalEvidence": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-fifteen-older-corrections/alex-approval.json",
+          "sha256": "4fb09d3954e85b5cff4ed584b944085a3d6ddbcb40c740deac2c241475aad96e"
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-fifteen-older-corrections/approval-request.json",
+          "sha256": "24eb80a359cd264afc09a745453bf7a4d663afbfa5025e635e6383cbdf5bf42b"
+        }
+      ],
+      "candidateFiles": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-fifteen-older-corrections/proposed-cards.json",
+          "sha256": "f63dec2974bfec4c1e75e863c9facaa65007d4b6dcdaf8a83574553d05e20d77",
+          "cards": 31
+        }
+      ],
+      "candidateIds": [
+        "lcvp-2015-cl-a3",
+        "lcvp-2015-cl-a3-2",
+        "lcvp-2015-cl-a7",
+        "lcvp-2015-cl-a7-2",
+        "lcvp-2015-cl-c5c",
+        "lcvp-2015-cl-c5c-2",
+        "lcvp-2016-cl-b3b",
+        "lcvp-2016-cl-b3b-2",
+        "lcvp-2016-cl-c4d",
+        "lcvp-2016-cl-c4d-2",
+        "lcvp-2016-cl-c4d-3",
+        "lcvp-2016-cl-c6a",
+        "lcvp-2016-cl-c6a-2",
+        "lcvp-2017-cl-c1a",
+        "lcvp-2017-cl-c1a-2",
+        "lcvp-2017-cl-c1b",
+        "lcvp-2017-cl-c1b-2",
+        "lcvp-2017-cl-c3a",
+        "lcvp-2017-cl-c3a-2",
+        "lcvp-2018-cl-a8",
+        "lcvp-2018-cl-a8-2",
+        "lcvp-2018-cl-b2i",
+        "lcvp-2018-cl-b2i-2",
+        "lcvp-2018-cl-c1c",
+        "lcvp-2018-cl-c1c-2",
+        "lcvp-2018-cl-c2a",
+        "lcvp-2018-cl-c2a-2",
+        "lcvp-2018-cl-c2d",
+        "lcvp-2018-cl-c2d-2",
+        "lcvp-2018-cl-c4c",
+        "lcvp-2018-cl-c4c-2"
+      ],
+      "overlap": []
+    },
+    {
+      "directory": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-five-partial-notices",
+      "approvalEvidence": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-five-partial-notices/approval-request.json",
+          "sha256": "f66bbd7da1e73c318b2f08249b8a01384abc9ec3d98a849f742e2a50bc560c1f"
+        }
+      ],
+      "candidateFiles": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-five-partial-notices/proposed-cards.json",
+          "sha256": "6ea71ad6d38f4f76c3edddbdc4be857813f17b0a6c31c5a32ad494c4855a6697",
+          "cards": 5
+        }
+      ],
+      "candidateIds": [
+        "lcvp-2015-cl-b3ii",
+        "lcvp-2017-cl-c1d",
+        "lcvp-2017-cl-c5d",
+        "lcvp-2018-cl-c3b",
+        "lcvp-2018-cl-c6d"
+      ],
+      "overlap": []
+    },
+    {
+      "directory": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-four-r4-notices",
+      "approvalEvidence": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-four-r4-notices/alex-approval.json",
+          "sha256": "e0c70f80319bdc3a0b6c225ef9eaca9bea4440d3cc1608dd03dde0d8aa9f7363"
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-four-r4-notices/approval-request.json",
+          "sha256": "595a58e3013ac0954ce19db7a972ad2b293adbc1115763fc904c3704291bb22f"
+        }
+      ],
+      "candidateFiles": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-four-r4-notices/proposed-cards.json",
+          "sha256": "cb5ed4cf7e5a4b6c989417bcd34200bf6872296661c65758d717fb358892c894",
+          "cards": 4
+        }
+      ],
+      "candidateIds": [
+        "lcvp-2015-cl-c2ai",
+        "lcvp-2015-cl-c5bi",
+        "lcvp-2015-cl-c5d",
+        "lcvp-2016-cl-c1b"
+      ],
+      "overlap": []
+    },
+    {
+      "directory": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts",
+      "approvalEvidence": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/alex-approval.json",
+          "sha256": "c89f5fb6fb10c899b61351e54a9a24acdc9e3163e39175ee908aff7298610daa"
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/approval-request.json",
+          "sha256": "250a13294ec98e600bb2128fbc43a4d87d1978e0cd99d009a83b104d741646d8"
+        }
+      ],
+      "candidateFiles": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/proposed-12-authored-cards.json",
+          "sha256": "3c00e330c8924569a57f8005243007e3d8d96009ad7d4ec9cef68bb1ef49eaa2",
+          "cards": 12
+        }
+      ],
+      "candidateIds": [
+        "lcvp-2021-cl-c2a",
+        "lcvp-2021-cl-c2aii",
+        "lcvp-2022-cl-c2a",
+        "lcvp-2022-cl-c2aii",
+        "lcvp-2024-cl-c2a",
+        "lcvp-2024-cl-c2aii",
+        "lcvp-2024-cl-c7ai",
+        "lcvp-2024-cl-c7aii",
+        "lcvp-2025-cl-c2a",
+        "lcvp-2025-cl-c2aii",
+        "lcvp-2026-cl-c5a",
+        "lcvp-2026-cl-c5aii"
+      ],
+      "overlap": []
+    },
+    {
+      "directory": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024",
+      "approvalEvidence": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/agreed-approval-request.json",
+          "sha256": "883681abe6b7a31eaf61a9867a56172eeb613e5c58746e3c870cb8d88f19dd39"
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/alex-approval.json",
+          "sha256": "01d76f93b85fa0a87a4995020e246fff7d81b46a3911c7c55ac2b988d463db59"
+        }
+      ],
+      "candidateFiles": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/agreed-proposed-cards.json",
+          "sha256": "10e4924fd08318d1955d720ebd00b951eb94596702cb1479e3f7a8888b5d7248",
+          "cards": 19
+        }
+      ],
+      "candidateIds": [
+        "lcvp-2023-cl-b3i",
+        "lcvp-2023-cl-b3i-2",
+        "lcvp-2023-cl-b3i-3",
+        "lcvp-2023-cl-c4d",
+        "lcvp-2023-cl-c4d-2",
+        "lcvp-2023-cl-c6a",
+        "lcvp-2023-cl-c6a-2",
+        "lcvp-2023-cl-c7b",
+        "lcvp-2023-cl-c7b-2",
+        "lcvp-2024-cl-b3iii",
+        "lcvp-2024-cl-b3iii-2",
+        "lcvp-2024-cl-c1bi",
+        "lcvp-2024-cl-c1bi-2",
+        "lcvp-2024-cl-c2d",
+        "lcvp-2024-cl-c2d-2",
+        "lcvp-2024-cl-c3d",
+        "lcvp-2024-cl-c3d-2",
+        "lcvp-2024-cl-c5c",
+        "lcvp-2024-cl-c5c-2"
+      ],
+      "overlap": []
+    },
+    {
+      "directory": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-ten-agreed-corrections",
+      "approvalEvidence": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-ten-agreed-corrections/alex-approval.json",
+          "sha256": "bbb6762fdb13263f8179a3c5f35bf0c363964c93f47a357cafcfca418711942b"
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-ten-agreed-corrections/approval-request.json",
+          "sha256": "340c68cb54e3b80bcaa0a2e97ba1f59b64fe761567cdc472524e401d5416e046"
+        }
+      ],
+      "candidateFiles": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-ten-agreed-corrections/proposed-cards.json",
+          "sha256": "a89bb610d1c8cc50f203cd6ce924a36e0e9ccde13f35b1ef1d98c569c96cc6b6",
+          "cards": 18
+        }
+      ],
+      "candidateIds": [
+        "lcvp-2021-cl-b3i",
+        "lcvp-2021-cl-b3i-2",
+        "lcvp-2021-cl-c3b",
+        "lcvp-2021-cl-c3b-2",
+        "lcvp-2022-cl-b2i",
+        "lcvp-2022-cl-b2i-2",
+        "lcvp-2025-cl-c1c",
+        "lcvp-2025-cl-c2d",
+        "lcvp-2025-cl-c2d-2",
+        "lcvp-2025-cl-c4a",
+        "lcvp-2025-cl-c4a-2",
+        "lcvp-2025-cl-c4d",
+        "lcvp-2025-cl-c4d-2",
+        "lcvp-2026-cl-c2c",
+        "lcvp-2026-cl-c2c-2",
+        "lcvp-2026-cl-c4b",
+        "lcvp-2026-cl-c5c",
+        "lcvp-2026-cl-c5c-2"
+      ],
+      "overlap": []
+    },
+    {
+      "directory": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-whole-question",
+      "approvalEvidence": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-whole-question/approval-request.json",
+          "sha256": "2b392e8c23d58475db5bc0e6f81452b9cffc9479e22fd8756b3d7b0e9d2edfb5"
+        }
+      ],
+      "candidateFiles": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-whole-question/proposed-cards.json",
+          "sha256": "26657e4ea93f72554303f92425e92b5dbc66fcdf9e36be4f17b6d86ba2b4cc6c",
+          "cards": 8
+        }
+      ],
+      "candidateIds": [
+        "lcvp-2016-cl-c3d",
+        "lcvp-2018-cl-c6c",
+        "lcvp-2019-cl-c6b",
+        "lcvp-2020-cl-c3a",
+        "lcvp-2020-cl-c5ai",
+        "lcvp-2025-cl-b1",
+        "lcvp-2026-cl-a2",
+        "lcvp-2026-cl-c5d"
+      ],
+      "overlap": []
+    },
+    {
+      "directory": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices",
+      "approvalEvidence": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/approval-request.json",
+          "sha256": "a4a459c75f338cb58b511cac4f61cbd067b6e2430bb155c919b27fe4b0ac3504"
+        }
+      ],
+      "candidateFiles": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/proposed-cards.json",
+          "sha256": "a89d2f6c3ae08c22cdf2e8131f20b19f720014d3961023896bb48b4b7101ada2",
+          "cards": 13
+        }
+      ],
+      "candidateIds": [
+        "lcvp-2022-cl-c2b",
+        "lcvp-2023-cl-c2b",
+        "lcvp-2023-cl-c2c",
+        "lcvp-2023-cl-c6b",
+        "lcvp-2024-cl-a6",
+        "lcvp-2024-cl-b1",
+        "lcvp-2024-cl-c1d",
+        "lcvp-2024-cl-c3b",
+        "lcvp-2024-cl-c4dii",
+        "lcvp-2025-cl-b2ii",
+        "lcvp-2025-cl-c1b",
+        "lcvp-2025-cl-c4b",
+        "lcvp-2025-cl-c5d"
+      ],
+      "overlap": []
+    },
+    {
+      "directory": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-no-answer-notices",
+      "approvalEvidence": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-no-answer-notices/approval-request.json",
+          "sha256": "b9c9d89b8c2a287acb7e7471e380ae886ab230ac8c93396926b19defae2b9b60"
+        }
+      ],
+      "candidateFiles": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-no-answer-notices/proposed-cards.json",
+          "sha256": "96c531a21ba0a7481e535e62c1358cf6d3c16ddda558f54070aca231275426d5",
+          "cards": 3
+        }
+      ],
+      "candidateIds": [
+        "lcvp-2019-cl-b3ii",
+        "lcvp-2019-cl-c6c",
+        "lcvp-2021-cl-c7d"
+      ],
+      "overlap": []
+    }
+  ],
+  "generatorConditionEvidence": {
+    "sourcePath": "scripts/markbank/build-deck.mjs",
+    "mainPin": "749f2609bfe556888c4a36bf698e5fc199e6b103",
+    "fileSha256": "b7cdf40b63bdec99ef25d83b7d928497dc879bfac6ee3c8790db46ad1526db78",
+    "sourceExcerpt": "    if (r.unprinted) {\n      /* A printed ask whose scheme prints NO answer row (Biology 2010 Ordinary\n       * Q11(c)(vii)): every printed ask gets a card, and this row says the\n       * scheme prints no answer -- a direction, never an answer, so it claims\n       * nothing from the scheme. It must read exactly UNPRINTED_ANSWER, be a\n       * criterion, and be the card's only row (types/markBank.ts) -- or, where\n       * the scheme prices more answers than it prints (German 2011 Higher TEXT\n       * II Q3(a), \"(6 marks: 3 x 2 marks)\" over two answers), the card's LAST\n       * row, every row above it one the scheme prints. */\n      const last = c.rows.length > 1 && c.rows[c.rows.length - 1] === r\n        && c.rows.slice(0, -1).every(x => !x.unprinted && !x.ask);\n      if (r.verbatim !== UNPRINTED_ANSWER || r.kind !== 'criterion' || (c.rows.length !== 1 && !last)\n        || c.answerVariants?.length || !c.rows.includes(r)) {\n        untraceable.push(`${r.verbatim} (an unprinted row must be the card's one criterion row, or its last after the rows the scheme prints, reading \"${UNPRINTED_ANSWER}\")`);\n      }\n      continue;",
+    "predicateReproducedWithoutRunningGenerator": true,
+    "perCard": [
+      {
+        "id": "lcvp-2026-cl-a8",
+        "rowId": "unprinted-answer",
+        "onlyRow": false,
+        "finalNoticeAfterPrintedRows": true,
+        "passesPinnedGeneratorPredicate": true
+      },
+      {
+        "id": "lcvp-2026-cl-b2ii",
+        "rowId": "unprinted-answer",
+        "onlyRow": false,
+        "finalNoticeAfterPrintedRows": true,
+        "passesPinnedGeneratorPredicate": true
+      },
+      {
+        "id": "lcvp-2026-cl-c2b",
+        "rowId": "unprinted-answer",
+        "onlyRow": false,
+        "finalNoticeAfterPrintedRows": true,
+        "passesPinnedGeneratorPredicate": true
+      },
+      {
+        "id": "lcvp-2026-cl-c4c",
+        "rowId": "unprinted-answer",
+        "onlyRow": false,
+        "finalNoticeAfterPrintedRows": true,
+        "passesPinnedGeneratorPredicate": true
+      },
+      {
+        "id": "lcvp-2026-cl-c4d",
+        "rowId": "responses",
+        "onlyRow": true,
+        "finalNoticeAfterPrintedRows": false,
+        "passesPinnedGeneratorPredicate": true
+      }
+    ]
+  },
+  "standardInterpretation": {
+    "section": 3,
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/CARD-STANDARD.md",
+    "sha256": "99ea94725daf4a568ead9c8685ea83d460086d82d0834c3b416f45403112d9d6",
+    "literalText": "The card's only row, a `criterion`, printed marks; or its LAST row where the scheme prints fewer answers than it pays for.",
+    "exactCase": "C4(c) preserves eight printed assessment criteria but has no model email; a zero-mark fixed notice follows them.",
+    "generatorResult": "Accepted by the exact current last-row predicate.",
+    "boundary": "Section 3 does not expressly distinguish final notices following only printed criteria from final notices following printed model answers. This audit establishes the literal accepted form and R4 source fidelity, not a new general ruling.",
+    "coordinatorAction": "Record that the existing last-notice form covers this printed-criteria/no-model case before release; no shared-code change is needed. This is a clarification flag, not a claim that the source scope or generator fails."
+  },
+  "previousUnsubmittedRevision": {
+    "directory": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices",
+    "immutableHashes": {
+      "proposal.json": "9f476b7deb584a69f0dd9f8dcb0caffd176569f654af717c08587f907bca3298",
+      "proposed-cards.json": "698da7ba2ccc987bf7ba76e4ad759e77bf56be81cdc206b5f68186ace406a7b8"
+    },
+    "changedCards": [
+      "lcvp-2026-cl-c4c"
+    ],
+    "otherFourCardsExactlyPreserved": true,
+    "change": "C4(c) restores the eight exact baseline criterion/point rows and adds one final zero-mark fixed notice. All eight original one-mark controls remain."
+  },
+  "blockingTechnicalIssues": [],
+  "limitations": [
+    "This is the prepared candidate at the named main pin, not current-main integration or a browser/scoring execution.",
+    "Notice scopes were checked against previously visually read originals and fresh original PDF text; no new image render or view pass.",
+    "No full generator, application build or heavy command was run. The unprinted-row pass reproduces its exact pinned condition only.",
+    "No proposal/HTML/filing/application change or SEC request; archive recheck and eventual current-main comparison remain pending.",
+    "The older unsubmitted five-card packet and the thirteen-card audit/proposal remain immutable. Previously reported separate two-row issues are not fixed by this revision.",
+    "No approval is inferred or application authorized."
+  ]
+}

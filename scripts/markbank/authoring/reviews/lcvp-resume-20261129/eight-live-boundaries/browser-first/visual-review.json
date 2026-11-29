@@ -1,0 +1,44 @@
+{
+  "reviewedAt": "2026-11-29T17:18:16.352834+00:00",
+  "contactsInspected": [
+    "phone-light-question-01.jpg",
+    "phone-light-question-02.jpg",
+    "phone-light-question-03.jpg",
+    "phone-light-answer-01.jpg",
+    "phone-light-answer-02.jpg",
+    "phone-light-answer-03.jpg",
+    "changed-desktop-light-question-01.jpg",
+    "changed-desktop-light-question-02.jpg",
+    "changed-desktop-light-question-03.jpg",
+    "changed-desktop-light-answer-01.jpg",
+    "changed-desktop-light-answer-02.jpg",
+    "changed-desktop-light-answer-03.jpg",
+    "phone-dark-question-01.jpg",
+    "phone-dark-question-02.jpg",
+    "phone-dark-question-03.jpg",
+    "phone-dark-answer-01.jpg",
+    "phone-dark-answer-02.jpg",
+    "phone-dark-answer-03.jpg",
+    "changed-desktop-dark-question-01.jpg",
+    "changed-desktop-dark-question-02.jpg",
+    "changed-desktop-dark-question-03.jpg",
+    "changed-desktop-dark-answer-01.jpg",
+    "changed-desktop-dark-answer-02.jpg",
+    "changed-desktop-dark-answer-03.jpg",
+    "original-sources-01.jpg"
+  ],
+  "all25Inspected": true,
+  "findings": [
+    "Prompts, source readers and light/dark layouts render without horizontal overflow.",
+    "Four whole-answer notices repeat Practice scope. The repeated wording was removed; a separate 16-scenario run covers those four updated cards.",
+    "Zero-mark partial no-answer notices are still rendered as selectable 0m checklist rows by the unchanged shared SessionScreen. This reproduces the existing shared issue; numeric totals remain unchanged.",
+    "Separate known Select all component-score failure is not cleared by these manual controls.",
+    "Recording requests were deliberately blocked; the resulting unavailable video is not a recording-availability finding."
+  ],
+  "notClaimed": [
+    "Final filings or Atlas links for new IDs",
+    "Recording playback",
+    "Release or full UI acceptance"
+  ],
+  "candidateVersion": "../first-browser-version/proposed-cards.json"
+}

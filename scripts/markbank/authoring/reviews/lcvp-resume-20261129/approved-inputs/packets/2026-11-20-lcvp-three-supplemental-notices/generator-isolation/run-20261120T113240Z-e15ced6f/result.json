@@ -1,0 +1,89 @@
+{
+  "at": "2026-11-20T11:32:40.632040+00:00",
+  "scope": "Three-candidate source-generator review only, not app/Atlas/whole-deck clearance.",
+  "pin": "749f2609bfe556888c4a36bf698e5fc199e6b103",
+  "inputHashes": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/proposed-cards.json": "8b8c3b32daedad6f42f1a6a05bdc02af7fd6934277b2727a2e08f24ff5023fa4"
+  },
+  "inventorySha256": "6db9a6209902afa43b88b667836af47955364eecedda283fb98a774d4ae91844",
+  "lock": {
+    "holder": 6211,
+    "ancestorChain": [
+      27957,
+      6211,
+      71009,
+      70682,
+      70681,
+      94271,
+      1
+    ]
+  },
+  "guards": [
+    {
+      "stage": "after-lock-before-preparation",
+      "at": "2026-11-20T11:32:40.022982+00:00",
+      "batteryText": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=7209059)\t83%; charging; 0:56 remaining present: true\n",
+      "batteryPercent": 83,
+      "freeBytes": 18667503616
+    },
+    {
+      "stage": "before-generator",
+      "at": "2026-11-20T11:32:40.900469+00:00",
+      "batteryText": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=7209059)\t83%; charging; 0:56 remaining present: true\n",
+      "batteryPercent": 83,
+      "freeBytes": 18664308736
+    },
+    {
+      "stage": "before-generated-output-verification",
+      "at": "2026-11-20T11:32:41.015382+00:00",
+      "batteryText": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=7209059)\t83%; charging; 0:56 remaining present: true\n",
+      "batteryPercent": 83,
+      "freeBytes": 18664091648
+    }
+  ],
+  "laneBefore": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119": {
+      "head": "febf92b12e695b4e913d36d93c10eaada83a659e",
+      "indexSha256": "831e0e458f798ecb140e0775b2a6f7e74eb03fd87270b6c71ccef0830fd6a43f",
+      "diffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "statusSha256": "116b4fee96304052e442e84cd04a5f25c23d023e5d54d7a5fcd37fd6f65b457a"
+    },
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119": {
+      "head": "643c083238209e7ed2c334935584e27cf62ab2de",
+      "indexSha256": "7b85ef7f0d9c1f07d3f01f2e0218d816d893f6e50864882436386b3ab962c9b7",
+      "diffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "statusSha256": "9d997dbcaafa6e4e396a3a7518e90d1fd02ab6717c261dd40d2e1e3055963e01"
+    }
+  },
+  "executed": true,
+  "success": true,
+  "node": "v24.19.0",
+  "generatorExit": 0,
+  "built": 3,
+  "dropped": 0,
+  "marks": 19,
+  "generatedFieldsExactlyMatchCandidate": true,
+  "allPaperBindingsPresent": true,
+  "scratchWrites": [
+    "components/MarkBank/cards/lcvp/common.ts",
+    "components/MarkBank/cards/sizes.json"
+  ],
+  "generatorMetadataNote": "Generator emits its existing fixed QA metadata; this review does not grant runtime/Atlas/production clearance.",
+  "wholeDeckLedger": "Intentionally unavailable in minimal three-card fixture. Not a reconciliation pass.",
+  "laneAfter": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119": {
+      "head": "febf92b12e695b4e913d36d93c10eaada83a659e",
+      "indexSha256": "831e0e458f798ecb140e0775b2a6f7e74eb03fd87270b6c71ccef0830fd6a43f",
+      "diffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "statusSha256": "116b4fee96304052e442e84cd04a5f25c23d023e5d54d7a5fcd37fd6f65b457a"
+    },
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119": {
+      "head": "643c083238209e7ed2c334935584e27cf62ab2de",
+      "indexSha256": "7b85ef7f0d9c1f07d3f01f2e0218d816d893f6e50864882436386b3ab962c9b7",
+      "diffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "statusSha256": "9d997dbcaafa6e4e396a3a7518e90d1fd02ab6717c261dd40d2e1e3055963e01"
+    }
+  },
+  "laneSnapshotsUnchanged": true,
+  "inputHashesUnchanged": true
+}

@@ -1,0 +1,21 @@
+{
+  "askedAt": "2026-11-20T11:58:53.712050+00:00",
+  "requestTool": "functions.request_user_input_async",
+  "questionIndex": 0,
+  "status": "pending",
+  "proposal": "proposal.json",
+  "proposalSha256": "336cf5e24694b17a242b1ebd264fecd2a0cf70cdd92b0e57797078ccb0f7eae8",
+  "cards": "proposed-cards.json",
+  "cardsSha256": "8b8c3b32daedad6f42f1a6a05bdc02af7fd6934277b2727a2e08f24ff5023fa4",
+  "reviewSha256": "00c223310b9c3df4b4f0cfc3c1192768683001a81c669990be286d5d27547603",
+  "sourceAndPreservationAudit": "second-reader-exact-audit.json",
+  "staticReview": "static-review-final-visual.json",
+  "verifiedBackupReceipts": [
+    "codex-secure-20261118/codex-lcvp-full-census-notice-amendments-20261120-010701.json",
+    "codex-secure-20261118/codex-lcvp-split-delta-20261120-114011-part1.json",
+    "codex-secure-20261118/codex-lcvp-split-delta-20261120-114011-part2.json",
+    "codex-secure-20261118/codex-lcvp-split-delta-20261120-115514-part1.json",
+    "codex-secure-20261118/codex-lcvp-split-delta-20261120-115752-part1.json"
+  ],
+  "applied": false
+}

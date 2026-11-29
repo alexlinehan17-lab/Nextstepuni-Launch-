@@ -1,0 +1,28 @@
+[
+  {
+    "file": "paper-01.jpg",
+    "kind": "paper",
+    "pdfPages": [
+      26,
+      30
+    ],
+    "sourceSha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492"
+  },
+  {
+    "file": "scheme-01.jpg",
+    "kind": "scheme",
+    "pdfPages": [
+      15,
+      16
+    ],
+    "sourceSha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67"
+  },
+  {
+    "file": "scheme-02.jpg",
+    "kind": "scheme",
+    "pdfPages": [
+      18
+    ],
+    "sourceSha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67"
+  }
+]

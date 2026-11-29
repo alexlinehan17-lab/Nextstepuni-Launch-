@@ -1,0 +1,1292 @@
+{
+  "at": "2026-11-20T11:42:10.981Z",
+  "scope": "Small pure predicate/source-match diagnosis only; no actual generator, UI, shared-code or source-payload mutation.",
+  "predicateSha256": "8a9f61b2bb357920a5aa3922c26ee5c75c75c02a78f5272ad92bdb04889f51e1",
+  "currentInvalidPartsCards": 16,
+  "proposedOneOrMoreInvalidPartsCards": 0,
+  "results": [
+    {
+      "id": "lcvp-2025-cl-c2d-2",
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Reason",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Reason",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Reason",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2025-cl-c4d",
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Challenge description",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Challenge description",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Challenge description",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2025-cl-c4d-2",
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Way(s) to overcome",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Way(s) to overcome",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Way(s) to overcome",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2026-cl-c2c",
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "barrier-1",
+          "claim": "Name of barrier",
+          "matches": true
+        },
+        {
+          "rowId": "barrier-2",
+          "claim": "Name of barrier",
+          "matches": true
+        },
+        {
+          "rowId": "barrier-3",
+          "claim": "Name of barrier",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2026-cl-c2c-2",
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "barrier-1",
+          "claim": "Description of how to overcome",
+          "matches": true
+        },
+        {
+          "rowId": "barrier-2",
+          "claim": "Description of how to overcome",
+          "matches": true
+        },
+        {
+          "rowId": "barrier-3",
+          "claim": "Description of how to overcome",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2023-cl-b3i",
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "research-1",
+          "claim": "Primary/Field",
+          "matches": true
+        },
+        {
+          "rowId": "research-2",
+          "claim": "Secondary/Desk",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2023-cl-b3i-2",
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "research-1",
+          "claim": "Primary/Field",
+          "matches": true
+        },
+        {
+          "rowId": "research-2",
+          "claim": "Secondary/Desk",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2023-cl-c4d",
+      "currentPartsFault": null,
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Method + Explanation of Method",
+          "matches": false
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Method + Explanation of Method",
+          "matches": false
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Method + Explanation of Method",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2024-cl-c2d-2",
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Reason method chosen",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Reason method chosen",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Reason method chosen",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2024-cl-c3d",
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Challenge/Issue",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Challenge/Issue",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Challenge/Issue",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2024-cl-c3d-2",
+      "currentPartsFault": null,
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "profile-1",
+          "claim": "First way to overcome + Second way to overcome",
+          "matches": false
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "First way to overcome + Second way to overcome",
+          "matches": false
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "First way to overcome + Second way to overcome",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2024-cl-c5c",
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Resource",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Resource",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Resource",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2024-cl-c5c-2",
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Why needed",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Why needed",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Why needed",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2019-cl-c5d",
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "profile-1",
+          "claim": "challenge",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "challenge",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "challenge",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2022-cl-c5d",
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Challenge",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Challenge",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Challenge",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2022-cl-c5d-2",
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "profile-1",
+          "claim": "way to overcome",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "way to overcome",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "way to overcome",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2022-cl-c7c-2",
+      "currentPartsFault": null,
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "responses",
+          "claim": "Four matching reasons",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2018-cl-c1c",
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Name of agency",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Name of agency",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2018-cl-c1c-2",
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Type of support",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Type of support",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2018-cl-c2d",
+      "currentPartsFault": null,
+      "proposedOneOrMorePartsFault": null,
+      "originalClaims": [
+        {
+          "rowId": "evaluation",
+          "claim": "Describe how your work experience/shadowing has influenced you in your choice of career.",
+          "matches": false
+        }
+      ]
+    }
+  ],
+  "flattenedResults": [
+    {
+      "id": "lcvp-2025-cl-c2d-2",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Reason",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Reason",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Reason",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2025-cl-c4d",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Challenge description",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Challenge description",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Challenge description",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2025-cl-c4d-2",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Way(s) to overcome",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Way(s) to overcome",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Way(s) to overcome",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2026-cl-c2c",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "barrier-1",
+          "claim": "Name of barrier",
+          "matches": true
+        },
+        {
+          "rowId": "barrier-2",
+          "claim": "Name of barrier",
+          "matches": true
+        },
+        {
+          "rowId": "barrier-3",
+          "claim": "Name of barrier",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2026-cl-c2c-2",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "barrier-1",
+          "claim": "Description of how to overcome",
+          "matches": true
+        },
+        {
+          "rowId": "barrier-2",
+          "claim": "Description of how to overcome",
+          "matches": true
+        },
+        {
+          "rowId": "barrier-3",
+          "claim": "Description of how to overcome",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2023-cl-b3i",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "research-1",
+          "claim": "Primary/Field",
+          "matches": true
+        },
+        {
+          "rowId": "research-2",
+          "claim": "Secondary/Desk",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2023-cl-b3i-2",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "research-1",
+          "claim": "Primary/Field",
+          "matches": true
+        },
+        {
+          "rowId": "research-2",
+          "claim": "Secondary/Desk",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2024-cl-c2d-2",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Reason method chosen",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Reason method chosen",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Reason method chosen",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2024-cl-c3d",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Challenge/Issue",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Challenge/Issue",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Challenge/Issue",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2024-cl-c5c",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Resource",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Resource",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Resource",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2024-cl-c5c-2",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Why needed",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Why needed",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Why needed",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2019-cl-c5d",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "profile-1",
+          "claim": "challenge",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "challenge",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "challenge",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2022-cl-c5d",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Challenge",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Challenge",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Challenge",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2022-cl-c5d-2",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "profile-1",
+          "claim": "way to overcome",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "way to overcome",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "way to overcome",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2018-cl-c1c",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Name of agency",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Name of agency",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2018-cl-c1c-2",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Type of support",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Type of support",
+          "matches": true
+        }
+      ]
+    }
+  ],
+  "labelResults": [
+    {
+      "id": "lcvp-2023-cl-c4d",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "profile-1",
+          "claim": "Method",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "Method",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "Method",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2024-cl-c3d-2",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "profile-1",
+          "claim": "2 ways to overcome",
+          "matches": true
+        },
+        {
+          "rowId": "profile-2",
+          "claim": "2 ways to overcome",
+          "matches": true
+        },
+        {
+          "rowId": "profile-3",
+          "claim": "2 ways to overcome",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2022-cl-c7c-2",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "responses",
+          "claim": "Four valid points",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2018-cl-c2d",
+      "currentPartsFault": null,
+      "claims": [
+        {
+          "rowId": "evaluation",
+          "claim": "Describe how the work experience/shadowing has influenced you in your choice of career.",
+          "matches": true
+        }
+      ]
+    }
+  ],
+  "numericProof": [
+    {
+      "id": "lcvp-2025-cl-c2d-2",
+      "rowId": "profile-1",
+      "oldPartId": "component-3",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2025-cl-c2d-2",
+      "rowId": "profile-2",
+      "oldPartId": "component-3",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2025-cl-c2d-2",
+      "rowId": "profile-3",
+      "oldPartId": "component-3",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2025-cl-c4d",
+      "rowId": "profile-1",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2025-cl-c4d",
+      "rowId": "profile-2",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2025-cl-c4d",
+      "rowId": "profile-3",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2025-cl-c4d-2",
+      "rowId": "profile-1",
+      "oldPartId": "component-2",
+      "allowedScoresExactlyEqual": [
+        0,
+        1,
+        2
+      ],
+      "maximumExactlyEqual": 2,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2025-cl-c4d-2",
+      "rowId": "profile-2",
+      "oldPartId": "component-2",
+      "allowedScoresExactlyEqual": [
+        0,
+        1,
+        2
+      ],
+      "maximumExactlyEqual": 2,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2025-cl-c4d-2",
+      "rowId": "profile-3",
+      "oldPartId": "component-2",
+      "allowedScoresExactlyEqual": [
+        0,
+        1,
+        2
+      ],
+      "maximumExactlyEqual": 2,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2026-cl-c2c",
+      "rowId": "barrier-1",
+      "oldPartId": "name",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2026-cl-c2c",
+      "rowId": "barrier-2",
+      "oldPartId": "name",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2026-cl-c2c",
+      "rowId": "barrier-3",
+      "oldPartId": "name",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2026-cl-c2c-2",
+      "rowId": "barrier-1",
+      "oldPartId": "overcome",
+      "allowedScoresExactlyEqual": [
+        0,
+        1,
+        2
+      ],
+      "maximumExactlyEqual": 2,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2026-cl-c2c-2",
+      "rowId": "barrier-2",
+      "oldPartId": "overcome",
+      "allowedScoresExactlyEqual": [
+        0,
+        1,
+        2
+      ],
+      "maximumExactlyEqual": 2,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2026-cl-c2c-2",
+      "rowId": "barrier-3",
+      "oldPartId": "overcome",
+      "allowedScoresExactlyEqual": [
+        0,
+        1,
+        2
+      ],
+      "maximumExactlyEqual": 2,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2023-cl-b3i",
+      "rowId": "research-1",
+      "oldPartId": "type",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2023-cl-b3i",
+      "rowId": "research-2",
+      "oldPartId": "type",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2023-cl-b3i-2",
+      "rowId": "research-1",
+      "oldPartId": "example",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2023-cl-b3i-2",
+      "rowId": "research-2",
+      "oldPartId": "example",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2024-cl-c2d-2",
+      "rowId": "profile-1",
+      "oldPartId": "component-3",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2024-cl-c2d-2",
+      "rowId": "profile-2",
+      "oldPartId": "component-3",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2024-cl-c2d-2",
+      "rowId": "profile-3",
+      "oldPartId": "component-3",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2024-cl-c3d",
+      "rowId": "profile-1",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2024-cl-c3d",
+      "rowId": "profile-2",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2024-cl-c3d",
+      "rowId": "profile-3",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2024-cl-c5c",
+      "rowId": "profile-1",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2024-cl-c5c",
+      "rowId": "profile-2",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2024-cl-c5c",
+      "rowId": "profile-3",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2024-cl-c5c-2",
+      "rowId": "profile-1",
+      "oldPartId": "component-2",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2024-cl-c5c-2",
+      "rowId": "profile-2",
+      "oldPartId": "component-2",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2024-cl-c5c-2",
+      "rowId": "profile-3",
+      "oldPartId": "component-2",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2019-cl-c5d",
+      "rowId": "profile-1",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2019-cl-c5d",
+      "rowId": "profile-2",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2019-cl-c5d",
+      "rowId": "profile-3",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2022-cl-c5d",
+      "rowId": "profile-1",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1,
+        2
+      ],
+      "maximumExactlyEqual": 2,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2022-cl-c5d",
+      "rowId": "profile-2",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1,
+        2
+      ],
+      "maximumExactlyEqual": 2,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2022-cl-c5d",
+      "rowId": "profile-3",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1,
+        2
+      ],
+      "maximumExactlyEqual": 2,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2022-cl-c5d-2",
+      "rowId": "profile-1",
+      "oldPartId": "component-2",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2022-cl-c5d-2",
+      "rowId": "profile-2",
+      "oldPartId": "component-2",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2022-cl-c5d-2",
+      "rowId": "profile-3",
+      "oldPartId": "component-2",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2018-cl-c1c",
+      "rowId": "profile-1",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2018-cl-c1c",
+      "rowId": "profile-2",
+      "oldPartId": "component-1",
+      "allowedScoresExactlyEqual": [
+        0,
+        1
+      ],
+      "maximumExactlyEqual": 1,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2018-cl-c1c-2",
+      "rowId": "profile-1",
+      "oldPartId": "component-2",
+      "allowedScoresExactlyEqual": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "maximumExactlyEqual": 3,
+      "uiClaimKeyAndLayoutChange": true
+    },
+    {
+      "id": "lcvp-2018-cl-c1c-2",
+      "rowId": "profile-2",
+      "oldPartId": "component-2",
+      "allowedScoresExactlyEqual": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "maximumExactlyEqual": 3,
+      "uiClaimKeyAndLayoutChange": true
+    }
+  ]
+}

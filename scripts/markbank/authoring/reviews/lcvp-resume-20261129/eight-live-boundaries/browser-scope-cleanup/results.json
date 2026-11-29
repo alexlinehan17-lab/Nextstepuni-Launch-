@@ -1,0 +1,781 @@
+{
+  "selected": [
+    "lcvp-2015-cl-c1a",
+    "lcvp-2015-cl-c1a-2",
+    "lcvp-2017-cl-c4a",
+    "lcvp-2025-cl-b3ii-2"
+  ],
+  "results": [
+    {
+      "id": "lcvp-2015-cl-c1a",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-an-enterprise-activity&year=2015&level=common&q=12",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Activity name. Original criterion: Name. Name 2m has no internal 1-mark split. 0 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2015-cl-c1a",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2015-cl-c1a-2",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Activity outline. Original criterion: Outline of activity. Original Outline of activity 2m (1+1). Use the same named activity; no personal example is invented. 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2015-cl-c1a-2",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-c4a",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        23
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-business-enterprises&year=2017&level=common&q=15",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Business name. Original criterion: Name. 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 1,
+      "grade": {
+        "cardId": "lcvp-2017-cl-c4a",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-b3ii-2",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        9
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. 0m of 5m Practice scope: Action Plan. Original criterion: Action Plan. Five CONTENT points, 5 @ 1m; NO MARKS FOR HEADINGS. Original scaffold: Aims/Objectives | Research methods | Analysis of research | Resources/action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none is invented. Response 1 0 1 Response 2 0 1 Response 3 0 1 Response 4 0 1 Response 5 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-3",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-4",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-5",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 5,
+      "grade": {
+        "cardId": "lcvp-2025-cl-b3ii-2",
+        "grade": "got",
+        "marksClaimed": 5,
+        "marksAvailable": 5
+      },
+      "printedMarks": 5,
+      "expectedNumericMarks": 5,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2015-cl-c1a",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-an-enterprise-activity&year=2015&level=common&q=12",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Activity name. Original criterion: Name. Name 2m has no internal 1-mark split. 0 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "unprinted-answer",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2015-cl-c1a",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2015-cl-c1a-2",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Activity outline. Original criterion: Outline of activity. Original Outline of activity 2m (1+1). Use the same named activity; no personal example is invented. 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "unprinted-answer",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2015-cl-c1a-2",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-c4a",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        23
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-business-enterprises&year=2017&level=common&q=15",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Business name. Original criterion: Name. 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "unprinted-answer",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2017-cl-c4a",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-b3ii-2",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        9
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. 0m of 5m Practice scope: Action Plan. Original criterion: Action Plan. Five CONTENT points, 5 @ 1m; NO MARKS FOR HEADINGS. Original scaffold: Aims/Objectives | Research methods | Analysis of research | Resources/action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none is invented. Response 1 0 1 Response 2 0 1 Response 3 0 1 Response 4 0 1 Response 5 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-3",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-4",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-5",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 4,
+      "independentComponentZeroed": {
+        "rowId": "unprinted-answer",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2025-cl-b3ii-2",
+        "grade": "got",
+        "marksClaimed": 4,
+        "marksAvailable": 5
+      },
+      "printedMarks": 5,
+      "expectedNumericMarks": 5,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2015-cl-c1a",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-an-enterprise-activity&year=2015&level=common&q=12",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Activity name. Original criterion: Name. Name 2m has no internal 1-mark split. 0 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2015-cl-c1a",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2015-cl-c1a-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Activity outline. Original criterion: Outline of activity. Original Outline of activity 2m (1+1). Use the same named activity; no personal example is invented. 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2015-cl-c1a-2",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-c4a",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        23
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-business-enterprises&year=2017&level=common&q=15",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Business name. Original criterion: Name. 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 1,
+      "grade": {
+        "cardId": "lcvp-2017-cl-c4a",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-b3ii-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        9
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. 0m of 5m Practice scope: Action Plan. Original criterion: Action Plan. Five CONTENT points, 5 @ 1m; NO MARKS FOR HEADINGS. Original scaffold: Aims/Objectives | Research methods | Analysis of research | Resources/action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none is invented. Response 1 0 1 Response 2 0 1 Response 3 0 1 Response 4 0 1 Response 5 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-3",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-4",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-5",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 5,
+      "grade": {
+        "cardId": "lcvp-2025-cl-b3ii-2",
+        "grade": "got",
+        "marksClaimed": 5,
+        "marksAvailable": 5
+      },
+      "printedMarks": 5,
+      "expectedNumericMarks": 5,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2015-cl-c1a",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-an-enterprise-activity&year=2015&level=common&q=12",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Activity name. Original criterion: Name. Name 2m has no internal 1-mark split. 0 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "unprinted-answer",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2015-cl-c1a",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2015-cl-c1a-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        14
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Activity outline. Original criterion: Outline of activity. Original Outline of activity 2m (1+1). Use the same named activity; no personal example is invented. 0 1 2",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "unprinted-answer",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2015-cl-c1a-2",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2017-cl-c4a",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        23
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-business-enterprises&year=2017&level=common&q=15",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. Practice scope: Business name. Original criterion: Name. 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 0,
+      "independentCriterionZeroed": {
+        "rowId": "unprinted-answer",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2017-cl-c4a",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-b3ii-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        9
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "The scheme prints no answer for this part. 0m of 5m Practice scope: Action Plan. Original criterion: Action Plan. Five CONTENT points, 5 @ 1m; NO MARKS FOR HEADINGS. Original scaffold: Aims/Objectives | Research methods | Analysis of research | Resources/action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none is invented. Response 1 0 1 Response 2 0 1 Response 3 0 1 Response 4 0 1 Response 5 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-3",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-4",
+          "marks": 1
+        },
+        {
+          "rowId": "unprinted-answer",
+          "partId": "response-5",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 4,
+      "independentComponentZeroed": {
+        "rowId": "unprinted-answer",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2025-cl-b3ii-2",
+        "grade": "got",
+        "marksClaimed": 4,
+        "marksAvailable": 5
+      },
+      "printedMarks": 5,
+      "expectedNumericMarks": 5,
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "originals": {
+    "paper-trail-corpus/exampapers/2015/LC462CLP000EV.pdf": "535d587fe354959c1a99a6155032a2931f6307095c09ed9701df0cff3d2f26e6",
+    "paper-trail-corpus/exampapers/2017/LC462CLPO00EV.pdf": "9a37c1d576ef1166a0343814c53d69ba9583d0bd0ac1ffbc22b1a712e56fca71",
+    "paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce"
+  },
+  "blocked": [],
+  "recordingPlaybackChecked": false,
+  "physicalDeviceChecked": false
+}

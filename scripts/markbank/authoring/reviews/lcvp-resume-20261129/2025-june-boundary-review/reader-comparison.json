@@ -1,0 +1,844 @@
+{
+  "at": "2026-11-20T00:48:54.750262+00:00",
+  "rootSha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+  "secondSha256": "55c463edae2b56ba380d510fd062807e348966745d9801df69d0ed13e4268701",
+  "sourceAsks": null,
+  "rootSourceAsks": 55,
+  "secondSourceAsks": 51,
+  "printedLeaves": 46,
+  "offeredMarks": 235,
+  "examMarks": 160,
+  "allTaskBoundariesAndMarksAgree": false,
+  "disputedBoundaries": [
+    "B1",
+    "C2(b)"
+  ],
+  "existingCards": 45,
+  "headingAgreements": 45,
+  "approvedHeadingReuses": 1,
+  "wholeR4ScopesAgree": 7,
+  "thirdReaderCases": 7,
+  "newThirdReaderCases": 7,
+  "noLaneWrites": true,
+  "comparisons": [
+    {
+      "printedLeaf": "A1",
+      "existingId": "lcvp-2025-cl-a1",
+      "rootMarks": [
+        1
+      ],
+      "secondMarks": [
+        1
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "A2",
+      "existingId": "lcvp-2025-cl-a2",
+      "rootMarks": [
+        2
+      ],
+      "secondMarks": [
+        2
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "A3",
+      "existingId": "lcvp-2025-cl-a3",
+      "rootMarks": [
+        3
+      ],
+      "secondMarks": [
+        3
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "A4",
+      "existingId": "lcvp-2025-cl-a4",
+      "rootMarks": [
+        2
+      ],
+      "secondMarks": [
+        2
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "A5",
+      "existingId": "lcvp-2025-cl-a5",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "A6(i)",
+      "existingId": "lcvp-2025-cl-a6i",
+      "rootMarks": [
+        2
+      ],
+      "secondMarks": [
+        2
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2025-cl-a6i",
+          "root": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "second": [
+            "link-modules-common-audio-visual"
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "A6(ii)",
+      "existingId": "lcvp-2025-cl-a6ii",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "A7",
+      "existingId": "lcvp-2025-cl-a7",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "A8",
+      "existingId": "lcvp-2025-cl-a8",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "B1",
+      "existingId": "lcvp-2025-cl-b1",
+      "rootMarks": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": false,
+      "differences": [
+        {
+          "kind": "R7-boundary",
+          "rootMarks": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "secondMarks": [
+            6
+          ],
+          "root": [
+            {
+              "ref": "B1.1",
+              "marks": 2,
+              "paperPhysicalPages": [
+                9,
+                10
+              ],
+              "schemePhysicalPages": [
+                6
+              ],
+              "headingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "scope": "One SWOT strength of Glenhale; printed first2-mark award",
+              "r4": "none"
+            },
+            {
+              "ref": "B1.2",
+              "marks": 2,
+              "paperPhysicalPages": [
+                9,
+                10
+              ],
+              "schemePhysicalPages": [
+                6
+              ],
+              "headingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "scope": "One SWOT weakness; printed second2-mark award",
+              "r4": "none"
+            },
+            {
+              "ref": "B1.3",
+              "marks": 1,
+              "paperPhysicalPages": [
+                9,
+                10
+              ],
+              "schemePhysicalPages": [
+                6
+              ],
+              "headingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "scope": "One SWOT opportunity; printed1-mark award",
+              "r4": "none"
+            },
+            {
+              "ref": "B1.4",
+              "marks": 1,
+              "paperPhysicalPages": [
+                9,
+                10
+              ],
+              "schemePhysicalPages": [
+                6
+              ],
+              "headingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "scope": "One SWOT threat; printed1-mark award",
+              "r4": "none"
+            }
+          ],
+          "second": [
+            {
+              "sourceAddress": "B1",
+              "marks": 6,
+              "headingCodes": [
+                "skills"
+              ],
+              "headingReason": "Apply SWOT analysis to the town.",
+              "literalQuestionSpan": "A SWOT analysis is a study undertaken to identify Strengths, Weaknessess, Opportunities and Threats of an organisation or an area. Using the case study, identify one strength, one weakness, one opportunity and one threat of the town of Glenhale.",
+              "id": "lcvp-2025-cl-b1",
+              "conceptId": "swot-analysis-study-undertaken-strengths-weaknessess",
+              "headingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "identityStatus": "existing live identity preserved",
+              "fullQuestionContext": "A SWOT analysis is a study undertaken to identify Strengths, Weaknessess, Opportunities and Threats of an organisation or an area. Using the case study, identify one strength, one weakness, one opportunity and one threat of the town of Glenhale.",
+              "precedingSourcePages": [
+                9
+              ],
+              "paperPages": [
+                10
+              ],
+              "schemePages": [
+                6
+              ]
+            }
+          ],
+          "secondR4": [],
+          "reason": "Different source-derived boundaries; no reading or existing review is silently overwritten."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "B2(i)",
+      "existingId": "lcvp-2025-cl-b2i",
+      "rootMarks": [
+        3
+      ],
+      "secondMarks": [
+        3
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "B2(ii)",
+      "existingId": "lcvp-2025-cl-b2ii",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "B2(iii)",
+      "existingId": "lcvp-2025-cl-b2iii",
+      "rootMarks": [
+        3
+      ],
+      "secondMarks": [
+        3
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "B3(i)",
+      "existingId": "lcvp-2025-cl-b3i",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "B3(ii)",
+      "existingId": "lcvp-2025-cl-b3ii",
+      "rootMarks": [
+        1,
+        5
+      ],
+      "secondMarks": [
+        1,
+        5
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2025-cl-b3ii",
+          "root": [
+            "link-modules-common-2-an-enterprise-activity"
+          ],
+          "second": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "B3(iii)",
+      "existingId": "lcvp-2025-cl-b3iii",
+      "rootMarks": [
+        2
+      ],
+      "secondMarks": [
+        2
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C1(a)",
+      "existingId": "lcvp-2025-cl-c1a",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C1(b)",
+      "existingId": "lcvp-2025-cl-c1b",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C1(c)",
+      "existingId": "lcvp-2025-cl-c1c",
+      "rootMarks": [
+        8
+      ],
+      "secondMarks": [
+        8
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C1(d)",
+      "existingId": "lcvp-2025-cl-c1d",
+      "rootMarks": [
+        9
+      ],
+      "secondMarks": [
+        9
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C2(a)(i)",
+      "existingId": "lcvp-2025-cl-c2a",
+      "rootMarks": [
+        2
+      ],
+      "secondMarks": [
+        2
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C2(a)(ii)",
+      "existingId": "lcvp-2025-cl-c2a",
+      "rootMarks": [
+        2
+      ],
+      "secondMarks": [
+        2
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C2(b)",
+      "existingId": "lcvp-2025-cl-c2b",
+      "rootMarks": [
+        3,
+        3
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": false,
+      "differences": [
+        {
+          "kind": "R7-boundary",
+          "rootMarks": [
+            3,
+            3
+          ],
+          "secondMarks": [
+            6
+          ],
+          "root": [
+            {
+              "ref": "C2b.1",
+              "marks": 3,
+              "paperPhysicalPages": [
+                19
+              ],
+              "schemePhysicalPages": [
+                10
+              ],
+              "headingIds": [
+                "link-modules-common-1-introduction-to-working-life"
+              ],
+              "scope": "List three employer-valued characteristics; three1-mark names",
+              "r4": "none"
+            },
+            {
+              "ref": "C2b.2",
+              "marks": 3,
+              "paperPhysicalPages": [
+                19
+              ],
+              "schemePhysicalPages": [
+                10
+              ],
+              "headingIds": [
+                "link-modules-common-1-introduction-to-working-life"
+              ],
+              "scope": "Explain importance of each chosen characteristic; paired1+1 for each; retain chosen names",
+              "r4": "partial: options4 Adaptability and5 Reliable/punctual have no explanation of importance"
+            }
+          ],
+          "second": [
+            {
+              "sourceAddress": "C2(b)",
+              "marks": 6,
+              "headingCodes": [
+                "job"
+              ],
+              "headingReason": "Characteristics sought by employers in candidates.",
+              "literalQuestionSpan": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+              "id": "lcvp-2025-cl-c2b",
+              "conceptId": "characteristics-employers-look-potential-employees-think",
+              "headingIds": [
+                "link-modules-common-1-job-seeking-skills"
+              ],
+              "identityStatus": "existing live identity preserved",
+              "fullQuestionContext": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+              "precedingSourcePages": [
+                19
+              ],
+              "paperPages": [
+                19
+              ],
+              "schemePages": [
+                10
+              ]
+            }
+          ],
+          "secondR4": [
+            {
+              "part": 1,
+              "scope": "partial",
+              "finding": "Options4 Adaptability and5 Reliable/punctual are names without explaining their importance. Option7 Problem solving abilities/how they handle challenges describes a skill but gives no importance reason. Preserve all printed text and actual reasons in1/2/3/6/8; scope the notice to the unprinted importance explanations.",
+              "askId": "lcvp-2025-cl-c2b",
+              "fixedLine": "The scheme prints no answer for this part.",
+              "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+              "existingFixedNotice": false,
+              "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+            }
+          ],
+          "reason": "Different source-derived boundaries; no reading or existing review is silently overwritten."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C2(c)",
+      "existingId": "lcvp-2025-cl-c2c",
+      "rootMarks": [
+        6
+      ],
+      "secondMarks": [
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C2(d)",
+      "existingId": "lcvp-2025-cl-c2d",
+      "rootMarks": [
+        6,
+        3
+      ],
+      "secondMarks": [
+        6,
+        3
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C3(a)",
+      "existingId": "lcvp-2025-cl-c3a",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C3(b)",
+      "existingId": "lcvp-2025-cl-c3b",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C3(c)",
+      "existingId": "lcvp-2025-cl-c3c",
+      "rootMarks": [
+        8
+      ],
+      "secondMarks": [
+        8
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C3(d)",
+      "existingId": "lcvp-2025-cl-c3d",
+      "rootMarks": [
+        9
+      ],
+      "secondMarks": [
+        9
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C4(a)",
+      "existingId": "lcvp-2025-cl-c4a",
+      "rootMarks": [
+        2,
+        2
+      ],
+      "secondMarks": [
+        2,
+        2
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C4(b)",
+      "existingId": "lcvp-2025-cl-c4b",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C4(c)",
+      "existingId": "lcvp-2025-cl-c4c",
+      "rootMarks": [
+        8
+      ],
+      "secondMarks": [
+        8
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2025-cl-c4c",
+          "root": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "second": [
+            "link-modules-common-2-local-business-enterprises"
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C4(d)",
+      "existingId": "lcvp-2025-cl-c4d",
+      "rootMarks": [
+        3,
+        6
+      ],
+      "secondMarks": [
+        3,
+        6
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C5(a)",
+      "existingId": "lcvp-2025-cl-c5a",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C5(b)",
+      "existingId": "lcvp-2025-cl-c5b",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C5(c)",
+      "existingId": "lcvp-2025-cl-c5c",
+      "rootMarks": [
+        9
+      ],
+      "secondMarks": [
+        9
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C5(d)",
+      "existingId": "lcvp-2025-cl-c5d",
+      "rootMarks": [
+        8
+      ],
+      "secondMarks": [
+        8
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C6(a)",
+      "existingId": "lcvp-2025-cl-c6a",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2025-cl-c6a",
+          "root": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "second": [
+            "link-modules-common-2-local-business-enterprises"
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C6(b)",
+      "existingId": "lcvp-2025-cl-c6b",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C6(c)",
+      "existingId": "lcvp-2025-cl-c6c",
+      "rootMarks": [
+        4,
+        4
+      ],
+      "secondMarks": [
+        4,
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C6(d)",
+      "existingId": "lcvp-2025-cl-c6d",
+      "rootMarks": [
+        9
+      ],
+      "secondMarks": [
+        9
+      ],
+      "boundariesAgree": true,
+      "differences": [
+        {
+          "kind": "R4-scope",
+          "askId": "lcvp-2025-cl-c6d",
+          "root": "none",
+          "second": [
+            {
+              "part": 1,
+              "scope": "partial",
+              "finding": "Options2 Grants/subsidies,4 Bank loan/financing,6 Crowd funding and8 Cost saving measures are labels without describing how funding is obtained or saved. Keep all eight options, including actual mechanisms in1/3/5/7; scope the notice to those unprinted developments, without inventing them.",
+              "askId": "lcvp-2025-cl-c6d",
+              "fixedLine": "The scheme prints no answer for this part.",
+              "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+              "existingFixedNotice": false,
+              "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C7(a)(i)",
+      "existingId": "lcvp-2025-cl-c7ai",
+      "rootMarks": [
+        2
+      ],
+      "secondMarks": [
+        2
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C7(a)(ii)",
+      "existingId": "lcvp-2025-cl-c7aii",
+      "rootMarks": [
+        2
+      ],
+      "secondMarks": [
+        2
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C7(b)",
+      "existingId": "lcvp-2025-cl-c7b",
+      "rootMarks": [
+        4
+      ],
+      "secondMarks": [
+        4
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C7(c)",
+      "existingId": "lcvp-2025-cl-c7c",
+      "rootMarks": [
+        8
+      ],
+      "secondMarks": [
+        8
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    },
+    {
+      "printedLeaf": "C7(d)",
+      "existingId": "lcvp-2025-cl-c7d",
+      "rootMarks": [
+        9
+      ],
+      "secondMarks": [
+        9
+      ],
+      "boundariesAgree": true,
+      "differences": []
+    }
+  ]
+}

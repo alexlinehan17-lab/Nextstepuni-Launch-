@@ -1,0 +1,19 @@
+{
+  "main": "6eeafaa8e2b13c8b1a109bd836b6a22f92206ebc",
+  "subject": "lcvp",
+  "time": "2026-11-29T18:08:27.574950+00:00",
+  "results": [
+    {
+      "check": "cardlint",
+      "exitCode": 0
+    },
+    {
+      "check": "subject-checks",
+      "exitCode": 0
+    },
+    {
+      "check": "typecheck",
+      "exitCode": 2
+    }
+  ]
+}

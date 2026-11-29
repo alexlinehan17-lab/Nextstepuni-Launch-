@@ -1,0 +1,23 @@
+{
+  "subject": "lcvp",
+  "asks": {
+    "lcvp-2019-cl-b3ii": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ],
+    "lcvp-2019-cl-c6c": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2021-cl-c7d": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "reader": "/root/russian_independent_review",
+  "frozenAt": "2026-11-20T10:43:02.589220+00:00",
+  "immutableAuditArtifacts": true,
+  "files": [
+    {
+      "path": "second-reader-exact-audit.json",
+      "sha256": "5ff89cf08497a9c80fc8dc6b9901ec60067aa1dac4f728293810504af1629d00",
+      "bytes": 30437
+    },
+    {
+      "path": "SECOND-READER-AUDIT.md",
+      "sha256": "f1c79ec291e1b8f138e0a4a433d9481e88d19e7011c110a4cdc56fb4ffb4317f",
+      "bytes": 2872
+    }
+  ],
+  "limitations": "Exact audit only; no generator/application/SEC check. Parent owns backup and approval.",
+  "supportingAuditManifest": {
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-action-plan-notice/second-reader-audit-manifest.json",
+    "sha256": "9cf997ad2cab8d32d756c73277d13fec44b91864dd2f7317d89d868e439bb767"
+  }
+}

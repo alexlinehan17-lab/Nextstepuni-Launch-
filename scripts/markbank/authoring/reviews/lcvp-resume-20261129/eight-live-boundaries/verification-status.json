@@ -1,0 +1,26 @@
+{
+  "status": "Actual builder and all 68 current manual browser scenarios pass; all contact sheets inspected; shared UI issues remain open",
+  "builder": {
+    "main": "510e3d1ad466bbc4ed2cc49c3321f8674efa3646",
+    "built": 17,
+    "dropped": 0,
+    "sameMarks": 44,
+    "allAuthoredFieldsPreserved": true,
+    "applicationWritesPreventedBySandbox": true
+  },
+  "earlierAttempts": "Both failed harness attempts are preserved. The final run includes exact required scheme transcripts and checks each paper ID against the original source reading paths. No source matcher or candidate was weakened.",
+  "diskRule": "Alex withdrew the disk-space stop rule on 29 November; heavy.sh still required.",
+  "applied": false,
+  "browser": {
+    "cards": 17,
+    "scenarios": 68,
+    "passed": 68,
+    "manualScoring": true,
+    "visualContactReview": "Complete: 25 first-version contacts and 9 scope-cleanup contacts",
+    "knownSelectAllFailureStillOpen": true,
+    "unchangedScenariosRetained": 52,
+    "updatedScenariosPassed": 16,
+    "historicalExecutions": 84,
+    "knownZeroMarkNoticeDisplayIssueStillOpen": true
+  }
+}

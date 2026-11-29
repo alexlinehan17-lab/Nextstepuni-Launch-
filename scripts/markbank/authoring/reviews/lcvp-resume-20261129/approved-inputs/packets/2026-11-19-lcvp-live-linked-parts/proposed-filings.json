@@ -1,0 +1,83 @@
+{
+  "asks": {
+    "lcvp-2021-cl-c2a": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ],
+    "lcvp-2021-cl-c2aii": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ],
+    "lcvp-2022-cl-c2a": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2022-cl-c2aii": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2024-cl-c2a": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2024-cl-c2aii": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2024-cl-c7ai": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ],
+    "lcvp-2024-cl-c7aii": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ],
+    "lcvp-2025-cl-c2a": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2025-cl-c2aii": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-c5a": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-c5aii": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  "evidence": {
+    "first": "root-filings-frozen.json",
+    "second": "second-reader-filings.json",
+    "agreed": 12,
+    "disagreements": 0
+  },
+  "application": "Merge only these asks into current main filings; never replace the subject file."
+}

@@ -1,0 +1,242 @@
+{
+  "main": "dbe3664e06128076a08624fdd89a00f66cb1a6b6",
+  "sourceFiles": [
+    {
+      "path": "data/examTopics/registry.ts",
+      "sha256": "81d8ce4e52b364e9ec982b25b5d5d580a412a7e38663af23d9496540bbc90eeb"
+    },
+    {
+      "path": "curriculumRegistry.ts",
+      "sha256": "627aa5685416c3e198fd4c51c91602ac21cd66930be9f4fea7cf980b9c198dc0"
+    },
+    {
+      "path": "data/examTopics/link-modules-local-crosswalk.json",
+      "sha256": "f67346a0124cb8763a11c9b55874548c9d62326da50f80e35e5148a466469758"
+    },
+    {
+      "path": "scripts/paper-trail/topic-tags/tags/link-modules.json",
+      "sha256": "056357f8bc49e4aaab5852ec8f90a4bf7db866b893ecd4c6d149099ee4c63568"
+    }
+  ],
+  "contentCrosswalk": {
+    "link-modules-common-1-career-investigation": [
+      "lcvp-link-modules-0-2"
+    ],
+    "link-modules-common-1-introduction-to-working-life": [
+      "lcvp-link-modules-0-0"
+    ],
+    "link-modules-common-1-job-seeking-skills": [
+      "lcvp-link-modules-0-1",
+      "lcvp-link-modules-0-4"
+    ],
+    "link-modules-common-1-work-placement": [
+      "lcvp-link-modules-0-3",
+      "lcvp-link-modules-1-4"
+    ],
+    "link-modules-common-2-an-enterprise-activity": [
+      "lcvp-link-modules-1-3"
+    ],
+    "link-modules-common-2-enterprise-skills": [
+      "lcvp-link-modules-1-0"
+    ],
+    "link-modules-common-2-local-business-enterprises": [
+      "lcvp-link-modules-1-1"
+    ],
+    "link-modules-common-2-local-voluntarycommunity-enterprises": [
+      "lcvp-link-modules-1-2"
+    ]
+  },
+  "parts": [
+    {
+      "liveId": "lcvp-2021-cl-c2a",
+      "existingCombinedCardTopicId": "lcvp-link-modules-0-3",
+      "existingCardTopicCrosswalkHeadings": [
+        "link-modules-common-1-work-placement"
+      ],
+      "wholePrintedQuestionAtlasAssociations": [
+        {
+          "topicId": "link-modules-common-1-work-placement",
+          "heading": "2021 - Section C - Question 2",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2021,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "13"
+            }
+          ]
+        }
+      ],
+      "wholePrintedQuestionLegacyTags": [
+        {
+          "n": "13",
+          "primary": "lcvp-link-modules-0-0",
+          "secondary": "lcvp-link-modules-0-3"
+        }
+      ],
+      "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+    },
+    {
+      "liveId": "lcvp-2022-cl-c2a",
+      "existingCombinedCardTopicId": "lcvp-link-modules-0-2",
+      "existingCardTopicCrosswalkHeadings": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "wholePrintedQuestionAtlasAssociations": [
+        {
+          "topicId": "link-modules-common-1-career-investigation",
+          "heading": "2022 - Paper - Section C - Question 2",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2022,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "13"
+            }
+          ]
+        }
+      ],
+      "wholePrintedQuestionLegacyTags": [
+        {
+          "n": "13",
+          "primary": "lcvp-link-modules-0-0",
+          "secondary": "lcvp-link-modules-0-2"
+        }
+      ],
+      "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+    },
+    {
+      "liveId": "lcvp-2024-cl-c2a",
+      "existingCombinedCardTopicId": "lcvp-link-modules-1-1",
+      "existingCardTopicCrosswalkHeadings": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "wholePrintedQuestionAtlasAssociations": [
+        {
+          "topicId": "link-modules-common-2-local-business-enterprises",
+          "heading": "2024 - Section C - Question 2",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2024,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "13"
+            }
+          ]
+        }
+      ],
+      "wholePrintedQuestionLegacyTags": [
+        {
+          "n": "13",
+          "primary": "lcvp-link-modules-1-1"
+        }
+      ],
+      "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+    },
+    {
+      "liveId": "lcvp-2024-cl-c7aii",
+      "existingCombinedCardTopicId": "lcvp-link-modules-1-3",
+      "existingCardTopicCrosswalkHeadings": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "wholePrintedQuestionAtlasAssociations": [
+        {
+          "topicId": "link-modules-common-2-an-enterprise-activity",
+          "heading": "2024 - Section C - Question 7",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2024,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "18"
+            }
+          ]
+        }
+      ],
+      "wholePrintedQuestionLegacyTags": [
+        {
+          "n": "18",
+          "primary": "lcvp-link-modules-0-0",
+          "secondary": "lcvp-link-modules-1-3"
+        }
+      ],
+      "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+    },
+    {
+      "liveId": "lcvp-2025-cl-c2a",
+      "existingCombinedCardTopicId": "lcvp-link-modules-0-2",
+      "existingCardTopicCrosswalkHeadings": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "wholePrintedQuestionAtlasAssociations": [
+        {
+          "topicId": "link-modules-common-1-career-investigation",
+          "heading": "2025 - Section C - Question 2",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2025,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "13"
+            }
+          ]
+        }
+      ],
+      "wholePrintedQuestionLegacyTags": [
+        {
+          "n": "13",
+          "primary": "lcvp-link-modules-0-1",
+          "secondary": "lcvp-link-modules-0-2"
+        }
+      ],
+      "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+    },
+    {
+      "liveId": "lcvp-2026-cl-c5a",
+      "existingCombinedCardTopicId": "lcvp-link-modules-0-2",
+      "existingCardTopicCrosswalkHeadings": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "wholePrintedQuestionAtlasAssociations": [
+        {
+          "topicId": "link-modules-common-1-career-investigation",
+          "heading": "2026 - Section C - Question 5",
+          "resolution": "matched",
+          "targets": [
+            {
+              "level": "common",
+              "lang": "ev",
+              "year": 2026,
+              "paperKey": "single",
+              "fileid": "LC462CLP000EV.pdf",
+              "n": "16"
+            }
+          ]
+        }
+      ],
+      "wholePrintedQuestionLegacyTags": [
+        {
+          "n": "16",
+          "primary": "lcvp-link-modules-0-0",
+          "secondary": "lcvp-link-modules-0-2"
+        }
+      ],
+      "hintScope": "These precede the new split and are not independent decisions on the two new parts."
+    }
+  ]
+}

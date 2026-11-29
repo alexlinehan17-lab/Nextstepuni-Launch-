@@ -1,0 +1,429 @@
+{
+  "date": "2026-11-29",
+  "scope": "Thirteen remaining Russian sittings; 559 cards covering 560 original-paper asks. Inputs only; not applied to the app.",
+  "sittings": [
+    {
+      "year": 2016,
+      "level": "hl",
+      "asksCountedFromPapers": 40,
+      "candidateCards": 40,
+      "note": ""
+    },
+    {
+      "year": 2015,
+      "level": "ol",
+      "asksCountedFromPapers": 54,
+      "candidateCards": 54,
+      "note": ""
+    },
+    {
+      "year": 2015,
+      "level": "hl",
+      "asksCountedFromPapers": 44,
+      "candidateCards": 43,
+      "note": "Two printed listening asks share one unsplit 8-mark award; retain the source evidence."
+    },
+    {
+      "year": 2014,
+      "level": "ol",
+      "asksCountedFromPapers": 50,
+      "candidateCards": 50,
+      "note": ""
+    },
+    {
+      "year": 2014,
+      "level": "hl",
+      "asksCountedFromPapers": 40,
+      "candidateCards": 40,
+      "note": ""
+    },
+    {
+      "year": 2013,
+      "level": "ol",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": ""
+    },
+    {
+      "year": 2013,
+      "level": "hl",
+      "asksCountedFromPapers": 40,
+      "candidateCards": 40,
+      "note": ""
+    },
+    {
+      "year": 2012,
+      "level": "ol",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": ""
+    },
+    {
+      "year": 2012,
+      "level": "hl",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": ""
+    },
+    {
+      "year": 2011,
+      "level": "ol",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": ""
+    },
+    {
+      "year": 2011,
+      "level": "hl",
+      "asksCountedFromPapers": 39,
+      "candidateCards": 39,
+      "note": ""
+    },
+    {
+      "year": 2010,
+      "level": "ol",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": ""
+    },
+    {
+      "year": 2010,
+      "level": "hl",
+      "asksCountedFromPapers": 43,
+      "candidateCards": 43,
+      "note": ""
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-language-splits-20261119/2010-hl.json",
+      "sha256": "84fb09720b72e45a822e871f871a9d513a573908fea8fb5c52b660ad7cfcdbc9",
+      "bytes": 5261
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-language-splits-20261119/2012-hl.json",
+      "sha256": "e544028ddd6c081f27a40d55fd6ff25cfa3f3f22f123e8037eaafb823a0ae218",
+      "bytes": 3466
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2010-hl.json",
+      "sha256": "a75cec4758324d8b6f98c4eed00ae62875c73c82bc1c11fe5d7aafdb39626a02",
+      "bytes": 4009
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2010-ol.json",
+      "sha256": "ac9f91177ad6b57be17d26e0c24014a577fae023aad28f5534e54eba2c06715d",
+      "bytes": 2988
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2011-hl.json",
+      "sha256": "0bbdc9e252df242ddede076c8177adba53a2806ea96891643fac7f38c1dff7a6",
+      "bytes": 2213
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2011-ol.json",
+      "sha256": "76918e1f4aacdcb36898c4ad22e76b4458ce98f04334b89630656a0bf38faaac",
+      "bytes": 3000
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-hl.json",
+      "sha256": "8749885595c5cc2c6073cabec4c32b34a16f79b2c6cfb442df71c9d70aa7226a",
+      "bytes": 3901
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-ol.json",
+      "sha256": "562eafa27891ae17d60ea02683fe1b8ec58b044c79753ce5f63e352845099b79",
+      "bytes": 5281
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-hl.json",
+      "sha256": "8ac7ce69efe840fb2523650d8c577694ff0e77c48fab8b4e01c1afbb47b560e9",
+      "bytes": 3175
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-ol.json",
+      "sha256": "016b60a5e33bf90ec3ff786981f2fcd4b4d21036047e9f586bb9ec815ce7b3bb",
+      "bytes": 3910
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2014-hl.json",
+      "sha256": "61a70ab5c2b9071392316a3933dedc2656e3c2315baf2eb917b50f80cc98c5e4",
+      "bytes": 1857
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2014-hl.json",
+      "sha256": "f59e4994367f4f6768eb9d6724579ceafa2880b1144ba342afff202b5948c00b",
+      "bytes": 2456
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2014-ol.json",
+      "sha256": "0c9e8df62628cf220e311835b173bd7329ba5e4966b398336ba60bc11fc159a9",
+      "bytes": 3225
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2015-hl.json",
+      "sha256": "d3250dd5fc02c16148285876e9b42f4e35ed450661ccf76814a5d19291c6302a",
+      "bytes": 2444
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2015-ol.json",
+      "sha256": "99f202a44ee10cddcd0d361ac153a0535dc5189c41938aa308b8424b4bf8f003",
+      "bytes": 3040
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2016-hl.json",
+      "sha256": "fb6628ba8fddc2f67d2144683f51f75372ddce4ea9fcba34c7b9e603c8463ef0",
+      "bytes": 2261
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r7-split-20261119/2011-hl-approval.json",
+      "sha256": "0cd9e49889c2e2048e191584ecd19a9d394635a0459ea11e8e2f1fd57627049a",
+      "bytes": 595
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r7-split-20261119/2011-hl-browser-evidence.json",
+      "sha256": "0219f77a6b2ef84dadb07cea9b9d19d662d6f158ad8bbd742dd66d890d18e17d",
+      "bytes": 5035
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r7-split-20261119/2011-hl-first-remote-verification.json",
+      "sha256": "5b25373cfa013c4afa9fda4a0d44307ecd9db93c3a5c026d2edfdfd9bd70ea83",
+      "bytes": 621
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r7-split-20261119/2011-hl-proposal.json",
+      "sha256": "caf0fad5de070a366e2a2d9605ac7d63a3f22ce5c98fff3d26e10dfb22f67fb9",
+      "bytes": 69794
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r7-split-20261119/2011-hl-remote-verification.json",
+      "sha256": "e7167f03806fecab3cc5523242bd80e62db9933c8410c7ae43e989c60e8cc1dc",
+      "bytes": 1135
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r7-split-20261119/2011-hl-validation.json",
+      "sha256": "62a7493da692700c09f485c7c6625f5d845f3a981ff139be44a0c5b916f09bcb",
+      "bytes": 988
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r7-split-20261119/2011-hl-visual-review.json",
+      "sha256": "1c32ba4577d758cd1d2014664fcac862ec4b0422eb9c4a8eab83e8b520f1eb7b",
+      "bytes": 909
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-r7-split-20261119/2015-hl-shared-listening-allocation.json",
+      "sha256": "7690554134451f9db6171861c3ee3a25d56b59fb59e438c61098524be45007e5",
+      "bytes": 885
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_2011_summary_split.py",
+      "sha256": "50141f77d2245061e263fd20105ff758f840486a02a1fc198dc991baf9301566",
+      "bytes": 3341
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_language_part_split.py",
+      "sha256": "ebc3c6deb83c61579a8f801c250357afab8f4472c5e71163ac88c4c8b080c673",
+      "bytes": 3826
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_no_answer.py",
+      "sha256": "e506e8b7e6d8ea181e782af58d213237f7bc443dffd3745d206b6965fc21c6ef",
+      "bytes": 2496
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_review_2010_hl.py",
+      "sha256": "5ee7a0bbb4dd435125804ba1abb3aae29fdf0f20473b4e8045b8b8f7050bf78f",
+      "bytes": 40620
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_review_2010_ol.py",
+      "sha256": "7fb3abe4c34afd0813e274144bcbc8827bd9388e557d5a4c6c082ba0927fe6d8",
+      "bytes": 13211
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_review_2011_hl.py",
+      "sha256": "a2fc59e606d5bc3c10590beeef599a13c7e8e77226896cf1910aee1e8994a796",
+      "bytes": 35648
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_review_2011_ol.py",
+      "sha256": "4d0f5a71ced139788812861dde01707a98db08837d9387738c432dffdcf33038",
+      "bytes": 12987
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_review_2012_hl.py",
+      "sha256": "b1467e367255f1511391c7b54d8758238717bfee6508906bab82f7e47d14d56d",
+      "bytes": 37001
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_review_2012_ol.py",
+      "sha256": "20bda7993dbc3eec8c54f5cca640b9dc1dd1730b728fea5608d728aca6575750",
+      "bytes": 15257
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_review_2013_hl.py",
+      "sha256": "52e988e8ff5c05f2cd3b0590dad9a7f849e86bf1ef15551af00dd8e4270e82c3",
+      "bytes": 32299
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_review_2013_ol.py",
+      "sha256": "b71325761f6b46b99c08bc17014fb75342a87c324322c290cd5e595dde432224",
+      "bytes": 16682
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_review_2014_hl.py",
+      "sha256": "3f93c3a9f982b0f50a098b10b50d999ce637b2f75f6f067a79d414a951593f5d",
+      "bytes": 33722
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_review_2014_ol.py",
+      "sha256": "936624446a2fbcd1e023e61ba2641ff9c92f0f62abb2f621a2eb76801f25f7a4",
+      "bytes": 15061
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_review_2015_hl.py",
+      "sha256": "60d1a458d5eab5ffba58ecbe457db1fa61ebe7755eb59944071dca5b7033a9ce",
+      "bytes": 28141
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_review_2015_ol.py",
+      "sha256": "9c8d952c5755e831c428811a0812ad43eca69d53e43227c2a7adc859092669eb",
+      "bytes": 16674
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_review_2016_hl.py",
+      "sha256": "0739001e6d90372caf622eaf2aea077a85bbb8bfbeed3329ea71da6431f52152",
+      "bytes": 30997
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_review_census.py",
+      "sha256": "6039c943d5091e82dfe4a1807149afbd062c3542b1307854a7e6ce02020bc659",
+      "bytes": 50095
+    },
+    {
+      "path": "scripts/markbank/authoring/ru_verify_review.py",
+      "sha256": "ec0f07029b2b3b297f4a3f473fab05539efdb8fa9cabe2ae3642f7b25f98072b",
+      "bytes": 10031
+    },
+    {
+      "path": "scripts/markbank/authoring/russian-joint-tasks.json",
+      "sha256": "5ced930c505158d0fe8cfd5f5842090cb4c48a71282553bb70c5e07568085e9a",
+      "bytes": 1235
+    },
+    {
+      "path": "scripts/markbank/authoring/russian-no-answer.json",
+      "sha256": "04e3b5988fcae5b30b249b9093b03591a3146ce86dcda19a5fd68e2375abd45f",
+      "bytes": 35567
+    },
+    {
+      "path": "scripts/markbank/authoring/test_ru_2010_hl_sources.py",
+      "sha256": "77fe874ee23e317d281c61542d4c5fcc0cedff7741e94d59abcd927222cdc1ee",
+      "bytes": 8776
+    },
+    {
+      "path": "scripts/markbank/authoring/test_ru_2011_hl_sources.py",
+      "sha256": "db2960bee479899acd5b36b99a1844167cf97079d7e69169a919d90a99cb5622",
+      "bytes": 12161
+    },
+    {
+      "path": "scripts/markbank/authoring/test_ru_2012_hl_sources.py",
+      "sha256": "bd73f37a9948b9faa1e86ce58acb0cf9fb112d41159d22f28fb23b3e9bd99923",
+      "bytes": 8931
+    },
+    {
+      "path": "scripts/markbank/authoring/test_ru_2013_hl_sources.py",
+      "sha256": "4a5826c08bd490788852811046a7581fc337a31e994056aabdcfc04c7efffcd3",
+      "bytes": 5796
+    },
+    {
+      "path": "scripts/markbank/authoring/test_ru_2014_hl_sources.py",
+      "sha256": "17cd88398136a42834504861acdff5961003c5a605af2186ab22c26964633126",
+      "bytes": 3653
+    },
+    {
+      "path": "scripts/markbank/authoring/test_ru_2015_hl_sources.py",
+      "sha256": "235be9392cc49e1c6da1eb2fb71eaf2fbce1d1372d32cd75147b68c1cc19f045",
+      "bytes": 2614
+    },
+    {
+      "path": "scripts/markbank/authoring/test_ru_2016_hl_sources.py",
+      "sha256": "b5210e7e4f3594a36bd118ce672dd3a64dc227e2f0b84f11fa21ab8a553ff4c2",
+      "bytes": 2162
+    },
+    {
+      "path": "test/russian2010HigherReviewed.test.tsx",
+      "sha256": "d654baccdaaf9875869cecccace41eff45ae1644bcbc0ccc31755fe8e2aeb9fb",
+      "bytes": 11316
+    },
+    {
+      "path": "test/russian2010OrdinaryReviewed.test.ts",
+      "sha256": "da8c6bfc60d81efbe54aca1b7a66d8108045dd45ecedd1c86625337b7ad831c4",
+      "bytes": 9279
+    },
+    {
+      "path": "test/russian2011HigherReviewed.test.ts",
+      "sha256": "19c144d6dd5a1c0e3b6f94d2e5d40103eb0840f9ae743cab3c1b8d222d83da5e",
+      "bytes": 7840
+    },
+    {
+      "path": "test/russian2011OrdinaryReviewed.test.ts",
+      "sha256": "bd4730caec48a39d5d269bb85c0380a1ebf82a9b4c12aca6e442c6bdb8c7ab08",
+      "bytes": 8158
+    },
+    {
+      "path": "test/russian2012HigherReviewed.test.ts",
+      "sha256": "91709d9b7e6e584766d44b0727710f8b0a67af585a3c028af1ded2fb93c74ac5",
+      "bytes": 9299
+    },
+    {
+      "path": "test/russian2012OrdinaryReviewed.test.ts",
+      "sha256": "83674cf3a750a1c184ae810b41f2a99cffcc95bfb870c3be9783ec212f8403a4",
+      "bytes": 8354
+    },
+    {
+      "path": "test/russian2013HigherReviewed.test.ts",
+      "sha256": "8c311712c252b45f3fbba1c42eacb6438a19bc25a6b7c7dd0184a592219bf518",
+      "bytes": 9650
+    },
+    {
+      "path": "test/russian2013OrdinaryReviewed.test.ts",
+      "sha256": "8b9a9c3db81b6aed06724063f6c320e6bb14a6ab7881649709965f968a9adb23",
+      "bytes": 8724
+    },
+    {
+      "path": "test/russian2014HigherReviewed.test.ts",
+      "sha256": "5a0f0242b7ff23dc12e55cc0bb29c85b8d3ea9b334d9dd715a081da2d7bbcd26",
+      "bytes": 9538
+    },
+    {
+      "path": "test/russian2014OrdinaryReviewed.test.ts",
+      "sha256": "c4992240b184d8a776a32a54fcf92a7386a147c69cc6ea08e9c2254cfb78c5ee",
+      "bytes": 7651
+    },
+    {
+      "path": "test/russian2015HigherReviewed.test.ts",
+      "sha256": "c30fb055dc536ea739d8c344c4c8e6e139845294dc27e4debc7e817b3717370b",
+      "bytes": 8685
+    },
+    {
+      "path": "test/russian2015OrdinaryReviewed.test.ts",
+      "sha256": "ae8c7f52e73b35d94050e96fde22b91528f6f254ebbd3af2ebdb525bf74da441",
+      "bytes": 5586
+    },
+    {
+      "path": "test/russian2016HigherReviewed.test.ts",
+      "sha256": "e8b4b52d2729333e338f5cc1c3b535f77241152f5c6e67c746d65b026ff5b33e",
+      "bytes": 8497
+    },
+    {
+      "path": "scripts/markbank/authored/russian-reviewed.json",
+      "sha256": "7a2f8e849b6adfba0d16593fd0319cf07888dd5efebc1d3831456a8fd2e8f4e2",
+      "bytes": 2810025
+    },
+    {
+      "path": "approved-runtime-targets.json",
+      "sha256": "eb0a29056c1d02cedfdab08202bed64815cc2122f7d1085b11471d5eee7eece9",
+      "bytes": 3017769
+    }
+  ]
+}

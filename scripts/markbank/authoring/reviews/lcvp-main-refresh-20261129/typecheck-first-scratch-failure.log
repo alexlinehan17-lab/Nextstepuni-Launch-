@@ -1,0 +1,24 @@
+
+> nextstepuni-app@0.0.0 typecheck
+> node --max-old-space-size=8192 ./node_modules/typescript/lib/tsc.js --noEmit
+
+tmp/lcvp-release-review/2010-replay-inputs-generator-20261129T175102Z/components/MarkBank/cards/lcvp/common.ts(21,30): error TS2307: Cannot find module '../../../../types/markBank' or its corresponding type declarations.
+tmp/lcvp-release-review/2010-replay-inputs-generator-20261129T175102Z/paperTrailData.ts(15,77): error TS2307: Cannot find module './types/paperTrail' or its corresponding type declarations.
+tmp/lcvp-release-review/2010-replay-inputs-generator-20261129T175102Z/paperTrailData.ts(26,8): error TS2307: Cannot find module './types/paperTrail' or its corresponding type declarations.
+tmp/lcvp-release-review/2023-deferred-corrected-inputs-generator-20261129T172828Z/paperTrailData.ts(15,77): error TS2307: Cannot find module './types/paperTrail' or its corresponding type declarations.
+tmp/lcvp-release-review/2023-deferred-corrected-inputs-generator-20261129T172828Z/paperTrailData.ts(26,8): error TS2307: Cannot find module './types/paperTrail' or its corresponding type declarations.
+tmp/lcvp-release-review/eight-live-boundaries-generator-20261129T165921Z/components/MarkBank/cards/lcvp/common.ts(21,30): error TS2307: Cannot find module '../../../../types/markBank' or its corresponding type declarations.
+tmp/lcvp-release-review/eight-live-boundaries-generator-20261129T165921Z/paperTrailData.ts(15,77): error TS2307: Cannot find module './types/paperTrail' or its corresponding type declarations.
+tmp/lcvp-release-review/eight-live-boundaries-generator-20261129T165921Z/paperTrailData.ts(26,8): error TS2307: Cannot find module './types/paperTrail' or its corresponding type declarations.
+tmp/lcvp-release-review/eight-live-boundaries-generator-20261129T170108Z/components/MarkBank/cards/lcvp/common.ts(21,30): error TS2307: Cannot find module '../../../../types/markBank' or its corresponding type declarations.
+tmp/lcvp-release-review/eight-live-boundaries-generator-20261129T170108Z/paperTrailData.ts(15,77): error TS2307: Cannot find module './types/paperTrail' or its corresponding type declarations.
+tmp/lcvp-release-review/eight-live-boundaries-generator-20261129T170108Z/paperTrailData.ts(26,8): error TS2307: Cannot find module './types/paperTrail' or its corresponding type declarations.
+tmp/lcvp-release-review/eight-live-boundaries-generator-20261129T170738Z/components/MarkBank/cards/lcvp/common.ts(21,30): error TS2307: Cannot find module '../../../../types/markBank' or its corresponding type declarations.
+tmp/lcvp-release-review/eight-live-boundaries-generator-20261129T170738Z/paperTrailData.ts(15,77): error TS2307: Cannot find module './types/paperTrail' or its corresponding type declarations.
+tmp/lcvp-release-review/eight-live-boundaries-generator-20261129T170738Z/paperTrailData.ts(26,8): error TS2307: Cannot find module './types/paperTrail' or its corresponding type declarations.
+tmp/lcvp-release-review/eight-live-boundaries-generator-20261129T171638Z/components/MarkBank/cards/lcvp/common.ts(21,30): error TS2307: Cannot find module '../../../../types/markBank' or its corresponding type declarations.
+tmp/lcvp-release-review/eight-live-boundaries-generator-20261129T171638Z/paperTrailData.ts(15,77): error TS2307: Cannot find module './types/paperTrail' or its corresponding type declarations.
+tmp/lcvp-release-review/eight-live-boundaries-generator-20261129T171638Z/paperTrailData.ts(26,8): error TS2307: Cannot find module './types/paperTrail' or its corresponding type declarations.
+tmp/lcvp-release-review/three-ruling-boundaries-generator-20261129T171436Z/components/MarkBank/cards/lcvp/common.ts(21,30): error TS2307: Cannot find module '../../../../types/markBank' or its corresponding type declarations.
+tmp/lcvp-release-review/three-ruling-boundaries-generator-20261129T171436Z/paperTrailData.ts(15,77): error TS2307: Cannot find module './types/paperTrail' or its corresponding type declarations.
+tmp/lcvp-release-review/three-ruling-boundaries-generator-20261129T171436Z/paperTrailData.ts(26,8): error TS2307: Cannot find module './types/paperTrail' or its corresponding type declarations.

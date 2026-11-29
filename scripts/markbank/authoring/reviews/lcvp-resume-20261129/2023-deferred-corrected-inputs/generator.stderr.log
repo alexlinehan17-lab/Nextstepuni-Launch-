@@ -1,0 +1,11 @@
+file:///Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/tmp/lcvp-release-review/2023-deferred-corrected-inputs-generator-20261129T172828Z/scripts/markbank/build-deck.mjs:2305
+    throw new Error(`${c.id}: its reviewed source sitting (${reviewedSource.sitting}) disagrees with its id`);
+          ^
+
+Error: lcvp-2023-cl-deferred-a1: its reviewed source sitting (deferred) disagrees with its id
+    at file:///Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/tmp/lcvp-release-review/2023-deferred-corrected-inputs-generator-20261129T172828Z/scripts/markbank/build-deck.mjs:2305:11
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.19.0

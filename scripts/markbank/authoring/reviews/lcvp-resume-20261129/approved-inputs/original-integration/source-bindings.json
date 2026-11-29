@@ -1,0 +1,4357 @@
+[
+  {
+    "cardId": "lcvp-2021-cl-c2a",
+    "beforeId": "lcvp-2021-cl-c2a",
+    "year": 2021,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2021/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      21
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      21,
+      22,
+      23
+    ],
+    "expectedSchemePages": [
+      13
+    ],
+    "mapSchemePages": [
+      13,
+      14
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2021-cl-c2aii",
+    "beforeId": "lcvp-2021-cl-c2a",
+    "year": 2021,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2021/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      21
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      21,
+      22,
+      23
+    ],
+    "expectedSchemePages": [
+      13
+    ],
+    "mapSchemePages": [
+      13,
+      14
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2022-cl-c2a",
+    "beforeId": "lcvp-2022-cl-c2a",
+    "year": 2022,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      21
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      21,
+      22,
+      23
+    ],
+    "expectedSchemePages": [
+      10
+    ],
+    "mapSchemePages": [
+      10,
+      11
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2022-cl-c2aii",
+    "beforeId": "lcvp-2022-cl-c2a",
+    "year": 2022,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      21
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      21,
+      22,
+      23
+    ],
+    "expectedSchemePages": [
+      10
+    ],
+    "mapSchemePages": [
+      10,
+      11
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c2a",
+    "beforeId": "lcvp-2024-cl-c2a",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      19
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      7
+    ],
+    "mapSchemePages": [
+      7,
+      8,
+      9
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c2aii",
+    "beforeId": "lcvp-2024-cl-c2a",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      19
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      7
+    ],
+    "mapSchemePages": [
+      7,
+      8,
+      9
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c7ai",
+    "beforeId": "lcvp-2024-cl-c7aii",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "18",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      34
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      34,
+      35,
+      36
+    ],
+    "expectedSchemePages": [
+      15
+    ],
+    "mapSchemePages": [
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c7aii",
+    "beforeId": "lcvp-2024-cl-c7aii",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "18",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      34
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      34,
+      35,
+      36
+    ],
+    "expectedSchemePages": [
+      15
+    ],
+    "mapSchemePages": [
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-c2a",
+    "beforeId": "lcvp-2025-cl-c2a",
+    "year": 2025,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      19
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      10
+    ],
+    "mapSchemePages": [
+      10,
+      11
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-c2aii",
+    "beforeId": "lcvp-2025-cl-c2a",
+    "year": 2025,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      19
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      10
+    ],
+    "mapSchemePages": [
+      10,
+      11
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2026-cl-c5a",
+    "beforeId": "lcvp-2026-cl-c5a",
+    "year": 2026,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "16",
+    "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      28
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      28,
+      29,
+      30
+    ],
+    "expectedSchemePages": [
+      16
+    ],
+    "mapSchemePages": [
+      16,
+      17
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2026-cl-c5aii",
+    "beforeId": "lcvp-2026-cl-c5a",
+    "year": 2026,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "16",
+    "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      28
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      28,
+      29,
+      30
+    ],
+    "expectedSchemePages": [
+      16
+    ],
+    "mapSchemePages": [
+      16,
+      17
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2021-cl-b3i",
+    "beforeId": "lcvp-2021-cl-b3i",
+    "year": 2021,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "11",
+    "answerMap": "scripts/paper-trail/answers/2021/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      13
+    ],
+    "separateSharedExtractPages": [
+      10
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      13
+    ],
+    "expectedSchemePages": [
+      10
+    ],
+    "mapSchemePages": [
+      10
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2021-cl-b3i-2",
+    "beforeId": "lcvp-2021-cl-b3i",
+    "year": 2021,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "11",
+    "answerMap": "scripts/paper-trail/answers/2021/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      13
+    ],
+    "separateSharedExtractPages": [
+      10
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      13
+    ],
+    "expectedSchemePages": [
+      10
+    ],
+    "mapSchemePages": [
+      10
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2021-cl-c3b",
+    "beforeId": "lcvp-2021-cl-c3b",
+    "year": 2021,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "14",
+    "answerMap": "scripts/paper-trail/answers/2021/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      24
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      24,
+      25,
+      26
+    ],
+    "expectedSchemePages": [
+      15
+    ],
+    "mapSchemePages": [
+      14,
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2021-cl-c3b-2",
+    "beforeId": "lcvp-2021-cl-c3b",
+    "year": 2021,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "14",
+    "answerMap": "scripts/paper-trail/answers/2021/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      24
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      24,
+      25,
+      26
+    ],
+    "expectedSchemePages": [
+      15
+    ],
+    "mapSchemePages": [
+      14,
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2022-cl-b2i",
+    "beforeId": "lcvp-2022-cl-b2i",
+    "year": 2022,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "10",
+    "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      12
+    ],
+    "separateSharedExtractPages": [
+      10
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      12
+    ],
+    "expectedSchemePages": [
+      6
+    ],
+    "mapSchemePages": [
+      6,
+      7
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2022-cl-b2i-2",
+    "beforeId": "lcvp-2022-cl-b2i",
+    "year": 2022,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "10",
+    "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      12
+    ],
+    "separateSharedExtractPages": [
+      10
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      12
+    ],
+    "expectedSchemePages": [
+      6
+    ],
+    "mapSchemePages": [
+      6,
+      7
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-c1c",
+    "beforeId": "lcvp-2025-cl-c1c",
+    "year": 2025,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "12",
+    "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      17
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      16,
+      17,
+      18
+    ],
+    "expectedSchemePages": [
+      9
+    ],
+    "mapSchemePages": [
+      9
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-c2d",
+    "beforeId": "lcvp-2025-cl-c2d",
+    "year": 2025,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      21
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      11
+    ],
+    "mapSchemePages": [
+      10,
+      11
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-c2d-2",
+    "beforeId": "lcvp-2025-cl-c2d",
+    "year": 2025,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      21
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      11
+    ],
+    "mapSchemePages": [
+      10,
+      11
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-c4a",
+    "beforeId": "lcvp-2025-cl-c4a",
+    "year": 2025,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      25
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      13
+    ],
+    "mapSchemePages": [
+      13,
+      14
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-c4a-2",
+    "beforeId": "lcvp-2025-cl-c4a",
+    "year": 2025,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      25
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      13
+    ],
+    "mapSchemePages": [
+      13,
+      14
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-c4d",
+    "beforeId": "lcvp-2025-cl-c4d",
+    "year": 2025,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      27
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      14
+    ],
+    "mapSchemePages": [
+      13,
+      14
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-c4d-2",
+    "beforeId": "lcvp-2025-cl-c4d",
+    "year": 2025,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      27
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      14
+    ],
+    "mapSchemePages": [
+      13,
+      14
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2026-cl-c2c",
+    "beforeId": "lcvp-2026-cl-c2c",
+    "year": 2026,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      20
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      11,
+      12
+    ],
+    "mapSchemePages": [
+      11,
+      12
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2026-cl-c2c-2",
+    "beforeId": "lcvp-2026-cl-c2c",
+    "year": 2026,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      20
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      11,
+      12
+    ],
+    "mapSchemePages": [
+      11,
+      12
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2026-cl-c4b",
+    "beforeId": "lcvp-2026-cl-c4b",
+    "year": 2026,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      25
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      15
+    ],
+    "mapSchemePages": [
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2026-cl-c5c",
+    "beforeId": "lcvp-2026-cl-c5c",
+    "year": 2026,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "16",
+    "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      28,
+      29
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      28,
+      29,
+      30
+    ],
+    "expectedSchemePages": [
+      17
+    ],
+    "mapSchemePages": [
+      16,
+      17
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2026-cl-c5c-2",
+    "beforeId": "lcvp-2026-cl-c5c",
+    "year": 2026,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "16",
+    "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      28,
+      29
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      28,
+      29,
+      30
+    ],
+    "expectedSchemePages": [
+      17
+    ],
+    "mapSchemePages": [
+      16,
+      17
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2023-cl-b3i",
+    "beforeId": "lcvp-2023-cl-b3i",
+    "year": 2023,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "11",
+    "answerMap": "scripts/paper-trail/answers/2023/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      12
+    ],
+    "separateSharedExtractPages": [
+      9
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      12
+    ],
+    "expectedSchemePages": [
+      7
+    ],
+    "mapSchemePages": [
+      7,
+      8
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2023-cl-b3i-2",
+    "beforeId": "lcvp-2023-cl-b3i",
+    "year": 2023,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "11",
+    "answerMap": "scripts/paper-trail/answers/2023/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      12
+    ],
+    "separateSharedExtractPages": [
+      9
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      12
+    ],
+    "expectedSchemePages": [
+      7
+    ],
+    "mapSchemePages": [
+      7,
+      8
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2023-cl-b3i-3",
+    "beforeId": "lcvp-2023-cl-b3i",
+    "year": 2023,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "11",
+    "answerMap": "scripts/paper-trail/answers/2023/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      12
+    ],
+    "separateSharedExtractPages": [
+      9
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      12
+    ],
+    "expectedSchemePages": [
+      7
+    ],
+    "mapSchemePages": [
+      7,
+      8
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2023-cl-c4d",
+    "beforeId": "lcvp-2023-cl-c4d",
+    "year": 2023,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2023/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      27
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      16
+    ],
+    "mapSchemePages": [
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2023-cl-c4d-2",
+    "beforeId": "lcvp-2023-cl-c4d",
+    "year": 2023,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2023/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      27
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      16
+    ],
+    "mapSchemePages": [
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2023-cl-c6a",
+    "beforeId": "lcvp-2023-cl-c6a",
+    "year": 2023,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "17",
+    "answerMap": "scripts/paper-trail/answers/2023/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      31
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      31,
+      32,
+      33
+    ],
+    "expectedSchemePages": [
+      19
+    ],
+    "mapSchemePages": [
+      19
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2023-cl-c6a-2",
+    "beforeId": "lcvp-2023-cl-c6a",
+    "year": 2023,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "17",
+    "answerMap": "scripts/paper-trail/answers/2023/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      31
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      31,
+      32,
+      33
+    ],
+    "expectedSchemePages": [
+      19
+    ],
+    "mapSchemePages": [
+      19
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2023-cl-c7b",
+    "beforeId": "lcvp-2023-cl-c7b",
+    "year": 2023,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "18",
+    "answerMap": "scripts/paper-trail/answers/2023/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      34
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      34,
+      35,
+      36
+    ],
+    "expectedSchemePages": [
+      20
+    ],
+    "mapSchemePages": [
+      20,
+      21
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2023-cl-c7b-2",
+    "beforeId": "lcvp-2023-cl-c7b",
+    "year": 2023,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "18",
+    "answerMap": "scripts/paper-trail/answers/2023/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      34
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      34,
+      35,
+      36
+    ],
+    "expectedSchemePages": [
+      20
+    ],
+    "mapSchemePages": [
+      20,
+      21
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-b3iii",
+    "beforeId": "lcvp-2024-cl-b3iii",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "11",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      12
+    ],
+    "separateSharedExtractPages": [
+      9
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      12
+    ],
+    "expectedSchemePages": [
+      5
+    ],
+    "mapSchemePages": [
+      4,
+      5
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-b3iii-2",
+    "beforeId": "lcvp-2024-cl-b3iii",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "11",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      12
+    ],
+    "separateSharedExtractPages": [
+      9
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      12
+    ],
+    "expectedSchemePages": [
+      5
+    ],
+    "mapSchemePages": [
+      4,
+      5
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c1bi",
+    "beforeId": "lcvp-2024-cl-c1bi",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "12",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      16
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      16,
+      17,
+      18
+    ],
+    "expectedSchemePages": [
+      6
+    ],
+    "mapSchemePages": [
+      6,
+      7
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c1bi-2",
+    "beforeId": "lcvp-2024-cl-c1bi",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "12",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      16
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      16,
+      17,
+      18
+    ],
+    "expectedSchemePages": [
+      6
+    ],
+    "mapSchemePages": [
+      6,
+      7
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c2d",
+    "beforeId": "lcvp-2024-cl-c2d",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      21
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      8,
+      9
+    ],
+    "mapSchemePages": [
+      7,
+      8,
+      9
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c2d-2",
+    "beforeId": "lcvp-2024-cl-c2d",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      21
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      8,
+      9
+    ],
+    "mapSchemePages": [
+      7,
+      8,
+      9
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c3d",
+    "beforeId": "lcvp-2024-cl-c3d",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "14",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      24
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      22,
+      23,
+      24
+    ],
+    "expectedSchemePages": [
+      10
+    ],
+    "mapSchemePages": [
+      9,
+      10
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c3d-2",
+    "beforeId": "lcvp-2024-cl-c3d",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "14",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      24
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      22,
+      23,
+      24
+    ],
+    "expectedSchemePages": [
+      10
+    ],
+    "mapSchemePages": [
+      9,
+      10
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c5c",
+    "beforeId": "lcvp-2024-cl-c5c",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "16",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      29
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      28,
+      29,
+      30
+    ],
+    "expectedSchemePages": [
+      13
+    ],
+    "mapSchemePages": [
+      12,
+      13
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c5c-2",
+    "beforeId": "lcvp-2024-cl-c5c",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "16",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      29
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      28,
+      29,
+      30
+    ],
+    "expectedSchemePages": [
+      13
+    ],
+    "mapSchemePages": [
+      12,
+      13
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2019-cl-b3i",
+    "beforeId": "lcvp-2019-cl-b3i",
+    "year": 2019,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "11",
+    "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      12
+    ],
+    "separateSharedExtractPages": [
+      9
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      12
+    ],
+    "expectedSchemePages": [
+      7
+    ],
+    "mapSchemePages": [
+      7
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2019-cl-b3i-2",
+    "beforeId": "lcvp-2019-cl-b3i",
+    "year": 2019,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "11",
+    "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      12
+    ],
+    "separateSharedExtractPages": [
+      9
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      12
+    ],
+    "expectedSchemePages": [
+      7
+    ],
+    "mapSchemePages": [
+      7
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2019-cl-c1a",
+    "beforeId": "lcvp-2019-cl-c1a",
+    "year": 2019,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "12",
+    "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      16
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      16,
+      17,
+      18
+    ],
+    "expectedSchemePages": [
+      8
+    ],
+    "mapSchemePages": [
+      8,
+      9
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2019-cl-c1a-2",
+    "beforeId": "lcvp-2019-cl-c1a",
+    "year": 2019,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "12",
+    "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      16
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      16,
+      17,
+      18
+    ],
+    "expectedSchemePages": [
+      8
+    ],
+    "mapSchemePages": [
+      8,
+      9
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2019-cl-c4a",
+    "beforeId": "lcvp-2019-cl-c4a",
+    "year": 2019,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      25
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      14
+    ],
+    "mapSchemePages": [
+      14
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2019-cl-c4a-2",
+    "beforeId": "lcvp-2019-cl-c4a",
+    "year": 2019,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      25
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      14
+    ],
+    "mapSchemePages": [
+      14
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2019-cl-c5d",
+    "beforeId": "lcvp-2019-cl-c5d",
+    "year": 2019,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "16",
+    "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      30
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      28,
+      29,
+      30
+    ],
+    "expectedSchemePages": [
+      16
+    ],
+    "mapSchemePages": [
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2019-cl-c5d-2",
+    "beforeId": "lcvp-2019-cl-c5d",
+    "year": 2019,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "16",
+    "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      30
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      28,
+      29,
+      30
+    ],
+    "expectedSchemePages": [
+      16
+    ],
+    "mapSchemePages": [
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2020-cl-c4ai",
+    "beforeId": "lcvp-2020-cl-c4ai",
+    "year": 2020,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2020/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      25
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      15
+    ],
+    "mapSchemePages": [
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2020-cl-c4ai-2",
+    "beforeId": "lcvp-2020-cl-c4ai",
+    "year": 2020,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2020/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      25
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      15
+    ],
+    "mapSchemePages": [
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2021-cl-a6ii",
+    "beforeId": "lcvp-2021-cl-a6ii",
+    "year": 2021,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "6",
+    "answerMap": "scripts/paper-trail/answers/2021/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      6
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [
+      3
+    ],
+    "mapPaperPages": [
+      6
+    ],
+    "expectedSchemePages": [
+      5
+    ],
+    "mapSchemePages": [
+      5
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2022-cl-c5d",
+    "beforeId": "lcvp-2022-cl-c5d",
+    "year": 2022,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "16",
+    "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      32
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      30,
+      31,
+      32
+    ],
+    "expectedSchemePages": [
+      17
+    ],
+    "mapSchemePages": [
+      16,
+      17
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2022-cl-c5d-2",
+    "beforeId": "lcvp-2022-cl-c5d",
+    "year": 2022,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "16",
+    "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      32
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      30,
+      31,
+      32
+    ],
+    "expectedSchemePages": [
+      17
+    ],
+    "mapSchemePages": [
+      16,
+      17
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2022-cl-c7c",
+    "beforeId": "lcvp-2022-cl-c7c",
+    "year": 2022,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "18",
+    "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      37
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      36,
+      37,
+      38
+    ],
+    "expectedSchemePages": [
+      20,
+      21
+    ],
+    "mapSchemePages": [
+      20,
+      21
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2022-cl-c7c-2",
+    "beforeId": "lcvp-2022-cl-c7c",
+    "year": 2022,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "18",
+    "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      37
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      36,
+      37,
+      38
+    ],
+    "expectedSchemePages": [
+      20,
+      21
+    ],
+    "mapSchemePages": [
+      20,
+      21
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2015-cl-a3",
+    "beforeId": "lcvp-2015-cl-a3",
+    "year": 2015,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "3",
+    "answerMap": "scripts/paper-trail/answers/2015/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      3
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [
+      2
+    ],
+    "mapPaperPages": [
+      3
+    ],
+    "expectedSchemePages": [
+      4
+    ],
+    "mapSchemePages": [
+      4
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-audio-visual"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2015-cl-a3-2",
+    "beforeId": "lcvp-2015-cl-a3",
+    "year": 2015,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "3",
+    "answerMap": "scripts/paper-trail/answers/2015/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      3
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [
+      2
+    ],
+    "mapPaperPages": [
+      3
+    ],
+    "expectedSchemePages": [
+      4
+    ],
+    "mapSchemePages": [
+      4
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-audio-visual"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2015-cl-a7",
+    "beforeId": "lcvp-2015-cl-a7",
+    "year": 2015,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "7",
+    "answerMap": "scripts/paper-trail/answers/2015/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      6
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [
+      2
+    ],
+    "mapPaperPages": [
+      6
+    ],
+    "expectedSchemePages": [
+      5
+    ],
+    "mapSchemePages": [
+      5
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2015-cl-a7-2",
+    "beforeId": "lcvp-2015-cl-a7",
+    "year": 2015,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "7",
+    "answerMap": "scripts/paper-trail/answers/2015/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      6
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [
+      2
+    ],
+    "mapPaperPages": [
+      6
+    ],
+    "expectedSchemePages": [
+      5
+    ],
+    "mapSchemePages": [
+      5
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-audio-visual"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2015-cl-c5c",
+    "beforeId": "lcvp-2015-cl-c5c",
+    "year": 2015,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "16",
+    "answerMap": "scripts/paper-trail/answers/2015/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      27
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      26,
+      27,
+      28
+    ],
+    "expectedSchemePages": [
+      14
+    ],
+    "mapSchemePages": [
+      14
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2015-cl-c5c-2",
+    "beforeId": "lcvp-2015-cl-c5c",
+    "year": 2015,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "16",
+    "answerMap": "scripts/paper-trail/answers/2015/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      27
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      26,
+      27,
+      28
+    ],
+    "expectedSchemePages": [
+      14
+    ],
+    "mapSchemePages": [
+      14
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2016-cl-b3b",
+    "beforeId": "lcvp-2016-cl-b3b",
+    "year": 2016,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "11",
+    "answerMap": "scripts/paper-trail/answers/2016/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      11,
+      12
+    ],
+    "separateSharedExtractPages": [
+      8
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      11,
+      12
+    ],
+    "expectedSchemePages": [
+      7
+    ],
+    "mapSchemePages": [
+      7
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2016-cl-b3b-2",
+    "beforeId": "lcvp-2016-cl-b3b",
+    "year": 2016,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "11",
+    "answerMap": "scripts/paper-trail/answers/2016/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      11,
+      12
+    ],
+    "separateSharedExtractPages": [
+      8
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      11,
+      12
+    ],
+    "expectedSchemePages": [
+      7
+    ],
+    "mapSchemePages": [
+      7
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2016-cl-c4d",
+    "beforeId": "lcvp-2016-cl-c4d",
+    "year": 2016,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2016/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      25
+    ],
+    "separateSharedExtractPages": [
+      23
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      23,
+      24,
+      25
+    ],
+    "expectedSchemePages": [
+      13
+    ],
+    "mapSchemePages": [
+      12,
+      13
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2016-cl-c4d-2",
+    "beforeId": "lcvp-2016-cl-c4d",
+    "year": 2016,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2016/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      25
+    ],
+    "separateSharedExtractPages": [
+      23
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      23,
+      24,
+      25
+    ],
+    "expectedSchemePages": [
+      13
+    ],
+    "mapSchemePages": [
+      12,
+      13
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2016-cl-c4d-3",
+    "beforeId": "lcvp-2016-cl-c4d",
+    "year": 2016,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2016/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      25
+    ],
+    "separateSharedExtractPages": [
+      23
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      23,
+      24,
+      25
+    ],
+    "expectedSchemePages": [
+      13
+    ],
+    "mapSchemePages": [
+      12,
+      13
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2016-cl-c6a",
+    "beforeId": "lcvp-2016-cl-c6a",
+    "year": 2016,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "17",
+    "answerMap": "scripts/paper-trail/answers/2016/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      29
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      29,
+      30,
+      31
+    ],
+    "expectedSchemePages": [
+      15
+    ],
+    "mapSchemePages": [
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2016-cl-c6a-2",
+    "beforeId": "lcvp-2016-cl-c6a",
+    "year": 2016,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "17",
+    "answerMap": "scripts/paper-trail/answers/2016/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      29
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      29,
+      30,
+      31
+    ],
+    "expectedSchemePages": [
+      15
+    ],
+    "mapSchemePages": [
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-c1a",
+    "beforeId": "lcvp-2017-cl-c1a",
+    "year": 2017,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "12",
+    "answerMap": "scripts/paper-trail/answers/2017/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      14
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      14,
+      15,
+      16
+    ],
+    "expectedSchemePages": [
+      9
+    ],
+    "mapSchemePages": [
+      9
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-c1a-2",
+    "beforeId": "lcvp-2017-cl-c1a",
+    "year": 2017,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "12",
+    "answerMap": "scripts/paper-trail/answers/2017/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      14
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      14,
+      15,
+      16
+    ],
+    "expectedSchemePages": [
+      9
+    ],
+    "mapSchemePages": [
+      9
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-c1b",
+    "beforeId": "lcvp-2017-cl-c1b",
+    "year": 2017,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "12",
+    "answerMap": "scripts/paper-trail/answers/2017/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      14,
+      15
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      14,
+      15,
+      16
+    ],
+    "expectedSchemePages": [
+      9
+    ],
+    "mapSchemePages": [
+      9
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-c1b-2",
+    "beforeId": "lcvp-2017-cl-c1b",
+    "year": 2017,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "12",
+    "answerMap": "scripts/paper-trail/answers/2017/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      14,
+      15
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      14,
+      15,
+      16
+    ],
+    "expectedSchemePages": [
+      9
+    ],
+    "mapSchemePages": [
+      9
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-c3a",
+    "beforeId": "lcvp-2017-cl-c3a",
+    "year": 2017,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "14",
+    "answerMap": "scripts/paper-trail/answers/2017/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      20
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      20,
+      21,
+      22
+    ],
+    "expectedSchemePages": [
+      11
+    ],
+    "mapSchemePages": [
+      11,
+      12
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-c3a-2",
+    "beforeId": "lcvp-2017-cl-c3a",
+    "year": 2017,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "14",
+    "answerMap": "scripts/paper-trail/answers/2017/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      20
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      20,
+      21,
+      22
+    ],
+    "expectedSchemePages": [
+      11
+    ],
+    "mapSchemePages": [
+      11,
+      12
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-a8",
+    "beforeId": "lcvp-2018-cl-a8",
+    "year": 2018,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "8",
+    "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      8
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [
+      3
+    ],
+    "mapPaperPages": [
+      8
+    ],
+    "expectedSchemePages": [
+      5
+    ],
+    "mapSchemePages": [
+      5
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-audio-visual"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-a8-2",
+    "beforeId": "lcvp-2018-cl-a8",
+    "year": 2018,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "8",
+    "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      8
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [
+      3
+    ],
+    "mapPaperPages": [
+      8
+    ],
+    "expectedSchemePages": [
+      5
+    ],
+    "mapSchemePages": [
+      5
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-b2i",
+    "beforeId": "lcvp-2018-cl-b2i",
+    "year": 2018,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "10",
+    "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      11
+    ],
+    "separateSharedExtractPages": [
+      9
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      11
+    ],
+    "expectedSchemePages": [
+      6,
+      7
+    ],
+    "mapSchemePages": [
+      6,
+      7
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-b2i-2",
+    "beforeId": "lcvp-2018-cl-b2i",
+    "year": 2018,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "10",
+    "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      11
+    ],
+    "separateSharedExtractPages": [
+      9
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      11
+    ],
+    "expectedSchemePages": [
+      6,
+      7
+    ],
+    "mapSchemePages": [
+      6,
+      7
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-c1c",
+    "beforeId": "lcvp-2018-cl-c1c",
+    "year": 2018,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "12",
+    "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      17
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      16,
+      17,
+      18
+    ],
+    "expectedSchemePages": [
+      9,
+      10
+    ],
+    "mapSchemePages": [
+      9,
+      10,
+      11
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-c1c-2",
+    "beforeId": "lcvp-2018-cl-c1c",
+    "year": 2018,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "12",
+    "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      17
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      16,
+      17,
+      18
+    ],
+    "expectedSchemePages": [
+      9,
+      10
+    ],
+    "mapSchemePages": [
+      9,
+      10,
+      11
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-c2a",
+    "beforeId": "lcvp-2018-cl-c2a",
+    "year": 2018,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      19
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      12
+    ],
+    "mapSchemePages": [
+      12,
+      13
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-c2a-2",
+    "beforeId": "lcvp-2018-cl-c2a",
+    "year": 2018,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      19
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      12
+    ],
+    "mapSchemePages": [
+      12,
+      13
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-c2d",
+    "beforeId": "lcvp-2018-cl-c2d",
+    "year": 2018,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      21
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      13
+    ],
+    "mapSchemePages": [
+      12,
+      13
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-c2d-2",
+    "beforeId": "lcvp-2018-cl-c2d",
+    "year": 2018,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      21
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      13
+    ],
+    "mapSchemePages": [
+      12,
+      13
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-c4c",
+    "beforeId": "lcvp-2018-cl-c4c",
+    "year": 2018,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      26
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      15
+    ],
+    "mapSchemePages": [
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-c4c-2",
+    "beforeId": "lcvp-2018-cl-c4c",
+    "year": 2018,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      26
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      15
+    ],
+    "mapSchemePages": [
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2015-cl-c2ai",
+    "beforeId": "lcvp-2015-cl-c2ai",
+    "year": 2015,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2015/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      17
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      17,
+      18,
+      19
+    ],
+    "expectedSchemePages": [
+      9
+    ],
+    "mapSchemePages": [
+      9,
+      10
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2015-cl-c5bi",
+    "beforeId": "lcvp-2015-cl-c5bi",
+    "year": 2015,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "16",
+    "answerMap": "scripts/paper-trail/answers/2015/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      26
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      26,
+      27,
+      28
+    ],
+    "expectedSchemePages": [
+      14
+    ],
+    "mapSchemePages": [
+      14
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2015-cl-c5d",
+    "beforeId": "lcvp-2015-cl-c5d",
+    "year": 2015,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "16",
+    "answerMap": "scripts/paper-trail/answers/2015/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      27,
+      28
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      26,
+      27,
+      28
+    ],
+    "expectedSchemePages": [
+      14
+    ],
+    "mapSchemePages": [
+      14
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2016-cl-c1b",
+    "beforeId": "lcvp-2016-cl-c1b",
+    "year": 2016,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "12",
+    "answerMap": "scripts/paper-trail/answers/2016/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      14,
+      15
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      14,
+      15,
+      16
+    ],
+    "expectedSchemePages": [
+      8
+    ],
+    "mapSchemePages": [
+      8,
+      9
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2015-cl-b3ii",
+    "beforeId": "lcvp-2015-cl-b3ii",
+    "year": 2015,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "11",
+    "answerMap": "scripts/paper-trail/answers/2015/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      11,
+      12
+    ],
+    "separateSharedExtractPages": [
+      8
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      11,
+      12
+    ],
+    "expectedSchemePages": [
+      7
+    ],
+    "mapSchemePages": [
+      7
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-c1d",
+    "beforeId": "lcvp-2017-cl-c1d",
+    "year": 2017,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "12",
+    "answerMap": "scripts/paper-trail/answers/2017/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      16
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      14,
+      15,
+      16
+    ],
+    "expectedSchemePages": [
+      9
+    ],
+    "mapSchemePages": [
+      9
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-c5d",
+    "beforeId": "lcvp-2017-cl-c5d",
+    "year": 2017,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "16",
+    "answerMap": "scripts/paper-trail/answers/2017/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      28
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      26,
+      27,
+      28
+    ],
+    "expectedSchemePages": [
+      13,
+      14
+    ],
+    "mapSchemePages": [
+      13,
+      14
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-c3b",
+    "beforeId": "lcvp-2018-cl-c3b",
+    "year": 2018,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "14",
+    "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      22
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      22,
+      23,
+      24
+    ],
+    "expectedSchemePages": [
+      13
+    ],
+    "mapSchemePages": [
+      13,
+      14
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-c6d",
+    "beforeId": "lcvp-2018-cl-c6d",
+    "year": 2018,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "17",
+    "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      33
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      31,
+      32,
+      33
+    ],
+    "expectedSchemePages": [
+      19
+    ],
+    "mapSchemePages": [
+      18,
+      19
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2019-cl-b3ii",
+    "beforeId": "lcvp-2019-cl-b3ii",
+    "year": 2019,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "11",
+    "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      12
+    ],
+    "separateSharedExtractPages": [
+      9
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      12
+    ],
+    "expectedSchemePages": [
+      7
+    ],
+    "mapSchemePages": [
+      7
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2019-cl-c6c",
+    "beforeId": "lcvp-2019-cl-c6c",
+    "year": 2019,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "17",
+    "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      32
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      31,
+      32,
+      33
+    ],
+    "expectedSchemePages": [
+      17,
+      18
+    ],
+    "mapSchemePages": [
+      17,
+      18
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2021-cl-c7d",
+    "beforeId": "lcvp-2021-cl-c7d",
+    "year": 2021,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "18",
+    "answerMap": "scripts/paper-trail/answers/2021/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      38
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      36,
+      37,
+      38
+    ],
+    "expectedSchemePages": [
+      22
+    ],
+    "mapSchemePages": [
+      21,
+      22
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2022-cl-c2b",
+    "beforeId": "lcvp-2022-cl-c2b",
+    "year": 2022,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      21
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      21,
+      22,
+      23
+    ],
+    "expectedSchemePages": [
+      10
+    ],
+    "mapSchemePages": [
+      10,
+      11
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2023-cl-c2b",
+    "beforeId": "lcvp-2023-cl-c2b",
+    "year": 2023,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2023/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      19
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      11
+    ],
+    "mapSchemePages": [
+      11,
+      12
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2023-cl-c2c",
+    "beforeId": "lcvp-2023-cl-c2c",
+    "year": 2023,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2023/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      20
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      11
+    ],
+    "mapSchemePages": [
+      11,
+      12
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2023-cl-c6b",
+    "beforeId": "lcvp-2023-cl-c6b",
+    "year": 2023,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "17",
+    "answerMap": "scripts/paper-trail/answers/2023/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      31
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      31,
+      32,
+      33
+    ],
+    "expectedSchemePages": [
+      19
+    ],
+    "mapSchemePages": [
+      19
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-a6",
+    "beforeId": "lcvp-2024-cl-a6",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "6",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      6
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [
+      3
+    ],
+    "mapPaperPages": [
+      6
+    ],
+    "expectedSchemePages": [
+      2
+    ],
+    "mapSchemePages": [
+      2
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-b1",
+    "beforeId": "lcvp-2024-cl-b1",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "9",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      10
+    ],
+    "separateSharedExtractPages": [
+      9
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      10
+    ],
+    "expectedSchemePages": [
+      4
+    ],
+    "mapSchemePages": [
+      4
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c1d",
+    "beforeId": "lcvp-2024-cl-c1d",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "12",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      18
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      16,
+      17,
+      18
+    ],
+    "expectedSchemePages": [
+      7
+    ],
+    "mapSchemePages": [
+      6,
+      7
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c3b",
+    "beforeId": "lcvp-2024-cl-c3b",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "14",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      22
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      22,
+      23,
+      24
+    ],
+    "expectedSchemePages": [
+      9
+    ],
+    "mapSchemePages": [
+      9,
+      10
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c4dii",
+    "beforeId": "lcvp-2024-cl-c4dii",
+    "year": 2024,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2024/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      27
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      12
+    ],
+    "mapSchemePages": [
+      11,
+      12
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-b2ii",
+    "beforeId": "lcvp-2025-cl-b2ii",
+    "year": 2025,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "10",
+    "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      11
+    ],
+    "separateSharedExtractPages": [
+      9
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      11
+    ],
+    "expectedSchemePages": [
+      7
+    ],
+    "mapSchemePages": [
+      7
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-c1b",
+    "beforeId": "lcvp-2025-cl-c1b",
+    "year": 2025,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "12",
+    "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      16
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      16,
+      17,
+      18
+    ],
+    "expectedSchemePages": [
+      9
+    ],
+    "mapSchemePages": [
+      9
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-c4b",
+    "beforeId": "lcvp-2025-cl-c4b",
+    "year": 2025,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      25
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      13
+    ],
+    "mapSchemePages": [
+      13,
+      14
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-c5d",
+    "beforeId": "lcvp-2025-cl-c5d",
+    "year": 2025,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "16",
+    "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      30
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      28,
+      29,
+      30
+    ],
+    "expectedSchemePages": [
+      16
+    ],
+    "mapSchemePages": [
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2026-cl-a8",
+    "beforeId": "lcvp-2026-cl-a8",
+    "year": 2026,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "8",
+    "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      8
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [
+      3
+    ],
+    "mapPaperPages": [
+      8
+    ],
+    "expectedSchemePages": [
+      5
+    ],
+    "mapSchemePages": [
+      5
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2026-cl-b2ii",
+    "beforeId": "lcvp-2026-cl-b2ii",
+    "year": 2026,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "10",
+    "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      11
+    ],
+    "separateSharedExtractPages": [
+      9
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      11
+    ],
+    "expectedSchemePages": [
+      6
+    ],
+    "mapSchemePages": [
+      6,
+      7
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2026-cl-c2b",
+    "beforeId": "lcvp-2026-cl-c2b",
+    "year": 2026,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "13",
+    "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      19
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      19,
+      20,
+      21
+    ],
+    "expectedSchemePages": [
+      11
+    ],
+    "mapSchemePages": [
+      11,
+      12
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2026-cl-c4c",
+    "beforeId": "lcvp-2026-cl-c4c",
+    "year": 2026,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      26
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      15
+    ],
+    "mapSchemePages": [
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2026-cl-c4d",
+    "beforeId": "lcvp-2026-cl-c4d",
+    "year": 2026,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "15",
+    "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      27
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      25,
+      26,
+      27
+    ],
+    "expectedSchemePages": [
+      16
+    ],
+    "mapSchemePages": [
+      15,
+      16
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2016-cl-c3d",
+    "beforeId": "lcvp-2016-cl-c3d",
+    "year": 2016,
+    "paperFileid": "LC462CLPO00EV.pdf",
+    "n": "14",
+    "answerMap": "scripts/paper-trail/answers/2016/LC462CLPO00EV.pdf.json",
+    "paperPages": [
+      22
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      20,
+      21,
+      22
+    ],
+    "expectedSchemePages": [
+      12
+    ],
+    "mapSchemePages": [
+      11,
+      12
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-c6c",
+    "beforeId": "lcvp-2018-cl-c6c",
+    "year": 2018,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "17",
+    "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      32
+    ],
+    "separateSharedExtractPages": [],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      31,
+      32,
+      33
+    ],
+    "expectedSchemePages": [
+      18
+    ],
+    "mapSchemePages": [
+      18,
+      19
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2026-cl-b3iii",
+    "beforeId": "lcvp-2026-cl-b3iii",
+    "year": 2026,
+    "paperFileid": "LC462CLP000EV.pdf",
+    "n": "11",
+    "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+    "paperPages": [
+      12
+    ],
+    "separateSharedExtractPages": [
+      9
+    ],
+    "separateInstructionPages": [],
+    "mapPaperPages": [
+      12
+    ],
+    "expectedSchemePages": [
+      8
+    ],
+    "mapSchemePages": [
+      7,
+      8
+    ],
+    "literalQuestionFound": true,
+    "paperPageRangeCovered": true,
+    "schemePageRangeCovered": true,
+    "filing": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r3"
+    ]
+  }
+]

@@ -36,6 +36,7 @@ import { applyMathematicsReview, validateMathematicsReviewSources, assertReviewe
 import { reviewedPhysicsSource } from './physicsSources.mjs';
 import { reviewedHomeEconomicsSource } from './homeEconomicsSources.mjs';
 import { reviewedLcvpSource, readLcvpDeferredScheme } from './lcvpSources.mjs';
+import { deferredCard } from './deferredIds.mjs';
 import { audioMaterialFault, audioQuestionPaperFileid } from './audioMaterial.mjs';
 import { videoMaterialFault } from './videoMaterial.mjs';
 import { withLiveConceptId } from './liveConceptIds.mjs';
@@ -800,7 +801,10 @@ function historyEssayFault(c, scheme) {
 // tasks are marked on one Content (C) / Expression (E) grid, the same card.
 // Portuguese joins the same way (languages-q3, 19 Nov 2026): its Section B
 // tasks are marked on a Content and Communication / Language grid.
-const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese']);
+// Lithuanian joins the same way (languages-q3, 20 Nov 2026): its Dalis B
+// tasks are marked on a Content and Communication / Language grid (Higher)
+// and on its printed Communication lines and Language bands (Ordinary).
+const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian']);
 /** Music is sat in separate booklets; a card's section names the booklet it is
  *  printed in, by the Paper Trail index's own label. */
 const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elective' };
@@ -821,7 +825,7 @@ const bandNameTraces = (scheme, label) => {
 };
 function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
   const r = c.rubric;
-  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian or Portuguese marking grid';
+  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese or Lithuanian marking grid';
   if (r.allocation || r.answerGuide) return 'a marking grid carries no answer rows';
   const criteria = r.criteria ?? [];
   if (!criteria.length || new Set(criteria.map(k => k.id)).size !== criteria.length) return 'no criteria, or two with one id';
@@ -964,31 +968,8 @@ const ladderOf = (g) => {
 const LEVEL_TOKEN = { higher: 'hl', ordinary: 'ol', common: 'cl', foundation: 'fl' };
 const LEVEL_WORD = { higher: 'Higher', ordinary: 'Ordinary', common: 'Common', foundation: 'Foundation' };
 
-/* A card from the SEC's DEFERRED sitting ("econ-2022-hl-deferred-sa-q1-a",
- * "eng-2022-hl-deferred-q1-a", "dcg-2022-hl-deferred-a2a",
- * "hist-2023-hl-deferred-lm-s1-q1a", cited "... — Deferred sitting"): its own
- * paper, scheme and index entry. Physics, Home Economics and Maths mark theirs
- * the same way on codex/home-economics-continuation-20261101. No other
- * subject's id matches, so every other deck builds exactly as before. */
-const DEFERRED_ID = {
-  economics: /^econ-\d{4}-(?:hl|ol)-deferred-/,
-  engineering: /^eng-\d{4}-(?:hl|ol)-deferred-/,
-  history: /^hist-\d{4}-(?:hl|ol)-deferred-/,
-  spanish: /^es-\d{4}-(?:hl|ol)-deferred-/,
-  dcg: /^dcg-\d{4}-(?:hl|ol)-deferred-/,
-  german: /^de-\d{4}-(?:hl|ol)-deferred-/,
-  biology: /^bio-\d{4}-(?:hl|ol)-deferred-/,
-  physics: /^phys-\d{4}-(?:hl|ol)-deferred-/,
-  'home-economics': /^he-\d{4}-(?:hl|ol)-deferred-/,
-  maths: /^maths-\d{4}-(?:hl|ol|fl)-deferred-/,
-  chemistry: /^chem-\d{4}-(?:hl|ol)-deferred-/,
-  art: /^art-\d{4}-(?:hl|ol)-deferred-/,
-  music: /^mus-\d{4}-(?:hl|ol)-deferred-/,
-  'agricultural-science': /^agsci-\d{4}-(?:hl|ol)-deferred-/,
-  'construction-studies': /^cons-\d{4}-(?:hl|ol)-deferred-/,
-};
-const deferredCard = (subjectId, card) =>
-  Boolean(DEFERRED_ID[subjectId]?.test(String(card?.id ?? '')));
+/* Whether a card is from the SEC's DEFERRED sitting is read one way, from its
+ * id: DEFERRED_ID in deferredIds.mjs, one pattern per subject. */
 /* A deferred Spanish card's documents are its sitting's own: the index's
  * deferred entry labels them "Deferred · Exam Paper", "Deferred · Aural Paper"
  * and "Deferred · Section B" (the loose sheet), and a card names the June
