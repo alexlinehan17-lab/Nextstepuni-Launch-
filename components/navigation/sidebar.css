@@ -120,6 +120,13 @@
 [data-slot=sidebar][data-state=collapsed] .nsu-nav-button { width:40px !important; height:38px !important; padding:9px 10px !important; gap:0; }
 [data-slot=sidebar][data-state=collapsed] .nsu-kobra-nav .nsu-nav-footer, [data-slot=sidebar][data-state=collapsed] .nsu-nav-footer { padding-inline:12px; }
 [data-slot=sidebar][data-state=collapsed] .nsu-nav-brand-row { padding:0; }
+/* Collapsed, the fold control sits on the icons' axis (owner, 28 Nov 2026: "should be aligned with the other
+   icons, not pushed to the side"): the hidden wordmark kept its padding and the row its gap, which pushed
+   the control 13.5px right. Same 12px inset and 40px box as the icon rows below it. */
+.nsu-kobra-nav [data-slot=sidebar][data-state=collapsed] .nsu-nav-header { padding-inline:12px; }
+[data-slot=sidebar][data-state=collapsed] .nsu-nav-brand-row { justify-content:flex-start; gap:0; }
+[data-slot=sidebar][data-state=collapsed] .nsu-nav-wordmark { padding:0; }
+[data-slot=sidebar][data-state=collapsed] .nsu-nav-collapse { width:40px; }
 @media (min-width:768px) {
   .student-sidebar-shell .student-sidebar-page .sh-profile { display:none; }
   .student-sidebar-shell .student-sidebar-page [data-student-page-header] { left:var(--navigation-width); right:0; top:0; border-radius:0; background:var(--surface-canvas); transition:left 300ms cubic-bezier(.32,.72,0,1); }
