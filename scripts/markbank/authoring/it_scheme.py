@@ -93,11 +93,13 @@ UNIT_B_HL = re.compile(r'^SECTION\s+B\s+Unseen\s+Literary\s+Passage\b'
                        r'|^B\s*1\.?\s*Unseen\s+passage\b'
                        # 2014: "B1.Literary Passage (Unseen)"; 2013: "Literary
                        # Passage (Unseen)" under "SECTION B (60 marks)"
-                       r'|^(?:B\s*1\.?\s*)?Literary\s+Passage\s*\(\s*Unseen\s*\)'
+                       # 2010-2012: "1. Literary passage (unseen)" under "SECTION
+                       # B (60 marks)"
+                       r'|^(?:B\s*1\.?\s*|1\.\s*)?Literary\s+Passage\s*\(\s*Unseen\s*\)'
                        # 2015-2017: "SECTION B (60 marks)" over "Unseen Literary
                        # Passage", or "Unseen Literary Passage <title>"
                        r'|^Unseen\s+Literary\s+Passage\b', re.I)
-UNIT_B2_HL = re.compile(r'^B\s*2\.?\s*Literary\s+passage\s+from\s+[Pp]rescribed\s+novel\b'
+UNIT_B2_HL = re.compile(r'^(?:B\s*2\.?|2\.)\s*Literary\s+passage\s+from\s+[Pp]rescribed\s+novel\b'
                         r'|^B\s*2\.?\s*Prescribed\s+novel\b', re.I)
 UNIT_B3_HL = re.compile(r'^B\s*3\.?\s*Essay\s+on\s+prescribed\s+text\b', re.I)
 UNIT_B_OL = re.compile(r'^SECTION\s+B\s*:?\s*PUBLICITY\b', re.I)
@@ -113,6 +115,10 @@ QUESTION_HEAD = re.compile(r'^Question\s+(\d)\b\s*(.*)$')
 # The Higher prescribed-novel routes: "A." and "B." on a line of their own,
 # each naming its novel. 2021 heads them "A. Marcovaldo (Italo Calvino)".
 NOVEL_ROUTE = re.compile(r'^([AB])\s*[.)]\s*(\S.*)$')
+# 2010-2012 name the route with no stop, "A Il giorno della civetta ( Leonardo
+# Sciascia)", "B Una bambina e basta (Lia Levi)": only a title with its author
+# in brackets, and only in route order (A under the B2 head, B under A).
+NOVEL_ROUTE_BARE = re.compile(r'^([AB])\s+([A-Z][^()]*\(\s*[^()]+\))\s*$')
 # The listening test's own sections. Section A is the multiple choice; the rest
 # is three dialogues, which the scheme heads by name.
 LISTEN_A = re.compile(r'^\(?\s*(?:Section\s+A?\s*)?\(?\s*(\d{1,3})\s*marks?\s*\(?\s*8\s*[xX×]\s*(\d)', re.I)
@@ -449,6 +455,14 @@ class Ask:
 SPLIT_FIRST = re.compile(r'\(\s*(\d{1,2}(?:\s*\+\s*\d{1,2})+)\s*\)\s*(\d{1,3})\s*(marks?)\s*$', re.I)
 
 
+def _wingdings_bullet(line):
+    """2010-2012 Higher set some bullets in Wingdings, which the text layer
+    gives as U+F0A7 (2012 B2B Q5 "Impact"): a bullet like any other. No scheme
+    from 2013 on prints the code point (checked, 29 Nov 2026)."""
+    stripped = line.lstrip()
+    return f'• {stripped[1:].lstrip()}' if stripped.startswith('\uf0a7') else line
+
+
 def _tariff_first(line):
     m = SPLIT_FIRST.search(line)
     if not m or sum(int(t) for t in re.findall(r'\d+', m.group(1))) != int(m.group(2)):
@@ -467,7 +481,7 @@ class ItScheme:
         for old, new in list(MISPRINTS.get((year, level), ())) + list(WRAPS.get((year, level), ())):
             assert old in raw, f'{year} {level}: misprint {old!r} is not in the scheme'
             raw = raw.replace(old, new)
-        self.lines = [_tariff_first(l.rstrip()) for l in raw.split('\n')]
+        self.lines = [_tariff_first(_wingdings_bullet(l.rstrip())) for l in raw.split('\n')]
         self.asks = []
         self.refused = []
         self.section_totals = {}       # section token -> the tariff it prints
@@ -544,6 +558,9 @@ class ItScheme:
                     continue
             if unit == 'B' and self.level == 'hl':
                 m = NOVEL_ROUTE.match(s)
+                bare = None if m else NOVEL_ROUTE_BARE.match(s)
+                if bare and marks and marks[-1][2] == {'A': 'B2', 'B': 'B2A'}[bare.group(1)]:
+                    m = bare
                 if m and marks and marks[-1][2] and marks[-1][2].startswith('B2'):
                     token = f'B2{m.group(1)}'
                     marks.append((i, 'B', token, None))

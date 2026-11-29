@@ -26,6 +26,7 @@ import it_all                                                    # noqa: E402
 import it_listen                                                 # noqa: E402
 import it_writing                                                # noqa: E402
 from it_paper import ItPaper                                     # noqa: E402
+import it_paper as IP                                            # noqa: E402
 from it_rows import split_priced                                 # noqa: E402
 from it_scheme import ItScheme                                   # noqa: E402
 import it_scheme                                                 # noqa: E402
@@ -193,6 +194,54 @@ READING_OPTIONS = {
                         'lines, its tariff after the first: “Avere un collegamento a Internet/ 6 marks (3+3)”, '
                         '“puoi trovare solo su internet e i social network/”, “Ci si connette al sito/”, “è '
                         'sufficiente avere un computer”.')},
+    # 2012 Higher A 1(a) "dite perché ... l'anno off è molto importante per i
+    # giovani": "È un'opportunità per riflettere su cosa si vuole fare in
+    # futuro/ (3+3) 6 marks" over its second wording, then three more reasons
+    # at "3 marks" each: any two reasons, 3 marks each (OPTION_PARTS folds the
+    # three priced lines back into the ask's 6 marks).
+    (2012, 'hl', 'A', 1, 'a'): {
+        'claimMax': 2, 'perOption': 3,
+        'options': ['È un’opportunità per riflettere su cosa si vuole fare in futuro',
+                    'È importante perché ti permette di riflettere e pensare ai tuoi progetti del futuro.',
+                    'Dà l’opportunità di sviluppare la personalità e la cultura.',
+                    'È un punto in più/ un’opportunità/un vantaggio/ una sosta di riflessione.',
+                    'Il viaggio arricchisce il patrimonio umano e culturale'],
+        'check': ['È un’opportunità per riflettere su cosa si vuole fare in futuro/ (3+3) 6 marks',
+                  'Dà l’opportunità di sviluppare la personalità e la cultura. 3 marks',
+                  'È un punto in più/ un’opportunità/un vantaggio/ una sosta di riflessione. 3 marks',
+                  'Il viaggio arricchisce il patrimonio umano e culturale . 3 marks'],
+        'contextNote': ('The scheme prints “È un’opportunità per riflettere su cosa si vuole fare in futuro/ (3+3) '
+                        '6 marks” over “È importante perché ti permette di riflettere e pensare ai tuoi progetti '
+                        'del futuro.” (the same reason, worded twice), and “3 marks” beside each of the three '
+                        'reasons after it: two reasons, 3 marks each.')},
+    # 2012 Higher A 2(b) "trovate due verbi al passato prossimo": "Two of (2+2)
+    # 4 marks" over five verbs on one line, set apart by dashes.
+    (2012, 'hl', 'A', 2, 'b'): {
+        'claimMax': 2, 'perOption': 2,
+        'options': ['è arrivato', 'mi sono detta', 'ha racimolato', 'ho deciso', 'ha cambiato'],
+        'check': ['Two of (2+2) 4 marks', 'è arrivato - mi sono detta - ha racimolato - ho deciso - ha cambiato'],
+        'contextNote': ('The scheme prints “Two of (2+2) 4 marks” over “è arrivato - mi sono detta - ha '
+                        'racimolato - ho deciso - ha cambiato”, any two of the five.')},
+    # 2012 Higher B2A 1(a) "Trovate nel testo tre descrizioni ...": "Three of
+    # (3+3+3) 9 marks" over six descriptions, one to a line, each ending in a
+    # comma the reader took for a wrap.
+    (2012, 'hl', 'B2A', 1, 'a'): {
+        'claimMax': 3, 'perOption': 3,
+        'options': ['Vestiti di nero', 'Hanno scialli neri e spugnosi', 'La barba lunga',
+                    'Hanno gli occhi arrossati', 'Gli occhi fissi e immobili', 'Vergogna.'],
+        'check': ['Three of (3+3+3) 9 marks'],
+        'contextNote': 'The scheme prints “Three of (3+3+3) 9 marks” over these six descriptions.'},
+    # 2012 Higher B2B 1(a) "Trovate quattro parole che si riferiscono al tema
+    # del viaggio": "Four of 4 marks" over "autobus- valigia- percorso-
+    # stazione- capolinea- fermata", and no split: the printed total,
+    # self-assessed (tariff clarification of 20 Nov), the words unpriced.
+    (2012, 'hl', 'B2B', 1, 'a'): {
+        'questionTotal': True,
+        'options': ['autobus', 'valigia', 'percorso', 'stazione', 'capolinea', 'fermata'],
+        'check': ['Four of 4 marks', 'autobus- valigia- percorso- stazione- capolinea- fermata'],
+        'contextNote': ('The scheme prints “Four of 4 marks” over “autobus- valigia- percorso- stazione- '
+                        'capolinea- fermata” and does not say what one word is worth: judge your answer against '
+                        'the total.')},
     # 2013 Higher A 3(b) "Trovate nella terza sezione due preposizioni
     # articolate": "sulle – nella – alle – al (3+3) 6 marks", any two of the four.
     (2013, 'hl', 'A', 3, 'b'): {
@@ -231,7 +280,7 @@ def options_card(P, S, year, level, section, item, letter, cards):
     ws = it_writing.Scheme(year, level)
     ws.check(*o['options'], 'Stimolando/catturando/monitorando/osservando/apportando (2 marks each)'
              if (year, level) == (2023, 'hl') else o['options'][0], *o.get('check', []))
-    assert o['claimMax'] * o['perOption'] == ask.total
+    assert o.get('questionTotal') or o['claimMax'] * o['perOption'] == ask.total
     language = it_all.answer_language(level, text)
     card = {
         'id': it_all.card_id(year, level, section, item, letter),
@@ -246,13 +295,20 @@ def options_card(P, S, year, level, section, item, letter, cards):
                   'group': {'claimMax': o['claimMax'], 'perOption': o['perOption'],
                             'options': o['options']},
                   'contextNote': (f'{it_all.language_note(language)} ' + (
-                      o['contextNote'] if 'contextNote' in o else f'The scheme prints "{o["note"]}".'))}],
+                      o['contextNote'] if 'contextNote' in o else f'The scheme prints "{o["note"]}".'))}]
+        if not o.get('questionTotal') else
+        # The printed total over answers the scheme does not price one by one.
+        [dict({'id': f'r-{k}', 'kind': 'criterion', 'verbatim': opt, 'marks': None},
+              **({'contextNote': f'{it_all.language_note(language)} {o["contextNote"]}'.strip()} if k == 1 else {}))
+         for k, opt in enumerate(o['options'], start=1)],
         'notes': (f'The scheme prints the tariff as {ask.parts[0].notation!r}; the paper '
                   f'prints this ask on page {page}.'),
     }
     source = it_all.source_material(P, section, language, level, year)
     if source:
         card['sourceMaterial'] = source
+    if o.get('questionTotal'):
+        card['tariffModel'] = {'kind': 'questionTotal'}
     cards[:] = [c for c in cards if c['id'] != card['id']]      # replaces the generic reader's card
     cards.append(card)
 
@@ -260,6 +316,52 @@ def options_card(P, S, year, level, section, item, letter, cards):
 # Cards whose rows the reader cannot settle, set here from the printed lines
 # (each piece asserted in the scheme): the review of 20 Nov.
 READING_ROWS = {
+    # 2012 Higher A 4(b) "dite chi dovrebbe fare l'anno di pausa": "I ragazzi/ i
+    # giovani che non lavorano/che sono disoccupati (3+3+3) 9 marks" over "che
+    # abitano a casa con i genitori," and "i ragazzi che si sono laureati da
+    # poco.": three printed elements, 3 marks each.
+    (2012, 'hl', 'A', 4, 'b'): {
+        'tariff': 'fixed',
+        'rows': [{'id': 'r-1', 'kind': 'point', 'marks': 3,
+                  'verbatim': 'I ragazzi/ i giovani che non lavorano/che sono disoccupati'},
+                 {'id': 'r-2', 'kind': 'point', 'marks': 3, 'verbatim': 'che abitano a casa con i genitori'},
+                 {'id': 'r-3', 'kind': 'point', 'marks': 3, 'verbatim': 'i ragazzi che si sono laureati da poco.'}],
+        'check': ['I ragazzi/ i giovani che non lavorano/che sono disoccupati (3+3+3) 9 marks']},
+    # 2012 Higher A Q5 "the benefits ... (three points) and also give one detail
+    # of how the year changed Riccardo's life": "5. 20 marks" over "Three of the
+    # following (5+5+5) 15 marks" and "Benefits", then "Riccardo 5 marks" over
+    # its full answer (5 marks) and four shorter ones.
+    (2012, 'hl', 'A', 5, None): {
+        'tariff': 'fixed',
+        'rows': [{'id': 'r-1', 'kind': 'anyN', 'marks': None, 'verbatim': 'Benefits — the answers the scheme accepts',
+                  'group': {'claimMax': 3, 'perOption': 5, 'options': [
+                      'A way to enrich your life',
+                      'A way to learn new cultures and an opportunity to learn languages',
+                      'It looks good on a CV', 'An opportunity to reflect on life',
+                      'An opportunity to make plans for the future', 'It opens up new prospects for a career',
+                      'It makes you more mature/gives a greater sense of responsibility/makes you more independent',
+                      'It changes young people’s perspectives on life.']},
+                  'contextNote': ('The scheme prints “Three of the following (5+5+5) 15 marks” over these answers, '
+                                  'under “Benefits”.')},
+                 {'id': 'r-2', 'kind': 'point', 'marks': 5,
+                  'verbatim': 'Riccardo — He worked in a bank and now he works in Human Resources.',
+                  'contextNote': ('The scheme prints this answer under “Riccardo 5 marks”. It also pays part marks '
+                                  'for shorter answers: “It made him think about what he really wanted in life.” 3 '
+                                  'marks; “He changed career.” 3 marks; “He works in Human Resources.” 1 mark; “He '
+                                  'worked in a bank.” 1 mark.')}],
+        'check': ['5. 20 marks', 'Three of the following (5+5+5) 15 marks', 'Riccardo 5 marks',
+                  'He worked in a bank and now he works in Human Resources. 5 marks',
+                  'It made him think about what he really wanted in life. 3 marks', 'He changed career. 3 marks',
+                  'He works in Human Resources. 1 mark', 'He worked in a bank. 1 mark']},
+    # 2012 Higher B1 3(a) "Com'era Jasper Gwyn considerato come scrittore?":
+    # "Era molto noto/conosciuto (2+2+2) 6 marks" over "in Inghilterra" and
+    # "anche all'estero.": three printed elements, 2 marks each.
+    (2012, 'hl', 'B1', 3, 'a'): {
+        'tariff': 'fixed',
+        'rows': [{'id': 'r-1', 'kind': 'point', 'marks': 2, 'verbatim': 'Era molto noto/conosciuto'},
+                 {'id': 'r-2', 'kind': 'point', 'marks': 2, 'verbatim': 'in Inghilterra'},
+                 {'id': 'r-3', 'kind': 'point', 'marks': 2, 'verbatim': 'anche all’estero.'}],
+        'check': ['Era molto noto/conosciuto (2+2+2) 6 marks in Inghilterra anche all’estero.']},
     # 2013 Higher A 4(a) "Cosa dice il prof. Grillini e cosa hanno dimostrato i
     # risultati": "I ragazzi imparano di più/il livello di apprendimento è più
     # alto (3+2) 5 marks" over "e sono più coinvolti. (Any one answer 3 marks)"
@@ -520,6 +622,8 @@ NOTE_TO_OPTION = {
 # live cards keep one (it-2022-hl-a-2-b "... positivo/ (3+2) è un vantaggio"),
 # and only the tariff comes out. (card id, the words before it, the split.)
 SPLIT_KEPT = [
+    ('it-2012-hl-b1-2', 'una lunga lista di cinquantadue ', '(3+3)'),
+    ('it-2012-hl-lb1-1', 'and helped organise a ', '(2+2)'),
     ('it-2013-hl-a-2-a', 'per gli studenti/i genitori/la famiglia/ ', '(4+1)'),
     ('it-2013-hl-a-4-b', 'per tre volte ha navigato ', '(3+2)'),
     ('it-2013-hl-b1-4-a', 'conoscenze, ma un maggior ', '(3+2)'),
@@ -527,6 +631,32 @@ SPLIT_KEPT = [
     # from his own 4 marks (3+1)" over "country (Sri Lankans)": the same.
     ('it-2013-ol-a1-2-b', 'with people from his own ', '(3+1)'),
 ]
+
+
+# Words of the Irish column the text layer set inside an English question,
+# each on a line of its own (2012 Higher B2B Q5 "Basing your answers both on
+# this passage and" / "gcaoi" / "the novel as a whole ..."): the lines are
+# dropped, each asserted to be printed in the Irish column (left of the page's
+# midline) of the question's page.
+QUESTION_FIXES = {
+    'it-2012-hl-b2b-5': ['gcaoi', 'don'],
+}
+
+
+def _question_fixes(P, cards, year, level):
+    for cid, words in QUESTION_FIXES.items():
+        if not cid.startswith(f'it-{year}-{level}-'):
+            continue
+        card = next(c for c in cards if c['id'] == cid)
+        lines = card['questionText'].split('\n')
+        assert all(lines.count(w) == 1 for w in words), (cid, words)
+        page = next(pg for sec, it, le, _t, pg in P.asks()
+                    if it_all.card_id(year, level, sec, it, le) == cid)
+        with IP.pymupdf.open(P.path) as doc:
+            pg = doc[page - 1]
+            irish = {w for x0, _y0, _x1, _y1, w, *_ in pg.get_text('words') if x0 < pg.rect.width * 0.47}
+        assert all(w in irish for w in words), (cid, [w for w in words if w not in irish])
+        card['questionText'] = '\n'.join(l for l in lines if l not in words)
 
 
 def _split_kept(cards, year, level):
@@ -741,6 +871,31 @@ def _split_parts(S, year, level):
                     a.fault = None
 
 
+# Lines the reader read as extra priced components of an ask that are its
+# OPTIONS, each worth one term of the head's split: 2012 Higher A 1(a) prints
+# "(3+3) 6 marks" and then three reasons at "3 marks" each, and Section A's
+# printed 60 holds only the 6. The three are folded back into the ask (its
+# total the head's), and READING_OPTIONS cards it.
+OPTION_PARTS = {(2012, 'hl', 'A', 1, 'a')}
+
+
+def _option_parts(S, year, level):
+    for (y, lvl, section, item, letter) in OPTION_PARTS:
+        if (y, lvl) != (year, level):
+            continue
+        ask = next(a for a in S.asks if (a.section, a.item, a.letter) == (section, item, letter))
+        head, rest = ask.parts[0], ask.parts[1:]
+        assert rest and head.split and all(p.total in head.split and p.split is None for p in rest), \
+            (section, item, [p.total for p in ask.parts])
+        head.answers = list(head.answers) + [a for p in rest for a in p.answers]
+        ask.parts, ask.total = [head], head.total
+        asks = [a for a in S.asks if a.section == section]
+        if sum(a.total for a in asks) == S.section_totals.get(section):
+            for a in asks:
+                if a.fault and a.fault.startswith(f'section {section} prices its items'):
+                    a.fault = None
+
+
 # An ask the scheme prints with no tariff of its own, in a section whose other
 # asks print theirs: it takes the section's printed total less theirs
 # (CARD-STANDARD 10i, clarification 20 Nov). 2015 Higher A 3(a) prints "3 (a)"
@@ -931,6 +1086,7 @@ def sitting(year, level):
     S = ItScheme(year, level)
     _unweld(S, year, level)
     _split_parts(S, year, level)
+    _option_parts(S, year, level)
     _remainder_asks(S, year, level)
     cards, refused = [], []
 
@@ -963,6 +1119,7 @@ def sitting(year, level):
     _misprint_notes(cards, year, level)
     _note_fixes(cards, year, level)
     _split_kept(cards, year, level)
+    _question_fixes(P, cards, year, level)
     cards = [_settle_glyphs(c) for c in cards]
     return cards, refused
 

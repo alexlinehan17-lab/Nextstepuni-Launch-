@@ -53,6 +53,9 @@ class Scheme:
                 page = int(m.group(1))
                 continue
             if l.strip() and not re.fullmatch(r'\d{1,3}', l.strip()):
+                # 2010-2012 Higher set some bullets in Wingdings (U+F0A7), as
+                # it_scheme._wingdings_bullet reads them: a bullet.
+                l = re.sub(r'^\s*\uf0a7\s*', '• ', l)
                 self.lines.append(l.strip())
                 self.page_of.append(page)
         self.flat = flat(' '.join(self.lines))
@@ -383,7 +386,8 @@ def rubric_card(year, level, item, letter, ref_letters, crit, reqs, text, page, 
 # ------------------------------------------------------------- Higher -----
 def higher(year):
     S = Scheme(year, 'hl')
-    c0 = S.at(r'^Section C WRITING')
+    # 2012 sets the head with non-breaking spaces ("SECTION\xa0C\xa0WRITING").
+    c0 = S.at(r'^Section\s+C\s+WRITING')
     rule5 = flat(' '.join(S.span(r'^In C1 and C2 where', r'^In C3 where', c0)))
     rule7 = flat(' '.join(S.span(r'^In C3 where', r'^1\.\s*Composition', c0)))
     S.check(rule5, rule7)
@@ -403,12 +407,14 @@ def higher(year):
     # C1: one card for the printed choice of prompts
     i1 = S.at(r'^1\.\s*Composition linked', c0)
     try:
-        g1 = S.span(r'^Content and communication 15 marks', r'^Language 10 marks', i1)
+        # 2010-2012 print "Content and communication (C) 15 marks Language (L) 10
+        # marks" on one line, as 2014 does without the letters.
+        g1 = S.span(r'^Content and communication (?:\(C\) )?15 marks', r'^Language 10 marks', i1)
     except AssertionError:
         # 2014 prints "Content and communication 15 marks Language 10 marks" on
         # one line and no "Language 10 marks" line after it: the guidance is the
         # C1 block, up to C2's head.
-        g1 = S.span(r'^Content and communication 15 marks', r'^2\.\s*Guided composition', i1)
+        g1 = S.span(r'^Content and communication (?:\(C\) )?15 marks', r'^2\.\s*Guided composition', i1)
     t1, p1 = paper_task(year, 'hl', 1)
     letters = [l for item, l, _t, _p in IP.ItPaper(year, 'hl').writing_asks() if item == 1 and l]
     out.append(rubric_card(year, 'hl', 1, 'a', letters, [
@@ -432,14 +438,21 @@ def higher(year):
         # 2017 prints no format line at all (see c3_unpriced).
         out += c3_unpriced(S, year, i3, i3_end, rule7, cpages)
     else:
-        try:
-            fmt = S.span(r'^Date 1 mark', r'^Use the descriptors in Appendix 2', i3)
-            general = S.span(r'Correct register', r'^. Format$|^● Format$|^• Format$', i3)
-        except AssertionError:
-            # 2023-2024 print no breakdown of the format marks: the criterion's
-            # guidance is its own printed line.
-            fmt = [S.lines[S.at(r'^Format 10 marks', i3)]]
+        if any(re.match(r'^Date/\s*Address 1 mark', l) for l in S.lines[i3:i3_end]):
+            # 2010-2012 print "Format 10 marks" over "Date/ Address 1 mark",
+            # "Opening greeting 3 marks" and "Closing 6 marks (3+3)", then the
+            # content line: the format guidance is that block.
+            fmt = S.span(r'^Format 10 marks', r'^Content and Communication 25 marks', i3)
             general = S.span(r'Correct register', r'^Format 10 marks', i3)
+        else:
+            try:
+                fmt = S.span(r'^Date 1 mark', r'^Use the descriptors in Appendix 2', i3)
+                general = S.span(r'Correct register', r'^. Format$|^● Format$|^• Format$', i3)
+            except AssertionError:
+                # 2023-2024 print no breakdown of the format marks: the
+                # criterion's guidance is its own printed line.
+                fmt = [S.lines[S.at(r'^Format 10 marks', i3)]]
+                general = S.span(r'Correct register', r'^Format 10 marks', i3)
         t3, p3 = paper_task(year, 'hl', 3)
         for letter, nxt in (('a', r'^\(?b[.)]\s*The following'), ('b', r'^Points for the composition|^APPENDIX 1')):
             pts = S.span(rf'^\(?{letter}[.)]\s*The following points', nxt, i3)

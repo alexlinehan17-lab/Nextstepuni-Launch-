@@ -766,6 +766,34 @@ OVERRIDES = {
     # mark". The second line is the "why", not a shorter answer: the
     # dialogue's printed 18 marks need its 1 (4 + 5 + 5 + 4).
     (2013, 'hl', 2, 1): {'total': 4, 'points': [('Skis', 3), ('Because he had broken them', 1)]},
+    # 2012 Higher Dialogue 1 Q2 "Give three details about the village of
+    # Roscigno": "Three of 3 marks (1+1+1)" over six lines, one detail each
+    # ("It is small", "old", "in the hills", ...), which the reader joined at
+    # their lower-case starts.
+    (2012, 'hl', 1, 2): {
+        'claimMax': 3, 'perOption': 1,
+        'options': ['It is small', 'old', 'in the hills', 'south of Naples/near Naples (Napoli 1 mark)',
+                    'There are 800 inhabitants.', 'There is a music festival there every year.'],
+        'note': ['Three of 3 marks (1+1+1)'],
+        'contextNote': 'The scheme prints “Three of 3 marks (1+1+1)” over these six lines, one detail to a line.'},
+    # 2012 Higher Dialogue 1 Q3 "What does Pasquale say about young people in
+    # Roscigno?": "There are very few young people left in Roscigno/ 4 marks
+    # (2+2)" over "The young people have moved away" (the same answer, worded
+    # twice) and "To get a job or to study/They are working or studying.".
+    (2012, 'hl', 1, 3): {'total': 4, 'rows': [
+        {'kind': 'anyN', 'verbatim': 'The answers the scheme accepts in full', 'marks': None,
+         'group': {'claimMax': 1, 'perOption': 2, 'options': [
+             'There are very few young people left in Roscigno', 'The young people have moved away']},
+         'contextNote': ('The scheme prints “There are very few young people left in Roscigno/ 4 marks (2+2)” '
+                         'over “The young people have moved away”: one answer, worded either way.')},
+        {'kind': 'point', 'verbatim': 'To get a job or to study/They are working or studying.', 'marks': 2}]},
+    # 2012 Higher Dialogue 2 Q4: "(a) Last summer 4 marks (2+2)" over "(b)
+    # Taking photographs": one tariff over the two parts the booklet prints,
+    # a term of the split each.
+    (2012, 'hl', 2, 4): {'total': 4, 'points': [('(a) — Last summer', 2), ('(b) — Taking photographs', 2)]},
+    # 2012 Higher Dialogue 3 Q2: "(i) Military/army training (ii) Study in the
+    # library 3 marks (2+1)", the two answers on one line.
+    (2012, 'hl', 3, 2): {'total': 3, 'points': [('(i) Military/army training', 2), ('(ii) Study in the library', 1)]},
     # 2013 Ordinary Dialogue 2 Q3 "Name two things that Anna will bring to the
     # party": "3. A cake" over "Strawberries and cream 5 marks (2+2+1)". Two
     # answers, a split of three: the scheme does not say which earns which,
