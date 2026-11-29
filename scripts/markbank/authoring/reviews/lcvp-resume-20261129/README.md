@@ -14,4 +14,8 @@ The four older June papers total **181 asks counted**, compared with 183 cards i
 
 2022 deferred: 48 asks from 44 printed leaves, matching the saved draft, with 230 offered marks. All 40 paper and 20 scheme pages read; eleven contact sheets inspected. The sample letter and its checklist are present; the Section C scheme banner has an error that does not change the printed question totals. All 48 filing methods are prepared. The recording identity still needs checking by the audio-hosting owner; the June CSR video is a source lead, not a verified deferred binding.
 
-The full subject denominator is not yet recounted. Remaining preparation: 2023 deferred, followed by the approved 2015–2026 corrections. Russian remains the first release priority. See each JSON record for source hashes, exact counts and limits.
+2023 deferred: source count **52 asks**, compared with the saved 50-card draft, with 235 offered marks unchanged. C4(b) names Services provided, Finance and Staffing and marks each separately; the difference is filed for coordinator review in `2023-deferred-count-review.md`. All 40 paper and 20 scheme pages read; eleven contact sheets inspected. Two draft filing methods (A4/A6) remain unresolved. The Work Experience recording still needs an exact deferred identity; the June Career Investigation recording is not assumed to be the same.
+
+All six pending sitting source recounts are preserved: **281 asks counted**. This equals the old combined draft total only because the 2011 minus-two and proposed 2023 deferred plus-two cancel; the per-paper differences must be resolved explicitly. These records add no runtime cards.
+
+The full subject denominator is not yet recounted. Remaining preparation: the approved 2015–2026 corrections. Russian remains the first release priority. See each JSON record for source hashes, exact counts and limits.
