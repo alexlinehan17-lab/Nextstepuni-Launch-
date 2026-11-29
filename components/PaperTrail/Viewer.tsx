@@ -2626,19 +2626,20 @@ const Page: React.FC<{
         );
       })}
       {/* Command-word highlights — underline the leading command + tap for what
-          it demands. Subtle accent so the page still reads as the real paper. */}
+          it demands. An ink underline only, no wash (owner, 29 Nov 2026); the printed page is white
+          in both themes, so the underline is the fixed dark ink, not the theme's. */}
       {commands?.map((c, i) => (
         <button
           key={`cmd-${i}-${c.matched}`}
           onClick={() => onCommand?.(c)}
-          className="absolute z-10 rounded-sm"
+          className="absolute z-10"
           style={{
             left: `${c.pX * 100}%`,
             top: `${c.pY * 100}%`,
             width: `${c.pW * 100}%`,
             height: `${c.pH * 100}%`,
-            backgroundColor: 'rgba(var(--nsu-orange-rgb), 0.16)',
-            borderBottom: '2px solid var(--nsu-orange)',
+            background: 'none',
+            borderBottom: '2px solid var(--ink-on-accent)',
           }}
           aria-label={`What “${c.matched}” asks you to do — command word guide`}
         />
