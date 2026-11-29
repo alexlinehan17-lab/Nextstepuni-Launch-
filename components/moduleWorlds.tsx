@@ -69,6 +69,13 @@ export const isModuleDone = (course: CourseData, progress: UserProgress) =>
 export const isModuleStarted = (course: CourseData, progress: UserProgress) =>
   sectionCount(course, progress) > 0 && !isModuleDone(course, progress);
 
+/** The module a world puts next: the first one started, else the first not finished, in course order;
+ *  a finished world offers its first module again (to review). The world's page and its door on the
+ *  Modules page both read it, so they cannot disagree. */
+export function worldNext(courses: CourseData[], progress: UserProgress): CourseData | undefined {
+  return courses.find(course => isModuleStarted(course, progress)) ?? courses.find(course => !isModuleDone(course, progress)) ?? courses[0];
+}
+
 /** A world's progress: modules finished, modules partly read, and how many it has. */
 export function worldProgress(id: CategoryType, courses: CourseData[], progress: UserProgress) {
   const inWorld = courses.filter(course => course.category === id);

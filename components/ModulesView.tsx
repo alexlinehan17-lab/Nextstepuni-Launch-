@@ -21,7 +21,7 @@ import './module-cards.css';
  */
 
 import React, { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react';
-import { Search } from 'lucide-react';
+import { ChevronDown, ChevronUp, Search } from 'lucide-react';
 import { type CourseData } from './Library';
 import { type CategoryType } from './KnowledgeTree';
 import type { UserProgress } from '../types';
@@ -32,10 +32,10 @@ import { TopBar } from './ui/Bars';
 import { Button, IconButton, Glyph, Arrow } from './ui/Button';
 import { List, Row, PaperSheet, PressBox } from './ui/List';
 import { SearchField } from './ui/Field';
-import { Menu } from './ui/Menu';
 import { FramePortal } from './ui/Frame';
-import { MODULE_WORLDS, Marks, Readout, WorldArt, isModuleDone, moduleResumePoint, worldOf, worldProgress, worldStyle, type ModuleWorld } from './moduleWorlds';
-import { ChosenRoute, ModuleSearchResults, NotebookSheet, StartingPointsSheet, useModuleDiscovery } from './learning/ModuleDiscovery';
+import { MODULE_WORLDS, Marks, Readout, WorldArt, isModuleDone, moduleResumePoint, worldNext, worldOf, worldProgress, worldStyle, type ModuleWorld } from './moduleWorlds';
+import { ModuleSearchResults, NotebookSheet, RouteLessons, StartingPointsSheet, useModuleDiscovery } from './learning/ModuleDiscovery';
+import { sectionsFor } from './learning/data';
 import { requestModuleResume, takeWorldReturn } from './learning/intents';
 import { ModuleWorldScreen } from './ModuleShowcase';
 
@@ -239,8 +239,41 @@ export const ModulesView: React.FC<ModulesViewProps> = ({ onBack, onSelectCatego
   const pick = resume ? (() => {
     const world = worldOf(resume.category);
     const at = moduleResumePoint(resume, userProgress);
+    if (!phone) {
+      // A laptop (direction A, chosen 28 Nov 2026): the module's place in its world, and its sections each
+      // named under its own mark, the one the student is on marked "You are here".
+      const inWorld = allCourses.filter(course => course.category === resume.category);
+      const number = inWorld.findIndex(course => course.id === resume.id) + 1;
+      const sections = sectionsFor(resume);
+      return (
+        <PaperSheet className="mw-pick mw-pick--wide" label="Pick up where you left off">
+          <div className="mw-pick-top">
+            <div className="mw-pick-copy" style={world ? worldStyle(world, dark) : undefined}>
+              <p className="t-label mw-pick-label">Pick up where you left off</p>
+              <h2 className="t-title mw-pick-title">{resume.title}</h2>
+              <p className="t-meta mw-pick-meta">{world ? <b className="mw-w-ink">{world.name}</b> : null}{world ? ' · ' : ''}{number > 0 ? `Module ${number} of ${inWorld.length} · ` : ''}Section {at.step} of {at.steps}</p>
+            </div>
+            <div className="mw-pick-go">
+              <Button kind="main" size="lg" block arrow="forward" onClick={() => continueReading(resume.id)}>Continue reading</Button>
+            </div>
+          </div>
+          <ol className="mw-toc" aria-label="Sections of this module" style={{ ['--n' as string]: sections.length } as CSSProperties}>
+            {sections.map((section, index) => {
+              const here = index === at.step - 1;
+              return (
+                <li key={index} className={here ? 'is-here' : index < at.read ? 'is-read' : undefined} aria-current={here ? 'step' : undefined}>
+                  <i aria-hidden="true" />
+                  <span className="mw-toc-row"><Readout className="mw-toc-no">{String(index + 1).padStart(2, '0')}</Readout><span className="t-meta mw-toc-title">{section.title}</span></span>
+                  {here ? <span className="t-meta mw-toc-here">You are here</span> : null}
+                </li>
+              );
+            })}
+          </ol>
+        </PaperSheet>
+      );
+    }
     return (
-      <PaperSheet className={`mw-pick${phone ? '' : ' mw-pick--wide'}`} label="Pick up where you left off">
+      <PaperSheet className="mw-pick" label="Pick up where you left off">
         <div className="mw-pick-copy" style={world ? worldStyle(world, dark) : undefined}>
           <p className="t-label mw-pick-label">Pick up where you left off</p>
           <h2 className={phone ? 't-heading mw-pick-title' : 't-title mw-pick-title'}>{resume.title}</h2>
@@ -260,6 +293,7 @@ export const ModulesView: React.FC<ModulesViewProps> = ({ onBack, onSelectCatego
       <div className={`mw-doors${phone ? '' : ' mw-doors--row'}`}>
         {worlds.map(world => {
           const p = worldProgress(world.id, allCourses, userProgress);
+          const next = phone ? undefined : worldNext(allCourses.filter(course => course.category === world.id), userProgress);
           return (
             <div key={world.id} className="mw-door-slot" style={worldStyle(world, dark) as CSSProperties}>
               <PressBox className={`mw-door${phone ? '' : ' mw-door--tall'}`} label={`Open ${world.name}: ${p.done} of ${p.total} done`} onPress={() => openWorld(world)}>
@@ -275,6 +309,12 @@ export const ModulesView: React.FC<ModulesViewProps> = ({ onBack, onSelectCatego
                     </span>
                   </span>
                   {phone ? <Arrow meaning="opens" size={20} className="mw-chev" /> : null}
+                  {next ? (
+                    <span className="mw-door-next">
+                      <span className="t-label mw-w-ink">Up next</span>
+                      <span className="mw-door-next-title">{next.title}</span>
+                    </span>
+                  ) : null}
                 </span>
               </PressBox>
             </div>
@@ -282,12 +322,6 @@ export const ModulesView: React.FC<ModulesViewProps> = ({ onBack, onSelectCatego
         })}
       </div>
     </section>
-  );
-
-  const startMenu = (
-    <Menu label="Find a starting point" value={routeId} onChange={setRouteId} className="mw-start-menu" block
-      face={<span className="mw-cell"><span className="t-row">Find a starting point</span><span className="t-meta">Start from what you need help with</span></span>}
-      options={routes.map(route => ({ value: route.id, label: route.title }))} />
   );
 
   const ends = phone ? (
@@ -298,13 +332,38 @@ export const ModulesView: React.FC<ModulesViewProps> = ({ onBack, onSelectCatego
       </List>
     </section>
   ) : (
-    <section className="mw-sec">
-      <div className="mw-ends mw-ends--two">
-        {startMenu}
-        <List boxed className="mw-ends-cell"><Row title="Notebook" meta="Private notes and ideas you chose to keep" onPress={() => setNotebookOpen(true)} /></List>
-      </div>
-      {chosenRoute ? <ChosenRoute route={chosenRoute} onClear={() => setRouteId('none')} onOpen={onSelectModule} /> : null}
-    </section>
+    // A laptop (direction A): the six starting points as tiles, a chosen one listing its three lessons under
+    // them (pressing it again closes it), and the Notebook beside them.
+    <div className="mw-ends mw-ends--a">
+      <section className="mw-end" aria-labelledby="mw-start-head">
+        <div className="mw-sec-head"><h2 id="mw-start-head" className="t-heading">Find a starting point</h2></div>
+        <p className="t-sub mw-end-line">What would help? Each one leads to three short lessons.</p>
+        <div className="mw-needs">
+          {routes.map(route => {
+            const open = route.id === routeId;
+            return (
+              <PressBox key={route.id} className="mw-need" expanded={open} onPress={() => setRouteId(open ? 'none' : route.id)}>
+                <span className="mw-need-body">
+                  <span className="mw-need-title">{route.title}</span>
+                  {' '}<span className="mw-need-line">{route.description}</span>
+                </span>
+                <span className="mw-need-chev"><Glyph icon={open ? ChevronUp : ChevronDown} size={20} /></span>
+              </PressBox>
+            );
+          })}
+        </div>
+        {chosenRoute ? (
+          <section id="mw-route-lessons" className="mw-route" aria-label={chosenRoute.title}>
+            <p className="t-label mw-route-label">{chosenRoute.title} · {chosenRoute.courses.length} lessons</p>
+            <RouteLessons route={chosenRoute} onOpen={onSelectModule} />
+          </section>
+        ) : null}
+      </section>
+      <section className="mw-end" aria-labelledby="mw-note-head">
+        <div className="mw-sec-head"><h2 id="mw-note-head" className="t-heading">Notebook</h2></div>
+        <List boxed className="mw-note"><Row title="Your notebook" meta="Private notes and ideas you chose to keep" onPress={() => setNotebookOpen(true)} /></List>
+      </section>
+    </div>
   );
 
   const searchField = (

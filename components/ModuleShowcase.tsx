@@ -29,7 +29,7 @@ import { CompletionMark } from './learning/CompletionMark';
 import { sectionsFor } from './learning/data';
 import { requestModuleResume } from './learning/intents';
 import { moduleOutcome, moduleReadingTime } from '../utils/moduleDiscovery';
-import { MODULE_WORLDS, Marks, Readout, WorldArt, isModuleDone, isModuleStarted, moduleResumePoint, worldProgress, worldStyle, type ModuleWorld } from './moduleWorlds';
+import { MODULE_WORLDS, Marks, Readout, WorldArt, isModuleDone, isModuleStarted, moduleResumePoint, worldNext, worldProgress, worldStyle, type ModuleWorld } from './moduleWorlds';
 
 interface ModuleShowcaseProps {
   courses: CourseData[];
@@ -56,7 +56,7 @@ export default function ModuleShowcase({ courses, categoryId, userProgress, onSe
   if (courses.length === 0) return null;
 
   const numberOf = (course: CourseData) => courses.findIndex(item => item.id === course.id) + 1;
-  const next = courses.find(course => isModuleStarted(course, progress)) ?? courses.find(course => !isModuleDone(course, progress)) ?? courses[0];
+  const next = worldNext(courses, progress) ?? courses[0];
   const nextDone = isModuleDone(next, progress);
   const nextStarted = isModuleStarted(next, progress);
   const at = moduleResumePoint(next, progress);
