@@ -13,6 +13,7 @@
 import spanishAtlas from '../markbank/authoring/spanish-atlas.json';
 import japaneseAtlas from '../markbank/authoring/japanese-atlas.json';
 import italianAtlas from '../markbank/authoring/italian-atlas.json';
+import irishSectionCredit from './irish-section-credit.json';
 import physicalEducationTasks from '../../data/paperTrail/physicalEducationTasks.json';
 import accountingAuthored from '../../components/MarkBank/cards/accounting/authored.json';
 import agsciRuntime from '../../data/examTopics/agricultural-science-question-runtime.json';
@@ -44,7 +45,7 @@ const irishFiles = import.meta.glob('../../components/MarkBank/cards/irish/*auth
 const economicsReviews = import.meta.glob('../markbank/authoring/reviews/economics-*-ev.json', { eager: true, import: 'default' }) as Record<string, { fileid: string; questions: Array<{ n: string; tasks?: Array<{ cardId?: string }> }> }>;
 
 const spanish = (spanishAtlas as { cards: Record<string, { fileid: string; n: string }> }).cards;
-const japanese = (japaneseAtlas as { cards: Record<string, { fileid: string; n: string | null }> }).cards;
+const japanese = (japaneseAtlas as { cards: Record<string, { fileid: string; n: string | null; also?: string[] }> }).cards;
 const italian = (italianAtlas as { cards: Record<string, { fileid: string; n: string | null }> }).cards;
 const peByCard = new Map((physicalEducationTasks as Array<{ cardId: string; fileid: string; n: string }>).map(t => [t.cardId, t]));
 const accByCard = new Map(((accountingAuthored as { cards: Json[] }).cards).map(c => [String(c.id), c]));
@@ -52,6 +53,9 @@ const agsciByCard = new Map(((agsciRuntime as { markBankCards: Json[] }).markBan
 const englishByCard = new Map([...(englishHigher as { cards: Json[] }).cards, ...(englishOrdinary as { cards: Json[] }).cards].map(c => [String(c.id), c]));
 const frenchByCard = new Map((frenchTasks as Json[]).map(t => [String(t.cardId), t]));
 const irishByCard = new Map(Object.values(irishFiles).flatMap(f => f.cards ?? []).map(c => [String(c.id), c]));
+// Irish rows a card's own row also stands for: whole sections and choices, older whole-question rows, the scheme's
+// language-accuracy rows (scripts/atlas-model/build-irish-section-credit.mjs; coordinator, 21 Nov).
+const irishCredit = (irishSectionCredit as { papers: Record<string, Record<string, string[]>> }).papers;
 const econByCard = new Map<string, { n: string }>();
 for (const review of Object.values(economicsReviews)) for (const q of review.questions) for (const t of q.tasks ?? []) if (t.cardId) econByCard.set(t.cardId, { n: q.n });
 const politicsByCard = new Map((politicsTasks as Json[]).map(t => [String(t.id), t]));
@@ -140,7 +144,8 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
       if (!a?.atlasQuestionId) return { fail: 'no-join-entry', cls: 'join' };
       const parts = a.atlasQuestionId.split('-'); const chain: string[] = [];
       for (let i = parts.length - 1; i > 0; i--) chain.push(parts.slice(0, i).join('-'));
-      return { fileid: fid, cands: [a.atlasQuestionId], cls: 'join', extraCredit: chain };
+      const covering = irishCredit[`${c.year}|${fid}`]?.[a.atlasQuestionId] ?? [];
+      return { fileid: fid, cands: [a.atlasQuestionId], cls: 'join', extraCredit: [...new Set([...chain, ...covering])] };
     }
     case 'economics': {
       const e = econByCard.get(c.id); if (e) return { fileid: fid, cands: [e.n], cls: 'join' };
@@ -201,8 +206,10 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
     }
     case 'japanese': {
       // The Atlas numbers each Japanese paper straight through, with labels that change by year: a committed join.
+      // A card on a whole section also counts toward the rows the Atlas lists inside it ('also', coordinator 21 Nov).
       const e = japanese[c.id];
-      return e?.n ? { fileid: e.fileid, cands: [e.n], cls: 'join' } : { fail: e ? 'no-atlas-question' : 'no-join-entry', cls: 'join' };
+      if (!e?.n) return { fail: e ? 'no-atlas-question' : 'no-join-entry', cls: 'join' };
+      return { fileid: e.fileid, cands: [e.n], cls: 'join', extraCredit: e.also ?? [] };
     }
     case 'italian': {
       // The Atlas numbers each Italian paper straight through by section: a committed join, like Japanese.
@@ -239,6 +246,16 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
         return { fileid: fid, cands, cls: 'inferred' };
       }
       const q = qnum(ref); return q ? { fileid: fid, cands: [q], cls: 'inferred' } : { fail: 'unreadable-ref', cls: 'inferred' };
+    }
+    case 'maths': {
+      // An option question prints its letter after the number ("Q9A(a)", "Q6B"); the Atlas lists the options as their
+      // own rows (9A, 9B) beside the whole question's row (9), so the card opens its option and also counts toward the
+      // whole question (coordinator, 21 Nov). Without a letter, the number alone.
+      const q = qnum(ref); if (!q) return { fail: 'unreadable-ref', cls: 'inferred' };
+      const option = /\bQ\s*(\d+)([AB])\b/.exec(ref);
+      return option
+        ? { fileid: fid, cands: [`${option[1]}${option[2]}`, q], cls: 'inferred', extraCredit: [q] }
+        : { fileid: fid, cands: [q], cls: 'inferred' };
     }
     default: {
       void atlas;
