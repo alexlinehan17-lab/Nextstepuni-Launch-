@@ -1,0 +1,291 @@
+{
+  "at": "2026-11-29T18:44:46.745661+00:00",
+  "ref": "refs/heads/backup/codex-lcvp-source-checks-20261129",
+  "head": "6f1e5ab94e9a7acbf40c13febb0f35f4c5a6364a",
+  "baseSubmittedHead": "bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+  "commits": [
+    {
+      "message": "Verify 2010 LCVP draft and preserve remaining parts failures",
+      "commit": "7c586fb784be5f3dbfa6264b6170cfa2a87cb4dc",
+      "files": 8
+    },
+    {
+      "message": "Correct and verify all 47 asks in the 2012 LCVP draft",
+      "commit": "aeb4c9f4ebb1457631d66c3d057f3520b526bd1e",
+      "files": 17
+    },
+    {
+      "message": "Preserve the 2013 LCVP actual-builder result",
+      "commit": "a7856ca4e59c87ec1ec4ad8f3775deca57653896",
+      "files": 8
+    },
+    {
+      "message": "Document LCVP ledger scope and reproduce deferred cross-coverage",
+      "commit": "6f1e5ab94e9a7acbf40c13febb0f35f4c5a6364a",
+      "files": 10
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2010-corrected-generator-check/README.md",
+      "sha256": "906450fa5faafba8663e8a688895930cad3397d9df5bed4c66f1ebef6f6d3676",
+      "gitBlob": "8d81f6c7129bd26c337c703355bca7be31da860f",
+      "bytes": 776
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2010-corrected-generator-check/candidate-48.json",
+      "sha256": "b48ed952885e89516f8024cea34a44f2e61b301427255191b387dd445d16a5be",
+      "gitBlob": "e43e49334052ad55b4d127518c6b6d8d3bd90316",
+      "bytes": 225797
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2010-corrected-generator-check/expected-paper-bindings.json",
+      "sha256": "e291adef413a3de91c211cb62274bb1bf582b9c82d8099347065f793fb94198d",
+      "gitBlob": "41326b000da409622e8f2b85256cf6e3102928f8",
+      "bytes": 138
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2010-corrected-generator-check/generator-result.json",
+      "sha256": "d69dfd3e26dd08c823c3c81a738ee31d5b8026801b067325715b083e4a56f544",
+      "gitBlob": "2ae7059bd7bfd72d583d97f973bdae9d438333f3",
+      "bytes": 8490
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2010-corrected-generator-check/generator.stderr.log",
+      "sha256": "703d06a91bbe60e0e82352b4576f612b8cd3f6867761aed27af9c0a5cf4b71d7",
+      "gitBlob": "66cdf4c29acfcd51ade64298249a27d782a5f3d1",
+      "bytes": 393
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2010-corrected-generator-check/generator.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2010-corrected-generator-check/input-copy-proof.json",
+      "sha256": "d3a75393c8548b66d3c35009fe66009967f33323b25ffd63c030d7fa0234ac63",
+      "gitBlob": "e54b35d26b46b8b5650bce27596d707f17250704",
+      "bytes": 762
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2010-corrected-generator-check/launcher.log",
+      "sha256": "574d91ddc9d6f72c2fe10f3250628f6b6216ba553a334e101de0d996fbe32b6a",
+      "gitBlob": "d715763e36335f15ef9186a634dc23cdadecf65d",
+      "bytes": 882
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-generator-check/README.md",
+      "sha256": "ea4dafa82ed4bd7339495dfb4f9aca3664354bf77e6a6d123b660ebe0e41d65e",
+      "gitBlob": "acc1ab080e17f4cc31a0b519176cc3c98afe3491",
+      "bytes": 485
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-generator-check/candidate-47.json",
+      "sha256": "c3790d702477748be6a877a01f0e7bdb788671274aa762f208ee7ba8da2a69b9",
+      "gitBlob": "efcbb7d3bf0000e2bff717939676b2924297f93d",
+      "bytes": 168899
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-generator-check/expected-paper-bindings.json",
+      "sha256": "ecb6710ea3a63ae190a1af29e3e05cc4a629780a112081f157b61739606044af",
+      "gitBlob": "21dadfb29af8a2507c16e3b6c248c33a9ea5b070",
+      "bytes": 138
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-generator-check/generator-result.json",
+      "sha256": "b836731d2be2121eb946e16603fb3c9770e6df729e2ed29ce0a721bfe49f4a3f",
+      "gitBlob": "a01c91f4d7489de4ce4f80a3d8d2ee04b58555fa",
+      "bytes": 9015
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-generator-check/generator.stderr.log",
+      "sha256": "deac831b2978d0c157b5f12b272fcc67e7d706e6b4b7d3750a746647e1bb1985",
+      "gitBlob": "6cfc0a972c9b39661ca5dbcecffb7ca2a310c5d9",
+      "bytes": 669
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-generator-check/generator.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-generator-check/input-copy-proof.json",
+      "sha256": "31feb80aa9b0fb890eb3553b1003a678385005fe337eb601eb4ebc582c946798",
+      "gitBlob": "44b522bb65d3036322fece0ffda997c01050bcd6",
+      "bytes": 762
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-generator-check/launcher.log",
+      "sha256": "9d2f116bfeac82fb2815e4d0427bc7b787193a28c8847e8c71f296a3b0813366",
+      "gitBlob": "85ec1e32fe6fdee5cfe4d45bd214c992ab68b5b5",
+      "bytes": 1160
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-reference-correction/README.md",
+      "sha256": "db5fb5025bfd052a55fa8729a7c952d6fa28eaa4c978b43efc58ec999e4786a6",
+      "gitBlob": "d9dbe27ce1d5fbe8944675b155d1afe1b45ecf20",
+      "bytes": 1387
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-reference-correction/candidate-47.json",
+      "sha256": "a7e84b8a020702628d81ed7aca05d341b7ebdeab0c3a830066ef664af08d9d1d",
+      "gitBlob": "36fe321a3f69bf1682a52d601c77b4d3ee5ea70f",
+      "bytes": 169048
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-reference-correction/expected-paper-bindings.json",
+      "sha256": "ecb6710ea3a63ae190a1af29e3e05cc4a629780a112081f157b61739606044af",
+      "gitBlob": "21dadfb29af8a2507c16e3b6c248c33a9ea5b070",
+      "bytes": 138
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-reference-correction/generated-47.json",
+      "sha256": "c9d41757fa35869d5169ca70ff045cd737c42e84e17e59af643a22ffcd8bfb86",
+      "gitBlob": "e4f94a3903f3213ea1fe5b1c88aa568d9759b45e",
+      "bytes": 188942
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-reference-correction/generator-result.json",
+      "sha256": "1042a6664f527c522fe10e8b8daad87e3e4110d7c4e652f423115c31695ec675",
+      "gitBlob": "e8412a257f68653b62db434166b3d460c9dfbad4",
+      "bytes": 8668
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-reference-correction/generator.stderr.log",
+      "sha256": "18f5bfe59bc38808f06b626f5210ebab224d49270fdbd3041a6d5f21e7390a07",
+      "gitBlob": "1bddfc18069ce256a4204363295d811fb7de7330",
+      "bytes": 170
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-reference-correction/generator.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-reference-correction/original-47-draft.json",
+      "sha256": "c3790d702477748be6a877a01f0e7bdb788671274aa762f208ee7ba8da2a69b9",
+      "gitBlob": "efcbb7d3bf0000e2bff717939676b2924297f93d",
+      "bytes": 168899
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2012-reference-correction/reference-correction.json",
+      "sha256": "7cd74b44348c461d5ff7e94e19c4568485d33057fe318b28bab4c73d0bf86e64",
+      "gitBlob": "ee8e0be6f9f8f8d0fcdd3bc48a308636cdb8ff38",
+      "bytes": 1982
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2013-generator-check/README.md",
+      "sha256": "91732cfef9eb73789b55842774dce0ed3bab71fbe3a2fd1288d43e223290d2bf",
+      "gitBlob": "209bf470ad6b0d378c79252e704ada378c6374aa",
+      "bytes": 573
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2013-generator-check/candidate-41.json",
+      "sha256": "b8bc53100661798bdc5b01af2793c43ddd3a7c68123b09f778450e21b2d753ad",
+      "gitBlob": "ad9ca10c491e632607db64fbc7f4c8711cbe40a1",
+      "bytes": 143605
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2013-generator-check/expected-paper-bindings.json",
+      "sha256": "282f021be8d1eb8b044065062d53cd6c1eff81d82262dcdf21ebb6ffd52625d8",
+      "gitBlob": "a3dd01aae6233a868d39042793c77a1159223a08",
+      "bytes": 138
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2013-generator-check/generator-result.json",
+      "sha256": "93b811d751e0bb332a7013dae85a398aaf8afd4aa11b38f30e676758b17ced85",
+      "gitBlob": "3ded49f2b521c82eccbcfd11a00d2e91194c4c7e",
+      "bytes": 8117
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2013-generator-check/generator.stderr.log",
+      "sha256": "70e70c3e6a4686681783c0f05ed7b0fa0fef66acd06710dc43d125e2366546c2",
+      "gitBlob": "dda328925254fab4fa709e9c99f899026a3948dd",
+      "bytes": 226
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2013-generator-check/generator.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2013-generator-check/input-copy-proof.json",
+      "sha256": "ec223c80544ddcd77b617aede115a6f0fdcd1723bdea55abd08131944065c913",
+      "gitBlob": "133361226f7a78a84c74d0f51e70fde4bfaf6caf",
+      "bytes": 762
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/2013-generator-check/launcher.log",
+      "sha256": "6de3e001518588afb9aeb6b4e15ce105ecf9807b5dba4e228676eb01b5592512",
+      "gitBlob": "78d5cd985e1155e02be29f63a4cf2932d9610c17",
+      "bytes": 709
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/ledger-repair-review/README.md",
+      "sha256": "71af82cadefab4369fe306a90a8ab676c2c0b031ed6f267c3c56486bb94b1133",
+      "gitBlob": "383d180f10c4c3eaecbc760a5b5d6f5c104c2142",
+      "bytes": 2717
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/ledger-repair-review/current-census-lcvp.txt",
+      "sha256": "b6e03f01832f4d16c26f0f0815510e16285cc9443f4a5a6c1a16d61431c7de60",
+      "gitBlob": "2def83ad84cda0208606c51c334f8ce0dec0a9eb",
+      "bytes": 5843
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/ledger-repair-review/current-deferred-routing.txt",
+      "sha256": "b65e3ef63e43610a06430d4cd3e2f8428fe21c67ff4d588c89d3cb74191f9f39",
+      "gitBlob": "826912fdc39a4e8491fc19f07d534a0459297f4d",
+      "bytes": 3891
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/ledger-repair-review/deferred-cross-coverage-result.json",
+      "sha256": "a1f71bc781edf2141a1f00f7108dcdc6af1eb2beaf95fb03d49322427b377190",
+      "gitBlob": "297f43c1980d6807f19b0886ee8d7a2ab3c25ef1",
+      "bytes": 8056
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/ledger-repair-review/measurement-comparison.json",
+      "sha256": "bc1a6c71720145aeb0525198ae2f5504d1364bf77d4cac9483d393d3ffe5eae0",
+      "gitBlob": "47e47bb476ccc14b0ce4b4f4775116a23ab31cbc",
+      "bytes": 4614
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/ledger-repair-review/reproduce-deferred-ledger.py",
+      "sha256": "f4888d809884428c3e04d54cc8ac733ecbe7e53d3ff118d00416d0996272c4d9",
+      "gitBlob": "a92f167f3d0fff38772d568edf67a1d4841219e5",
+      "bytes": 2269
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/post-refresh-complete-input-index/README.md",
+      "sha256": "b8d41830869cd814b6a6d47d1078593e9db84e4175e117e5547b161eafab462f",
+      "gitBlob": "ef8ab6655251952cf89cf807da881bab63e9a057",
+      "bytes": 773
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/post-refresh-complete-input-index/candidate-905-review-only.json",
+      "sha256": "f5c9b696d28c79df2176dbe317c771df5a0f929a82eb769d5374d2053e27e1c9",
+      "gitBlob": "37719f6c3f6363f995bfd4dff964252af1c6d517",
+      "bytes": 3137924
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/post-refresh-complete-input-index/input-index.json",
+      "sha256": "d72ccd82edc83df680113b0674cf9d0ac5cb77d3056c77ffa923bc88fbb632ab",
+      "gitBlob": "abb35bdcd1dbacd493f85728e466984eb18ab612",
+      "bytes": 32901
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/lcvp-resume-20261129/post-refresh-checkpoint.json",
+      "sha256": "c94ba8e4a33e1bbffcbc348a242a9ece87e05389d84db19c67fc64a86bfdf4bd",
+      "gitBlob": "ecd051ebde17e6c1352063b6aefd86590b533b7d",
+      "bytes": 784
+    }
+  ],
+  "applicationTreeChanged": false,
+  "submittedHeadChanged": false,
+  "remoteVerified": true
+}
