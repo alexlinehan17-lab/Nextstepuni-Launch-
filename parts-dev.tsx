@@ -317,6 +317,7 @@ function OverSection() {
         </Line>
         <Line>
           <Button onClick={() => setOpen('bare')}>Bare sheet (the quick tour)</Button>
+          <Button onClick={() => setOpen('grab')}>Bare sheet with its handle (a milestone)</Button>
           <Button onClick={() => setOpen('plain')}>Plain sheet (Finish for now)</Button>
           <Button onClick={() => setOpen('card')}>Sheet with its own headline (a tile's card)</Button>
           <Button onClick={() => setOpen('notes')}>Sheet with its title at the left and a status (a module's Notes)</Button>
@@ -350,6 +351,12 @@ function OverSection() {
         <p className="t-label text-ink-muted">Quick tour · 1 of 3</p>
         <h3 className="t-heading text-ink-primary">Your lessons live here</h3>
         <p className="t-sub">A bare sheet carries its own words and its own way out: no handle, no header. On a laptop the same words sit in a popover (.ui-pop) beside what they point at.</p>
+      </Sheet>
+      <Sheet open={open === 'grab'} bare grab title="Milestone: 7-day streak" onClose={close}
+        footer={<div className="ui-pair"><Button size="lg" onClick={close}>Share card</Button><Button kind="main" size="lg" onClick={close}>Nice</Button></div>}>
+        <p className="t-label text-ink-muted">Milestone reached</p>
+        <h3 className="t-heading text-ink-primary">7-day streak</h3>
+        <p className="t-sub">A bare sheet that keeps its handle (grab): no header, its own words and buttons; a swipe down closes it.</p>
       </Sheet>
       <Sheet open={open === 'plain'} plain title="Finish for now?" onClose={close}
         footer={<><Button kind="main" size="lg" block arrow="forward" onClick={close}>End and keep 17 min</Button><Button size="lg" block onClick={close}>Keep studying</Button><TextButton tone="danger" onClick={close}>Discard without saving</TextButton></>}>

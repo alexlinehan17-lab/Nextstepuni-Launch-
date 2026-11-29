@@ -9,12 +9,15 @@
  * gamey.
  */
 
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useReducedMotion } from '../Motion';
 import { downloadMilestoneCard, type Milestone } from './milestones';
 import { Sheet } from '../ui/Sheet';
 import { Button } from '../ui/Button';
 import { FramePortal } from '../ui/Frame';
+import StarCrewArtwork from '../StarCrewArtwork';
+import { useLoadingCrew } from '../../contexts/LoadingCrewContext';
+import { resolveLoadingCrew } from '../../utils/loadingCrew';
 
 /** The burst in the system's colours: ink, and green for something done (no orange on a
  *  passing effect). Read from the tokens so it follows the theme. */
@@ -34,6 +37,11 @@ interface Props {
 const MilestoneCelebration: React.FC<Props> = ({ milestone, dateIso, onClose }) => {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const reduceMotion = useReducedMotion();
+  // The student's own Star Crew character where the emoji was (Alex, 29 Nov 2026), chosen as the loading
+  // screen chooses it: their avatar, or for an old picture avatar the same drawn member of the crew.
+  const crewContext = useLoadingCrew();
+  const [localDraw] = useState(Math.random);
+  const crew = resolveLoadingCrew('personal', crewContext?.avatar, crewContext?.draw ?? localDraw);
 
   useEffect(() => {
     if (reduceMotion) return;
@@ -77,18 +85,19 @@ const MilestoneCelebration: React.FC<Props> = ({ milestone, dateIso, onClose }) 
     return () => cancelAnimationFrame(raf);
   }, [reduceMotion, milestone.id]);
 
-  // The shared Sheet (from the bottom on a phone): its own words and its own way out, Share card
-  // and Nice. The burst falls once over the top, then is gone; it never takes a tap.
+  // The shared Sheet (from the bottom on a phone, with its handle): the student's character, its own
+  // words and its own way out, Share card and Nice. The burst falls once over the top, then is gone; it never takes a tap.
   return (
     <>
       <FramePortal><canvas ref={canvasRef} className="frame-takeover pt-milestone-burst" aria-hidden /></FramePortal>
-      <Sheet open bare title={`Milestone: ${milestone.title}`} onClose={onClose} className="pt-milestone"
+      <Sheet open bare grab title={`Milestone: ${milestone.title}`} onClose={onClose} className="pt-milestone"
         footer={
           <div className="ui-pair">
             <Button size="lg" onClick={() => downloadMilestoneCard(milestone, dateIso)}>Share card</Button>
             <Button kind="main" size="lg" onClick={onClose}>Nice</Button>
           </div>
         }>
+        <StarCrewArtwork artwork={crew} className="pt-milestone-crew" loading="eager" transparentBackground />
         <p className="t-label pt-milestone-label">Milestone reached</p>
         <h2 className="t-title pt-milestone-title">{milestone.title}</h2>
         <p className="t-sub">{milestone.blurb}</p>

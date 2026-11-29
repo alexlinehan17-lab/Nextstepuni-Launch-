@@ -124,3 +124,11 @@
 .pt-milestone .ui-sheet-body > :is(p, h2) { margin: 0; }
 .pt-milestone-label { color: var(--ink-muted); }
 .pt-milestone-title { color: var(--ink-primary); }
+/* The celebration as agreed (before-building, 1): the handle, then the student's Star Crew character bare at
+   120px, its own left edge on the margin like the words (the figure's frame leaves 24px of air at its left),
+   the label 8px over the title, the line 8px under it, the buttons 24px below. */
+.pt-milestone .ui-sheet-body { gap: 0; padding-top: var(--space-4); }
+.pt-milestone .pt-milestone-crew.star-crew-avatar { display: block; flex: none; width: 120px; height: 120px; margin: 0 0 var(--space-1) calc(-1 * var(--space-6)); border: 0; border-radius: 0; background: transparent; box-shadow: none; mix-blend-mode: normal; }
+.pt-milestone .ui-sheet-body > .pt-milestone-label { margin-bottom: var(--space-2); }
+.pt-milestone .ui-sheet-body > .pt-milestone-title { margin-bottom: var(--space-2); }
+.pt-milestone .ui-sheet-foot { padding-top: var(--space-6); }

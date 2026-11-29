@@ -540,6 +540,8 @@ html[data-message-room] .ui-sheet-foot { padding-top: calc(var(--message-room, 0
 .ui-sheet--bare { --frame-pad-bottom: var(--space-3); padding-top: var(--space-6); }
 .ui-sheet--bare .ui-sheet-body { gap: var(--space-2); padding-top: 0; }
 .ui-sheet--bare .ui-sheet-foot { padding-top: var(--space-5); }
+/* A bare sheet that keeps its handle (the milestone celebration): the handle where every sheet has it. */
+.ui-sheet--bare.ui-sheet--grab { padding-top: var(--space-2); }
 /* A pair of buttons the same size side by side (Skip and Next). */
 .ui-pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); }
 .ui-pair > .ui-btn { width: 100%; }

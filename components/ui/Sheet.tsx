@@ -92,6 +92,9 @@ export interface SheetProps {
    *  quick tour: Skip and Next): no handle, no header, no swipe. `title` is
    *  then its accessible name only. Escape still calls onClose. */
   bare?: boolean;
+  /** With `bare`: the sheet keeps its handle, and a swipe down closes it, but still has no header
+   *  (the milestone celebration: its words and its own buttons under the handle). Default false. */
+  grab?: boolean;
   /** false: the caller dims the page itself (the quick tour leaves a hole
    *  round what it points at), so the sheet paints no scrim of its own. */
   dim?: boolean;
@@ -111,7 +114,7 @@ export interface SheetProps {
   className?: string;
 }
 
-export function Sheet({ open, onClose, title, titleSize = 'heading', hideTitle = false, save, footer, children, closeLabel = 'Close', art, meta, bare = false, dim = true, plain = false, status, actions, titleAlign = 'center', className = '' }: SheetProps) {
+export function Sheet({ open, onClose, title, titleSize = 'heading', hideTitle = false, save, footer, children, closeLabel = 'Close', art, meta, bare = false, grab = false, dim = true, plain = false, status, actions, titleAlign = 'center', className = '' }: SheetProps) {
   const lead = art !== undefined || meta !== undefined;
   const phase = usePresence(open, SHEET_LEAVE_MS);
   const panel = useRef<HTMLDivElement>(null);
@@ -148,7 +151,8 @@ export function Sheet({ open, onClose, title, titleSize = 'heading', hideTitle =
       >
         {dim ? <div className="ui-scrim" aria-hidden="true" onClick={onClose} /> : null}
         <div ref={panel} role="dialog" aria-modal="true" aria-labelledby={bare ? undefined : titleId} aria-label={bare && typeof title === 'string' ? title : undefined}
-          tabIndex={-1} className={`ui-sheet frame-sheet${bare ? ' ui-sheet--bare' : ''} ${className}`.trim()}>
+          tabIndex={-1} className={`ui-sheet frame-sheet${bare ? ' ui-sheet--bare' : ''}${bare && grab ? ' ui-sheet--grab' : ''} ${className}`.trim()}>
+          {bare && grab ? <div className="ui-sheet-drag" {...dragHandlers}><span className="ui-sheet-grab" aria-hidden="true" /></div> : null}
           {bare ? null : <div className="ui-sheet-drag" {...dragHandlers}>
             <span className="ui-sheet-grab" aria-hidden="true" />
             {plain ? (
