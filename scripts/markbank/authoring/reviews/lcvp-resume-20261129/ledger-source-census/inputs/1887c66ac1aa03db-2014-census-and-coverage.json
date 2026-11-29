@@ -1,0 +1,683 @@
+{
+  "status": "preflight-change-required",
+  "printedLeafLabels": 39,
+  "asksCountedFromPaperAndScheme": 40,
+  "preparedCards": 39,
+  "asksWhoseTextIsPresent": 40,
+  "correctOneAskCards": 38,
+  "bundledCardsNeedingSplit": 1,
+  "asksWithoutText": 0,
+  "noAnswerNoticesNeeded": 0,
+  "offeredPracticeMarks": 210,
+  "candidateWrittenMarks": 160,
+  "sections": {
+    "A": {
+      "asks": 8,
+      "marks": 30
+    },
+    "B": {
+      "asks": 5,
+      "marks": 30
+    },
+    "C": {
+      "asks": 27,
+      "marks": 150
+    }
+  },
+  "visualScope": {
+    "paperPagesSeen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "schemePagesSeen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "companionCasePagesSeen": [
+      1,
+      2
+    ]
+  },
+  "paperInventoryNotes": [
+    "Paper page 13 repeats Section C questions and adds no asks.",
+    "All six optional Section C questions count for practice. The candidate answers four in the examination.",
+    "C1(c), C2(a), C2(c), C4(c), C5(a), C6(a), C6(c) and C6(d) retain coherent name-and-explanation profiles or paired comparisons; their component marks are not independent questions.",
+    "C4(d) differs: a general definition and applied types are two distinct printed sentences, with separate scheme allocations."
+  ],
+  "ledger": [
+    {
+      "paperLeaf": "A1",
+      "paperPages": [
+        3
+      ],
+      "schemePages": [
+        4
+      ],
+      "preparedCardId": "lcvp-2014-cl-a1",
+      "printedMarks": 2,
+      "printedAllocation": "2",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "What competition has Aoife and her classmates entered?",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "A2",
+      "paperPages": [
+        3
+      ],
+      "schemePages": [
+        4
+      ],
+      "preparedCardId": "lcvp-2014-cl-a2",
+      "printedMarks": 2,
+      "printedAllocation": "2 × 1",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Explain why Aoife’s class decided to speak to the students who entered the competition last year.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "A3",
+      "paperPages": [
+        3
+      ],
+      "schemePages": [
+        4
+      ],
+      "preparedCardId": "lcvp-2014-cl-a3",
+      "printedMarks": 2,
+      "printedAllocation": "2 × 1",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Describe how Aoife prepared for the presentation.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "A4",
+      "paperPages": [
+        4
+      ],
+      "schemePages": [
+        4
+      ],
+      "preparedCardId": "lcvp-2014-cl-a4",
+      "printedMarks": 4,
+      "printedAllocation": "4 × 1",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Outline how the class intends to successfully complete such a costly project.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "A5",
+      "paperPages": [
+        4,
+        5
+      ],
+      "schemePages": [
+        4
+      ],
+      "preparedCardId": "lcvp-2014-cl-a5",
+      "printedMarks": 4,
+      "printedAllocation": "4 × 1",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Explain how the class can ensure that their charity shop appeals to teenagers and young people.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "A6",
+      "paperPages": [
+        5
+      ],
+      "schemePages": [
+        5
+      ],
+      "preparedCardId": "lcvp-2014-cl-a6",
+      "printedMarks": 4,
+      "printedAllocation": "2 × 2 (0/2)",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Describe two planning skills demonstrated by Aoife and her classmates.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "A7",
+      "paperPages": [
+        6
+      ],
+      "schemePages": [
+        5
+      ],
+      "preparedCardId": "lcvp-2014-cl-a7",
+      "printedMarks": 6,
+      "printedAllocation": "3 × 2 (0/2)",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "How did the judges react to Aoife’s presentation?",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "A8",
+      "paperPages": [
+        7
+      ],
+      "schemePages": [
+        5
+      ],
+      "preparedCardId": "lcvp-2014-cl-a8",
+      "printedMarks": 6,
+      "printedAllocation": "6 × 1",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Describe how the project should be evaluated by the class.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "B1",
+      "paperPages": [
+        9
+      ],
+      "schemePages": [
+        6
+      ],
+      "preparedCardId": "lcvp-2014-cl-b1",
+      "printedMarks": 6,
+      "printedAllocation": "3 × 2 (1+1)",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Outline three reasons why visitors might come to Corobawn.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "B2I",
+      "paperPages": [
+        10,
+        11
+      ],
+      "schemePages": [
+        6
+      ],
+      "preparedCardId": "lcvp-2014-cl-b2i",
+      "printedMarks": 8,
+      "printedAllocation": "4 × 2 (1+1)",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Explain why the festival committee decided to carry out a survey of visitors to the town in 2013.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "B2II",
+      "paperPages": [
+        10,
+        11
+      ],
+      "schemePages": [
+        6
+      ],
+      "preparedCardId": "lcvp-2014-cl-b2ii",
+      "printedMarks": 4,
+      "printedAllocation": "2 × 2 (1+1)",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Outline how local businesses in Corobawn could promote themselves.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "B3I",
+      "paperPages": [
+        11,
+        12
+      ],
+      "schemePages": [
+        7
+      ],
+      "preparedCardId": "lcvp-2014-cl-b3i",
+      "printedMarks": 8,
+      "printedAllocation": "4 × 2 (1+1)",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Explain how the Corobawn festival committee can ensure that meetings are effective.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "B3II",
+      "paperPages": [
+        11,
+        12
+      ],
+      "schemePages": [
+        7
+      ],
+      "preparedCardId": "lcvp-2014-cl-b3ii",
+      "printedMarks": 4,
+      "printedAllocation": "2 × 2 (1+1)",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Outline the methods the Corobawn festival committee could use to resolve the conflict which has arisen.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C1A",
+      "paperPages": [
+        14
+      ],
+      "schemePages": [
+        8
+      ],
+      "preparedCardId": "lcvp-2014-cl-c1a",
+      "printedMarks": 1,
+      "printedAllocation": "Career title 1",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Name the career you investigated as part of your LCVP Link Modules.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C1B",
+      "paperPages": [
+        14
+      ],
+      "schemePages": [
+        8
+      ],
+      "preparedCardId": "lcvp-2014-cl-c1b",
+      "printedMarks": 6,
+      "printedAllocation": "3 × 2 (1+1)",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "As part of your Career Investigation you interviewed a person working in this career area. Explain how you prepared for this interview.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C1C",
+      "paperPages": [
+        15
+      ],
+      "schemePages": [
+        8
+      ],
+      "preparedCardId": "lcvp-2014-cl-c1c",
+      "printedMarks": 9,
+      "printedAllocation": "3 × (quality/skill 1 + relevance 2 (1+1))",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "State three qualities/skills relevant to this career. Explain the reasons why these qualities/skills are relevant to this career.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C1D",
+      "paperPages": [
+        16
+      ],
+      "schemePages": [
+        8
+      ],
+      "preparedCardId": "lcvp-2014-cl-c1d",
+      "printedMarks": 9,
+      "printedAllocation": "3 × (1 + 2 (0/2))",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Evaluate the different methods of research used in your Career Investigation.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C2A",
+      "paperPages": [
+        17
+      ],
+      "schemePages": [
+        9
+      ],
+      "preparedCardId": "lcvp-2014-cl-c2a",
+      "printedMarks": 2,
+      "printedAllocation": "Business name 1 + work outline 1",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Name the business your LCVP class visited. Outline the type of work carried out by this business.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C2B",
+      "paperPages": [
+        17
+      ],
+      "schemePages": [
+        9
+      ],
+      "preparedCardId": "lcvp-2014-cl-c2b",
+      "printedMarks": 6,
+      "printedAllocation": "3 × 2 (1+1)",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Outline the benefits to an LCVP class of visiting a local business.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C2C",
+      "paperPages": [
+        18
+      ],
+      "schemePages": [
+        9
+      ],
+      "preparedCardId": "lcvp-2014-cl-c2c",
+      "printedMarks": 9,
+      "printedAllocation": "3 × (subject 1 + use 2 (1+1))",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Name three Leaving Certificate subjects, other than the Link Modules, which you are studying. Explain how each subject was useful in the organisation/planning of this visit.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C2D",
+      "paperPages": [
+        19
+      ],
+      "schemePages": [
+        9
+      ],
+      "preparedCardId": "lcvp-2014-cl-c2d",
+      "printedMarks": 8,
+      "printedAllocation": "4 × 2 (1+1)",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Describe the steps the business owner/manager can take to ensure the LCVP student visit is a success.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C3A",
+      "paperPages": [
+        20
+      ],
+      "schemePages": [
+        10
+      ],
+      "preparedCardId": "lcvp-2014-cl-c3a",
+      "printedMarks": 2,
+      "printedAllocation": "Definition 1+1",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Explain what is meant by the term ‘Upskilling’.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C3B",
+      "paperPages": [
+        20
+      ],
+      "schemePages": [
+        10
+      ],
+      "preparedCardId": "lcvp-2014-cl-c3b",
+      "printedMarks": 6,
+      "printedAllocation": "6 × 1",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Outline the reasons why it is important for a worker to engage in upskilling.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C3C",
+      "paperPages": [
+        21
+      ],
+      "schemePages": [
+        10
+      ],
+      "preparedCardId": "lcvp-2014-cl-c3c",
+      "printedMarks": 8,
+      "printedAllocation": "4 × 2 (1+1)",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "‘JobBridge, the National Internship Scheme, provides work experience opportunities for unemployed people’. Explain the benefits for a job seeker of participating in the ‘JobBridge’ scheme.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C3D",
+      "paperPages": [
+        22
+      ],
+      "schemePages": [
+        10
+      ],
+      "preparedCardId": "lcvp-2014-cl-c3d",
+      "printedMarks": 9,
+      "printedAllocation": "3 × (1 + 2 (0/2))",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Describe the ways in which an employer can ensure effective teamwork in his/her organisation.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C4A",
+      "paperPages": [
+        23
+      ],
+      "schemePages": [
+        11
+      ],
+      "preparedCardId": "lcvp-2014-cl-c4a",
+      "printedMarks": 6,
+      "printedAllocation": "Heading 1 + five items × 1; election of officers compulsory",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Draft the agenda for the first meeting held to plan this activity.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C4B",
+      "paperPages": [
+        23
+      ],
+      "schemePages": [
+        11
+      ],
+      "preparedCardId": "lcvp-2014-cl-c4b",
+      "printedMarks": 4,
+      "printedAllocation": "4 × 1",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "An Action Plan will help ensure the success of this activity. Outline the benefits of having an Action Plan for this activity.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C4C",
+      "paperPages": [
+        24
+      ],
+      "schemePages": [
+        11
+      ],
+      "preparedCardId": "lcvp-2014-cl-c4c",
+      "printedMarks": 6,
+      "printedAllocation": "3 × (resource 1 + explanation 1)",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Identify the resources needed to run this activity and outline why each resource is needed.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C4D",
+      "paperPages": [
+        25
+      ],
+      "schemePages": [
+        12
+      ],
+      "preparedCardId": "lcvp-2014-cl-c4d",
+      "printedMarks": 9,
+      "printedAllocation": "Definition 3 × 1; types 3 × 2 (1+1): TWO separately answered asks",
+      "separatelyMarkedAsks": 2,
+      "candidateQuestion": "Explain the term ‘feedback’. In relation to an enterprise activity explain the type of feedback you could expect to receive.",
+      "result": "split-required"
+    },
+    {
+      "paperLeaf": "C5A",
+      "paperPages": [
+        26
+      ],
+      "schemePages": [
+        12
+      ],
+      "preparedCardId": "lcvp-2014-cl-c5a",
+      "printedMarks": 3,
+      "printedAllocation": "Group name 1 + work outline 2 (0/2)",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Name a voluntary group/organisation that operates in your locality. Outline the type of work carried out by this voluntary group/organisation.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C5B",
+      "paperPages": [
+        26
+      ],
+      "schemePages": [
+        12
+      ],
+      "preparedCardId": "lcvp-2014-cl-c5b",
+      "printedMarks": 4,
+      "printedAllocation": "4 × 1",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "A young person wishes to engage in volunteering. Outline the factors must be considered when choosing an organisation to volunteer with.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C5CI",
+      "paperPages": [
+        27
+      ],
+      "schemePages": [
+        13
+      ],
+      "preparedCardId": "lcvp-2014-cl-c5ci",
+      "printedMarks": 2,
+      "printedAllocation": "2 × 1",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Voluntary groups/organisations should carry out a SWOT analysis. Explain why a SWOT analysis is beneficial to a voluntary group/organisation.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C5CII",
+      "paperPages": [
+        27
+      ],
+      "schemePages": [
+        13
+      ],
+      "preparedCardId": "lcvp-2014-cl-c5cii",
+      "printedMarks": 8,
+      "printedAllocation": "Each SWOT category 2 (1+1); no marks for headings; no repeats",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Complete a SWOT analysis of the voluntary group/organisation referred to in part (a).",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C5DI",
+      "paperPages": [
+        28
+      ],
+      "schemePages": [
+        13
+      ],
+      "preparedCardId": "lcvp-2014-cl-c5di",
+      "printedMarks": 4,
+      "printedAllocation": "2 × 2 (1+1)",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Describe two ways a local business can support a voluntary group/organisation in its community.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C5DII",
+      "paperPages": [
+        28
+      ],
+      "schemePages": [
+        13
+      ],
+      "preparedCardId": "lcvp-2014-cl-c5dii",
+      "printedMarks": 4,
+      "printedAllocation": "2 × 2 (1+1)",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Analyse the reasons why a business might support a local voluntary group/organisation.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C6A",
+      "paperPages": [
+        29
+      ],
+      "schemePages": [
+        14
+      ],
+      "preparedCardId": "lcvp-2014-cl-c6a",
+      "printedMarks": 4,
+      "printedAllocation": "4 × 1; each characteristic must be explained",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "State and explain four personal characteristics of an entrepreneur.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C6B",
+      "paperPages": [
+        29
+      ],
+      "schemePages": [
+        14
+      ],
+      "preparedCardId": "lcvp-2014-cl-c6b",
+      "printedMarks": 6,
+      "printedAllocation": "3 × 2 (1+1)",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Discuss three benefits entrepreneurs bring to society.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C6C",
+      "paperPages": [
+        30
+      ],
+      "schemePages": [
+        14
+      ],
+      "preparedCardId": "lcvp-2014-cl-c6c",
+      "printedMarks": 9,
+      "printedAllocation": "3 × (heading 1 + expansion 2 (1+1))",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Describe three possible problems that an entrepreneur may face when starting a business for the first time.",
+      "result": "source-to-card-matched"
+    },
+    {
+      "paperLeaf": "C6D",
+      "paperPages": [
+        31
+      ],
+      "schemePages": [
+        14
+      ],
+      "preparedCardId": "lcvp-2014-cl-c6d",
+      "printedMarks": 6,
+      "printedAllocation": "3 × 2 (1+1) paired contrasts",
+      "separatelyMarkedAsks": 1,
+      "candidateQuestion": "Explain how the role of an entrepreneur differs from that of a manager in a business.",
+      "result": "source-to-card-matched"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "verifiedAt": "2026-11-29T19:09:21.565703+00:00",
+  "sourceAsks": 905,
+  "sittings": 19,
+  "byteExactOriginalEvidenceFiles": 29,
+  "resolvedEvidencePointers": 991,
+  "verifiedOriginalPdfHashes": 42,
+  "distinctProposedBindings": 722,
+  "unboundMultiAskGroups": 88,
+  "unboundAsks": 183,
+  "canonicalBindingsWritten": false,
+  "applicationChanged": false,
+  "russianSubmittedHead": "2534f0161a8059f58b504612efe4beb2e7c44b93",
+  "lcvpSubmittedHead": "bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+}

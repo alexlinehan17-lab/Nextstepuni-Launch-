@@ -1,0 +1,118 @@
+{
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/whole-subject-measurement/current-measurement.json": {
+    "copy": "inputs/812cb68a96706b07-current-measurement.json",
+    "sha256": "812cb68a96706b07a34d90be33d9379a9e893bbc88bc9b179bf25d915bec0ee6"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/2010-main-reading.json": {
+    "copy": "inputs/5f983209d731fb58-2010-main-reading.json",
+    "sha256": "5f983209d731fb58a5d8f47b29d8b7920bb8982b6f1ae09bae46477426713a4d"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2010-independent/first-reading-frozen.json": {
+    "copy": "inputs/5f073d8a16f39fcb-first-reading-frozen.json",
+    "sha256": "5f073d8a16f39fcb6f17082b0959b4cff1b2c8c2706bdb92a253731bfe5202ae"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/2011-main-reading.json": {
+    "copy": "inputs/2b7c733a2564c819-2011-main-reading.json",
+    "sha256": "2b7c733a2564c8198a42e58d721ab7b3084d50d28f5d1161000f257a35fb0f41"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2011-independent/first-reading-frozen.json": {
+    "copy": "inputs/42c2a2e90dfc72d5-first-reading-frozen.json",
+    "sha256": "42c2a2e90dfc72d57812a81af3fcbca346c8f9132c9f2fbeda1c8e42b54695f0"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/2012-main-reading.json": {
+    "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+    "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2012-independent/first-reading-frozen.json": {
+    "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+    "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/2013-main-reading.json": {
+    "copy": "inputs/80ecb3b60830b645-2013-main-reading.json",
+    "sha256": "80ecb3b60830b645ade932eb1cb502339bc025618dcbd2bdbdfa1fb1f28299cb"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2013-source-reading/source-preflight.json": {
+    "copy": "inputs/dc3b2d82ca8fe7a5-source-preflight.json",
+    "sha256": "dc3b2d82ca8fe7a527b67c0d9c6502427dd601d97b02ac06605f2bc55970725f"
+  },
+  "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/scripts/markbank/authoring/lcvp/2014-release-evidence.json": {
+    "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+    "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-release-preflight/2014-census-and-coverage.json": {
+    "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+    "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/whole-subject-measurement/earlier-full-readings/2015/census-root-frozen.json": {
+    "copy": "inputs/bb9ba5f30d8bac12-census-root-frozen.json",
+    "sha256": "bb9ba5f30d8bac126c2acd7ff6dcec711359b6579fad9cf59ca0f19b8abc6533"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/whole-subject-measurement/earlier-full-readings/2016/census-root-frozen.json": {
+    "copy": "inputs/8dbcb66cefabf547-census-root-frozen.json",
+    "sha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/whole-subject-measurement/earlier-full-readings/2017/census-root-frozen.json": {
+    "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+    "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/whole-subject-measurement/earlier-full-readings/2018/census-root-frozen.json": {
+    "copy": "inputs/6e6c58634a8e1421-census-root-frozen.json",
+    "sha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/whole-subject-measurement/earlier-full-readings/2019/census-root-frozen.json": {
+    "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+    "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/whole-subject-measurement/earlier-full-readings/2020/census-root-frozen.json": {
+    "copy": "inputs/394001c6181ceed6-census-root-frozen.json",
+    "sha256": "394001c6181ceed6177296dc7e0b99b4ed19a56e706f9f3d2237184e31c1c467"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/whole-subject-measurement/earlier-full-readings/2021/census-root-frozen.json": {
+    "copy": "inputs/f36016f57f6eebcb-census-root-frozen.json",
+    "sha256": "f36016f57f6eebcb0adebe38f7975129b792f3d7a93f0826ac69712112b71448"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/whole-subject-measurement/earlier-full-readings/2022/census-root-frozen.json": {
+    "copy": "inputs/d6081dfdd7f18083-census-root-frozen.json",
+    "sha256": "d6081dfdd7f18083f5f1d47c05692df9e0ae92bda1a4a92c13f595fe83413696"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/2022-deferred-reading.json": {
+    "copy": "inputs/a9c841e9b5d386f6-2022-deferred-reading.json",
+    "sha256": "a9c841e9b5d386f69547bf31ce240a9fb733c1f618f761892f9b67fa43b5c260"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2022-deferred-independent/first-reading-frozen.json": {
+    "copy": "inputs/51777ecc8f8639b7-first-reading-frozen.json",
+    "sha256": "51777ecc8f8639b740218dc456db40a63ddfef70655484498bd98c1bf98e8ac5"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/2023-june-boundary-review/source-boundary-review.json": {
+    "copy": "inputs/81872174c4d89974-source-boundary-review.json",
+    "sha256": "81872174c4d8997474f378b95aa76a3d18b5351f19d92df07a7465e56e8d1ca0"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/2023-june-boundary-review/census-root-frozen.json": {
+    "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+    "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/2023-deferred-reading.json": {
+    "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+    "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2023-deferred-independent/first-reading-frozen.json": {
+    "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+    "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/whole-subject-measurement/earlier-full-readings/2024/census-root-frozen.json": {
+    "copy": "inputs/147a0e3b2dc6f6b4-census-root-frozen.json",
+    "sha256": "147a0e3b2dc6f6b4982400b68f5b92ced3a7ebeed42d7cb498476fe0eec0658f"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/2025-june-boundary-review/source-boundary-review.json": {
+    "copy": "inputs/52dfd9cb5a6bd813-source-boundary-review.json",
+    "sha256": "52dfd9cb5a6bd813fe4ebd59f60c1c138329ea26f7826f169eb03707666f4ac2"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/2025-june-boundary-review/census-root-frozen.json": {
+    "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+    "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d"
+  },
+  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/whole-subject-measurement/earlier-full-readings/2026/census-root-frozen.json": {
+    "copy": "inputs/5d76756b2d1263f1-census-root-frozen.json",
+    "sha256": "5d76756b2d1263f198ff6211115bbe726b1dd577053f215a34c65f064a3f5797"
+  }
+}

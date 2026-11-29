@@ -1,0 +1,247 @@
+{
+  "status": "Review-only paper-derived census for coordinator item 10",
+  "asks": 905,
+  "sittings": [
+    {
+      "sitting": "2010-main",
+      "asks": 48,
+      "offeredMarks": 210,
+      "sections": {
+        "A": 8,
+        "B": 10,
+        "C": 30
+      },
+      "file": "sittings/2010-main.json",
+      "sha256": "7e002fbd677f1fd7f893e75b9b374ada64ea43dbd4b32cffabdc484ef264cd48"
+    },
+    {
+      "sitting": "2011-main",
+      "asks": 45,
+      "offeredMarks": 210,
+      "sections": {
+        "A": 9,
+        "B": 6,
+        "C": 30
+      },
+      "file": "sittings/2011-main.json",
+      "sha256": "4573170a45fd58ab6d9dcd1244959ab1363328664ec4b079860cf7d453bb2dd5"
+    },
+    {
+      "sitting": "2012-main",
+      "asks": 47,
+      "offeredMarks": 210,
+      "sections": {
+        "A": 8,
+        "B": 7,
+        "C": 32
+      },
+      "file": "sittings/2012-main.json",
+      "sha256": "d215e69b38f072017995f4f49e6d04f4f960b16a91c4f1a0a9eac85c02ab409a"
+    },
+    {
+      "sitting": "2013-main",
+      "asks": 41,
+      "offeredMarks": 210,
+      "sections": {
+        "A": 8,
+        "B": 6,
+        "C": 27
+      },
+      "file": "sittings/2013-main.json",
+      "sha256": "f3ffac0b60eff589100c1d669c16236d24952dc62a416e170ee7822ea0088ac6"
+    },
+    {
+      "sitting": "2014-main",
+      "asks": 45,
+      "offeredMarks": 210,
+      "sections": {
+        "A": 8,
+        "B": 5,
+        "C": 32
+      },
+      "file": "sittings/2014-main.json",
+      "sha256": "9f9d86293add929a92778be9ff8c5ace07a51059e0fa29246282d2881463f035"
+    },
+    {
+      "sitting": "2015-main",
+      "asks": 47,
+      "offeredMarks": 210,
+      "sections": {
+        "A": 10,
+        "B": 6,
+        "C": 31
+      },
+      "file": "sittings/2015-main.json",
+      "sha256": "8bdef6e5099ca382fe9a521220cf3de1550209594c4dcdc8f86797260df2b713"
+    },
+    {
+      "sitting": "2016-main",
+      "asks": 44,
+      "offeredMarks": 210,
+      "sections": {
+        "A": 8,
+        "B": 7,
+        "C": 29
+      },
+      "file": "sittings/2016-main.json",
+      "sha256": "a253a067e0f20f1c30f03499bac2520d44058ea4bb21d6bfec38cf2afd3f13ad"
+    },
+    {
+      "sitting": "2017-main",
+      "asks": 43,
+      "offeredMarks": 210,
+      "sections": {
+        "A": 9,
+        "B": 6,
+        "C": 28
+      },
+      "file": "sittings/2017-main.json",
+      "sha256": "5f705cf65254cee2d572e5b845f6ebef2816dcd3a1fc60e0b8196e64531517c3"
+    },
+    {
+      "sitting": "2018-main",
+      "asks": 48,
+      "offeredMarks": 210,
+      "sections": {
+        "A": 9,
+        "B": 6,
+        "C": 33
+      },
+      "file": "sittings/2018-main.json",
+      "sha256": "38976bce732b737803d2052f830ec6cb77d6fda5fe174b94451f67b45424d965"
+    },
+    {
+      "sitting": "2019-main",
+      "asks": 49,
+      "offeredMarks": 210,
+      "sections": {
+        "A": 9,
+        "B": 7,
+        "C": 33
+      },
+      "file": "sittings/2019-main.json",
+      "sha256": "ae50077f09c6a729d49c3d3bc9bc3294727206998d6cc8daf6eadd5e7fc53a45"
+    },
+    {
+      "sitting": "2020-main",
+      "asks": 47,
+      "offeredMarks": 210,
+      "sections": {
+        "A": 11,
+        "B": 5,
+        "C": 31
+      },
+      "file": "sittings/2020-main.json",
+      "sha256": "5d476a798517ca653e7716e66f2143427cd49719353550f8e7fcdef748c6433b"
+    },
+    {
+      "sitting": "2021-main",
+      "asks": 49,
+      "offeredMarks": 230,
+      "sections": {
+        "A": 11,
+        "B": 6,
+        "C": 32
+      },
+      "file": "sittings/2021-main.json",
+      "sha256": "092daf9c74b48e8c13b505454898e85c1f51b50db54be78e7e6ca0b3acd8f5f4"
+    },
+    {
+      "sitting": "2022-main",
+      "asks": 49,
+      "offeredMarks": 230,
+      "sections": {
+        "A": 8,
+        "B": 8,
+        "C": 33
+      },
+      "file": "sittings/2022-main.json",
+      "sha256": "22d0af7ae72001a77138ef477a0c574941566af86c6b3de9b60b5bc14085fadf"
+    },
+    {
+      "sitting": "2022-deferred",
+      "asks": 48,
+      "offeredMarks": 230,
+      "sections": {
+        "A": 8,
+        "B": 7,
+        "C": 33
+      },
+      "file": "sittings/2022-deferred.json",
+      "sha256": "8da916d8a54f329dc0a84f69d6ea802e2f1145c53f220e247dc5bbe7f3038514"
+    },
+    {
+      "sitting": "2023-main",
+      "asks": 52,
+      "offeredMarks": 235,
+      "sections": {
+        "A": 8,
+        "B": 8,
+        "C": 36
+      },
+      "file": "sittings/2023-main.json",
+      "sha256": "706ff92780189def633c0a7e68345991f6abc8f96c4bf7e0467846a15f153f83"
+    },
+    {
+      "sitting": "2023-deferred",
+      "asks": 52,
+      "offeredMarks": 235,
+      "sections": {
+        "A": 8,
+        "B": 7,
+        "C": 37
+      },
+      "file": "sittings/2023-deferred.json",
+      "sha256": "2d55915e62c223839d06ac0dc75699a53fa5a15c6f316bc92f06b9e09f6e9073"
+    },
+    {
+      "sitting": "2024-main",
+      "asks": 52,
+      "offeredMarks": 235,
+      "sections": {
+        "A": 8,
+        "B": 7,
+        "C": 37
+      },
+      "file": "sittings/2024-main.json",
+      "sha256": "e52a91772f6fb6418298c4c96a61ac3f543998156165b11e209746043c5acb6e"
+    },
+    {
+      "sitting": "2025-main",
+      "asks": 52,
+      "offeredMarks": 235,
+      "sections": {
+        "A": 9,
+        "B": 8,
+        "C": 35
+      },
+      "file": "sittings/2025-main.json",
+      "sha256": "a902ea536a1f94e459035a7223e545d316f3f9d458a20df0c0d0ce5ae6e50289"
+    },
+    {
+      "sitting": "2026-main",
+      "asks": 47,
+      "offeredMarks": 235,
+      "sections": {
+        "A": 8,
+        "B": 7,
+        "C": 32
+      },
+      "file": "sittings/2026-main.json",
+      "sha256": "05703498212bd28f54b7e81635faa14675930c21630c7e575c4a41d3f70ac62b"
+    }
+  ],
+  "juneAsks": 805,
+  "deferredAsks": 100,
+  "originalEvidenceFiles": 29,
+  "originalPdfHashesVerified": 42,
+  "noAuthoredCardRuntimeOrFilingInputRead": true,
+  "applicationChanged": false,
+  "limits": [
+    "No new independent reader or source rereading is claimed.",
+    "Original exposure statements and superseded boundary readings remain in inputs.",
+    "Original PDF hashes are verified locally; no SEC request or recording download.",
+    "Exact source-ask-to-card bindings and negative coverage checks remain to be prepared.",
+    "This does not implement or replace the shared reconciler. Final headings remain separate."
+  ]
+}

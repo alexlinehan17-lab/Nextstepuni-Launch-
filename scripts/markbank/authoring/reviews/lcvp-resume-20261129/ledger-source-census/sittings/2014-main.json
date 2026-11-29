@@ -1,0 +1,1415 @@
+{
+  "status": "Review-only source census; no live-card or filing completion claim",
+  "sitting": "2014-main",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2014/LC462CLP000EV.pdf",
+      "sha256": "0ab57a643775584bec9477d433825260b70cfbd9e39b007a56d678cbaf209d37",
+      "pageCountFromReadingRecord": 32
+    },
+    {
+      "role": "case-supplement",
+      "path": "paper-trail-corpus/exampapers/2014/LC462CLP016EV.pdf",
+      "sha256": "a0e783d3a0b2e1d9d241088edd78223d7346fc4e10866214f0de45cdf5848ff2",
+      "pageCountFromReadingRecord": 2
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2014/LC462CLP000EV.pdf",
+      "sha256": "eb92d0d5926e3af0053800e7ae1c911a4ee6403a201078e1b85d47fbe60b27f8",
+      "pageCountFromReadingRecord": 16
+    }
+  ],
+  "provenance": [
+    "Original paper/scheme census was an informed source-to-draft audit, not a blind reading. Only source fields are used; prepared-card identity, text and coverage fields are ignored. Later 45-ask correction is explicit."
+  ],
+  "count": 45,
+  "offeredMarks": 210,
+  "rows": [
+    {
+      "readingRef": "A1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/0"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "2",
+      "sourceAskId": "lcvp:2014:cl:main:A1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/1"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "2 × 1",
+      "sourceAskId": "lcvp:2014:cl:main:A2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A3",
+      "marks": 2,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/2"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "2 × 1",
+      "sourceAskId": "lcvp:2014:cl:main:A3",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A4",
+      "marks": 4,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/3"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "4 × 1",
+      "sourceAskId": "lcvp:2014:cl:main:A4",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A5",
+      "marks": 4,
+      "paperPhysicalPages": [
+        4,
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/4"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "4 × 1",
+      "sourceAskId": "lcvp:2014:cl:main:A5",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A6",
+      "marks": 4,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/5"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "2 × 2 (0/2)",
+      "sourceAskId": "lcvp:2014:cl:main:A6",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A7",
+      "marks": 6,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/6"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "3 × 2 (0/2)",
+      "sourceAskId": "lcvp:2014:cl:main:A7",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A8",
+      "marks": 6,
+      "paperPhysicalPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/7"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "6 × 1",
+      "sourceAskId": "lcvp:2014:cl:main:A8",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B1",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/8"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "3 × 2 (1+1)",
+      "sourceAskId": "lcvp:2014:cl:main:B1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2I",
+      "marks": 8,
+      "paperPhysicalPages": [
+        10,
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/9"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "4 × 2 (1+1)",
+      "sourceAskId": "lcvp:2014:cl:main:B2i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2II",
+      "marks": 4,
+      "paperPhysicalPages": [
+        10,
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/10"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "2 × 2 (1+1)",
+      "sourceAskId": "lcvp:2014:cl:main:B2ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3I",
+      "marks": 8,
+      "paperPhysicalPages": [
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/11"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "4 × 2 (1+1)",
+      "sourceAskId": "lcvp:2014:cl:main:B3i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3II",
+      "marks": 4,
+      "paperPhysicalPages": [
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/12"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "2 × 2 (1+1)",
+      "sourceAskId": "lcvp:2014:cl:main:B3ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1A",
+      "marks": 1,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/13"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "Career title 1",
+      "sourceAskId": "lcvp:2014:cl:main:C1a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1B",
+      "marks": 6,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/14"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "3 × 2 (1+1)",
+      "sourceAskId": "lcvp:2014:cl:main:C1b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1c.1",
+      "marks": 3,
+      "paperPhysicalPages": [
+        15
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/15"
+        },
+        {
+          "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+          "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+          "pointer": "/correctionReview"
+        }
+      ],
+      "readingNote": "Source review confirms separate printed asks with these scheme allocations.",
+      "printedAllocation": "3 × (quality/skill 1 + relevance 2 (1+1))",
+      "sourceAskId": "lcvp:2014:cl:main:C1c.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1c.2",
+      "marks": 6,
+      "paperPhysicalPages": [
+        15
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/15"
+        },
+        {
+          "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+          "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+          "pointer": "/correctionReview"
+        }
+      ],
+      "readingNote": "Source review confirms separate printed asks with these scheme allocations.",
+      "printedAllocation": "3 × (quality/skill 1 + relevance 2 (1+1))",
+      "sourceAskId": "lcvp:2014:cl:main:C1c.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1D",
+      "marks": 9,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/16"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "3 × (1 + 2 (0/2))",
+      "sourceAskId": "lcvp:2014:cl:main:C1d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2a.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/17"
+        },
+        {
+          "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+          "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+          "pointer": "/correctionReview"
+        }
+      ],
+      "readingNote": "Source review confirms separate printed asks with these scheme allocations.",
+      "printedAllocation": "Business name 1 + work outline 1",
+      "sourceAskId": "lcvp:2014:cl:main:C2a.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2a.2",
+      "marks": 1,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/17"
+        },
+        {
+          "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+          "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+          "pointer": "/correctionReview"
+        }
+      ],
+      "readingNote": "Source review confirms separate printed asks with these scheme allocations.",
+      "printedAllocation": "Business name 1 + work outline 1",
+      "sourceAskId": "lcvp:2014:cl:main:C2a.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2B",
+      "marks": 6,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/18"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "3 × 2 (1+1)",
+      "sourceAskId": "lcvp:2014:cl:main:C2b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2c.1",
+      "marks": 3,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/19"
+        },
+        {
+          "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+          "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+          "pointer": "/correctionReview"
+        }
+      ],
+      "readingNote": "Source review confirms separate printed asks with these scheme allocations.",
+      "printedAllocation": "3 × (subject 1 + use 2 (1+1))",
+      "sourceAskId": "lcvp:2014:cl:main:C2c.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2c.2",
+      "marks": 6,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/19"
+        },
+        {
+          "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+          "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+          "pointer": "/correctionReview"
+        }
+      ],
+      "readingNote": "Source review confirms separate printed asks with these scheme allocations.",
+      "printedAllocation": "3 × (subject 1 + use 2 (1+1))",
+      "sourceAskId": "lcvp:2014:cl:main:C2c.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2D",
+      "marks": 8,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/20"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "4 × 2 (1+1)",
+      "sourceAskId": "lcvp:2014:cl:main:C2d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3A",
+      "marks": 2,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/21"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "Definition 1+1",
+      "sourceAskId": "lcvp:2014:cl:main:C3a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3B",
+      "marks": 6,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/22"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "6 × 1",
+      "sourceAskId": "lcvp:2014:cl:main:C3b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3C",
+      "marks": 8,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/23"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "4 × 2 (1+1)",
+      "sourceAskId": "lcvp:2014:cl:main:C3c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3D",
+      "marks": 9,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/24"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "3 × (1 + 2 (0/2))",
+      "sourceAskId": "lcvp:2014:cl:main:C3d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4A",
+      "marks": 6,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/25"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "Heading 1 + five items × 1; election of officers compulsory",
+      "sourceAskId": "lcvp:2014:cl:main:C4a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4B",
+      "marks": 4,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/26"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "4 × 1",
+      "sourceAskId": "lcvp:2014:cl:main:C4b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4c.1",
+      "marks": 3,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/27"
+        },
+        {
+          "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+          "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+          "pointer": "/correctionReview"
+        }
+      ],
+      "readingNote": "Source review confirms separate printed asks with these scheme allocations.",
+      "printedAllocation": "3 × (resource 1 + explanation 1)",
+      "sourceAskId": "lcvp:2014:cl:main:C4c.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4c.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/27"
+        },
+        {
+          "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+          "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+          "pointer": "/correctionReview"
+        }
+      ],
+      "readingNote": "Source review confirms separate printed asks with these scheme allocations.",
+      "printedAllocation": "3 × (resource 1 + explanation 1)",
+      "sourceAskId": "lcvp:2014:cl:main:C4c.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4d.1",
+      "marks": 3,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/28"
+        },
+        {
+          "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+          "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+          "pointer": "/requiredSplit"
+        }
+      ],
+      "readingNote": "Source review confirms separate printed asks with these scheme allocations.",
+      "printedAllocation": "Definition 3 × 1; types 3 × 2 (1+1): TWO separately answered asks",
+      "sourceAskId": "lcvp:2014:cl:main:C4d.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4d.2",
+      "marks": 6,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/28"
+        },
+        {
+          "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+          "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+          "pointer": "/requiredSplit"
+        }
+      ],
+      "readingNote": "Source review confirms separate printed asks with these scheme allocations.",
+      "printedAllocation": "Definition 3 × 1; types 3 × 2 (1+1): TWO separately answered asks",
+      "sourceAskId": "lcvp:2014:cl:main:C4d.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5a.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/29"
+        },
+        {
+          "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+          "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+          "pointer": "/correctionReview"
+        }
+      ],
+      "readingNote": "Source review confirms separate printed asks with these scheme allocations.",
+      "printedAllocation": "Group name 1 + work outline 2 (0/2)",
+      "sourceAskId": "lcvp:2014:cl:main:C5a.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5a.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/29"
+        },
+        {
+          "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+          "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+          "pointer": "/correctionReview"
+        }
+      ],
+      "readingNote": "Source review confirms separate printed asks with these scheme allocations.",
+      "printedAllocation": "Group name 1 + work outline 2 (0/2)",
+      "sourceAskId": "lcvp:2014:cl:main:C5a.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5B",
+      "marks": 4,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/30"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "4 × 1",
+      "sourceAskId": "lcvp:2014:cl:main:C5b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5CI",
+      "marks": 2,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/31"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "2 × 1",
+      "sourceAskId": "lcvp:2014:cl:main:C5ci",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5CII",
+      "marks": 8,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/32"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "Each SWOT category 2 (1+1); no marks for headings; no repeats",
+      "sourceAskId": "lcvp:2014:cl:main:C5cii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5DI",
+      "marks": 4,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/33"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "2 × 2 (1+1)",
+      "sourceAskId": "lcvp:2014:cl:main:C5di",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5DII",
+      "marks": 4,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/34"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "2 × 2 (1+1)",
+      "sourceAskId": "lcvp:2014:cl:main:C5dii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6A",
+      "marks": 4,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/35"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "4 × 1; each characteristic must be explained",
+      "sourceAskId": "lcvp:2014:cl:main:C6a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6B",
+      "marks": 6,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/36"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "3 × 2 (1+1)",
+      "sourceAskId": "lcvp:2014:cl:main:C6b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6C",
+      "marks": 9,
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/37"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "3 × (heading 1 + expansion 2 (1+1))",
+      "sourceAskId": "lcvp:2014:cl:main:C6c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6D",
+      "marks": 6,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/1887c66ac1aa03db-2014-census-and-coverage.json",
+          "sha256": "1887c66ac1aa03db3a082ffdd617a64b42947dc726c5a9f49e63fea60a584284",
+          "pointer": "/ledger/38"
+        }
+      ],
+      "readingNote": null,
+      "printedAllocation": "3 × 2 (1+1) paired contrasts",
+      "sourceAskId": "lcvp:2014:cl:main:C6d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2014,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    }
+  ],
+  "boundaryChanges": [
+    {
+      "sourceRef": "C1c",
+      "before": [
+        9
+      ],
+      "after": [
+        3,
+        6
+      ],
+      "reason": "Source review confirms separate printed asks with these scheme allocations.",
+      "decisionEvidence": {
+        "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+        "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+        "pointer": "/correctionReview"
+      },
+      "sitting": "2014-main"
+    },
+    {
+      "sourceRef": "C2a",
+      "before": [
+        2
+      ],
+      "after": [
+        1,
+        1
+      ],
+      "reason": "Source review confirms separate printed asks with these scheme allocations.",
+      "decisionEvidence": {
+        "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+        "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+        "pointer": "/correctionReview"
+      },
+      "sitting": "2014-main"
+    },
+    {
+      "sourceRef": "C2c",
+      "before": [
+        9
+      ],
+      "after": [
+        3,
+        6
+      ],
+      "reason": "Source review confirms separate printed asks with these scheme allocations.",
+      "decisionEvidence": {
+        "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+        "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+        "pointer": "/correctionReview"
+      },
+      "sitting": "2014-main"
+    },
+    {
+      "sourceRef": "C4c",
+      "before": [
+        6
+      ],
+      "after": [
+        3,
+        3
+      ],
+      "reason": "Source review confirms separate printed asks with these scheme allocations.",
+      "decisionEvidence": {
+        "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+        "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+        "pointer": "/correctionReview"
+      },
+      "sitting": "2014-main"
+    },
+    {
+      "sourceRef": "C4d",
+      "before": [
+        9
+      ],
+      "after": [
+        3,
+        6
+      ],
+      "reason": "Source review confirms separate printed asks with these scheme allocations.",
+      "decisionEvidence": {
+        "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+        "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+        "pointer": "/requiredSplit"
+      },
+      "sitting": "2014-main"
+    },
+    {
+      "sourceRef": "C5a",
+      "before": [
+        3
+      ],
+      "after": [
+        1,
+        2
+      ],
+      "reason": "Source review confirms separate printed asks with these scheme allocations.",
+      "decisionEvidence": {
+        "copy": "inputs/6ca7a537da907cd5-2014-release-evidence.json",
+        "sha256": "6ca7a537da907cd5e809df9992b7b61b0743fafe25e6b057cd6f434e7ac0e6d8",
+        "pointer": "/correctionReview"
+      },
+      "sitting": "2014-main"
+    }
+  ]
+}

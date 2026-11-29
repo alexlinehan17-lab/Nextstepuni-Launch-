@@ -1,0 +1,1163 @@
+{
+  "status": "Review-only source census; no live-card or filing completion claim",
+  "sitting": "2017-main",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2017/LC462CLPO00EV.pdf",
+      "sha256": "9a37c1d576ef1166a0343814c53d69ba9583d0bd0ac1ffbc22b1a712e56fca71",
+      "pageCountFromReadingRecord": 32
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    }
+  ],
+  "provenance": [
+    "Original frozen complete paper census; its reader/exposure statement is retained in the original input. Heading suggestions are not imported as final filings."
+  ],
+  "count": 43,
+  "offeredMarks": 210,
+  "rows": [
+    {
+      "readingRef": "A1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/0"
+        }
+      ],
+      "readingNote": "Play It business",
+      "sourceAskId": "lcvp:2017:cl:main:A1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/1"
+        }
+      ],
+      "readingNote": "Emily internship",
+      "sourceAskId": "lcvp:2017:cl:main:A2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A3",
+      "marks": 3,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/2"
+        }
+      ],
+      "readingNote": "Why Emily accepts students",
+      "sourceAskId": "lcvp:2017:cl:main:A3",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A4",
+      "marks": 4,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/3"
+        }
+      ],
+      "readingNote": "Cathal expected duties",
+      "sourceAskId": "lcvp:2017:cl:main:A4",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A5.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        4,
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/4"
+        }
+      ],
+      "readingNote": "Realistic career path yes or no",
+      "sourceAskId": "lcvp:2017:cl:main:A5.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A5.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        4,
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/5"
+        }
+      ],
+      "readingNote": "Justify same answer",
+      "sourceAskId": "lcvp:2017:cl:main:A5.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A6",
+      "marks": 4,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/6"
+        }
+      ],
+      "readingNote": "Challenges according to Emily",
+      "sourceAskId": "lcvp:2017:cl:main:A6",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A7",
+      "marks": 6,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/7"
+        }
+      ],
+      "readingNote": "Feedback on Cathal interview",
+      "sourceAskId": "lcvp:2017:cl:main:A7",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A8",
+      "marks": 6,
+      "paperPhysicalPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/8"
+        }
+      ],
+      "readingNote": "Placement benefits to business owner",
+      "sourceAskId": "lcvp:2017:cl:main:A8",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B1",
+      "marks": 6,
+      "paperPhysicalPages": [
+        8,
+        9
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/9"
+        }
+      ],
+      "readingNote": "Three market research methods",
+      "sourceAskId": "lcvp:2017:cl:main:B1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2a",
+      "marks": 2,
+      "paperPhysicalPages": [
+        8,
+        10,
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/10"
+        }
+      ],
+      "readingNote": "Evidence Amy is innovative",
+      "sourceAskId": "lcvp:2017:cl:main:B2a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        8,
+        10,
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/11"
+        }
+      ],
+      "readingNote": "Start Your Own Business course areas",
+      "sourceAskId": "lcvp:2017:cl:main:B2b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2c",
+      "marks": 4,
+      "paperPhysicalPages": [
+        8,
+        10,
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/12"
+        }
+      ],
+      "readingNote": "Business plan objectives",
+      "sourceAskId": "lcvp:2017:cl:main:B2c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3a",
+      "marks": 2,
+      "paperPhysicalPages": [
+        8,
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/13"
+        }
+      ],
+      "readingNote": "Entrepreneur compared with employee",
+      "sourceAskId": "lcvp:2017:cl:main:B3a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3b",
+      "marks": 10,
+      "paperPhysicalPages": [
+        8,
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/14"
+        }
+      ],
+      "readingNote": "Future areas for business success",
+      "sourceAskId": "lcvp:2017:cl:main:B3b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1a.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/15"
+        }
+      ],
+      "readingNote": "Name investigated career",
+      "sourceAskId": "lcvp:2017:cl:main:C1a.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1a.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/16"
+        }
+      ],
+      "readingNote": "Why same career chosen",
+      "sourceAskId": "lcvp:2017:cl:main:C1a.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1b.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        14,
+        15
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/17"
+        }
+      ],
+      "readingNote": "Suitable skill explained",
+      "sourceAskId": "lcvp:2017:cl:main:C1b.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1b.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        14,
+        15
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/18"
+        }
+      ],
+      "readingNote": "Suitable quality explained",
+      "sourceAskId": "lcvp:2017:cl:main:C1b.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        15
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/19"
+        }
+      ],
+      "readingNote": "Four sources used in investigation",
+      "sourceAskId": "lcvp:2017:cl:main:C1c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/20"
+        }
+      ],
+      "readingNote": "Three investigation evaluation methods",
+      "sourceAskId": "lcvp:2017:cl:main:C1d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2a",
+      "marks": 2,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/21"
+        }
+      ],
+      "readingNote": "Importance of communication",
+      "sourceAskId": "lcvp:2017:cl:main:C2a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/22"
+        }
+      ],
+      "readingNote": "Three communication methods",
+      "sourceAskId": "lcvp:2017:cl:main:C2b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2c",
+      "marks": 9,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/23"
+        }
+      ],
+      "readingNote": "Business problems from poor communication",
+      "sourceAskId": "lcvp:2017:cl:main:C2c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2d",
+      "marks": 8,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/24"
+        }
+      ],
+      "readingNote": "Presentation skills improve activity",
+      "sourceAskId": "lcvp:2017:cl:main:C2d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3a.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/25"
+        }
+      ],
+      "readingNote": "Name voluntary organisation",
+      "sourceAskId": "lcvp:2017:cl:main:C3a.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3a.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/26"
+        }
+      ],
+      "readingNote": "Work of same organisation",
+      "sourceAskId": "lcvp:2017:cl:main:C3a.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/27"
+        }
+      ],
+      "readingNote": "Three questions when joining organisation",
+      "sourceAskId": "lcvp:2017:cl:main:C3b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/28"
+        }
+      ],
+      "readingNote": "Four expectations of volunteer",
+      "sourceAskId": "lcvp:2017:cl:main:C3c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3d",
+      "marks": 8,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        11,
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/29"
+        }
+      ],
+      "readingNote": "Four volunteering promotion methods",
+      "sourceAskId": "lcvp:2017:cl:main:C3d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4a.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/30"
+        }
+      ],
+      "readingNote": "Name visited business",
+      "sourceAskId": "lcvp:2017:cl:main:C4a.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4a.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/31"
+        }
+      ],
+      "readingNote": "Two class visit objectives",
+      "sourceAskId": "lcvp:2017:cl:main:C4a.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/32"
+        }
+      ],
+      "readingNote": "Local community business benefits",
+      "sourceAskId": "lcvp:2017:cl:main:C4b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4c",
+      "marks": 10,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/33"
+        }
+      ],
+      "readingNote": "Write business visit request letter",
+      "sourceAskId": "lcvp:2017:cl:main:C4c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4d",
+      "marks": 6,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        12,
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/34"
+        }
+      ],
+      "readingNote": "Teamwork benefits in activity",
+      "sourceAskId": "lcvp:2017:cl:main:C4d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/35"
+        }
+      ],
+      "readingNote": "Good work ethic and responsibility",
+      "sourceAskId": "lcvp:2017:cl:main:C5a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        26,
+        27
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/36"
+        }
+      ],
+      "readingNote": "Business gains from good work ethic",
+      "sourceAskId": "lcvp:2017:cl:main:C5b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/37"
+        }
+      ],
+      "readingNote": "Six employment contract items",
+      "sourceAskId": "lcvp:2017:cl:main:C5c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        13,
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/38"
+        }
+      ],
+      "readingNote": "Three employer recruitment factors",
+      "sourceAskId": "lcvp:2017:cl:main:C5d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6a",
+      "marks": 2,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/39"
+        }
+      ],
+      "readingNote": "Why hold career exhibition",
+      "sourceAskId": "lcvp:2017:cl:main:C6a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/40"
+        }
+      ],
+      "readingNote": "Plan exhibition under three headings",
+      "sourceAskId": "lcvp:2017:cl:main:C6b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/41"
+        }
+      ],
+      "readingNote": "Four organisation challenges",
+      "sourceAskId": "lcvp:2017:cl:main:C6c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/0cfcbd6e9b84b7ec-census-root-frozen.json",
+          "sha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+          "pointer": "/rows/42"
+        }
+      ],
+      "readingNote": "Three exhibition success measures",
+      "sourceAskId": "lcvp:2017:cl:main:C6d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2017,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    }
+  ],
+  "boundaryChanges": []
+}
