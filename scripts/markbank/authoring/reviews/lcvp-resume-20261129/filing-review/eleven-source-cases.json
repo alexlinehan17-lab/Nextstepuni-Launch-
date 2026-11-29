@@ -1,0 +1,925 @@
+{
+  "preparedAt": "2026-11-29T16:04:48.771493+00:00",
+  "status": "Coordinator source reading required; all decisions remain null.",
+  "frozenDraftCommit": "8166f87df23e23d7f6f363ee910d4ec3cb32a77b",
+  "observedMain": "e076bf0a6de1cc50a29fcf2a186b54e8586cfaf5",
+  "mainSources": [
+    {
+      "path": "data/examTopics/registry.ts",
+      "sha256": "a81f8ea06d8cdddd1adb0cd745a9411bf6d756b6382beb0052a74d3f1d879ff4"
+    },
+    {
+      "path": "data/examTopics/link-modules-local-crosswalk.json",
+      "sha256": "f67346a0124cb8763a11c9b55874548c9d62326da50f80e35e5148a466469758"
+    },
+    {
+      "path": "scripts/paper-trail/topic-tags/tags/link-modules.json",
+      "sha256": "056357f8bc49e4aaab5852ec8f90a4bf7db866b893ecd4c6d149099ee4c63568"
+    }
+  ],
+  "exposure": "This worker saw the previous heading proposals. No independent second-reading claim is made.",
+  "items": [
+    {
+      "id": "lcvp-2010-cl-a5",
+      "sitting": "2010",
+      "questionRef": "2010 CL Section A Q5",
+      "questionText": "What are Michael’s weaknesses as a job seeker?",
+      "stem": "",
+      "rows": [
+        {
+          "id": "response-1",
+          "kind": "criterion",
+          "verbatim": "What are Michael’s weaknesses as a job seeker?",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ],
+          "contextNote": "Response 1 of 2.  Complete printed support notes and allocation: 1. His CV is not as good as it could be/it is not a good show case. 2. His CV is not updated e.g. further education 3. He has worked as an Architectural technician/ it is hard to get employment in the construction sector. 4. Not flexible/not willing to emigrate 5. No personal contact with potential employers/he is sending out, uploading CV to employers 6. Lacks employment experience 2 @ 2m (1 + 1) Complete original guidance: His CV is not as good as it could be/it is not a good show case. | His CV is not updated e.g. further education | He has worked as an Architectural technician/ it is hard to get employment in the construction sector. | Not flexible/not willing to emigrate | No personal contact with potential employers/he is sending out, uploading CV to employers | Lacks employment experience",
+          "parts": [
+            {
+              "id": "component-1",
+              "verbatim": "1m",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "component-2",
+              "verbatim": "1m",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "response-2",
+          "kind": "criterion",
+          "verbatim": "What are Michael’s weaknesses as a job seeker?",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ],
+          "contextNote": "Response 2 of 2.  Complete printed support notes and allocation: 1. His CV is not as good as it could be/it is not a good show case. 2. His CV is not updated e.g. further education 3. He has worked as an Architectural technician/ it is hard to get employment in the construction sector. 4. Not flexible/not willing to emigrate 5. No personal contact with potential employers/he is sending out, uploading CV to employers 6. Lacks employment experience 2 @ 2m (1 + 1) Complete original guidance: His CV is not as good as it could be/it is not a good show case. | His CV is not updated e.g. further education | He has worked as an Architectural technician/ it is hard to get employment in the construction sector. | Not flexible/not willing to emigrate | No personal contact with potential employers/he is sending out, uploading CV to employers | Lacks employment experience",
+          "parts": [
+            {
+              "id": "component-1",
+              "verbatim": "1m",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "component-2",
+              "verbatim": "1m",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "topicId": "lcvp-link-modules-0-1",
+      "paperPages": [
+        4
+      ],
+      "schemePhysicalPage": 4,
+      "sourceReading": "../2010-main-reading.json",
+      "schemePath": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "schemeSha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "originalSchemePageText": " \n4\nSection A                                          Audio Visual                                                30 marks \n \nPart 1 \n \nQ.1 \nWhy did Jane jump at the chance to manage a recruitment agency?  \n2 marks \n \n \nShe had decided HR was her true calling/as after working in several different departments she had \n \nexperience in HR which she liked.  \n \n1 @ 2m \n \n(1 + 1) \n \nQ.2 \nName two skills needed to run a business. \n2 marks \n \n• Finance,  \n• Staffing,  \n• Marketing,  \n• Negotiating.  \n \n2 @ 1m  \n \nQ.3  \nWhat is the key to success for a recruitment agency?   \n2 marks \n \n1. \nTo be able to match employees to vacancies.  \n2. \n Have a thorough understanding of many different sectors/sales, financial, manufacturing, \n \nIT.   \n \n \n2 @ 1m \nPart 2 \n \nQ.4 \nWhy is emigration not an option for Michael? \n4 marks \n \n \n1. He does not want to leave his friends and family. \n2. He thinks it might be hard to get a job when he returns.  \n \n \n \n 2 @ 2m  \n \n \n (0, 2) \n \nQ.5 \nWhat are Michael’s weaknesses as a job seeker? \n 4 marks \n \n \n1. His CV is not as good as it could be/it is not a good show case. \n2. His CV is not updated e.g. further education \n3. He has worked as an Architectural technician/ it is hard to get employment in the construction      \n \nsector. \n4. Not flexible/not willing to emigrate \n5. No personal contact with potential employers/he is sending out, uploading CV to employers \n6. Lacks employment experience \n \n \n \n2 @ 2m  \n \n(1 + 1) \n \n",
+      "originalPendingRecord": {
+        "cardId": "lcvp-2010-cl-a5",
+        "headingIds": [
+          "link-modules-common-1-job-seeking-skills"
+        ],
+        "how": null,
+        "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-recall-consistency/comparison.json",
+        "reason": "Evaluates job-seeking weaknesses using CV, flexibility and employer-contact criteria.",
+        "internalTopicId": "lcvp-link-modules-0-1",
+        "questionRef": "2010 CL Section A Q5",
+        "previousReading": {
+          "cardId": "lcvp-2010-cl-a5",
+          "headingIds": [
+            "link-modules-common-1-job-seeking-skills"
+          ],
+          "how": "r2",
+          "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2010-independent/category-comparison.json",
+          "reason": "Identifying weaknesses in job seeking.",
+          "internalTopicId": "lcvp-link-modules-0-1",
+          "questionRef": "2010 CL Section A Q5",
+          "firstHeadingIds": [
+            "link-modules-common-1-job-seeking-skills"
+          ],
+          "secondHeadingIds": [
+            "link-modules-common-1-job-seeking-skills"
+          ]
+        },
+        "secondHeadingIds": [
+          "link-modules-common-audio-visual"
+        ],
+        "methodStatus": "New difference under coordinator recall/content rule; third reading pending"
+      },
+      "originalFilingRecordSha256": "523f93951c6ce3c06d0c1e913c0d017123461f353e40ef2397e69cc398d70a54",
+      "decision": null
+    },
+    {
+      "id": "lcvp-2012-cl-a3",
+      "sitting": "2012",
+      "questionRef": "2012 CL Section A Q3",
+      "questionText": "Describe Dermot’s role as a ‘Project Manager’.",
+      "stem": "",
+      "rows": [
+        {
+          "id": "responses",
+          "kind": "anyN",
+          "verbatim": "Describe Dermot’s role as Project Manager.",
+          "marks": 3,
+          "openList": true,
+          "group": {
+            "claimMax": 3,
+            "perOption": 1,
+            "options": [
+              "He has to plan and manage the restoration project from beginning to end.",
+              "He has to keep everything running smoothly.",
+              "He has to make sure they stay on time and on budget.",
+              "He has to make sure all the different people on site communicate with each other.",
+              "He manages a large team."
+            ]
+          },
+          "contextNote": " Printed support notes and allocation: Describe Dermot’s role as Project Manager. 3 marks 1. He has to plan and manage the restoration project from beginning to end. 2. He has to keep everything running smoothly. 3. He has to make sure they stay on time and on budget. 4 He has to make sure all the different people on site communicate with each other. 5. He manages a large team. 3 @ 1m"
+        }
+      ],
+      "topicId": "lcvp-link-modules-1-0",
+      "paperPages": [
+        3
+      ],
+      "schemePhysicalPage": 5,
+      "sourceReading": "../2012-main-reading.json",
+      "schemePath": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "schemeSha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "originalSchemePageText": "3 \n \nSection A \nAudio Visual \n30 marks \nPart 1 \nQ.1 What is the name of the company where Dermots works?  \n1 mark \n \nDermot works for RP Restorations.  \nQ.2 State Dermot’s qualifications? \n2 marks \nHe has completed his Leaving Certificate. He studied engineering in college and achieved a \nqualification in Historical Building Conservation in London. \n \n2 @ 1m \nQ.3 Describe Dermot’s role as Project Manager. \n3 marks \n1. \nHe has to plan and manage the restoration project from beginning to end. \n2. \nHe has to keep everything running smoothly. \n3. \nHe has to make sure they stay on time and on budget. \n4 \nHe has to make sure all the different people on site communicate with each other. \n5. \nHe manages a large team. \n \n3 @ 1m \nPart 2 \nQ.4 Explain why Dermot felt the need to arrange a meeting with Tom. \n4 marks \n1. \nTo determine how Tom is getting on with the team. \n2. \nDermot has received complaints from other workers about him, stating that  his attitude is \naffecting their work. \n3. \nThe job is behind schedule which is affecting others. \n4. \nProgress reports are not filed on time which affects planning for the following week. \n5. \nClients have noticed a bad atmosphere on site/There is a bad atmosphere on site. \n6. \nAfraid workers will down tools. \n \n4 @ 1m \nQ.5 Describe how Tom might benefit from his meeting with Dermot. \n4 marks \n1. \nTom can give feedback on his perceptions of how the the job is going/discuss working \nconditions/pay/he can air his grievances. \n2. \nTom can receive feedback from Dermot/develop a better relationship with Dermot/co-workers. \n3. \nHe can get negative feedback in private, which saves face. \n4. \nTom will be given the opportunity to improve his IT skills through training. \n5. \nDue to the weekly meetings with Dermot, Tom should feel less stressed. \n \n4 @ 1m \n \n \n",
+      "originalPendingRecord": {
+        "cardId": "lcvp-2012-cl-a3",
+        "headingIds": [
+          "link-modules-common-1-introduction-to-working-life"
+        ],
+        "how": null,
+        "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-recall-consistency/comparison.json",
+        "reason": "Describes the responsibilities of a project manager at work.",
+        "internalTopicId": "lcvp-link-modules-1-0",
+        "questionRef": "2012 CL Section A Q3",
+        "previousReading": {
+          "cardId": "lcvp-2012-cl-a3",
+          "headingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "how": "r2",
+          "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2012-independent/category-comparison.json",
+          "reason": "Describes project management responsibilities.",
+          "internalTopicId": "lcvp-link-modules-1-0",
+          "questionRef": "2012 CL Section A Q3",
+          "firstHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "secondHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ]
+        },
+        "secondHeadingIds": [
+          "link-modules-common-2-enterprise-skills"
+        ],
+        "methodStatus": "New difference under coordinator recall/content rule; third reading pending"
+      },
+      "originalFilingRecordSha256": "aedfaeb9088a775cb00813e7b716e9dedc87e9d4a49e74a35db7c4ec4120a87d",
+      "decision": null
+    },
+    {
+      "id": "lcvp-2012-cl-a6",
+      "sitting": "2012",
+      "questionRef": "2012 CL Section A Q6",
+      "questionText": "What could Dermot have done to reduce Tom’s stress levels on this particular project?",
+      "stem": "",
+      "rows": [
+        {
+          "id": "responses",
+          "kind": "criterion",
+          "verbatim": "What could Dermot have done to reduce Tom’s stress levels on this particular project?",
+          "marks": 4,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "contextNote": " Printed support notes and allocation: What could Dermot have done to reduce Tom’s stress levels on this particular project? 4 marks 1. He should have regular meetings from the beginning of the project to make sure that everyone is clear on all aspects of the job. 2. He could have provided proper IT training from the outset + valid expansion. 3. He should have made sure the schedule was more realistic + valid expansion. 4. Proper planning at the beginning would have meant revisions would be kept to a minimum. 2 @ 2m (1 + 1) Keep each response distinct and credit it only once. Complete original guidance: He should have regular meetings from the beginning of the project to make sure that everyone is clear on all aspects of the job. | He could have provided proper IT training from the outset + valid expansion. | He should have made sure the schedule was more realistic + valid expansion. | Proper planning at the beginning would have meant revisions would be kept to a minimum.",
+          "parts": [
+            {
+              "id": "response-1",
+              "verbatim": "Response 1",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-2",
+              "verbatim": "Response 2",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "unprinted-answer",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 0,
+          "contextNote": "This notice applies only to the unprinted valid expansions in options 2 and 3. All four printed options remain; no extra mark is added.",
+          "unprinted": true
+        }
+      ],
+      "topicId": "lcvp-link-modules-1-0",
+      "paperPages": [
+        5
+      ],
+      "schemePhysicalPage": 6,
+      "sourceReading": "../2012-main-reading.json",
+      "schemePath": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "schemeSha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "originalSchemePageText": "4 \n \nQ.6 What could Dermot have done to reduce Tom’s stress levels on this particular project? 4 marks \n1. \nHe should have regular meetings from the beginning of the project to make sure that everyone is  \nclear on all aspects of the job. \n2. \nHe could have provided proper IT training from the outset + valid expansion. \n3. \nHe should  have made sure the schedule was more realistic + valid expansion. \n4. \nProper planning at the beginning would have meant revisions would be kept to a minimum. \n \n2 @ 2m  \n \n(1 + 1) \nPart 3  \nQ.7 Why is it necessary for managers like Dermot to have good communication skills?   Explain your \nanswer.   \n6 marks \n1. \nBecause he has to deal with lots of different people, eg line workers, supervisors,clients.  He \nalso-need to control and manage teams on site. \n2. \nHe has to deal with employee issues such as: conflicts, individuals whose work may be below \nstandard. \n3. \nAs a manager he must appear confident in order to show his authority. \n4. \nHe needs to talk to his workers, become aware of problems before they get out of control/affect \nthe work being done. \n5. \nHe needs to listen to his workers, to tap into the expertise of the workforce, identify training \nneeds. \n \n3 @ 2m \n \n(1 + 1)  \nQ.8 Dermot has shown a good aptitude/ability for managment.  Do you agree with this statement?  Explain \nyour answer.  \n6 marks \n1. \nHe is good at self reflection, admits his own faults e.g bad scheduling. \n2. \nHe recognised the value of good employees such as Tom. \n3. \nHe has concern for his clients.  He listens to clients and is anxious to keep them informed and \nup to date with developments on site so that they are not concerned. \n4. \nHe is good at his job, he has a calm manner,he kept written notes and documentation on the \ncomplaints against Tom.  He is pleasant but firm.  \n5. \nHe has good problem solving skills/deals with problems. \n*Candidates may also present a ‘No’ answer. \n \n3 @ 2m  \n \n(1 + 1)  \n \n \n",
+      "originalPendingRecord": {
+        "cardId": "lcvp-2012-cl-a6",
+        "headingIds": [
+          "link-modules-common-1-introduction-to-working-life"
+        ],
+        "how": null,
+        "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-recall-consistency/comparison.json",
+        "reason": "Applies workplace support and planning to reduce employee stress.",
+        "internalTopicId": "lcvp-link-modules-1-0",
+        "questionRef": "2012 CL Section A Q6",
+        "previousReading": {
+          "cardId": "lcvp-2012-cl-a6",
+          "headingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "how": "r2",
+          "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2012-independent/category-comparison.json",
+          "reason": "Explains management practices to reduce stress.",
+          "internalTopicId": "lcvp-link-modules-1-0",
+          "questionRef": "2012 CL Section A Q6",
+          "firstHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "secondHeadingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ]
+        },
+        "secondHeadingIds": [
+          "link-modules-common-2-enterprise-skills"
+        ],
+        "methodStatus": "New difference under coordinator recall/content rule; third reading pending"
+      },
+      "originalFilingRecordSha256": "aedfaeb9088a775cb00813e7b716e9dedc87e9d4a49e74a35db7c4ec4120a87d",
+      "decision": null
+    },
+    {
+      "id": "lcvp-2013-cl-a3",
+      "sitting": "2013",
+      "questionRef": "2013 CL Section A Q3",
+      "questionText": "How does the Kilkenny Craft Trail benefit ‘Stars by Night’?",
+      "stem": "",
+      "rows": [
+        {
+          "id": "responses",
+          "kind": "anyN",
+          "verbatim": "How does the Kilkenny Craft Trail benefit ‘Stars by Night’?",
+          "marks": 3,
+          "openList": true,
+          "group": {
+            "claimMax": 3,
+            "perOption": 1,
+            "options": [
+              "Range of artists – help each other out/supportive/friendly.",
+              "Tourist attraction – this increases trade for all crafts.",
+              "Get good adverting on the Kilkenny Trail website."
+            ]
+          },
+          "contextNote": "The scheme gives 3 responses 1 or 0 marks each. Keep all original alternatives."
+        }
+      ],
+      "topicId": "lcvp-link-modules-1-1",
+      "paperPages": [
+        3
+      ],
+      "schemePhysicalPage": 4,
+      "sourceReading": "../2013-main-reading.json",
+      "schemePath": "paper-trail-corpus/markingschemes/2013/LC462CLP000EV.pdf",
+      "schemeSha256": "845f04a8a1ba044fa372deed3e6c16f8aad714fe0bff0af2c069eaeb7f378aa4",
+      "originalSchemePageText": "2 \nSection A  \nAudio Visual  \n30 marks \nPart 1 \nQ.1 How long have Andrea and Tom been living in Co Kilkenny? \n1 mark \n6 years. \n \n1 mark  \nQ.2 State two ways that Tom and Andrea have benefited from life in rural Ireland compared to life in the \nUSA. \n2 marks \n1. \nRent is cheaper than in New York. \n2. \nThey get to spend a lot more time together now. \n3. \nKilkenny is a supportive and friendly environment to work and live in. \n4. \nBetter quality of life. \n5. \nCloser to family/miss family. \n \n \n2 @ 1m \nQ.3 How does the Kilkenny Craft Trail benefit ‘Stars by Night’? \n3 marks \n1. \nRange of artists – help each other out/supportive/friendly. \n2. \nTourist attraction – this increases trade for all crafts. \n3. \nGet good adverting on the Kilkenny Trail website. \n \n \n3 @ 1m \nPart 2 \nQ.4 Describe some of the ways that Tom organised the finances of ‘Stars by Night’. \n4 marks \n1. \nSavings from the USA. \n2. \nApplied to the Craft Council for a grant. \n3. \nNegotiates with the Bank. \n4. \nPays the bills. \n5. \nKeeps an eye on all the finances. \n \n \n \n \n4 @ 1m \nQ.5 Explain two advantages of buying a locally produced craft product as a gift instead of buying a mass \nproduced product. \n4 marks \n1. \nBuyers know that each piece of craft is good quality/ it is a one-off and hand-crafted. \n2. \nBuying local helps keep money in the area – helps create jobs. \n \n2 @ 2m  \n \n(1 + 1) \n \n \n",
+      "originalPendingRecord": {
+        "cardId": "lcvp-2013-cl-a3",
+        "headingIds": [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "how": null,
+        "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-recall-consistency/comparison.json",
+        "reason": "Explains networking, tourism and advertising benefits for a local enterprise.",
+        "internalTopicId": "lcvp-link-modules-1-1",
+        "questionRef": "2013 CL Section A Q3",
+        "previousReading": {
+          "cardId": "lcvp-2013-cl-a3",
+          "headingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "how": "r2",
+          "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2013-source-reading/audio-case-category-comparison.json",
+          "reason": "Benefits of a local craft business network.",
+          "internalTopicId": "lcvp-link-modules-1-1",
+          "questionRef": "2013 CL Section A Q3",
+          "firstHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "secondHeadingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ]
+        },
+        "secondHeadingIds": [
+          "link-modules-common-audio-visual"
+        ],
+        "methodStatus": "New difference under coordinator recall/content rule; third reading pending"
+      },
+      "originalFilingRecordSha256": "507a83a6e48137e818cacf155157077180b985bc15df332edebd41950a4e0433",
+      "decision": null
+    },
+    {
+      "id": "lcvp-2013-cl-c3a",
+      "sitting": "2013",
+      "questionRef": "2013 CL Section C Q3(a)",
+      "questionText": "Outline the benefits of recreational facilities and organised activities for teenagers in local areas.",
+      "stem": "My Own Place activity is a valuable way to learn about your local area.",
+      "rows": [
+        {
+          "id": "responses",
+          "kind": "anyN",
+          "verbatim": "Outline the benefits of recreational facilities and organised activities for teenagers in local areas.",
+          "marks": 4,
+          "openList": true,
+          "group": {
+            "claimMax": 2,
+            "perOption": 2,
+            "options": [
+              "Young people will not get into trouble/antisocial behaviour.",
+              "Training/personal development aspect/positive use of their time, from the activities which is good.",
+              "It is good for the young people to socialise outside home/school/social aspect.",
+              "It allows young people who live in different areas/go to different schools to meet and get to know each other.",
+              "It is cheaper on families than young people looking for money to go out etc.",
+              "They will be positive towards their area so they may come up with ideas to improve it.",
+              "Better physical/mental health."
+            ]
+          },
+          "contextNote": "The scheme gives 2 responses 2 or 0 marks each. Keep all original alternatives."
+        }
+      ],
+      "topicId": "lcvp-link-modules-1-2",
+      "paperPages": [
+        20
+      ],
+      "schemePhysicalPage": 12,
+      "sourceReading": "../2013-main-reading.json",
+      "schemePath": "paper-trail-corpus/markingschemes/2013/LC462CLP000EV.pdf",
+      "schemeSha256": "845f04a8a1ba044fa372deed3e6c16f8aad714fe0bff0af2c069eaeb7f378aa4",
+      "originalSchemePageText": "10 \nQ.3 \nMy Own Place activity is a valuable way to learn about your local area. \n(a) \nOutline the benefits of  recreational facilities and organised activities for teenagers in local areas.  \n \n \n4 marks \n1. Young people will not get into trouble/antisocial behaviour. \n2. Training/personal development aspect/positive use of their time, from the activities which is good. \n3. It is good for the young people to socialise outside home/school/social aspect. \n4. It allows young people who live in different areas/go to different schools to meet and get to know \neach other. \n5. It is cheaper on families than young people looking for money to go out etc. \n6. They will be positive towards their area so they may come up with ideas to improve it. \n7. Better physical/mental health. \n \n2 @ 2m \n \n(0, 2) \n(b) \nThe accompanying graph shows the results of part of a survey of teenagers preferred choice of \nrecreational facilities in a small town.  Explain the steps involved in the successful completion of a \nsurvey. \n6 marks \n1. \nBe clear on what information is required/clear instruction/good layout. \n2. \nDecide on your target audience/group. \n3. \nPrepare clear questions that are quick and easy to answer/variety of question styles. Do not have \ntoo many questions in the survey/no personal/biased/leading questions. \n4. \nDecide when and where you want to carry out the survey. \n5. \nDecide how you are going to gather/count the results. Make sure that all the class know how to \ncollate the results/record the results accurately \n6. \nPresent the results in a clear manner. \n7. \nUse the results to inform action/analyse results \n \n3 @ 2m \n \n(1 + 1) \n \n \n",
+      "originalPendingRecord": {
+        "cardId": "lcvp-2013-cl-c3a",
+        "headingIds": [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "how": null,
+        "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2013-source-reading/first-topic-proposals.json",
+        "reason": "See source-preflight.json and the parent independent reading.",
+        "internalTopicId": "lcvp-link-modules-1-2",
+        "questionRef": "2013 CL Section C Q3(a)",
+        "methodStatus": "Early informed reading; evidence/crosswalk corroboration pending"
+      },
+      "originalFilingRecordSha256": "507a83a6e48137e818cacf155157077180b985bc15df332edebd41950a4e0433",
+      "decision": null,
+      "currentEvidenceComparison": {
+        "atlasQuestion": "14",
+        "preExistingAtlasHeadings": [
+          "link-modules-common-1-work-placement"
+        ],
+        "partCurriculumHeadings": [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "exactSingleHeadingAgreement": false
+      }
+    },
+    {
+      "id": "lcvp-2013-cl-c3b",
+      "sitting": "2013",
+      "questionRef": "2013 CL Section C Q3(b)",
+      "questionText": "The accompanying graph shows the results of part of a survey of teenagers about their preferred choice of recreational facilities in a small town. Explain the steps involved in the successful completion of a survey.",
+      "stem": "My Own Place activity is a valuable way to learn about your local area.",
+      "rows": [
+        {
+          "id": "responses",
+          "kind": "criterion",
+          "verbatim": "The accompanying graph shows the results of part of a survey of teenagers preferred choice of recreational facilities in a small town. Explain the steps involved in the successful completion of a survey.",
+          "marks": 6,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "contextNote": "The scheme gives 3 responses 2 marks each in printed one-mark components. Keep each response distinct and credit it only once. Complete original guidance: Be clear on what information is required/clear instruction/good layout. | Decide on your target audience/group. | Prepare clear questions that are quick and easy to answer/variety of question styles. Do not have too many questions in the survey/no personal/biased/leading questions. | Decide when and where you want to carry out the survey. | Decide how you are going to gather/count the results. Make sure that all the class know how to collate the results/record the results accurately | Present the results in a clear manner. | Use the results to inform action/analyse results",
+          "parts": [
+            {
+              "id": "response-1",
+              "verbatim": "Response 1",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-2",
+              "verbatim": "Response 2",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-3",
+              "verbatim": "Response 3",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "topicId": "lcvp-link-modules-1-0",
+      "paperPages": [
+        20
+      ],
+      "schemePhysicalPage": 12,
+      "sourceReading": "../2013-main-reading.json",
+      "schemePath": "paper-trail-corpus/markingschemes/2013/LC462CLP000EV.pdf",
+      "schemeSha256": "845f04a8a1ba044fa372deed3e6c16f8aad714fe0bff0af2c069eaeb7f378aa4",
+      "originalSchemePageText": "10 \nQ.3 \nMy Own Place activity is a valuable way to learn about your local area. \n(a) \nOutline the benefits of  recreational facilities and organised activities for teenagers in local areas.  \n \n \n4 marks \n1. Young people will not get into trouble/antisocial behaviour. \n2. Training/personal development aspect/positive use of their time, from the activities which is good. \n3. It is good for the young people to socialise outside home/school/social aspect. \n4. It allows young people who live in different areas/go to different schools to meet and get to know \neach other. \n5. It is cheaper on families than young people looking for money to go out etc. \n6. They will be positive towards their area so they may come up with ideas to improve it. \n7. Better physical/mental health. \n \n2 @ 2m \n \n(0, 2) \n(b) \nThe accompanying graph shows the results of part of a survey of teenagers preferred choice of \nrecreational facilities in a small town.  Explain the steps involved in the successful completion of a \nsurvey. \n6 marks \n1. \nBe clear on what information is required/clear instruction/good layout. \n2. \nDecide on your target audience/group. \n3. \nPrepare clear questions that are quick and easy to answer/variety of question styles. Do not have \ntoo many questions in the survey/no personal/biased/leading questions. \n4. \nDecide when and where you want to carry out the survey. \n5. \nDecide how you are going to gather/count the results. Make sure that all the class know how to \ncollate the results/record the results accurately \n6. \nPresent the results in a clear manner. \n7. \nUse the results to inform action/analyse results \n \n3 @ 2m \n \n(1 + 1) \n \n \n",
+      "originalPendingRecord": {
+        "cardId": "lcvp-2013-cl-c3b",
+        "headingIds": [
+          "link-modules-common-2-enterprise-skills"
+        ],
+        "how": null,
+        "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2013-source-reading/first-topic-proposals.json",
+        "reason": "See source-preflight.json and the parent independent reading.",
+        "internalTopicId": "lcvp-link-modules-1-0",
+        "questionRef": "2013 CL Section C Q3(b)",
+        "methodStatus": "Early informed reading; evidence/crosswalk corroboration pending"
+      },
+      "originalFilingRecordSha256": "507a83a6e48137e818cacf155157077180b985bc15df332edebd41950a4e0433",
+      "decision": null,
+      "currentEvidenceComparison": {
+        "atlasQuestion": "14",
+        "preExistingAtlasHeadings": [
+          "link-modules-common-1-work-placement"
+        ],
+        "partCurriculumHeadings": [
+          "link-modules-common-2-enterprise-skills"
+        ],
+        "exactSingleHeadingAgreement": false
+      }
+    },
+    {
+      "id": "lcvp-2013-cl-c3c",
+      "sitting": "2013",
+      "questionRef": "2013 CL Section C Q3(c)",
+      "questionText": "Name a voluntary organisation or a community enterprise in your local area.",
+      "stem": "My Own Place activity is a valuable way to learn about your local area.",
+      "rows": [
+        {
+          "id": "name",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "contextNote": "Name of organisation. 1m. No particular organisation is printed.",
+          "unprinted": true
+        }
+      ],
+      "topicId": "lcvp-link-modules-1-2",
+      "paperPages": [
+        21
+      ],
+      "schemePhysicalPage": 13,
+      "sourceReading": "../2013-main-reading.json",
+      "schemePath": "paper-trail-corpus/markingschemes/2013/LC462CLP000EV.pdf",
+      "schemeSha256": "845f04a8a1ba044fa372deed3e6c16f8aad714fe0bff0af2c069eaeb7f378aa4",
+      "originalSchemePageText": "11 \n(c) \nName a voluntary organisation or community enterprise in your local area.  Write a detailed account of \nthe above body under four relevant headings. \n9 marks \nName of organisation. \n1m \n1. \nOutline of activity/Aims and Objectives. \nWhat the organisation does. \nWho they help. \nWhy they were set up. \n \n2. \nHistory of the organisation. \n \n3. \nFinances and Fundraising. \nHow they are financed? \nFundraising activities. \nProblems with finance/recession. \n \n4. \nStaffing/Volunteers \nWhat staff are needed? \nHow they are recruited? \nTraining offered. \nBenefit of working in the organisation. \n \n5. \nMarketing and Promotion \nHow they get publicity? \n \n6. \nDevelopment Plans and Future Plans \n \n \n4 @ 2m \n \n \n(1 + 1) \n \n \nNo Marks for headings \n(d) \nCommunity organisations depend on local people to volunteer their time and efforts.  Describe how \ncommunity organisations can encourage more involvement by young people. \n6 marks \n1. \nGet involved in projects in the local schools.  Offer to speak to the classes.  Request students to \nget involved in fundraising. Organise competitions in schools with suitable prizes. \n2. \nOffer work placements to LCVP and TY students/ gain a new skill eg first aid/coaching/enhances \nCV/receive awards \n3. \nFun filled way to fill their free time/social aspect/social events \n4. \nSet up clubs for young people.  Help the young people set up their own clubs or give them \nprojects within the community organisation. \n5. \nHave a clearly defined recruitment procedure and publicise it. \n6. \nUse social networking/celebrity apperances to promote the work of the organisation and \ncommunicate with young people. \n7. \nAllow young people make decisions/have input about what they can do within the organisation. \n \n3 @ 2m \n \n(1+1) \n \n \n",
+      "originalPendingRecord": {
+        "cardId": "lcvp-2013-cl-c3c",
+        "headingIds": [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "how": null,
+        "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2013-source-reading/first-topic-proposals.json",
+        "reason": "See source-preflight.json and the parent independent reading.",
+        "internalTopicId": "lcvp-link-modules-1-2",
+        "questionRef": "2013 CL Section C Q3(c)",
+        "methodStatus": "Early informed reading; evidence/crosswalk corroboration pending"
+      },
+      "originalFilingRecordSha256": "507a83a6e48137e818cacf155157077180b985bc15df332edebd41950a4e0433",
+      "decision": null,
+      "currentEvidenceComparison": {
+        "atlasQuestion": "14",
+        "preExistingAtlasHeadings": [
+          "link-modules-common-1-work-placement"
+        ],
+        "partCurriculumHeadings": [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "exactSingleHeadingAgreement": false
+      }
+    },
+    {
+      "id": "lcvp-2013-cl-c3c-2",
+      "sitting": "2013",
+      "questionRef": "2013 CL Section C Q3(c) — account of the organisation",
+      "questionText": "Write a detailed account of the above body under four relevant headings.",
+      "stem": "My Own Place activity is a valuable way to learn about your local area. Name a voluntary organisation or a community enterprise in your local area.",
+      "rows": [
+        {
+          "id": "account",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 8,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "contextNote": "The scheme gives 4 @ 2m (1 + 1). No Marks for headings. Use the same organisation selected in the first ask and four relevant headings. No chosen-organisation account is printed. Complete original guidance: Outline of activity/Aims and Objectives. What the organisation does. Who they help. Why they were set up. | History of the organisation. | Finances and Fundraising. How they are financed? Fundraising activities. Problems with finance/recession. | Staffing/Volunteers What staff are needed? How they are recruited? Training offered. Benefit of working in the organisation. | Marketing and Promotion How they get publicity? | Development Plans and Future Plans",
+          "parts": [
+            {
+              "id": "response-1",
+              "verbatim": "Response 1",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-2",
+              "verbatim": "Response 2",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-3",
+              "verbatim": "Response 3",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "response-4",
+              "verbatim": "Response 4",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ]
+            }
+          ],
+          "unprinted": true
+        }
+      ],
+      "topicId": "lcvp-link-modules-1-2",
+      "paperPages": [
+        21
+      ],
+      "schemePhysicalPage": 13,
+      "sourceReading": "../2013-main-reading.json",
+      "schemePath": "paper-trail-corpus/markingschemes/2013/LC462CLP000EV.pdf",
+      "schemeSha256": "845f04a8a1ba044fa372deed3e6c16f8aad714fe0bff0af2c069eaeb7f378aa4",
+      "originalSchemePageText": "11 \n(c) \nName a voluntary organisation or community enterprise in your local area.  Write a detailed account of \nthe above body under four relevant headings. \n9 marks \nName of organisation. \n1m \n1. \nOutline of activity/Aims and Objectives. \nWhat the organisation does. \nWho they help. \nWhy they were set up. \n \n2. \nHistory of the organisation. \n \n3. \nFinances and Fundraising. \nHow they are financed? \nFundraising activities. \nProblems with finance/recession. \n \n4. \nStaffing/Volunteers \nWhat staff are needed? \nHow they are recruited? \nTraining offered. \nBenefit of working in the organisation. \n \n5. \nMarketing and Promotion \nHow they get publicity? \n \n6. \nDevelopment Plans and Future Plans \n \n \n4 @ 2m \n \n \n(1 + 1) \n \n \nNo Marks for headings \n(d) \nCommunity organisations depend on local people to volunteer their time and efforts.  Describe how \ncommunity organisations can encourage more involvement by young people. \n6 marks \n1. \nGet involved in projects in the local schools.  Offer to speak to the classes.  Request students to \nget involved in fundraising. Organise competitions in schools with suitable prizes. \n2. \nOffer work placements to LCVP and TY students/ gain a new skill eg first aid/coaching/enhances \nCV/receive awards \n3. \nFun filled way to fill their free time/social aspect/social events \n4. \nSet up clubs for young people.  Help the young people set up their own clubs or give them \nprojects within the community organisation. \n5. \nHave a clearly defined recruitment procedure and publicise it. \n6. \nUse social networking/celebrity apperances to promote the work of the organisation and \ncommunicate with young people. \n7. \nAllow young people make decisions/have input about what they can do within the organisation. \n \n3 @ 2m \n \n(1+1) \n \n \n",
+      "originalPendingRecord": {
+        "cardId": "lcvp-2013-cl-c3c-2",
+        "headingIds": [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "how": null,
+        "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2013-source-reading/first-topic-proposals.json",
+        "reason": "See source-preflight.json and the parent independent reading.",
+        "internalTopicId": "lcvp-link-modules-1-2",
+        "questionRef": "2013 CL Section C Q3(c) — account of the organisation",
+        "methodStatus": "Early informed reading; evidence/crosswalk corroboration pending"
+      },
+      "originalFilingRecordSha256": "507a83a6e48137e818cacf155157077180b985bc15df332edebd41950a4e0433",
+      "decision": null,
+      "currentEvidenceComparison": {
+        "atlasQuestion": "14",
+        "preExistingAtlasHeadings": [
+          "link-modules-common-1-work-placement"
+        ],
+        "partCurriculumHeadings": [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "exactSingleHeadingAgreement": false
+      }
+    },
+    {
+      "id": "lcvp-2013-cl-c6c",
+      "sitting": "2013",
+      "questionRef": "2013 CL Section C Q6(c)",
+      "questionText": "Draft an email to the manager of a local business/community organisation inviting him/her to speak to the LCVP class.",
+      "stem": "Visitors into the classroom are a valuable way of learning about local businesses/community organisations.",
+      "rows": [
+        {
+          "id": "email-1",
+          "kind": "point",
+          "verbatim": "To",
+          "marks": 1,
+          "contextNote": "Complete original email and printed marking directions:\nTo: \nEmail address \nSubject: \nClass visit. \nDear Ms ................ \nI am writing on behalf of my 5th year class in .................... School.  As part of our Link Modules \ncourse we want to learn about .................... \nWe would like to invite you to speak to our class on the work \nof your organisation.  We have a double class on Tuesday \nNovember 15th at 2:30pm.  There are 30 students in the class.  \nIf this time and date do not suit you we can arrange an \nalternative. \nI look forward to hearing from you. \nYours sincerely, \nMark Smith  \n5th year LCVP Student. \n\nSummary of Marks \nTo \n   1m \nSubject Line \n1m \nOpening \n1m \nPurpose of email \n1m \nArrangements \n1m \nClosing \n1m \nNeatness/Presentation/Layout 1m \nTotal \n7m"
+        },
+        {
+          "id": "email-2",
+          "kind": "point",
+          "verbatim": "Subject Line",
+          "marks": 1
+        },
+        {
+          "id": "email-3",
+          "kind": "point",
+          "verbatim": "Opening",
+          "marks": 1
+        },
+        {
+          "id": "email-4",
+          "kind": "point",
+          "verbatim": "Purpose of email",
+          "marks": 1
+        },
+        {
+          "id": "email-5",
+          "kind": "point",
+          "verbatim": "Arrangements",
+          "marks": 1
+        },
+        {
+          "id": "email-6",
+          "kind": "point",
+          "verbatim": "Closing",
+          "marks": 1
+        },
+        {
+          "id": "email-7",
+          "kind": "point",
+          "verbatim": "Neatness/Presentation/Layout",
+          "marks": 1
+        }
+      ],
+      "topicId": "lcvp-link-modules-1-0",
+      "paperPages": [
+        30
+      ],
+      "schemePhysicalPage": 17,
+      "sourceReading": "../2013-main-reading.json",
+      "schemePath": "paper-trail-corpus/markingschemes/2013/LC462CLP000EV.pdf",
+      "schemeSha256": "845f04a8a1ba044fa372deed3e6c16f8aad714fe0bff0af2c069eaeb7f378aa4",
+      "originalSchemePageText": "15 \n(c) \nDraft an e-mail to the manager of a local business/community organisation to invite him/her to speak to \nthe LCVP class. \n7 marks \nTo: \nEmail address \nSubject: \nClass visit. \nDear Ms ................ \nI am writing on behalf of my 5th year class in .................... School.  As part of our Link Modules \ncourse we want to learn about .................... \nWe would like to invite you to speak to our class on the work \nof your organisation.  We have a double class on Tuesday \nNovember 15th at 2:30pm.  There are 30 students in the class.  \nIf this time and date do not suit you we can arrange an \nalternative. \nI look forward to hearing from you. \nYours sincerely, \nMark Smith  \n5th year LCVP Student. \n \n(d) \nDescribe how your class would evaluate the success of the visit-in from the guest speaker. \n \n \n9 marks \n1. \nQuestionnaire:  Can be given to the organization visited as well as to the class \nReason:  \nEasy to administer/collate results. \n \nCan be completed anonymously. \n \nGenerally inexpensive. \n \nGood response rate. \n \nThey are objective. \n2. \nAsk Teachers/Member of organisation visited for their opinion. \n \nReason:  \nAllows the class to practice their interview/communication skills. \n \n \nQuestions can be explained if necessary. \n \n \nEasy to do. \n \n \nNo cost involved. \n \n \nYou will get honest feedback/review of teamwork. \n3. \nQuality of report -has enough information/correct type of information been learned. \n \nReason:  \nEasy method to use as all class members must produce a report. \n \n \nReports can be compared easily. \n4. \nReview of Teamwork  \nto see if the class put into practice what they have learned. \nReason  \nObjective was to work well as a team. \n \n \nAll class members are aware of what is involved. \n \n \nSummary of Marks \nTo \n   1m \nSubject Line \n1m \nOpening \n1m \nPurpose of email \n1m \nArrangements \n1m \nClosing \n1m \nNeatness/Presentation/Layout 1m \nTotal \n7m \n",
+      "originalPendingRecord": {
+        "cardId": "lcvp-2013-cl-c6c",
+        "headingIds": [
+          "link-modules-common-2-enterprise-skills"
+        ],
+        "how": null,
+        "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2013-source-reading/first-topic-proposals.json",
+        "reason": "See source-preflight.json and the parent independent reading.",
+        "internalTopicId": "lcvp-link-modules-1-0",
+        "questionRef": "2013 CL Section C Q6(c)",
+        "methodStatus": "Early informed reading; evidence/crosswalk corroboration pending"
+      },
+      "originalFilingRecordSha256": "507a83a6e48137e818cacf155157077180b985bc15df332edebd41950a4e0433",
+      "decision": null,
+      "currentEvidenceComparison": {
+        "atlasQuestion": "17",
+        "preExistingAtlasHeadings": [
+          "link-modules-common-2-enterprise-skills",
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "partCurriculumHeadings": [
+          "link-modules-common-2-enterprise-skills"
+        ],
+        "exactSingleHeadingAgreement": false
+      }
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a4",
+      "sitting": "2023-deferred",
+      "questionRef": "2023 CL Section A Q4 — Deferred sitting",
+      "questionText": "Give three examples of how Odhran takes health and safety in the workplace seriously.",
+      "stem": "",
+      "rows": [
+        {
+          "id": "responses",
+          "kind": "anyN",
+          "verbatim": "Give three examples of how Odhran takes health and safety in the workplace seriously.",
+          "marks": 3,
+          "openList": true,
+          "group": {
+            "claimMax": 3,
+            "perOption": 1,
+            "options": [
+              "Wear appropriate safety clothing",
+              "Gives a health and safety statement to employees to read",
+              "Provides training",
+              "Employees/work experience students have a safe pass"
+            ]
+          },
+          "contextNote": " Complete original wording, models and allocation: Give three examples of how Odhran takes health and safety in the workplace seriously. 3 marks 3 x 1m 1. Wear appropriate safety clothing 2. Gives a health and safety statement to employees to read 3. Provides training 4. Employees/work experience students have a safe pass"
+        }
+      ],
+      "topicId": "lcvp-link-modules-0-0",
+      "paperPages": [
+        5
+      ],
+      "schemePhysicalPage": 4,
+      "sourceReading": "../2023-deferred-reading.json",
+      "schemePath": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "schemeSha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "originalSchemePageText": "3 \n \n \n \nSection A  \n \n         Audio Visual \n \n \n \n        30 marks \n \nQ.1  \nWhat is the name of the company where Molly will do her work placement?                     1 mark                             \n \nMeitheal Ltd  \n \n \n \n \n \n \n \n \n \nQ.2  \nWhy is it better for Molly to do a work placement rather than work shadowing?                             2 marks                               \n  \n \n \n \n \n \n \n \n                                      2 x 1m \n1. Work shadowing is observing \n2. Ge to do the actual job \n3. Work placement more interesting \n \n \n \n \n \n \n \n \nQ.3   \n \n \n                  \nFrom your understanding of the audio visual explain what a social enterprise is.  \n3 marks \n \n \n \n \n \n \n \n \n \n \n \n             3 x 1m \nA social enterprise is a business that tries to solve/social, economic or environmental problems/ \nrather than for profit \n \n \nQ.4  \nGive three examples of how Odhran takes health and safety in the workplace seriously. 3 marks \n \n  \n \n \n \n \n \n \n \n \n \n             3 x 1m  \n1. Wear appropriate safety clothing \n2. Gives a health and safety statement to employees to read \n3. Provides training \n4. Employees/work experience students have a safe pass \n \n \nQ.5  \nExplain how the company where Molly is doing her work experience finances its operations.                    \n \n \n \n \n \n \n \n \n \n \n \n \n \n3 marks \n \n  \n \n \n \n \n \n \n \n \n \n \n 3 x 1m \n1. Tenants pay rent \n2. Profit that are made are reinvested back into the company \n3. Two major investors provided start-up capital \n4. Receive grants from the social development fund \n5. Low interest social loans \n \n \n \n \n",
+      "originalPendingRecord": {
+        "cardId": "lcvp-2023-cl-deferred-a4",
+        "headingIds": [
+          "link-modules-common-1-introduction-to-working-life"
+        ],
+        "how": null,
+        "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-recall-consistency/comparison.json",
+        "reason": "Identifies employer responsibilities for workplace health and safety.",
+        "internalTopicId": "lcvp-link-modules-0-0",
+        "questionRef": "2023 CL Section A Q4 — Deferred sitting",
+        "previousReading": {
+          "cardId": "lcvp-2023-cl-deferred-a4",
+          "headingIds": [
+            "link-modules-common-1-introduction-to-working-life"
+          ],
+          "how": "r2",
+          "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2023-deferred-independent/category-comparison.json",
+          "reason": "Health and safety in the workplace.",
+          "internalTopicId": "lcvp-link-modules-0-0",
+          "questionRef": "2023 CL Section A Q4 — Deferred sitting",
+          "firstHeadingIds": [
+            "link-modules-common-1-introduction-to-working-life"
+          ],
+          "secondHeadingIds": [
+            "link-modules-common-1-introduction-to-working-life"
+          ]
+        },
+        "secondHeadingIds": [
+          "link-modules-common-audio-visual"
+        ],
+        "methodStatus": "New difference under coordinator recall/content rule; third reading pending"
+      },
+      "originalFilingRecordSha256": "b8a642d822afc9f6a35fa90d1329462eeb734056a9ea9e0c3b950096e13da78c",
+      "decision": null
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a6",
+      "sitting": "2023-deferred",
+      "questionRef": "2023 CL Section A Q6 — Deferred sitting",
+      "questionText": "How does Odhran ensure that Molly’s work placement is meaningful? Give reasons for your answers.",
+      "stem": "",
+      "rows": [
+        {
+          "id": "responses",
+          "kind": "anyN",
+          "verbatim": "How does Odhran ensure that Molly’s work placement is meaningful? Give reasons for your answers.",
+          "marks": 6,
+          "openList": true,
+          "group": {
+            "claimMax": 3,
+            "perOption": 2,
+            "options": [
+              "Provides training/IT package",
+              "Sits in on project team meetings",
+              "Goes out on site visits",
+              "Given regular feedback",
+              "Provides a mentor"
+            ]
+          },
+          "contextNote": "The scheme gives three responses two or zero marks each, with no separate award for reasons. Keep the full question together. Complete original wording, models and allocation: How does Odhran ensure that Molly’s work placement is meaningful? Give reasons for your answers. 6 marks 3 x 2m (0/2) 1. Provides training/IT package 2. Sits in on project team meetings 3. Goes out on site visits 4. Given regular feedback 5. Provides a mentor"
+        },
+        {
+          "id": "unprinted-answer",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 0,
+          "unprinted": true,
+          "contextNote": "The source lists five actions but supplies no reasons for them. This notice applies only to those missing reasons and adds no marks."
+        }
+      ],
+      "topicId": "lcvp-link-modules-0-3",
+      "paperPages": [
+        6
+      ],
+      "schemePhysicalPage": 5,
+      "sourceReading": "../2023-deferred-reading.json",
+      "schemePath": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "schemeSha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "originalSchemePageText": "4 \n \n \nQ.6  How does Odhran ensure that Molly’s work placement is meaningful? Give reasons for \nyour answers.  \n \n \n \n \n \n \n \n \n \n 6 marks\n \n  \n                  \n \n \n \n \n \n \n \n        3 x 2m (0/2) \n1. Provides training/IT package \n2. Sits in on project team meetings \n3. Goes out on site visits \n4. Given regular feedback \n5. Provides a mentor \nQ.7  \nIn your opinion why is receiving feedback an important element of a work placement? 6 marks \n \n \n \n \n \n \n \n \n \n \n \n                               3 x 2m (1+1) \n \n1. Employee can gauge how they are performing in a workplace/so they can make informed \n    decisions \n2. Helps with an employee’s ongoing development/skills that need improvement/areas that \nneed work/do the job better \n3. Helps to eliminate mistakes/prevents performance going off track \n4. Reflect on the work placement/Builds confidence/insight gained into what strengths they \n    have \n5. Gives a true/honest perspective/to help with career choice  \n \n \n \nQ.8  \n \nOther than providing feedback, explain why assigning a work place mentor to a student/new \nemployee is important to work placement students/new employees.                                 6 marks   \n \n  \n \n \n \n \n \n \n \n \n \n  3 x 2m (1+1) \n \nA mentor can \n1. Provides practical knowledge  \n2. Provide advice on the workplace/career \n3. Can help improve their skills/provide training \n4. Encourages and enable better professional or personal development \n5. Help to focus students/new employees on their goals \n6. Can provide a network of contacts/reference \n7. Can inspire /motivate/provide a confidence boost \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "originalPendingRecord": {
+        "cardId": "lcvp-2023-cl-deferred-a6",
+        "headingIds": [
+          "link-modules-common-1-work-placement"
+        ],
+        "how": null,
+        "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-recall-consistency/comparison.json",
+        "reason": "Evaluates arrangements that make a work placement meaningful.",
+        "internalTopicId": "lcvp-link-modules-0-3",
+        "questionRef": "2023 CL Section A Q6 — Deferred sitting",
+        "previousReading": {
+          "cardId": "lcvp-2023-cl-deferred-a6",
+          "headingIds": [
+            "link-modules-common-1-work-placement"
+          ],
+          "how": "r2",
+          "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2023-deferred-independent/category-comparison.json",
+          "reason": "Providing meaningful work placement.",
+          "internalTopicId": "lcvp-link-modules-0-3",
+          "questionRef": "2023 CL Section A Q6 — Deferred sitting",
+          "firstHeadingIds": [
+            "link-modules-common-1-work-placement"
+          ],
+          "secondHeadingIds": [
+            "link-modules-common-1-work-placement"
+          ]
+        },
+        "secondHeadingIds": [
+          "link-modules-common-audio-visual"
+        ],
+        "methodStatus": "New difference under coordinator recall/content rule; third reading pending"
+      },
+      "originalFilingRecordSha256": "b8a642d822afc9f6a35fa90d1329462eeb734056a9ea9e0c3b950096e13da78c",
+      "decision": null
+    }
+  ],
+  "limits": [
+    "No application, topicId, canonical filing or generated output changed.",
+    "Six earlier reader disagreements remain; five informed first readings still fail exact single-heading evidence agreement.",
+    "The separate 2023 deferred C4(b) count difference is in ../2023-deferred-count-review.md."
+  ]
+}

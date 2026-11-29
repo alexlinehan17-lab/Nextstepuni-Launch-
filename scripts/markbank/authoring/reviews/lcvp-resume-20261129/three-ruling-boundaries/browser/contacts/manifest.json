@@ -1,0 +1,114 @@
+[
+  {
+    "file": "phone-light-question-01.jpg",
+    "captures": [
+      "lcvp-2023-cl-c4c-390-light-question.jpg",
+      "lcvp-2023-cl-c4c-2-390-light-question.jpg",
+      "lcvp-2023-cl-c4c-3-390-light-question.jpg",
+      "lcvp-2023-cl-c4c-4-390-light-question.jpg",
+      "lcvp-2023-cl-c5d-390-light-question.jpg",
+      "lcvp-2023-cl-c5d-2-390-light-question.jpg",
+      "lcvp-2025-cl-c2b-390-light-question.jpg",
+      "lcvp-2025-cl-c2b-2-390-light-question.jpg"
+    ]
+  },
+  {
+    "file": "phone-light-answer-01.jpg",
+    "captures": [
+      "lcvp-2023-cl-c4c-390-light-answer.jpg",
+      "lcvp-2023-cl-c4c-2-390-light-answer.jpg",
+      "lcvp-2023-cl-c4c-3-390-light-answer.jpg",
+      "lcvp-2023-cl-c4c-4-390-light-answer.jpg",
+      "lcvp-2023-cl-c5d-390-light-answer.jpg",
+      "lcvp-2023-cl-c5d-2-390-light-answer.jpg",
+      "lcvp-2025-cl-c2b-390-light-answer.jpg",
+      "lcvp-2025-cl-c2b-2-390-light-answer.jpg"
+    ]
+  },
+  {
+    "file": "changed-desktop-light-question-01.jpg",
+    "captures": [
+      "lcvp-2023-cl-c4c-1440-light-question.jpg",
+      "lcvp-2023-cl-c4c-2-1440-light-question.jpg",
+      "lcvp-2023-cl-c4c-3-1440-light-question.jpg",
+      "lcvp-2023-cl-c4c-4-1440-light-question.jpg",
+      "lcvp-2023-cl-c5d-1440-light-question.jpg",
+      "lcvp-2023-cl-c5d-2-1440-light-question.jpg",
+      "lcvp-2025-cl-c2b-1440-light-question.jpg",
+      "lcvp-2025-cl-c2b-2-1440-light-question.jpg"
+    ]
+  },
+  {
+    "file": "changed-desktop-light-answer-01.jpg",
+    "captures": [
+      "lcvp-2023-cl-c4c-1440-light-answer.jpg",
+      "lcvp-2023-cl-c4c-2-1440-light-answer.jpg",
+      "lcvp-2023-cl-c4c-3-1440-light-answer.jpg",
+      "lcvp-2023-cl-c4c-4-1440-light-answer.jpg",
+      "lcvp-2023-cl-c5d-1440-light-answer.jpg",
+      "lcvp-2023-cl-c5d-2-1440-light-answer.jpg",
+      "lcvp-2025-cl-c2b-1440-light-answer.jpg",
+      "lcvp-2025-cl-c2b-2-1440-light-answer.jpg"
+    ]
+  },
+  {
+    "file": "phone-dark-question-01.jpg",
+    "captures": [
+      "lcvp-2023-cl-c4c-390-dark-question.jpg",
+      "lcvp-2023-cl-c4c-2-390-dark-question.jpg",
+      "lcvp-2023-cl-c4c-3-390-dark-question.jpg",
+      "lcvp-2023-cl-c4c-4-390-dark-question.jpg",
+      "lcvp-2023-cl-c5d-390-dark-question.jpg",
+      "lcvp-2023-cl-c5d-2-390-dark-question.jpg",
+      "lcvp-2025-cl-c2b-390-dark-question.jpg",
+      "lcvp-2025-cl-c2b-2-390-dark-question.jpg"
+    ]
+  },
+  {
+    "file": "phone-dark-answer-01.jpg",
+    "captures": [
+      "lcvp-2023-cl-c4c-390-dark-answer.jpg",
+      "lcvp-2023-cl-c4c-2-390-dark-answer.jpg",
+      "lcvp-2023-cl-c4c-3-390-dark-answer.jpg",
+      "lcvp-2023-cl-c4c-4-390-dark-answer.jpg",
+      "lcvp-2023-cl-c5d-390-dark-answer.jpg",
+      "lcvp-2023-cl-c5d-2-390-dark-answer.jpg",
+      "lcvp-2025-cl-c2b-390-dark-answer.jpg",
+      "lcvp-2025-cl-c2b-2-390-dark-answer.jpg"
+    ]
+  },
+  {
+    "file": "changed-desktop-dark-question-01.jpg",
+    "captures": [
+      "lcvp-2023-cl-c4c-1440-dark-question.jpg",
+      "lcvp-2023-cl-c4c-2-1440-dark-question.jpg",
+      "lcvp-2023-cl-c4c-3-1440-dark-question.jpg",
+      "lcvp-2023-cl-c4c-4-1440-dark-question.jpg",
+      "lcvp-2023-cl-c5d-1440-dark-question.jpg",
+      "lcvp-2023-cl-c5d-2-1440-dark-question.jpg",
+      "lcvp-2025-cl-c2b-1440-dark-question.jpg",
+      "lcvp-2025-cl-c2b-2-1440-dark-question.jpg"
+    ]
+  },
+  {
+    "file": "changed-desktop-dark-answer-01.jpg",
+    "captures": [
+      "lcvp-2023-cl-c4c-1440-dark-answer.jpg",
+      "lcvp-2023-cl-c4c-2-1440-dark-answer.jpg",
+      "lcvp-2023-cl-c4c-3-1440-dark-answer.jpg",
+      "lcvp-2023-cl-c4c-4-1440-dark-answer.jpg",
+      "lcvp-2023-cl-c5d-1440-dark-answer.jpg",
+      "lcvp-2023-cl-c5d-2-1440-dark-answer.jpg",
+      "lcvp-2025-cl-c2b-1440-dark-answer.jpg",
+      "lcvp-2025-cl-c2b-2-1440-dark-answer.jpg"
+    ]
+  },
+  {
+    "file": "original-sources-01.jpg",
+    "captures": [
+      "lcvp-2023-cl-c4c-390-light-source.jpg",
+      "lcvp-2023-cl-c5d-2-390-light-source.jpg",
+      "lcvp-2025-cl-c2b-2-390-light-source.jpg"
+    ]
+  }
+]

@@ -1,0 +1,354 @@
+[
+  {
+    "id": "lcvp-2015-cl-c2ai",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-2",
+    "conceptId": "named-voluntary-body",
+    "level": "common",
+    "year": 2015,
+    "section": "C",
+    "questionRef": "2015 CL Section C Q2(a)(i)",
+    "questionText": "Name a local voluntary body in your area.",
+    "stem": "Voluntary bodies carry out an important role in our local communities.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 1,
+    "rows": [
+      {
+        "id": "name",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 1,
+        "unprinted": true,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Printed criterion: Name of voluntary body.  The scheme gives marks for the response but supplies no model answer."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2015 marking scheme allocation."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        17
+      ],
+      "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2015-cl-c5bi",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "investigated-career-name",
+    "level": "common",
+    "year": 2015,
+    "section": "C",
+    "questionRef": "2015 CL Section C Q5(b)(i)",
+    "questionText": "Name a career you investigated.",
+    "stem": "You have been asked to complete an investigation on a career of your choice.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 1,
+    "rows": [
+      {
+        "id": "career",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 1,
+        "unprinted": true,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Printed criterion: Name of career..  The scheme gives marks for the response but supplies no model answer."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2015 marking scheme allocation."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        26
+      ],
+      "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2015-cl-c5d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "two-career-pathways",
+    "level": "common",
+    "year": 2015,
+    "section": "C",
+    "questionRef": "2015 CL Section C Q5(d)",
+    "questionText": "Describe two pathways into your chosen career, using suitable headings.",
+    "stem": "You have been asked to complete an investigation on a career of your choice. Name a career you investigated.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "pathway-1",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "heading-1",
+            "verbatim": "Course Title",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-2",
+            "verbatim": "Duration",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-3",
+            "verbatim": "College name/location",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-4",
+            "verbatim": "Entry points/requirements",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-5",
+            "verbatim": "Details of course",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-6",
+            "verbatim": "End qualification/name of qualification",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ],
+        "contextNote": "Printed criterion: Describe two pathways into your chosen career, using suitable headings.. Pathway 1 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced. The scheme gives marks for the response but supplies no model answer.",
+        "unprinted": true
+      },
+      {
+        "id": "pathway-2",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "heading-1",
+            "verbatim": "Course Title",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-2",
+            "verbatim": "Duration",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-3",
+            "verbatim": "College name/location",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-4",
+            "verbatim": "Entry points/requirements",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-5",
+            "verbatim": "Details of course",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-6",
+            "verbatim": "End qualification/name of qualification",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ],
+        "contextNote": "Printed criterion: Describe two pathways into your chosen career, using suitable headings.. Pathway 2 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced. The scheme gives marks for the response but supplies no model answer.",
+        "unprinted": true
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2015 marking scheme allocation."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        27,
+        28
+      ],
+      "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2016-cl-c1b",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-0",
+    "conceptId": "entrepreneur-characteristics",
+    "level": "common",
+    "year": 2016,
+    "section": "C",
+    "questionRef": "2016 CL Section C Q1(b)",
+    "questionText": "Outline three characteristics of an entrepreneur.",
+    "stem": "Entrepreneurs are enterprising people and are essential in today’s society.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "characteristics",
+        "kind": "criterion",
+        "verbatim": "Outline three characteristics of an entrepreneur.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "contextNote": "Original 3@2m (1+1). List is not exhaustive. Preserve all eight models from both columns. Keep each response distinct and credit it only once. Complete original guidance: Risk-takers | Innovative | Hardworking | Future-focused | Motivated | Determined | Decisive | Self-confident",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: the scheme names eight characteristics but prints no outlines of them. All eight names and the printed 3 @ 2 marks (1 + 1) criteria remain above. This notice adds no marks."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2016 marking scheme allocation."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        14,
+        15
+      ],
+      "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  }
+]

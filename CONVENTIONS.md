@@ -393,6 +393,11 @@ and the test net fails loudly on the ones you forget:
    deliberate-registration guards; AgSci once shipped 733 cards outside the net).
 6. `scripts/markbank/authoring/reconcile.py <subject> --baseline write` — the coverage ratchet; the paired
    test pins deck counts + content hashes to `scripts/markbank/coverage-baseline.json`.
+7. Where the deck id is not the archive's subject id (`home-economics` is filed as `home-economics-s-and-s`,
+   `lcvp` as `link-modules`), the archive id goes in `atlasIds` in `data/atlasModel/headings.json` and in
+   `CORPUS_KEY` in `scripts/markbank/paperIndex.mjs`. The page reader and "Open original paper" read it
+   through `archiveSubjectId` (`components/PaperTrail/atlasModel.ts`). A path built from the deck id loads
+   nothing: 1,541 Home Economics cards said "That page did not load" until #441.
 
 Tariff modelling rules learned the hard way: mark values come from the scheme's printed notation, never
 arithmetic ("Any three of the above or similar 2 marks each" is an `anyN` group, not six invented 1-mark

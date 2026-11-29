@@ -1,0 +1,23 @@
+{
+  "subject": "lcvp",
+  "asks": {
+    "lcvp-2016-cl-c3d": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ],
+    "lcvp-2018-cl-c6c": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-b3iii": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r3"
+    ]
+  }
+}

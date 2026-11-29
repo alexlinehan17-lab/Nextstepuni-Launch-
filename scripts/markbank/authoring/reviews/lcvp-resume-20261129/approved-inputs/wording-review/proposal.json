@@ -1,0 +1,1051 @@
+{
+  "preparedAt": "2026-11-20T11:49:46.904451+00:00",
+  "status": "Unapplied; exact live-card wording amendments pending Alex",
+  "pairs": [
+    {
+      "before": {
+        "id": "lcvp-2023-cl-c4d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "methods-business-may-use-evaluate-its",
+        "level": "common",
+        "year": 2023,
+        "section": "C",
+        "questionRef": "2023 CL Section C Q4(d)",
+        "questionText": "Explain three methods a business may use to evaluate its success. Give reasons why the business may have chosen these methods.",
+        "stem": "A business requires many elements to be successful.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "profile-1",
+            "kind": "criterion",
+            "verbatim": "Method",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "THREE matched method/explanation/reason profiles. NO repetition of reasons. Complete original models: Profits/turnover/sales - increased from previous years. Meeting targeted profits/Improved share price | Comparisons with competitors/market share/being the dominant business in a particular industry or for a particular product | Winning awards/recognition from the industry/ISO awards | Good staff relations/no strikes/low staff turnover/committed hardworking staff | Customer loyalty/customers stay with the business, keep coming back/customer feedback | Size of the business/expansion/gaining new markets/new products/diversification | Continuity/length of time in business | Evaluate the success by comparing your business plan to your progress/achieving aims",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Method",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Explanation of Method",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-3",
+                "verbatim": "reason of choosing Method",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-2",
+            "kind": "criterion",
+            "verbatim": "Method",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Method",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Explanation of Method",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-3",
+                "verbatim": "reason of choosing Method",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-3",
+            "kind": "criterion",
+            "verbatim": "Method",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Method",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Explanation of Method",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-3",
+                "verbatim": "reason of choosing Method",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2023 allocation; historical universal award retained for A6"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            27
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2023-cl-c4d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "methods-business-may-use-evaluate-its",
+          "level": "common",
+          "year": 2023,
+          "section": "C",
+          "questionRef": "2023 CL Section C Q4(d) — Explain three evaluation methods",
+          "questionText": "Explain three methods a business may use to evaluate its success.",
+          "stem": "A business requires many elements to be successful.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "Method",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: Explain three evaluation methods. Three method-and-explanation responses at 2 marks, 1+1. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context. Complete original guidance: Profits/turnover/sales - increased from previous years. Meeting targeted profits/Improved share price | Comparisons with competitors/market share/being the dominant business in a particular industry or for a particular product | Winning awards/recognition from the industry/ISO awards | Good staff relations/no strikes/low staff turnover/committed hardworking staff | Customer loyalty/customers stay with the business, keep coming back/customer feedback | Size of the business/expansion/gaining new markets/new products/diversification | Continuity/length of time in business | Evaluate the success by comparing your business plan to your progress/achieving aims",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Method",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "Explanation of Method",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "Method",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: Explain three evaluation methods. Three method-and-explanation responses at 2 marks, 1+1. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Method",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "Explanation of Method",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-3",
+              "kind": "criterion",
+              "verbatim": "Method",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: Explain three evaluation methods. Three method-and-explanation responses at 2 marks, 1+1. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Method",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "Explanation of Method",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Three methods explained | 3 x 3 marks (1+1+1) | No repetition of reasons | 1 for Method | 1 for Explanation of Method | 1 for reason of choosing Method"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              27
+            ],
+            "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2023-cl-c4d-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "methods-business-may-use-evaluate-its-r7-part-2",
+          "level": "common",
+          "year": 2023,
+          "section": "C",
+          "questionRef": "2023 CL Section C Q4(d) — Reasons for those choices",
+          "questionText": "Give reasons why the business may have chosen these methods.",
+          "stem": "A business requires many elements to be successful.\n\nExplain three methods a business may use to evaluate its success.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Reasons for those choices. Three distinct reasons at one mark each, matched to the same methods. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context. The eight models describe success indicators or comparisons, but print no separate reason for selecting each method. Preserve them as method guidance; do not invent the missing justifications. Original marking directions: Three methods explained | 3 x 3 marks (1+1+1) | No repetition of reasons | 1 for Method | 1 for Explanation of Method | 1 for reason of choosing Method Method guidance retained for context: Profits/turnover/sales - increased from previous years. Meeting targeted profits/Improved share price | Comparisons with competitors/market share/being the dominant business in a particular industry or for a particular product | Winning awards/recognition from the industry/ISO awards | Good staff relations/no strikes/low staff turnover/committed hardworking staff | Customer loyalty/customers stay with the business, keep coming back/customer feedback | Size of the business/expansion/gaining new markets/new products/diversification | Continuity/length of time in business | Evaluate the success by comparing your business plan to your progress/achieving aims",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Three methods explained | 3 x 3 marks (1+1+1) | No repetition of reasons | 1 for Method | 1 for Explanation of Method | 1 for reason of choosing Method"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              27
+            ],
+            "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Use the marking scheme’s exact wording in the retained card’s criterion labels. The previously approved split, all original questions, marking directions, controls and total marks remain unchanged.",
+      "paperPhysicalPages": [
+        25,
+        27
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "schemePrintedPages": [
+        15
+      ],
+      "completeSchemePageEvidence": [
+        {
+          "year": 2023,
+          "kind": "markingschemes",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+          "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+          "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+          "physicalPage": 16,
+          "text": "15 \n \nGood design \n \n \n \n2. Price \nPricing/price strategy/Premium penetration/skimming/high price strategy/low price \nYou will be able to sell at a price which customers are willing to pay \nYou can cover your costs (raw materials/staff) as well as make a profit \nBe in line with competitors \n \n3. Place \nWhere to sell your product \nChannels of distribution – how the product gets to market/ \nwholesalers/retailer/internet/telesales \nLogistics/transportation of product  \n \n \n4. Promotion \nAdvertise the product/target market \nSales promotion  \nPersonal selling \nPublic Relations – sponsorship/celebrity endorsement/influencer/giving back to local community \n \n \n(d) \nExplain three methods a business may use to evaluate its success.  Give reasons why the \nbusiness may have chosen these methods.   \n \n  \n \n \n \n \n \n \n9 marks \nThree methods explained  \n \n \n \n \n3 x 3 marks (1+1+1) \nNo repetition of reasons \n \n \n \n             1 for Method \n \n  \n \n \n \n \n \n \n1 for Explanation of Method \n \n  \n \n \n \n \n \n \n1 for reason of choosing Method \n \n1. Profits/turnover/sales - increased from previous years. Meeting targeted profits/Improved \nshare     price \n2. Comparisons with competitors/market share/being the dominant business in a particular \n     industry or for a particular product \n3. Winning awards/recognition from the industry/ISO awards \n4. Good staff relations/no strikes/low staff turnover/committed hardworking staff \n5. Customer loyalty/customers stay with the business, keep coming back/customer feedback \n6. Size of the business/expansion/gaining new markets/new products/diversification \n7. Continuity/length of time in business \n8. Evaluate the success by comparing your business plan to your progress/achieving aims \n \n \n \n \n \n \n \n \n \n \n"
+        }
+      ],
+      "fullSchemeBlock": "Scheme physical page 16\n15 \n \nGood design \n \n \n \n2. Price \nPricing/price strategy/Premium penetration/skimming/high price strategy/low price \nYou will be able to sell at a price which customers are willing to pay \nYou can cover your costs (raw materials/staff) as well as make a profit \nBe in line with competitors \n \n3. Place \nWhere to sell your product \nChannels of distribution – how the product gets to market/ \nwholesalers/retailer/internet/telesales \nLogistics/transportation of product  \n \n \n4. Promotion \nAdvertise the product/target market \nSales promotion  \nPersonal selling \nPublic Relations – sponsorship/celebrity endorsement/influencer/giving back to local community \n \n \n(d) \nExplain three methods a business may use to evaluate its success.  Give reasons why the \nbusiness may have chosen these methods.   \n \n  \n \n \n \n \n \n \n9 marks \nThree methods explained  \n \n \n \n \n3 x 3 marks (1+1+1) \nNo repetition of reasons \n \n \n \n             1 for Method \n \n  \n \n \n \n \n \n \n1 for Explanation of Method \n \n  \n \n \n \n \n \n \n1 for reason of choosing Method \n \n1. Profits/turnover/sales - increased from previous years. Meeting targeted profits/Improved \nshare     price \n2. Comparisons with competitors/market share/being the dominant business in a particular \n     industry or for a particular product \n3. Winning awards/recognition from the industry/ISO awards \n4. Good staff relations/no strikes/low staff turnover/committed hardworking staff \n5. Customer loyalty/customers stay with the business, keep coming back/customer feedback \n6. Size of the business/expansion/gaining new markets/new products/diversification \n7. Continuity/length of time in business \n8. Evaluate the success by comparing your business plan to your progress/achieving aims \n \n \n \n \n \n \n \n \n \n \n",
+      "labels": [
+        "Explain three evaluation methods",
+        "Reasons for those choices"
+      ],
+      "sourceImages": [
+        "evidence/2023-2023-paper-07.png",
+        "evidence/2023-2023-scheme-04.png"
+      ],
+      "supersedes": {
+        "folder": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024",
+        "proposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/agreed-proposal.json",
+        "proposalSha256": "760df956914f0cb6a1b76e7b3d787d233b458a17940bcebe45eee434bd4017fb",
+        "cardsSha256": "10e4924fd08318d1955d720ebd00b951eb94596702cb1479e3f7a8888b5d7248",
+        "approvalSha256": "01d76f93b85fa0a87a4995020e246fff7d81b46a3911c7c55ac2b988d463db59",
+        "cardId": "lcvp-2023-cl-c4d",
+        "earlierProposedCards": [
+          {
+            "id": "lcvp-2023-cl-c4d",
+            "subjectId": "lcvp",
+            "topicId": "lcvp-link-modules-1-1",
+            "conceptId": "methods-business-may-use-evaluate-its",
+            "level": "common",
+            "year": 2023,
+            "section": "C",
+            "questionRef": "2023 CL Section C Q4(d) — Explain three evaluation methods",
+            "questionText": "Explain three methods a business may use to evaluate its success.",
+            "stem": "A business requires many elements to be successful.",
+            "figureKey": "",
+            "labelKey": [],
+            "totalMarks": 6,
+            "rows": [
+              {
+                "id": "profile-1",
+                "kind": "criterion",
+                "verbatim": "Method + Explanation of Method",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ],
+                "contextNote": "Practice scope: Explain three evaluation methods. Three method-and-explanation responses at 2 marks, 1+1. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context. Complete original guidance: Profits/turnover/sales - increased from previous years. Meeting targeted profits/Improved share price | Comparisons with competitors/market share/being the dominant business in a particular industry or for a particular product | Winning awards/recognition from the industry/ISO awards | Good staff relations/no strikes/low staff turnover/committed hardworking staff | Customer loyalty/customers stay with the business, keep coming back/customer feedback | Size of the business/expansion/gaining new markets/new products/diversification | Continuity/length of time in business | Evaluate the success by comparing your business plan to your progress/achieving aims",
+                "parts": [
+                  {
+                    "id": "component-1",
+                    "verbatim": "Method",
+                    "marks": 1,
+                    "permittedMarks": [
+                      0,
+                      1
+                    ]
+                  },
+                  {
+                    "id": "component-2",
+                    "verbatim": "Explanation of Method",
+                    "marks": 1,
+                    "permittedMarks": [
+                      0,
+                      1
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "profile-2",
+                "kind": "criterion",
+                "verbatim": "Method + Explanation of Method",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ],
+                "contextNote": "Practice scope: Explain three evaluation methods. Three method-and-explanation responses at 2 marks, 1+1. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context.",
+                "parts": [
+                  {
+                    "id": "component-1",
+                    "verbatim": "Method",
+                    "marks": 1,
+                    "permittedMarks": [
+                      0,
+                      1
+                    ]
+                  },
+                  {
+                    "id": "component-2",
+                    "verbatim": "Explanation of Method",
+                    "marks": 1,
+                    "permittedMarks": [
+                      0,
+                      1
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "profile-3",
+                "kind": "criterion",
+                "verbatim": "Method + Explanation of Method",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ],
+                "contextNote": "Practice scope: Explain three evaluation methods. Three method-and-explanation responses at 2 marks, 1+1. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context.",
+                "parts": [
+                  {
+                    "id": "component-1",
+                    "verbatim": "Method",
+                    "marks": 1,
+                    "permittedMarks": [
+                      0,
+                      1
+                    ]
+                  },
+                  {
+                    "id": "component-2",
+                    "verbatim": "Explanation of Method",
+                    "marks": 1,
+                    "permittedMarks": [
+                      0,
+                      1
+                    ]
+                  }
+                ]
+              }
+            ],
+            "tariffModel": {
+              "kind": "fixed",
+              "notation": "Three methods explained | 3 x 3 marks (1+1+1) | No repetition of reasons | 1 for Method | 1 for Explanation of Method | 1 for reason of choosing Method"
+            },
+            "sourceMaterial": {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                27
+              ],
+              "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          },
+          {
+            "id": "lcvp-2023-cl-c4d-2",
+            "subjectId": "lcvp",
+            "topicId": "lcvp-link-modules-1-1",
+            "conceptId": "methods-business-may-use-evaluate-its-r7-part-2",
+            "level": "common",
+            "year": 2023,
+            "section": "C",
+            "questionRef": "2023 CL Section C Q4(d) — Reasons for those choices",
+            "questionText": "Give reasons why the business may have chosen these methods.",
+            "stem": "A business requires many elements to be successful.\n\nExplain three methods a business may use to evaluate its success.",
+            "figureKey": "",
+            "labelKey": [],
+            "totalMarks": 3,
+            "rows": [
+              {
+                "id": "unprinted-answer",
+                "kind": "criterion",
+                "verbatim": "The scheme prints no answer for this part.",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "unprinted": true,
+                "contextNote": "Practice scope: Reasons for those choices. Three distinct reasons at one mark each, matched to the same methods. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context. The eight models describe success indicators or comparisons, but print no separate reason for selecting each method. Preserve them as method guidance; do not invent the missing justifications. Original marking directions: Three methods explained | 3 x 3 marks (1+1+1) | No repetition of reasons | 1 for Method | 1 for Explanation of Method | 1 for reason of choosing Method Method guidance retained for context: Profits/turnover/sales - increased from previous years. Meeting targeted profits/Improved share price | Comparisons with competitors/market share/being the dominant business in a particular industry or for a particular product | Winning awards/recognition from the industry/ISO awards | Good staff relations/no strikes/low staff turnover/committed hardworking staff | Customer loyalty/customers stay with the business, keep coming back/customer feedback | Size of the business/expansion/gaining new markets/new products/diversification | Continuity/length of time in business | Evaluate the success by comparing your business plan to your progress/achieving aims",
+                "parts": [
+                  {
+                    "id": "response-1",
+                    "verbatim": "Response 1",
+                    "marks": 1,
+                    "permittedMarks": [
+                      0,
+                      1
+                    ]
+                  },
+                  {
+                    "id": "response-2",
+                    "verbatim": "Response 2",
+                    "marks": 1,
+                    "permittedMarks": [
+                      0,
+                      1
+                    ]
+                  },
+                  {
+                    "id": "response-3",
+                    "verbatim": "Response 3",
+                    "marks": 1,
+                    "permittedMarks": [
+                      0,
+                      1
+                    ]
+                  }
+                ]
+              }
+            ],
+            "tariffModel": {
+              "kind": "fixed",
+              "notation": "Three methods explained | 3 x 3 marks (1+1+1) | No repetition of reasons | 1 for Method | 1 for Explanation of Method | 1 for reason of choosing Method"
+            },
+            "sourceMaterial": {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                27
+              ],
+              "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          }
+        ]
+      },
+      "wordingChanges": [
+        {
+          "rowId": "profile-1",
+          "before": "Method + Explanation of Method",
+          "after": "Method"
+        },
+        {
+          "rowId": "profile-2",
+          "before": "Method + Explanation of Method",
+          "after": "Method"
+        },
+        {
+          "rowId": "profile-3",
+          "before": "Method + Explanation of Method",
+          "after": "Method"
+        }
+      ]
+    },
+    {
+      "before": {
+        "id": "lcvp-2018-cl-c2d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "c2d",
+        "level": "common",
+        "year": 2018,
+        "section": "C",
+        "questionRef": "2018 CL Section C Q2(d)",
+        "questionText": "Describe how your work experience/shadowing has influenced you in your choice of career. Refer to two possible career paths evaluating each.",
+        "stem": "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "evaluation",
+            "kind": "criterion",
+            "verbatim": "Describe how the work experience/shadowing has influenced you in your choice of career. Refer to two possible career paths evaluating each.",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "contextNote": "The original scheme explicitly prices this task at 8 although the actual paper page omits its individual tariff. Two influence/evaluation responses, 2 marks (1+1) each. Keep each response distinct and credit it only once. Complete original guidance: Helped to make a decision regarding their career choice/does or does not want to pursue it after they leave school. | Experienced the type of work involved in the career/enjoyed it or did not enjoy what was involved in this particular job. | Realised what skills are required for this career/have or do not have these skills. | Motivated the student to work harder in school to get the necessary points/entry requirements to study a course in college. | Found out about the job prospects/good/poor/salary.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "career-paths",
+            "kind": "criterion",
+            "verbatim": "Two Career Paths-2 routes to same profession",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "contextNote": "The separately printed two career-path responses receive 2 (1+1) each. Preserve the source allowance for two routes to the SAME profession; do not require two different professions.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2018 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            21
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2018-cl-c2d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c2d",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q2(d) — Influence of work experience",
+          "questionText": "Describe how your work experience/shadowing has influenced you in your choice of career.",
+          "stem": "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "evaluation",
+              "kind": "criterion",
+              "verbatim": "Describe how the work experience/shadowing has influenced you in your choice of career.",
+              "marks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "contextNote": "Practice scope: Influence of work experience. Two influence responses at two marks each, 1+1. Both the original paper page21 and scheme give8marks for the complete question. This ask carries the separate4marks for influence on career choice, two responses at2 (1+1). Complete original guidance: Helped to make a decision regarding their career choice/does or does not want to pursue it after they leave school. | Experienced the type of work involved in the career/enjoyed it or did not enjoy what was involved in this particular job. | Realised what skills are required for this career/have or do not have these skills. | Motivated the student to work harder in school to get the necessary points/entry requirements to study a course in college. | Found out about the job prospects/good/poor/salary.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "2@ 2m (1+1) | Two Career Paths-2 routes to same profession | 2@2m (1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              21
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2018-cl-c2d-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c2d-r7-part-2",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q2(d) — Two career paths evaluated",
+          "questionText": "Refer to two possible career paths evaluating each.",
+          "stem": "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.\n\nDescribe how your work experience/shadowing has influenced you in your choice of career. Refer to two possible career paths evaluating each.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Two career paths evaluated. Two career paths at two marks each, 1+1. Printed directions: 2@ 2m (1+1) | Two Career Paths-2 routes to same profession | 2@2m (1+1). Original criterion: Two Career Paths-2 routes to same profession. The separately printed two career-path responses receive 2 (1+1) each. Preserve the source allowance for two routes to the SAME profession; do not require two different professions.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "2@ 2m (1+1) | Two Career Paths-2 routes to same profession | 2@2m (1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              21
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Use the marking scheme’s exact wording in the retained card’s criterion labels. The previously approved split, all original questions, marking directions, controls and total marks remain unchanged.",
+      "paperPhysicalPages": [
+        14,
+        19,
+        21
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "schemePrintedPages": [
+        11
+      ],
+      "fullSchemeBlock": "Scheme physical page 13\n11 \n \n (d) Describe how the work experience/shadowing has influenced you in your choice of career. \nRefer to two possible career paths  evaluating each.  \n8 marks \n1. Helped to make a decision regarding their career choice/does or does not want to \npursue it after they leave school. \n2. Experienced the type of work involved in the career/enjoyed it or did not enjoy what \nwas involved in this particular job. \n3. Realised what skills are required for this career/have or do not have these skills. \n4. Motivated the student to work harder in school to get the necessary points/entry \nrequirements to study a course in college. \n5. Found out about the job prospects/good/poor/salary. \n \n \n \n2@ 2m (1+1) \n Two Career Paths-2 routes to same profession \n \n \n2@2m  (1+1) \n \n Q.3   Your local area has decided to enter the Tidy Towns competition. \n       \n         \n(a) List two sources of employment in the local area.  \n2 marks \nAny two workplaces named @ 1 mark each \n(b) Present the SWOT analysis the organising committee would draw-up for your local area.                         \n \n8 marks \nSWOT analysis: A relevant statement for each point \n \nStrengths:  \nLocation \n \n \nHistorical points of interest \n \n \nAmenities \n \n \nInfrastructure \n \n \nCommunity Spirit/people/availability of volunteers with skills \n \nWeaknesses: Parking and traffic management/infrastructure \n \n \nLack of accommodation for tourists \n \n \nLack of volunteers \n \n \n \nOpportunities: Develop tourism industry \n \n \nExploit the areas natural resources \n \n \nNew business opportunities  \n \nProvide more employment to local people \n \n \n \nThreats: \nCompetition from other similar towns/villages \n \n \nSecuring financial support \n \n \nOther communities applying for the same grants \n \n \nSeasonal activities and weather dependent  \n \n \nLack of community interest \n \n \n    \n \n \n \n \n \n \n             4@2m(1/1) \n2 points under each heading \n1 specific point to tidy towns \nNo marks for headings \nNo repetition of points \n \n \n \n \n",
+      "sourceImages": [
+        "evidence/2018-2018-paper-04.png",
+        "evidence/2018-2018-paper-05.png",
+        "evidence/2018-2018-paper-06.png",
+        "evidence/2018-2018-scheme-04.png"
+      ],
+      "readerExposure": "The parent supplied the four candidate identities, noting discovery from source reading, but no decisions. Current live card prompts, stems, topics, answer rows and marking notes were read. Some original pages were already seen in the immediately preceding independent pass. Root result files were not opened. Independent judgement, not pristine blindness; source-discovery selection is an exposure cue, not assumed split proof.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2017-2018/agreed-proposal.json",
+      "supersedes": {
+        "folder": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-fifteen-older-corrections",
+        "proposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-fifteen-older-corrections/proposal.json",
+        "proposalSha256": "111fd0329ec200f7aa63eeb9199a8f1c9599daa40a44a72093936f946d14f459",
+        "cardsSha256": "f63dec2974bfec4c1e75e863c9facaa65007d4b6dcdaf8a83574553d05e20d77",
+        "approvalSha256": "4fb09d3954e85b5cff4ed584b944085a3d6ddbcb40c740deac2c241475aad96e",
+        "cardId": "lcvp-2018-cl-c2d",
+        "earlierProposedCards": [
+          {
+            "id": "lcvp-2018-cl-c2d",
+            "subjectId": "lcvp",
+            "topicId": "lcvp-link-modules-0-2",
+            "conceptId": "c2d",
+            "level": "common",
+            "year": 2018,
+            "section": "C",
+            "questionRef": "2018 CL Section C Q2(d) — Influence of work experience",
+            "questionText": "Describe how your work experience/shadowing has influenced you in your choice of career.",
+            "stem": "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.",
+            "figureKey": "",
+            "labelKey": [],
+            "totalMarks": 4,
+            "rows": [
+              {
+                "id": "evaluation",
+                "kind": "criterion",
+                "verbatim": "Describe how your work experience/shadowing has influenced you in your choice of career.",
+                "marks": 4,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "contextNote": "Practice scope: Influence of work experience. Two influence responses at two marks each, 1+1. Both the original paper page21 and scheme give8marks for the complete question. This ask carries the separate4marks for influence on career choice, two responses at2 (1+1). Complete original guidance: Helped to make a decision regarding their career choice/does or does not want to pursue it after they leave school. | Experienced the type of work involved in the career/enjoyed it or did not enjoy what was involved in this particular job. | Realised what skills are required for this career/have or do not have these skills. | Motivated the student to work harder in school to get the necessary points/entry requirements to study a course in college. | Found out about the job prospects/good/poor/salary.",
+                "parts": [
+                  {
+                    "id": "response-1",
+                    "verbatim": "Response 1",
+                    "marks": 2,
+                    "permittedMarks": [
+                      0,
+                      1,
+                      2
+                    ]
+                  },
+                  {
+                    "id": "response-2",
+                    "verbatim": "Response 2",
+                    "marks": 2,
+                    "permittedMarks": [
+                      0,
+                      1,
+                      2
+                    ]
+                  }
+                ]
+              }
+            ],
+            "tariffModel": {
+              "kind": "fixed",
+              "notation": "2@ 2m (1+1) | Two Career Paths-2 routes to same profession | 2@2m (1+1)"
+            },
+            "sourceMaterial": {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                21
+              ],
+              "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          },
+          {
+            "id": "lcvp-2018-cl-c2d-2",
+            "subjectId": "lcvp",
+            "topicId": "lcvp-link-modules-0-2",
+            "conceptId": "c2d-r7-part-2",
+            "level": "common",
+            "year": 2018,
+            "section": "C",
+            "questionRef": "2018 CL Section C Q2(d) — Two career paths evaluated",
+            "questionText": "Refer to two possible career paths evaluating each.",
+            "stem": "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.\n\nDescribe how your work experience/shadowing has influenced you in your choice of career. Refer to two possible career paths evaluating each.",
+            "figureKey": "",
+            "labelKey": [],
+            "totalMarks": 4,
+            "rows": [
+              {
+                "id": "unprinted-answer",
+                "kind": "criterion",
+                "verbatim": "The scheme prints no answer for this part.",
+                "marks": 4,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "unprinted": true,
+                "contextNote": "Practice scope: Two career paths evaluated. Two career paths at two marks each, 1+1. Printed directions: 2@ 2m (1+1) | Two Career Paths-2 routes to same profession | 2@2m (1+1). Original criterion: Two Career Paths-2 routes to same profession. The separately printed two career-path responses receive 2 (1+1) each. Preserve the source allowance for two routes to the SAME profession; do not require two different professions.",
+                "parts": [
+                  {
+                    "id": "response-1",
+                    "verbatim": "Response 1",
+                    "marks": 2,
+                    "permittedMarks": [
+                      0,
+                      1,
+                      2
+                    ]
+                  },
+                  {
+                    "id": "response-2",
+                    "verbatim": "Response 2",
+                    "marks": 2,
+                    "permittedMarks": [
+                      0,
+                      1,
+                      2
+                    ]
+                  }
+                ]
+              }
+            ],
+            "tariffModel": {
+              "kind": "fixed",
+              "notation": "2@ 2m (1+1) | Two Career Paths-2 routes to same profession | 2@2m (1+1)"
+            },
+            "sourceMaterial": {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                21
+              ],
+              "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          }
+        ]
+      },
+      "wordingChanges": [
+        {
+          "rowId": "evaluation",
+          "before": "Describe how your work experience/shadowing has influenced you in your choice of career.",
+          "after": "Describe how the work experience/shadowing has influenced you in your choice of career."
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "beforeLiveCards": 2,
+    "approvedAfterAsks": 4,
+    "afterAsks": 4,
+    "marksBefore": 17,
+    "marksAfter": 17,
+    "amendedExistingIds": 2,
+    "unchangedNewIds": 2
+  }
+}

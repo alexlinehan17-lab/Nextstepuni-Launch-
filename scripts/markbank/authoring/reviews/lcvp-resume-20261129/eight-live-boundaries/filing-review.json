@@ -1,0 +1,240 @@
+[
+  {
+    "cardId": "lcvp-2015-cl-c1a",
+    "sourceAddress": "C1(a) / source split 1",
+    "firstReaderHeadingIds": [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-2-an-enterprise-activity"
+    ],
+    "secondReaderReason": "Names the student’s planned LCVP activity.",
+    "status": "Third reading required; no final heading selected",
+    "applied": false,
+    "canonicalFilingCreated": false
+  },
+  {
+    "cardId": "lcvp-2015-cl-c1a-2",
+    "sourceAddress": "C1(a) / source split 2",
+    "firstReaderHeadingIds": [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-2-an-enterprise-activity"
+    ],
+    "secondReaderReason": "Outlines the same planned LCVP activity.",
+    "status": "Third reading required; no final heading selected",
+    "applied": false,
+    "canonicalFilingCreated": false
+  },
+  {
+    "cardId": "lcvp-2016-cl-b2a",
+    "sourceAddress": "B2(a)(i)",
+    "firstReaderHeadingIds": [
+      "link-modules-common-2-local-voluntarycommunity-enterprises"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-2-local-voluntarycommunity-enterprises"
+    ],
+    "secondReaderReason": "Explains the chosen stakeholder’s contribution to a community committee.",
+    "status": "Earlier independent readers agree; source evidence retained for section 9 validation",
+    "applied": false,
+    "canonicalFilingCreated": false
+  },
+  {
+    "cardId": "lcvp-2016-cl-b2aii",
+    "sourceAddress": "B2(a)(ii)",
+    "firstReaderHeadingIds": [
+      "link-modules-common-2-local-voluntarycommunity-enterprises"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-2-local-voluntarycommunity-enterprises"
+    ],
+    "secondReaderReason": "Explains benefits from participating in the community committee.",
+    "status": "Earlier independent readers agree; source evidence retained for section 9 validation",
+    "applied": false,
+    "canonicalFilingCreated": false
+  },
+  {
+    "cardId": "lcvp-2017-cl-a5",
+    "sourceAddress": "A5 / source split 1",
+    "firstReaderHeadingIds": [
+      "link-modules-common-audio-visual"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-1-career-investigation"
+    ],
+    "secondReaderReason": "Judges whether the proposed career path is realistic.",
+    "status": "Third reading required; no final heading selected",
+    "applied": false,
+    "canonicalFilingCreated": false
+  },
+  {
+    "cardId": "lcvp-2017-cl-a5-2",
+    "sourceAddress": "A5 / source split 2",
+    "firstReaderHeadingIds": [
+      "link-modules-common-audio-visual"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-1-career-investigation"
+    ],
+    "secondReaderReason": "Justifies that career-path judgment using the recorded context.",
+    "status": "Third reading required; no final heading selected",
+    "applied": false,
+    "canonicalFilingCreated": false
+  },
+  {
+    "cardId": "lcvp-2017-cl-c4a",
+    "sourceAddress": "C4(a) / source split 1",
+    "firstReaderHeadingIds": [
+      "link-modules-common-2-local-business-enterprises"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-2-local-business-enterprises"
+    ],
+    "secondReaderReason": "Names the local business being visited.",
+    "status": "Earlier independent readers agree; source evidence retained for section 9 validation",
+    "applied": false,
+    "canonicalFilingCreated": false
+  },
+  {
+    "cardId": "lcvp-2017-cl-c4a-2",
+    "sourceAddress": "C4(a) / source split 2",
+    "firstReaderHeadingIds": [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-2-local-business-enterprises"
+    ],
+    "secondReaderReason": "Sets objectives for the class visit to that business.",
+    "status": "Third reading required; no final heading selected",
+    "applied": false,
+    "canonicalFilingCreated": false
+  },
+  {
+    "cardId": "lcvp-2018-cl-c1d",
+    "sourceAddress": "C1(d) / source split 1",
+    "firstReaderHeadingIds": [
+      "link-modules-common-2-local-business-enterprises"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-2-local-business-enterprises"
+    ],
+    "secondReaderReason": "Explains importance of planning for business success.",
+    "status": "Earlier independent readers agree; source evidence retained for section 9 validation",
+    "applied": false,
+    "canonicalFilingCreated": false
+  },
+  {
+    "cardId": "lcvp-2018-cl-c1d-2",
+    "sourceAddress": "C1(d) / source split 2",
+    "firstReaderHeadingIds": [
+      "link-modules-common-2-local-business-enterprises"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-2-enterprise-skills"
+    ],
+    "secondReaderReason": "Explains importance of good managerial skills.",
+    "status": "Third reading required; no final heading selected",
+    "applied": false,
+    "canonicalFilingCreated": false
+  },
+  {
+    "cardId": "lcvp-2018-cl-c1d-3",
+    "sourceAddress": "C1(d) / source split 3",
+    "firstReaderHeadingIds": [
+      "link-modules-common-2-local-business-enterprises"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-2-local-business-enterprises"
+    ],
+    "secondReaderReason": "Explains importance of developing the business’s products.",
+    "status": "Earlier independent readers agree; source evidence retained for section 9 validation",
+    "applied": false,
+    "canonicalFilingCreated": false
+  },
+  {
+    "cardId": "lcvp-2021-cl-a6i",
+    "sourceAddress": "A6(i) / source split 1",
+    "firstReaderHeadingIds": [
+      "link-modules-common-1-job-seeking-skills"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-audio-visual"
+    ],
+    "secondReaderReason": "Identify and explain the skill shown by Mark in the recorded interview.",
+    "status": "Third reading required; no final heading selected",
+    "applied": false,
+    "canonicalFilingCreated": false
+  },
+  {
+    "cardId": "lcvp-2021-cl-a6i-2",
+    "sourceAddress": "A6(i) / source split 2",
+    "firstReaderHeadingIds": [
+      "link-modules-common-1-job-seeking-skills"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-audio-visual"
+    ],
+    "secondReaderReason": "Identify and explain the quality shown by Mark in the recorded interview.",
+    "status": "Third reading required; no final heading selected",
+    "applied": false,
+    "canonicalFilingCreated": false
+  },
+  {
+    "cardId": "lcvp-2025-cl-b3ii",
+    "sourceAddress": "B3(ii) / source split 1",
+    "firstReaderHeadingIds": [
+      "link-modules-common-2-an-enterprise-activity"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-2-local-voluntarycommunity-enterprises"
+    ],
+    "secondReaderReason": "Identify a local community improvement.",
+    "status": "Third reading required; no final heading selected",
+    "applied": false,
+    "canonicalFilingCreated": false
+  },
+  {
+    "cardId": "lcvp-2025-cl-b3ii-2",
+    "sourceAddress": "B3(ii) / source split 2",
+    "firstReaderHeadingIds": [
+      "link-modules-common-2-an-enterprise-activity"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-2-an-enterprise-activity"
+    ],
+    "secondReaderReason": "Develop an action plan for the selected community improvement.",
+    "status": "Earlier independent readers agree; source evidence retained for section 9 validation",
+    "applied": false,
+    "canonicalFilingCreated": false
+  },
+  {
+    "cardId": "lcvp-2025-cl-c6c",
+    "sourceAddress": "C6(c) / source split 1",
+    "firstReaderHeadingIds": [
+      "link-modules-common-1-introduction-to-working-life"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-1-introduction-to-working-life"
+    ],
+    "secondReaderReason": "Advantages for an employee working from home.",
+    "status": "Earlier independent readers agree; source evidence retained for section 9 validation; earlier selected-case filing disagreement also remains for coordinator reconciliation",
+    "applied": false,
+    "canonicalFilingCreated": false
+  },
+  {
+    "cardId": "lcvp-2025-cl-c6c-2",
+    "sourceAddress": "C6(c) / source split 2",
+    "firstReaderHeadingIds": [
+      "link-modules-common-1-introduction-to-working-life"
+    ],
+    "secondReaderHeadingIds": [
+      "link-modules-common-1-introduction-to-working-life"
+    ],
+    "secondReaderReason": "Disadvantages for an employee working from home.",
+    "status": "Earlier independent readers agree; source evidence retained for section 9 validation; earlier selected-case filing disagreement also remains for coordinator reconciliation",
+    "applied": false,
+    "canonicalFilingCreated": false
+  }
+]

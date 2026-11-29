@@ -1,0 +1,5 @@
+# Remaining Russian replay inputs
+
+This archive preserves the exact reviewed inputs for the thirteen remaining sitting replays. It does not alter any live runtime deck. All thirteen builders were rehearsed read-only against the pinned original PDFs and match the saved reviewed authored cards after the standard fixed-notice normalization. `manifest.json` records every input hash. Each sitting is still applied, checked, committed and pushed separately through the replay helpers; release a pull request every four sittings. The coordinator alone merges.
+
+The archive contains the selected sitting builders, source checks, existing test files, required fixed-notice and split evidence, selected authored cards and approved runtime targets. Each source PDF is identified by the builder's pinned hash and by the source-reading records in the parent directory. This removes the dependency on unpushed working files in the old continuation worktree. It does not replace the final source, filing, preservation, reconciliation, browser or batch checks.

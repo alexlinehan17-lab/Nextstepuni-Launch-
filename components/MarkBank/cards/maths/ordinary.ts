@@ -54895,11 +54895,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q4-a", topicId: "maths-2-3", conceptId: "p2-q4-a",
     section: "A", questionRef: "2012 OL Paper 2 Q4(a)",
-    stem: "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram.",
+    stem: "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
     questionText: "Find the equation of c₁.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2012-ol-p2-q4-a-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit such as identification of a relevant formula.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
+    { id: "maths-2012-ol-p2-q4-a-solution-2", kind: "point", verbatim: "High Partial Credit — An almost correct response e.g. mishandles r².", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,4,7,10],"fullCreditMinusOne":false,"schemeFileid":"LC003GLP000EV.pdf","schemePages":[42,61],"generalNotesPages":[56,57]},
     sourceMaterial: {
@@ -54917,7 +54918,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q4-a",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q4-a.png",
           "srcHash": "7445d17fb07fa845130787cdfda51ad2",
-          "alt": "The question as printed on the paper — Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram. Find the equation of c₁.",
+          "alt": "The question as printed on the paper — The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0). Find the equation of c₁.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -54938,7 +54939,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q4-b", topicId: "maths-2-3", conceptId: "p2-q4-b",
     section: "A", questionRef: "2012 OL Paper 2 Q4(b)",
-    stem: "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram.",
+    stem: "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
     questionText: "Show that the point P(−3, 4) is on c₁.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -54961,7 +54962,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q4-b",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q4-b.png",
           "srcHash": "077701f63ec402e99964f416161690ec",
-          "alt": "The question as printed on the paper — Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram. Show that the point P(−3, 4) is on c₁.",
+          "alt": "The question as printed on the paper — The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0). Show that the point P(−3, 4) is on c₁.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -54982,12 +54983,13 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q4-c", topicId: "maths-2-3", conceptId: "p2-q4-c",
     section: "A", questionRef: "2012 OL Paper 2 Q4(c)",
-    stem: "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram.",
+    stem: "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
     questionText: "The two circles touch at P(−3, 4). P is on the line joining the two centres. Find the equation of c₂.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2012-ol-p2-q4-c-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit e.g. use of translation indicated.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
     { id: "maths-2012-ol-p2-q4-c-solution-2", kind: "point", verbatim: "High Partial Credit — Almost correct response such as correct centre and radius indicated.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
+    { id: "maths-2012-ol-p2-q4-c-solution-3", kind: "point", verbatim: "High Partial Credit — Correct answer without work shown.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,4,5],"fullCreditMinusOne":false,"schemeFileid":"LC003GLP000EV.pdf","schemePages":[43,61],"generalNotesPages":[56,57]},
     sourceMaterial: {
@@ -55006,7 +55008,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q4-c",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q4-c.png",
           "srcHash": "0fb3c74f38810245f36656c851ddcfa6",
-          "alt": "The question as printed on the paper — Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram. The two circles touch at P(−3, 4). P is on the line joining the two centres. Find the equation of… Full card prompt: Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram. The two circles touch at P(−3, 4). P is on the line joining the two centres. Find the equation of c₂.",
+          "alt": "The question as printed on the paper — The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0). The two circles touch at P(−3, 4). P is on the line joining the two centres. Find the equation of c₂.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55027,11 +55029,13 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q4-d", topicId: "maths-2-3", conceptId: "p2-q4-d",
     section: "A", questionRef: "2012 OL Paper 2 Q4(d)",
-    stem: "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram. The circles touch at P(−3, 4), which lies on the line joining their centres.",
+    stem: "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0). The two circles touch at P(−3, 4). P is on the line joining the two centres.",
     questionText: "Find the equation of the common tangent at P.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
+    { id: "maths-2012-ol-p2-q4-d-solution-2", kind: "point", verbatim: "Low Partial Credit — Any work of merit such as identification of a relevant formula.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
     { id: "maths-2012-ol-p2-q4-d-solution-1", kind: "point", verbatim: "High Partial Credit — An almost correct response such as slope of tangent found correctly but fails to finish.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
+    { id: "maths-2012-ol-p2-q4-d-solution-3", kind: "point", verbatim: "High Partial Credit — Correct answer without work shown.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,4,5],"fullCreditMinusOne":false,"schemeFileid":"LC003GLP000EV.pdf","schemePages":[43,61],"generalNotesPages":[56,57]},
     sourceMaterial: {
@@ -55050,7 +55054,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q4-d",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q4-d.png",
           "srcHash": "87d7b2cb6c149bd80006b7d7d52d4445",
-          "alt": "The question as printed on the paper — Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram. The circles touch at P(−3, 4), which lies on the line joining their centres. Find the equation of the common tangent at P.",
+          "alt": "The question as printed on the paper — The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0). The two circles touch at P(−3, 4). P is on the line joining the two centres. Find the equation of the common tangent at P.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -58394,11 +58398,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q4-a", topicId: "maths-2-3", conceptId: "p2-project-q4-a",
     section: "A", questionRef: "2012 OL Paper 2 Q4(a) — Project Maths",
-    stem: "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram.",
+    stem: "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
     questionText: "Find the equation of c₁.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2012-ol-p2-project-q4-a-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit such as identification of a relevant formula.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
+    { id: "maths-2012-ol-p2-project-q4-a-solution-2", kind: "point", verbatim: "High Partial Credit — An almost correct response e.g. mishandles r².", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,4,7,10],"fullCreditMinusOne":false,"schemeFileid":"LC003GLP030EV.pdf","schemePages":[42,61],"generalNotesPages":[56,57]},
     sourceMaterial: {
@@ -58416,7 +58421,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q4-a",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q4-a.png",
           "srcHash": "7445d17fb07fa845130787cdfda51ad2",
-          "alt": "The question as printed on the paper — Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram. Find the equation of c₁.",
+          "alt": "The question as printed on the paper — The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0). Find the equation of c₁.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -58437,7 +58442,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q4-b", topicId: "maths-2-3", conceptId: "p2-project-q4-b",
     section: "A", questionRef: "2012 OL Paper 2 Q4(b) — Project Maths",
-    stem: "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram.",
+    stem: "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
     questionText: "Show that the point P(−3, 4) is on c₁.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -58460,7 +58465,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q4-b",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q4-b.png",
           "srcHash": "077701f63ec402e99964f416161690ec",
-          "alt": "The question as printed on the paper — Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram. Show that the point P(−3, 4) is on c₁.",
+          "alt": "The question as printed on the paper — The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0). Show that the point P(−3, 4) is on c₁.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -58481,12 +58486,13 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q4-c", topicId: "maths-2-3", conceptId: "p2-project-q4-c",
     section: "A", questionRef: "2012 OL Paper 2 Q4(c) — Project Maths",
-    stem: "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram.",
+    stem: "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
     questionText: "The two circles touch at P(−3, 4). P is on the line joining the two centres. Find the equation of c₂.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2012-ol-p2-project-q4-c-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit e.g. use of translation indicated.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
     { id: "maths-2012-ol-p2-project-q4-c-solution-2", kind: "point", verbatim: "High Partial Credit — Almost correct response such as correct centre and radius indicated.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
+    { id: "maths-2012-ol-p2-project-q4-c-solution-3", kind: "point", verbatim: "High Partial Credit — Correct answer without work shown.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,4,5],"fullCreditMinusOne":false,"schemeFileid":"LC003GLP030EV.pdf","schemePages":[43,61],"generalNotesPages":[56,57]},
     sourceMaterial: {
@@ -58505,7 +58511,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q4-c",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q4-c.png",
           "srcHash": "cd1ec596c5e6e423b4188bc1f91f3106",
-          "alt": "The question as printed on the paper — Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram. The two circles touch at P(−3, 4). P is on the line joining the two centres. Find the equation of… Full card prompt: Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram. The two circles touch at P(−3, 4). P is on the line joining the two centres. Find the equation of c₂.",
+          "alt": "The question as printed on the paper — The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0). The two circles touch at P(−3, 4). P is on the line joining the two centres. Find the equation of c₂.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -58526,11 +58532,13 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q4-d", topicId: "maths-2-3", conceptId: "p2-project-q4-d",
     section: "A", questionRef: "2012 OL Paper 2 Q4(d) — Project Maths",
-    stem: "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram. The circles touch at P(−3, 4), which lies on the line joining their centres.",
+    stem: "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0). The two circles touch at P(−3, 4). P is on the line joining the two centres.",
     questionText: "Find the equation of the common tangent at P.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
+    { id: "maths-2012-ol-p2-project-q4-d-solution-2", kind: "point", verbatim: "Low Partial Credit — Any work of merit such as identification of a relevant formula.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
     { id: "maths-2012-ol-p2-project-q4-d-solution-1", kind: "point", verbatim: "High Partial Credit — An almost correct response such as slope of tangent found correctly but fails to finish.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
+    { id: "maths-2012-ol-p2-project-q4-d-solution-3", kind: "point", verbatim: "High Partial Credit — Correct answer without work shown.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
     ],
     mathematicsScale: {"code":"5C","marks":[0,2,4,5],"fullCreditMinusOne":false,"schemeFileid":"LC003GLP030EV.pdf","schemePages":[43,61],"generalNotesPages":[56,57]},
     sourceMaterial: {
@@ -58549,7 +58557,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q4-d",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q4-d.png",
           "srcHash": "54b050c63687c26b7fbfe7d0c8668a89",
-          "alt": "The question as printed on the paper — Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram. The circles touch at P(−3, 4), which lies on the line joining their centres. Find the equation of the common tangent at P.",
+          "alt": "The question as printed on the paper — The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0). The two circles touch at P(−3, 4). P is on the line joining the two centres. Find the equation of the common tangent at P.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },

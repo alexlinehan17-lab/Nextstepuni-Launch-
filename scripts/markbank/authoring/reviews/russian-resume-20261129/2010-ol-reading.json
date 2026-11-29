@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-29",
+  "reader": "Codex",
+  "paperPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "auralPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schemePagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "writtenAsks": 24,
+  "listeningAsks": 18,
+  "totalAsks": 42,
+  "countsBySection": {
+    "IR1": 7,
+    "LA1": 1,
+    "IR2": 6,
+    "LA2": 1,
+    "MM": 1,
+    "SD": 1,
+    "CD": 5,
+    "SA": 1,
+    "EW": 1,
+    "L1": 5,
+    "L2": 5,
+    "L3": 4,
+    "L4": 4
+  },
+  "changesToReplay": [
+    "ru-2010-ol-la1",
+    "ru-2010-ol-sa",
+    "ru-2010-ol-ew"
+  ],
+  "approval": "scripts/markbank/authoring/reviews/russian-after-release-20261119/approval.json",
+  "findings": [
+    "Language awareness 1: scheme PDF page 4 gives one mark per appropriate English word, four marks total, without answers. Replay the approved fixed notice. Language awareness 2 has printed food/drink answers on scheme page 5 and needs no missing-answer notice.",
+    "Information retrieval 2 contains six asks: the complete four-blank statement, three separately lettered questions, the complete floor table and the final question. Matching requires the ten textbook pictures; retain access to the original paper.",
+    "Structured dialogue has ten gaps in nine turns, with two gaps in turn 6; keep the complete exercise.",
+    "Short answers scheme PDF page 9 and extended writing page 10 supply assessment rubrics and no answers. Retain the full instructions and approved notices.",
+    "Listening scheme PDF pages 11–14 gives five marks per correct relevant point. Eighteen printed asks request twenty scoring points. Section III Q2 and Section IV Q1 each request two details; Section I Q1(ii) gives two marks for the incomplete answer President."
+  ],
+  "sources": {
+    "paper": {
+      "pages": 16,
+      "sha256": "8a4c29e76ab591c9d406b8cb3fcd57f57cbf7f4b178e32ea6c26614f1ac5502d"
+    },
+    "aural": {
+      "pages": 8,
+      "sha256": "0fb3329b722ebca3bcd74cd30fac7df55ed2b5ba7ab4d267d19a2af60f021844"
+    },
+    "scheme": {
+      "pages": 16,
+      "sha256": "a9fa632484624a15aab956313b463260948d60ae1deaeb4f6344ef4dff2da67e"
+    }
+  }
+}

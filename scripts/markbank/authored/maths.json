@@ -151323,11 +151323,18 @@
     "verbatim": "Low Partial Credit — Any work of merit such as identification of a relevant formula.",
     "marks": null,
     "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+   },
+   {
+    "id": "maths-2012-ol-p2-q4-a-solution-2",
+    "kind": "point",
+    "verbatim": "High Partial Credit — An almost correct response e.g. mishandles r².",
+    "marks": null,
+    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
    }
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2012 Ordinary Project Maths Phase 1 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2012-OL-ask-p2-q4-a",
-  "stem": "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram.",
+  "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
   "figureKey": "maths-2012-OL-scheme-p042-i1"
  },
  {
@@ -151362,7 +151369,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2012 Ordinary Project Maths Phase 1 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2012-OL-ask-p2-q4-b",
-  "stem": "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram.",
+  "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
   "figureKey": "maths-2012-OL-scheme-p042-i2"
  },
  {
@@ -151393,11 +151400,18 @@
     "verbatim": "High Partial Credit — Almost correct response such as correct centre and radius indicated.",
     "marks": null,
     "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+   },
+   {
+    "id": "maths-2012-ol-p2-q4-c-solution-3",
+    "kind": "point",
+    "verbatim": "High Partial Credit — Correct answer without work shown.",
+    "marks": null,
+    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
    }
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2012 Ordinary Project Maths Phase 1 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2012-OL-ask-p2-q4-c",
-  "stem": "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram.",
+  "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
   "figureKey": "maths-2012-OL-scheme-p043-i0"
  },
  {
@@ -151416,16 +151430,30 @@
   "totalMarks": 5,
   "rows": [
    {
+    "id": "maths-2012-ol-p2-q4-d-solution-2",
+    "kind": "point",
+    "verbatim": "Low Partial Credit — Any work of merit such as identification of a relevant formula.",
+    "marks": null,
+    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+   },
+   {
     "id": "maths-2012-ol-p2-q4-d-solution-1",
     "kind": "point",
     "verbatim": "High Partial Credit — An almost correct response such as slope of tangent found correctly but fails to finish.",
+    "marks": null,
+    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+   },
+   {
+    "id": "maths-2012-ol-p2-q4-d-solution-3",
+    "kind": "point",
+    "verbatim": "High Partial Credit — Correct answer without work shown.",
     "marks": null,
     "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
    }
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2012 Ordinary Project Maths Phase 1 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2012-OL-ask-p2-q4-d",
-  "stem": "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram. The circles touch at P(−3, 4), which lies on the line joining their centres.",
+  "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0). The two circles touch at P(−3, 4). P is on the line joining the two centres.",
   "figureKey": "maths-2012-OL-scheme-p043-i1"
  },
  {
@@ -159389,11 +159417,18 @@
     "verbatim": "Low Partial Credit — Any work of merit such as identification of a relevant formula.",
     "marks": null,
     "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+   },
+   {
+    "id": "maths-2012-ol-p2-project-q4-a-solution-2",
+    "kind": "point",
+    "verbatim": "High Partial Credit — An almost correct response e.g. mishandles r².",
+    "marks": null,
+    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
    }
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2012 Ordinary Project Maths Phase 3 Paper 2 on 2026-10-30; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2012-OL-ask-p2-q4-a",
-  "stem": "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram.",
+  "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
   "figureKey": "maths-2012-OL-scheme-project-p042-i1"
  },
  {
@@ -159428,7 +159463,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2012 Ordinary Project Maths Phase 3 Paper 2 on 2026-10-30; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2012-OL-ask-p2-q4-b",
-  "stem": "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram.",
+  "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
   "figureKey": "maths-2012-OL-scheme-project-p042-i2"
  },
  {
@@ -159459,11 +159494,18 @@
     "verbatim": "High Partial Credit — Almost correct response such as correct centre and radius indicated.",
     "marks": null,
     "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+   },
+   {
+    "id": "maths-2012-ol-p2-project-q4-c-solution-3",
+    "kind": "point",
+    "verbatim": "High Partial Credit — Correct answer without work shown.",
+    "marks": null,
+    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
    }
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2012 Ordinary Project Maths Phase 3 Paper 2 on 2026-10-30; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2012-OL-ask-p2-project-q4-c",
-  "stem": "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram.",
+  "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
   "figureKey": "maths-2012-OL-scheme-project-p043-i0"
  },
  {
@@ -159482,16 +159524,30 @@
   "totalMarks": 5,
   "rows": [
    {
+    "id": "maths-2012-ol-p2-project-q4-d-solution-2",
+    "kind": "point",
+    "verbatim": "Low Partial Credit — Any work of merit such as identification of a relevant formula.",
+    "marks": null,
+    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+   },
+   {
     "id": "maths-2012-ol-p2-project-q4-d-solution-1",
     "kind": "point",
     "verbatim": "High Partial Credit — An almost correct response such as slope of tangent found correctly but fails to finish.",
+    "marks": null,
+    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+   },
+   {
+    "id": "maths-2012-ol-p2-project-q4-d-solution-3",
+    "kind": "point",
+    "verbatim": "High Partial Credit — Correct answer without work shown.",
     "marks": null,
     "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
    }
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2012 Ordinary Project Maths Phase 3 Paper 2 on 2026-10-30; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2012-OL-ask-p2-project-q4-d",
-  "stem": "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram. The circles touch at P(−3, 4), which lies on the line joining their centres.",
+  "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0). The two circles touch at P(−3, 4). P is on the line joining the two centres.",
   "figureKey": "maths-2012-OL-scheme-project-p043-i1"
  },
  {

@@ -1,0 +1,42 @@
+{
+  "at": "2026-11-20T11:43:17.025635+00:00",
+  "method": "Existing cached originals viewed with image viewer, no render",
+  "images": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2018-main/scheme-04.png",
+      "sha256": "2f1ee35d484d6359a0ec8e1e3751f0597f054a75cf3a77c892ffa175246ac3e1"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2022-main/scheme-05.png",
+      "sha256": "0b62f848af87b5118004ce481c52d48c85dc0ae38b6a759fe9513250d8d26246"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2023-main/scheme-04.png",
+      "sha256": "9d423b2f26667fdd2cd9d06507739b4fb708d094087efa6a1ccb6d4bfc3a24e1"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2023-main/scheme-02.png",
+      "sha256": "cb942cb732725641edacfee0dc3004e7f5fb7f4a3b464ebcbd3ec7cfb46ccb74"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/scheme-10-full.png",
+      "sha256": "109735a1ca6d77a9694b3bee3905f30b15eeff209f48bfa97d4ffa942013712f"
+    }
+  ],
+  "targetedPages": {
+    "2018": [
+      13
+    ],
+    "2022": [
+      20
+    ],
+    "2023": [
+      7,
+      16
+    ],
+    "2024": [
+      10
+    ]
+  },
+  "textOnlyContinuation": "2022 p21; other exact source extracts listed separately"
+}

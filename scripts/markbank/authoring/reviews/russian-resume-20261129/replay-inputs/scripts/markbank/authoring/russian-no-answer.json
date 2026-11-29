@@ -1,0 +1,950 @@
+{
+  "fixedLine": "The scheme prints no answer for this part.",
+  "cards": {
+    "ru-2025-hl-se": {
+      "printedMarks": 30,
+      "schemePages": [
+        12,
+        13
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2025-hl.pdf",
+      "schemeSha256": "3c74de1d1d5d35a4e0e9ada2b5e7754446722444003f480a2bd876c90c27a52b",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2025-hl.json"
+    },
+    "ru-2025-hl-gw": {
+      "printedMarks": 40,
+      "schemePages": [
+        14,
+        15,
+        16
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2025-hl.pdf",
+      "schemeSha256": "3c74de1d1d5d35a4e0e9ada2b5e7754446722444003f480a2bd876c90c27a52b",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2025-hl.json"
+    },
+    "ru-2025-ol-la2": {
+      "printedMarks": 6,
+      "schemePages": [
+        7
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2025-ol.pdf",
+      "schemeSha256": "2da580d0bece12bce51802feedb9117cc96d0a28ba5a334d61cd93055f3104d3",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2025-ol.json"
+    },
+    "ru-2025-ol-sa": {
+      "printedMarks": 30,
+      "schemePages": [
+        13
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2025-ol.pdf",
+      "schemeSha256": "2da580d0bece12bce51802feedb9117cc96d0a28ba5a334d61cd93055f3104d3",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2025-ol.json"
+    },
+    "ru-2025-ol-ew": {
+      "printedMarks": 30,
+      "schemePages": [
+        14,
+        15
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2025-ol.pdf",
+      "schemeSha256": "2da580d0bece12bce51802feedb9117cc96d0a28ba5a334d61cd93055f3104d3",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2025-ol.json"
+    },
+    "ru-2024-hl-se": {
+      "printedMarks": 30,
+      "schemePages": [
+        13,
+        14
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2024-hl.pdf",
+      "schemeSha256": "3fd5f06ee6dbc78e1ef53bcaa1e1e6f9a6d822c6ee898a69f16ec34cf0aac999",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2024-hl.json"
+    },
+    "ru-2024-hl-gw": {
+      "printedMarks": 40,
+      "schemePages": [
+        15,
+        16,
+        17
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2024-hl.pdf",
+      "schemeSha256": "3fd5f06ee6dbc78e1ef53bcaa1e1e6f9a6d822c6ee898a69f16ec34cf0aac999",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2024-hl.json"
+    },
+    "ru-2024-ol-la1": {
+      "printedMarks": 6,
+      "schemePages": [
+        5
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2024-ol.pdf",
+      "schemeSha256": "ecba77fed2ef00afe4503bb1d4ed4b5ea0c5803a53727338592764406fbee44a",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2024-ol.json"
+    },
+    "ru-2024-ol-sa": {
+      "printedMarks": 30,
+      "schemePages": [
+        12
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2024-ol.pdf",
+      "schemeSha256": "ecba77fed2ef00afe4503bb1d4ed4b5ea0c5803a53727338592764406fbee44a",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2024-ol.json"
+    },
+    "ru-2024-ol-ew": {
+      "printedMarks": 30,
+      "schemePages": [
+        13,
+        14
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2024-ol.pdf",
+      "schemeSha256": "ecba77fed2ef00afe4503bb1d4ed4b5ea0c5803a53727338592764406fbee44a",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2024-ol.json"
+    },
+    "ru-2023-ol-la2": {
+      "printedMarks": 6,
+      "schemePages": [
+        6
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2023-ol.pdf",
+      "schemeSha256": "da5064b6da1f3906e010bf0ae0610add8100a8b00964149bb6d2ca97593e1b5b",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2023-ol.json"
+    },
+    "ru-2023-ol-sa": {
+      "printedMarks": 30,
+      "schemePages": [
+        12
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2023-ol.pdf",
+      "schemeSha256": "da5064b6da1f3906e010bf0ae0610add8100a8b00964149bb6d2ca97593e1b5b",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2023-ol.json"
+    },
+    "ru-2023-ol-ew": {
+      "printedMarks": 30,
+      "schemePages": [
+        13,
+        14
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2023-ol.pdf",
+      "schemeSha256": "da5064b6da1f3906e010bf0ae0610add8100a8b00964149bb6d2ca97593e1b5b",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2023-ol.json"
+    },
+    "ru-2022-hl-se": {
+      "printedMarks": 30,
+      "schemePages": [
+        12,
+        13
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2022-hl.pdf",
+      "schemeSha256": "7f539dcb7b70c18e30b1047e463426bd2715926ddfe16a6daa0a93b995907071",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2022-hl.json"
+    },
+    "ru-2022-hl-gw": {
+      "printedMarks": 40,
+      "schemePages": [
+        14,
+        15,
+        16
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2022-hl.pdf",
+      "schemeSha256": "7f539dcb7b70c18e30b1047e463426bd2715926ddfe16a6daa0a93b995907071",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2022-hl.json"
+    },
+    "ru-2022-ol-la1": {
+      "printedMarks": 6,
+      "schemePages": [
+        5
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2022-ol.pdf",
+      "schemeSha256": "184ff292e15bf7702b94bdb4e7626d7bfb538bfb948bed4c85ae4efe01df7399",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2022-ol.json"
+    },
+    "ru-2022-ol-sa": {
+      "printedMarks": 15,
+      "schemePages": [
+        12
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2022-ol.pdf",
+      "schemeSha256": "184ff292e15bf7702b94bdb4e7626d7bfb538bfb948bed4c85ae4efe01df7399",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2022-ol.json"
+    },
+    "ru-2022-ol-ew": {
+      "printedMarks": 30,
+      "schemePages": [
+        13,
+        14
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2022-ol.pdf",
+      "schemeSha256": "184ff292e15bf7702b94bdb4e7626d7bfb538bfb948bed4c85ae4efe01df7399",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2022-ol.json"
+    },
+    "ru-2021-ol-la1": {
+      "printedMarks": 6,
+      "schemePages": [
+        5
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2021-ol.pdf",
+      "schemeSha256": "2a4833b1c9cda239dac9671a3a9a7a6bbdf2d93d5ab58954e928dc0c49f9bc14",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2021-ol.json"
+    },
+    "ru-2021-ol-sa": {
+      "printedMarks": 15,
+      "schemePages": [
+        12
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2021-ol.pdf",
+      "schemeSha256": "2a4833b1c9cda239dac9671a3a9a7a6bbdf2d93d5ab58954e928dc0c49f9bc14",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2021-ol.json"
+    },
+    "ru-2021-ol-ew": {
+      "printedMarks": 30,
+      "schemePages": [
+        13,
+        14
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2021-ol.pdf",
+      "schemeSha256": "2a4833b1c9cda239dac9671a3a9a7a6bbdf2d93d5ab58954e928dc0c49f9bc14",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2021-ol.json"
+    },
+    "ru-2023-hl-se": {
+      "printedMarks": 30,
+      "schemePages": [
+        12,
+        13
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2023-hl.pdf",
+      "schemeSha256": "63933208c9846387f93bba3f48c13ec4d8821d7f3af1597998bcc8c531d983de",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2023-hl.json"
+    },
+    "ru-2023-hl-gw": {
+      "printedMarks": 40,
+      "schemePages": [
+        14,
+        15,
+        16
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2023-hl.pdf",
+      "schemeSha256": "63933208c9846387f93bba3f48c13ec4d8821d7f3af1597998bcc8c531d983de",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2023-hl.json"
+    },
+    "ru-2026-hl-se": {
+      "printedMarks": 30,
+      "schemePages": [
+        13,
+        14
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2026-hl.pdf",
+      "schemeSha256": "e56810faf2cb2b34e30216c07b4ff771d1cc6f99b91fb6fcf1d47d045d8265be",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2026-hl.json"
+    },
+    "ru-2026-hl-gw": {
+      "printedMarks": 40,
+      "schemePages": [
+        15,
+        16,
+        17
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2026-hl.pdf",
+      "schemeSha256": "e56810faf2cb2b34e30216c07b4ff771d1cc6f99b91fb6fcf1d47d045d8265be",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2026-hl.json"
+    },
+    "ru-2026-ol-la2": {
+      "printedMarks": 6,
+      "schemePages": [
+        7
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2026-ol.pdf",
+      "schemeSha256": "7fb47439b0e1322e592da32dc160f2f164a84c8ac4810d02b18e7a17d3d89047",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2026-ol.json"
+    },
+    "ru-2026-ol-sa": {
+      "printedMarks": 30,
+      "schemePages": [
+        13
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2026-ol.pdf",
+      "schemeSha256": "7fb47439b0e1322e592da32dc160f2f164a84c8ac4810d02b18e7a17d3d89047",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2026-ol.json"
+    },
+    "ru-2026-ol-ew": {
+      "printedMarks": 30,
+      "schemePages": [
+        14,
+        15
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2026-ol.pdf",
+      "schemeSha256": "7fb47439b0e1322e592da32dc160f2f164a84c8ac4810d02b18e7a17d3d89047",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2026-ol.json"
+    },
+    "ru-2019-ol-la1": {
+      "printedMarks": 6,
+      "schemePages": [
+        5
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2019-ol.pdf",
+      "schemeSha256": "8622b34ca8c3a357141ced0ff917e9ebeea56e3f3783e86f3f1403d5e32a3237",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2019-ol.json"
+    },
+    "ru-2019-ol-sa": {
+      "printedMarks": 30,
+      "schemePages": [
+        9
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2019-ol.pdf",
+      "schemeSha256": "8622b34ca8c3a357141ced0ff917e9ebeea56e3f3783e86f3f1403d5e32a3237",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2019-ol.json"
+    },
+    "ru-2019-ol-ew": {
+      "printedMarks": 30,
+      "schemePages": [
+        9,
+        10
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2019-ol.pdf",
+      "schemeSha256": "8622b34ca8c3a357141ced0ff917e9ebeea56e3f3783e86f3f1403d5e32a3237",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2019-ol.json"
+    },
+    "ru-2018-ol-la1": {
+      "printedMarks": 6,
+      "schemePages": [
+        4
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2018-ol.pdf",
+      "schemeSha256": "fcb24b1b07dc2d5369a4c27506485b2e0670f79dfdfb68b556efc289fac62bc3",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2018-ol.json",
+      "treatment": "unprinted-criterion"
+    },
+    "ru-2018-ol-sa": {
+      "printedMarks": 30,
+      "schemePages": [
+        9
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2018-ol.pdf",
+      "schemeSha256": "fcb24b1b07dc2d5369a4c27506485b2e0670f79dfdfb68b556efc289fac62bc3",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2018-ol.json"
+    },
+    "ru-2018-ol-ew": {
+      "printedMarks": 30,
+      "schemePages": [
+        10,
+        11
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2018-ol.pdf",
+      "schemeSha256": "fcb24b1b07dc2d5369a4c27506485b2e0670f79dfdfb68b556efc289fac62bc3",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2018-ol.json"
+    },
+    "ru-2017-hl-se": {
+      "printedMarks": 30,
+      "schemePages": [
+        10,
+        11
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2017-hl.pdf",
+      "schemeSha256": "4436cf9e87767e3d7092bedbb38ad8818b731d232565d2d0fca1976621e95abd",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2017-hl.json"
+    },
+    "ru-2017-hl-gw": {
+      "printedMarks": 40,
+      "schemePages": [
+        12,
+        13,
+        14
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2017-hl.pdf",
+      "schemeSha256": "4436cf9e87767e3d7092bedbb38ad8818b731d232565d2d0fca1976621e95abd",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2017-hl.json"
+    },
+    "ru-2016-hl-gw": {
+      "printedMarks": 40,
+      "schemePages": [
+        12,
+        13,
+        14
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2016-hl.pdf",
+      "schemeSha256": "ec7771b35c2c806b9e0f2cc8a35626cd3a8e85a9c991afc8089f4319decc19e4",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2016-hl.json"
+    },
+    "ru-2016-ol-sa": {
+      "printedMarks": 30,
+      "schemePages": [
+        9
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2016-ol.pdf",
+      "schemeSha256": "4242b1be879b2ff9973f75aabf3135478afe1e59b098d2c694ff581d1ce84616",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2016-ol.json"
+    },
+    "ru-2016-ol-ew": {
+      "printedMarks": 30,
+      "schemePages": [
+        10,
+        11
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2016-ol.pdf",
+      "schemeSha256": "4242b1be879b2ff9973f75aabf3135478afe1e59b098d2c694ff581d1ce84616",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2016-ol.json"
+    },
+    "ru-2015-hl-se": {
+      "printedMarks": 30,
+      "schemePages": [
+        11,
+        12
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2015-hl.pdf",
+      "schemeSha256": "210b81b664cfac3107aed4c750d839c70c82777d40b92c805f7f5db60d1c730c",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2015-hl.json"
+    },
+    "ru-2015-hl-gw": {
+      "printedMarks": 40,
+      "schemePages": [
+        13,
+        14
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2015-hl.pdf",
+      "schemeSha256": "210b81b664cfac3107aed4c750d839c70c82777d40b92c805f7f5db60d1c730c",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2015-hl.json"
+    },
+    "ru-2015-ol-la1": {
+      "printedMarks": 6,
+      "schemePages": [
+        4
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2015-ol.pdf",
+      "schemeSha256": "6dab67571e6bf05778257e96590973615860ba212d718eb19742c73cfdf5ef88",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2015-ol.json",
+      "treatment": "unprinted-criterion"
+    },
+    "ru-2015-ol-sa": {
+      "printedMarks": 30,
+      "schemePages": [
+        9
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2015-ol.pdf",
+      "schemeSha256": "6dab67571e6bf05778257e96590973615860ba212d718eb19742c73cfdf5ef88",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2015-ol.json"
+    },
+    "ru-2015-ol-ew": {
+      "printedMarks": 30,
+      "schemePages": [
+        10,
+        11
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2015-ol.pdf",
+      "schemeSha256": "6dab67571e6bf05778257e96590973615860ba212d718eb19742c73cfdf5ef88",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2015-ol.json"
+    },
+    "ru-2014-hl-se": {
+      "printedMarks": 30,
+      "schemePages": [
+        10,
+        11
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2014-hl.pdf",
+      "schemeSha256": "fb5cfc36f2f64fc1a8fc068bbad392ff99eb2ff5792c37267dfcabc0d0ad1f48",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2014-hl.json"
+    },
+    "ru-2014-hl-gw": {
+      "printedMarks": 40,
+      "schemePages": [
+        12,
+        13,
+        14
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2014-hl.pdf",
+      "schemeSha256": "fb5cfc36f2f64fc1a8fc068bbad392ff99eb2ff5792c37267dfcabc0d0ad1f48",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2014-hl.json"
+    },
+    "ru-2014-ol-la1": {
+      "printedMarks": 6,
+      "schemePages": [
+        4
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2014-ol.pdf",
+      "schemeSha256": "b3186b37ad28e970e617c4c9fc3710628400da21c59a2dd18e51f444799e2d3c",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2014-ol.json"
+    },
+    "ru-2014-ol-sa": {
+      "printedMarks": 30,
+      "schemePages": [
+        9
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2014-ol.pdf",
+      "schemeSha256": "b3186b37ad28e970e617c4c9fc3710628400da21c59a2dd18e51f444799e2d3c",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2014-ol.json"
+    },
+    "ru-2014-ol-ew": {
+      "printedMarks": 30,
+      "schemePages": [
+        10,
+        11
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2014-ol.pdf",
+      "schemeSha256": "b3186b37ad28e970e617c4c9fc3710628400da21c59a2dd18e51f444799e2d3c",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2014-ol.json"
+    },
+    "ru-2013-ol-sa": {
+      "printedMarks": 30,
+      "schemePages": [
+        9,
+        10
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2013-ol.pdf",
+      "schemeSha256": "0aafd6dfe0224a50fd53f45934ebb0e32e9241b05ba51c2854e8b712a792a0be",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-ol.json"
+    },
+    "ru-2013-ol-ew": {
+      "printedMarks": 30,
+      "schemePages": [
+        11,
+        12
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2013-ol.pdf",
+      "schemeSha256": "0aafd6dfe0224a50fd53f45934ebb0e32e9241b05ba51c2854e8b712a792a0be",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-ol.json"
+    },
+    "ru-2013-ol-ir1-iii": {
+      "printedMarks": 8,
+      "schemePages": [
+        5
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2013-ol.pdf",
+      "schemeSha256": "0aafd6dfe0224a50fd53f45934ebb0e32e9241b05ba51c2854e8b712a792a0be",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-ol.json"
+    },
+    "ru-2013-ol-la1": {
+      "printedMarks": 6,
+      "schemePages": [
+        5
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2013-ol.pdf",
+      "schemeSha256": "0aafd6dfe0224a50fd53f45934ebb0e32e9241b05ba51c2854e8b712a792a0be",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-ol.json"
+    },
+    "ru-2012-ol-sa": {
+      "printedMarks": 30,
+      "schemePages": [
+        9
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2012-ol.pdf",
+      "schemeSha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-ol.json"
+    },
+    "ru-2012-ol-ew": {
+      "printedMarks": 30,
+      "schemePages": [
+        10,
+        11
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2012-ol.pdf",
+      "schemeSha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-ol.json"
+    },
+    "ru-2012-ol-ir1-iv-a": {
+      "printedMarks": 13,
+      "schemePages": [
+        4
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2012-ol.pdf",
+      "schemeSha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-ol.json"
+    },
+    "ru-2012-ol-ir1-iv-b": {
+      "printedMarks": 8,
+      "schemePages": [
+        4
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2012-ol.pdf",
+      "schemeSha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-ol.json"
+    },
+    "ru-2012-ol-ir1-iv-c": {
+      "printedMarks": 4,
+      "schemePages": [
+        4
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2012-ol.pdf",
+      "schemeSha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-ol.json"
+    },
+    "ru-2012-ol-ir1-iv-d": {
+      "printedMarks": 2,
+      "schemePages": [
+        4
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2012-ol.pdf",
+      "schemeSha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-ol.json"
+    },
+    "ru-2012-ol-la2": {
+      "printedMarks": 5,
+      "schemePages": [
+        5
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2012-ol.pdf",
+      "schemeSha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-ol.json"
+    },
+    "ru-2011-ol-sa": {
+      "printedMarks": 30,
+      "schemePages": [
+        9
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2011-ol.pdf",
+      "schemeSha256": "e4160e18369177d720c75bfba145a13289b352affa583db0881a37b058df1716",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2011-ol.json"
+    },
+    "ru-2011-ol-ew": {
+      "printedMarks": 30,
+      "schemePages": [
+        10,
+        11
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2011-ol.pdf",
+      "schemeSha256": "e4160e18369177d720c75bfba145a13289b352affa583db0881a37b058df1716",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2011-ol.json"
+    },
+    "ru-2011-ol-la2": {
+      "printedMarks": 8,
+      "schemePages": [
+        5
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2011-ol.pdf",
+      "schemeSha256": "e4160e18369177d720c75bfba145a13289b352affa583db0881a37b058df1716",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2011-ol.json"
+    },
+    "ru-2010-ol-sa": {
+      "printedMarks": 30,
+      "schemePages": [
+        9
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2010-ol.pdf",
+      "schemeSha256": "a9fa632484624a15aab956313b463260948d60ae1deaeb4f6344ef4dff2da67e",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2010-ol.json"
+    },
+    "ru-2010-ol-ew": {
+      "printedMarks": 30,
+      "schemePages": [
+        10
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2010-ol.pdf",
+      "schemeSha256": "a9fa632484624a15aab956313b463260948d60ae1deaeb4f6344ef4dff2da67e",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2010-ol.json"
+    },
+    "ru-2010-ol-la1": {
+      "printedMarks": 4,
+      "schemePages": [
+        4
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2010-ol.pdf",
+      "schemeSha256": "a9fa632484624a15aab956313b463260948d60ae1deaeb4f6344ef4dff2da67e",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2010-ol.json"
+    },
+    "ru-2013-hl-se": {
+      "printedMarks": 30,
+      "schemePages": [
+        10,
+        11
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2013-hl.pdf",
+      "schemeSha256": "b14c59425b38ee71743c5b59b119baad4071759692f069d143abc421b5ac4b6d",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-hl.json"
+    },
+    "ru-2013-hl-gw": {
+      "printedMarks": 40,
+      "schemePages": [
+        12,
+        13
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2013-hl.pdf",
+      "schemeSha256": "b14c59425b38ee71743c5b59b119baad4071759692f069d143abc421b5ac4b6d",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-hl.json"
+    },
+    "ru-2013-hl-ca1": {
+      "printedMarks": 8,
+      "schemePages": [
+        5
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2013-hl.pdf",
+      "schemeSha256": "b14c59425b38ee71743c5b59b119baad4071759692f069d143abc421b5ac4b6d",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-hl.json",
+      "treatment": "unprinted-criterion"
+    },
+    "ru-2012-hl-se": {
+      "printedMarks": 30,
+      "schemePages": [
+        14,
+        15
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2012-hl.pdf",
+      "schemeSha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-hl.json"
+    },
+    "ru-2012-hl-gw": {
+      "printedMarks": 40,
+      "schemePages": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2012-hl.pdf",
+      "schemeSha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-hl.json"
+    },
+    "ru-2012-hl-la2-1": {
+      "printedMarks": 5,
+      "schemePages": [
+        10
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2012-hl.pdf",
+      "schemeSha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-hl.json"
+    },
+    "ru-2012-hl-ca1": {
+      "printedMarks": 4,
+      "schemePages": [
+        7,
+        8
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2012-hl.pdf",
+      "schemeSha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-hl.json",
+      "treatment": "empty-points"
+    },
+    "ru-2011-hl-se": {
+      "printedMarks": 30,
+      "schemePages": [
+        13,
+        14
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2011-hl.pdf",
+      "schemeSha256": "0e0ba4dc7e9bffee7675b899d8380ed4102c50d5c0c84ffb7decf39362e5979e",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2011-hl.json"
+    },
+    "ru-2010-hl-se": {
+      "printedMarks": 30,
+      "schemePages": [
+        11,
+        12
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2010-hl.json"
+    },
+    "ru-2010-hl-gw": {
+      "printedMarks": 40,
+      "schemePages": [
+        13,
+        14,
+        15
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2010-hl.json"
+    },
+    "ru-2010-hl-la1": {
+      "printedMarks": 2,
+      "schemePages": [
+        5,
+        6
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-language-splits-20261119/2010-hl.json"
+    },
+    "ru-2010-hl-l1-1-i": {
+      "printedMarks": 4,
+      "schemePages": [
+        16
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2010-hl.json",
+      "treatment": "unprinted-criterion"
+    },
+    "ru-2021-hl-gw": {
+      "printedMarks": 40,
+      "schemePages": [
+        16,
+        17,
+        18
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2021-hl.pdf",
+      "schemeSha256": "7339c36919457d79424b100fb782372daf99d8c790dbe26ca5d69900779d3b41",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2021-hl.json"
+    },
+    "ru-2014-hl-ca1": {
+      "printedMarks": 6,
+      "schemePages": [
+        5
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2014-hl.pdf",
+      "schemeSha256": "fb5cfc36f2f64fc1a8fc068bbad392ff99eb2ff5792c37267dfcabc0d0ad1f48",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2014-hl.json"
+    },
+    "ru-2012-hl-la1": {
+      "printedMarks": 2,
+      "schemePages": [
+        7
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2012-hl.pdf",
+      "schemeSha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-language-splits-20261119/2012-hl.json"
+    },
+    "ru-2012-hl-la1-ii": {
+      "printedMarks": 2,
+      "schemePages": [
+        7
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2012-hl.pdf",
+      "schemeSha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-language-splits-20261119/2012-hl.json"
+    },
+    "ru-2012-hl-la1-iii": {
+      "printedMarks": 2,
+      "schemePages": [
+        7
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2012-hl.pdf",
+      "schemeSha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-language-splits-20261119/2012-hl.json",
+      "noticePrefix": "Full-credit example: "
+    },
+    "ru-2010-hl-la1-1-ii": {
+      "printedMarks": 2,
+      "schemePages": [
+        5,
+        6
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-language-splits-20261119/2010-hl.json"
+    },
+    "ru-2010-hl-la1-2-i": {
+      "printedMarks": 2,
+      "schemePages": [
+        5,
+        6
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-language-splits-20261119/2010-hl.json"
+    },
+    "ru-2010-hl-la1-2-ii": {
+      "printedMarks": 2,
+      "schemePages": [
+        5,
+        6
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-language-splits-20261119/2010-hl.json"
+    },
+    "ru-2010-hl-la1-3": {
+      "printedMarks": 2,
+      "schemePages": [
+        5,
+        6
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-language-splits-20261119/2010-hl.json"
+    },
+    "ru-2010-hl-la1-4": {
+      "printedMarks": 2,
+      "schemePages": [
+        5,
+        6
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-language-splits-20261119/2010-hl.json"
+    }
+  }
+}

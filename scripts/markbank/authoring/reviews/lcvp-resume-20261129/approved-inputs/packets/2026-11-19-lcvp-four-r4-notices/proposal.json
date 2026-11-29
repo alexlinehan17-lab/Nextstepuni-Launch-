@@ -1,0 +1,803 @@
+{
+  "preparedAt": "2026-11-19T23:23:33.242660+00:00",
+  "status": "Unapplied; Alex live-card approval required",
+  "main": "dbe3664e06128076a08624fdd89a00f66cb1a6b6",
+  "pairs": [
+    {
+      "before": {
+        "id": "lcvp-2015-cl-c2ai",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-2",
+        "conceptId": "named-voluntary-body",
+        "level": "common",
+        "year": 2015,
+        "section": "C",
+        "questionRef": "2015 CL Section C Q2(a)(i)",
+        "questionText": "Name a local voluntary body in your area.",
+        "stem": "Voluntary bodies carry out an important role in our local communities.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 1,
+        "rows": [
+          {
+            "id": "name",
+            "kind": "point",
+            "verbatim": "Name of voluntary body",
+            "marks": 1
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2015 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            17
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2015-cl-c2ai",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-2",
+          "conceptId": "named-voluntary-body",
+          "level": "common",
+          "year": 2015,
+          "section": "C",
+          "questionRef": "2015 CL Section C Q2(a)(i)",
+          "questionText": "Name a local voluntary body in your area.",
+          "stem": "Voluntary bodies carry out an important role in our local communities.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "name",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 1,
+              "unprinted": true,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Printed criterion: Name of voluntary body.  The scheme gives marks for the response but supplies no model answer."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2015 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              17
+            ],
+            "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The scheme gives marks for criteria but supplies no model answer. Show the fixed notice and retain all printed criteria and marks.",
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "schemePrintedPages": [
+        7
+      ],
+      "fullSchemeBlock": "Scheme physical page 9\n7 \n3. \nA written report can be produced. \n• The information provided in the report allows the reader to get a good insight into \nthe activity. \n• This is an easy method to use as class members must produce a report for the \nPortfolio of Coursework. \n• Reports can be discussed/compared for quality and content. \n \n4. \nReview teamwork – what teamwork elements worked well/didn’t work well? \n• Did all team members work well as a team? \n• Were all class members aware of their role and function? \n• How were any conflicts handled? \n \n5. \nClass discussion – opinions and discussions on the activity. \n• It is easy to organise. \n• A variety of opinions/views can be given. \n• Everyone has a chance to speak. \n \n6. \nReview of the aims/objectives \n• Have we achieved what we set out to do e.g. profit? \n• To measure the results against the aims/objectives. \n \n3 @ 3m \n \n(1 + 1 + 1) \n \n1m – Method \n \n1m - Explanation \n \n1m – Why \n \nQ.2 Voluntary bodies carry out an important role in our local communities. \n \n(a) \n(i) \nName a local voluntary body in your area. \n \n(ii) \nExplain the term ‘volunteer’. \n3 marks \n \n(i) \nName of voluntary body \n1m \n(ii) \nDefinition of volunteer: a person who works for the benefit of other individuals/particular \ncause/society without expecting any financial reward for their work. \n \n2m \n \n(1 + 1) \n(b) \nExplain how a local voluntary body differs from a commercial business. \n6 marks \n \n \n \n3 @ 2m \n \n \n(1 + 1) \nVoluntary Bodies \nCommercial Business \n1. \nRely on people who work for nothing e.g. \nvolunteers. \n1. \nEmploy staff and pay wages to workers. \n2. \nNon profit making/concerned with social \nissues. \n2. \nMotivated by making profit. \n3. \nThey are financed by \ndonations/grants/fundraising. \n3. \nRaise funds through loans, investors. \n4. \nThey are accountable to those who avail of \nservices/clients. \n4. \nThey are accountable to \nshareholders/owners. \n5. \nAim is to help others. \n5. \nAim is to produce a product/supply \nservice. \n6. \nBenefits the community. \n6. \nBenefits owners/investors \n",
+      "sourceImages": [
+        "evidence/2015-paper-05.png",
+        "evidence/2015-scheme-03.png"
+      ],
+      "independentReadings": {
+        "root": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2015-full-source-census/census-root-frozen.json",
+        "rootSha256": "bb9ba5f30d8bac126c2acd7ff6dcec711359b6579fad9cf59ca0f19b8abc6533",
+        "second": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2015-full-source-census/census-second-reader.json",
+        "secondSha256": "75f081d27d664772f8d90c8d1eefbc6135b832743ca5ae629437fd18c6678b5a"
+      },
+      "scope": "Three whole-task notices and one partial notice; no changed question, identity, internal topic, choice, scoring step or total."
+    },
+    {
+      "before": {
+        "id": "lcvp-2015-cl-c5bi",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "investigated-career-name",
+        "level": "common",
+        "year": 2015,
+        "section": "C",
+        "questionRef": "2015 CL Section C Q5(b)(i)",
+        "questionText": "Name a career you investigated.",
+        "stem": "You have been asked to complete an investigation on a career of your choice.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 1,
+        "rows": [
+          {
+            "id": "career",
+            "kind": "point",
+            "verbatim": "Name of career.",
+            "marks": 1
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2015 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            26
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2015-cl-c5bi",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "investigated-career-name",
+          "level": "common",
+          "year": 2015,
+          "section": "C",
+          "questionRef": "2015 CL Section C Q5(b)(i)",
+          "questionText": "Name a career you investigated.",
+          "stem": "You have been asked to complete an investigation on a career of your choice.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "career",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 1,
+              "unprinted": true,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Printed criterion: Name of career..  The scheme gives marks for the response but supplies no model answer."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2015 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              26
+            ],
+            "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The scheme gives marks for criteria but supplies no model answer. Show the fixed notice and retain all printed criteria and marks.",
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "schemePrintedPages": [
+        12
+      ],
+      "fullSchemeBlock": "Scheme physical page 14\n12 \nQ.5 \nYou have been asked to complete an investigation on a career of your choice. \n(a) \nWhat is a career investigation?  \n2 marks \n \nA career investigation is/research carried out to get information about a particular \njob/career/including the skills and qualities necessary to carry out the job/as well as the entry \npathways into the job/career. \n \n2m \n \n(1 + 1) \n \n(b) \n(i) \nName a career you investigated.   \n \n(ii) \nList the steps that could be used to investigate this career. \n \n \n5 marks \n \n(i) \nName of career. \n1m \n \n(ii) \nThe steps used to investigate this career: \n \n1. Description of the career/duties involved \n2. Skills/qualities required for the career \n3. Careers Guidance Teacher \n4. Self-assessment stage/skills interests/DATS/LC subjects \n5. Course search/education options e.g. Careers Portal, Qualifax \n6. Out of class learning-interview a person in the career/attend open days/work place learning \n7. Evaluation \n \n4 @ 1m \n \n \n(c) \nState two Leaving Certificate subjects required for this career. \n \nExplain the relevance of these subjects to your career choice. \n6 marks \n \nState the two subjects \n2 @ 1m \nExplain the relevance of the subjects \n2 @ 2m \n \n \n(1 + 1) \n \n(d) \nDescribe two pathways into your chosen career using suitable headings. \n12 marks \nCourse Title \nDuration \nCollege name/location \nEntry points/requirements \nDetails of course \nEnd qualification/name of qualification \n \n \n[6 @ 1m] x 2 \n",
+      "sourceImages": [
+        "evidence/2015-paper-07.png",
+        "evidence/2015-scheme-04.png"
+      ],
+      "independentReadings": {
+        "root": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2015-full-source-census/census-root-frozen.json",
+        "rootSha256": "bb9ba5f30d8bac126c2acd7ff6dcec711359b6579fad9cf59ca0f19b8abc6533",
+        "second": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2015-full-source-census/census-second-reader.json",
+        "secondSha256": "75f081d27d664772f8d90c8d1eefbc6135b832743ca5ae629437fd18c6678b5a"
+      },
+      "scope": "Three whole-task notices and one partial notice; no changed question, identity, internal topic, choice, scoring step or total."
+    },
+    {
+      "before": {
+        "id": "lcvp-2015-cl-c5d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "two-career-pathways",
+        "level": "common",
+        "year": 2015,
+        "section": "C",
+        "questionRef": "2015 CL Section C Q5(d)",
+        "questionText": "Describe two pathways into your chosen career, using suitable headings.",
+        "stem": "You have been asked to complete an investigation on a career of your choice. Name a career you investigated.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 12,
+        "rows": [
+          {
+            "id": "pathway-1",
+            "kind": "criterion",
+            "verbatim": "Describe two pathways into your chosen career, using suitable headings.",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "parts": [
+              {
+                "id": "heading-1",
+                "verbatim": "Course Title",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-2",
+                "verbatim": "Duration",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-3",
+                "verbatim": "College name/location",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-4",
+                "verbatim": "Entry points/requirements",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-5",
+                "verbatim": "Details of course",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-6",
+                "verbatim": "End qualification/name of qualification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ],
+            "contextNote": "Pathway 1 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced."
+          },
+          {
+            "id": "pathway-2",
+            "kind": "criterion",
+            "verbatim": "Describe two pathways into your chosen career, using suitable headings.",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "parts": [
+              {
+                "id": "heading-1",
+                "verbatim": "Course Title",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-2",
+                "verbatim": "Duration",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-3",
+                "verbatim": "College name/location",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-4",
+                "verbatim": "Entry points/requirements",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-5",
+                "verbatim": "Details of course",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "heading-6",
+                "verbatim": "End qualification/name of qualification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ],
+            "contextNote": "Pathway 2 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2015 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            27,
+            28
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2015-cl-c5d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "two-career-pathways",
+          "level": "common",
+          "year": 2015,
+          "section": "C",
+          "questionRef": "2015 CL Section C Q5(d)",
+          "questionText": "Describe two pathways into your chosen career, using suitable headings.",
+          "stem": "You have been asked to complete an investigation on a career of your choice. Name a career you investigated.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 12,
+          "rows": [
+            {
+              "id": "pathway-1",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "parts": [
+                {
+                  "id": "heading-1",
+                  "verbatim": "Course Title",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-2",
+                  "verbatim": "Duration",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-3",
+                  "verbatim": "College name/location",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-4",
+                  "verbatim": "Entry points/requirements",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-5",
+                  "verbatim": "Details of course",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-6",
+                  "verbatim": "End qualification/name of qualification",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ],
+              "contextNote": "Printed criterion: Describe two pathways into your chosen career, using suitable headings.. Pathway 1 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced. The scheme gives marks for the response but supplies no model answer.",
+              "unprinted": true
+            },
+            {
+              "id": "pathway-2",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "parts": [
+                {
+                  "id": "heading-1",
+                  "verbatim": "Course Title",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-2",
+                  "verbatim": "Duration",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-3",
+                  "verbatim": "College name/location",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-4",
+                  "verbatim": "Entry points/requirements",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-5",
+                  "verbatim": "Details of course",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "heading-6",
+                  "verbatim": "End qualification/name of qualification",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ],
+              "contextNote": "Printed criterion: Describe two pathways into your chosen career, using suitable headings.. Pathway 2 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced. The scheme gives marks for the response but supplies no model answer.",
+              "unprinted": true
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2015 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              27,
+              28
+            ],
+            "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The scheme gives marks for criteria but supplies no model answer. Show the fixed notice and retain all printed criteria and marks. Both pathways keep all six required headings at one mark each, with the same chosen career retained.",
+      "paperPhysicalPages": [
+        27,
+        28
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "schemePrintedPages": [
+        12
+      ],
+      "fullSchemeBlock": "Scheme physical page 14\n12 \nQ.5 \nYou have been asked to complete an investigation on a career of your choice. \n(a) \nWhat is a career investigation?  \n2 marks \n \nA career investigation is/research carried out to get information about a particular \njob/career/including the skills and qualities necessary to carry out the job/as well as the entry \npathways into the job/career. \n \n2m \n \n(1 + 1) \n \n(b) \n(i) \nName a career you investigated.   \n \n(ii) \nList the steps that could be used to investigate this career. \n \n \n5 marks \n \n(i) \nName of career. \n1m \n \n(ii) \nThe steps used to investigate this career: \n \n1. Description of the career/duties involved \n2. Skills/qualities required for the career \n3. Careers Guidance Teacher \n4. Self-assessment stage/skills interests/DATS/LC subjects \n5. Course search/education options e.g. Careers Portal, Qualifax \n6. Out of class learning-interview a person in the career/attend open days/work place learning \n7. Evaluation \n \n4 @ 1m \n \n \n(c) \nState two Leaving Certificate subjects required for this career. \n \nExplain the relevance of these subjects to your career choice. \n6 marks \n \nState the two subjects \n2 @ 1m \nExplain the relevance of the subjects \n2 @ 2m \n \n \n(1 + 1) \n \n(d) \nDescribe two pathways into your chosen career using suitable headings. \n12 marks \nCourse Title \nDuration \nCollege name/location \nEntry points/requirements \nDetails of course \nEnd qualification/name of qualification \n \n \n[6 @ 1m] x 2 \n",
+      "sourceImages": [
+        "evidence/2015-paper-07.png",
+        "evidence/2015-scheme-04.png"
+      ],
+      "independentReadings": {
+        "root": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2015-full-source-census/census-root-frozen.json",
+        "rootSha256": "bb9ba5f30d8bac126c2acd7ff6dcec711359b6579fad9cf59ca0f19b8abc6533",
+        "second": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2015-full-source-census/census-second-reader.json",
+        "secondSha256": "75f081d27d664772f8d90c8d1eefbc6135b832743ca5ae629437fd18c6678b5a"
+      },
+      "scope": "Three whole-task notices and one partial notice; no changed question, identity, internal topic, choice, scoring step or total."
+    },
+    {
+      "before": {
+        "id": "lcvp-2016-cl-c1b",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-0",
+        "conceptId": "entrepreneur-characteristics",
+        "level": "common",
+        "year": 2016,
+        "section": "C",
+        "questionRef": "2016 CL Section C Q1(b)",
+        "questionText": "Outline three characteristics of an entrepreneur.",
+        "stem": "Entrepreneurs are enterprising people and are essential in today’s society.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "characteristics",
+            "kind": "criterion",
+            "verbatim": "Outline three characteristics of an entrepreneur.",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "contextNote": "Original 3@2m (1+1). List is not exhaustive. Preserve all eight models from both columns. Keep each response distinct and credit it only once. Complete original guidance: Risk-takers | Innovative | Hardworking | Future-focused | Motivated | Determined | Decisive | Self-confident",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2016 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            14,
+            15
+          ],
+          "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2016-cl-c1b",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-0",
+          "conceptId": "entrepreneur-characteristics",
+          "level": "common",
+          "year": 2016,
+          "section": "C",
+          "questionRef": "2016 CL Section C Q1(b)",
+          "questionText": "Outline three characteristics of an entrepreneur.",
+          "stem": "Entrepreneurs are enterprising people and are essential in today’s society.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "characteristics",
+              "kind": "criterion",
+              "verbatim": "Outline three characteristics of an entrepreneur.",
+              "marks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "contextNote": "Original 3@2m (1+1). List is not exhaustive. Preserve all eight models from both columns. Keep each response distinct and credit it only once. Complete original guidance: Risk-takers | Innovative | Hardworking | Future-focused | Motivated | Determined | Decisive | Self-confident",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: the scheme names eight characteristics but prints no outlines of them. All eight names and the printed 3 @ 2 marks (1 + 1) criteria remain above. This notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2016 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              14,
+              15
+            ],
+            "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The scheme names eight characteristics but supplies no outlines. Keep every printed name and the existing six marks; add the fixed notice only for those missing outlines.",
+      "paperPhysicalPages": [
+        14,
+        15
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "schemePrintedPages": [
+        6
+      ],
+      "fullSchemeBlock": "Scheme physical page 8\n6 \n \n \nSection C \nGeneral Questions \n100 marks \nQ.1 \n \nEntrepreneurs are enterprising people and are essential in today’s society. \n \n (a)(i) Name an entrepreneur known to you. \n    1 mark \n    (ii) Explain the term ‘enterprising’.                                                                                          4 marks \n \n(i) \nAny named person \n      1m          \n \n(ii) \nDoing something new/ and challenging/ taking initiative/ being prepared to take a risk \n \n \n \n      2@2m\n \n \n \n(b)  Outline three  characteristics of an entrepreneur. \n6 marks \n \n \n \nRisk-takers \n \n \n \nMotivated \n \nList is not exhaustive \nInnovative \n \n \n \nDetermined \nHardworking  \n \n \nDecisive \nFuture-focused \n \n \nSelf-confident \n \n   3 @ 2m \n \n    (1 + 1) \n \n \n \n \n \n(c) \nDiscuss three reasons why an entrepreneur would start his/her own business. \n6 marks \n \n1. Be their own boss- take control and make their own decisions. \n2. Profit/see their business grow- they take on the risk but reap the rewards. \n3. Entrepreneurs can choose the people they want to work with.  Surround themselves with like-\nminded people. \n4. Manage their own time- They can balance work/life as they need. Choose their own working \nhours/holidays particularly as the business grows \n5. They can challenge themselves with new opportunities, being creative and learning new \nthings/personal ambition. Have a family tradition of business. \n6. Sense of pride on what they have achieved/built. More satisfying to work for oneself rather \nthan be employed \n7. Can’t find a job so they set up their own business/redundancy/recession. \n8. See a gap in the market and set up a business to fill the gap.                                                                    \n \n                                  3 @ 2m  \n \n                                    (1 + 1) \n \n                \n \n",
+      "sourceImages": [
+        "evidence/2016-paper-04.png",
+        "evidence/2016-scheme-02.png"
+      ],
+      "independentReadings": {
+        "root": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2016-full-source-census/census-root-frozen.json",
+        "rootSha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+        "second": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2016-full-source-census/census-second-reader.json",
+        "secondSha256": "1ecf69e4b3063be9e3146205c5aff6432585a5f593040e1478a9c0d3fc075354"
+      },
+      "scope": "Three whole-task notices and one partial notice; no changed question, identity, internal topic, choice, scoring step or total."
+    }
+  ],
+  "totals": {
+    "beforeCards": 4,
+    "afterAsks": 4,
+    "beforeMarks": 20,
+    "afterMarks": 20,
+    "newCards": 0,
+    "unchangedOtherCards": 514
+  }
+}

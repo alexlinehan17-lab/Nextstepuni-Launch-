@@ -1,0 +1,15 @@
+{
+  "recordedAt": "2026-11-20T12:01:20.026392+00:00",
+  "source": "Alex reply in this Codex conversation",
+  "reply": "Approve the three supplemental notices",
+  "requestToolCallId": "call_54c9ecc6478d4c2f8a8e3ea8499ec862",
+  "questionIndex": 0,
+  "proposal": "proposal.json",
+  "proposalSha256": "336cf5e24694b17a242b1ebd264fecd2a0cf70cdd92b0e57797078ccb0f7eae8",
+  "cards": "proposed-cards.json",
+  "cardsSha256": "8b8c3b32daedad6f42f1a6a05bdc02af7fd6934277b2727a2e08f24ff5023fa4",
+  "request": "approval-request.json",
+  "requestSha256": "2f2cfe13016be3b685782a1855ec62d122ae197b5abbf8c0c806d8c7e012c7e7",
+  "supersession": "Only2016C3d and2018C6c supersede their earlier pending eight-guidance forms.2026B3iii is separate.",
+  "applied": false
+}
