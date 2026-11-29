@@ -329,7 +329,7 @@ def english_sentences(year, level, item):
     """
     lines, page = english_column(year, level, item)
     P = IP.ItPaper(year, level)
-    if page is not None and {page - 1, page} & IP._tiled(P.path):
+    if page is not None and (page - 1) in IP._tiled(P.path):
         # A tiled page's text layer repeats glyphs (it_paper.TILED_PAGES, 2011
         # Ordinary): the English column, read word by word without them.
         text = flat(IP._clean(' '.join(lines)))

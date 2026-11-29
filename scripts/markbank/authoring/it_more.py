@@ -1134,6 +1134,7 @@ CARD_FIXES = {
                      'correct number in the space provided.')},
     'it-2010-hl-b1-5': {'drop_options': ['the following points']},
     'it-2010-hl-a-5': {'option_head': 'Four of the following'},
+    'it-2010-hl-a-1-b': {'drop_lines': ['(i)']},
     'it-2010-hl-b1-2-a': {'stem': 'Trovate le parole ed espressioni nella seconda sezione che indicano che',
                           'note': ('The scheme prints “2. One of (a), (b) and (c) (2+1+1) 4 marks” over the '
                                    'answers to (a), (b) and (c), one line each.',
@@ -1292,6 +1293,11 @@ def _card_fixes(P, cards, year, level):
             for k, chunk in enumerate(chunks):
                 c2 = card if k == 0 else dict(base, id=f'{cid}-{k + 1}', conceptId=f"{base['conceptId']}-{k + 1}")
                 c2['tariffModel'] = {'kind': 'fixed'}
+                if len(chunks) > 1:
+                    # each half its own citation, as the build keeps one card a
+                    # reference; reconcile reads both as the ask (annotation dash)
+                    first = sum(len(x) for x in chunks[:k]) + 1
+                    c2['questionRef'] = f"{base['questionRef']} — topics {first}–{first + len(chunk) - 1}"
                 c2['totalMarks'] = t['perItem'] * len(chunk)
                 c2['rows'] = [{'id': f'r-{n}', 'kind': 'point', 'verbatim': f'{i} — {num}', 'marks': t['perItem']}
                               for n, (i, num) in enumerate(chunk, start=1)]
