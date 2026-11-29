@@ -32,6 +32,9 @@
   /* Lines: the ink edge (what is chosen), the control line, the hairline. */
   --outline-strong: #383838;
   --outline-soft: #d6d6d6;
+  /* What the browser draws its own parts of a field for (a date box's calendar mark, the picker it opens):
+     light here, dark in the dark set; a surface that stays light inside a dark app sets it back. */
+  --field-scheme: light;
   /* The main action: charcoal with white text. */
   --action: #191919;
   --action-ink: #ffffff;
@@ -286,6 +289,7 @@
   --hover-tint: rgb(255 255 255 / 5%);
   --outline-strong: #f5f5f5;
   --outline-soft: #505050;
+  --field-scheme: dark;
   --action: #f5f5f5;
   --action-ink: #181818;
   --action-press: #d8d8d8;
@@ -326,6 +330,11 @@
   --success-tint-ink: #9FD9B6;
   --mountain-muted: rgba(245, 242, 237, 0.60);
 }
+
+/* Date, time and month boxes: the browser draws their calendar mark, and the picker they open, for the
+   field's scheme, so in dark they are light on the dark box (owner, 29 Nov 2026: "The calander icon should
+   be white in dark mode here"). Light mode is unchanged. */
+input:is([type="date"], [type="time"], [type="month"], [type="datetime-local"]) { color-scheme: var(--field-scheme); }
 
 /*
  * `.theme-compat` opts a screen into everything below without opting it into the
