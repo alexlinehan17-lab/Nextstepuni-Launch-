@@ -1,0 +1,325 @@
+[
+  {
+    "id": "lcvp-2023-cl-c4c",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "apply-marketing-mix-product-price-promotion",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q4(c)",
+    "questionText": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+    "stem": "A business requires many elements to be successful.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 8,
+    "rows": [
+      {
+        "id": "marketing-p-1",
+        "kind": "criterion",
+        "verbatim": "Product/service",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Product/service Name of product USP Description Packaging Quality Good design",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "marketing-p-2",
+        "kind": "criterion",
+        "verbatim": "Price",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Price Pricing/price strategy/Premium penetration/skimming/high price strategy/low price You will be able to sell at a price which customers are willing to pay You can cover your costs (raw materials/staff) as well as make a profit Be in line with competitors",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "marketing-p-3",
+        "kind": "criterion",
+        "verbatim": "Place",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Place Where to sell your product Channels of distribution – how the product gets to market/ wholesalers/retailer/internet/telesales Logistics/transportation of product",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "marketing-p-4",
+        "kind": "criterion",
+        "verbatim": "Promotion",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Promotion Advertise the product/target market Sales promotion Personal selling Public Relations – sponsorship/celebrity endorsement/influencer/giving back to local community",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2023 allocation; historical universal award retained for A6"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        26
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2023-cl-c5d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-1",
+    "conceptId": "many-employers-having-problems-recruiting-employees",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q5(d)",
+    "questionText": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+    "stem": "The workplace and its environment are constantly changing and evolving.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers. 9 marks 3 answers 3 x 3 marks (1+1+1) Statement & 2 expansions",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers. 9 marks 3 answers 3 x 3 marks (1+1+1) Statement & 2 expansions Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. Flexible working hours/4 day working week | 5. Holidays | 6. Training / upskilling of existing staff to fill in house positions | 7. Promotion Prospects | 8. Opportunities to travel | 9. Advertise the positions available | 10. recruit from abroad | 11. Head hunt | 12. Offer incentivised work experience/funded courses to 3rd level students | 13. Wellbeing, gym, subsidised canteen, therapists, free food, Yoga sessions | 14. Allow people to work from home | 15. Having a diverse/ inclusive work force",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2023 allocation; historical universal award retained for A6"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        30
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2025-cl-c2b",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-1",
+    "conceptId": "characteristics-employers-look-potential-employees-think",
+    "level": "common",
+    "year": 2025,
+    "section": "C",
+    "questionRef": "2025 CL Section C Q2(b)",
+    "questionText": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+    "stem": "You have been asked to complete an investigation on a career of your choice.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "List three characteristics that employers look for in potential employees. Explain why you think each is important. 6 marks 3@2m (1+1)",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: List three characteristics that employers look for in potential employees. Explain why you think each is important. 6 marks 3@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not steal from employer/loyal | 3. A good communicator/ individual need to be able to communicate with managers/ other workers and customers | 4. Adaptability | 5. Reliable/punctual | 6. Shows initiative: employers need workers who can work on their own and do not need constant direction/positive attitude | 7. Problem solving abilities/how they handle challenges | 8. A team player/major feature of a workplace/perform assigned tasks within a team/ Willing to do their share The source also prints “Etc.”.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2025 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        19
+      ],
+      "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  }
+]

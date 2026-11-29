@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-11-29T15:26:26.148875+00:00",
+  "status": "read-only projection; shared model not changed; not live completion",
+  "baseline": {
+    "cards": 1485,
+    "missingCardLinks": 9,
+    "missingQuestionLinks": 215,
+    "matchesCommittedKnownMisses": true
+  },
+  "projectedAfterApprovedSittingsAndCoordinatorChange": {
+    "cards": 1495,
+    "asksCountedFromPapers": 1496,
+    "atlasQuestions": 1698,
+    "missingCardLinks": 0,
+    "missingQuestionLinks": 0,
+    "numericAliasQuestions": 203,
+    "aliasCardLinks": 350,
+    "explicitAddressCorrections": 9,
+    "newSplitCards": [
+      "ru-2010-hl-la1-1-ii",
+      "ru-2010-hl-la1-2-i",
+      "ru-2010-hl-la1-2-ii",
+      "ru-2010-hl-la1-3",
+      "ru-2010-hl-la1-4",
+      "ru-2011-hl-c2-2",
+      "ru-2011-hl-c2-3",
+      "ru-2011-hl-c2-4",
+      "ru-2012-hl-la1-ii",
+      "ru-2012-hl-la1-iii"
+    ],
+    "newLanguageAnchors": [
+      "2012|higher|LC099ALP000EV.pdf|la1-ii",
+      "2012|higher|LC099ALP000EV.pdf|la1-iii",
+      "2010|higher|LC099ALP000EV.pdf|la1-1-ii",
+      "2010|higher|LC099ALP000EV.pdf|la1-2-i",
+      "2010|higher|LC099ALP000EV.pdf|la1-2-ii",
+      "2010|higher|LC099ALP000EV.pdf|la1-3",
+      "2010|higher|LC099ALP000EV.pdf|la1-4"
+    ],
+    "headingsReusedFromCanonicalFiling": true,
+    "aliasSubjectYearLevelBookletBoundariesChecked": true,
+    "aliasRowsWithMultipleHeadings": 17,
+    "aliasRowsWithOneHeading": 186
+  },
+  "limits": [
+    "The app still has the baseline misses.",
+    "Seven anchors and ten new filings are installed only with the approved sitting commits.",
+    "The coordinator must implement and check runtime aliases and both navigation directions.",
+    "This verifies the candidate data and boundaries, not source semantics or actual app behavior."
+  ]
+}

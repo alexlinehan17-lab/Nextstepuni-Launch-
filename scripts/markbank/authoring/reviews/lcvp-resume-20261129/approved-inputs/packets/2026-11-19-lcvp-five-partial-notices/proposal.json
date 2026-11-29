@@ -1,0 +1,1421 @@
+{
+  "preparedAt": "2026-11-19T23:41:32.629131+00:00",
+  "status": "Unapplied; Alex live-card approval required",
+  "main": "17894f2314fbaa963b8a4260b283d188639a9553",
+  "pairs": [
+    {
+      "before": {
+        "id": "lcvp-2015-cl-b3ii",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "diversification-reasons",
+        "level": "common",
+        "year": 2015,
+        "section": "B",
+        "questionRef": "2015 CL Section B Q3(ii)",
+        "questionText": "Discuss the reasons why it is important for a business to diversify.",
+        "stem": "Recruit Me Ltd Robert and Maria Nolan established a recruitment agency, Recruit Me Ltd, in 1998. The company is well known and respected in the recruitment industry in Ireland. The main office is located in Dublin but there are also six sub offices throughout the country. The company has been quite successful. However, the economic downturn has had a very serious impact on the business. The core business for Recruit Me Ltd is recruitment for four large multinational companies. Robert and Maria know that in order to survive, a major change of direction is required. A restructuring programme within the company has just been completed. Employees were offered voluntary redundancy packages and job sharing opportunities. Having reduced the workforce the task of reinventing the company began in earnest. A meeting of the senior management team was held to assess the situation and to discuss the future direction of the company. A SWOT analysis of the business was conducted. There were very detailed discussions of new ideas and ways to diversify in the new economic environment. This led to the development of a new business plan and mission statement. Corporate Social Responsibility (CSR) is a business practice which involves participating in initiatives that benefit society. Recruit Me Ltd has always had a very strong CSR programme. To further their CSR strategy they have decided to try to meet the needs of a new type of jobseeker in the Irish market i.e. the professional, skilled person, who having been employed for many years, is now struggling to find work. To achieve this, Recruit Me Ltd has introduced a free Careers Programme, provided by staff volunteers, which is available to jobseekers one day each week. They provide a range of services including, developing a professional profile, preparing a CV and practising successful interview techniques. They also offer free employment search and job matching supports. Another potential growth area identified by Recruit Me Ltd is a programme to assist other companies to develop a CSR strategy. While output and profitability continue to be priorities for any successful company, the stakeholders in those companies also need to deliver a level of social responsibility which will impact on business practice. Recruit Me Ltd will emphasise to these companies that a CSR strategy will require consultation with staff and with the local community, as well as environmental awareness. Significantly, working conditions for employees, recruitment procedures, training and promotion practices and people management need to recognise the importance of fairness, equality of opportunity and the value of all types of work including volunteer work. Recruit Me Ltd has also taken the opportunity to offer support for new start-up enterprises. With excess space available in their offices, they now offer fully serviced desks for a nominal rent. It is a professional space where entrepreneurs have access to printing, broadband and communication facilities, while being surrounded by likeminded people. Recruit Me Ltd offer these fledgling businesses support in accessing grants from government agencies, as well as dealing with the legal and tax implications of starting a business. It is hoped that once these businesses are established they will move to their own premises and employ more workers. Recruit Me Ltd believes that even though this aspect of the business is currently non-profit making it should generate more clients for them in the future. Robert and Maria believe that the strategy of diversification has had a huge impact on themselves, their employees and their company. They were prepared to take measured risks and to make a commitment to change. They saw the value of drawing on innovation and creativity within the company. They consider that their action plan for job creation is a positive way to help society. The highly effective, talented and committed team at Recruit Me Ltd, led by Robert and Maria, have weathered the worst of the downturn in the economy. Because of their visionary leadership and the supports they have given to employees, individuals and other companies they have been nominated for a national social entrepreneur’s award.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Discuss the reasons why it is important for a business to diversify.",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "contextNote": "Original 4 responses, each 2 marks in printed 1-mark components.  Keep each response distinct and credit it only once. Complete original guidance: To protect the company in an economic downturn + valid expansion. | Spread the risk of the company by not relying on one or two products/depending on just one or two sources of income/e.g. if one supplier goes out of business they still have enough business to remain profitable. | To avoid relying on products which have seasonal fluctuations by producing goods/services which have different demand cycles. | To enable the company to expand so that greater profits are earned. | To provide protection from competing firms e.g. Tesco and Dunnes Stores expanded into offers on electrical goods to compete with the special offers made by Aldi/Lidl/competition. | To make better use of the existing resources of the firm. The firm may not be using all its staff and equipment to the full potential.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-4",
+                "verbatim": "Response 4",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2015 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Recruit Me Ltd — complete case study",
+          "pages": [
+            8
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context. Preserve the original Social Entrepreneurs Ireland logo and full five-paragraph context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              11,
+              12
+            ],
+            "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2015-cl-b3ii",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "diversification-reasons",
+          "level": "common",
+          "year": 2015,
+          "section": "B",
+          "questionRef": "2015 CL Section B Q3(ii)",
+          "questionText": "Discuss the reasons why it is important for a business to diversify.",
+          "stem": "Recruit Me Ltd Robert and Maria Nolan established a recruitment agency, Recruit Me Ltd, in 1998. The company is well known and respected in the recruitment industry in Ireland. The main office is located in Dublin but there are also six sub offices throughout the country. The company has been quite successful. However, the economic downturn has had a very serious impact on the business. The core business for Recruit Me Ltd is recruitment for four large multinational companies. Robert and Maria know that in order to survive, a major change of direction is required. A restructuring programme within the company has just been completed. Employees were offered voluntary redundancy packages and job sharing opportunities. Having reduced the workforce the task of reinventing the company began in earnest. A meeting of the senior management team was held to assess the situation and to discuss the future direction of the company. A SWOT analysis of the business was conducted. There were very detailed discussions of new ideas and ways to diversify in the new economic environment. This led to the development of a new business plan and mission statement. Corporate Social Responsibility (CSR) is a business practice which involves participating in initiatives that benefit society. Recruit Me Ltd has always had a very strong CSR programme. To further their CSR strategy they have decided to try to meet the needs of a new type of jobseeker in the Irish market i.e. the professional, skilled person, who having been employed for many years, is now struggling to find work. To achieve this, Recruit Me Ltd has introduced a free Careers Programme, provided by staff volunteers, which is available to jobseekers one day each week. They provide a range of services including, developing a professional profile, preparing a CV and practising successful interview techniques. They also offer free employment search and job matching supports. Another potential growth area identified by Recruit Me Ltd is a programme to assist other companies to develop a CSR strategy. While output and profitability continue to be priorities for any successful company, the stakeholders in those companies also need to deliver a level of social responsibility which will impact on business practice. Recruit Me Ltd will emphasise to these companies that a CSR strategy will require consultation with staff and with the local community, as well as environmental awareness. Significantly, working conditions for employees, recruitment procedures, training and promotion practices and people management need to recognise the importance of fairness, equality of opportunity and the value of all types of work including volunteer work. Recruit Me Ltd has also taken the opportunity to offer support for new start-up enterprises. With excess space available in their offices, they now offer fully serviced desks for a nominal rent. It is a professional space where entrepreneurs have access to printing, broadband and communication facilities, while being surrounded by likeminded people. Recruit Me Ltd offer these fledgling businesses support in accessing grants from government agencies, as well as dealing with the legal and tax implications of starting a business. It is hoped that once these businesses are established they will move to their own premises and employ more workers. Recruit Me Ltd believes that even though this aspect of the business is currently non-profit making it should generate more clients for them in the future. Robert and Maria believe that the strategy of diversification has had a huge impact on themselves, their employees and their company. They were prepared to take measured risks and to make a commitment to change. They saw the value of drawing on innovation and creativity within the company. They consider that their action plan for job creation is a positive way to help society. The highly effective, talented and committed team at Recruit Me Ltd, led by Robert and Maria, have weathered the worst of the downturn in the economy. Because of their visionary leadership and the supports they have given to employees, individuals and other companies they have been nominated for a national social entrepreneur’s award.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 8,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Discuss the reasons why it is important for a business to diversify.",
+              "marks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "contextNote": "Original 4 responses, each 2 marks in printed 1-mark components.  Keep each response distinct and credit it only once. Complete original guidance: To protect the company in an economic downturn + valid expansion. | Spread the risk of the company by not relying on one or two products/depending on just one or two sources of income/e.g. if one supplier goes out of business they still have enough business to remain profitable. | To avoid relying on products which have seasonal fluctuations by producing goods/services which have different demand cycles. | To enable the company to expand so that greater profits are earned. | To provide protection from competing firms e.g. Tesco and Dunnes Stores expanded into offers on electrical goods to compete with the special offers made by Aldi/Lidl/competition. | To make better use of the existing resources of the firm. The firm may not be using all its staff and equipment to the full potential.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-4",
+                  "verbatim": "Response 4",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: the first printed model requires a valid expansion of the economic-downturn answer, but that expansion is not printed. Keep all six printed models and the original eight marks. This notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2015 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Recruit Me Ltd — complete case study",
+            "pages": [
+              8
+            ],
+            "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context. Preserve the original Social Entrepreneurs Ireland logo and full five-paragraph context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                11,
+                12
+              ],
+              "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "Notice scope: the first printed model requires a valid expansion of the economic-downturn answer, but that expansion is not printed. Keep all six printed models and the original eight marks. This notice adds no marks.",
+      "paperPhysicalPages": [
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "schemePrintedPages": [
+        5
+      ],
+      "sourceImages": [
+        "evidence/2015-paper-03.png",
+        "evidence/2015-scheme-02.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 7\n5 \n(iii) Recruit Me Ltd would recommend the following: \n1. \nThe need to deliver a level of social responsibility - get involved with the local \ncommunity whenever possible - (mentors/sponsorship/visit in/out/work \nexperience/etc.) \n2. \nThis will require consultation with staff/the local community about the CSR policy/to \nhelp decide on an appropriate CSR policy. \n3. \nEnvironmental awareness (plant trees, water treatment, monitoring waste). \n4. \nWorking conditions for employees, recruitment procedures, training and promotions \npractices/need to recognise the importance of fairness, equality of opportunity and \nthe value of all types of work. \n \n2 @ 2m \n \n(0/2) \n \n \nQ.3 (i) \nExplain the term ‘diversification’ as used in the case study. \n \n(ii) \nDiscuss the reasons why it is important for a business to diversify. \n \n \n \n12 marks \n \n(i) \nDiversification is a business strategy which is designed to reduce risk by spotting and \nexploiting new market opportunities for their products/services by using their existing \nskills to offer complimentary services or expanding into a completely different market. \n \nIn the case study Robert and Maria were too dependant on the business of four large \nmultinational companies so they diversified into other areas such as: \n1. \nExpanding their CSR strategy to provide supports for jobseekers in the Irish market. \n2. \nAdvising other companies on a CSR strategy. \n3. \nProviding supports to start-up enterprises. \n \n2 @ 2 m  \n \n(0/2) \n \n \n(ii) \nThe reasons why a business should diversify are as follows: \n1. \nTo protect the company in an economic downturn + valid expansion. \n2. \nSpread the risk of the company by not relying on one or two products/depending \non just one or two sources of income/e.g. if one supplier goes out of business \nthey still have enough business to remain profitable. \n3. \nTo avoid relying on products which have seasonal fluctuations by producing \ngoods/services which have different demand cycles. \n4. \nTo enable the company to expand so that greater profits are earned. \n5. \nTo provide protection from competing firms e.g. Tesco and Dunnes Stores \nexpanded into offers on electrical goods to compete with the special offers made \nby Aldi/Lidl/competition. \n6. \nTo make better use of the existing resources of the firm.  The firm may not be \nusing all its staff and equipment to the full potential.  \n \n4 @ 2m \n \n(1 + 1) \n \n8 marks \n",
+      "independentReadings": {
+        "root": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2015-full-source-census/census-root-frozen.json",
+        "rootSha256": "bb9ba5f30d8bac126c2acd7ff6dcec711359b6579fad9cf59ca0f19b8abc6533",
+        "rootFinding": "partial: valid expansion of economic downturn answer absent",
+        "second": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2015-full-source-census/census-second-reader.json",
+        "secondSha256": "75f081d27d664772f8d90c8d1eefbc6135b832743ca5ae629437fd18c6678b5a",
+        "secondFinding": "Option1 says To protect the company in an economic downturn + valid expansion. No expansion is printed for that option; preserve it and scope the zero-mark last notice only to that missing expansion."
+      }
+    },
+    {
+      "before": {
+        "id": "lcvp-2017-cl-c1d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "career-investigation-evaluation",
+        "level": "common",
+        "year": 2017,
+        "section": "C",
+        "questionRef": "2017 CL Section C Q1(d)",
+        "questionText": "Describe three methods of evaluating your career investigation.",
+        "stem": "The Career Investigation is a core LCVP activity. Name a career you have investigated and outline one reason why you chose to investigate this career.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "response-1",
+            "kind": "criterion",
+            "verbatim": "Describe three methods of evaluating your career investigation.",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Response 1 of 3. THREE distinct responses. Original 3@3m(1+2(0/2)): each has a 1-mark component and a separately controlled binary 0/2 component; no 1-of-2 award. Complete original guidance: Review information received. Has this information helped you to make an informed decision about your future career. | Review the quantity of information. Did you get enough information to complete the portfolio item/get answers to a range of questions. | Ask for feedback from teachers/interviewee on the information/details you got/ how well did you work. | Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be more realistic in your goals. | Review of skills improved or new skills learned from doing the career investigation.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "1m",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "2m",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "response-2",
+            "kind": "criterion",
+            "verbatim": "Describe three methods of evaluating your career investigation.",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Response 2 of 3. THREE distinct responses. Original 3@3m(1+2(0/2)): each has a 1-mark component and a separately controlled binary 0/2 component; no 1-of-2 award. Complete original guidance: Review information received. Has this information helped you to make an informed decision about your future career. | Review the quantity of information. Did you get enough information to complete the portfolio item/get answers to a range of questions. | Ask for feedback from teachers/interviewee on the information/details you got/ how well did you work. | Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be more realistic in your goals. | Review of skills improved or new skills learned from doing the career investigation.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "1m",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "2m",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "response-3",
+            "kind": "criterion",
+            "verbatim": "Describe three methods of evaluating your career investigation.",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Response 3 of 3. THREE distinct responses. Original 3@3m(1+2(0/2)): each has a 1-mark component and a separately controlled binary 0/2 component; no 1-of-2 award. Complete original guidance: Review information received. Has this information helped you to make an informed decision about your future career. | Review the quantity of information. Did you get enough information to complete the portfolio item/get answers to a range of questions. | Ask for feedback from teachers/interviewee on the information/details you got/ how well did you work. | Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be more realistic in your goals. | Review of skills improved or new skills learned from doing the career investigation.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "1m",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "2m",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2017 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            16
+          ],
+          "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2017-cl-c1d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "career-investigation-evaluation",
+          "level": "common",
+          "year": 2017,
+          "section": "C",
+          "questionRef": "2017 CL Section C Q1(d)",
+          "questionText": "Describe three methods of evaluating your career investigation.",
+          "stem": "The Career Investigation is a core LCVP activity. Name a career you have investigated and outline one reason why you chose to investigate this career.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 9,
+          "rows": [
+            {
+              "id": "response-1",
+              "kind": "criterion",
+              "verbatim": "Describe three methods of evaluating your career investigation.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Response 1 of 3. THREE distinct responses. Original 3@3m(1+2(0/2)): each has a 1-mark component and a separately controlled binary 0/2 component; no 1-of-2 award. Complete original guidance: Review information received. Has this information helped you to make an informed decision about your future career. | Review the quantity of information. Did you get enough information to complete the portfolio item/get answers to a range of questions. | Ask for feedback from teachers/interviewee on the information/details you got/ how well did you work. | Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be more realistic in your goals. | Review of skills improved or new skills learned from doing the career investigation.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "1m",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "2m",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "response-2",
+              "kind": "criterion",
+              "verbatim": "Describe three methods of evaluating your career investigation.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Response 2 of 3. THREE distinct responses. Original 3@3m(1+2(0/2)): each has a 1-mark component and a separately controlled binary 0/2 component; no 1-of-2 award. Complete original guidance: Review information received. Has this information helped you to make an informed decision about your future career. | Review the quantity of information. Did you get enough information to complete the portfolio item/get answers to a range of questions. | Ask for feedback from teachers/interviewee on the information/details you got/ how well did you work. | Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be more realistic in your goals. | Review of skills improved or new skills learned from doing the career investigation.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "1m",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "2m",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "response-3",
+              "kind": "criterion",
+              "verbatim": "Describe three methods of evaluating your career investigation.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Response 3 of 3. THREE distinct responses. Original 3@3m(1+2(0/2)): each has a 1-mark component and a separately controlled binary 0/2 component; no 1-of-2 award. Complete original guidance: Review information received. Has this information helped you to make an informed decision about your future career. | Review the quantity of information. Did you get enough information to complete the portfolio item/get answers to a range of questions. | Ask for feedback from teachers/interviewee on the information/details you got/ how well did you work. | Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be more realistic in your goals. | Review of skills improved or new skills learned from doing the career investigation.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "1m",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "2m",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: model 5 names a review of skills improved or learned but prints no developed evaluation. Keep that model, all other printed guidance and the original nine marks. This notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2017 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              16
+            ],
+            "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Notice scope: model 5 names a review of skills improved or learned but prints no developed evaluation. Keep that model, all other printed guidance and the original nine marks. This notice adds no marks.",
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "schemePrintedPages": [
+        7
+      ],
+      "sourceImages": [
+        "evidence/2017-paper-04.png",
+        "evidence/2017-scheme-03.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 9\n7 \nSection C \nGeneral Questions \n100 marks \nQ.1 The career investigation is a core LCVP activity.                 \n       \n  \n(a) Name a career you have investigated and outline one reason why you chose to investigate this \ncareer.                                                                                                                    4 mark \n \nName the career     \n 2 marks \nOutline of reason career was chosen  \n 2 marks \n \n \n \n \n(b) Explain one skill and one quality you have that make you suitable for this career.   \n4 marks \n \nSkill \n \nCommunication skills, interpersonal skills, a technical skill, leadership,.... \n \n2m(1+1) \nQuality \n \nPatience, caring, committment, perseverance,.... \n2m(1+1) \n \n \n(c) \nOutline four sources of information you used to investigate this career. \n8 marks \n \n1. Review books/trade journals/college prospectus about specific careers/newspapers.  \n2. Self-assessment/DATs tests.  \n3. Careers portal/Qualifax/career search online/media clips. \n4. Work experience/work shadowing.  \n5. Interview someone in the career area/networking.  \n6. Go to career fairs/college open days.  \n7. Career guidance teacher/subject teacher. \n \n \n \n \n4 @ 2m (1+1)  \n \n (d)     Describe three methods of evaluating your career investigation. \n9 marks \n                                                                                                                          \n1. Review information received.  Has this information helped you to make an informed decision about \nyour future career. \n2. Review the quantity of information.  Did you get enough information to complete the portfolio \nitem/get answers to a range of questions. \n3. Ask for feedback from teachers/interviewee on the information/details you got/ how well did you \nwork. \n4. Outcome of the career investigation. Has this motivated you to work harder to attain this career/ be \nmore realistic in your goals. \n5. Review of skills improved or new skills learned from doing the career investigation. \n \n \n                                                                                                                    3@3m(1 + 2(0/2)) \n",
+      "independentReadings": {
+        "root": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2017-full-source-census/census-root-frozen.json",
+        "rootSha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+        "rootFinding": "partial: item5 names review of skills but no developed evaluation",
+        "second": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2017-full-source-census/census-second-reader.json",
+        "secondSha256": "f62759f984d390cea2432c67741e61713bdd33f246a6e1b361e44fbffe1f21d0",
+        "secondFinding": "Model 5 names Review of skills improved or new skills learned from doing the career investigation, without a developed evaluation description like models 1–4. Preserve it and scope a last notice to the unprinted elaboration."
+      }
+    },
+    {
+      "before": {
+        "id": "lcvp-2017-cl-c5d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-1",
+        "conceptId": "recruitment-factors",
+        "level": "common",
+        "year": 2017,
+        "section": "C",
+        "questionRef": "2017 CL Section C Q5(d)",
+        "questionText": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+        "stem": "Businesses are committed to employing the best candidate for all their vacancies.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "response-1",
+            "kind": "criterion",
+            "verbatim": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Response 1 of 3. THREE distinct factors, original 3@3m(1+2). Keep the separate 1-mark and 2-mark components; no unprinted subdivision of the latter. Complete original guidance: Education/Qualifications, do they have the basic requirements for the job. | Relevent work experience | Personal traits such as confidence, committment,willing to learn on the job, hard- working/productive, shows initiative, honest/trustworthy, reliable. | Good communicator/ good personality, customer orientated employee, people person/ individuals need to be able to communicate with managers, other workers and customers. | Skill set, do they have the necessary skills/variety of skills to do the job | Team-player – teamwork is a major feature of any work place. Workers need to get on with other team members and also perform their assigned tasks.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "1m",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "2m",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "response-2",
+            "kind": "criterion",
+            "verbatim": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Response 2 of 3. THREE distinct factors, original 3@3m(1+2). Keep the separate 1-mark and 2-mark components; no unprinted subdivision of the latter. Complete original guidance: Education/Qualifications, do they have the basic requirements for the job. | Relevent work experience | Personal traits such as confidence, committment,willing to learn on the job, hard- working/productive, shows initiative, honest/trustworthy, reliable. | Good communicator/ good personality, customer orientated employee, people person/ individuals need to be able to communicate with managers, other workers and customers. | Skill set, do they have the necessary skills/variety of skills to do the job | Team-player – teamwork is a major feature of any work place. Workers need to get on with other team members and also perform their assigned tasks.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "1m",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "2m",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "response-3",
+            "kind": "criterion",
+            "verbatim": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Response 3 of 3. THREE distinct factors, original 3@3m(1+2). Keep the separate 1-mark and 2-mark components; no unprinted subdivision of the latter. Complete original guidance: Education/Qualifications, do they have the basic requirements for the job. | Relevent work experience | Personal traits such as confidence, committment,willing to learn on the job, hard- working/productive, shows initiative, honest/trustworthy, reliable. | Good communicator/ good personality, customer orientated employee, people person/ individuals need to be able to communicate with managers, other workers and customers. | Skill set, do they have the necessary skills/variety of skills to do the job | Team-player – teamwork is a major feature of any work place. Workers need to get on with other team members and also perform their assigned tasks.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "1m",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "2m",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2017 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            28
+          ],
+          "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2017-cl-c5d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-1",
+          "conceptId": "recruitment-factors",
+          "level": "common",
+          "year": 2017,
+          "section": "C",
+          "questionRef": "2017 CL Section C Q5(d)",
+          "questionText": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+          "stem": "Businesses are committed to employing the best candidate for all their vacancies.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 9,
+          "rows": [
+            {
+              "id": "response-1",
+              "kind": "criterion",
+              "verbatim": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Response 1 of 3. THREE distinct factors, original 3@3m(1+2). Keep the separate 1-mark and 2-mark components; no unprinted subdivision of the latter. Complete original guidance: Education/Qualifications, do they have the basic requirements for the job. | Relevent work experience | Personal traits such as confidence, committment,willing to learn on the job, hard- working/productive, shows initiative, honest/trustworthy, reliable. | Good communicator/ good personality, customer orientated employee, people person/ individuals need to be able to communicate with managers, other workers and customers. | Skill set, do they have the necessary skills/variety of skills to do the job | Team-player – teamwork is a major feature of any work place. Workers need to get on with other team members and also perform their assigned tasks.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "1m",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "2m",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "response-2",
+              "kind": "criterion",
+              "verbatim": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Response 2 of 3. THREE distinct factors, original 3@3m(1+2). Keep the separate 1-mark and 2-mark components; no unprinted subdivision of the latter. Complete original guidance: Education/Qualifications, do they have the basic requirements for the job. | Relevent work experience | Personal traits such as confidence, committment,willing to learn on the job, hard- working/productive, shows initiative, honest/trustworthy, reliable. | Good communicator/ good personality, customer orientated employee, people person/ individuals need to be able to communicate with managers, other workers and customers. | Skill set, do they have the necessary skills/variety of skills to do the job | Team-player – teamwork is a major feature of any work place. Workers need to get on with other team members and also perform their assigned tasks.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "1m",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "2m",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "response-3",
+              "kind": "criterion",
+              "verbatim": "Describe in detail three important recruitment factors that employers look for in a potential employee.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Response 3 of 3. THREE distinct factors, original 3@3m(1+2). Keep the separate 1-mark and 2-mark components; no unprinted subdivision of the latter. Complete original guidance: Education/Qualifications, do they have the basic requirements for the job. | Relevent work experience | Personal traits such as confidence, committment,willing to learn on the job, hard- working/productive, shows initiative, honest/trustworthy, reliable. | Good communicator/ good personality, customer orientated employee, people person/ individuals need to be able to communicate with managers, other workers and customers. | Skill set, do they have the necessary skills/variety of skills to do the job | Team-player – teamwork is a major feature of any work place. Workers need to get on with other team members and also perform their assigned tasks.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "1m",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "2m",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: model 2 prints “Relevent work experience” without the requested detailed description. Keep that exact source wording, every other model and the original nine marks. This notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2017 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              28
+            ],
+            "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Notice scope: model 2 prints “Relevent work experience” without the requested detailed description. Keep that exact source wording, every other model and the original nine marks. This notice adds no marks.",
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        13,
+        14
+      ],
+      "schemePrintedPages": [
+        11,
+        12
+      ],
+      "sourceImages": [
+        "evidence/2017-paper-07.png",
+        "evidence/2017-scheme-04.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 13\n11 \n5. Develops a sense of ownership in tasks, the responsibility is shared so no one person is under \ntoo much pressure. \n6. Work gets done faster, more work is done as more than one person is working on the task. \n7. Students can develop new friendships with students they haven’t interacted with before. \n8. Communication/interpersonal skills are improved. \n3 @ 2m(1+1) \nQ.5 Businesses are committed to employing the best candidates for all their vacancies. \n  \n \n(a) \nWhat does having a good work ethic and being a responsible employee mean?                  4 marks \n \nBeing hardworking/reliable/trustworthy/diligent/you can be trusted to do your work to a high \nstandard/committed to the organisation  \n \n2m + 2m \n(b) \nList the benefits that are brought to a business when employees have a good work ethic. 6 marks \n \n1. Increased profits as sales will increase. \n2. Staff will turn up on time. \n3. Reputation of business will improve. \n4. Output can improve/productivity/quality of work. \n5. They may win prizes which will improve reputation/win awards. \n6. Good place to work which means employees will not move on. \n7. Good industrial relations/low absenteeism. \n8. Less supervision/can be trusted. \n \n \n \n \n \n \n6@1m \n \n(c) \nList six pieces of information that should be included in a contract of employment given to a new \nemployee. \n \n \n6 marks \n \n1. Details of employer & employee clearly stated. \n2. The contract should show the start date or duration of contract for employees. \n3. Pay-  It shows details on wages/salary, how much should be paid/when payments are made/ the \nmethod of payment/overtime and bonus payments/pension. \n4. Holiday entitlements- no of day allowed/ when holidays can be taken. \n5. Sick leave entitlements - no of days/details on sick pay. \n6. Job description- The details of the job to be carried out/job title are clearly outlined/hours of \nwork. \n7. Code of conduct/grievance procedure e.g. the individual who deals with complaints and how a \ncomplaint should be made. \n8. Details on statutory leave - parental leave/maternity leave. \n9. The employee & employer must sign the contract. \n \n6 @ 1m  \n (d) Describe in detail three important recruitment factors that employers look for in a potential \nemployee. \n9 Marks \n             \n1. Education/Qualifications, do they have the basic requirements for the job. \n2. Relevent work experience \n3. Personal traits such as confidence, committment,willing to learn on the job, hard-\nworking/productive, shows initiative, honest/trustworthy, reliable.  \n4. Good communicator/ good personality, customer orientated employee, people person/ \nindividuals need to be able to communicate with managers, other workers and customers. \n5. Skill set, do they have the necessary skills/variety of skills to do the job \n\n\nScheme physical page 14\n12 \n6. Team-player – teamwork is a major feature of any work place.  Workers need to get on with \nother team members and also perform their assigned tasks. \n3 @3m(1 + 2) \n \nQ.6  Your class is planning to organise a career exhibition evening in your school. \n              \n \n \n (a) Why have a career exhibition? \n2 marks \n \n1. To inform students about the opportunities available to them to further their \nstudies/careers/all information in the one place.  \n2. The class get experience of organising an event. \n3. Teamwork skills are put into action. \n4. They can build relationships with colleges. Helps with CAO applications. \n5. To enable them to prepare a portfolio item.  \n \n \n \n \n \n \n \n \n \n                                                                              2 @1m each  \n(b) Set out, under three headings, a plan to organise a careers exhibition. \n6 marks \n \n1. Aims/Objectives \n2. Research Methods \n3. Analysis of Research \n4. Action Steps \n5. Schedule of Time  \n \n \n \n \nany two valid points under three headings \n6. Schedule of Costs \n \n \n \n \nno marks for headings. \n \n7. Evaluation Methods                                                                                             3 @ 2m(1+1)  \n \n(c) \nOutline four challenges you and your class might encounter when organising the night. \n8 marks \n  \n1. Financing the exhibition, where will the money required to run/set-up the exhibition come \nfrom? \n2. Teamwork within the class, is everyone doing their jobs on time? \n3. Organising/confirmation  of exhibitors/speakers. Delays in colleges or employers confirming \ntheir attendance, so you do not know who will be in attendance. Exhibitors pulling out at the \nlast minute.   \n4. Marketing the event. \n5. Location/ Venue/ Parking issues \n6. Health and Safety issues \n7. Finding suitable resources. e.g. tables, chairs, display stands etc. \n \n \n \n \n \n \n       \n \n \n \n \n \n \n        4 @ 2m (1+1)  \n \n  \n(d) Describe three ways the success of the careers exhibition night could be measured. \n \n \n9 marks \n \n1. Class discussion: Review how the class worked together to organise the exhibition.  \nWere there any issues prior to the event and on the night. \n2. Questionnaire to students: did they meet a large number of exhibitors and were \narrangements satisfactory for them. \n3. Feedback from Exhibitors/Principal/Teachers.  \n4. Were the aims objectives for the exhibition met: did the activity come in on \nbudget/were problems overcome easily. \n5. Large turnout to the exhibition. \n \n                                                                                                                                  3@3m (1+1+1) \n \n \n \nMethod +2 statements. \n",
+      "independentReadings": {
+        "root": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2017-full-source-census/census-root-frozen.json",
+        "rootSha256": "0cfcbd6e9b84b7ec0c374dcd946757c51dd606617c33131104cd14e65ef36b23",
+        "rootFinding": "partial: item2 Relevant work experience has no detailed description",
+        "second": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2017-full-source-census/census-second-reader.json",
+        "secondSha256": "f62759f984d390cea2432c67741e61713bdd33f246a6e1b361e44fbffe1f21d0",
+        "secondFinding": "Option2 prints only Relevent work experience, with no detailed description. Retain this source spelling and scope a last notice to the unprinted detail."
+      }
+    },
+    {
+      "before": {
+        "id": "lcvp-2018-cl-c3b",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-2",
+        "conceptId": "present-swot-analysis-organising-committee-draw",
+        "level": "common",
+        "year": 2018,
+        "section": "C",
+        "questionRef": "2018 CL Section C Q3(b)",
+        "questionText": "Present the SWOT analysis the organising committee would draw‐up for your local area.",
+        "stem": "Your local area has decided to enter the Tidy Towns competition.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "strengths",
+            "kind": "criterion",
+            "verbatim": "Strengths:",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Across the whole SWOT answer, retain the exact source instructions: 4@2m(1/1); 2 points under each heading; 1 specific point to tidy towns; No marks for headings; No repetition of points.  Keep each response distinct and credit it only once. Complete original guidance: Location | Historical points of interest | Amenities | Infrastructure | Community Spirit/people/availability of volunteers with skills",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "weaknesses",
+            "kind": "criterion",
+            "verbatim": "Weaknesses:",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Two relevant points under this heading, 1 each. No repeated points or marks for writing the heading.  Keep each response distinct and credit it only once. Complete original guidance: Parking and traffic management/infrastructure | Lack of accommodation for tourists | Lack of volunteers",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "opportunities",
+            "kind": "criterion",
+            "verbatim": "Opportunities:",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Two relevant points under this heading, 1 each. No repeated points or marks for writing the heading.  Keep each response distinct and credit it only once. Complete original guidance: Develop tourism industry | Exploit the areas natural resources | New business opportunities | Provide more employment to local people",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "threats",
+            "kind": "criterion",
+            "verbatim": "Threats:",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Two relevant points under this heading, 1 each. No repeated points or marks for writing the heading.  Keep each response distinct and credit it only once. Complete original guidance: Competition from other similar towns/villages | Securing financial support | Other communities applying for the same grants | Seasonal activities and weather dependent | Lack of community interest",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2018 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            22
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2018-cl-c3b",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-2",
+          "conceptId": "present-swot-analysis-organising-committee-draw",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q3(b)",
+          "questionText": "Present the SWOT analysis the organising committee would draw‐up for your local area.",
+          "stem": "Your local area has decided to enter the Tidy Towns competition.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 8,
+          "rows": [
+            {
+              "id": "strengths",
+              "kind": "criterion",
+              "verbatim": "Strengths:",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Across the whole SWOT answer, retain the exact source instructions: 4@2m(1/1); 2 points under each heading; 1 specific point to tidy towns; No marks for headings; No repetition of points.  Keep each response distinct and credit it only once. Complete original guidance: Location | Historical points of interest | Amenities | Infrastructure | Community Spirit/people/availability of volunteers with skills",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "weaknesses",
+              "kind": "criterion",
+              "verbatim": "Weaknesses:",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Two relevant points under this heading, 1 each. No repeated points or marks for writing the heading.  Keep each response distinct and credit it only once. Complete original guidance: Parking and traffic management/infrastructure | Lack of accommodation for tourists | Lack of volunteers",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "opportunities",
+              "kind": "criterion",
+              "verbatim": "Opportunities:",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Two relevant points under this heading, 1 each. No repeated points or marks for writing the heading.  Keep each response distinct and credit it only once. Complete original guidance: Develop tourism industry | Exploit the areas natural resources | New business opportunities | Provide more employment to local people",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "threats",
+              "kind": "criterion",
+              "verbatim": "Threats:",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Two relevant points under this heading, 1 each. No repeated points or marks for writing the heading.  Keep each response distinct and credit it only once. Complete original guidance: Competition from other similar towns/villages | Securing financial support | Other communities applying for the same grants | Seasonal activities and weather dependent | Lack of community interest",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: the first four strengths are named as Location, Historical points of interest, Amenities and Infrastructure, without the required relevant statements. Keep all printed SWOT models, all four headings and the original eight marks. This notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2018 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              22
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Notice scope: the first four strengths are named as Location, Historical points of interest, Amenities and Infrastructure, without the required relevant statements. Keep all printed SWOT models, all four headings and the original eight marks. This notice adds no marks.",
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "schemePrintedPages": [
+        11
+      ],
+      "sourceImages": [
+        "evidence/2018-paper-06.png",
+        "evidence/2018-scheme-04.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 13\n11 \n \n (d) Describe how the work experience/shadowing has influenced you in your choice of career. \nRefer to two possible career paths  evaluating each.  \n8 marks \n1. Helped to make a decision regarding their career choice/does or does not want to \npursue it after they leave school. \n2. Experienced the type of work involved in the career/enjoyed it or did not enjoy what \nwas involved in this particular job. \n3. Realised what skills are required for this career/have or do not have these skills. \n4. Motivated the student to work harder in school to get the necessary points/entry \nrequirements to study a course in college. \n5. Found out about the job prospects/good/poor/salary. \n \n \n \n2@ 2m (1+1) \n Two Career Paths-2 routes to same profession \n \n \n2@2m  (1+1) \n \n Q.3   Your local area has decided to enter the Tidy Towns competition. \n       \n         \n(a) List two sources of employment in the local area.  \n2 marks \nAny two workplaces named @ 1 mark each \n(b) Present the SWOT analysis the organising committee would draw-up for your local area.                         \n \n8 marks \nSWOT analysis: A relevant statement for each point \n \nStrengths:  \nLocation \n \n \nHistorical points of interest \n \n \nAmenities \n \n \nInfrastructure \n \n \nCommunity Spirit/people/availability of volunteers with skills \n \nWeaknesses: Parking and traffic management/infrastructure \n \n \nLack of accommodation for tourists \n \n \nLack of volunteers \n \n \n \nOpportunities: Develop tourism industry \n \n \nExploit the areas natural resources \n \n \nNew business opportunities  \n \nProvide more employment to local people \n \n \n \nThreats: \nCompetition from other similar towns/villages \n \n \nSecuring financial support \n \n \nOther communities applying for the same grants \n \n \nSeasonal activities and weather dependent  \n \n \nLack of community interest \n \n \n    \n \n \n \n \n \n \n             4@2m(1/1) \n2 points under each heading \n1 specific point to tidy towns \nNo marks for headings \nNo repetition of points \n \n \n \n \n",
+      "independentReadings": {
+        "root": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2018-full-source-census/census-root-frozen.json",
+        "rootSha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+        "rootFinding": "partial: requires a relevant statement and one specific point to Tidy Towns; strengths Location, Historical points of interest, Amenities and Infrastructure are only named. Retain all printed models and do not invent statements.",
+        "second": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2018-full-source-census/census-second-reader.json",
+        "secondSha256": "7093570c4d86b4c917810af293b3c752812057f8683e4a3bbfa33bfa3c02ef53",
+        "secondFinding": "Strengths1–4 are only Location, Historical points of interest, Amenities and Infrastructure; the required relevant statements for those points are not printed. Preserve all source pools, including the more specific fifth strength, and scope a zero-mark final notice to those four unprinted statements."
+      }
+    },
+    {
+      "before": {
+        "id": "lcvp-2018-cl-c6d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-0",
+        "conceptId": "c6d",
+        "level": "common",
+        "year": 2018,
+        "section": "C",
+        "questionRef": "2018 CL Section C Q6(d)",
+        "questionText": "Outline four ways your partipication in this activity will benefit you in future employment.",
+        "stem": "Your LCVP class has been involved in carrying out an enterprise activity.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Outline four ways your participation in this activity will benefit you in future employment.",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "contextNote": "Original allocation: 4 responses at 2 marks, with each printed 1-mark component retained. Keep each response distinct and credit it only once. Complete original guidance: Personal skills/qualities learned or developed. | Teamwork skills learned. | Planning skills developed. | Problem solving/flexibility/adaptability | Knowledge of different aspects of running an activity, finance, advertising etc. | Awareness of broader issues | Gain networking contacts which may be useful in the future.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-4",
+                "verbatim": "Response 4",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2018 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            33
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2018-cl-c6d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-0",
+          "conceptId": "c6d",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q6(d)",
+          "questionText": "Outline four ways your partipication in this activity will benefit you in future employment.",
+          "stem": "Your LCVP class has been involved in carrying out an enterprise activity.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 8,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Outline four ways your participation in this activity will benefit you in future employment.",
+              "marks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "contextNote": "Original allocation: 4 responses at 2 marks, with each printed 1-mark component retained. Keep each response distinct and credit it only once. Complete original guidance: Personal skills/qualities learned or developed. | Teamwork skills learned. | Planning skills developed. | Problem solving/flexibility/adaptability | Knowledge of different aspects of running an activity, finance, advertising etc. | Awareness of broader issues | Gain networking contacts which may be useful in the future.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-4",
+                  "verbatim": "Response 4",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: models 1–6 name skills, knowledge or awareness without outlining their use in future employment. Keep all seven printed models, including model 7’s explicit future-use statement, and the original eight marks. This notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2018 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              33
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Notice scope: models 1–6 name skills, knowledge or awareness without outlining their use in future employment. Keep all seven printed models, including model 7’s explicit future-use statement, and the original eight marks. This notice adds no marks.",
+      "paperPhysicalPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        19
+      ],
+      "schemePrintedPages": [
+        17
+      ],
+      "sourceImages": [
+        "evidence/2018-paper-09.png",
+        "evidence/2018-scheme-05.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 19\n17 \n \n \n \n (d) Outline four ways your participation in this activity will benefit you in future employment. \n \n \n 8 marks \n1. Personal skills/qualities learned or developed.  \n2. Teamwork skills learned. \n3. Planning skills developed. \n4. Problem solving/flexibility/adaptability \n5. Knowledge of different aspects of running an activity, finance, advertising etc. \n6. Awareness of broader issues \n7. Gain networking contacts which may be useful in the future. \n \n \n \n \n \n \n4@2(1+1)m \n",
+      "independentReadings": {
+        "root": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2018-full-source-census/census-root-frozen.json",
+        "rootSha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+        "rootFinding": "partial: models 1–6 name skills/knowledge/awareness but do not outline their use in future employment; model 7 explicitly links contacts to future use",
+        "second": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2018-full-source-census/census-second-reader.json",
+        "secondSha256": "7093570c4d86b4c917810af293b3c752812057f8683e4a3bbfa33bfa3c02ef53",
+        "secondFinding": "Options1–6 name personal skills, teamwork, planning, problem solving/flexibility/adaptability, activity knowledge and broader awareness, without outlining their future-employment application. Retain every printed model and scope a final notice only to that missing development. Option7 explicitly links networking contacts to future use."
+      }
+    }
+  ],
+  "totals": {
+    "beforeCards": 5,
+    "afterAsks": 5,
+    "beforeMarks": 42,
+    "afterMarks": 42,
+    "newCards": 0,
+    "unchangedOtherCards": 513
+  }
+}

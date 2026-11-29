@@ -1,0 +1,144 @@
+{
+  "signedAt": "2026-11-20T10:26:26.320960+00:00",
+  "signedBy": "Codex /root/russian_independent_review",
+  "signatureType": "Named reviewer attestation with SHA256 hashes; no private-key signature claimed.",
+  "result": "SOURCE/PRESERVATION/EXACT-BUILDER-PREDICATE PASS; same narrow standard-interpretation flag.",
+  "auditScope": "Exact two-card amendment payload only. HTML wording is being updated independently for the newly approved thirteen-card packet; no HTML-layout audit claimed.",
+  "pinnedMain": "749f2609bfe556888c4a36bf698e5fc199e6b103",
+  "mainAuthoredSha256": "fffce0f1e7d347efc6835510377b27cfdc11105d540e8bd416e9556b79ae460f",
+  "immutableInputs": {
+    "proposal.json": "0e24c184b623e9957e985bf8cc12959dee318d35054fc99d291d0a52e394ddfd",
+    "proposed-cards.json": "60f8e48f343ada070377df13d792f4623ed15cbf7375f305eebafb58b135556b",
+    "proposed-filings.json": "8260b779306d7c5537745fbce6711bc1ca93ead19f017aa3cae5d80b4e668bcf",
+    "validation.json": "14ab80a4b2785fa60b264f2cac3b2e63b78002a4e8ca525f5a15304260593d16"
+  },
+  "cards": [
+    {
+      "id": "lcvp-2015-cl-c5d",
+      "marks": 12,
+      "ownFrozenFinding": "The scheme supplies six required headings and twelve marks but no example pathway/course account.",
+      "notice": {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "The scheme prints the headings and marking criteria but no completed career pathway. All original scoring rows remain unchanged; this final notice adds no marks."
+      },
+      "allExistingRowsExactlyPreserved": true,
+      "allNonRowFieldsExactlyPreserved": true,
+      "passesExactBuilderUnprintedPredicate": true,
+      "schemePages": [
+        14
+      ],
+      "paperPages": [
+        27,
+        28
+      ],
+      "originalRowBytesSha256": "f87c97465d45fc7479c42d7e26e71c6d7d12bab56b4536977ca1a92fc61d4a13"
+    },
+    {
+      "id": "lcvp-2024-cl-c4dii",
+      "marks": 6,
+      "ownFrozenFinding": "The scheme prints evaluation prompts and compulsory career criterion but no model evaluation or application to home/school/community. Keep all guidance, six marks, compulsory item and fixed no-answer line; do not manufacture a diary account.",
+      "notice": {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "The scheme prints career and application criteria but no completed personal evaluation. All original scoring rows remain unchanged; this final notice adds no marks."
+      },
+      "allExistingRowsExactlyPreserved": true,
+      "allNonRowFieldsExactlyPreserved": true,
+      "passesExactBuilderUnprintedPredicate": true,
+      "schemePages": [
+        12
+      ],
+      "paperPages": [
+        27
+      ],
+      "originalRowBytesSha256": "6e2ea270732e3f595ac592e900d3203bb27941b8d1eeebea8a5896d6afdf77d7"
+    }
+  ],
+  "originalPackets": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-four-r4-notices/proposal.json": {
+      "sha256": "5b52c0535cbdf67dce8bd42dc98795399847d3fabffb57b4454d6c668117367a",
+      "supersededCardOnly": "lcvp-2015-cl-c5d",
+      "allOtherProposalCardsUnchanged": true
+    },
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/proposal.json": {
+      "sha256": "e37b242e7f05d78c7c38e1bd2db06f0c6522a19f2242c1a2d7d7cc542ea09997",
+      "supersededCardOnly": "lcvp-2024-cl-c4dii",
+      "allOtherProposalCardsUnchanged": true
+    }
+  },
+  "ownCensusFiles": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2015-full-source-census/census-second-reader.json": "75f081d27d664772f8d90c8d1eefbc6135b832743ca5ae629437fd18c6678b5a",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2024-full-source-census/census-second-reader.json": "734a300ef2045a250031d332a404aa4a25645fb039a2c3e48db9467efa590584"
+  },
+  "sourcePDFs": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2015/LC462CLP000EV.pdf",
+      "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2015/LC462CLP000EV.pdf",
+      "sha256": "535d587fe354959c1a99a6155032a2931f6307095c09ed9701df0cff3d2f26e6",
+      "kind": "exampapers"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2015/LC462CLP000EV.pdf",
+      "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2015/LC462CLP000EV.pdf",
+      "sha256": "6905321d42cfa0d8da3e9b167a1441fb5bb328eb033a169addcb5cdbbe3288a1",
+      "kind": "markingschemes"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2024/LC462CLP000EV.pdf",
+      "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2024/LC462CLP000EV.pdf",
+      "sha256": "59764baea4b1a88cfbe2be04276a3be6b21ff324ae113ec6da6bf1c4e9fecf74",
+      "kind": "exampapers"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "kind": "markingschemes"
+    }
+  ],
+  "copiedSourceImageHashes": {
+    "evidence/2015-2015-paper-07.png": "94cd9fe97b0de5aa0dad26489febc7aa7a1d879cf49a3feecdfcea493466b85f",
+    "evidence/2015-2015-scheme-04.png": "8f324a883dbff87790fd6100558ef7f129308574dd6000229f16a4651a18693a",
+    "evidence/2024-2024-paper-07.png": "1164b41c369bb7bc714c61ea590da0b0c2145e197184f347ee6a81538075fe8b",
+    "evidence/2024-2024-scheme-03.png": "af2f5cfd69cd16b1cca6e9f64688014031fbd24cadc6d8ea4a2883e536146506"
+  },
+  "counts": {
+    "cards": 2,
+    "marks": 18,
+    "newIdentities": 0,
+    "originalScoringRowsPreserved": 4,
+    "finalZeroMarkNotices": 2
+  },
+  "generatorEvidence": {
+    "source": "scripts/markbank/build-deck.mjs",
+    "fileSha256": "b7cdf40b63bdec99ef25d83b7d928497dc879bfac6ee3c8790db46ad1526db78",
+    "lines": "2068–2081",
+    "exactPredicateReproduced": true,
+    "fullGeneratorNotRun": true
+  },
+  "standardInterpretation": {
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/CARD-STANDARD.md",
+    "sha256": "99ea94725daf4a568ead9c8685ea83d460086d82d0834c3b416f45403112d9d6",
+    "section": 3,
+    "case": "Final zero-mark notice follows only printed assessment criteria, with no model career pathways/personal evaluation.",
+    "result": "Literal existing last-notice generator form passes. Record with the coordinator that this printed-criteria/no-model case falls within section 3; this audit does not invent a new general standard."
+  },
+  "specificPreservation": {
+    "2015C5d": "Both six-mark pathway rows remain; each retains all six distinct one-mark headings with 0/1 steps. Neither pathway is optional; both refer to the same chosen career. No actual course invented.",
+    "2024C4dii": "Compulsory career/future-studies row remains out of two with 0/1/2 steps. The separate four-mark other-applications row and two two-mark parts remain. Other applications cannot replace the compulsory criterion; all home/school/community prompts retained."
+  },
+  "issues": [],
+  "limitations": [
+    "No production, candidate, old approved/pending proposal, filing or HTML write.",
+    "No SEC request, render, heavy command, full generator, build, UI or scoring execution.",
+    "Pinned-main comparison only; repeat at integration if main changes.",
+    "The older two-row proposals remain immutable and require this exact amendment approval; no approval inferred from prior packets."
+  ]
+}

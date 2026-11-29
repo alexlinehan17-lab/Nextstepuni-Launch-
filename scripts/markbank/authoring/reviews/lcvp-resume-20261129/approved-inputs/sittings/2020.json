@@ -1,0 +1,242 @@
+{
+  "year": 2020,
+  "scope": "Approved correction subset only; not the whole sitting denominator.",
+  "beforeCards": 1,
+  "resultingAsks": 2,
+  "sameMarks": 2,
+  "pairs": [
+    {
+      "packet": "2026-11-19-lcvp-eight-source-corrections",
+      "before": {
+        "id": "lcvp-2020-cl-c4ai",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "career-chose-benefit-undertaking-investigation",
+        "level": "common",
+        "year": 2020,
+        "section": "C",
+        "questionRef": "2020 CL Section C Q4(a)(i)",
+        "questionText": "Name the career you chose and outline one benefit to you from undertaking this investigation.",
+        "stem": "You have been asked to complete an investigation on a career of your choice.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 2,
+        "rows": [
+          {
+            "id": "career",
+            "kind": "point",
+            "verbatim": "One valid career",
+            "marks": 1,
+            "contextNote": "Name the career investigated; the source prints no named career example and none is invented."
+          },
+          {
+            "id": "benefit",
+            "kind": "point",
+            "verbatim": "One valid benefit",
+            "marks": 1,
+            "contextNote": "ONE benefit of investigating that SAME career. Full source pool: Get information on the work involved/duties of the career. | Find entry routes into the career/pathways. | Skills/Qualities necessary for the career. | Find out if you are suitable/if you would still like to pursue this career."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2020 allocation; conflicting quotas explicitly held"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            25
+          ],
+          "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2020-cl-c4ai",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "career-chose-benefit-undertaking-investigation",
+          "level": "common",
+          "year": 2020,
+          "section": "C",
+          "questionRef": "2020 CL Section C Q4(a)(i) — Career name",
+          "questionText": "Name the career you chose and outline one benefit to you from undertaking this investigation.",
+          "stem": "You have been asked to complete an investigation on a career of your choice.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Career name. One valid career at one mark. Printed directions: One valid career 1 mark | One valid benefit 1 mark. Original guidance: Name the career investigated; the source prints no named career example and none is invented."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "One valid career 1 mark | One valid benefit 1 mark"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              25
+            ],
+            "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2020-cl-c4ai-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "career-chose-benefit-undertaking-investigation-r7-part-2",
+          "level": "common",
+          "year": 2020,
+          "section": "C",
+          "questionRef": "2020 CL Section C Q4(a)(i) — Benefit of investigating it",
+          "questionText": "Name the career you chose and outline one benefit to you from undertaking this investigation.",
+          "stem": "You have been asked to complete an investigation on a career of your choice.\n\nName the career you chose and outline one benefit to you from undertaking this investigation.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "benefit",
+              "kind": "point",
+              "verbatim": "One valid benefit",
+              "marks": 1,
+              "contextNote": "Practice scope: Benefit of investigating it. One valid benefit at one mark. ONE benefit of investigating that SAME career. Full source pool: Get information on the work involved/duties of the career. | Find entry routes into the career/pathways. | Skills/Qualities necessary for the career. | Find out if you are suitable/if you would still like to pursue this career."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "One valid career 1 mark | One valid benefit 1 mark"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              25
+            ],
+            "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Naming the career and outlining one benefit are separate printed instructions with explicit one-mark allocations: 1+1.",
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "schemePrintedPages": [
+        15
+      ],
+      "fullSchemeBlock": "Scheme physical page 15\n15 \nQ.4  You have been asked to complete an investigation on a career of your choice.\n(a)\n(i) Name the career you investigated and outline one benefit to you from undertaking this\n    Investigation. \nOne valid career         \n1 mark \nOne valid benefit         \n1 mark \n1. Get information on the work involved/duties of the career.\n2. Find entry routes into the career/pathways.\n3. Skills/Qualities necessary for the career.\n4. Find out if you are suitable/if you would still like to pursue this career.\n(ii) Name two methods of research you used to investigate your career.\nTwo valid methods \n            2 x 1 mark\n1. Career Guidance Teacher: book an appointment to review DAT’s results/suitability for career/\ncourse options.\n2. Research: use careers library/websites e.g. Careers Portal, Qualifax, CAO, college websites.\n3. Open Day/careers exhibition in the school/college open day/get to see facilities/speak to\nstudents and lecturers/careers exhibition e.g. Higher Options variety of third level institutions\nin one place.\n4. Work Experience: get to experience the day-to-day duties involved in the career.\n \n5. Interview: talking to someone doing this job allows you to ask questions e.g. salary, advantages\nand disadvantages of the job.\n6. Self-assessment/DATS tests.\n7. Review books/trade journals/college prospectus.\n(b)\nDescribe three reasons why you would choose one entry pathway into a career over another.\nThree valid reasons \n3 x 2 marks (1+1) \n1.\nCosts: HEAR: financial considerations. May not be able to afford to go into full time education.\n2.\nPoints/entry requirements: less points required/easier entry requirements.\n3.\nApprenticeship/Traineeships - work experience, like the idea of combining work with\nstudy/get paid/practical experience.\n4.\nCourse content more appealing.\n5.\nDARE: disability to be taken into consideration.\n6.\nFurther Education (FETAC) – unsure what you want to do, not prepared to make the\ncommitment to college.\n7.\nDidn’t get to complete the leaving certificate.\n8.\nLength of course/number of years to complete a course.\n9.\nInternship/opportunity to study abroad – gain experience in advance of commiting to\nstudying for a number of years.\n10. End qualification: preferred/more suitable.\n11. Location: course is closer to home/can stay at home during the college year/friend going to\nthis college.\n12. History of family members attending the college/doing a course/college reputation.\n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2020-paper-07.png",
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2020-scheme-04.png"
+      ],
+      "readerExposure": "Existing card question text, stems, identities and internal topic hints were visible. Earlier related source/card review and the pending C5(a)(ii) R4 treatment were known. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after reading the original pages. Independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2019-2020/agreed-proposal.json"
+    }
+  ],
+  "filings": {
+    "lcvp-2020-cl-c4ai": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2020-cl-c4ai-2": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  "sourceBindings": [
+    {
+      "cardId": "lcvp-2020-cl-c4ai",
+      "beforeId": "lcvp-2020-cl-c4ai",
+      "year": 2020,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "15",
+      "answerMap": "scripts/paper-trail/answers/2020/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        25
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        25,
+        26,
+        27
+      ],
+      "expectedSchemePages": [
+        15
+      ],
+      "mapSchemePages": [
+        15,
+        16
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2020-cl-c4ai-2",
+      "beforeId": "lcvp-2020-cl-c4ai",
+      "year": 2020,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "15",
+      "answerMap": "scripts/paper-trail/answers/2020/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        25
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        25,
+        26,
+        27
+      ],
+      "expectedSchemePages": [
+        15
+      ],
+      "mapSchemePages": [
+        15,
+        16
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    }
+  ],
+  "appliedToApplication": false
+}

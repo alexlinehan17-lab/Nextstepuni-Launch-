@@ -1,0 +1,1634 @@
+{
+  "selected": [
+    "lcvp-2023-cl-c4c",
+    "lcvp-2023-cl-c4c-2",
+    "lcvp-2023-cl-c4c-3",
+    "lcvp-2023-cl-c4c-4",
+    "lcvp-2023-cl-c5d",
+    "lcvp-2023-cl-c5d-2",
+    "lcvp-2025-cl-c2b",
+    "lcvp-2025-cl-c2b-2"
+  ],
+  "results": [
+    {
+      "id": "lcvp-2023-cl-c4c",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        26
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-business-enterprises&year=2023&level=common&q=15",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "Product/service 0m of 2m Practice scope: Product/service. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Product/service Name of product USP Description Packaging Quality Good design Response 1 0 1 Response 2 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "marketing-p-1",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "marketing-p-1",
+          "partId": "response-2",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2023-cl-c4c",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c4c-2",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        26
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Price 0m of 2m Practice scope: Price. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Price Pricing/price strategy/Premium penetration/skimming/high price strategy/low price You will be able to sell at a price which customers are willing to pay You can cover your costs (raw materials/staff) as well as make a profit Be in line with competitors Response 1 0 1 Response 2 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "marketing-p-2",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "marketing-p-2",
+          "partId": "response-2",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2023-cl-c4c-2",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c4c-3",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        26
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Promotion 0m of 2m Practice scope: Promotion. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Promotion Advertise the product/target market Sales promotion Personal selling Public Relations – sponsorship/celebrity endorsement/influencer/giving back to local community Response 1 0 1 Response 2 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "marketing-p-4",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "marketing-p-4",
+          "partId": "response-2",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2023-cl-c4c-3",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c4c-4",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        26
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Place 0m of 2m Practice scope: Place. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Place Where to sell your product Channels of distribution – how the product gets to market/ wholesalers/retailer/internet/telesales Logistics/transportation of product Response 1 0 1 Response 2 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "marketing-p-3",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "marketing-p-3",
+          "partId": "response-2",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2023-cl-c4c-4",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c5d",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        30
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-1-job-seeking-skills&year=2023&level=common&q=16",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Statement 0m of 3m Practice scope: Statements. The scheme gives marks for three statements, one each. Printed full allocation: 3 answers; 3 x 3 marks (1+1+1); Statement & 2 expansions. Use the same three choices in both asks. Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. Flexible working hours/4 day working week | 5. Holidays | 6. Tr",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2023-cl-c5d",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c5d-2",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        30
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "2 expansions 0m of 6m Practice scope: Expansions. The scheme gives marks for two expansions for each of the same three statements, one mark per expansion. Printed full allocation: 3 answers; 3 x 3 marks (1+1+1); Statement & 2 expansions. The statements are assessed in the companion ask. Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. F",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 2
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 6,
+      "grade": {
+        "cardId": "lcvp-2023-cl-c5d-2",
+        "grade": "got",
+        "marksClaimed": 6,
+        "marksAvailable": 6
+      },
+      "printedMarks": 6,
+      "expectedNumericMarks": 6,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-c2b",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        19
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-1-job-seeking-skills&year=2025&level=common&q=13",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "List three characteristics that employers look for in potential employees. 0m of 3m Practice scope: Characteristics. The scheme gives marks for three characteristic/explanation pairs at 3@2m (1+1). This ask scores the three named characteristics, one each. Keep the same choices for the explanation ask. Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. ",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2025-cl-c2b",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-c2b-2",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        19
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "Explain why you think each is important. 0m of 3m Practice scope: Importance. The scheme gives marks for three characteristic/explanation pairs at 3@2m (1+1). This ask scores the importance explanations for the same three choices, one each. All printed names and explanations remain as context. Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not st",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2025-cl-c2b-2",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c4c",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        26
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-business-enterprises&year=2023&level=common&q=15",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "Product/service 0m of 2m Practice scope: Product/service. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Product/service Name of product USP Description Packaging Quality Good design Response 1 0 1 Response 2 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "marketing-p-1",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "marketing-p-1",
+          "partId": "response-2",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 1,
+      "independentComponentZeroed": {
+        "rowId": "marketing-p-1",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2023-cl-c4c",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c4c-2",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        26
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Price 0m of 2m Practice scope: Price. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Price Pricing/price strategy/Premium penetration/skimming/high price strategy/low price You will be able to sell at a price which customers are willing to pay You can cover your costs (raw materials/staff) as well as make a profit Be in line with competitors Response 1 0 1 Response 2 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "marketing-p-2",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "marketing-p-2",
+          "partId": "response-2",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 1,
+      "independentComponentZeroed": {
+        "rowId": "marketing-p-2",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2023-cl-c4c-2",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c4c-3",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        26
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Promotion 0m of 2m Practice scope: Promotion. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Promotion Advertise the product/target market Sales promotion Personal selling Public Relations – sponsorship/celebrity endorsement/influencer/giving back to local community Response 1 0 1 Response 2 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "marketing-p-4",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "marketing-p-4",
+          "partId": "response-2",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 1,
+      "independentComponentZeroed": {
+        "rowId": "marketing-p-4",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2023-cl-c4c-3",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c4c-4",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        26
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Place 0m of 2m Practice scope: Place. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Place Where to sell your product Channels of distribution – how the product gets to market/ wholesalers/retailer/internet/telesales Logistics/transportation of product Response 1 0 1 Response 2 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "marketing-p-3",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "marketing-p-3",
+          "partId": "response-2",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 1,
+      "independentComponentZeroed": {
+        "rowId": "marketing-p-3",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2023-cl-c4c-4",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c5d",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        30
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-1-job-seeking-skills&year=2023&level=common&q=16",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Statement 0m of 3m Practice scope: Statements. The scheme gives marks for three statements, one each. Printed full allocation: 3 answers; 3 x 3 marks (1+1+1); Statement & 2 expansions. Use the same three choices in both asks. Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. Flexible working hours/4 day working week | 5. Holidays | 6. Tr",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 2,
+      "independentComponentZeroed": {
+        "rowId": "responses",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2023-cl-c5d",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c5d-2",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        30
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "2 expansions 0m of 6m Practice scope: Expansions. The scheme gives marks for two expansions for each of the same three statements, one mark per expansion. Printed full allocation: 3 answers; 3 x 3 marks (1+1+1); Statement & 2 expansions. The statements are assessed in the companion ask. Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. F",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 2
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 4,
+      "independentComponentZeroed": {
+        "rowId": "responses",
+        "partId": "response-1",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2023-cl-c5d-2",
+        "grade": "got",
+        "marksClaimed": 4,
+        "marksAvailable": 6
+      },
+      "printedMarks": 6,
+      "expectedNumericMarks": 6,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-c2b",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        19
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-1-job-seeking-skills&year=2025&level=common&q=13",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "List three characteristics that employers look for in potential employees. 0m of 3m Practice scope: Characteristics. The scheme gives marks for three characteristic/explanation pairs at 3@2m (1+1). This ask scores the three named characteristics, one each. Keep the same choices for the explanation ask. Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. ",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 2,
+      "independentComponentZeroed": {
+        "rowId": "responses",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2025-cl-c2b",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-c2b-2",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "originalPages": [
+        19
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "Explain why you think each is important. 0m of 3m Practice scope: Importance. The scheme gives marks for three characteristic/explanation pairs at 3@2m (1+1). This ask scores the importance explanations for the same three choices, one each. All printed names and explanations remain as context. Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not st",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 2,
+      "independentComponentZeroed": {
+        "rowId": "responses",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2025-cl-c2b-2",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c4c",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        26
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-business-enterprises&year=2023&level=common&q=15",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "Product/service 0m of 2m Practice scope: Product/service. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Product/service Name of product USP Description Packaging Quality Good design Response 1 0 1 Response 2 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "marketing-p-1",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "marketing-p-1",
+          "partId": "response-2",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2023-cl-c4c",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c4c-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        26
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Price 0m of 2m Practice scope: Price. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Price Pricing/price strategy/Premium penetration/skimming/high price strategy/low price You will be able to sell at a price which customers are willing to pay You can cover your costs (raw materials/staff) as well as make a profit Be in line with competitors Response 1 0 1 Response 2 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "marketing-p-2",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "marketing-p-2",
+          "partId": "response-2",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2023-cl-c4c-2",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c4c-3",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        26
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Promotion 0m of 2m Practice scope: Promotion. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Promotion Advertise the product/target market Sales promotion Personal selling Public Relations – sponsorship/celebrity endorsement/influencer/giving back to local community Response 1 0 1 Response 2 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "marketing-p-4",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "marketing-p-4",
+          "partId": "response-2",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2023-cl-c4c-3",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c4c-4",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        26
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Place 0m of 2m Practice scope: Place. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Place Where to sell your product Channels of distribution – how the product gets to market/ wholesalers/retailer/internet/telesales Logistics/transportation of product Response 1 0 1 Response 2 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "marketing-p-3",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "marketing-p-3",
+          "partId": "response-2",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 2,
+      "grade": {
+        "cardId": "lcvp-2023-cl-c4c-4",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c5d",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        30
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-1-job-seeking-skills&year=2023&level=common&q=16",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Statement 0m of 3m Practice scope: Statements. The scheme gives marks for three statements, one each. Printed full allocation: 3 answers; 3 x 3 marks (1+1+1); Statement & 2 expansions. Use the same three choices in both asks. Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. Flexible working hours/4 day working week | 5. Holidays | 6. Tr",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2023-cl-c5d",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c5d-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        30
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "2 expansions 0m of 6m Practice scope: Expansions. The scheme gives marks for two expansions for each of the same three statements, one mark per expansion. Printed full allocation: 3 answers; 3 x 3 marks (1+1+1); Statement & 2 expansions. The statements are assessed in the companion ask. Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. F",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 2
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 6,
+      "grade": {
+        "cardId": "lcvp-2023-cl-c5d-2",
+        "grade": "got",
+        "marksClaimed": 6,
+        "marksAvailable": 6
+      },
+      "printedMarks": 6,
+      "expectedNumericMarks": 6,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-c2b",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        19
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-1-job-seeking-skills&year=2025&level=common&q=13",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "List three characteristics that employers look for in potential employees. 0m of 3m Practice scope: Characteristics. The scheme gives marks for three characteristic/explanation pairs at 3@2m (1+1). This ask scores the three named characteristics, one each. Keep the same choices for the explanation ask. Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. ",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2025-cl-c2b",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-c2b-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "originalPages": [
+        19
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "Explain why you think each is important. 0m of 3m Practice scope: Importance. The scheme gives marks for three characteristic/explanation pairs at 3@2m (1+1). This ask scores the importance explanations for the same three choices, one each. All printed names and explanations remain as context. Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not st",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 3,
+      "grade": {
+        "cardId": "lcvp-2025-cl-c2b-2",
+        "grade": "got",
+        "marksClaimed": 3,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c4c",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        26
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-2-local-business-enterprises&year=2023&level=common&q=15",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "Product/service 0m of 2m Practice scope: Product/service. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Product/service Name of product USP Description Packaging Quality Good design Response 1 0 1 Response 2 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "marketing-p-1",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "marketing-p-1",
+          "partId": "response-2",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 1,
+      "independentComponentZeroed": {
+        "rowId": "marketing-p-1",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2023-cl-c4c",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c4c-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        26
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Price 0m of 2m Practice scope: Price. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Price Pricing/price strategy/Premium penetration/skimming/high price strategy/low price You will be able to sell at a price which customers are willing to pay You can cover your costs (raw materials/staff) as well as make a profit Be in line with competitors Response 1 0 1 Response 2 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "marketing-p-2",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "marketing-p-2",
+          "partId": "response-2",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 1,
+      "independentComponentZeroed": {
+        "rowId": "marketing-p-2",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2023-cl-c4c-2",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c4c-3",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        26
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Promotion 0m of 2m Practice scope: Promotion. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Promotion Advertise the product/target market Sales promotion Personal selling Public Relations – sponsorship/celebrity endorsement/influencer/giving back to local community Response 1 0 1 Response 2 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "marketing-p-4",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "marketing-p-4",
+          "partId": "response-2",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 1,
+      "independentComponentZeroed": {
+        "rowId": "marketing-p-4",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2023-cl-c4c-3",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c4c-4",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        26
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Place 0m of 2m Practice scope: Place. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Place Where to sell your product Channels of distribution – how the product gets to market/ wholesalers/retailer/internet/telesales Logistics/transportation of product Response 1 0 1 Response 2 0 1",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "marketing-p-3",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "marketing-p-3",
+          "partId": "response-2",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 1,
+      "independentComponentZeroed": {
+        "rowId": "marketing-p-3",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2023-cl-c4c-4",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 2
+      },
+      "printedMarks": 2,
+      "expectedNumericMarks": 2,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c5d",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        30
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-1-job-seeking-skills&year=2023&level=common&q=16",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Statement 0m of 3m Practice scope: Statements. The scheme gives marks for three statements, one each. Printed full allocation: 3 answers; 3 x 3 marks (1+1+1); Statement & 2 expansions. Use the same three choices in both asks. Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. Flexible working hours/4 day working week | 5. Holidays | 6. Tr",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 2,
+      "independentComponentZeroed": {
+        "rowId": "responses",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2023-cl-c5d",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-c5d-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        30
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "2 expansions 0m of 6m Practice scope: Expansions. The scheme gives marks for two expansions for each of the same three statements, one mark per expansion. Printed full allocation: 3 answers; 3 x 3 marks (1+1+1); Statement & 2 expansions. The statements are assessed in the companion ask. Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. F",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 2
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 2
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 2
+        }
+      ],
+      "expectedClaimed": 4,
+      "independentComponentZeroed": {
+        "rowId": "responses",
+        "partId": "response-1",
+        "marks": 2
+      },
+      "grade": {
+        "cardId": "lcvp-2023-cl-c5d-2",
+        "grade": "got",
+        "marksClaimed": 4,
+        "marksAvailable": 6
+      },
+      "printedMarks": 6,
+      "expectedNumericMarks": 6,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-c2b",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        19
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": "/?view=innovation-zone&tool=paper-trail&subject=link-modules&topic=link-modules-common-1-job-seeking-skills&year=2025&level=common&q=13",
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": false,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "List three characteristics that employers look for in potential employees. 0m of 3m Practice scope: Characteristics. The scheme gives marks for three characteristic/explanation pairs at 3@2m (1+1). This ask scores the three named characteristics, one each. Keep the same choices for the explanation ask. Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. ",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 2,
+      "independentComponentZeroed": {
+        "rowId": "responses",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2025-cl-c2b",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2025-cl-c2b-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "originalPages": [
+        19
+      ],
+      "changedCard": true,
+      "questionPaintReady": true,
+      "actualWidth": 1440,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0
+      ],
+      "originalPageRendered": true,
+      "fixedLineVisible": true,
+      "answerFocusText": "Explain why you think each is important. 0m of 3m Practice scope: Importance. The scheme gives marks for three characteristic/explanation pairs at 3@2m (1+1). This ask scores the importance explanations for the same three choices, one each. All printed names and explanations remain as context. Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not st",
+      "horizontalOverflow": false,
+      "bulkControlFailureRecordedSeparately": true,
+      "manualControlsAwarded": [
+        {
+          "rowId": "responses",
+          "partId": "response-1",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-2",
+          "marks": 1
+        },
+        {
+          "rowId": "responses",
+          "partId": "response-3",
+          "marks": 1
+        }
+      ],
+      "expectedClaimed": 2,
+      "independentComponentZeroed": {
+        "rowId": "responses",
+        "partId": "response-1",
+        "marks": 1
+      },
+      "grade": {
+        "cardId": "lcvp-2025-cl-c2b-2",
+        "grade": "got",
+        "marksClaimed": 2,
+        "marksAvailable": 3
+      },
+      "printedMarks": 3,
+      "expectedNumericMarks": 3,
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "originals": {
+    "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+    "paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce"
+  },
+  "blocked": [],
+  "recordingPlaybackChecked": false,
+  "physicalDeviceChecked": false
+}

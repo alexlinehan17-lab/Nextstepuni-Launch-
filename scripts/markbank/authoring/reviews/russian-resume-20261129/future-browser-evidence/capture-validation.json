@@ -1,0 +1,6 @@
+{
+  "checkedCaptures": 1272,
+  "minimumLuminanceStdDev": 30.57,
+  "blankCaptures": 0,
+  "note": "Pixel variation rejects empty frames only; manual layout review is recorded separately."
+}

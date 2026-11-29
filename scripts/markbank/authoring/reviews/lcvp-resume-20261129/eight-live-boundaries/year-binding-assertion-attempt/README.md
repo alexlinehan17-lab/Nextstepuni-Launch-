@@ -1,0 +1,1 @@
+All 17 cards built with zero drops. The subsequent fixture assertion wrongly assumed the 2011 paper file ID for every year. The 2016/2017 originals use letter O in LC462CLPO00EV. The next check reads each expected file ID from the original source reading paths. No card or production matcher is changed.

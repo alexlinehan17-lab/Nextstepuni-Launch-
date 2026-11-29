@@ -1,0 +1,14 @@
+{
+  "recordedAt": "2026-11-20T10:51:40.526998+00:00",
+  "source": "Alex reply in this Codex conversation",
+  "reply": "Approve the five 2026 notices",
+  "requestToolCallId": "call_a597ef0cadbd434d8958a06a484ae6e0",
+  "questionIndex": 1,
+  "proposal": "proposal.json",
+  "proposalSha256": "144fa08b3f21cb0f210cba2280f644355688cfc18447d4fcacf7c30ebe193c8d",
+  "cards": "proposed-cards.json",
+  "cardsSha256": "e2d694170d4532935603c6dcdfa537843f39289453a82cf596e17c3b500e8c37",
+  "request": "approval-request.json",
+  "requestSha256": "1777dafac45f793ade92f5049e482feaa1d0b82c995371f30f82e5f970654b8e",
+  "applied": false
+}

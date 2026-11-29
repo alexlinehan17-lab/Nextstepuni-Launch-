@@ -1,0 +1,826 @@
+{
+  "at": "2026-11-19T23:19:18.120043+00:00",
+  "reader": "root",
+  "secondCensusSeen": false,
+  "earlierExposure": "Root previously authored selected candidate reviews and saw baseline cards there. Full census derived from all source pages before second-reader full census. The2016 independent-input cards have not been opened by root for this recount.",
+  "sources": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+      "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838"
+    }
+  ],
+  "imagesViewed": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/paper-01.png",
+      "sha256": "fecb4f593464c4489d8a87aadc6ec90fd176d0499bb4026a5732b389536c4fb7"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/paper-02.png",
+      "sha256": "7e4b0115b4e49a3b21905bc2bc7120e8e314d03d236d5478f449b0630b90de1d"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/paper-03.png",
+      "sha256": "0e2c7b3010c0fb9372ebe7a9ac66646f2bb7bef0680bd748cf545d5661fbde6f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/paper-04.png",
+      "sha256": "c49123825133917cb7ef3e5d199f55aabab071f7aad7f0f3be6f4e0dd0e385ba"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/paper-05.png",
+      "sha256": "564bb12d274166f3a3ebc621cde49b1628edf601ecb8f89cdd32d0a87af327aa"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/paper-06.png",
+      "sha256": "2482e0d0111f8210fb4233a76b8026de74575de67b2d4858f8ec777373cf0df3"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/paper-07.png",
+      "sha256": "2052c82fbeb7ca7917d3ccb3e59469b3c07e4aceeb10189096b87b16d48bfebf"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/paper-08.png",
+      "sha256": "5ee55b0505c5b15fcea85cbf6877358ccece4e4be16ca11d3312666196699f96"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/scheme-01.png",
+      "sha256": "95d6f9a05c338f578fe85f61b0e1c121b1f0a54a647696afa278150fd0654ff1"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/scheme-02.png",
+      "sha256": "d1805316907ab8f684ad820092a4683750221e23d7b0342e1e9bc80b3fc12511"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/scheme-03.png",
+      "sha256": "a5a7e3c749f80420477d3693f5ff896f1c60ad0ccf3613f11c632fce66a8cd55"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/scheme-04.png",
+      "sha256": "3cc1ffe952794e378177a2204cb5b17614f151910557aa6b9059b72949814f87"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/scheme-05.png",
+      "sha256": "c3c79c9519c31db0f32b75eafdf712d1413c047ddbc3b5553381041e12c40200"
+    }
+  ],
+  "paperPagesRead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "schemePagesRead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "count": 44,
+  "marksOffered": 210,
+  "examMarks": 160,
+  "sectionCounts": {
+    "A": 8,
+    "B": 7,
+    "C": 29
+  },
+  "rows": [
+    {
+      "ref": "A1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "TechMedPro product",
+      "r4": "none"
+    },
+    {
+      "ref": "A2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Senior Team Leader expectations",
+      "r4": "none"
+    },
+    {
+      "ref": "A3",
+      "marks": 2,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Siobhan competence reasons",
+      "r4": "none"
+    },
+    {
+      "ref": "A4",
+      "marks": 4,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Why her leadership works",
+      "r4": "none"
+    },
+    {
+      "ref": "A5",
+      "marks": 4,
+      "paperPhysicalPages": [
+        4,
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Intrinsic motivation benefits",
+      "r4": "none"
+    },
+    {
+      "ref": "A6",
+      "marks": 4,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Ways to motivate team",
+      "r4": "none"
+    },
+    {
+      "ref": "A7",
+      "marks": 6,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Manager versus leader",
+      "r4": "none"
+    },
+    {
+      "ref": "A8",
+      "marks": 6,
+      "paperPhysicalPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Staff feedback training benefits",
+      "r4": "none"
+    },
+    {
+      "ref": "B1",
+      "marks": 6,
+      "paperPhysicalPages": [
+        8,
+        9
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Three community stakeholders",
+      "r4": "none"
+    },
+    {
+      "ref": "B2ai",
+      "marks": 2,
+      "paperPhysicalPages": [
+        8,
+        9,
+        10
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Same stakeholder contributions",
+      "r4": "none"
+    },
+    {
+      "ref": "B2aii",
+      "marks": 4,
+      "paperPhysicalPages": [
+        8,
+        9,
+        10
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Benefits to same stakeholder",
+      "r4": "partial: CSR aspect is named but its personal benefit is not explained"
+    },
+    {
+      "ref": "B2b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        8,
+        10,
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Three benefits to area explained",
+      "r4": "partial: Corporate Social Responsibility aspect gives no resulting area benefit"
+    },
+    {
+      "ref": "B3a",
+      "marks": 6,
+      "paperPhysicalPages": [
+        8,
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Why committee needs long-term plan",
+      "r4": "none"
+    },
+    {
+      "ref": "B3b.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        8,
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Another community project identified",
+      "r4": "whole"
+    },
+    {
+      "ref": "B3b.2",
+      "marks": 5,
+      "paperPhysicalPages": [
+        8,
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Evaluate same project short and long term",
+      "r4": "none"
+    },
+    {
+      "ref": "C1ai",
+      "marks": 1,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Name known entrepreneur",
+      "r4": "whole"
+    },
+    {
+      "ref": "C1aii",
+      "marks": 4,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Explain enterprising",
+      "r4": "none"
+    },
+    {
+      "ref": "C1b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        14,
+        15
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Outline three entrepreneur characteristics",
+      "r4": "partial: eight characteristic names but no outlines"
+    },
+    {
+      "ref": "C1c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        15
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Reasons to start business",
+      "r4": "none"
+    },
+    {
+      "ref": "C1d",
+      "marks": 8,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Four business start-up challenges",
+      "r4": "none"
+    },
+    {
+      "ref": "C2a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Four fundraising advertising methods",
+      "r4": "none"
+    },
+    {
+      "ref": "C2b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        17,
+        18
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "scope": "Three other car-wash planning aspects",
+      "r4": "partial: health and safety issues and training for the job give headings without outlines"
+    },
+    {
+      "ref": "C2c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "scope": "Three benefits to activity participants",
+      "r4": "none"
+    },
+    {
+      "ref": "C2d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "scope": "Three activity evaluation methods",
+      "r4": "none"
+    },
+    {
+      "ref": "C3a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "scope": "Work placement versus school",
+      "r4": "none"
+    },
+    {
+      "ref": "C3b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "scope": "Three personal placement outcomes",
+      "r4": "none"
+    },
+    {
+      "ref": "C3c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Workplace safety compliance benefits",
+      "r4": "none"
+    },
+    {
+      "ref": "C3d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "scope": "Write placement evaluation",
+      "r4": "whole"
+    },
+    {
+      "ref": "C4a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "Four recruitment advertising channels",
+      "r4": "none"
+    },
+    {
+      "ref": "C4b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        23,
+        24
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "Explain two underlined job terms",
+      "r4": "none"
+    },
+    {
+      "ref": "C4c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "Make application documents stand out",
+      "r4": "none"
+    },
+    {
+      "ref": "C4d.1",
+      "marks": 3,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "Preparation before interview",
+      "r4": "none"
+    },
+    {
+      "ref": "C4d.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "Preparation on interview day",
+      "r4": "none"
+    },
+    {
+      "ref": "C4d.3",
+      "marks": 3,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "During interview preparation",
+      "r4": "none"
+    },
+    {
+      "ref": "C5a",
+      "marks": 3,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Three meeting organisation steps",
+      "r4": "none"
+    },
+    {
+      "ref": "C5b",
+      "marks": 8,
+      "paperPhysicalPages": [
+        26,
+        27
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Draw up meeting agenda",
+      "r4": "none"
+    },
+    {
+      "ref": "C5c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Three planning-ahead benefits",
+      "r4": "none"
+    },
+    {
+      "ref": "C5di",
+      "marks": 2,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Why presentation skills matter",
+      "r4": "none"
+    },
+    {
+      "ref": "C5dii",
+      "marks": 6,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Make presentation effective",
+      "r4": "none"
+    },
+    {
+      "ref": "C6a.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Name local business",
+      "r4": "whole"
+    },
+    {
+      "ref": "C6a.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Outline same business product or service",
+      "r4": "whole"
+    },
+    {
+      "ref": "C6b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        15,
+        16
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Reasons for local business location",
+      "r4": "partial: Environmental issues names a concept without a location reason"
+    },
+    {
+      "ref": "C6c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Three business success measures",
+      "r4": "none"
+    },
+    {
+      "ref": "C6d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Business benefits of education and training",
+      "r4": "none"
+    }
+  ],
+  "rules": [
+    "B2a printed i and ii separate2+4 and require same stakeholder from B1; preserve disallow-lower instruction when not linked. Earlier pending proposal unchanged.",
+    "B3b project1 plus evaluation5; C6a name1 plus product/service outline3; C4d three named time stages3+3+3 with2+1 each split.",
+    "C4b choose two of four underlined job terms remains one ask; source advertisement retained.",
+    "C3c benefits employees and employers has one shared response pool:no distinct stakeholder totals.",
+    "C5di/ii split2+6; C5b heading/content/layout are components of a single agenda response. Actual agenda model is printed,so no whole R4.",
+    "A7 managerial/leadership contrasts stay paired:three complete contrasts at0/2 each.",
+    "C3d is one evaluation across the five printed fields, with four2mark components and one1mark component; no invented model.",
+    "SectionC any four of six questions; card all six; page13 repeated index counted only once.",
+    "No cover,instructions,case passage,examiner-only grid or scheme blank/end pages counted.",
+    "Partial-R4 choices above retain every printed model and are independent judgments for comparison; no unsupported expansions supplied."
+  ]
+}

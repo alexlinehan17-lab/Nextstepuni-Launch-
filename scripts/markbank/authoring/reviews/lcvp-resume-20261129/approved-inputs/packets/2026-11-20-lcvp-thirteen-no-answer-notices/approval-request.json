@@ -1,0 +1,14 @@
+{
+  "askedAt": "2026-11-20T00:52:01.321996+00:00",
+  "state": "Awaiting Alex",
+  "proposal": "proposal.json",
+  "proposalSha256": "e37b242e7f05d78c7c38e1bd2db06f0c6522a19f2242c1a2d7d7cc542ea09997",
+  "cards": "proposed-cards.json",
+  "cardsSha256": "a89d2f6c3ae08c22cdf2e8131f20b19f720014d3961023896bb48b4b7101ada2",
+  "backupDriveId": "1RO3oOUp1G9KnrdbbH1VCAewd4pQgWrnV",
+  "scope": "13 existing cards, same77 marks, three whole and ten partial missing-answer notices; no split or identity/internal-topic/question change. All thirteen findings and headings agreed.",
+  "approvalRequiredBy": "Alex live-card stop rule",
+  "applied": false,
+  "requestTool": "functions.request_user_input_async",
+  "requestIdentifierNote": "Native call identifier is not returned by the tool; locate by timestamp and exact review path."
+}

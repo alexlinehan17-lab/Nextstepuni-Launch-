@@ -1,0 +1,360 @@
+{
+  "recordedAt": "2026-11-29T17:13:46.119255+00:00",
+  "status": "Codex source count applying existing final coordinator rules; available written-paper scope only",
+  "asksCountedFromPapers": 905,
+  "juneAsks": 805,
+  "deferredAsks": 100,
+  "availableSittings": 19,
+  "unreadAvailablePapers": 0,
+  "unresolvedCountDecisionsUnderExistingRules": [],
+  "sittings": [
+    {
+      "year": 2010,
+      "sitting": "main",
+      "asks": 48,
+      "offeredMarks": 210,
+      "status": "Fresh full source recount",
+      "originalReadAt": "2026-11-29T15:41:56.529113+00:00",
+      "evidence": "2010-main-reading.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 0,
+      "cardsAfterPreservedApprovedSubset": 0,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2011,
+      "sitting": "main",
+      "asks": 45,
+      "offeredMarks": 210,
+      "status": "Fresh full source recount",
+      "originalReadAt": "2026-11-29T15:35:57.851070+00:00",
+      "evidence": "2011-main-reading.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 0,
+      "cardsAfterPreservedApprovedSubset": 0,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2012,
+      "sitting": "main",
+      "asks": 47,
+      "offeredMarks": 210,
+      "status": "Fresh full source recount",
+      "originalReadAt": "2026-11-29T15:33:55.401704+00:00",
+      "evidence": "2012-main-reading.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 0,
+      "cardsAfterPreservedApprovedSubset": 0,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2013,
+      "sitting": "main",
+      "asks": 41,
+      "offeredMarks": 210,
+      "status": "Fresh full source recount",
+      "originalReadAt": "2026-11-29T15:31:20.600523+00:00",
+      "evidence": "2013-main-reading.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 0,
+      "cardsAfterPreservedApprovedSubset": 0,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2014,
+      "sitting": "main",
+      "asks": 45,
+      "offeredMarks": 210,
+      "status": "Authored in PR #386; source reading and 29 November filing checks preserved",
+      "evidence": "scripts/markbank/authoring/lcvp/2014-release-evidence.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 0,
+      "cardsAfterPreservedApprovedSubset": 0,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2015,
+      "sitting": "main",
+      "asks": 47,
+      "offeredMarks": 210,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-19T23:11:31.461055+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2015/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 43,
+      "cardsAfterPreservedApprovedSubset": 46,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2016,
+      "sitting": "main",
+      "asks": 44,
+      "offeredMarks": 210,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-19T23:19:18.120043+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2016/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 39,
+      "cardsAfterPreservedApprovedSubset": 43,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2017,
+      "sitting": "main",
+      "asks": 43,
+      "offeredMarks": 210,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-19T23:26:10.801023+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2017/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 38,
+      "cardsAfterPreservedApprovedSubset": 41,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2018,
+      "sitting": "main",
+      "asks": 48,
+      "offeredMarks": 210,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-19T23:36:06.056398+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2018/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 40,
+      "cardsAfterPreservedApprovedSubset": 46,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2019,
+      "sitting": "main",
+      "asks": 49,
+      "offeredMarks": 210,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-19T23:49:47.415345+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2019/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 45,
+      "cardsAfterPreservedApprovedSubset": 49,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2020,
+      "sitting": "main",
+      "asks": 47,
+      "offeredMarks": 210,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-19T23:55:15.349268+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2020/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 46,
+      "cardsAfterPreservedApprovedSubset": 47,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2021,
+      "sitting": "main",
+      "asks": 49,
+      "offeredMarks": 230,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-20T00:11:24.246947+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2021/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 45,
+      "cardsAfterPreservedApprovedSubset": 48,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2022,
+      "sitting": "main",
+      "asks": 49,
+      "offeredMarks": 230,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-20T00:14:55.507917+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2022/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 45,
+      "cardsAfterPreservedApprovedSubset": 49,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2022,
+      "sitting": "deferred",
+      "asks": 48,
+      "offeredMarks": 230,
+      "status": "Fresh full source recount",
+      "originalReadAt": "2026-11-29T15:47:34.099748+00:00",
+      "evidence": "2022-deferred-reading.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 0,
+      "cardsAfterPreservedApprovedSubset": 0,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2023,
+      "sitting": "main",
+      "asks": 52,
+      "offeredMarks": 235,
+      "status": "Count from complete source reading, applying the final existing 19 November boundary rules; earlier differences preserved",
+      "originalReadAt": "2026-11-20T00:28:26.068354+00:00",
+      "boundaryReadAt": "2026-11-29T16:09:58.512089+00:00",
+      "evidence": "2023-june-boundary-review/source-boundary-review.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 43,
+      "cardsAfterPreservedApprovedSubset": 48,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin.",
+      "currentCountEvidence": "count-rule-application.md"
+    },
+    {
+      "year": 2023,
+      "sitting": "deferred",
+      "asks": 52,
+      "offeredMarks": 235,
+      "status": "Count from complete source reading, applying the final existing 19 November boundary rules; earlier differences preserved",
+      "originalReadAt": "2026-11-29T15:50:36.277418+00:00",
+      "evidence": "2023-deferred-reading.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 0,
+      "cardsAfterPreservedApprovedSubset": 0,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin.",
+      "currentCountEvidence": "count-rule-application.md"
+    },
+    {
+      "year": 2024,
+      "sitting": "main",
+      "asks": 52,
+      "offeredMarks": 235,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-20T00:32:15.501412+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2024/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 45,
+      "cardsAfterPreservedApprovedSubset": 52,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    },
+    {
+      "year": 2025,
+      "sitting": "main",
+      "asks": 52,
+      "offeredMarks": 235,
+      "status": "Count from complete source reading, applying the final existing 19 November boundary rules; earlier differences preserved",
+      "originalReadAt": "2026-11-20T00:37:31.722923+00:00",
+      "boundaryReadAt": "2026-11-29T16:09:58.526243+00:00",
+      "evidence": "2025-june-boundary-review/source-boundary-review.json",
+      "unreadAvailablePapers": 0,
+      "existingAuthoredCards": 45,
+      "cardsAfterPreservedApprovedSubset": 49,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin.",
+      "currentCountEvidence": "count-rule-application.md"
+    },
+    {
+      "year": 2026,
+      "sitting": "main",
+      "asks": 47,
+      "offeredMarks": 235,
+      "status": "Earlier full source count; original PDFs unchanged",
+      "originalReadAt": "2026-11-20T00:47:45.082535+00:00",
+      "evidence": "whole-subject-measurement/earlier-full-readings/2026/census-root-frozen.json",
+      "unreadAvailablePapers": 0,
+      "freshConfirmation": "2026-main-reading.json",
+      "existingAuthoredCards": 44,
+      "cardsAfterPreservedApprovedSubset": 47,
+      "comparisonLimit": "Card counts are diagnostics only, not asks carded or completion. Neither the pending 2014 nor future drafts are on this main pin."
+    }
+  ],
+  "appliedRulings": [
+    {
+      "case": "2023 June C4(c)",
+      "asks": 4,
+      "marks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "evidence": "2023-june-boundary-review/source-boundary-review.json",
+      "basis": "Final named-item rule: the paper names all four fixed Ps and the scheme gives two marks for each P. This is not an answer-any choice."
+    },
+    {
+      "case": "2023 June C5(d)",
+      "asks": 2,
+      "marks": [
+        3,
+        6
+      ],
+      "evidence": "2023-june-boundary-review/source-boundary-review.json",
+      "basis": "Separate action question and explanation instruction; scheme explicitly prints Statement & 2 expansions for each of three responses."
+    },
+    {
+      "case": "2025 June B1",
+      "asks": 1,
+      "marks": [
+        6
+      ],
+      "evidence": "2025-june-boundary-review/source-boundary-review.json",
+      "basis": "One SWOT task. The (2+2+1+1) vector is not assigned to its named categories. R7 does not permit invented category weights; CARD-STANDARD section 5 retains the printed total and exact conflicting/unclear directions."
+    },
+    {
+      "case": "2025 June C2(b)",
+      "asks": 2,
+      "marks": [
+        3,
+        3
+      ],
+      "evidence": "2025-june-boundary-review/source-boundary-review.json",
+      "basis": "Apply the exact final 2022 deferred C6(c) precedent: separately printed commands with source-and-explanation models and generic (1+1) were expressly split despite no component labels. Here List and Explain are separate sentences with 3@2m (1+1).",
+      "precedent": {
+        "file": "REVIEW/2026-11-19-lcvp-2022-deferred-independent/third-reader-decision.json",
+        "sha256": "ec8fae088bedbc0e7db2d6036ea790cc17ea89ac9975c62a85279bff580ccbf0",
+        "exactC6cDecision": {
+          "id": "C6(c)",
+          "decision": {
+            "cards": 2,
+            "cardMarks": [
+              4,
+              4
+            ],
+            "perCardSubject": [
+              "state four sources of information",
+              "outline how each source was relevant"
+            ],
+            "perCardHeadingIds": [
+              [
+                "link-modules-common-1-career-investigation"
+              ],
+              [
+                "link-modules-common-1-career-investigation"
+              ]
+            ]
+          },
+          "reason": "Paper p34 Q6(c) prints two separate instructions, 'State four sources of information used...' and 'Outline how each source was relevant', and scheme p16-17 pays 4 x 2 marks (1+1) with each model printed as source then relevance, so each printed ask has its own 4 marks (R7, the CARD-STANDARD 'prints two asks' case); the two models without a relevance line need the scoped no-answer notice on the relevance card.",
+          "agreesWith": "B"
+        }
+      }
+    },
+    {
+      "case": "2023 deferred C4(b)",
+      "asks": 3,
+      "marks": [
+        2,
+        2,
+        2
+      ],
+      "evidence": "2023-deferred-reading.json",
+      "basis": "Paper names Services provided, Finance and Staffing; scheme gives two or zero for each fixed item. Apply final named-item rule. This fresh finding raises the earlier saved/final-third-reader aggregate from 50 to 52; no new third-reader judgment is claimed."
+    }
+  ],
+  "earlierMeasurement": "whole-subject-measurement/measurement.json",
+  "earlierMeasurementSha256": "f442619eb2aec68fbaaa504ec39cae05284276a00714ef953c490b19af3e3d72",
+  "differenceFromCoordinatorLegacy730": 175,
+  "archiveScopeLimit": "Saved 9 November 2024/2025 deferred lists have no LCVP entry; see deferred-listing-evidence.json. This is dated archive evidence, not a fresh SEC completeness claim.",
+  "filingsStillRequireSection9": true,
+  "liveChangesStillRequireAlex": true,
+  "applicationChanged": false,
+  "notClaimed": [
+    "New independent/third-reader source reading",
+    "Fresh SEC archive completeness",
+    "905 asks carded or live",
+    "Final filings or Topic Atlas closure",
+    "Recording availability or playback"
+  ]
+}

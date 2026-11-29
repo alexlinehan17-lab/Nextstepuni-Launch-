@@ -1,0 +1,29 @@
+{
+  "signedBy": "Codex /root/russian_independent_review",
+  "at": "2026-11-20T01:02:03.228223+00:00",
+  "files": [
+    {
+      "path": "audit-second-reader.py",
+      "bytes": 15270,
+      "sha256": "d186b3516d272c1b92db1defb139f8596862f40cac7eec4a16176f2a99708b69"
+    },
+    {
+      "path": "second-reader-exact-proposal-audit.json",
+      "bytes": 30956,
+      "sha256": "e650771e00d91db9a0b95c605a0c358d1d215dbea1e551b81f27d809afda61d4"
+    },
+    {
+      "path": "SECOND-READER-EXACT-PROPOSAL-AUDIT.md",
+      "bytes": 3536,
+      "sha256": "9d169d03f03fc1c5218cc99ce7539b819f026fbe204b02ec9da8b6495a3db5cb"
+    }
+  ],
+  "proposalFilesVerifiedUnchanged": {
+    "proposal.json": "144fa08b3f21cb0f210cba2280f644355688cfc18447d4fcacf7c30ebe193c8d",
+    "proposed-cards.json": "e2d694170d4532935603c6dcdfa537843f39289453a82cf596e17c3b500e8c37",
+    "proposed-filings.json": "44363a0e0093750b251a9898d77f42d46b3d1cc5862e3688137e733475aedafb",
+    "review.html": "71da8e12a48a9544e8d8ad4abbf45946c9d22eca10ddf2276be9ade859c42c9c",
+    "prepare-review.py": "2f17a289596c0ece0775d7a36989ce1e91f64c083519456dd72f53874f8ef4a9",
+    "validation.json": "54fc2308a76c5ba1563de272c3d6bd029c2e5cad1c03a38c34af710fae53e35c"
+  }
+}

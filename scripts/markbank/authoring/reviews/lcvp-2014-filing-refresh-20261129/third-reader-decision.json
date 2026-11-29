@@ -1,0 +1,70 @@
+{
+  "recordedAt": "2026-11-19T21:05:00Z",
+  "reader": "Claude third reader (assigned by the Claude coordinator)",
+  "readerA": "first reader (first)",
+  "readerB": "second reader (second)",
+  "method": "2014 paper renders in the Maths-Launch-Integration worktree tmp/pdfs/lcvp-review/2014-main (paper pages named per item) and the 2014 scheme PDF (paper-trail-corpus/markingschemes/2014/LC462CLP000EV.pdf, printed pages 2-10) read for every item. Rules: PLAN R9, CARD-STANDARD section 9, standard-model/stage1/READING.md rule 4. Audio Visual and Case Study are format headings: kept where the scheme's answers are recall of the recording or the printed case (as both readers agreed for A1, A2, A7 and B1), and replaced by the content heading where the ask tests Link Module content applied to it (the model lane's pass-C precedent, e.g. 2015 A5, 2021 A7, 2022 B1).",
+  "items": [
+    {
+      "id": "lcvp-2014-cl-a3",
+      "decision": {"headingIds": ["link-modules-common-audio-visual"]},
+      "reason": "Paper p3 Q3 asks how Aoife prepared for the presentation and scheme p2 pays 2 @ 1m only for what she did in the recording (rehearsed for three weeks, used her public-speaking awards, spoke with last year's class, prepared on her iPad), so it is recall of the audio-visual like the agreed Q1, Q2 and Q7.",
+      "agreesWith": "A"
+    },
+    {
+      "id": "lcvp-2014-cl-a4",
+      "decision": {"headingIds": ["link-modules-common-audio-visual"]},
+      "reason": "Paper p4 Q4 asks how the class intends to complete the costly project and scheme p2 pays 4 @ 1m for the class's own plans in the recording (free local contractor, the 'Second Helpings' pop-up shop, a unit from the shopping centre manager, parents' vans), recall rather than enterprise-activity content.",
+      "agreesWith": "A"
+    },
+    {
+      "id": "lcvp-2014-cl-a5",
+      "decision": {"headingIds": ["link-modules-common-2-an-enterprise-activity"]},
+      "reason": "Paper p4-5 Q5 asks how the class can ensure their charity shop appeals to teenagers and scheme p2 pays 4 marks for marketing the class enterprise (attractive name, reasonable prices, stock young people want, central location, research), an application of enterprise-activity marketing that a student can answer beyond the recording.",
+      "agreesWith": "B"
+    },
+    {
+      "id": "lcvp-2014-cl-a6",
+      "decision": {"headingIds": ["link-modules-common-2-enterprise-skills"]},
+      "reason": "Paper p5 Q6 asks the student to describe two planning skills the class showed and scheme p3 pays 2 @ 2m (0/2) for planning skills (research, negotiating, dividing work, rosters, stock control, marketing plan, anticipating issues), so the ask tests recognising planning skills, Enterprise Skills content.",
+      "agreesWith": "B"
+    },
+    {
+      "id": "lcvp-2014-cl-a8",
+      "decision": {"headingIds": ["link-modules-common-2-an-enterprise-activity"]},
+      "reason": "Paper p7 Q8 asks how the class should evaluate the project and scheme p3 pays 6 @ 1m for evaluation methods (review aims, class discussion, survey or SWOT, skills review, teacher's opinion), i.e. evaluating the class enterprise activity, filed with that activity as live 2016 Q2(d) and 2019 Q2(d)(ii) are.",
+      "agreesWith": "B"
+    },
+    {
+      "id": "lcvp-2014-cl-b2i",
+      "decision": {"headingIds": ["link-modules-common-2-enterprise-skills"]},
+      "reason": "Paper p10-11 Q2(i) asks why the festival committee surveyed visitors and scheme p4 pays 4 @ 2m (1+1) for the purposes of market research (reasons for visiting, planning, feedback, gaps, business plan, advertising spend), which tests market research, filed as the readers agreed for the 2013 Q5(b) and 2022 deferred Q7(a)-(b) market-research asks.",
+      "agreesWith": "B",
+      "note": "Live 2015, 2019 and 2026 market-research cards sit under An Enterprise Activity (evidence default); the new sittings consistently use Enterprise Skills. One of the two should be chosen subject-wide."
+    },
+    {
+      "id": "lcvp-2014-cl-b2ii",
+      "decision": {"headingIds": ["link-modules-common-2-local-business-enterprises"]},
+      "reason": "Paper p10-11 Q2(ii) asks how local businesses in Corobawn could promote themselves and scheme p4 pays promotion methods for those businesses (website, social media, special promotions, trade fairs, advertising), filed as live 2024 Q1(c)(ii) business promotion is.",
+      "agreesWith": "B"
+    },
+    {
+      "id": "lcvp-2014-cl-b3i",
+      "decision": {"headingIds": ["link-modules-common-2-enterprise-skills"]},
+      "reason": "Paper p11-12 Q3(i) asks how the committee can ensure meetings are effective and scheme p5 pays 4 @ 2m (1+1) for meeting skills (notice, agenda, minutes, chairperson, consensus, roles, listening), generic Enterprise Skills content rather than recall of the case.",
+      "agreesWith": "B"
+    },
+    {
+      "id": "lcvp-2014-cl-b3ii",
+      "decision": {"headingIds": ["link-modules-common-2-enterprise-skills"]},
+      "reason": "Paper p11-12 Q3(ii) asks methods the committee could use to resolve its conflict and scheme p5 pays conflict-resolution methods (discussion and vote, strong chair, timeframe, sub-committees, outside facilitator, team building), teamwork content filed as the readers agreed for the 2010 Q5(d) class-disagreement ask.",
+      "agreesWith": "B"
+    },
+    {
+      "id": "lcvp-2014-cl-c4d",
+      "decision": {"headingIds": ["link-modules-common-2-enterprise-skills"]},
+      "reason": "Paper p25 Q4(d) first asks only 'Explain the term feedback' and scheme p10 pays 3 @ 1m for a general definition (information or advice after a task, positive or negative, to improve future performance), a generic evaluation term like the 2011 Q2(d)(i) 'what is meant by evaluation' ask both readers filed under Enterprise Skills; the activity-specific types of feedback stay with the agreed An Enterprise Activity card (c4d-2).",
+      "agreesWith": "B"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "observedMain": "510e3d1ad466bbc4ed2cc49c3321f8674efa3646",
+  "allBeforeCardsMatchMain": true,
+  "allExistingIdsAndConceptsPreserved": true,
+  "newIdsAbsentFromMainAndApprovedPayload": true,
+  "same44Marks": true,
+  "allSourcesAndMediaBindingsUnchanged": true,
+  "originalChoiceModelsPreserved": true,
+  "exactQuestionTextPreservedExceptAlreadyPending2016LiteralParts": true,
+  "beforeCardsSha256": "150427f9a68cfbda36e5f6b1113f5926d186139b795903b671044daf51ee71ac",
+  "proposedCardsSha256": "e8233bfdb74bef2641acbdd95ba58cb4b62dcad049eb01008a90f5418e405b12",
+  "notClaimed": [
+    "actual builder validation",
+    "browser review",
+    "final filings",
+    "Alex approval",
+    "application integration"
+  ]
+}

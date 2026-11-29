@@ -1,0 +1,1648 @@
+[
+  {
+    "id": "lcvp-2015-cl-c1a",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "planned-lcvp-activity",
+    "level": "common",
+    "year": 2015,
+    "section": "C",
+    "questionRef": "2015 CL Section C Q1(a) — Activity name",
+    "questionText": "Name and give a brief outline of an LCVP activity that involved planning.",
+    "stem": "Planning is an essential element to the success of any activity.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "contextNote": "Practice scope: Activity name. Original criterion: Name. Name 2m has no internal 1-mark split.",
+        "unprinted": true,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Activity name."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        14
+      ],
+      "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2015-cl-c1a-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "planned-lcvp-activity-r7-part-2",
+    "level": "common",
+    "year": 2015,
+    "section": "C",
+    "questionRef": "2015 CL Section C Q1(a) — Activity outline",
+    "questionText": "Name and give a brief outline of an LCVP activity that involved planning.",
+    "stem": "Planning is an essential element to the success of any activity.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Activity outline. Original criterion: Outline of activity. Original Outline of activity 2m (1+1). Use the same named activity; no personal example is invented.",
+        "unprinted": true
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Activity outline."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        14
+      ],
+      "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2016-cl-b2a",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-2",
+    "conceptId": "linked-stakeholder-contributions-benefits",
+    "level": "common",
+    "year": 2016,
+    "section": "B",
+    "questionRef": "2016 CL Section B Q2(a)(i)",
+    "questionText": "Consider one of the stakeholders mentioned in Q1. (i) Outline what benefits he/she can bring to the committee.",
+    "stem": "GLENOR COMMUNITY PROJECT Glenor is a small picturesque town of approximately two thousand inhabitants. It is located 80km from a large city and approximately 30km from three larger towns. Glenor’s Development Committee is a very active and progressive organisation and has been involved in community development for many years. All stakeholders work tirelessly on issues that matter to them. More recently, due to increased optimism in the local economy, the committee has tried to focus on more innovative ways to increase the town’s prosperity. Ratlow Forest Park is nearby, set in the scenic foot hills of Glenor and covers approximately 1,200 hectares. In recent years Glenor’s Development Committee has been busy developing this wonderful park which now includes 20km of looped walking trails of varying degrees of difficulty. A modern children’s playground and a picnic area are in close proximity to the park. The Cuan River stretches the full length of the park and is used for angling and offers the possibility of being used for water sports. The committee believes Glenor’s natural resources can be used to the area’s advantage. Glenor’s Development Committee has successfully completed a town improvement project including replacing old inefficient street lighting with new ornate poles incorporating high efficiency light bulbs. Also, new hanging baskets and large richly planted flower pots have been added to enhance the ambiance of the town. This improvement work has helped to transform the town in many ways resulting in it being a recent winner of a National Tidy Towns Award. The upsurge of general goodwill in recent years has resulted in considerable financial gains as is evident from the increased income generated from tourism. However, there is still scope to improve this further. Presently, members of the committee are developing a website and a smart phone app for the town. Both the website and app will contain all the information that a visitor may require about Glenor. These developments will be of huge benefit to visitors and residents alike. Glenor’s Development Committee plans to maximise the use of the area’s vast natural resources. Recently, a meeting of all interested stakeholders was held and from the discussions both a short and long-term project were identified. The ‘Glenor Active Challenge 2016’ was decided on as an achievable short-term project. This will be open to walkers and runners alike and will involve tracks ranging from easy to highly challenging, thus allowing for the full use of Rathlow Park. The committee can apply for grant aid which will provide funding to purchase necessary safety equipment and undertake marketing and promotional campaigns. Negotiations are still underway as to whether mobile catering should be allowed in the park during this event. Effective forward planning and consultation, with communities who have overseen similar projects, is fundamental. It is hoped that large numbers of people will be attracted to the town and, if successful, it is envisaged that it could become an annual event. Having spoken to groups in other regions experienced in community development, local residents and businesses, the committee realises that the future success of the area lies in the appropriate development of local amenities and natural resources. Consequently, after much enthusiastic debate a “Tree Top Adventure Walk” was agreed as a potential long-term project. This will involve doing a SWOT analysis, a feasibility study and long-term planning. All stakeholders will be involved in the planning and delivery of this new initiative. Both visitors and residents are looking forward to experiencing the rural environment in this new and innovative manner. The Development Committee realise that the future prosperity of the town is contingent on its ability to attract and manage investment while continuing to develop the town as a competitive tourist and recreational destination. List three stakeholders that could be involved in Glenor’s Development Committee.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "contributions",
+        "kind": "anyN",
+        "verbatim": "Type of support discussed specific to the stakeholder chosen.",
+        "marks": 2,
+        "openList": true,
+        "group": {
+          "claimMax": 2,
+          "perOption": 1,
+          "options": [
+            "Skills/expertise",
+            "Donations/fundraising",
+            "Help with applying for grants",
+            "Training offered for others",
+            "Provide personnel/volunteers",
+            "Increases success/profitability of projects",
+            "Knowledge of the local area",
+            "Good contacts"
+          ]
+        },
+        "contextNote": "The scheme gives marks for 2 distinct responses at 1 mark each (2 @ 1m). Keep the same chosen stakeholder for both parts. The original scheme also says: (If not linked; mark both and disallow the lower mark) Apply that printed instruction manually when assessing the original linked response. These practice cards record each part separately; no deduction across cards is calculated."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2016 scheme: part (i), 2 @ 1m."
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Glenor Community Project — complete case study",
+      "pages": [
+        8
+      ],
+      "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          10,
+          11
+        ],
+        "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2016-cl-b2aii",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-2",
+    "conceptId": "linked-stakeholder-benefits",
+    "level": "common",
+    "year": 2016,
+    "section": "B",
+    "questionRef": "2016 CL Section B Q2(a)(ii)",
+    "questionText": "Consider one of the stakeholders mentioned in Q1. (ii) Give two benefits to this stakeholder of becoming involved with the committee.",
+    "stem": "GLENOR COMMUNITY PROJECT Glenor is a small picturesque town of approximately two thousand inhabitants. It is located 80km from a large city and approximately 30km from three larger towns. Glenor’s Development Committee is a very active and progressive organisation and has been involved in community development for many years. All stakeholders work tirelessly on issues that matter to them. More recently, due to increased optimism in the local economy, the committee has tried to focus on more innovative ways to increase the town’s prosperity. Ratlow Forest Park is nearby, set in the scenic foot hills of Glenor and covers approximately 1,200 hectares. In recent years Glenor’s Development Committee has been busy developing this wonderful park which now includes 20km of looped walking trails of varying degrees of difficulty. A modern children’s playground and a picnic area are in close proximity to the park. The Cuan River stretches the full length of the park and is used for angling and offers the possibility of being used for water sports. The committee believes Glenor’s natural resources can be used to the area’s advantage. Glenor’s Development Committee has successfully completed a town improvement project including replacing old inefficient street lighting with new ornate poles incorporating high efficiency light bulbs. Also, new hanging baskets and large richly planted flower pots have been added to enhance the ambiance of the town. This improvement work has helped to transform the town in many ways resulting in it being a recent winner of a National Tidy Towns Award. The upsurge of general goodwill in recent years has resulted in considerable financial gains as is evident from the increased income generated from tourism. However, there is still scope to improve this further. Presently, members of the committee are developing a website and a smart phone app for the town. Both the website and app will contain all the information that a visitor may require about Glenor. These developments will be of huge benefit to visitors and residents alike. Glenor’s Development Committee plans to maximise the use of the area’s vast natural resources. Recently, a meeting of all interested stakeholders was held and from the discussions both a short and long-term project were identified. The ‘Glenor Active Challenge 2016’ was decided on as an achievable short-term project. This will be open to walkers and runners alike and will involve tracks ranging from easy to highly challenging, thus allowing for the full use of Rathlow Park. The committee can apply for grant aid which will provide funding to purchase necessary safety equipment and undertake marketing and promotional campaigns. Negotiations are still underway as to whether mobile catering should be allowed in the park during this event. Effective forward planning and consultation, with communities who have overseen similar projects, is fundamental. It is hoped that large numbers of people will be attracted to the town and, if successful, it is envisaged that it could become an annual event. Having spoken to groups in other regions experienced in community development, local residents and businesses, the committee realises that the future success of the area lies in the appropriate development of local amenities and natural resources. Consequently, after much enthusiastic debate a “Tree Top Adventure Walk” was agreed as a potential long-term project. This will involve doing a SWOT analysis, a feasibility study and long-term planning. All stakeholders will be involved in the planning and delivery of this new initiative. Both visitors and residents are looking forward to experiencing the rural environment in this new and innovative manner. The Development Committee realise that the future prosperity of the town is contingent on its ability to attract and manage investment while continuing to develop the town as a competitive tourist and recreational destination. List three stakeholders that could be involved in Glenor’s Development Committee.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "benefits",
+        "kind": "criterion",
+        "verbatim": "Give two benefits to this stakeholder of becoming involved with the committee.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "contextNote": "The scheme gives marks for 2 distinct benefits at 2 marks each, in printed 1 + 1 components (2 @ 2m). Keep the same chosen stakeholder for both parts. The original scheme also says: (If not linked; mark both and disallow the lower mark) Apply that printed instruction manually when assessing the original linked response. These practice cards record each part separately; no deduction across cards is calculated. Keep each response distinct and credit it only once. Complete original guidance: Business improvement | Recognition of the contribution they have made/increase their profile/good for public image/they are seen as giving back to their local community/sense of achievement and pride in improving their community | Corporate Social Responsibility aspect | More informed on local issues | Get a say in the development of their own town | Good for networking – may meet people who would be able to help their own business | May help them develop new skills | Social aspect | Personal/ Use their involvement with the committee to improve their CV.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: The explanation of the benefit of “Corporate Social Responsibility aspect” is not printed. The named example and all other original guidance above remain."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2016 scheme: part (ii), 2 @ 2m (1 + 1)."
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Glenor Community Project — complete case study",
+      "pages": [
+        8
+      ],
+      "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          10,
+          11
+        ],
+        "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2017-cl-a5",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "realistic-career-path",
+    "level": "common",
+    "year": 2017,
+    "section": "A",
+    "questionRef": "2017 CL Section A Q5 — YES/NO",
+    "questionText": "Do you believe that Cathal has a realistic career path thought out for himself? Why?",
+    "stem": "",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 1,
+    "rows": [
+      {
+        "id": "judgement",
+        "kind": "point",
+        "verbatim": "YES/NO",
+        "marks": 1,
+        "contextNote": "Practice scope: YES/NO. "
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: YES/NO."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        4,
+        5
+      ],
+      "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2017 LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/exampapers/2017/LC462CLP031EV.mp4",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2017/LC462CLP031EV.mp4",
+      "secFileid": "LC462CLP031EV.mp4",
+      "attribution": "State Examinations Commission — original 2017 Common Level English audiovisual recording.",
+      "presentationNote": "Watch the original Work Experience sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original audiovisual instructions",
+        "pages": [
+          2
+        ],
+        "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2017-cl-a5-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "realistic-career-path-r7-part-2",
+    "level": "common",
+    "year": 2017,
+    "section": "A",
+    "questionRef": "2017 CL Section A Q5 — Justification",
+    "questionText": "Do you believe that Cathal has a realistic career path thought out for himself? Why?",
+    "stem": "",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "justification",
+        "kind": "anyN",
+        "verbatim": "Justification:",
+        "marks": 3,
+        "openList": true,
+        "group": {
+          "claimMax": 3,
+          "perOption": 1,
+          "options": [
+            "Aware of his own strengths and aptitudes/has blog/loves gaming/DCG/has experience.",
+            "Keen to do a college course in games development which will help him in creating own games.",
+            "Aware of competition/hard business to get into.",
+            "Aware technology always changing.",
+            "Aware of associated costs to keep up to-date with changing technology."
+          ]
+        },
+        "contextNote": "Practice scope: Justification. The source allows YES/NO (1m) plus three justification points (3@1m). Do not force a particular judgement."
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: No specific justification for a NO judgment is printed. YES/NO are both allowed; retain all five printed justification models."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Justification."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        4,
+        5
+      ],
+      "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2017 LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/exampapers/2017/LC462CLP031EV.mp4",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2017/LC462CLP031EV.mp4",
+      "secFileid": "LC462CLP031EV.mp4",
+      "attribution": "State Examinations Commission — original 2017 Common Level English audiovisual recording.",
+      "presentationNote": "Watch the original Work Experience sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original audiovisual instructions",
+        "pages": [
+          2
+        ],
+        "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2017-cl-c4a",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "business-visit-objectives",
+    "level": "common",
+    "year": 2017,
+    "section": "C",
+    "questionRef": "2017 CL Section C Q4(a) — Business name",
+    "questionText": "Name the business/enterprise you visited and briefly outline two objectives your class has for the proposed visit.",
+    "stem": "Your class is organising a visit‐out to a business enterprise in your local area.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 1,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 1,
+        "contextNote": "Practice scope: Business name. Original criterion: Name. ",
+        "unprinted": true,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Business name."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        23
+      ],
+      "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2017-cl-c4a-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "business-visit-objectives-r7-part-2",
+    "level": "common",
+    "year": 2017,
+    "section": "C",
+    "questionRef": "2017 CL Section C Q4(a) — Visit objectives",
+    "questionText": "Name the business/enterprise you visited and briefly outline two objectives your class has for the proposed visit.",
+    "stem": "Your class is organising a visit‐out to a business enterprise in your local area.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "objectives",
+        "kind": "anyN",
+        "verbatim": "two objectives",
+        "marks": 2,
+        "openList": true,
+        "group": {
+          "claimMax": 2,
+          "perOption": 1,
+          "options": [
+            "To work as part of a team.",
+            "Gain knowledge of the business/working world/of a particular job/H&S in the workplace.",
+            "Can find out about employment/career opportunities.",
+            "To interview the business person/ask questions.",
+            "To complete a portfolio item e.g. Action plan, Summary Report.",
+            "Improvement of skills."
+          ]
+        },
+        "contextNote": "Practice scope: Visit objectives. Name of the business 1m plus two objectives 1m each, for the same proposed visit."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Visit objectives."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        23
+      ],
+      "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2018-cl-c1d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-0",
+    "conceptId": "planning-good-managerial-skills-product-development",
+    "level": "common",
+    "year": 2018,
+    "section": "C",
+    "questionRef": "2018 CL Section C Q1(d) — Planning",
+    "questionText": "Planning, good managerial skills and product development are among the essential factors to ensuring continued success for any enterprise. Outline the importance of each.",
+    "stem": "Enterprise is essential for growth in the economy.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "planning",
+        "kind": "anyN",
+        "verbatim": "Planning:",
+        "marks": 3,
+        "openList": true,
+        "group": {
+          "claimMax": 3,
+          "perOption": 1,
+          "options": [
+            "Financial planning-keeps an eye on cash flow problems/budgeting properly.",
+            "Planning identifies the goals/aims and objectives of the business so people within the business know what they are working towards.",
+            "Planning allows weaknesses to be identified and addressed/SWOT.",
+            "Planning brings order and clarity to the business/allows for time frames and deadlines and can keep all employees on track.",
+            "The needs and resources required can be anticipated e.g. finances, staff, premises, materials, etc.",
+            "The roles and duties of each employee are defined; everyone knows what they are working towards.",
+            "Planning provides a basis for monitoring results/measuring success/ check the progress of the company against the plan to see if any changes need to be made.",
+            "Provides the necessary information to investors when finance is required."
+          ]
+        },
+        "contextNote": "Practice scope: Planning. All THREE printed headings are required. Give three relevant points under this heading, 1 each; keep every original model."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Planning."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        18
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2018-cl-c1d-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-0",
+    "conceptId": "planning-good-managerial-skills-product-development-r7-part-2",
+    "level": "common",
+    "year": 2018,
+    "section": "C",
+    "questionRef": "2018 CL Section C Q1(d) — Good managerial skills",
+    "questionText": "Planning, good managerial skills and product development are among the essential factors to ensuring continued success for any enterprise. Outline the importance of each.",
+    "stem": "Enterprise is essential for growth in the economy.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "good-managerial-skills",
+        "kind": "anyN",
+        "verbatim": "Good managerial skills:",
+        "marks": 3,
+        "openList": true,
+        "group": {
+          "claimMax": 3,
+          "perOption": 1,
+          "options": [
+            "Financial management: Oversee short term day to day budgets and long term issues such as capital investment, bank borrowing.",
+            "Business runs effectively, cover all aspects of business and in good time.",
+            "Managing employees: Have suitably trained employees. Recruit right employees with relevant experience/qualifications/H.R.",
+            "Better industrial relations/ less disputes/less absenteeism/staff turnover encourages loyalty to business which can lead to improved industrial relations within the business.",
+            "Capable of communicating well with all the different stakeholders- investors, employees etc.",
+            "Plan for economic factors such as a recession in the economy or increases in taxation.",
+            "Leading: capable of leading the organisation to achieve its goals/delegating tasks etc.",
+            "Motivating staff so they give their best for the firm."
+          ]
+        },
+        "contextNote": "Practice scope: Good managerial skills. All THREE printed headings are required. Give three relevant points under this heading, 1 each; keep every original model."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Good managerial skills."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        18
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2018-cl-c1d-3",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-0",
+    "conceptId": "planning-good-managerial-skills-product-development-r7-part-3",
+    "level": "common",
+    "year": 2018,
+    "section": "C",
+    "questionRef": "2018 CL Section C Q1(d) — Product development",
+    "questionText": "Planning, good managerial skills and product development are among the essential factors to ensuring continued success for any enterprise. Outline the importance of each.",
+    "stem": "Enterprise is essential for growth in the economy.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "product-development",
+        "kind": "anyN",
+        "verbatim": "Product development:",
+        "marks": 3,
+        "openList": true,
+        "group": {
+          "claimMax": 3,
+          "perOption": 1,
+          "options": [
+            "Having the right product so you do not waste money producing the incorrect product that will not sell.",
+            "Market research so that business stays ahead of competitors by always having upgraded product to meet consumer needs. This helps the business survive in the long term by having new products to sell to their customers.",
+            "This builds the reputation of the business as always being up to date is a form of constant advertising, this builds customer loyalty.",
+            "Good product development increases the sales and therefore the profit potential of the business."
+          ]
+        },
+        "contextNote": "Practice scope: Product development. All THREE printed headings are required. Give three relevant points under this heading, 1 each; keep every original model."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Product development."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        18
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2021-cl-a6i",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-1",
+    "conceptId": "a6i",
+    "level": "common",
+    "year": 2021,
+    "section": "A",
+    "questionRef": "2021 CL Section A Q6(i) — Skill",
+    "questionText": "Name and explain one skill and one quality that Mark shows in his interview.",
+    "stem": "People are born with qualities but can learn skills.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "skill",
+        "kind": "criterion",
+        "verbatim": "one skill",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Skill. ONE skill, name1 + explanation1; keep the explanation tied to Mark’s interview. Complete original skill pool: Communication | Organisation | Planning | Research | Teamwork | Problem solving | Leadership | Ability to work under pressure. | "
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: The scheme names eight skills but prints no explanation of how Mark shows any of them in his interview."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Skill."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        6
+      ],
+      "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2021 LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+      "secFileid": "LC462CLP031EV.mov",
+      "attribution": "State Examinations Commission — original 2021 Common Level English audiovisual recording.",
+      "presentationNote": "Watch the original interviewing-for-a-job sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original audiovisual instructions",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2021-cl-a6i-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-1",
+    "conceptId": "a6i-r7-part-2",
+    "level": "common",
+    "year": 2021,
+    "section": "A",
+    "questionRef": "2021 CL Section A Q6(i) — Quality",
+    "questionText": "Name and explain one skill and one quality that Mark shows in his interview.",
+    "stem": "People are born with qualities but can learn skills.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "quality",
+        "kind": "criterion",
+        "verbatim": "one quality",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Quality. ONE quality, name1 + explanation1; both skill and quality are required. Complete original quality pool: Honest | Flexible | Friendly | Hardworking | Patient | Motivated | Takes initiative | Dependable"
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: The scheme names eight qualities but prints no explanation of how Mark shows any of them in his interview."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Quality."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        6
+      ],
+      "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2021 LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+      "secFileid": "LC462CLP031EV.mov",
+      "attribution": "State Examinations Commission — original 2021 Common Level English audiovisual recording.",
+      "presentationNote": "Watch the original interviewing-for-a-job sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original audiovisual instructions",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2023-cl-c4c",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "apply-marketing-mix-product-price-promotion",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q4(c) — Product/service",
+    "questionText": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+    "stem": "A business requires many elements to be successful.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "marketing-p-1",
+        "kind": "criterion",
+        "verbatim": "Product/service",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Product/service. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Product/service Name of product USP Description Packaging Quality Good design",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: The scheme gives generic Product/service guidance but no specific application to the chosen business. All printed guidance above remains."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Product/service."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        26
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2023-cl-c4c-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-2",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q4(c) — Price",
+    "questionText": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+    "stem": "A business requires many elements to be successful.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "marketing-p-2",
+        "kind": "criterion",
+        "verbatim": "Price",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Price. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Price Pricing/price strategy/Premium penetration/skimming/high price strategy/low price You will be able to sell at a price which customers are willing to pay You can cover your costs (raw materials/staff) as well as make a profit Be in line with competitors",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Price."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        26
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2023-cl-c4c-3",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-3",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q4(c) — Promotion",
+    "questionText": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+    "stem": "A business requires many elements to be successful.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "marketing-p-4",
+        "kind": "criterion",
+        "verbatim": "Promotion",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Promotion. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Promotion Advertise the product/target market Sales promotion Personal selling Public Relations – sponsorship/celebrity endorsement/influencer/giving back to local community",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Promotion."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        26
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2023-cl-c4c-4",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-4",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q4(c) — Place",
+    "questionText": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+    "stem": "A business requires many elements to be successful.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "marketing-p-3",
+        "kind": "criterion",
+        "verbatim": "Place",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Place. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Place Where to sell your product Channels of distribution – how the product gets to market/ wholesalers/retailer/internet/telesales Logistics/transportation of product",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Place."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        26
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2023-cl-c5d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-1",
+    "conceptId": "many-employers-having-problems-recruiting-employees",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q5(d) — Statements",
+    "questionText": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+    "stem": "The workplace and its environment are constantly changing and evolving.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Statement",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "contextNote": "Practice scope: Statements. The scheme gives marks for three statements, one each. Printed full allocation: 3 answers; 3 x 3 marks (1+1+1); Statement & 2 expansions. Use the same three choices in both asks. Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. Flexible working hours/4 day working week | 5. Holidays | 6. Training / upskilling of existing staff to fill in house positions | 7. Promotion Prospects | 8. Opportunities to travel | 9. Advertise the positions available | 10. recruit from abroad | 11. Head hunt | 12. Offer incentivised work experience/funded courses to 3rd level students | 13. Wellbeing, gym, subsidised canteen, therapists, free food, Yoga sessions | 14. Allow people to work from home | 15. Having a diverse/ inclusive work force",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Statements."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        30
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2023-cl-c5d-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-1",
+    "conceptId": "many-employers-having-problems-recruiting-employees-r7-part-2",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q5(d) — Expansions",
+    "questionText": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+    "stem": "The workplace and its environment are constantly changing and evolving.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "2 expansions",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "contextNote": "Practice scope: Expansions. The scheme gives marks for two expansions for each of the same three statements, one mark per expansion. Printed full allocation: 3 answers; 3 x 3 marks (1+1+1); Statement & 2 expansions. The statements are assessed in the companion ask. Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. Flexible working hours/4 day working week | 5. Holidays | 6. Training / upskilling of existing staff to fill in house positions | 7. Promotion Prospects | 8. Opportunities to travel | 9. Advertise the positions available | 10. recruit from abroad | 11. Head hunt | 12. Offer incentivised work experience/funded courses to 3rd level students | 13. Wellbeing, gym, subsidised canteen, therapists, free food, Yoga sessions | 14. Allow people to work from home | 15. Having a diverse/ inclusive work force",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: Unprinted explanations of how the selected actions attract employees. All fifteen action options remain; option 6 prints the purpose “to fill in house positions”, which is retained and is not two developed expansions."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Expansions."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        30
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2025-cl-b3ii",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "locals-put-forward-suggestions-improve-their",
+    "level": "common",
+    "year": 2025,
+    "section": "B",
+    "questionRef": "2025 CL Section B Q3(ii) — Suggestion",
+    "questionText": "Locals put forward suggestions to improve their town centre. Identify one specific suggestion that may have been put forward by the locals and develop an action plan for your suggestion.",
+    "stem": "Glenhale Glenhale, a market town, is located in the midlands of Ireland with easy access to a motorway offering connectivity to two large cities. It is steeped in architectural and historical heritage with a castle and gardens attracting tourists during the summer months. The town has a very active historical society who have identified a number of sites which, if developed, could increase the town's tourism potential. Glenhale has a business and innovation park on the outskirts of the town. There is potential for growth in the pharmaceutical and food sectors. Enterprise Ireland and the IDA are actively seeking appropriate enterprises to occupy the last remaining business units to ensure there are adequate job opportunities for local people. The local education and training centres are offering courses relevant to the pharmaceutical and food sectors, attracting students from outside the town. The town has five primary schools and one large co-educational secondary school. Three of the primary schools are located in the town centre. During school drop off and collection times there is major traffic congestion and the town is inaccessible to the local people trying to get to work or use the businesses in the town. Business owners have complained that it is affecting footfall, sales and ability to recruit staff. Fewer businesses are setting up in the town centre due to issues with traffic congestion, including major international retailers who chose alternative towns. To maintain the vibrancy and vitality of the town centre, the Glenhale Improvement Team was formed which consisted of all local major stakeholders. At its inaugural meeting many issues were identified including the areas of traffic congestion in the town. Developing tourism potential and securing suitable industry for the area were also discussed. The Glenhale Improvement Team set about undertaking a public consultation process to identify the concerns and suggestions of the local community in relation to the development of the town centre. Locals were surveyed for their thoughts. After analysing the suggestions put forward the Glenhale Improvement Team have prioritised and costed some of the suggestions made and created a number of action plans to put these projects in place. They communicate with the local townspeople about their progress via an email mailing list, a dedicated website and social media accounts. They also use these channels to appeal for volunteers to assist with certain aspects of the projects. They have appealed to local businesses to stay open while the traffic congestion solutions are being put in place. The Glenhale Improvement Team model is a collaborative approach which has promoted genuine solutions to sustain and revive the town centre.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 1,
+    "rows": [
+      {
+        "id": "suggestion",
+        "kind": "criterion",
+        "verbatim": "Suggestion",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Suggestion. Choose ONE specific suggestion and develop the same suggestion in the action plan. Original models: Reduction in traffic congestion | Becoming an age friendly town | Organising events/festivals | Active Travel promotion/ pedestrian/cycle friendly/infrastructure improvements | Promotes local businesses-Introducing a town voucher scheme | Enhanced public places | Attracting businesses/residents to vacant properties | Relocate the schools outside the town | Etc."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Suggestion."
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Glenhale — complete case study",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2025-cl-b3ii-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "locals-put-forward-suggestions-improve-their-2",
+    "level": "common",
+    "year": 2025,
+    "section": "B",
+    "questionRef": "2025 CL Section B Q3(ii) — Action Plan",
+    "questionText": "Locals put forward suggestions to improve their town centre. Identify one specific suggestion that may have been put forward by the locals and develop an action plan for your suggestion.",
+    "stem": "Glenhale Glenhale, a market town, is located in the midlands of Ireland with easy access to a motorway offering connectivity to two large cities. It is steeped in architectural and historical heritage with a castle and gardens attracting tourists during the summer months. The town has a very active historical society who have identified a number of sites which, if developed, could increase the town's tourism potential. Glenhale has a business and innovation park on the outskirts of the town. There is potential for growth in the pharmaceutical and food sectors. Enterprise Ireland and the IDA are actively seeking appropriate enterprises to occupy the last remaining business units to ensure there are adequate job opportunities for local people. The local education and training centres are offering courses relevant to the pharmaceutical and food sectors, attracting students from outside the town. The town has five primary schools and one large co-educational secondary school. Three of the primary schools are located in the town centre. During school drop off and collection times there is major traffic congestion and the town is inaccessible to the local people trying to get to work or use the businesses in the town. Business owners have complained that it is affecting footfall, sales and ability to recruit staff. Fewer businesses are setting up in the town centre due to issues with traffic congestion, including major international retailers who chose alternative towns. To maintain the vibrancy and vitality of the town centre, the Glenhale Improvement Team was formed which consisted of all local major stakeholders. At its inaugural meeting many issues were identified including the areas of traffic congestion in the town. Developing tourism potential and securing suitable industry for the area were also discussed. The Glenhale Improvement Team set about undertaking a public consultation process to identify the concerns and suggestions of the local community in relation to the development of the town centre. Locals were surveyed for their thoughts. After analysing the suggestions put forward the Glenhale Improvement Team have prioritised and costed some of the suggestions made and created a number of action plans to put these projects in place. They communicate with the local townspeople about their progress via an email mailing list, a dedicated website and social media accounts. They also use these channels to appeal for volunteers to assist with certain aspects of the projects. They have appealed to local businesses to stay open while the traffic congestion solutions are being put in place. The Glenhale Improvement Team model is a collaborative approach which has promoted genuine solutions to sustain and revive the town centre.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 5,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "contextNote": "Practice scope: Action Plan. Original criterion: Action Plan. Five CONTENT points, 5 @ 1m; NO MARKS FOR HEADINGS. Original scaffold: Aims/Objectives | Research methods | Analysis of research | Resources/action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none is invented.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-4",
+            "verbatim": "Response 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-5",
+            "verbatim": "Response 5",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ],
+        "unprinted": true
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Action Plan."
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Glenhale — complete case study",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2025-cl-c2b",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-1",
+    "conceptId": "characteristics-employers-look-potential-employees-think",
+    "level": "common",
+    "year": 2025,
+    "section": "C",
+    "questionRef": "2025 CL Section C Q2(b) — Characteristics",
+    "questionText": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+    "stem": "You have been asked to complete an investigation on a career of your choice.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "List three characteristics that employers look for in potential employees.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "contextNote": "Practice scope: Characteristics. The scheme gives marks for three characteristic/explanation pairs at 3@2m (1+1). This ask scores the three named characteristics, one each. Keep the same choices for the explanation ask. Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not steal from employer/loyal | 3. A good communicator/ individual need to be able to communicate with managers/ other workers and customers | 4. Adaptability | 5. Reliable/punctual | 6. Shows initiative: employers need workers who can work on their own and do not need constant direction/positive attitude | 7. Problem solving abilities/how they handle challenges | 8. A team player/major feature of a workplace/perform assigned tasks within a team/ Willing to do their share The source also prints “Etc.”.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Characteristics."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        19
+      ],
+      "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2025-cl-c2b-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-1",
+    "conceptId": "characteristics-employers-look-potential-employees-think-r7-part-2",
+    "level": "common",
+    "year": 2025,
+    "section": "C",
+    "questionRef": "2025 CL Section C Q2(b) — Importance",
+    "questionText": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+    "stem": "You have been asked to complete an investigation on a career of your choice.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Explain why you think each is important.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "contextNote": "Practice scope: Importance. The scheme gives marks for three characteristic/explanation pairs at 3@2m (1+1). This ask scores the importance explanations for the same three choices, one each. All printed names and explanations remain as context. Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not steal from employer/loyal | 3. A good communicator/ individual need to be able to communicate with managers/ other workers and customers | 4. Adaptability | 5. Reliable/punctual | 6. Shows initiative: employers need workers who can work on their own and do not need constant direction/positive attitude | 7. Problem solving abilities/how they handle challenges | 8. A team player/major feature of a workplace/perform assigned tasks within a team/ Willing to do their share The source also prints “Etc.”.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: No importance explanation is printed for Adaptability or Reliable/punctual; Problem solving abilities/how they handle challenges describes the skill without an importance reason. The printed explanations for the other choices remain."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Importance."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        19
+      ],
+      "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2025-cl-c6c",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "advantages-disadvantages-using-technology-employee-who",
+    "level": "common",
+    "year": 2025,
+    "section": "C",
+    "questionRef": "2025 CL Section C Q6(c) — Advantages",
+    "questionText": "Discuss two advantages and two disadvantages of using technology by an employee who is working from home.",
+    "stem": "Technology is keeping people connected in today’s business world.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "advantages",
+        "kind": "criterion",
+        "verbatim": "Advantages",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "contextNote": "Practice scope: Advantages. TWO advantages are required, each 2 marks (1+1); they cannot replace either required disadvantage. Complete original pool: Work life balance/flexible work schedules/time with family/increased employee satisfaction/reducing commute times/distractions of a busy work place | Easy to communicate with the office/customers/suppliers/video conferencing tools/regardless of location | Ease of collaboration remotely/online collaboration platforms/google docs/everyone stays informed and connected | Fewer sick days/not interacting with people | Saving money/fuel cost/childcare cost/lunch costs",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Advantages."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        32
+      ],
+      "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2025-cl-c6c-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "advantages-disadvantages-using-technology-employee-who-2",
+    "level": "common",
+    "year": 2025,
+    "section": "C",
+    "questionRef": "2025 CL Section C Q6(c) — Disadvantages",
+    "questionText": "Discuss two advantages and two disadvantages of using technology by an employee who is working from home.",
+    "stem": "Technology is keeping people connected in today’s business world.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "disadvantages",
+        "kind": "criterion",
+        "verbatim": "Disadvantages",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "contextNote": "Practice scope: Disadvantages. TWO disadvantages are required, each 2 marks (1+1); they cannot replace either required advantage. Complete original pool: Reliance on internet stability/glitches | Reliance on equipment e.g. laptop/printer/workstation | Cybersecurity risks e.g. hacking | Always available leading to inability to switch off/overworked employee/lead to burn out/stress | Distractions and lack of focus/other household activities compete for attention/difficult to maintain productivity | Bad for health – too much screentime/eye strain | Isolation/low morale/loneliness/not building relationships/connections | Cost of equipment and infrastructure/potential energy bill",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original scheme allocation; practice scope: Disadvantages."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        32
+      ],
+      "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  }
+]

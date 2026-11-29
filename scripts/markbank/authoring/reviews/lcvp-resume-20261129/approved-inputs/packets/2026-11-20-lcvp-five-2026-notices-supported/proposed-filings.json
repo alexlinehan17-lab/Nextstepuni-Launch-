@@ -1,0 +1,35 @@
+{
+  "subject": "lcvp",
+  "asks": {
+    "lcvp-2026-cl-a8": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-b2ii": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-c2b": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-c4c": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-c4d": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ]
+  }
+}
