@@ -1,0 +1,15 @@
+{
+  "at": "2026-11-29T20:44:11.980928+00:00",
+  "scenarios": 4,
+  "passed": 4,
+  "imagesInspected": [
+    "lcvp-2021-cl-b1-390-light-question.png",
+    "lcvp-2021-cl-b1-390-dark-question.png",
+    "lcvp-2021-cl-b1-1440-light-question.png",
+    "lcvp-2021-cl-b1-1440-dark-question.png"
+  ],
+  "readableNumericalOrder": true,
+  "bothThemesAndWidths": true,
+  "applicationChanged": false,
+  "scope": "Question text and reveal availability only; no scoring, Atlas or live claim."
+}

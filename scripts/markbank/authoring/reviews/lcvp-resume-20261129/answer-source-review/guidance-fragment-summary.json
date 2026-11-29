@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-29T20:40:28.807976+00:00",
+  "atoms": 149,
+  "fragments": 940,
+  "locatedFragments": 779,
+  "allQuotationFragmentsLocatedAtoms": 28,
+  "separateControlTextAtoms": 34,
+  "applicationChanged": false,
+  "completeAtomsApproved": 0,
+  "limits": [
+    "A diagnostic longest substring is not evidence that the whole fragment matches.",
+    "Separated controls remain unverified; they are not removed from any card.",
+    "List indices are recorded but not checked by the fragment match.",
+    "No completeness, scoring, linkage, heading or live-completion claim."
+  ]
+}

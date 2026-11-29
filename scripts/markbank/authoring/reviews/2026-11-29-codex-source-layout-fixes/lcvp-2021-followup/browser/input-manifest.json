@@ -1,0 +1,21 @@
+{
+  "at": "2026-11-29T20:42:15.189Z",
+  "id": "lcvp-2021-cl-b1",
+  "inputs": [
+    {
+      "file": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/components/MarkBank/cards/lcvp/common.ts",
+      "sha256": "ab71baa3ff028729d99420b4e859a6083fde98b1da21d4315577d2c7e27ca460"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-codex-source-layout-fixes/lcvp-2021-followup/prepared-after.json",
+      "sha256": "03de4c04b698f04ad3d3b5435f06f59b361fad3e4f3ce5afa93a7b81f7d759c3"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119/components/MarkBank/SessionScreen.tsx",
+      "sha256": "7e6fdefb3d1b61f8de145da1e1b851c665e407b3a5f475f2f72cfa73f2e3b600"
+    }
+  ],
+  "onlyChangedField": "questionText",
+  "applicationChanged": false,
+  "scope": "Current generated live card with proposed question only, in the unchanged local SessionScreen."
+}

@@ -21,11 +21,12 @@ def git(*args): return subprocess.check_output(['git', '-C', repo, *args])
 actual_main = git('show', main + ':' + deck)
 actual_submitted = git('show', submitted + ':' + deck)
 assert actual_main == actual_submitted
-previous = read(P / 'submitted-386-result.json')
-snapshot = P / 'submitted-386-runtime-coverage-fields.json'
-# The previous audit pinned the actual snapshot bytes; do not trust a mutable export.
+capture = P / 'latest-binding-runtime-capture'
+subprocess.run(['node', str(capture / 'capture-generated-cards.cjs'), repo], check=True)
+snapshot = capture / 'merged-main-runtime-coverage-fields.json'
+# Re-extract the actual merged CARDS export and compare with the frozen export.
+assert snapshot.read_bytes() == (P / 'submitted-386-runtime-coverage-fields.json').read_bytes()
 snapshot_sha = hashlib.sha256(snapshot.read_bytes()).hexdigest()
-assert snapshot_sha in previous['inputFiles'].values()
 spec = importlib.util.spec_from_file_location('lcvp_source_ask_audit', P / 'check_lcvp_source_asks.py')
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
@@ -40,7 +41,7 @@ for name, cards, exclusions in [
     result['inputSha256'] = {str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in [cards, exclusions, bindings]}
     result['runtimeProvenance'] = dict(mergedMain=main, submitted=submitted, generatedDeck=deck,
         generatedDeckSha256=hashlib.sha256(actual_main).hexdigest(), byteIdentical=True,
-        reusedSnapshotSha256=snapshot_sha)
+        capturedMergedSnapshotSha256=snapshot_sha)
     result['inputKind'] = 'actual generated runtime snapshot' if name == 'merged-main' else 'unapplied prepared draft'
     (P / f'{name}-latest-binding-result.json').write_text(json.dumps(result, ensure_ascii=False, indent=2)+'\n')
     results[name] = {k: result[k] for k in ['sourceAsks','observedCards','coveredAsks','openAsks','excluded','orphans','duplicateIdentities','unreadSourceRecords','passed']}

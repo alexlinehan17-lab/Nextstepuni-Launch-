@@ -1,29 +1,28 @@
 {
-  "at": "2026-11-29T20:40:01.490410+00:00",
-  "status": "Queued, no results claimed",
+  "at": "2026-11-29T20:44:38.396399+00:00",
+  "status": "Complete",
   "jobs": [
     {
       "session": 5562,
-      "task": "Read-only guidance-fragment source screen",
-      "state": "queued through heavy.sh"
+      "outcome": "Guidance screen complete; 779 of 940 quote fragments located; remaining fragments not declared errors."
     },
     {
       "session": 39900,
-      "task": "2021 B1 term order, four real-screen browser cases",
-      "state": "queued through heavy.sh"
+      "outcome": "Four 2021 B1 browser scenarios pass; all four screenshots inspected."
     },
     {
       "session": 29473,
-      "task": "Render two original 2011 paper pages for label confirmation",
-      "state": "queued through heavy.sh"
+      "outcome": "Both original 2011 pages rendered and visually confirmed."
     },
     {
       "session": 6599,
-      "task": "Check merged 2014 deck and latest prepared input against bindings including the 2021 term-order correction",
-      "state": "queued through heavy.sh"
+      "outcome": "Review setup failed on absent inputFiles field; preserved under latest-binding-attempt-1."
+    },
+    {
+      "session": 46052,
+      "outcome": "Corrected capture/check passes for latest prepared draft; actual merged main correctly reports 505/905, 400 open."
     }
   ],
-  "sourceRepairsPushedAt": "581a64bcc434bf0ec57ddda1297997bb7c8720ce",
   "goalActive": true,
   "applicationBranchesFrozen": true
 }

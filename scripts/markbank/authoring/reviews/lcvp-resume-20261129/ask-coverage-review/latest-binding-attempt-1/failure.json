@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-29T20:43:17.758207+00:00",
+  "session": 6599,
+  "exitCode": 1,
+  "error": "KeyError: 'inputFiles'",
+  "line": 28,
+  "cause": "The earlier run-coverage-probes.py result lacks the CLI-only inputFiles field; this is a review-tool setup error.",
+  "applicationChanged": false,
+  "sourceAskPassClaimed": false
+}

@@ -1,0 +1,24 @@
+{
+  "merged-main": {
+    "sourceAsks": 905,
+    "observedCards": 563,
+    "coveredAsks": 505,
+    "openAsks": 400,
+    "excluded": 0,
+    "orphans": 0,
+    "duplicateIdentities": 0,
+    "unreadSourceRecords": 0,
+    "passed": false
+  },
+  "latest-prepared": {
+    "sourceAsks": 905,
+    "observedCards": 905,
+    "coveredAsks": 905,
+    "openAsks": 0,
+    "excluded": 0,
+    "orphans": 0,
+    "duplicateIdentities": 0,
+    "unreadSourceRecords": 0,
+    "passed": true
+  }
+}
