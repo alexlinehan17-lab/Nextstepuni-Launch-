@@ -55396,6 +55396,178 @@
    "reason": "Duplicate of maths-2021-ol-p2-q3-a. The 2021 Ordinary Level Paper 2 scheme prints two method ladders (slope formula; y = mx + c) for the one 10D part Q3(a); this card carried the second ladder as if it were a separate task. Both ladders are now quoted on maths-2021-ol-p2-q3-a, which carries this card's progress.",
    "drop": true,
    "replacementId": "maths-2021-ol-p2-q3-a"
+  },
+  "maths-2012-ol-p2-q4-a": {
+   "reason": "The stem was reworded (\"Two circles c₁ and c₂ have equal radius ... Use the original diagram.\"). Restored word for word from the 2012 Ordinary Level Paper 2 (LC003GLP200EV), page 6, Question 4: \"The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).\" Lifted from the text layer with the subscripts repaired by glyph size (lift_card_faults_20261129.py); found by the audit decisions page, 29 Nov 2026. The scheme (LC003GLP000EV, page 61, printed [59]) prints 2 partial-credit lines for this part, which the card did not carry in full; added \"High Partial Credit — An almost correct response e.g. mishandles r².\". One point per printed bullet, as on the other Mathematics cards. Marks unchanged.",
+   "set": {
+    "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
+    "rows": [
+     {
+      "id": "maths-2012-ol-p2-q4-a-solution-1",
+      "kind": "point",
+      "verbatim": "Low Partial Credit — Any work of merit such as identification of a relevant formula.",
+      "marks": null,
+      "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+     },
+     {
+      "id": "maths-2012-ol-p2-q4-a-solution-2",
+      "kind": "point",
+      "verbatim": "High Partial Credit — An almost correct response e.g. mishandles r².",
+      "marks": null,
+      "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+     }
+    ]
+   }
+  },
+  "maths-2012-ol-p2-q4-b": {
+   "reason": "The stem was reworded (\"Two circles c₁ and c₂ have equal radius ... Use the original diagram.\"). Restored word for word from the 2012 Ordinary Level Paper 2 (LC003GLP200EV), page 6, Question 4: \"The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).\" Lifted from the text layer with the subscripts repaired by glyph size (lift_card_faults_20261129.py); found by the audit decisions page, 29 Nov 2026.",
+   "set": {
+    "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0)."
+   }
+  },
+  "maths-2012-ol-p2-q4-c": {
+   "reason": "The stem was reworded (\"Two circles c₁ and c₂ have equal radius ... Use the original diagram.\"). Restored word for word from the 2012 Ordinary Level Paper 2 (LC003GLP200EV), page 6, Question 4: \"The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).\" Lifted from the text layer with the subscripts repaired by glyph size (lift_card_faults_20261129.py); found by the audit decisions page, 29 Nov 2026. The scheme (LC003GLP000EV, page 61, printed [59]) prints 3 partial-credit lines for this part, which the card did not carry in full; added \"High Partial Credit — Correct answer without work shown.\". One point per printed bullet, as on the other Mathematics cards. Marks unchanged.",
+   "set": {
+    "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
+    "rows": [
+     {
+      "id": "maths-2012-ol-p2-q4-c-solution-1",
+      "kind": "point",
+      "verbatim": "Low Partial Credit — Any work of merit e.g. use of translation indicated.",
+      "marks": null,
+      "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+     },
+     {
+      "id": "maths-2012-ol-p2-q4-c-solution-2",
+      "kind": "point",
+      "verbatim": "High Partial Credit — Almost correct response such as correct centre and radius indicated.",
+      "marks": null,
+      "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+     },
+     {
+      "id": "maths-2012-ol-p2-q4-c-solution-3",
+      "kind": "point",
+      "verbatim": "High Partial Credit — Correct answer without work shown.",
+      "marks": null,
+      "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+     }
+    ]
+   }
+  },
+  "maths-2012-ol-p2-q4-d": {
+   "reason": "The stem was reworded (\"Two circles c₁ and c₂ have equal radius ... Use the original diagram.\"). Restored word for word from the 2012 Ordinary Level Paper 2 (LC003GLP200EV), page 6, Question 4: \"The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).\" Lifted from the text layer with the subscripts repaired by glyph size (lift_card_faults_20261129.py); found by the audit decisions page, 29 Nov 2026. Q4(d) also restated the lead-in of Q4(c) in other words (\"which lies on the line joining their centres\"); Q4(c)'s own printed sentences (page 7) replace it. The scheme (LC003GLP000EV, page 61, printed [59]) prints 3 partial-credit lines for this part, which the card did not carry in full; added \"Low Partial Credit — Any work of merit such as identification of a relevant formula.\"; \"High Partial Credit — Correct answer without work shown.\". One point per printed bullet, as on the other Mathematics cards. Marks unchanged.",
+   "set": {
+    "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0). The two circles touch at P(−3, 4). P is on the line joining the two centres.",
+    "rows": [
+     {
+      "id": "maths-2012-ol-p2-q4-d-solution-2",
+      "kind": "point",
+      "verbatim": "Low Partial Credit — Any work of merit such as identification of a relevant formula.",
+      "marks": null,
+      "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+     },
+     {
+      "id": "maths-2012-ol-p2-q4-d-solution-1",
+      "kind": "point",
+      "verbatim": "High Partial Credit — An almost correct response such as slope of tangent found correctly but fails to finish.",
+      "marks": null,
+      "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+     },
+     {
+      "id": "maths-2012-ol-p2-q4-d-solution-3",
+      "kind": "point",
+      "verbatim": "High Partial Credit — Correct answer without work shown.",
+      "marks": null,
+      "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+     }
+    ]
+   }
+  },
+  "maths-2012-ol-p2-project-q4-a": {
+   "reason": "The stem was reworded (\"Two circles c₁ and c₂ have equal radius ... Use the original diagram.\"). Restored word for word from the 2012 Ordinary Level Paper 2 (LC003GLP230EV), page 6, Question 4: \"The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).\" Lifted from the text layer with the subscripts repaired by glyph size (lift_card_faults_20261129.py); found by the audit decisions page, 29 Nov 2026. The scheme (LC003GLP030EV, page 61, printed [61]) prints 2 partial-credit lines for this part, which the card did not carry in full; added \"High Partial Credit — An almost correct response e.g. mishandles r².\". One point per printed bullet, as on the other Mathematics cards. Marks unchanged.",
+   "set": {
+    "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
+    "rows": [
+     {
+      "id": "maths-2012-ol-p2-project-q4-a-solution-1",
+      "kind": "point",
+      "verbatim": "Low Partial Credit — Any work of merit such as identification of a relevant formula.",
+      "marks": null,
+      "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+     },
+     {
+      "id": "maths-2012-ol-p2-project-q4-a-solution-2",
+      "kind": "point",
+      "verbatim": "High Partial Credit — An almost correct response e.g. mishandles r².",
+      "marks": null,
+      "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+     }
+    ]
+   }
+  },
+  "maths-2012-ol-p2-project-q4-b": {
+   "reason": "The stem was reworded (\"Two circles c₁ and c₂ have equal radius ... Use the original diagram.\"). Restored word for word from the 2012 Ordinary Level Paper 2 (LC003GLP230EV), page 6, Question 4: \"The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).\" Lifted from the text layer with the subscripts repaired by glyph size (lift_card_faults_20261129.py); found by the audit decisions page, 29 Nov 2026.",
+   "set": {
+    "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0)."
+   }
+  },
+  "maths-2012-ol-p2-project-q4-c": {
+   "reason": "The stem was reworded (\"Two circles c₁ and c₂ have equal radius ... Use the original diagram.\"). Restored word for word from the 2012 Ordinary Level Paper 2 (LC003GLP230EV), page 6, Question 4: \"The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).\" Lifted from the text layer with the subscripts repaired by glyph size (lift_card_faults_20261129.py); found by the audit decisions page, 29 Nov 2026. The scheme (LC003GLP030EV, page 61, printed [61]) prints 3 partial-credit lines for this part, which the card did not carry in full; added \"High Partial Credit — Correct answer without work shown.\". One point per printed bullet, as on the other Mathematics cards. Marks unchanged.",
+   "set": {
+    "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
+    "rows": [
+     {
+      "id": "maths-2012-ol-p2-project-q4-c-solution-1",
+      "kind": "point",
+      "verbatim": "Low Partial Credit — Any work of merit e.g. use of translation indicated.",
+      "marks": null,
+      "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+     },
+     {
+      "id": "maths-2012-ol-p2-project-q4-c-solution-2",
+      "kind": "point",
+      "verbatim": "High Partial Credit — Almost correct response such as correct centre and radius indicated.",
+      "marks": null,
+      "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+     },
+     {
+      "id": "maths-2012-ol-p2-project-q4-c-solution-3",
+      "kind": "point",
+      "verbatim": "High Partial Credit — Correct answer without work shown.",
+      "marks": null,
+      "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+     }
+    ]
+   }
+  },
+  "maths-2012-ol-p2-project-q4-d": {
+   "reason": "The stem was reworded (\"Two circles c₁ and c₂ have equal radius ... Use the original diagram.\"). Restored word for word from the 2012 Ordinary Level Paper 2 (LC003GLP230EV), page 6, Question 4: \"The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).\" Lifted from the text layer with the subscripts repaired by glyph size (lift_card_faults_20261129.py); found by the audit decisions page, 29 Nov 2026. Q4(d) also restated the lead-in of Q4(c) in other words (\"which lies on the line joining their centres\"); Q4(c)'s own printed sentences (page 7) replace it. The scheme (LC003GLP030EV, page 61, printed [61]) prints 3 partial-credit lines for this part, which the card did not carry in full; added \"Low Partial Credit — Any work of merit such as identification of a relevant formula.\"; \"High Partial Credit — Correct answer without work shown.\". One point per printed bullet, as on the other Mathematics cards. Marks unchanged.",
+   "set": {
+    "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0). The two circles touch at P(−3, 4). P is on the line joining the two centres.",
+    "rows": [
+     {
+      "id": "maths-2012-ol-p2-project-q4-d-solution-2",
+      "kind": "point",
+      "verbatim": "Low Partial Credit — Any work of merit such as identification of a relevant formula.",
+      "marks": null,
+      "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+     },
+     {
+      "id": "maths-2012-ol-p2-project-q4-d-solution-1",
+      "kind": "point",
+      "verbatim": "High Partial Credit — An almost correct response such as slope of tangent found correctly but fails to finish.",
+      "marks": null,
+      "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+     },
+     {
+      "id": "maths-2012-ol-p2-project-q4-d-solution-3",
+      "kind": "point",
+      "verbatim": "High Partial Credit — Correct answer without work shown.",
+      "marks": null,
+      "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs."
+     }
+    ]
+   }
   }
  },
  "engineering": {
