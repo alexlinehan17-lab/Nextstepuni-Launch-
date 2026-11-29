@@ -495,6 +495,39 @@
       "schemeSha256": "0aafd6dfe0224a50fd53f45934ebb0e32e9241b05ba51c2854e8b712a792a0be",
       "reviewedAt": "2026-11-19",
       "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-ol.json"
+    },
+    "ru-2013-hl-se": {
+      "printedMarks": 30,
+      "schemePages": [
+        10,
+        11
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2013-hl.pdf",
+      "schemeSha256": "b14c59425b38ee71743c5b59b119baad4071759692f069d143abc421b5ac4b6d",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-hl.json"
+    },
+    "ru-2013-hl-gw": {
+      "printedMarks": 40,
+      "schemePages": [
+        12,
+        13
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2013-hl.pdf",
+      "schemeSha256": "b14c59425b38ee71743c5b59b119baad4071759692f069d143abc421b5ac4b6d",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-hl.json"
+    },
+    "ru-2013-hl-ca1": {
+      "printedMarks": 8,
+      "schemePages": [
+        5
+      ],
+      "schemePath": "examiner-reports/russian/schemes/2013-hl.pdf",
+      "schemeSha256": "b14c59425b38ee71743c5b59b119baad4071759692f069d143abc421b5ac4b6d",
+      "reviewedAt": "2026-11-19",
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-hl.json",
+      "treatment": "unprinted-criterion"
     }
   }
 }
