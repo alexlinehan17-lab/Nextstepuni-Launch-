@@ -239,18 +239,19 @@ def join_lines(lines):
     return out
 
 
-def english_column(year, level, item):
+def english_column(year, level, item, line_pages=False):
     """The English column of a bilingual writing page, read WORD by word.
 
     The row reader welds an Irish line and the English line beside it into
     one group when the gutter between them is narrow (2025 Ordinary page 16:
     "In both (a) and (b), write on any four of the" vanished into the Irish),
     so the column is cut at the page's own midline word by word instead.
-    Returns (lines, page) from the item's head to the next item's.
+    Returns (lines, page) from the item's head to the next item's; with
+    line_pages=True, (lines, page, the page each line is printed on).
     """
     P = IP.ItPaper(year, level)
     marked = P.pages.get('C', [])
-    lines, page_of, on = [], None, False
+    lines, page_of, on, at = [], None, False, []
     with IP.pymupdf.open(P.path) as doc:
         for pno in range(marked[0] - 1, doc.page_count) if marked else []:
             page = doc[pno]
@@ -266,12 +267,30 @@ def english_column(year, level, item):
                 if not text or PAGE_FURNITURE.match(text):
                     continue
                 if on and re.match(rf'^{item + 1}\s*\.', text):
-                    return lines, page_of
+                    return (lines, page_of, at) if line_pages else (lines, page_of)
                 if not on and re.match(rf'^{item}\s*\.', text):
                     on, page_of = True, pno + 1
                 if on:
                     lines.append(text.replace('\uf0b7', '•'))
-    return lines, page_of
+                    at.append(pno + 1)
+    return (lines, page_of, at) if line_pages else (lines, page_of)
+
+
+def option_pages(year, level, item, first_page):
+    """{letter: the page its own task is printed on} for a printed choice.
+
+    The Ordinary C1 page prints the choice ("Choose (a) Informal Letter or
+    (b) Dialogue") with the letter task under it, and the dialogue task on
+    the next page (every Ordinary paper 2014-2026): an option's task begins at
+    the LAST line that opens with its letter, before the next question.
+    """
+    col, _page, at = english_column(year, level, item, line_pages=True)
+    out = {}
+    for letter in ('a', 'b'):
+        heads = [at[k] for k, l in enumerate(col) if re.match(rf'^\({letter}\)', l)]
+        out[letter] = heads[-1] if heads else first_page
+        assert out[letter] >= first_page, (year, level, item, letter, out[letter], first_page)
+    return out
 
 
 EN_WORDS = re.compile(r'\b(?:the|and|of|in|to|your|you|any|following|write|choose|answer|'
@@ -526,6 +545,9 @@ def ordinary(year):
         t1 = col[:seen[1]] if len(seen) > 1 else col[:4]
     head = join_lines(t1)
     choice = {'a': head, 'b': head}
+    # Each option's card opens the page its own task is printed on: (b)
+    # Dialogue is on the page after the choice (2014-2026), not on p1.
+    task_page = option_pages(year, 'ol', 1, p1)
     for letter, head, stop in (('a', r'^\(a\)\s*E-mail/Letter', r'^OR$'),
                                ('b', r'^\(b\)\s*Dialogue', r'^Question 2 FORM')):
         i = S.at(head, c0)
@@ -536,8 +558,16 @@ def ordinary(year):
         li = next(k for k, l in enumerate(block) if l.startswith('Language'))
         content = block[ci:li]
         lang = block[li + 1:]
-        rule_at = next(k for k, l in enumerate(lang) if l.startswith('Where marks for content'))
-        rule = flat(' '.join(lang[rule_at:rule_at + 2]))
+        rule_at = next((k for k, l in enumerate(lang) if l.startswith('Where marks for content')), None)
+        if rule_at is None:
+            # 2014 prints the rule once, under (b): "In (a) and (b) where marks
+            # for content and communication are 7 or less, no marks / are
+            # awarded for language".
+            k = S.at(r'^In \(a\) and \(b\) where marks for content', c0)
+            rule = flat(' '.join(S.lines[k:k + 2]))
+            rule_at = next((j for j, l in enumerate(lang) if l.startswith('In (a) and (b) where marks')), len(lang))
+        else:
+            rule = flat(' '.join(lang[rule_at:rule_at + 2]))
         S.check(rule)
         bands = bands_from(lang[:rule_at])
         task = choice.get(letter)
@@ -547,7 +577,8 @@ def ordinary(year):
             criterion('content', 'Content and communication', 16, content),
             criterion('language', re.sub(r'\s+7 marks$', '', block[li].split(':')[0].replace(' 7 marks (2+2+2+1)', '')),
                       7, [block[li]], bands, lower_scale(0, rule, 7))],
-            [S.lines[S.at(r'^Question 1 30 marks', c0)], block[0], rule], '\n'.join(join_lines(task)), p1, 30,
+            [S.lines[S.at(r'^Question 1 30 marks', c0)], block[0], rule], '\n'.join(join_lines(task)),
+            task_page[letter], 30,
             note=S.lines[S.at(r'^Question 1 30 marks', c0)], pages=opages))
     # C2 form-filling: two boxes, each priced by its best N answers
     i2 = S.at(r'^Question 2 FORM-FILLING', c0)

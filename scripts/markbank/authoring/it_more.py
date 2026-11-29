@@ -242,6 +242,16 @@ def options_card(P, S, year, level, section, item, letter, cards):
 # Cards whose rows the reader cannot settle, set here from the printed lines
 # (each piece asserted in the scheme): the review of 20 Nov.
 READING_ROWS = {
+    # 2014 Ordinary B1 2(b) "3 marks (2+1)" over "(i) 4 or 5 hours a day,", the
+    # shorter answer "(Part time/4-5 hours 1 mark)", and "(ii) Working a seven
+    # day rota with time off in lieu": two pieces, 2 and 1.
+    (2014, 'ol', 'B1', 2, 'b'): {
+        'tariff': 'fixed',
+        'rows': [{'id': 'r-1', 'kind': 'point', 'marks': 2, 'verbatim': '(i) 4 or 5 hours a day',
+                  'contextNote': 'The scheme also pays part marks for a shorter answer: “Part time/4-5 hours” 1 mark.'},
+                 {'id': 'r-2', 'kind': 'point', 'marks': 1,
+                  'verbatim': '(ii) Working a seven day rota with time off in lieu'}],
+        'check': ['(b) 3 marks (2+1)', '(Part time/4-5 hours 1 mark)']},
     # 2014 Higher A Q5 "Four points are required 20 marks (5+5+5+5)" over "Any
     # of the following points should be taken into consideration." and six
     # points numbered "1)" to "6)", then "Partial answer 3 marks". The

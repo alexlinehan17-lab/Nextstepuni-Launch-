@@ -453,19 +453,19 @@
     "refsHash": "55377fc06aab0b52"
   },
   "italian": {
-    "cards": 1585,
-    "contentHash": "9b1ce50f89275b7a",
-    "coveragePct": 73.3,
-    "covered": 1663,
+    "cards": 1652,
+    "contentHash": "376f29e96aa928e4",
+    "coveragePct": 76.2,
+    "covered": 1730,
     "excluded": 0,
     "leaves": 2270,
-    "open": 607,
+    "open": 540,
     "orphans": 0,
     "papers": {
       "count": 66,
       "hash": "4f7a342aa9e434bd"
     },
-    "refsHash": "7645e91786838200"
+    "refsHash": "216b36dd070d3528"
   },
   "japanese": {
     "cards": 1941,

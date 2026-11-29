@@ -220,8 +220,12 @@ def section_a_key(year, level):
                     if not spans:
                         continue
                     y = round(line['bbox'][3], 1)
+                    # So may a question's number and a lone letter ("1." and
+                    # "(d)", 2014 Ordinary's key), and nothing else.
                     if (rows and abs(rows[-1][0] - y) < 2
-                            and re.fullmatch(r'\(\s*[a-e]\s*\)', _join(rows[-1][1]))):
+                            and (re.fullmatch(r'\(\s*[a-e]\s*\)', _join(rows[-1][1]))
+                                 or (re.fullmatch(r'\d\s*\.', _join(rows[-1][1]))
+                                     and re.fullmatch(r'\(\s*[a-e]\s*\)', _join(spans))))):
                         rows[-1][1].extend(spans)
                     else:
                         rows.append([y, spans])
@@ -371,6 +375,16 @@ def _sentences(text):
 # Listening asks whose split prices separate answers in the order they are
 # given, not the printed pieces of one answer (review, 20 Nov).
 ORDER_FREE = {(2019, 'hl', 3, 3)}
+
+
+def _combined(subs):
+    """One booklet ask the scheme prices as (a), (b), ...: a stand-in ask whose
+    total is the parts' and whose parts are theirs, in printed order."""
+    faults = [s.fault for s in subs if s.fault]
+    total = sum(s.total for s in subs) if all(s.total for s in subs) else None
+    return type('Combined', (), {'total': total, 'fault': faults[0] if faults else None,
+                                 'parts': [p for s in subs for p in (s.parts or [])],
+                                 'item': subs[0].item, 'subs': subs})()
 
 
 def _line_starts(S):
@@ -589,6 +603,15 @@ def cards(year, level, refuse, row_for, concept_for):
         priced = scheme.get(d, [])
         head = ' '.join(B.dialogues[d]['title'])
         by_item = {a.item: a for a in priced}
+        # One booklet ask the scheme prices in lettered parts, "1. (a) Nursing 3
+        # marks" over "(b) Wednesday 2marks" (2014 Ordinary): one card, its
+        # parts in order. An OVERRIDES entry, where there is one, wins.
+        multi = {}
+        for a in priced:
+            multi.setdefault(a.item, []).append(a)
+        for item, subs in multi.items():
+            if len(subs) > 1 and (year, level, d, item) not in OVERRIDES:
+                by_item[item] = _combined(subs)
         missing = [n for n in sorted(asks) if n not in by_item]
         # Counted by printed number: 2014 Higher Dialogue 3 prices one booklet
         # ask as 5(a) and 5(b), two priced asks under one number.
@@ -640,7 +663,7 @@ def cards(year, level, refuse, row_for, concept_for):
                 confirm_headings(part, text)
             if ask.parts:
                 _repair_bullets(S, ask)
-            ladder = None if (override or not ask.parts) else _ladder_rows(S, ask)
+            ladder = None if (override or not ask.parts or hasattr(ask, 'subs')) else _ladder_rows(S, ask)
             tariff = {'kind': 'fixed'}
             rows = []
             bad = None
@@ -677,7 +700,7 @@ def cards(year, level, refuse, row_for, concept_for):
                         for k, (a, m) in enumerate(zip(part0.answers, part0.split), start=1)]
             elif ladder:
                 rows, tariff = ladder, {'kind': 'questionTotal'}
-            for k, part in enumerate([] if (override or ladder or components)
+            for k, part in enumerate([] if (override or ladder or components or hasattr(ask, 'subs'))
                                      else ask.parts, start=1):
                 row = row_for(part, k, ask, text)
                 if isinstance(row, str):
@@ -686,11 +709,31 @@ def cards(year, level, refuse, row_for, concept_for):
                 for r in (row if isinstance(row, list) else [row]):
                     r.pop('_trimmed', None)
                     rows.append(r)
+            for sub in (ask.subs if hasattr(ask, 'subs') and not override else []):
+                mine = []
+                for k, part in enumerate(sub.parts, start=1):
+                    row = row_for(part, k, sub, text)
+                    if isinstance(row, str):
+                        bad = row
+                        break
+                    for r in (row if isinstance(row, list) else [row]):
+                        r.pop('_trimmed', None)
+                        r['verbatim'] = f'({sub.letter}) — {r["verbatim"]}'
+                        mine.append(r)
+                if bad:
+                    break
+                if mine:
+                    # Each part's shorter answers on that part's own first row.
+                    mine[0]['contextNote'] = (mine[0].get('contextNote', '') + _lesser_notes(S, sub, mine)).strip()
+                rows += mine
+            if hasattr(ask, 'subs') and rows:
+                rows = [dict(r, id=f'r-{k}') for k, r in enumerate(rows, start=1)]
             if bad:
                 refuse(bad, ref, f'{year} {lvl} scheme, Dialogue {d} ask {ask.item}: '
                                  f'{ask.parts[0].notation!r}')
                 continue
-            rows[0]['contextNote'] = (rows[0].get('contextNote', '') + _lesser_notes(S, ask, rows)
+            rows[0]['contextNote'] = (rows[0].get('contextNote', '')
+                                      + ('' if hasattr(ask, 'subs') else _lesser_notes(S, ask, rows))
                                       + (' ' + SCHEME_SLIPS[(year, level, d, n)]
                                          if (year, level, d, n) in SCHEME_SLIPS else '')).strip()
             rows[0]['contextNote'] = (rows[0].get('contextNote', '') +
@@ -832,6 +875,32 @@ OVERRIDES = {
                                   'them (1 mark)”. Judge your two answers against the 3 marks.')},
                  {'kind': 'criterion', 'verbatim': 'He promoted their album/cd/them', 'marks': None},
                  {'kind': 'criterion', 'verbatim': 'He interviewed them', 'marks': None}]},
+    # 2014 Ordinary Dialogue 3 Q2: "(a) 12 2 marks" and "(b) The piano, the
+    # classical guitar and the (electric) guitar 4 mark (2+2)" for "What two
+    # instruments did he become interested in?": any two of the three.
+    (2014, 'ol', 3, 2): {
+        'total': 6,
+        'rows': [{'kind': 'point', 'verbatim': '(a) — 12', 'marks': 2},
+                 {'kind': 'anyN', 'verbatim': 'The answers the scheme accepts in full', 'marks': None,
+                  'group': {'claimMax': 2, 'perOption': 2, 'options': [
+                      'The piano', 'the classical guitar', 'the (electric) guitar']},
+                  'contextNote': ('(b): the scheme prints “The piano, the classical guitar and the (electric) guitar '
+                                  '4 mark (2+2)”.')}]},
+    # 2014 Ordinary Dialogue 1 Q4 "Give two details about the apartment and one
+    # about the area": "Two of 4 marks (2+2)" over the apartment's answers,
+    # then "One of 2 marks" over the area's, inside one block.
+    (2014, 'ol', 1, 4): {
+        'total': 6,
+        'rows': [{'kind': 'anyN', 'verbatim': 'The answers the scheme accepts in full', 'marks': None,
+                  'group': {'claimMax': 2, 'perOption': 2, 'options': [
+                      'It has two bedrooms', 'It has two bathrooms', 'It has a (big) sitting room',
+                      'It has a kitchenette', 'It is big']},
+                  'contextNote': 'The apartment: the scheme prints “Two of 4 marks (2+2)”.'},
+                 {'kind': 'anyN', 'verbatim': 'The answers the scheme accepts in full', 'marks': None,
+                  'group': {'claimMax': 1, 'perOption': 2, 'options': ['A residential area', 'Quiet/not noisy']},
+                  'contextNote': ('The area: the scheme prints “One of 2 marks”, and “Answers from Q2(b) will be '
+                                  'accepted as answers for Q4(iii) if it they have not been mentioned in Q2(b) but '
+                                  'will only carry two marks for a full answer and 1 mark for a partial answer”.')}]},
     (2017, 'hl', 3, 6): {
         'total': 4,
         'rows': [{'kind': 'point', 'verbatim': '(a) — The Centre', 'marks': 1},

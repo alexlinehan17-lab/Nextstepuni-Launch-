@@ -21883,7 +21883,7 @@ export const CARDS: SecCard[] = [
           "label": "SECTION C",
           "title": "Writing",
           "pages": [
-                16
+                17
           ],
           "attribution": "SEC Italian 2015 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "The task as the examination paper prints it."
@@ -22021,6 +22021,2103 @@ export const CARDS: SecCard[] = [
                 19
           ],
           "attribution": "SEC Italian 2015 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task as the examination paper prints it, with the eight sentences to put in order."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-a1-1-a", topicId: "italian-5-3", conceptId: "about-luca-introduction",
+    section: "A", questionRef: "2014 OL Section A1 Q1(a)",
+    questionText: "Give three details about Luca.\n(Introduction & Par.1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian.", group: {"claimMax":3,"perOption":2,"options":["He had a charmed life","He is 31 years old","He is from Aviano","He won Masterchef (America)","He was born in Sydney/Australia","He left Italy ten years ago","His parents are called Ferruccio and Bruna","His parents moved to Australia when they were young","His parents are from Friuli Venezia Giulia","He moved to Italy when he was four","He completed his studies","He left Italy ten years ago"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION A1",
+          "title": "Reading comprehension 1 — answer in English or Irish",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-a1-1-b", topicId: "italian-5-3", conceptId: "jobs-did-past",
+    section: "A", questionRef: "2014 OL Section A1 Q1(b)",
+    questionText: "Mention the three jobs he did in the past.\n(Par. 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Manager” 1 mark.", group: {"claimMax":3,"perOption":3,"options":["Shop assistant (in an electrical shop)","Gardener","Waiter","He worked in a Japanese restaurant","Restaurant manager"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION A1",
+          "title": "Reading comprehension 1 — answer in English or Irish",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-a1-2", topicId: "italian-5-3", conceptId: "ingredients-did-use-win-masterchef-final",
+    section: "A", questionRef: "2014 OL Section A1 Q2",
+    questionText: "Which two ingredients did he use to win the\nMasterchef final?\n(Par. 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “(3+2)”: 3, 2 marks for the first, second and further answers given, in any order.", group: {"claimMax":2,"perOption":3,"perOptionSteps":[3,2],"options":["Tomato","Basil"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION A1",
+          "title": "Reading comprehension 1 — answer in English or Irish",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-a1-3", topicId: "italian-5-3", conceptId: "did-masterchef-experience-make-him-realise",
+    section: "A", questionRef: "2014 OL Section A1 Q3",
+    questionText: "What did the Masterchef experience make\nhim realise?\n(Par. 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "If you are not talented you will not go through to the selection stage. It is important to learn something new every day", marks: 6, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION A1",
+          "title": "Reading comprehension 1 — answer in English or Irish",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-a1-4", topicId: "italian-5-3", conceptId: "cookery-shows-not-very-popular-italy",
+    section: "A", questionRef: "2014 OL Section A1 Q4",
+    questionText: "Cookery shows are not very popular in Italy.\n(Par. 4)\nTick the correct box\nTrue\nFalse",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION A1",
+          "title": "Reading comprehension 1 — answer in English or Irish",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-a1-5", topicId: "italian-5-3", conceptId: "does-luca-say-about-his-mother",
+    section: "A", questionRef: "2014 OL Section A1 Q5",
+    questionText: "What does Luca say about his mother? (Par. 5)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "He used to cook with her when he was young. She is the first person he calls for advice", marks: 4, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION A1",
+          "title": "Reading comprehension 1 — answer in English or Irish",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-a1-6-a", topicId: "italian-5-3", conceptId: "his-plans-future",
+    section: "A", questionRef: "2014 OL Section A1 Q6(a)",
+    questionText: "What are his plans for the future? (Par. 6)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "To open an Italian/Friuliana restaurant in downtown Manhattan", marks: 4, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “To open an Italian restaurant” 3 marks; “To open a restaurant” 2 marks.", permittedMarks: [0,2,3,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION A1",
+          "title": "Reading comprehension 1 — answer in English or Irish",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-a1-6-b", topicId: "italian-5-3", conceptId: "doing-moment",
+    section: "A", questionRef: "2014 OL Section A1 Q6(b)",
+    questionText: "What is he doing at the moment? (Par. 6)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "(i) He gives cookery classes", marks: 2, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Organizing a private dinner” 1 mark.", permittedMarks: [0,1,2] },
+    { id: "r-2", kind: "point", verbatim: "(ii) He organizes private dining experiences", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION A1",
+          "title": "Reading comprehension 1 — answer in English or Irish",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-a2-1", topicId: "italian-5-3", conceptId: "advantages-being-part-voluntary-project",
+    section: "A", questionRef: "2014 OL Section A2 Q1",
+    questionText: "Mention three advantages in being part of a\nvoluntary project.\n(Par. 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “You get to travel the world” 1 mark; “It opens up new opportunities” 1 mark.", group: {"claimMax":3,"perOption":2,"options":["You get to have a alternative type of holiday","You get to have a holiday that is socially useful","You get to exercise responsibility for yourself","You get to get to have an intercultural experience","You get to improve your knowledge of a foreign language","You get to make new friends from all over the world","You learn new skills"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION A2",
+          "title": "Reading comprehension 2 — answer in English or Irish",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-a2-2", topicId: "italian-5-3", conceptId: "about-campolavoro",
+    section: "A", questionRef: "2014 OL Section A2 Q2",
+    questionText: "Give two details about the Campolavoro.\n(Par. 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “It is an international company” 1 mark.", group: {"claimMax":2,"perOption":3,"options":["It is an international (work) camp","It is made up of people who volunteer their help"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION A2",
+          "title": "Reading comprehension 2 — answer in English or Irish",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-a2-3", topicId: "italian-5-3", conceptId: "different-jobs-that-volunteers",
+    section: "A", questionRef: "2014 OL Section A2 Q3",
+    questionText: "Mention three different jobs that volunteers\ndo.\n(Par. 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian.", group: {"claimMax":3,"perOption":2,"options":["Kitchen assistant/hand","Office helper/aid","Babysitting","Cleaning","Give out information/Information service"],"perOptionSteps":[2,2,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION A2",
+          "title": "Reading comprehension 2 — answer in English or Irish",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-a2-4", topicId: "italian-5-3", conceptId: "about-volunteers",
+    section: "A", questionRef: "2014 OL Section A2 Q4",
+    questionText: "Give two details about the volunteers.\n(Par. 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “They come from Europe, there are 100 of them, they come from Italy, they are divided into groups of 25 they are in groups of 25 or less, they can speak English/French/German, they are eighteen years old” 3 marks.", group: {"claimMax":2,"perOption":4,"options":["They mainly come from Europe","There are about 100 of them","Half of them come from Italy","They are divided in groups of 25 or less","They can speak English/French/German","They have to be at least eighteen years old"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION A2",
+          "title": "Reading comprehension 2 — answer in English or Irish",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-a2-5", topicId: "italian-5-3", conceptId: "work-schedule-volunteers",
+    section: "A", questionRef: "2014 OL Section A2 Q5",
+    questionText: "What is the work schedule of the volunteers?\n(Par. 5)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Six-seven hours a day, six days a week", marks: 3, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION A2",
+          "title": "Reading comprehension 2 — answer in English or Irish",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-a2-6", topicId: "italian-5-3", conceptId: "about-accommodation",
+    section: "A", questionRef: "2014 OL Section A2 Q6",
+    questionText: "Give three details about the accommodation.\n(Par. 6)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Youth hostel” 1 mark; “Small” 1 mark.", group: {"claimMax":3,"perOption":2,"options":["Typical (youth) hostel accommodation","Small but comfortable rooms","Bunk-beds","Three or four beds","Communal bathrooms"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION A2",
+          "title": "Reading comprehension 2 — answer in English or Irish",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-a2-7", topicId: "italian-5-3", conceptId: "can-volunteers-free-time-things",
+    section: "A", questionRef: "2014 OL Section A2 Q7",
+    questionText: "What can volunteers do in their free time?\nMention three things.\n(Par. 7)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Go for a walk” 1 mark.", group: {"claimMax":3,"perOption":2,"options":["Group discussions","Games","Walking tours","Football matches","Barbeques","Meeting other volunteers","Evening organised by the camps","Activities organised by the camps"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION A2",
+          "title": "Reading comprehension 2 — answer in English or Irish",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b1-1", topicId: "italian-5-4", conceptId: "information-given-about-job-first-advertisement",
+    section: "B", questionRef: "2014 OL Section B1 Q1",
+    questionText: "What information is given about the job in the\nfirst advertisement. Give two details.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian.", group: {"claimMax":2,"perOption":2,"options":["It is a job in a ticket office","Candidate can be male or female","Hiring will take place between October and December 2014","It requires knowledge of computer packages","It is a fixed term contract until 31/12/15","It involves afternoon and evening work","Candidate can send in their CV by email"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B1",
+          "title": "Publicity piece 1 — answer in English or Irish",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b1-2-a", topicId: "italian-5-4", conceptId: "requirements-job-mentioned-second-advertisement",
+    section: "B", questionRef: "2014 OL Section B1 Q2(a)",
+    questionText: "Give three requirements for the job\nmentioned in the second advertisement.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Have experience” 1 mark.", group: {"claimMax":3,"perOption":2,"options":["Must have at least one years experience (in this sector)","Be of good character","Behave appropriately","Be well dressed / graceful","Be well-spoken","Be polite","Have a foreign language","Be available for work immediately"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B1",
+          "title": "Publicity piece 1 — answer in English or Irish",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b1-2-b", topicId: "italian-5-4", conceptId: "about-working-hours",
+    section: "B", questionRef: "2014 OL Section B1 Q2(b)",
+    questionText: "Give two details about the working\nhours.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "(i) 4 or 5 hours a day", marks: 2, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Part time/4-5 hours” 1 mark.", permittedMarks: [0,1,2] },
+    { id: "r-2", kind: "point", verbatim: "(ii) Working a seven day rota with time off in lieu", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B1",
+          "title": "Publicity piece 1 — answer in English or Irish",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b1-3", topicId: "italian-5-4", conceptId: "third-advertisement-work-being-offered-work",
+    section: "B", questionRef: "2014 OL Section B1 Q3",
+    questionText: "In the third advertisement, the work being\noffered is\nwork in the crèche\nhanding out leaflets\ngiving information at the welcome\ndesk",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Handing out leaflets", marks: 2, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B1",
+          "title": "Publicity piece 1 — answer in English or Irish",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b1-4-a", topicId: "italian-5-4", conceptId: "fourth-advertisement-does-cielo-sereno-sell",
+    section: "B", questionRef: "2014 OL Section B1 Q4(a)",
+    questionText: "In the fourth advertisement, what\ndoes Cielo Sereno sell?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "Sports clothing and equipment", marks: 3, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Clothing and equipment” 2 marks; “Clothing” 1 mark; “Equipment” 1 mark.", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B1",
+          "title": "Publicity piece 1 — answer in English or Irish",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b1-4-b", topicId: "italian-5-4", conceptId: "requirements-job",
+    section: "B", questionRef: "2014 OL Section B1 Q4(b)",
+    questionText: "Mention two requirements for the job.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian.", group: {"claimMax":2,"perOption":2,"options":["Have a (Second Level) qualification","Have a knowledge of English","Have experience in sales","Relate well to people","Have a sunny disposition","Be likeable","Be good at team-work"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B1",
+          "title": "Publicity piece 1 — answer in English or Irish",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b2-1", topicId: "italian-5-4", conceptId: "would-interested-attend-ied-european-institute",
+    section: "B", questionRef: "2014 OL Section B2 Q1",
+    questionText: "What would you be interested in if you\nattend the IED - European Institute of\nDesign? Give full details.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Working in fashion Becoming a designer (Gaining confidence in) Communications", marks: 3, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B2",
+          "title": "Publicity piece 2 — answer in English or Irish",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b2-2", topicId: "italian-5-4", conceptId: "italian-qualifications-tick-correct-box-formazione",
+    section: "B", questionRef: "2014 OL Section B2 Q2",
+    questionText: "The Italian for “qualifications” is:\nTick the correct box\nformazione\ntitoli di studio\ndiscipline",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Titoli di studio", marks: 1, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B2",
+          "title": "Publicity piece 2 — answer in English or Irish",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b2-3", topicId: "italian-5-4", conceptId: "countries-apart-from-italy-where-can",
+    section: "B", questionRef: "2014 OL Section B2 Q3",
+    questionText: "Name the two countries apart from\nItaly, where you can find this Institute.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Spain", marks: 1, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
+    { id: "r-2", kind: "point", verbatim: "Brazil", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B2",
+          "title": "Publicity piece 2 — answer in English or Irish",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b2-4", topicId: "italian-5-4", conceptId: "all-courses-italian-tick-correct-box",
+    section: "B", questionRef: "2014 OL Section B2 Q4",
+    questionText: "All the courses are in Italian.\nTick the correct box\nTrue\nFalse",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B2",
+          "title": "Publicity piece 2 — answer in English or Irish",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b2-5", topicId: "italian-5-4", conceptId: "can-get-place-course",
+    section: "B", questionRef: "2014 OL Section B2 Q5",
+    questionText: "How can you get a place on the course?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "You go through the interview process", marks: 2, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B2",
+          "title": "Publicity piece 2 — answer in English or Irish",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b3-1", topicId: "italian-5-4", conceptId: "four-benefits-spinning",
+    section: "B", questionRef: "2014 OL Section B3 Q1",
+    questionText: "Mention four benefits of spinning.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian.", group: {"claimMax":4,"perOption":1,"options":["You tone-up","You develop your arm muscles","Your heart rate increases","Your breathing improves","You de-stress"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B3",
+          "title": "Publicity piece 3 — answer in English or Irish",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b3-2", topicId: "italian-5-4", conceptId: "should-spinning-classes-reasons",
+    section: "B", questionRef: "2014 OL Section B3 Q2",
+    questionText: "Why should you go to spinning\nclasses? Mention two reasons.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian.", group: {"claimMax":2,"perOption":2,"options":["To lose weight rapidly","To maintain a healthy weight","If you want to do a quick intense workout","If you lack motivation for sport","Answers from Q1 will be accepted as answers for Q2 if it they have not been mentioned in Q1 and vice versa."],"perOptionSteps":[2,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B3",
+          "title": "Publicity piece 3 — answer in English or Irish",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b3-3", topicId: "italian-5-4", conceptId: "when-cycling-open-air-think-could",
+    section: "B", questionRef: "2014 OL Section B3 Q3",
+    questionText: "When you are cycling in the open air,\nyou think you could:\nTick the correct box\nwin the Giro d’Italia\ntake part in the Giro d’Italia\nwin a stage of the Giro d’Italia",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Take part in the Giro d’Italia", marks: 2, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B3",
+          "title": "Publicity piece 3 — answer in English or Irish",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b3-4", topicId: "italian-5-4", conceptId: "can-spinning-frustrating-reasons",
+    section: "B", questionRef: "2014 OL Section B3 Q4",
+    questionText: "Why can spinning be frustrating?\nMention two reasons.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian.", group: {"claimMax":2,"perOption":2,"options":["You cannot admire the landscape","You cannot breathe in fresh air","You are not in contact with nature"],"perOptionSteps":[2,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B3",
+          "title": "Publicity piece 3 — answer in English or Irish",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b4-1", topicId: "italian-5-4", conceptId: "reasons-barcelona-attractive-city-visit",
+    section: "B", questionRef: "2014 OL Section B4 Q1",
+    questionText: "Give two reasons why Barcelona is an\nattractive city to visit.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Great nightlife” 1 mark.", group: {"claimMax":2,"perOption":2,"options":["There is always something to do There are countless free activities in Barcelona","There are a large number of flights into and out of Barcelona","Lots of low cost airlines fly into Barcelona","Barcelona has a lot of discos"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B4",
+          "title": "Publicity piece 4 — answer in English or Irish",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b4-2", topicId: "italian-5-4", conceptId: "about-barcelona-nightcard",
+    section: "B", questionRef: "2014 OL Section B4 Q2",
+    questionText: "Give three details about the Barcelona\nNightCard.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “Entrance into seven discos” 1 mark.", group: {"claimMax":3,"perOption":2,"options":["Developed by Il turisme de Barcelona e la Generalitat","It costs €20","The holder can gain free admission to discos for seven nights","The holder can skip the queues","The holder can have access to the VIP areas"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B4",
+          "title": "Publicity piece 4 — answer in English or Irish",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b4-3", topicId: "italian-5-4", conceptId: "where-can-buy-barcelona-nightcard-places",
+    section: "B", questionRef: "2014 OL Section B4 Q3",
+    questionText: "Where can you buy the Barcelona\nNightCard? Mention three places.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian.", group: {"claimMax":3,"perOption":2,"options":["Hostels","B&B’s","Hotels","Shops","Bars / coffee shops","Bicycle and motorbike rental shops"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B4",
+          "title": "Publicity piece 4 — answer in English or Irish",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b4-4", topicId: "italian-5-4", conceptId: "barcelona-nightcard-only-tourists-tick-correct",
+    section: "B", questionRef: "2014 OL Section B4 Q4",
+    questionText: "The Barcelona NightCard is only for\ntourists.\nTick the correct box\nTrue\nFalse",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B4",
+          "title": "Publicity piece 4 — answer in English or Irish",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b4-5", topicId: "italian-5-4", conceptId: "occasions-can-card-not-used",
+    section: "B", questionRef: "2014 OL Section B4 Q5",
+    questionText: "On what occasions can the card not be\nused? Give two details.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “New Year, Carnevale, San Juan” 1 mark.", group: {"claimMax":2,"perOption":2,"options":["After 2 o’clock in the morning","On special nights (such as New Year, Carnevale, San Juan etc)","When there is a private function being held in the venue"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B4",
+          "title": "Publicity piece 4 — answer in English or Irish",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b5-1", topicId: "italian-5-4", conceptId: "couchsurfing",
+    section: "B", questionRef: "2014 OL Section B5 Q1",
+    questionText: "What is Couchsurfing? Give three details.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also pays part marks for a shorter answer: “It is worldwide project” 1 mark.", group: {"claimMax":3,"perOption":2,"options":["A new way to travel","A project founded some years ago (by Casey Fenton)","A project to put people from different countries in touch with each other.","A low cost type of travel","A Project to advertise availability of a room/bed for someone who is travelling for a few nights"],"perOptionSteps":[2,1,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B5",
+          "title": "Publicity piece 5 — answer in English or Irish",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b5-2", topicId: "italian-5-4", conceptId: "requirements-become-couchsurfer",
+    section: "B", questionRef: "2014 OL Section B5 Q2",
+    questionText: "Mention two requirements to become a\n‘couchsurfer’.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian.", group: {"claimMax":2,"perOption":2,"options":["Must be at least eighteen years old","Register on the site","Create your own profile page"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B5",
+          "title": "Publicity piece 5 — answer in English or Irish",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b5-3", topicId: "italian-5-4", conceptId: "can-couchsurfer-repay-hospitality-offered",
+    section: "B", questionRef: "2014 OL Section B5 Q3",
+    questionText: "How can the “couchsurfer” repay the\nhospitality offered?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "A typical product of your country, a small gift", marks: 4, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B5",
+          "title": "Publicity piece 5 — answer in English or Irish",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-b5-4", topicId: "italian-5-4", conceptId: "europeans-most-enthusiastic-couchsurfers-world-tick",
+    section: "B", questionRef: "2014 OL Section B5 Q4",
+    questionText: "Europeans are the most enthusiastic\n“couchsurfers” in the world.\nTick the correct box\nTrue\nFalse",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "True", marks: 2, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION B5",
+          "title": "Publicity piece 5 — answer in English or Irish",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed material exactly as the examination set it, then answer. The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-la-1", topicId: "italian-3-1", conceptId: "marathon-app-will-provide-information",
+    section: "L", questionRef: "2014 OL Section LA Q1",
+    stem: "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+    questionText: "The marathon app will provide information on\n(a) Marathon events all year round\n(b) Shops where you can buy sports gear\n(c) How to get to the event\n(d) Accommodation and places of interest",
+    questionChoices: ["Marathon events all year round","Shops where you can buy sports gear","How to get to the event","Accommodation and places of interest"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "1. (d)", marks: 3, contextNote: "The scheme accepts option (d) only." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Section A — Question 1",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-la-2", topicId: "italian-3-1", conceptId: "fire-broke-out",
+    section: "L", questionRef: "2014 OL Section LA Q2",
+    stem: "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+    questionText: "The fire broke out\n(a) On the first floor\n(b) On the second floor\n(c) On the ground floor\n(d) On the top floor",
+    questionChoices: ["On the first floor","On the second floor","On the ground floor","On the top floor"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "2. (d)", marks: 3, contextNote: "The scheme accepts option (d) only." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Section A — Question 2",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-la-3", topicId: "italian-3-1", conceptId: "with-euro-can-have",
+    section: "L", questionRef: "2014 OL Section LA Q3",
+    stem: "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+    questionText: "With 10 euro you can have\n(a) Access to music events\n(b) Food and drink\n(c) Cookery classes\n(d) Access to a beach resort",
+    questionChoices: ["Access to music events","Food and drink","Cookery classes","Access to a beach resort"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "3. (b)", marks: 3, contextNote: "The scheme accepts option (b) only." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Section A — Question 3",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-la-4", topicId: "italian-3-1", conceptId: "according-study-main-reason-work-related",
+    section: "L", questionRef: "2014 OL Section LA Q4",
+    stem: "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+    questionText: "According to the study, the main reason for work related stress is\n(a) Work load and working hours\n(b) Anxiety\n(c) Job insecurity\n(d) Low pay",
+    questionChoices: ["Work load and working hours","Anxiety","Job insecurity","Low pay"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "4. (a)", marks: 3, contextNote: "The scheme accepts option (a) only." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Section A — Question 4",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-la-5", topicId: "italian-3-1", conceptId: "temperatures-will-cooling-down",
+    section: "L", questionRef: "2014 OL Section LA Q5",
+    stem: "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+    questionText: "Temperatures will be cooling down\n(a) Tomorrow\n(b) Between Tuesday and Wednesday\n(c) From Thursday\n(d) Next week",
+    questionChoices: ["Tomorrow","Between Tuesday and Wednesday","From Thursday","Next week"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "5. (c)", marks: 3, contextNote: "The scheme accepts option (c) only." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Section A — Question 5",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-la-6", topicId: "italian-3-1", conceptId: "buy-copy-celluloide-can",
+    section: "L", questionRef: "2014 OL Section LA Q6",
+    stem: "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+    questionText: "If you buy a copy of Celluloide you can\n(a) Get a free cinema ticket\n(b) Read the latest interview by Sorrentino\n(c) Get a discount to travel to Sorrento\n(d) Receive a free DVD of the latest film of Sorrentino",
+    questionChoices: ["Get a free cinema ticket","Read the latest interview by Sorrentino","Get a discount to travel to Sorrento","Receive a free DVD of the latest film of Sorrentino"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "6. (a)", marks: 3, contextNote: "The scheme accepts option (a) only." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Section A — Question 6",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-la-7", topicId: "italian-3-1", conceptId: "deadline-submitting-campaign-video",
+    section: "L", questionRef: "2014 OL Section LA Q7",
+    stem: "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+    questionText: "The deadline for submitting the campaign video is\n(a) 31st March\n(b) The beginning of May\n(c) 31st May\n(d) The beginning of August",
+    questionChoices: ["31st March","The beginning of May","31st May","The beginning of August"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "7. (c)", marks: 3, contextNote: "The scheme accepts option (c) only." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Section A — Question 7",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-la-8", topicId: "italian-3-1", conceptId: "person-with-most-interesting-project-will",
+    section: "L", questionRef: "2014 OL Section LA Q8",
+    stem: "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+    questionText: "The person with the most interesting project will be awarded\n(a) A round the world trip\n(b) A scholarship\n(c) A career promotion\n(d) A grant to open a new business",
+    questionChoices: ["A round the world trip","A scholarship","A career promotion","A grant to open a new business"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "8. (b)", marks: 3, contextNote: "The scheme accepts option (b) only." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Section A — Question 8",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-lb1-1", topicId: "italian-3-0", conceptId: "elena-going-study-turin-when-her",
+    section: "L", questionRef: "2014 OL Section LB1 Q1",
+    stem: "Dialogue 1. Conversation between Elena and Marisa. ",
+    questionText: "What is Elena going to study in Turin? (b) When do her classes begin?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(a) — Nursing", marks: 3, contextNote: "Answer in English or Irish." },
+    { id: "r-2", kind: "point", verbatim: "(b) — Wednesday", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 1 — Question 1",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 1 · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-lb1-2", topicId: "italian-3-0", conceptId: "much-rent-does-elena-pay-about",
+    section: "L", questionRef: "2014 OL Section LB1 Q2",
+    stem: "Dialogue 1. Conversation between Elena and Marisa. ",
+    questionText: "How much rent does Elena pay? (b) Give one detail about the apartment location.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(a) — €150", marks: 2, contextNote: "Answer in English or Irish." },
+    { id: "r-2", kind: "anyN", verbatim: "(b) — The answers the scheme accepts in full", marks: null, contextNote: "The scheme also prints, for shorter answers: “(Close to the hospital 1 mark)”.", group: {"claimMax":1,"perOption":3,"options":["Less than 10 minutes from the hospital (by bicycle)","Near the shopping centre"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 1 — Question 2",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 1 · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-lb1-3", topicId: "italian-3-0", conceptId: "does-elena-say-about-her-roommate",
+    section: "L", questionRef: "2014 OL Section LB1 Q3",
+    stem: "Dialogue 1. Conversation between Elena and Marisa. ",
+    questionText: "What does Elena say about her roommate? Give two details.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Answer in English or Irish.", group: {"claimMax":2,"perOption":2,"options":["Her name is Ilaria","She is quiet","She is studying (Forestry)","She goes home every weekend","She has a boyfriend","She works as an (Alpine) Guide (at the weekend)"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 1 — Question 3",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 1 · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-lb1-4", topicId: "italian-3-0", conceptId: "about-apartment-about-area",
+    section: "L", questionRef: "2014 OL Section LB1 Q4",
+    stem: "Dialogue 1. Conversation between Elena and Marisa. ",
+    questionText: "Give two details about the apartment and one about the area.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The apartment: the scheme prints “Two of 4 marks (2+2)”. Answer in English or Irish.", group: {"claimMax":2,"perOption":2,"options":["It has two bedrooms","It has two bathrooms","It has a (big) sitting room","It has a kitchenette","It is big"]} },
+    { id: "r-2", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The area: the scheme prints “One of 2 marks”, and “Answers from Q2(b) will be accepted as answers for Q4(iii) if it they have not been mentioned in Q2(b) but will only carry two marks for a full answer and 1 mark for a partial answer”.", group: {"claimMax":1,"perOption":2,"options":["A residential area","Quiet/not noisy"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 1 — Question 4",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 1 · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-lb2-1", topicId: "italian-3-0", conceptId: "many-times-did-lidia-fail-her",
+    section: "L", questionRef: "2014 OL Section LB2 Q1",
+    stem: "Dialogue 2. Conversation between Lidia and Paolo. ",
+    questionText: "How many times did Lidia fail her driving test? (b) What part of the test did Lidia fail?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(a) — Twice", marks: 2, contextNote: "Answer in English or Irish." },
+    { id: "r-2", kind: "point", verbatim: "(b) — Parking", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 2 — Question 1",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 2 · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-lb2-2", topicId: "italian-3-0", conceptId: "long-does-lidia-have-wait-repeat",
+    section: "L", questionRef: "2014 OL Section LB2 Q2",
+    stem: "Dialogue 2. Conversation between Lidia and Paolo. ",
+    questionText: "How long does Lidia have to wait to repeat her driving test? (b) When did she start preparing the theory test?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(a) — At least six weeks", marks: 3, contextNote: "Answer in English or Irish." },
+    { id: "r-2", kind: "point", verbatim: "(b) — Nine months ago", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 2 — Question 2",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 2 · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-lb2-3", topicId: "italian-3-0", conceptId: "lidia-parents-not-able-help-her",
+    section: "L", questionRef: "2014 OL Section LB2 Q3",
+    stem: "Dialogue 2. Conversation between Lidia and Paolo. ",
+    questionText: "Why are Lidia’s parents not able to help her? (b) What happened to her sister’s car?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(a) — They are very busy at work", marks: 3, contextNote: "Answer in English or Irish." },
+    { id: "r-2", kind: "point", verbatim: "(b) — Lidia scraped it/ It was stolen", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 2 — Question 3",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 2 · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-lb2-4", topicId: "italian-3-0", conceptId: "will-lidia-father-able-help-her",
+    section: "L", questionRef: "2014 OL Section LB2 Q4",
+    stem: "Dialogue 2. Conversation between Lidia and Paolo. ",
+    questionText: "Why will Lidia’s father be able to help her more from next week?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "He will have more free time, he will be back from having worked abroad", marks: 4, contextNote: "Answer in English or Irish." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 2 — Question 4",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 2 · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-lb3-1", topicId: "italian-3-0", conceptId: "year-simone-born-about-his-family",
+    section: "L", questionRef: "2014 OL Section LB3 Q1",
+    stem: "Dialogue 3. Interview with Simone Verdi. ",
+    questionText: "In what year was Simone born? (b) Give one detail about his family.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(a) — 1990", marks: 3, contextNote: "Answer in English or Irish." },
+    { id: "r-2", kind: "anyN", verbatim: "(b) — The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":3,"options":["They were not very musical","They were bookworms","His parents loved reading","Their TV and radio were (almost) always off"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 3 — Question 1",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 3 · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-lb3-2", topicId: "italian-3-0", conceptId: "age-did-become-interested-music-instruments",
+    section: "L", questionRef: "2014 OL Section LB3 Q2",
+    stem: "Dialogue 3. Interview with Simone Verdi. ",
+    questionText: "At what age did he become interested in music? (b) What two instruments did he become interested in?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(a) — 12", marks: 2, contextNote: "Answer in English or Irish." },
+    { id: "r-2", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "(b): the scheme prints “The piano, the classical guitar and the (electric) guitar 4 mark (2+2)”.", group: {"claimMax":2,"perOption":2,"options":["The piano","the classical guitar","the (electric) guitar"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 3 — Question 2",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 3 · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-lb3-3", topicId: "italian-3-0", conceptId: "problems-did-band-have-when-first",
+    section: "L", questionRef: "2014 OL Section LB3 Q3",
+    stem: "Dialogue 3. Interview with Simone Verdi. ",
+    questionText: "What problems did the band have when they first started? Give one detail.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Answer in English or Irish.", group: {"claimMax":1,"perOption":3,"options":["They practised in his garage/ They had very little money/ The neighbours complained (because of the noise)"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 3 — Question 3",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 3 · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-lb3-4", topicId: "italian-3-0", conceptId: "simone-dream",
+    section: "L", questionRef: "2014 OL Section LB3 Q4",
+    stem: "Dialogue 3. Interview with Simone Verdi. ",
+    questionText: "What was Simone’s dream? Give two details.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(i) To live the music dream", marks: 3, contextNote: "Answer in English or Irish." },
+    { id: "r-2", kind: "point", verbatim: "(ii) To become famous", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 3 — Question 4",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 3 · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-lb3-5", topicId: "italian-3-0", conceptId: "did-simone-parents-initially-think-doing",
+    section: "L", questionRef: "2014 OL Section LB3 Q5",
+    stem: "Dialogue 3. Interview with Simone Verdi. ",
+    questionText: "What did Simone’s parents initially think of what he was doing?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The scheme also prints, for shorter answers: “(They were worried 2 marks)”. Answer in English or Irish.", group: {"claimMax":2,"perOption":3,"options":["They were worried he would give up his studies","And that he would not have a steady job"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 3 — Question 5",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 3 · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-lb3-6", topicId: "italian-3-0", conceptId: "often-did-simone-band-play-when",
+    section: "L", questionRef: "2014 OL Section LB3 Q6",
+    stem: "Dialogue 3. Interview with Simone Verdi. ",
+    questionText: "How often did Simone’s band play when they became better known?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Every weekend/ at weekends", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(Every week 1 mark)”. Answer in English or Irish." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 3 — Question 6",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 3 · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-lb3-7", topicId: "italian-3-0", conceptId: "where-did-linus-first-hear-simone",
+    section: "L", questionRef: "2014 OL Section LB3 Q7",
+    stem: "Dialogue 3. Interview with Simone Verdi. ",
+    questionText: "Where did DJ Linus first hear Simone’s band?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "At a (Mediterranean) music festival", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(At a festival 2 marks)”. Answer in English or Irish." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 3 — Question 7",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 3 · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-lb3-8", topicId: "italian-3-0", conceptId: "songs-about",
+    section: "L", questionRef: "2014 OL Section LB3 Q8",
+    stem: "Dialogue 3. Interview with Simone Verdi. ",
+    questionText: "What are the songs about? Give two details.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Answer in English or Irish.", group: {"claimMax":2,"perOption":3,"options":["Love","Friendship","Journeys","Social injustices"],"perOptionSteps":[3,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 3 — Question 8",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 3 · listening",
+          "title": "2014 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2014/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2014 Ordinary Level, pp.18-19 — © State Examinations Commission.",
+    id: "it-2014-ol-c-1-a", topicId: "italian-6-3", conceptId: "1-informal-writing-30-marks-choose-a-informal-le",
+    section: "C", questionRef: "2014 OL Section C Q1(a)",
+    questionText: "1. Informal Writing (30 marks)\nChoose (a) Informal Letter or\n(b) Dialogue",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "Question 1 30 marks",
+                "(a) E-mail/Letter",
+                "In (a) and (b) where marks for content and communication are 7 or less, no marks are awarded for language"
+          ],
+          "criteria": [
+                {
+                      "id": "format",
+                      "label": "Beginning, opening greeting, closing formula, ending 7 marks (2+2+2+1)",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": [
+                            "Beginning, opening greeting, closing formula, ending 7 marks (2+2+2+1)"
+                      ]
+                },
+                {
+                      "id": "content",
+                      "label": "Content and communication",
+                      "maxMarks": 16,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],
+                      "guidance": [
+                            "Content and communication: 16 marks",
+                            "(4+4+8)",
+                            "The following points to be covered",
+                            "1. Which course would you like to attend in September",
+                            "2. Which part- time job would you like to find",
+                            "3. How you are going to spend you holidays (eg. go to Italy, go to the",
+                            "seaside, sunbathe, go sightseeing etc)"
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": [
+                            "Language: 7 marks"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "0 – 2",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "Most verbs incorrect, no correct agreements, many spelling mistakes"
+                                  ]
+                            },
+                            {
+                                  "label": "3 – 5",
+                                  "marks": [3,4,5],
+                                  "guidance": [
+                                        "Few verbs wrong, some correct agreements, not too many mistakes"
+                                  ]
+                            },
+                            {
+                                  "label": "6 – 7",
+                                  "marks": [6,7],
+                                  "guidance": [
+                                        "Few mistakes, many correct agreements, very good accuracy."
+                                  ]
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Lower",
+                            "maxMarks": 0,
+                            "permittedMarks": [0],
+                            "bands": [],
+                            "contentCriteria": [
+                                  "content"
+                            ],
+                            "contentAtMost": 7,
+                            "rule": "In (a) and (b) where marks for content and communication are 7 or less, no marks are awarded for language"
+                      }
+                }
+          ],
+          "markingGuideNote": "Question 1 30 marks"
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION C",
+          "title": "Writing",
+          "pages": [
+                16
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task as the examination paper prints it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2014 Ordinary Level, pp.18-19 — © State Examinations Commission.",
+    id: "it-2014-ol-c-1-b", topicId: "italian-6-3", conceptId: "1-informal-writing-30-marks-choose-a-informal-le",
+    section: "C", questionRef: "2014 OL Section C Q1(b)",
+    questionText: "1. Informal Writing (30 marks)\nChoose (a) Informal Letter or\n(b) Dialogue",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "Question 1 30 marks",
+                "(b) Dialogue 30 marks",
+                "In (a) and (b) where marks for content and communication are 7 or less, no marks are awarded for language"
+          ],
+          "criteria": [
+                {
+                      "id": "format",
+                      "label": "Dialogue format, beginning, closing formula, ending 7 marks (2+2+2+1)",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": [
+                            "Dialogue format, beginning, closing formula, ending 7 marks (2+2+2+1)"
+                      ]
+                },
+                {
+                      "id": "content",
+                      "label": "Content and communication",
+                      "maxMarks": 16,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],
+                      "guidance": [
+                            "Content and communication: 16 marks",
+                            "(4+3+2+7)",
+                            "The following points to be covered",
+                            "Tell your Roman friend that",
+                            "1. You will be doing a two week Italian course in Rome",
+                            "2. You want to spend a week-end with him/her",
+                            "3. Ask if you can you stay with him/her for that weekend",
+                            "4. You want to see the famous sights in Rome and you want to have",
+                            "dinner in a typical Roman restaurant"
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language and conversational expressions",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": [
+                            "Language and conversational expressions 7 marks"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "0 – 2",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "Most verbs incorrect, few correct agreements, many spelling mistakes"
+                                  ]
+                            },
+                            {
+                                  "label": "3 – 5",
+                                  "marks": [3,4,5],
+                                  "guidance": [
+                                        "Few verbs wrong, some correct agreements, not too many mistakes"
+                                  ]
+                            },
+                            {
+                                  "label": "6 -7",
+                                  "marks": [6,7],
+                                  "guidance": [
+                                        "Few mistakes, many correct agreements, very good accuracy"
+                                  ]
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Lower",
+                            "maxMarks": 0,
+                            "permittedMarks": [0],
+                            "bands": [],
+                            "contentCriteria": [
+                                  "content"
+                            ],
+                            "contentAtMost": 7,
+                            "rule": "In (a) and (b) where marks for content and communication are 7 or less, no marks are awarded for language"
+                      }
+                }
+          ],
+          "markingGuideNote": "Question 1 30 marks"
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION C",
+          "title": "Writing",
+          "pages": [
+                17
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task as the examination paper prints it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2014 Ordinary Level, pp.18-19 — © State Examinations Commission.",
+    id: "it-2014-ol-c-2", topicId: "italian-6-4", conceptId: "fill-in-the-form-below-in-italian",
+    section: "C", questionRef: "2014 OL Section C Q2",
+    questionText: "Fill in the form below in Italian.",
+    totalMarks: 22,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "Question 2 FORM-FILLING 22 marks"
+          ],
+          "criteria": [
+                {
+                      "id": "field-nome",
+                      "label": "Nome",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Nome 1 mark"
+                      ]
+                },
+                {
+                      "id": "field-cognome",
+                      "label": "Cognome",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Cognome 1 mark"
+                      ]
+                },
+                {
+                      "id": "field-data-e-luogo-di-nascita",
+                      "label": "Data e luogo di nascita",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [
+                            "Data e luogo di nascita 4 marks (2+2)"
+                      ]
+                },
+                {
+                      "id": "field-indirizzo-di-posta-elettronica",
+                      "label": "Indirizzo di posta elettronica",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Indirizzo di posta elettronica 1 marks"
+                      ]
+                },
+                {
+                      "id": "field-quante-volte-vai-al-cinema-al-mese",
+                      "label": "Quante volte vai al cinema al mese?",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Quante volte vai al cinema al mese? 1 mark"
+                      ]
+                },
+                {
+                      "id": "field-pratichi-uno-sport",
+                      "label": "Pratichi uno sport?",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Pratichi uno sport? 1 mark"
+                      ]
+                },
+                {
+                      "id": "field-quale",
+                      "label": "Quale?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "Quale? 2 marks"
+                      ]
+                },
+                {
+                      "id": "field-ti-piace-usare-internet",
+                      "label": "Ti piace usare Internet?",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Ti piace usare Internet? 1 mark"
+                      ]
+                },
+                {
+                      "id": "field-perch",
+                      "label": "Perché?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [
+                            "Perché? 4 marks (2+1+1)"
+                      ]
+                },
+                {
+                      "id": "field-cosa-fai-quando-sei-con-i-tuoi-amici",
+                      "label": "Cosa fai quando sei con i tuoi amici?",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [
+                            "Cosa fai quando sei con i tuoi amici? 6 marks (2+2+2)"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Question 2 FORM-FILLING 22 marks"
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION C",
+          "title": "Writing",
+          "pages": [
+                18
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task as the examination paper prints it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2014, level: "ordinary",
+    paperFileid: "LC013GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2014 Ordinary Level — © State Examinations Commission.",
+    id: "it-2014-ol-c-3", topicId: "italian-6-5", conceptId: "the-school-trip-below-are-the-instructions-and-t",
+    section: "C", questionRef: "2014 OL Section C Q3",
+    questionText: "The School Trip\nBelow are the instructions and the details of your school trip.\nWrite the sequence of events in the correct order.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The scheme prints the order line by line; each line in its place is one mark.", group: {"claimMax":8,"perOption":1,"options":["1. Punto di ritrovo davanti il cancello della scuola alle 9:15.","2. Sistemazione in autobus e partenza prevista per le 10.","3. Durata del viaggio 2 ore; arrivo a mezzogiorno e inizio escursione guidata della Riserva naturale di Torre Salsa.","4. Pausa pranzo- pranzo al sacco nell’area pic-nic della Riserva.","5. Nel primo pomeriggio, breve briefing informativo e subito dopo discesa rafting nel fiume Platani.","6. Verso le 16:30 doccia e cambio vestiti.","7. Inizio viaggio di ritorno, dopo la prima ora di viaggio, sosta e pausa merenda di 40 minuti","8. Rientro a casa previsto per le 21."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION C",
+          "title": "Writing",
+          "pages": [
+                19
+          ],
+          "attribution": "SEC Italian 2014 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "The task as the examination paper prints it, with the eight sentences to put in order."
     },
   } as SecCard,
