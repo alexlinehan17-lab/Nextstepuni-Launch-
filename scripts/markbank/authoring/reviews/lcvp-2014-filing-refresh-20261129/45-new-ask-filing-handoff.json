@@ -1,0 +1,822 @@
+{
+  "recordedAt": "2026-11-19T18:50:21.929725+00:00",
+  "status": "Review-only new-ask handoff, not canonical filings",
+  "newAsks": 45,
+  "existing518FilingsUntouched": true,
+  "internalTopicIdsUntouched": true,
+  "canonicalFilingWritten": false,
+  "sourceCardSha256": "ec9b66c7f8df202949e864e01908503a43b94be73d5b5681b825fb60e6c30df6",
+  "inputs": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-release/first-reader-filings.json",
+      "sha256": "41cf089f2f4e34a1b8a7e1b3c103d3fee582711293c8a7830b903f3d560e0895"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-release/filing-comparison.json",
+      "sha256": "169e3cdcf3b8b0e9f4ac2d8d62417e47500f36861294fdfeb9e3b5de7cfd08fd"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-release/45-split-filing-comparison.json",
+      "sha256": "7e0c9d9f3465f714365a8f32a8215dd3adf6cb9dcad38852c1e8365ef2c9d356"
+    }
+  ],
+  "counts": {
+    "first-source-reading-recorded": 20,
+    "third-reader-required": 10,
+    "two-independent-readers-agree": 15
+  },
+  "items": [
+    {
+      "cardId": "lcvp-2014-cl-a1",
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "secondHeadingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "status": "two-independent-readers-agree",
+      "reason": "Answer depends on the audiovisual enterprise sequence.",
+      "secondReason": "Identifies the competition named in the recording.",
+      "evidence": "filing-comparison.json",
+      "questionText": "What competition has Aoife and her classmates entered?",
+      "questionRef": "2014 CL Section A Q1",
+      "marks": 2,
+      "internalTopicId": "lcvp-link-modules-1-3",
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-a2",
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "secondHeadingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "status": "two-independent-readers-agree",
+      "reason": "Answer depends on the audiovisual enterprise sequence.",
+      "secondReason": "Retrieves the class’s stated reasons for consulting previous participants.",
+      "evidence": "filing-comparison.json",
+      "questionText": "Explain why Aoife’s class decided to speak to the students who entered the competition last year.",
+      "questionRef": "2014 CL Section A Q2",
+      "marks": 2,
+      "internalTopicId": "lcvp-link-modules-1-3",
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-a3",
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "secondHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "status": "third-reader-required",
+      "reason": "Answer depends on the audiovisual enterprise sequence.",
+      "secondReason": "Preparation and rehearsal of a presentation test communication skills.",
+      "evidence": "filing-comparison.json",
+      "questionText": "Describe how Aoife prepared for the presentation.",
+      "questionRef": "2014 CL Section A Q3",
+      "marks": 2,
+      "internalTopicId": "lcvp-link-modules-1-0",
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-a4",
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "secondHeadingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "status": "third-reader-required",
+      "reason": "Answer depends on the audiovisual enterprise sequence.",
+      "secondReason": "Explains financing and resources for the class’s enterprise activity.",
+      "evidence": "filing-comparison.json",
+      "questionText": "Outline how the class intends to successfully complete such a costly project.",
+      "questionRef": "2014 CL Section A Q4",
+      "marks": 4,
+      "internalTopicId": "lcvp-link-modules-1-3",
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-a5",
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "secondHeadingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "status": "third-reader-required",
+      "reason": "Answer depends on the audiovisual enterprise sequence.",
+      "secondReason": "Applies customer targeting and promotion to the class charity shop.",
+      "evidence": "filing-comparison.json",
+      "questionText": "Explain how the class can ensure that their charity shop appeals to teenagers and young people.",
+      "questionRef": "2014 CL Section A Q5",
+      "marks": 4,
+      "internalTopicId": "lcvp-link-modules-1-3",
+      "sourcePages": [
+        4,
+        5
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-a6",
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "secondHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "status": "third-reader-required",
+      "reason": "Answer depends on the audiovisual enterprise sequence.",
+      "secondReason": "Explicitly identifies planning skills demonstrated by the class.",
+      "evidence": "filing-comparison.json",
+      "questionText": "Describe two planning skills demonstrated by Aoife and her classmates.",
+      "questionRef": "2014 CL Section A Q6",
+      "marks": 4,
+      "internalTopicId": "lcvp-link-modules-1-0",
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-a7",
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "secondHeadingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "status": "two-independent-readers-agree",
+      "reason": "Answer depends on the audiovisual enterprise sequence.",
+      "secondReason": "Retrieves judges’ reactions from the recording.",
+      "evidence": "filing-comparison.json",
+      "questionText": "How did the judges react to Aoife’s presentation?",
+      "questionRef": "2014 CL Section A Q7",
+      "marks": 6,
+      "internalTopicId": "lcvp-link-modules-1-0",
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-a8",
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "secondHeadingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "status": "third-reader-required",
+      "reason": "Answer depends on the audiovisual enterprise sequence.",
+      "secondReason": "Evaluates the class’s completed project against objectives and feedback.",
+      "evidence": "filing-comparison.json",
+      "questionText": "Describe how the project should be evaluated by the class.",
+      "questionRef": "2014 CL Section A Q8",
+      "marks": 6,
+      "internalTopicId": "lcvp-link-modules-1-3",
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-b1",
+      "headingIds": [
+        "link-modules-common-case-study"
+      ],
+      "secondHeadingIds": [
+        "link-modules-common-case-study"
+      ],
+      "status": "two-independent-readers-agree",
+      "reason": "Answer applies the printed Corobawn case study.",
+      "secondReason": "Retrieves varied visitor attractions, including family, from the case.",
+      "evidence": "filing-comparison.json",
+      "questionText": "Outline three reasons why visitors might come to Corobawn.",
+      "questionRef": "2014 CL Section B Q1",
+      "marks": 6,
+      "internalTopicId": "lcvp-link-modules-1-1",
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-b2i",
+      "headingIds": [
+        "link-modules-common-case-study"
+      ],
+      "secondHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "status": "third-reader-required",
+      "reason": "Answer applies the printed Corobawn case study.",
+      "secondReason": "Explains market research benefits for planning and decision making.",
+      "evidence": "filing-comparison.json",
+      "questionText": "Explain why the festival committee decided to carry out a survey of visitors to the town in 2013.",
+      "questionRef": "2014 CL Section B Q2(i)",
+      "marks": 8,
+      "internalTopicId": "lcvp-link-modules-1-3",
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-b2ii",
+      "headingIds": [
+        "link-modules-common-case-study"
+      ],
+      "secondHeadingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "third-reader-required",
+      "reason": "Answer applies the printed Corobawn case study.",
+      "secondReason": "Explains promotion methods for local businesses.",
+      "evidence": "filing-comparison.json",
+      "questionText": "Outline how local businesses in Corobawn could promote themselves.",
+      "questionRef": "2014 CL Section B Q2(ii)",
+      "marks": 4,
+      "internalTopicId": "lcvp-link-modules-1-1",
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-b3i",
+      "headingIds": [
+        "link-modules-common-case-study"
+      ],
+      "secondHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "status": "third-reader-required",
+      "reason": "Answer applies the printed Corobawn case study.",
+      "secondReason": "Applies meeting preparation, leadership, and teamwork skills.",
+      "evidence": "filing-comparison.json",
+      "questionText": "Explain how the Corobawn festival committee can ensure that meetings are effective.",
+      "questionRef": "2014 CL Section B Q3(i)",
+      "marks": 8,
+      "internalTopicId": "lcvp-link-modules-1-0",
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-b3ii",
+      "headingIds": [
+        "link-modules-common-case-study"
+      ],
+      "secondHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "status": "third-reader-required",
+      "reason": "Answer applies the printed Corobawn case study.",
+      "secondReason": "Applies conflict resolution and decision making skills.",
+      "evidence": "filing-comparison.json",
+      "questionText": "Outline the methods the Corobawn festival committee could use to resolve the conflict which has arisen.",
+      "questionRef": "2014 CL Section B Q3(ii)",
+      "marks": 4,
+      "internalTopicId": "lcvp-link-modules-1-0",
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c1a",
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "Name the career you investigated as part of your LCVP Link Modules.",
+      "questionRef": "2014 CL Section C Q1(a)",
+      "marks": 1,
+      "internalTopicId": "lcvp-link-modules-0-2",
+      "sourcePages": [
+        14
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c1b",
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "As part of your Career Investigation you interviewed a person working in this career area. Explain how you prepared for this interview.",
+      "questionRef": "2014 CL Section C Q1(b)",
+      "marks": 6,
+      "internalTopicId": "lcvp-link-modules-0-2",
+      "sourcePages": [
+        14
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c1c",
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "status": "two-independent-readers-agree",
+      "reason": "The two asks select relevant qualities/skills for the investigated career, then explain their relevance to that same career.",
+      "secondReason": "Identifies skills required for the chosen investigated career.",
+      "evidence": "45-split-filing-comparison.json",
+      "questionText": "State three qualities/skills relevant to this career.",
+      "questionRef": "2014 CL Section C Q1(c)",
+      "marks": 3,
+      "internalTopicId": "lcvp-link-modules-0-2",
+      "sourcePages": [
+        15
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c1c-2",
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "status": "two-independent-readers-agree",
+      "reason": "The two asks select relevant qualities/skills for the investigated career, then explain their relevance to that same career.",
+      "secondReason": "Explains skills against the requirements of that career.",
+      "evidence": "45-split-filing-comparison.json",
+      "questionText": "Explain the reasons why these qualities/skills are relevant to this career.",
+      "questionRef": "2014 CL Section C Q1(c) — relevance of qualities/skills",
+      "marks": 6,
+      "internalTopicId": "lcvp-link-modules-0-2",
+      "sourcePages": [
+        15
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c1d",
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "Evaluate the different methods of research used in your Career Investigation.",
+      "questionRef": "2014 CL Section C Q1(d)",
+      "marks": 9,
+      "internalTopicId": "lcvp-link-modules-0-2",
+      "sourcePages": [
+        16
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c2a",
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "two-independent-readers-agree",
+      "reason": "Naming and outlining the work of the business visited are both about the local business investigation.",
+      "secondReason": "Names the local business studied through the class visit.",
+      "evidence": "45-split-filing-comparison.json",
+      "questionText": "Name the business your LCVP class visited.",
+      "questionRef": "2014 CL Section C Q2(a)",
+      "marks": 1,
+      "internalTopicId": "lcvp-link-modules-1-1",
+      "sourcePages": [
+        17
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c2a-2",
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "two-independent-readers-agree",
+      "reason": "Naming and outlining the work of the business visited are both about the local business investigation.",
+      "secondReason": "Describes the visited business and its work.",
+      "evidence": "45-split-filing-comparison.json",
+      "questionText": "Outline the type of work carried out by this business.",
+      "questionRef": "2014 CL Section C Q2(a) — type of work",
+      "marks": 1,
+      "internalTopicId": "lcvp-link-modules-1-1",
+      "sourcePages": [
+        17
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c2b",
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "Outline the benefits to an LCVP class of visiting a local business.",
+      "questionRef": "2014 CL Section C Q2(b)",
+      "marks": 6,
+      "internalTopicId": "lcvp-link-modules-1-1",
+      "sourcePages": [
+        17
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c2c",
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "two-independent-readers-agree",
+      "reason": "The asks connect the selected Leaving Certificate subjects to organising the same business visit, an explicit part of the local-business investigation.",
+      "secondReason": "Names subjects used to investigate a visited local business.",
+      "evidence": "45-split-filing-comparison.json",
+      "questionText": "Name three Leaving Certificate subjects, other than the Link Modules, which you are studying.",
+      "questionRef": "2014 CL Section C Q2(c)",
+      "marks": 3,
+      "internalTopicId": "lcvp-link-modules-1-1",
+      "sourcePages": [
+        18
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c2c-2",
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "two-independent-readers-agree",
+      "reason": "The asks connect the selected Leaving Certificate subjects to organising the same business visit, an explicit part of the local-business investigation.",
+      "secondReason": "Applies subject knowledge to organising the local business visit.",
+      "evidence": "45-split-filing-comparison.json",
+      "questionText": "Explain how each subject was useful in the organisation/planning of this visit.",
+      "questionRef": "2014 CL Section C Q2(c) — use of subjects",
+      "marks": 6,
+      "internalTopicId": "lcvp-link-modules-1-1",
+      "sourcePages": [
+        18
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c2d",
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "Describe the steps the business owner/manager can take to ensure the LCVP student visit is a success.",
+      "questionRef": "2014 CL Section C Q2(d)",
+      "marks": 8,
+      "internalTopicId": "lcvp-link-modules-1-1",
+      "sourcePages": [
+        19
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c3a",
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "Explain what is meant by the term ‘Upskilling’.",
+      "questionRef": "2014 CL Section C Q3(a)",
+      "marks": 2,
+      "internalTopicId": "lcvp-link-modules-0-0",
+      "sourcePages": [
+        20
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c3b",
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "Outline the reasons why it is important for a worker to engage in upskilling.",
+      "questionRef": "2014 CL Section C Q3(b)",
+      "marks": 6,
+      "internalTopicId": "lcvp-link-modules-0-0",
+      "sourcePages": [
+        20
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c3c",
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "‘JobBridge, the National Internship Scheme, provides work experience opportunities for unemployed people’. Explain the benefits for a job seeker of participating in the ‘JobBridge’ scheme.",
+      "questionRef": "2014 CL Section C Q3(c)",
+      "marks": 8,
+      "internalTopicId": "lcvp-link-modules-0-0",
+      "sourcePages": [
+        21
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c3d",
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "Describe the ways in which an employer can ensure effective teamwork in his/her organisation.",
+      "questionRef": "2014 CL Section C Q3(d)",
+      "marks": 9,
+      "internalTopicId": "lcvp-link-modules-0-0",
+      "sourcePages": [
+        22
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c4a",
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "Draft the agenda for the first meeting held to plan this activity.",
+      "questionRef": "2014 CL Section C Q4(a)",
+      "marks": 6,
+      "internalTopicId": "lcvp-link-modules-1-3",
+      "sourcePages": [
+        23
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c4b",
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "An Action Plan will help ensure the success of this activity. Outline the benefits of having an Action Plan for this activity.",
+      "questionRef": "2014 CL Section C Q4(b)",
+      "marks": 4,
+      "internalTopicId": "lcvp-link-modules-1-3",
+      "sourcePages": [
+        23
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c4c",
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "status": "two-independent-readers-agree",
+      "reason": "The part identifies the resources for the mini-company making plant pot holders and explains why those same resources are needed.",
+      "secondReason": "Identifies resources for the specified plant-pot mini company.",
+      "evidence": "45-split-filing-comparison.json",
+      "questionText": "Identify the resources needed to run this activity",
+      "questionRef": "2014 CL Section C Q4(c)",
+      "marks": 3,
+      "internalTopicId": "lcvp-link-modules-1-3",
+      "sourcePages": [
+        24
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c4c-2",
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "status": "two-independent-readers-agree",
+      "reason": "The part identifies the resources for the mini-company making plant pot holders and explains why those same resources are needed.",
+      "secondReason": "Explains resource needs of the specified mini-company activity.",
+      "evidence": "45-split-filing-comparison.json",
+      "questionText": "and outline why each resource is needed.",
+      "questionRef": "2014 CL Section C Q4(c) — reasons resources are needed",
+      "marks": 3,
+      "internalTopicId": "lcvp-link-modules-1-3",
+      "sourcePages": [
+        24
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c4d",
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "secondHeadingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "status": "third-reader-required",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "secondReason": "Defines feedback as a transferable evaluation and communication concept.",
+      "evidence": "filing-comparison.json",
+      "questionText": "Explain the term ‘feedback’.",
+      "questionRef": "2014 CL Section C Q4(d)",
+      "marks": 3,
+      "internalTopicId": "lcvp-link-modules-1-3",
+      "sourcePages": [
+        25
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c4d-2",
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "secondHeadingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "status": "two-independent-readers-agree",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "secondReason": "Identifies feedback sources and measures for the class enterprise activity.",
+      "evidence": "filing-comparison.json",
+      "questionText": "In relation to an enterprise activity explain the type of feedback you could expect to receive.",
+      "questionRef": "2014 CL Section C Q4(d) — types of feedback",
+      "marks": 6,
+      "internalTopicId": "lcvp-link-modules-1-3",
+      "sourcePages": [
+        25
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c5a",
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "status": "two-independent-readers-agree",
+      "reason": "Naming the chosen local voluntary organisation and outlining its work both concern that community enterprise.",
+      "secondReason": "Identifies a local voluntary organisation.",
+      "evidence": "45-split-filing-comparison.json",
+      "questionText": "Name a voluntary group/organisation that operates in your locality.",
+      "questionRef": "2014 CL Section C Q5(a)",
+      "marks": 1,
+      "internalTopicId": "lcvp-link-modules-1-2",
+      "sourcePages": [
+        26
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c5a-2",
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "status": "two-independent-readers-agree",
+      "reason": "Naming the chosen local voluntary organisation and outlining its work both concern that community enterprise.",
+      "secondReason": "Describes the work of the chosen voluntary organisation.",
+      "evidence": "45-split-filing-comparison.json",
+      "questionText": "Outline the type of work carried out by this voluntary group/organisation.",
+      "questionRef": "2014 CL Section C Q5(a) — type of work",
+      "marks": 2,
+      "internalTopicId": "lcvp-link-modules-1-2",
+      "sourcePages": [
+        26
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c5b",
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "A young person wishes to engage in volunteering. Outline the factors must be considered when choosing an organisation to volunteer with.",
+      "questionRef": "2014 CL Section C Q5(b)",
+      "marks": 4,
+      "internalTopicId": "lcvp-link-modules-1-2",
+      "sourcePages": [
+        26
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c5ci",
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "Voluntary groups/organisations should carry out a SWOT analysis. Explain why a SWOT analysis is beneficial to a voluntary group/organisation.",
+      "questionRef": "2014 CL Section C Q5(c)(i)",
+      "marks": 2,
+      "internalTopicId": "lcvp-link-modules-1-2",
+      "sourcePages": [
+        27
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c5cii",
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "Complete a SWOT analysis of the voluntary group/organisation referred to in part (a).",
+      "questionRef": "2014 CL Section C Q5(c)(ii)",
+      "marks": 8,
+      "internalTopicId": "lcvp-link-modules-1-2",
+      "sourcePages": [
+        27
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c5di",
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "Describe two ways a local business can support a voluntary group/organisation in its community.",
+      "questionRef": "2014 CL Section C Q5(d)(i)",
+      "marks": 4,
+      "internalTopicId": "lcvp-link-modules-1-2",
+      "sourcePages": [
+        28
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c5dii",
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "Analyse the reasons why a business might support a local voluntary group/organisation.",
+      "questionRef": "2014 CL Section C Q5(d)(ii)",
+      "marks": 4,
+      "internalTopicId": "lcvp-link-modules-1-2",
+      "sourcePages": [
+        28
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c6a",
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "State and explain four personal characteristics of an entrepreneur.",
+      "questionRef": "2014 CL Section C Q6(a)",
+      "marks": 4,
+      "internalTopicId": "lcvp-link-modules-1-0",
+      "sourcePages": [
+        29
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c6b",
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "Discuss three benefits entrepreneurs bring to society.",
+      "questionRef": "2014 CL Section C Q6(b)",
+      "marks": 6,
+      "internalTopicId": "lcvp-link-modules-1-0",
+      "sourcePages": [
+        29
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c6c",
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "Describe three possible problems that an entrepreneur may face when starting a business for the first time.",
+      "questionRef": "2014 CL Section C Q6(c)",
+      "marks": 9,
+      "internalTopicId": "lcvp-link-modules-1-0",
+      "sourcePages": [
+        30
+      ]
+    },
+    {
+      "cardId": "lcvp-2014-cl-c6d",
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "status": "first-source-reading-recorded",
+      "reason": "The part asks about the named career, enterprise or working-life activity.",
+      "evidence": "first-reader-filings.json",
+      "questionText": "Explain how the role of an entrepreneur differs from that of a manager in a business.",
+      "questionRef": "2014 CL Section C Q6(d)",
+      "marks": 6,
+      "internalTopicId": "lcvp-link-modules-1-0",
+      "sourcePages": [
+        31
+      ]
+    }
+  ],
+  "remaining": "Coordinator third reading for10 differences, final filing metadata and single-model generation after current main refresh."
+}

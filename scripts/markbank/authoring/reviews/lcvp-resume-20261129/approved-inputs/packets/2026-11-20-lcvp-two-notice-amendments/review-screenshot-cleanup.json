@@ -1,0 +1,54 @@
+{
+  "reason": "Reviewed static approval-document screenshots removed after verified off-Mac backup under PLAN8; linked original source evidence and HTML retained.",
+  "backups": [
+    "codex-lcvp-full-census-notice-amendments-20261120-010701.json",
+    "codex-lcvp-approval-delta-20261120-102812.json"
+  ],
+  "removed": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/review-390.png",
+      "bytes": 89997,
+      "backupSha256": "f8da1b1fb69457118400fd7d79b5bda4b69219b0cb251cd9468007daac213d90"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/review-1440.png",
+      "bytes": 157849,
+      "backupSha256": "9a9e97770e6ea1ee426ebdd01391e7ec89925b6a86569bebc98aecb1a2e23e84"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-thirteen-no-answer-notices/review-whole-390.png",
+      "bytes": 81536,
+      "backupSha256": "ecc09bf9c5e38ae1104ae0701a3318f8b1cbf8b08ca180cf3464a37bd210f032"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices-supported/review-390.png",
+      "bytes": 93602,
+      "backupSha256": "414402caf260b23762291bb2ccbfa973734467d84bbc2cd06a16b51f11d4ceb3"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices-supported/review-1440.png",
+      "bytes": 161736,
+      "backupSha256": "224bfc872d14055fa13b97d9d24440b5e5f3bc4eff6f43937b5b3268cdb318eb"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices-supported/review-whole-390.png",
+      "bytes": 99297,
+      "backupSha256": "bccc6fd5980b93be80e93618c2329b71dda1a319b2c4067cb62e60ffb2628cca"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/review-390.png",
+      "bytes": 93180,
+      "backupSha256": "bf9531be0d815040c23083a6d0a856256b61f513dd7dff9f9a8a10018390f2bb"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/review-1440.png",
+      "bytes": 167463,
+      "backupSha256": "3da5e73741abfcf78aecf26a3918bcb8767787acf80a583bca1a5c47b99f684f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/review-whole-390.png",
+      "bytes": 86233,
+      "backupSha256": "df40988f32a65e63e93d65557780a6007a62e2bc14183085d9d1b28f7e9ef15f"
+    }
+  ]
+}

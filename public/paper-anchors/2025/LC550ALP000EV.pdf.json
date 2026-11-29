@@ -1,0 +1,96 @@
+{
+ "v": 1,
+ "paperFileid": "LC550ALP000EV.pdf",
+ "schemeFileid": "",
+ "component": "000",
+ "band": [
+  1,
+  1
+ ],
+ "copyright": "© State Examinations Commission",
+ "paperOnly": 1,
+ "q": [
+  {
+   "n": "1",
+   "label": "Reading Comprehension 1",
+   "pP": 4,
+   "pY": [
+    0.1464,
+    1
+   ],
+   "region": [
+    {
+     "p": 1
+    }
+   ],
+   "mode": "pagejump",
+   "conf": 0.5
+  },
+  {
+   "n": "2",
+   "label": "Reading Comprehension 2",
+   "pP": 7,
+   "pY": [
+    0.0702,
+    1
+   ],
+   "region": [
+    {
+     "p": 1
+    }
+   ],
+   "mode": "pagejump",
+   "conf": 0.5
+  },
+  {
+   "n": "3",
+   "label": "Question 3",
+   "pP": 10,
+   "pY": [
+    0.1191,
+    1
+   ],
+   "region": [
+    {
+     "p": 1
+    }
+   ],
+   "mode": "pagejump",
+   "conf": 0.5
+  },
+  {
+   "n": "4",
+   "label": "Question 4",
+   "pP": 13,
+   "pY": [
+    0.0702,
+    1
+   ],
+   "region": [
+    {
+     "p": 1
+    }
+   ],
+   "mode": "pagejump",
+   "conf": 0.5
+  },
+  {
+   "n": "5",
+   "label": "Question 5",
+   "pP": 16,
+   "pY": [
+    0.0702,
+    1
+   ],
+   "region": [
+    {
+     "p": 1
+    }
+   ],
+   "mode": "pagejump",
+   "conf": 0.5,
+   "endP": 17,
+   "endY": 0.3806
+  }
+ ]
+}

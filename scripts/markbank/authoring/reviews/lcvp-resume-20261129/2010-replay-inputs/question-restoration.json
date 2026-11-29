@@ -1,0 +1,101 @@
+{
+  "changedAt": "2026-11-29T18:00:39.457321+00:00",
+  "cardId": "lcvp-2010-cl-c3a",
+  "paperPage": 20,
+  "sourceContact": "../2010-main-contacts/paper-03.jpg",
+  "sourceInspected": true,
+  "instruction": "Explain the three underlined words.",
+  "before": {
+    "id": "lcvp-2010-cl-c3a",
+    "subjectId": "lcvp",
+    "conceptId": "c3a-2010-source",
+    "level": "common",
+    "year": 2010,
+    "section": "C",
+    "questionRef": "2010 CL Section C Q3(a) — CV",
+    "questionText": "CV",
+    "stem": "A Job Advertisement with questions relating to recruitment. Gourmet Café Vacancy for Deli Assistant We are looking for an enthusiastic, customer-focused, friendly and hardworking person to work in our busy Kilkenny store. We are offering an attractive salary and flexible working hours. Please reply with CV including two referees to mgleeson@gourmetcafe.ie Gourmet Café is an equal opportunities employer. Explain the three underlined words.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "definition",
+        "kind": "criterion",
+        "verbatim": "CV: Curriculum Vitae. This is a document setting out/ personal, educational, work experience information together with skills and talents plus any other relevant information of a person seeking employment.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Define only this fixed underlined term. Complete printed support notes and allocation: CV: Curriculum Vitae. This is a document setting out/ personal, educational, work experience information together with skills and talents plus any other relevant information of a person seeking employment. Referees: These are people who know the job seeker and a potential employer can contact them to find out about their reliability etc. Equal opportunities employer: This means that the employer will not discriminate between applicants on the grounds of sex, age, race, religion, ethnic group, gender, marital status, disability etc./everyone gets the same chance. 3 @ 2m (0, 2)"
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2010 marking scheme allocation."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        20
+      ],
+      "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "topicId": "lcvp-link-modules-0-1"
+  },
+  "after": {
+    "id": "lcvp-2010-cl-c3a",
+    "subjectId": "lcvp",
+    "conceptId": "c3a-2010-source",
+    "level": "common",
+    "year": 2010,
+    "section": "C",
+    "questionRef": "2010 CL Section C Q3(a) — CV",
+    "questionText": "Explain the three underlined words.\n\nCV",
+    "stem": "A Job Advertisement with questions relating to recruitment. Gourmet Café Vacancy for Deli Assistant We are looking for an enthusiastic, customer-focused, friendly and hardworking person to work in our busy Kilkenny store. We are offering an attractive salary and flexible working hours. Please reply with CV including two referees to mgleeson@gourmetcafe.ie Gourmet Café is an equal opportunities employer.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "definition",
+        "kind": "criterion",
+        "verbatim": "CV: Curriculum Vitae. This is a document setting out/ personal, educational, work experience information together with skills and talents plus any other relevant information of a person seeking employment.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Define only this fixed underlined term. Complete printed support notes and allocation: CV: Curriculum Vitae. This is a document setting out/ personal, educational, work experience information together with skills and talents plus any other relevant information of a person seeking employment. Referees: These are people who know the job seeker and a potential employer can contact them to find out about their reliability etc. Equal opportunities employer: This means that the employer will not discriminate between applicants on the grounds of sex, age, race, religion, ethnic group, gender, marital status, disability etc./everyone gets the same chance. 3 @ 2m (0, 2)"
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2010 marking scheme allocation."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        20
+      ],
+      "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "topicId": "lcvp-link-modules-0-1"
+  },
+  "other47CardsIdentical": true,
+  "allAnswerFieldsAndMarksIdentical": true,
+  "candidateAsks": 48,
+  "candidateMarks": 210,
+  "originalDraftSha256": "abf05b904313b3f64a23e64d74ad55848e99a8d36d0b19ebddde2e69cc0520e9",
+  "currentCandidateSha256": "b48ed952885e89516f8024cea34a44f2e61b301427255191b387dd445d16a5be",
+  "applicationChanged": false,
+  "actualCheckPending": true,
+  "reason": "The printed instruction was in the stem but questionText contained only CV. Move the exact instruction to questionText and retain CV as the selected printed underlined term."
+}

@@ -1,0 +1,198 @@
+{
+  "at": "2026-11-19T21:33:44.182933+00:00",
+  "reader": "root",
+  "secondReaderFilingsSeen": false,
+  "headingList": "standard-model/stage1r/lists/lcvp.json",
+  "rows": [
+    {
+      "liveId": "lcvp-2021-cl-c2a",
+      "part": "i",
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "reason": "Selects an employer for personal work experience.",
+      "existingCurriculumTopic": "lcvp-link-modules-0-3",
+      "wholeQuestionAtlasHints": [
+        [
+          "link-modules-common-1-introduction-to-working-life",
+          "link-modules-common-1-work-placement"
+        ]
+      ],
+      "method": "Independent part-level reading of original question and context under R9; source/mark boundary readings already frozen."
+    },
+    {
+      "liveId": "lcvp-2021-cl-c2a",
+      "part": "ii",
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "reason": "Explains the choice of work placement employer.",
+      "existingCurriculumTopic": "lcvp-link-modules-0-3",
+      "wholeQuestionAtlasHints": [
+        [
+          "link-modules-common-1-introduction-to-working-life",
+          "link-modules-common-1-work-placement"
+        ]
+      ],
+      "method": "Independent part-level reading of original question and context under R9; source/mark boundary readings already frozen."
+    },
+    {
+      "liveId": "lcvp-2022-cl-c2a",
+      "part": "i",
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "reason": "Names the career to investigate.",
+      "existingCurriculumTopic": "lcvp-link-modules-0-2",
+      "wholeQuestionAtlasHints": [
+        [
+          "link-modules-common-1-career-investigation",
+          "link-modules-common-1-introduction-to-working-life"
+        ]
+      ],
+      "method": "Independent part-level reading of original question and context under R9; source/mark boundary readings already frozen."
+    },
+    {
+      "liveId": "lcvp-2022-cl-c2a",
+      "part": "ii",
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "reason": "Explores duties of the chosen career.",
+      "existingCurriculumTopic": "lcvp-link-modules-0-2",
+      "wholeQuestionAtlasHints": [
+        [
+          "link-modules-common-1-career-investigation",
+          "link-modules-common-1-introduction-to-working-life"
+        ]
+      ],
+      "method": "Independent part-level reading of original question and context under R9; source/mark boundary readings already frozen."
+    },
+    {
+      "liveId": "lcvp-2024-cl-c2a",
+      "part": "i",
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "reason": "Names the business invited into school.",
+      "existingCurriculumTopic": "lcvp-link-modules-1-1",
+      "wholeQuestionAtlasHints": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ]
+      ],
+      "method": "Independent part-level reading of original question and context under R9; source/mark boundary readings already frozen."
+    },
+    {
+      "liveId": "lcvp-2024-cl-c2a",
+      "part": "ii",
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "reason": "Explains why that business was selected for a visit.",
+      "existingCurriculumTopic": "lcvp-link-modules-1-1",
+      "wholeQuestionAtlasHints": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ]
+      ],
+      "method": "Independent part-level reading of original question and context under R9; source/mark boundary readings already frozen."
+    },
+    {
+      "liveId": "lcvp-2024-cl-c7aii",
+      "part": "i",
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "reason": "Names a personally undertaken LCVP team activity.",
+      "existingCurriculumTopic": "lcvp-link-modules-1-3",
+      "wholeQuestionAtlasHints": [
+        [
+          "link-modules-common-1-introduction-to-working-life",
+          "link-modules-common-2-an-enterprise-activity"
+        ]
+      ],
+      "method": "Independent part-level reading of original question and context under R9; source/mark boundary readings already frozen."
+    },
+    {
+      "liveId": "lcvp-2024-cl-c7aii",
+      "part": "ii",
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "reason": "Describes personal participation in that activity, not general teamwork skills.",
+      "existingCurriculumTopic": "lcvp-link-modules-1-3",
+      "wholeQuestionAtlasHints": [
+        [
+          "link-modules-common-1-introduction-to-working-life",
+          "link-modules-common-2-an-enterprise-activity"
+        ]
+      ],
+      "method": "Independent part-level reading of original question and context under R9; source/mark boundary readings already frozen."
+    },
+    {
+      "liveId": "lcvp-2025-cl-c2a",
+      "part": "i",
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "reason": "Identifies subjects within the student’s career investigation.",
+      "existingCurriculumTopic": "lcvp-link-modules-0-2",
+      "wholeQuestionAtlasHints": [
+        [
+          "link-modules-common-1-career-investigation",
+          "link-modules-common-1-job-seeking-skills"
+        ]
+      ],
+      "method": "Independent part-level reading of original question and context under R9; source/mark boundary readings already frozen."
+    },
+    {
+      "liveId": "lcvp-2025-cl-c2a",
+      "part": "ii",
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "reason": "Relates subjects specifically to the student’s work placement experience.",
+      "existingCurriculumTopic": "lcvp-link-modules-0-2",
+      "wholeQuestionAtlasHints": [
+        [
+          "link-modules-common-1-career-investigation",
+          "link-modules-common-1-job-seeking-skills"
+        ]
+      ],
+      "method": "Independent part-level reading of original question and context under R9; source/mark boundary readings already frozen."
+    },
+    {
+      "liveId": "lcvp-2026-cl-c5a",
+      "part": "i",
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "reason": "Chooses a prospective career.",
+      "existingCurriculumTopic": "lcvp-link-modules-0-2",
+      "wholeQuestionAtlasHints": [
+        [
+          "link-modules-common-1-career-investigation",
+          "link-modules-common-1-introduction-to-working-life"
+        ]
+      ],
+      "method": "Independent part-level reading of original question and context under R9; source/mark boundary readings already frozen."
+    },
+    {
+      "liveId": "lcvp-2026-cl-c5a",
+      "part": "ii",
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "reason": "Identifies the qualification needed for that career.",
+      "existingCurriculumTopic": "lcvp-link-modules-0-2",
+      "wholeQuestionAtlasHints": [
+        [
+          "link-modules-common-1-career-investigation",
+          "link-modules-common-1-introduction-to-working-life"
+        ]
+      ],
+      "method": "Independent part-level reading of original question and context under R9; source/mark boundary readings already frozen."
+    }
+  ]
+}

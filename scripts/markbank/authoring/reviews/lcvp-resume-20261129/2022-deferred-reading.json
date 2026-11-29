@@ -1,0 +1,524 @@
+{
+  "reviewedAt": "2026-11-29T15:47:34.099748+00:00",
+  "subject": "lcvp",
+  "year": 2022,
+  "level": "common",
+  "sitting": "deferred",
+  "status": "Original sources recounted and selected layouts visually confirmed; candidate not installed",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2022/LC462CLP000EV.pdf",
+      "sha256": "e345113703ad6ab2ed12634e6f6cba9b71795cc89cb20437fe61529443096835",
+      "pages": 40,
+      "pagesRead": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pages": 20,
+      "pagesRead": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  ],
+  "printedLeafLabels": 44,
+  "asksCountedFromPapers": 48,
+  "candidateCards": 48,
+  "sections": [
+    {
+      "section": "A",
+      "asks": 8,
+      "marksOffered": 30
+    },
+    {
+      "section": "B",
+      "asks": 7,
+      "marksOffered": 25
+    },
+    {
+      "section": "C",
+      "asks": 33,
+      "marksOffered": 175
+    }
+  ],
+  "examMarksRequired": 130,
+  "allOptionsMarksOffered": 230,
+  "separateMarkedAsks": [
+    {
+      "reference": "B3(i)",
+      "paperPages": [
+        13
+      ],
+      "schemePages": [
+        8
+      ],
+      "asks": 2,
+      "marks": [
+        2,
+        2
+      ],
+      "reason": "Positive and negative effects are two named, separately marked asks; final third reader confirms."
+    },
+    {
+      "reference": "C4(c)",
+      "paperPages": [
+        28
+      ],
+      "schemePages": [
+        14
+      ],
+      "asks": 2,
+      "marks": [
+        3,
+        5
+      ],
+      "reason": "State three sources, then explain one in detail; scheme gives three source marks and five development marks."
+    },
+    {
+      "reference": "C4(d)",
+      "paperPages": [
+        29
+      ],
+      "schemePages": [
+        14,
+        15
+      ],
+      "asks": 2,
+      "marks": [
+        6,
+        3
+      ],
+      "reason": "Describe three challenges, then outline solutions; scheme prints separate sections and marks."
+    },
+    {
+      "reference": "C6(c)",
+      "paperPages": [
+        34
+      ],
+      "schemePages": [
+        16,
+        17
+      ],
+      "asks": 2,
+      "marks": [
+        4,
+        4
+      ],
+      "reason": "Two separate sentences for information sources and relevance; final third reader confirms four plus four."
+    }
+  ],
+  "readingNotes": [
+    "All eight Section A asks, all Section B asks and all seven optional Section C questions are counted. Paper pages 16\u201317 repeat the index; pages 39\u201340 add no asks.",
+    "No separate case supplement is present in this corpus; the full case is on main paper page 10. This does not establish non-publication of a supplement.",
+    "A5 is one four-mark choice between four CSR areas; all four scheme answer pools must remain available.",
+    "B1 is one printed three-of-four term choice, with the final CHOICE SPANS filing; do not make per-term cards.",
+    "B3(ii), C3(c) and C7(c) are single compound instructions and remain whole under the final third-reader decisions.",
+    "C1(c) has a printed sample application letter and eight-mark checklist on scheme page 10; preserve both, not a whole-question missing-answer notice.",
+    "C3(d) is one nine-mark event-plan task; its four heading marks and five action-step marks are internal criteria.",
+    "The scheme page 9 banner says Section C 30 marks, but the paper says 100 required marks from the choices, and each of seven Section C questions gives 25. Retain printed question totals, not the banner error.",
+    "C3(c) and C7(c) name skills/forms without printed explanations; C4(c) gives support names without the developed personal example; C6(c) has two sources without relevance lines. Use the fixed missing-answer notice for only the unprinted components.",
+    "The saved deferred candidate has no videoMaterial attached. This source review has not downloaded or played a recording, and does not claim that one was unpublished."
+  ],
+  "candidateReference": {
+    "gitRef": "8166f87df23e23d7f6f363ee910d4ec3cb32a77b",
+    "path": "docs/markbank/review/lcvp/2026-11-19/2022-deferred/candidate.json",
+    "sha256": "a66a9e40753549d3c29b2f57a3c1485b1a357f565c3e0e6521a7fa28a30a1280",
+    "countMatchesRecount": true,
+    "marksMatch": true
+  },
+  "asks": [
+    {
+      "id": "lcvp-2022-cl-deferred-a1",
+      "questionRef": "2022 CL Section A Q1 \u2014 Deferred sitting",
+      "section": "A",
+      "marks": 1
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a2",
+      "questionRef": "2022 CL Section A Q2 \u2014 Deferred sitting",
+      "section": "A",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a3",
+      "questionRef": "2022 CL Section A Q3 \u2014 Deferred sitting",
+      "section": "A",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a4",
+      "questionRef": "2022 CL Section A Q4 \u2014 Deferred sitting",
+      "section": "A",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a5",
+      "questionRef": "2022 CL Section A Q5 \u2014 Deferred sitting",
+      "section": "A",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a6",
+      "questionRef": "2022 CL Section A Q6 \u2014 Deferred sitting",
+      "section": "A",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a7",
+      "questionRef": "2022 CL Section A Q7 \u2014 Deferred sitting",
+      "section": "A",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a8",
+      "questionRef": "2022 CL Section A Q8 \u2014 Deferred sitting",
+      "section": "A",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b1",
+      "questionRef": "2022 CL Section B Q1 \u2014 Deferred sitting",
+      "section": "B",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b2i",
+      "questionRef": "2022 CL Section B Q2(i) \u2014 Deferred sitting",
+      "section": "B",
+      "marks": 1
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b2ii",
+      "questionRef": "2022 CL Section B Q2(ii) \u2014 Deferred sitting",
+      "section": "B",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b2iii",
+      "questionRef": "2022 CL Section B Q2(iii) \u2014 Deferred sitting",
+      "section": "B",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3i",
+      "questionRef": "2022 CL Section B Q3(i) \u2014 positive effect \u2014 Deferred sitting",
+      "section": "B",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3i-2",
+      "questionRef": "2022 CL Section B Q3(i) \u2014 negative effect \u2014 Deferred sitting",
+      "section": "B",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3ii",
+      "questionRef": "2022 CL Section B Q3(ii) \u2014 Deferred sitting",
+      "section": "B",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c1a",
+      "questionRef": "2022 CL Section C Q1(a) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c1b",
+      "questionRef": "2022 CL Section C Q1(b) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c1c",
+      "questionRef": "2022 CL Section C Q1(c) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 8
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c1d",
+      "questionRef": "2022 CL Section C Q1(d) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 9
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c2a",
+      "questionRef": "2022 CL Section C Q2(a) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c2b",
+      "questionRef": "2022 CL Section C Q2(b) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c2ci",
+      "questionRef": "2022 CL Section C Q2(c)(i) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c2cii",
+      "questionRef": "2022 CL Section C Q2(c)(ii) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c2d",
+      "questionRef": "2022 CL Section C Q2(d) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 9
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c3a",
+      "questionRef": "2022 CL Section C Q3(a) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c3b",
+      "questionRef": "2022 CL Section C Q3(b) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c3c",
+      "questionRef": "2022 CL Section C Q3(c) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 8
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c3d",
+      "questionRef": "2022 CL Section C Q3(d) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 9
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c4a",
+      "questionRef": "2022 CL Section C Q4(a) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c4b",
+      "questionRef": "2022 CL Section C Q4(b) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c4c",
+      "questionRef": "2022 CL Section C Q4(c) \u2014 sources \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c4c-2",
+      "questionRef": "2022 CL Section C Q4(c) \u2014 developed support \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 5
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c4d",
+      "questionRef": "2022 CL Section C Q4(d) \u2014 challenges \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c4d-2",
+      "questionRef": "2022 CL Section C Q4(d) \u2014 solutions \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c5a",
+      "questionRef": "2022 CL Section C Q5(a) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c5b",
+      "questionRef": "2022 CL Section C Q5(b) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c5c",
+      "questionRef": "2022 CL Section C Q5(c) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 8
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c5d",
+      "questionRef": "2022 CL Section C Q5(d) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 9
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c6ai",
+      "questionRef": "2022 CL Section C Q6(a)(i) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 1
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c6aii",
+      "questionRef": "2022 CL Section C Q6(a)(ii) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 1
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c6b",
+      "questionRef": "2022 CL Section C Q6(b) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c6c",
+      "questionRef": "2022 CL Section C Q6(c) \u2014 sources \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c6c-2",
+      "questionRef": "2022 CL Section C Q6(c) \u2014 relevance \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c6d",
+      "questionRef": "2022 CL Section C Q6(d) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 9
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c7a",
+      "questionRef": "2022 CL Section C Q7(a) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c7b",
+      "questionRef": "2022 CL Section C Q7(b) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c7c",
+      "questionRef": "2022 CL Section C Q7(c) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 8
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c7d",
+      "questionRef": "2022 CL Section C Q7(d) \u2014 Deferred sitting",
+      "section": "C",
+      "marks": 9
+    }
+  ],
+  "filingPreparation": {
+    "prepared": 48,
+    "needsMethodEvidence": []
+  },
+  "mediaRequired": {
+    "description": "2022 deferred audiovisual DVD: Corporate Social Responsibility, Kilabbey Supermarket, Cait; Section A paper pages 3\u20138",
+    "exactDeferredFileid": null,
+    "relatedJuneListing": "exampapers/2022/LC462CLP031EV.mov",
+    "identityVerified": false,
+    "evidence": "The June and deferred paper instructions both name CSR and the questions refer to Kilabbey. The saved 31 August manifest has no deferred view (audio-hosting/STATUS.md); this is a lead for the audio-hosting owner, not proof that the files are identical.",
+    "downloadedNow": false,
+    "playbackVerifiedNow": false
+  },
+  "visualReview": {
+    "status": "complete",
+    "contactSheets": 11,
+    "allSheetsInspected": true,
+    "paperPages": [
+      5,
+      11,
+      13,
+      25,
+      26,
+      28,
+      29,
+      34,
+      37
+    ],
+    "schemePages": [
+      4,
+      5,
+      8,
+      9,
+      10,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "folder": "2022-deferred-contacts"
+  }
+}

@@ -1,0 +1,22 @@
+--- a/scripts/markbank/build-deck.mjs
++++ b/scripts/markbank/build-deck.mjs
+@@ -1469,7 +1469,7 @@
+   ))) return 'invalid published criterion mark steps';
+   // A criterion row's parts (types/markBank.ts rowPartsReconcile) add up to it, each on printed steps.
+   if (c.rows.some(row => row.parts && (
+-    !row.permittedMarks || row.kind !== 'criterion' || !Array.isArray(row.parts) || row.parts.length < 2
++    !row.permittedMarks || row.kind !== 'criterion' || !Array.isArray(row.parts) || row.parts.length < 1
+     || new Set(row.parts.map(part => part.id)).size !== row.parts.length
+     || row.parts.reduce((sum, part) => sum + part.marks, 0) !== row.marks
+     || row.parts.some(part => !part.id || !String(part.verbatim ?? '').trim() || !Number.isInteger(part.marks) || part.marks <= 0
+--- a/types/markBank.ts
++++ b/types/markBank.ts
+@@ -2137,7 +2137,7 @@
+ export function rowPartsReconcile(row: MarkRow): boolean {
+   const parts = row.parts;
+   if (!parts || !row.permittedMarks || row.kind !== 'criterion' || row.marks === null) return false;
+-  if (parts.length < 2 || new Set(parts.map(part => part.id)).size !== parts.length) return false;
++  if (parts.length < 1 || new Set(parts.map(part => part.id)).size !== parts.length) return false;
+   if (parts.reduce((sum, part) => sum + part.marks, 0) !== row.marks) return false;
+   return parts.every(part => part.id && part.verbatim.trim()
+     && Number.isInteger(part.marks) && part.marks > 0

@@ -1,0 +1,101 @@
+{
+  "originalC4bRecord": [
+    [
+      "link-modules-common-2-local-voluntarycommunity-enterprises"
+    ],
+    "r2"
+  ],
+  "threePartProposals": [
+    {
+      "cardId": "lcvp-2023-cl-deferred-c4b",
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalWholeQuestionMethod": "r2",
+      "status": "Original whole-question evidence preserved; final section 9 record for each separate ask still required"
+    },
+    {
+      "cardId": "lcvp-2023-cl-deferred-c4b-2",
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalWholeQuestionMethod": "r2",
+      "status": "Original whole-question evidence preserved; final section 9 record for each separate ask still required"
+    },
+    {
+      "cardId": "lcvp-2023-cl-deferred-c4b-3",
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "originalWholeQuestionMethod": "r2",
+      "status": "Original whole-question evidence preserved; final section 9 record for each separate ask still required"
+    }
+  ],
+  "unchangedPendingMethods": [
+    {
+      "cardId": "lcvp-2023-cl-deferred-a4",
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "how": null,
+      "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-recall-consistency/comparison.json",
+      "reason": "Identifies employer responsibilities for workplace health and safety.",
+      "internalTopicId": "lcvp-link-modules-0-0",
+      "questionRef": "2023 CL Section A Q4 — Deferred sitting",
+      "previousReading": {
+        "cardId": "lcvp-2023-cl-deferred-a4",
+        "headingIds": [
+          "link-modules-common-1-introduction-to-working-life"
+        ],
+        "how": "r2",
+        "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2023-deferred-independent/category-comparison.json",
+        "reason": "Health and safety in the workplace.",
+        "internalTopicId": "lcvp-link-modules-0-0",
+        "questionRef": "2023 CL Section A Q4 — Deferred sitting",
+        "firstHeadingIds": [
+          "link-modules-common-1-introduction-to-working-life"
+        ],
+        "secondHeadingIds": [
+          "link-modules-common-1-introduction-to-working-life"
+        ]
+      },
+      "secondHeadingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "methodStatus": "New difference under coordinator recall/content rule; third reading pending"
+    },
+    {
+      "cardId": "lcvp-2023-cl-deferred-a6",
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "how": null,
+      "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-recall-consistency/comparison.json",
+      "reason": "Evaluates arrangements that make a work placement meaningful.",
+      "internalTopicId": "lcvp-link-modules-0-3",
+      "questionRef": "2023 CL Section A Q6 — Deferred sitting",
+      "previousReading": {
+        "cardId": "lcvp-2023-cl-deferred-a6",
+        "headingIds": [
+          "link-modules-common-1-work-placement"
+        ],
+        "how": "r2",
+        "evidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2023-deferred-independent/category-comparison.json",
+        "reason": "Providing meaningful work placement.",
+        "internalTopicId": "lcvp-link-modules-0-3",
+        "questionRef": "2023 CL Section A Q6 — Deferred sitting",
+        "firstHeadingIds": [
+          "link-modules-common-1-work-placement"
+        ],
+        "secondHeadingIds": [
+          "link-modules-common-1-work-placement"
+        ]
+      },
+      "secondHeadingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "methodStatus": "New difference under coordinator recall/content rule; third reading pending"
+    }
+  ],
+  "appliedToCanonicalFilings": false
+}

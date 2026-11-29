@@ -34,7 +34,7 @@ import HOSTED_AUDIO from '../MarkBank/hostedAudio.json';
 /** Subjects with recording cards, in the order the Studio offers them. */
 export const LISTENING_SUBJECT_IDS = [
   'irish', 'french', 'german', 'spanish', 'italian', 'music',
-  'japanese', 'russian', 'polish', 'portuguese',
+  'japanese', 'russian', 'polish', 'portuguese', 'lithuanian',
 ] as const;
 
 /**
@@ -46,6 +46,7 @@ export const LISTENING_SUBJECT_IDS = [
 export const SEC_SUBJECT_CODES: Record<(typeof LISTENING_SUBJECT_IDS)[number], string> = {
   irish: '001', french: '010', german: '011', spanish: '012', italian: '013',
   music: '067', japanese: '058', russian: '099', polish: '548', portuguese: '018',
+  lithuanian: '550',
 };
 
 /** How many of a subject's recordings have a copy the app can play. */

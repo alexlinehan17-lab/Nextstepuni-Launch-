@@ -66,7 +66,7 @@
   "ordinary": 409
  },
  "lcvp": {
-  "common": 518
+  "common": 563
  },
  "technology": {
   "higher": 1239,
@@ -93,8 +93,8 @@
   "ordinary": 926
  },
  "italian": {
-  "higher": 676,
-  "ordinary": 643
+  "higher": 880,
+  "ordinary": 772
  },
  "russian": {
   "higher": 704,
@@ -131,8 +131,8 @@
   "higher": 219
  },
  "lithuanian": {
-  "higher": 163,
-  "ordinary": 143
+  "higher": 346,
+  "ordinary": 335
  },
  "latvian": {
   "higher": 167

@@ -1,0 +1,80 @@
+[
+  {
+    "file": "phone-light-question-01.jpg",
+    "captures": [
+      "lcvp-2015-cl-c1a-390-light-question.jpg",
+      "lcvp-2015-cl-c1a-2-390-light-question.jpg",
+      "lcvp-2017-cl-c4a-390-light-question.jpg",
+      "lcvp-2025-cl-b3ii-2-390-light-question.jpg"
+    ]
+  },
+  {
+    "file": "phone-light-answer-01.jpg",
+    "captures": [
+      "lcvp-2015-cl-c1a-390-light-answer.jpg",
+      "lcvp-2015-cl-c1a-2-390-light-answer.jpg",
+      "lcvp-2017-cl-c4a-390-light-answer.jpg",
+      "lcvp-2025-cl-b3ii-2-390-light-answer.jpg"
+    ]
+  },
+  {
+    "file": "changed-desktop-light-question-01.jpg",
+    "captures": [
+      "lcvp-2015-cl-c1a-1440-light-question.jpg",
+      "lcvp-2015-cl-c1a-2-1440-light-question.jpg",
+      "lcvp-2017-cl-c4a-1440-light-question.jpg",
+      "lcvp-2025-cl-b3ii-2-1440-light-question.jpg"
+    ]
+  },
+  {
+    "file": "changed-desktop-light-answer-01.jpg",
+    "captures": [
+      "lcvp-2015-cl-c1a-1440-light-answer.jpg",
+      "lcvp-2015-cl-c1a-2-1440-light-answer.jpg",
+      "lcvp-2017-cl-c4a-1440-light-answer.jpg",
+      "lcvp-2025-cl-b3ii-2-1440-light-answer.jpg"
+    ]
+  },
+  {
+    "file": "phone-dark-question-01.jpg",
+    "captures": [
+      "lcvp-2015-cl-c1a-390-dark-question.jpg",
+      "lcvp-2015-cl-c1a-2-390-dark-question.jpg",
+      "lcvp-2017-cl-c4a-390-dark-question.jpg",
+      "lcvp-2025-cl-b3ii-2-390-dark-question.jpg"
+    ]
+  },
+  {
+    "file": "phone-dark-answer-01.jpg",
+    "captures": [
+      "lcvp-2015-cl-c1a-390-dark-answer.jpg",
+      "lcvp-2015-cl-c1a-2-390-dark-answer.jpg",
+      "lcvp-2017-cl-c4a-390-dark-answer.jpg",
+      "lcvp-2025-cl-b3ii-2-390-dark-answer.jpg"
+    ]
+  },
+  {
+    "file": "changed-desktop-dark-question-01.jpg",
+    "captures": [
+      "lcvp-2015-cl-c1a-1440-dark-question.jpg",
+      "lcvp-2015-cl-c1a-2-1440-dark-question.jpg",
+      "lcvp-2017-cl-c4a-1440-dark-question.jpg",
+      "lcvp-2025-cl-b3ii-2-1440-dark-question.jpg"
+    ]
+  },
+  {
+    "file": "changed-desktop-dark-answer-01.jpg",
+    "captures": [
+      "lcvp-2015-cl-c1a-1440-dark-answer.jpg",
+      "lcvp-2015-cl-c1a-2-1440-dark-answer.jpg",
+      "lcvp-2017-cl-c4a-1440-dark-answer.jpg",
+      "lcvp-2025-cl-b3ii-2-1440-dark-answer.jpg"
+    ]
+  },
+  {
+    "file": "original-sources-01.jpg",
+    "captures": [
+      "lcvp-2025-cl-b3ii-2-390-light-source.jpg"
+    ]
+  }
+]
