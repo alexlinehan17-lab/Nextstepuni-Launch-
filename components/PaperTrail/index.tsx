@@ -60,7 +60,7 @@ import { pendingMilestones, acknowledgeMilestone, type Milestone } from './miles
 import { paperAnswersPath, paperStoragePath, paperUrl } from './storage';
 import { archiveHealth } from './archiveHealth';
 import { hostedAnchorsUrl, preferredAnswersUrl } from './vaultResolve';
-import { isPinned, listPins, listRecentOpens, recordRecentOpen, togglePin, type PaperRef } from './recentsStore';
+import { isPinned, listPins, listRecentOpens, recordRecentOpen, syncPins, togglePin, type PaperRef } from './recentsStore';
 import { recordVisit } from '../lastVisited';
 import {
   FORMULAE_BOOKLET_LIVE,
@@ -487,6 +487,12 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
   // ── local recents + pins (recentsStore) ──
   // Bumped whenever the localStorage-backed rails change, so home re-reads them.
   const [, bumpRails] = useState(0);
+  // Saved papers belong to the account: join this device's with the account's when Paper Trail opens.
+  useEffect(() => {
+    let current = true;
+    void syncPins(uid).then(list => { if (current && list) bumpRails(n => n + 1); });
+    return () => { current = false; };
+  }, [uid]);
 
   // Record a recent (and the cross-tool last-visit for the home resume card)
   // whenever a paper is ACTUALLY opened in the viewer — this catches openItem,

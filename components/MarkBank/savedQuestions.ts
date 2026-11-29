@@ -6,12 +6,15 @@
  * later, it should be built"; the agreed boards draw a bookmark on the practice card and a "Saved
  * questions" row on the subject home).
  *
- * Kept exactly as Paper Trail keeps its saved papers (PaperTrail/recentsStore.ts): localStorage, per
- * student, on this device, so it works offline and asks nothing new of the server. One list per deck
+ * Kept as Paper Trail keeps its saved papers (PaperTrail/recentsStore.ts): localStorage, per student, so
+ * it works offline; and, since 29 Nov 2026 (Alex: "Should stay in the account, not necessarily the
+ * device"), written through to the student's account and joined with it when the bank opens
+ * (utils/accountSaved.ts), so the list follows the student to another device. One list per deck
  * (subject and level, MarkBank.tsx's deckId), so a second subject's saved questions are its own. An entry
  * is only the card's id and when it was saved; the card itself is looked up in the deck when shown, so a
  * saved id the bank no longer holds is simply not listed.
  */
+import { noteChange, readRemoved, reconcileSaved, writeMarks, writeRemoved, type SavedMarks } from '../../utils/accountSaved';
 
 /** One saved question: its card id and when it was saved (epoch ms). */
 export interface SavedQuestion { id: string; at: number }
@@ -45,13 +48,34 @@ export const listSavedQuestions = (uid: string | undefined, deckId: string): Sav
 export const isQuestionSaved = (uid: string | undefined, deckId: string, cardId: string): boolean =>
   readList(uid, deckId).some(entry => entry.id === cardId);
 
-/** Save the question, or unsave it if it is saved. Returns the NEW state (true = now saved). */
+/** Save the question, or unsave it if it is saved. Returns the NEW state (true = now saved). The device
+ *  copy changes at once; the account copy is written after it, quietly (a failure leaves the device's). */
 export function toggleSavedQuestion(uid: string | undefined, deckId: string, cardId: string, now: number): boolean {
   const list = readList(uid, deckId);
-  if (list.some(entry => entry.id === cardId)) {
-    writeList(uid, deckId, list.filter(entry => entry.id !== cardId));
-    return false;
-  }
-  writeList(uid, deckId, [{ id: cardId, at: now }, ...list]);
-  return true;
+  const on = !list.some(entry => entry.id === cardId);
+  writeList(uid, deckId, on ? [{ id: cardId, at: now }, ...list] : list.filter(entry => entry.id !== cardId));
+  noteChange('questions', uid, deckId, cardId, on, now);
+  void writeMarks('questions', uid, deckId, { [cardId]: { on, at: now } });
+  return on;
+}
+
+/** This device's list as marks: what is saved, and what was removed here and when. */
+function localMarks(uid: string | undefined, deckId: string): SavedMarks {
+  const marks: SavedMarks = {};
+  for (const [id, at] of Object.entries(readRemoved('questions', uid, deckId))) marks[id] = { on: false, at };
+  for (const entry of readList(uid, deckId)) marks[entry.id] = { on: true, at: entry.at };
+  return marks;
+}
+
+function writeLocalMarks(uid: string | undefined, deckId: string, marks: SavedMarks) {
+  const entries = Object.entries(marks);
+  writeList(uid, deckId, entries.filter(([, mark]) => mark.on).map(([id, mark]) => ({ id, at: mark.at })).sort((a, b) => b.at - a.at));
+  writeRemoved('questions', uid, deckId, Object.fromEntries(entries.filter(([, mark]) => !mark.on).map(([id, mark]) => [id, mark.at])));
+}
+
+/** Join this deck's list with the account's (when the bank opens). Resolves to the joined list, most
+ *  recently saved first, or null when there is no account copy to join (demo, guest, offline). */
+export async function syncSavedQuestions(uid: string | undefined, deckId: string): Promise<SavedQuestion[] | null> {
+  const joined = await reconcileSaved('questions', uid, deckId, () => localMarks(uid, deckId), marks => writeLocalMarks(uid, deckId, marks));
+  return joined ? readList(uid, deckId) : null;
 }

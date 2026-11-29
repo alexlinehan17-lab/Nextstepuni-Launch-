@@ -1,7 +1,7 @@
 import { markBankCurriculumMenu, cardsForMenuTopic } from './curriculumMenu';
 import { consumeInitialPracticeLink } from './markBankDeepLink';
 import { linkOpenedInPlace } from '../../utils/inPlaceLink';
-import { listSavedQuestions, toggleSavedQuestion } from './savedQuestions';
+import { listSavedQuestions, syncSavedQuestions, toggleSavedQuestion } from './savedQuestions';
 import { useOptionalNavigation } from '../../contexts/NavigationContext';
 import { loadAtlasModel } from '../PaperTrail/atlasModel';
 import { resolveSubjectId } from '../../curriculumRegistry';
@@ -213,10 +213,15 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   const deckId = `${subjectId}-${level}`;
   const [deck, setDeck] = useState<DeckState>(() => readLocal(uid, deckId));
   const [screen, setScreen] = useState<Screen>({ name: 'board' });
-  // Saved questions (the bookmark on the practice card), kept on this device per deck, as Paper Trail keeps
-  // its saved papers (savedQuestions.ts). Most recently saved first.
+  // Saved questions (the bookmark on the practice card), per deck, most recently saved first: this device's
+  // list at once, then joined with the account's (savedQuestions.ts), so they follow the student.
   const [savedIds, setSavedIds] = useState<string[]>(() => listSavedQuestions(uid, deckId).map(entry => entry.id));
-  useEffect(() => { setSavedIds(listSavedQuestions(uid, deckId).map(entry => entry.id)); }, [uid, deckId]);
+  useEffect(() => {
+    let current = true;
+    setSavedIds(listSavedQuestions(uid, deckId).map(entry => entry.id));
+    void syncSavedQuestions(uid, deckId).then(list => { if (current && list) setSavedIds(list.map(entry => entry.id)); });
+    return () => { current = false; };
+  }, [uid, deckId]);
   const toggleSaved = useCallback((cardId: string) => {
     toggleSavedQuestion(uid, deckId, cardId, now());
     setSavedIds(listSavedQuestions(uid, deckId).map(entry => entry.id));
