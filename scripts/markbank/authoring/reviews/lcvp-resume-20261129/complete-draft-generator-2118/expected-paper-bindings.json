@@ -1,0 +1,135 @@
+{
+  "2010-main": {
+    "fileid": "LC462CLP000EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2010/LC462CLP000EV.pdf"
+    ],
+    "sha256": "4669535c42a2604efb2288fef4d1e814e52949af561cef5ee04f93b3e86935a7"
+  },
+  "2011-main": {
+    "fileid": "LC462CLP000EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2011/LC462CLP000EV.pdf"
+    ],
+    "sha256": "29ae5c3837408a0de0881d46a6871d1e0f1dae7c4915049becba3a43537570e4"
+  },
+  "2012-main": {
+    "fileid": "LC462CLP000EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf"
+    ],
+    "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9"
+  },
+  "2013-main": {
+    "fileid": "LC462CLP000EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2013/LC462CLP000EV.pdf"
+    ],
+    "sha256": "7c3a6eaa8ed56a8d3ebddc4d804ad4e23d8975a8959c5f75b9cef2ac979e39ae"
+  },
+  "2014-main": {
+    "fileid": "LC462CLP000EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2014/LC462CLP000EV.pdf"
+    ],
+    "sha256": "0ab57a643775584bec9477d433825260b70cfbd9e39b007a56d678cbaf209d37"
+  },
+  "2015-main": {
+    "fileid": "LC462CLP000EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2015/LC462CLP000EV.pdf"
+    ],
+    "sha256": "535d587fe354959c1a99a6155032a2931f6307095c09ed9701df0cff3d2f26e6"
+  },
+  "2016-main": {
+    "fileid": "LC462CLPO00EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf"
+    ],
+    "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903"
+  },
+  "2017-main": {
+    "fileid": "LC462CLPO00EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2017/LC462CLPO00EV.pdf"
+    ],
+    "sha256": "9a37c1d576ef1166a0343814c53d69ba9583d0bd0ac1ffbc22b1a712e56fca71"
+  },
+  "2018-main": {
+    "fileid": "LC462CLP000EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2018/LC462CLP000EV.pdf"
+    ],
+    "sha256": "3e7b2a2c14343b958d854641b637afca191a22ba6ae674e7d0fcfc81cd9c1276"
+  },
+  "2019-main": {
+    "fileid": "LC462CLP000EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2019/LC462CLP000EV.pdf"
+    ],
+    "sha256": "187deb870b2768baa94a541da83c0d0447a167bc7f0d7ed94fe80659007cd752"
+  },
+  "2020-main": {
+    "fileid": "LC462CLP000EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2020/LC462CLP000EV.pdf"
+    ],
+    "sha256": "2834437686d332ead96ce729989f46b8018dd2b3348914b5e55c45a9beeeef37"
+  },
+  "2021-main": {
+    "fileid": "LC462CLP000EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf"
+    ],
+    "sha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445"
+  },
+  "2022-deferred": {
+    "fileid": "LC462CLP000EV-deferred",
+    "sourcePDFs": [
+      "paper-trail-corpus/deferredexams/2022/LC462CLP000EV.pdf"
+    ],
+    "sha256": "e345113703ad6ab2ed12634e6f6cba9b71795cc89cb20437fe61529443096835"
+  },
+  "2022-main": {
+    "fileid": "LC462CLP000EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2022/LC462CLP000EV.pdf"
+    ],
+    "sha256": "aed2d4bfd2d92123bb891bf3d139f0e256472209385b5884811ab1e1ef729600"
+  },
+  "2023-deferred": {
+    "fileid": "LC462CLP000EV-deferred",
+    "sourcePDFs": [
+      "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf"
+    ],
+    "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12"
+  },
+  "2023-main": {
+    "fileid": "LC462CLP000EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf"
+    ],
+    "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492"
+  },
+  "2024-main": {
+    "fileid": "LC462CLP000EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2024/LC462CLP000EV.pdf"
+    ],
+    "sha256": "59764baea4b1a88cfbe2be04276a3be6b21ff324ae113ec6da6bf1c4e9fecf74"
+  },
+  "2025-main": {
+    "fileid": "LC462CLP000EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf"
+    ],
+    "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce"
+  },
+  "2026-main": {
+    "fileid": "LC462CLP000EV",
+    "sourcePDFs": [
+      "paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf"
+    ],
+    "sha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50"
+  }
+}

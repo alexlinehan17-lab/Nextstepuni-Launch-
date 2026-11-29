@@ -1,0 +1,19 @@
+node:fs:484
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open '/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/codex-resume-20261129/generator-scratch/complete-draft-generator-2118-generator-20261129T212000Z/scripts/markbank/authoring/lcvp/2014-cl-main-review.json'
+    at readFileSync (node:fs:484:20)
+    at reviewedLcvpSource (file:///Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/codex-resume-20261129/generator-scratch/complete-draft-generator-2118-generator-20261129T212000Z/scripts/markbank/lcvpSources.mjs:97:33)
+    at schemeFor (file:///Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/codex-resume-20261129/generator-scratch/complete-draft-generator-2118-generator-20261129T212000Z/scripts/markbank/build-deck.mjs:989:45)
+    at file:///Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/codex-resume-20261129/generator-scratch/complete-draft-generator-2118-generator-20261129T212000Z/scripts/markbank/build-deck.mjs:2145:38
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/codex-resume-20261129/generator-scratch/complete-draft-generator-2118-generator-20261129T212000Z/scripts/markbank/authoring/lcvp/2014-cl-main-review.json'
+}
+
+Node.js v24.19.0

@@ -139,7 +139,9 @@ try:
             assert key in runtime and without_empty_notes(runtime[key]) == without_empty_notes(value), (card['id'], key)
             if runtime[key] != value:
                 omissions.append({'id': card['id'], 'field': key, 'reason': 'Existing serializer omits empty contextNote only'})
-        expected_fileid = paper_bindings[str(card['year'])]['fileid'] if paper_bindings else 'LC462CLP000EV'
+        sitting_key = f"{card['year']}-{'deferred' if '-deferred-' in card['id'] else 'main'}"
+        binding_key = sitting_key if paper_bindings and sitting_key in paper_bindings else str(card['year'])
+        expected_fileid = paper_bindings[binding_key]['fileid'] if paper_bindings else 'LC462CLP000EV'
         assert runtime['paperFileid'] == expected_fileid and runtime['schemeCitation'], (card['id'], runtime['paperFileid'], expected_fileid)
         if '-deferred-' in card['id']:
             assert expected_fileid.endswith('-deferred') and 'deferred examination' in runtime['schemeCitation']

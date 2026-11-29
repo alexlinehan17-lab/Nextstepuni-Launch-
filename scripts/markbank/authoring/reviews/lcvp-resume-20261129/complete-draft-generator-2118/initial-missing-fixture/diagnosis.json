@@ -1,0 +1,4 @@
+{
+  "failure": "Isolated fixture omitted the newly merged 2014 source-map JSON; generator stopped before completing.",
+  "correction": "Copy unchanged main 2014 source manifest and its exact verified PDF inputs into isolated scratch. No application builder or card input change."
+}
