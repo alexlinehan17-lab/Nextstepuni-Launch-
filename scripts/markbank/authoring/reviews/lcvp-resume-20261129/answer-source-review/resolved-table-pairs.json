@@ -1,0 +1,93 @@
+{
+  "at": "2026-11-29T20:06:30.687325+00:00",
+  "reader": "Codex",
+  "imagesActuallyViewed": [
+    {
+      "file": "lcvp-2017-cl-b3a-scheme-8.png",
+      "sha256": "c0af9e9ebabbb4bd87c3e905d88c3ffbdb0252cce7d8c8b81a72b28185c50307"
+    },
+    {
+      "file": "lcvp-2016-cl-a7-scheme-5.png",
+      "sha256": "48379fe4e6a9230ffb7d39359f233e68b8abf3dde7a917705db8df24ffb3be30"
+    }
+  ],
+  "cards": [
+    "lcvp-2017-cl-b3a",
+    "lcvp-2016-cl-a7"
+  ],
+  "resolvedAtoms": 14,
+  "inspection": "The ten entrepreneur/employee pairs and four manager/leader pairs match the left and right entries in the same original printed rows. The em dash is a display join between columns. Both sides are literal. The printed spellings, including entrepeneur and Facilities creativity, are retained rather than silently corrected.",
+  "changesToCards": 0,
+  "decisions": [
+    {
+      "cardId": "lcvp-2017-cl-b3a",
+      "pointer": "/rows/0/group/options/0",
+      "status": "Both exact quoted halves and their printed row pairing verified on the rendered original page."
+    },
+    {
+      "cardId": "lcvp-2017-cl-b3a",
+      "pointer": "/rows/0/group/options/1",
+      "status": "Both exact quoted halves and their printed row pairing verified on the rendered original page."
+    },
+    {
+      "cardId": "lcvp-2017-cl-b3a",
+      "pointer": "/rows/0/group/options/2",
+      "status": "Both exact quoted halves and their printed row pairing verified on the rendered original page."
+    },
+    {
+      "cardId": "lcvp-2017-cl-b3a",
+      "pointer": "/rows/0/group/options/3",
+      "status": "Both exact quoted halves and their printed row pairing verified on the rendered original page."
+    },
+    {
+      "cardId": "lcvp-2017-cl-b3a",
+      "pointer": "/rows/0/group/options/4",
+      "status": "Both exact quoted halves and their printed row pairing verified on the rendered original page."
+    },
+    {
+      "cardId": "lcvp-2017-cl-b3a",
+      "pointer": "/rows/0/group/options/5",
+      "status": "Both exact quoted halves and their printed row pairing verified on the rendered original page."
+    },
+    {
+      "cardId": "lcvp-2017-cl-b3a",
+      "pointer": "/rows/0/group/options/6",
+      "status": "Both exact quoted halves and their printed row pairing verified on the rendered original page."
+    },
+    {
+      "cardId": "lcvp-2017-cl-b3a",
+      "pointer": "/rows/0/group/options/7",
+      "status": "Both exact quoted halves and their printed row pairing verified on the rendered original page."
+    },
+    {
+      "cardId": "lcvp-2017-cl-b3a",
+      "pointer": "/rows/0/group/options/8",
+      "status": "Both exact quoted halves and their printed row pairing verified on the rendered original page."
+    },
+    {
+      "cardId": "lcvp-2017-cl-b3a",
+      "pointer": "/rows/0/group/options/9",
+      "status": "Both exact quoted halves and their printed row pairing verified on the rendered original page."
+    },
+    {
+      "cardId": "lcvp-2016-cl-a7",
+      "pointer": "/rows/0/group/options/0",
+      "status": "Both exact quoted halves and their printed row pairing verified on the rendered original page."
+    },
+    {
+      "cardId": "lcvp-2016-cl-a7",
+      "pointer": "/rows/0/group/options/1",
+      "status": "Both exact quoted halves and their printed row pairing verified on the rendered original page."
+    },
+    {
+      "cardId": "lcvp-2016-cl-a7",
+      "pointer": "/rows/0/group/options/2",
+      "status": "Both exact quoted halves and their printed row pairing verified on the rendered original page."
+    },
+    {
+      "cardId": "lcvp-2016-cl-a7",
+      "pointer": "/rows/0/group/options/3",
+      "status": "Both exact quoted halves and their printed row pairing verified on the rendered original page."
+    }
+  ]
+}

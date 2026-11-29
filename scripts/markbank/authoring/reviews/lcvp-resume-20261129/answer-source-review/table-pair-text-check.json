@@ -1,0 +1,310 @@
+[
+  {
+    "cardId": "lcvp-2017-cl-b3a",
+    "pointer": "/rows/0/group/options/0",
+    "parts": [
+      "Comes up with an idea/sets up the business/makes all major decisions",
+      "Implements entrepeneur’s idea/decisions"
+    ],
+    "bothLiteral": true,
+    "matches": [
+      true,
+      true
+    ],
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "pages": [
+      8
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-b3a",
+    "pointer": "/rows/0/group/options/1",
+    "parts": [
+      "Owns the business/personal satisfacton",
+      "Is an employee of the business"
+    ],
+    "bothLiteral": true,
+    "matches": [
+      true,
+      true
+    ],
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "pages": [
+      8
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-b3a",
+    "pointer": "/rows/0/group/options/2",
+    "parts": [
+      "Takes a risk",
+      "Takes no personal/monetary risk"
+    ],
+    "bothLiteral": true,
+    "matches": [
+      true,
+      true
+    ],
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "pages": [
+      8
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-b3a",
+    "pointer": "/rows/0/group/options/3",
+    "parts": [
+      "May make a large profit or make a loss",
+      "Earns a salary"
+    ],
+    "bothLiteral": true,
+    "matches": [
+      true,
+      true
+    ],
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "pages": [
+      8
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-b3a",
+    "pointer": "/rows/0/group/options/4",
+    "parts": [
+      "May not have specific skills",
+      "Usually have a skill"
+    ],
+    "bothLiteral": true,
+    "matches": [
+      true,
+      true
+    ],
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "pages": [
+      8
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-b3a",
+    "pointer": "/rows/0/group/options/5",
+    "parts": [
+      "Has to be innovative for business survival",
+      "Complete all duties relevant to the job"
+    ],
+    "bothLiteral": true,
+    "matches": [
+      true,
+      true
+    ],
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "pages": [
+      8
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-b3a",
+    "pointer": "/rows/0/group/options/6",
+    "parts": [
+      "Future focused – always planning ahead",
+      "More focused on now and getting the job done."
+    ],
+    "bothLiteral": true,
+    "matches": [
+      true,
+      true
+    ],
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "pages": [
+      8
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-b3a",
+    "pointer": "/rows/0/group/options/7",
+    "parts": [
+      "Has to access finance",
+      "Gets their wage, doesn’t have to worry about how to finance the running of the business"
+    ],
+    "bothLiteral": true,
+    "matches": [
+      true,
+      true
+    ],
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "pages": [
+      8
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-b3a",
+    "pointer": "/rows/0/group/options/8",
+    "parts": [
+      "Has to ensure the business is legally compliant in all areas e.g. Health & Safety",
+      "Must abide by the business Health and Safety statement"
+    ],
+    "bothLiteral": true,
+    "matches": [
+      true,
+      true
+    ],
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "pages": [
+      8
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-b3a",
+    "pointer": "/rows/0/group/options/9",
+    "parts": [
+      "Long working hours/difficult to take holidays",
+      "Set holidays/hours of work"
+    ],
+    "bothLiteral": true,
+    "matches": [
+      true,
+      true
+    ],
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "pages": [
+      8
+    ]
+  },
+  {
+    "cardId": "lcvp-2016-cl-a7",
+    "pointer": "/rows/0/group/options/0",
+    "parts": [
+      "Controls",
+      "Inspires/motivates"
+    ],
+    "bothLiteral": true,
+    "matches": [
+      true,
+      true
+    ],
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "pages": [
+      5
+    ]
+  },
+  {
+    "cardId": "lcvp-2016-cl-a7",
+    "pointer": "/rows/0/group/options/1",
+    "parts": [
+      "Focuses on task in hand",
+      "Sees the bigger picture"
+    ],
+    "bothLiteral": true,
+    "matches": [
+      true,
+      true
+    ],
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "pages": [
+      5
+    ]
+  },
+  {
+    "cardId": "lcvp-2016-cl-a7",
+    "pointer": "/rows/0/group/options/2",
+    "parts": [
+      "Strict with people/apathy/disengaged",
+      "Empathetic"
+    ],
+    "bothLiteral": true,
+    "matches": [
+      true,
+      true
+    ],
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "pages": [
+      5
+    ]
+  },
+  {
+    "cardId": "lcvp-2016-cl-a7",
+    "pointer": "/rows/0/group/options/3",
+    "parts": [
+      "Tells them what to do",
+      "Facilities creativity"
+    ],
+    "bothLiteral": true,
+    "matches": [
+      true,
+      true
+    ],
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "pages": [
+      5
+    ]
+  }
+]

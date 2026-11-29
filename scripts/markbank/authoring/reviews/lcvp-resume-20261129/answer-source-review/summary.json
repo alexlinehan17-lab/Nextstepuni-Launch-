@@ -1,0 +1,26 @@
+{
+  "at": "2026-11-29T19:58:34.038151+00:00",
+  "candidateSha256": "c75d14a752cc37b4ec19ac114d4e65c9129539fecaf36108f2395417d98e5ec2",
+  "cards": 905,
+  "textAtoms": 5247,
+  "statusCounts": {
+    "continuous normalized text on a cited scheme page": 3227,
+    "explicit pipe-separated source quotations on cited pages": 279,
+    "numbered scoring control; not answer content": 1303,
+    "fixed notice; appropriateness checked separately": 161,
+    "needs page inspection": 267,
+    "exact question label; answer content checked separately": 10
+  },
+  "pendingAtoms": 267,
+  "pendingCards": 117,
+  "schemePdfsHashVerified": 19,
+  "physicalSchemePagesRead": 294,
+  "applicationChanged": false,
+  "limits": [
+    "This is a screening inventory, not an answer-correctness or completion pass.",
+    "Text comparison normalizes glyph variants, whitespace and case. It does not validate reading order, completeness, scoring or linkage.",
+    "Unmatched text can reflect table layouts, joins, headings or extraction faults; original pages must be inspected before any correction.",
+    "No exclusions or confidence holds were introduced. All printed asks remain in scope.",
+    "Free-form control notes without a recognized quotation marker are not treated as source quotations in this first screen."
+  ]
+}
