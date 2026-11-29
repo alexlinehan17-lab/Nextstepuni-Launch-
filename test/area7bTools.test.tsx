@@ -92,9 +92,16 @@ describe('Coursework Studio (area 7b)', () => {
     const sheet = screen.getByRole('dialog');
     expect(sheet).toHaveClass('ui-sheet');
     expect(within(sheet).getByLabelText('Type of evidence')).toBeInTheDocument();
-    expect(within(sheet).getByRole('button', { name: 'Save evidence' })).toHaveAttribute('aria-disabled', 'true');
+    // Area 11 (piece 10): Save says what is missing, in the approved words, instead of going pale.
+    expect(within(sheet).getByRole('button', { name: 'Save evidence' })).toHaveAttribute('data-missing');
+    expect(within(sheet).getByRole('button', { name: 'Add a useful name and what you found, did or noticed.' })).toBeInTheDocument();
     fireEvent.change(within(sheet).getByLabelText('Give it a useful name'), { target: { value: 'A note' } });
+    expect(within(sheet).getByRole('button', { name: 'Add what you found, did or noticed.' })).toBeInTheDocument();
+    // Pressing the line takes the student to the empty box.
+    fireEvent.click(within(sheet).getByRole('button', { name: 'Add what you found, did or noticed.' }));
+    expect(within(sheet).getByLabelText('What did you find, do or notice?')).toHaveFocus();
     fireEvent.change(within(sheet).getByLabelText('What did you find, do or notice?'), { target: { value: 'Something I saw.' } });
+    expect(within(sheet).getByRole('button', { name: 'Save evidence' })).not.toHaveAttribute('data-missing');
     expect(within(sheet).getByRole('button', { name: 'Save evidence' })).not.toHaveAttribute('aria-disabled');
   });
 });

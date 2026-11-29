@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { BookOpen, Check, ChevronLeft, FileText, Plus, RotateCcw, X } from 'lucide-react';
 import { Arrow, Button, Glyph, TextButton } from '../ui/Button';
 import { Sheet } from '../ui/Sheet';
@@ -10,6 +10,7 @@ import { courseworkResources, scopePrompts, type CourseworkResource, type Resour
 import { activeEvidence, newId, today, type CourseworkProject, type Evidence, type Milestone } from './model';
 import { emptySupport, feedbackRecords, newFeedback, newPractice, newRestart, upsert, type EvidenceRole, type FeedbackDraft, type PracticeDraft, type PressureDraft, type ResourceDraft, type RestartDraft, type SupportDrafts } from './supportState';
 import { practiceEvidence } from './practiceContent';
+import { missingStep, type Need } from './missingLine';
 import './coursework-activities.css';
 
 export type SupportPanel='restart'|'pressure'|'resources'|'feedback';
@@ -115,6 +116,10 @@ function restartOptions(project:CourseworkProject) {
 function Restart({project,value,onChange,onResource,onSave,onNew,hasSaved}:{onNew:()=>void;hasSaved:boolean;project:CourseworkProject;value:RestartDraft;onChange:(v:RestartDraft)=>void;onResource:(id:string)=>void;onSave:(v:RestartDraft)=>Promise<void>}) {
   const choices=restartOptions(project),choice=choices.find(b=>b.id===value.blocker)!;const steps=choice.steps.slice(0,value.minutes===5?1:value.minutes===15?2:3),complete=steps.filter((_,i)=>value.checked.includes(`${value.blocker}-${i}`)).length;
   const pct=complete/steps.length*100;
+  // The line above Save, in the box's own words (the approved table).
+  const noteRef=useRef<HTMLTextAreaElement>(null);
+  const noteWords:Record<string,string>={'The next action I am choosing':'the next action you are choosing','The question or decision I need help with':'the question or decision you need help with','The one action I will take next':'the one action you will take next'};
+  const needs:Need[]=value.note.trim()?[]:[{verb:'Add',object:noteWords[choice.prompt]??'the next action you are choosing',ref:noteRef}];
   return <>
     <div className="cw7s-ask">
       <h3>What is getting in the way?</h3>
@@ -136,9 +141,9 @@ function Restart({project,value,onChange,onResource,onSave,onNew,hasSaved}:{onNe
         <div className="cw7s-checklist">
           {steps.map((s,i)=>{const key=`${value.blocker}-${i}`;const on=value.checked.includes(key);return <ChoiceTile key={s} kind="several" label={s} chosen={on} onClick={()=>onChange({...value,checked:on?value.checked.filter(k=>k!==key):[...value.checked,key]})}/>;})}
         </div>
-        <AreaField label={choice.prompt} rows={3} maxLength={300} value={value.note} onChange={e=>onChange({...value,note:e.target.value})}/>
+        <AreaField ref={noteRef} label={choice.prompt} rows={3} maxLength={300} value={value.note} onChange={e=>onChange({...value,note:e.target.value})}/>
         <div className="cw7s-row">
-          <Button kind="main" {...waitFor(!value.note.trim())} onClick={()=>void onSave(value)}><Glyph icon={Plus} size={16}/>Save next step to Plan</Button>
+          <Button kind="main" missing={missingStep(needs)} onClick={()=>void onSave(value)}><Glyph icon={Plus} size={16}/>Save next step to Plan</Button>
           {hasSaved&&<TextButton onClick={onNew}>Start another step</TextButton>}
         </div>
       </div>
@@ -179,6 +184,11 @@ function Resources({catalogue,bookmarks,subject,year,onOpen,onBookmark}:{catalog
   </>;
 }
 function ResourceReader({resource,draft,onChange,onSave}:{resource:CourseworkResource;draft:ResourceDraft;onChange:(d:ResourceDraft)=>void;onSave:(d:ResourceDraft)=>Promise<void>}) {
+  const noteRef=useRef<HTMLTextAreaElement>(null);const whyRef=useRef<HTMLTextAreaElement>(null);const locatorRef=useRef<HTMLInputElement>(null);
+  const needs:Need[]=[];
+  if(!draft.note.trim())needs.push({verb:'Add',object:resource.url?'a detail worth keeping':'your response to the guide',ref:noteRef});
+  if(!draft.why.trim())needs.push({verb:'Add',object:'how it helps your question',ref:whyRef});
+  if(resource.url&&!draft.locator.trim())needs.push({verb:'Add',object:'the page, section or table',ref:locatorRef});
   return <div className="cw7s-reader">
     <div className="cw7s-reader-meta t-label"><span>{resource.kind}</span><span>{resource.checked?'Checked '+resource.checked:'NextStepUni learning prompts'}</span></div>
     <p>{resource.why}</p>
@@ -188,16 +198,23 @@ function ResourceReader({resource,draft,onChange,onSave}:{resource:CourseworkRes
     <p className="cw7s-limit">{resource.limit}</p>
     <div className="cw7s-takeaway">
       <h3>Bring something back.</h3>
-      <AreaField label={resource.url?'A detail worth keeping from the resource':'My response to the guide'} rows={4} maxLength={4000} value={draft.note} onChange={e=>onChange({...draft,note:e.target.value})}/>
-      <AreaField label="How this helps my question" rows={2} maxLength={2000} value={draft.why} onChange={e=>onChange({...draft,why:e.target.value})}/>
-      {resource.url&&<Field label="Page, section, table or access detail" help={resource.where?'The source record points to: '+resource.where:undefined} value={draft.locator} maxLength={500} onChange={e=>onChange({...draft,locator:e.target.value})} placeholder="Enough detail to find this again"/>}
-      <Button kind="main" {...waitFor(!draft.note.trim()||!draft.why.trim()||(!!resource.url&&!draft.locator.trim()))} onClick={()=>void onSave(draft)}><Glyph icon={Plus} size={16}/>Save takeaway to Evidence</Button>
+      <AreaField ref={noteRef} label={resource.url?'A detail worth keeping from the resource':'My response to the guide'} rows={4} maxLength={4000} value={draft.note} onChange={e=>onChange({...draft,note:e.target.value})}/>
+      <AreaField ref={whyRef} label="How this helps my question" rows={2} maxLength={2000} value={draft.why} onChange={e=>onChange({...draft,why:e.target.value})}/>
+      {resource.url&&<Field ref={locatorRef} label="Page, section, table or access detail" help={resource.where?'The source record points to: '+resource.where:undefined} value={draft.locator} maxLength={500} onChange={e=>onChange({...draft,locator:e.target.value})} placeholder="Enough detail to find this again"/>}
+      <Button kind="main" missing={missingStep(needs)} onClick={()=>void onSave(draft)}><Glyph icon={Plus} size={16}/>Save takeaway to Evidence</Button>
     </div>
   </div>;
 }
 
 function OwnPressure({project,value,onChange,onSave}:{project:CourseworkProject;value:PressureDraft;onChange:(v:PressureDraft)=>void;onSave:(v:PressureDraft)=>Promise<void>}) {
   const evidence=activeEvidence(project);const remaining=evidence.filter(e=>e.id!==value.withheld&&value.roles[e.id]);const patch=(p:Partial<PressureDraft>)=>onChange({...value,...p});
+  const claimRef=useRef<HTMLTextAreaElement>(null);const reasoningRef=useRef<HTMLTextAreaElement>(null);const limitRef=useRef<HTMLTextAreaElement>(null);const nextRef=useRef<HTMLInputElement>(null);const rolesRef=useRef<HTMLDivElement>(null);
+  const needs:Need[]=[];
+  if(!value.claim.trim())needs.push({verb:'Add',object:'the claim you can defend',ref:claimRef});
+  if(!value.reasoning.trim())needs.push({verb:'Add',object:'how the evidence supports it',ref:reasoningRef});
+  if(!value.limitation.trim())needs.push({verb:'Add',object:'the limit you would keep visible',ref:limitRef});
+  if(!value.next.trim())needs.push({verb:'Add',object:'one thing you would investigate next',ref:nextRef});
+  if(!evidence.some(e=>value.roles[e.id]))needs.push({verb:'Give',object:'at least one note a role',ref:rolesRef});
   return <>
     <div className="cw7s-claim"><span className="t-label">Your claim or decision</span><p className="cw7s-claim-text">{value.claim}</p></div>
     <div className="cw7s-slips">
@@ -207,7 +224,7 @@ function OwnPressure({project,value,onChange,onSave}:{project:CourseworkProject;
           <div className="cw7s-slip-meta"><span>{e.kind}</span>{value.withheld===e.id&&<b>Set aside for this test</b>}</div>
           <h3>{e.title}</h3>
           <p className="cw7s-evidence-text">{e.notes}</p>
-          <div className="cw7s-roles" role="group" aria-label={`Role of ${e.title}`}>
+          <div className="cw7s-roles" role="group" aria-label={`Role of ${e.title}`} ref={e.id===evidence[0]?.id?rolesRef:undefined}>
             {ROLES.map(role=><ChoiceTile key={role} compact kind="toggle" label={role} chosen={value.roles[e.id]===role} onClick={()=>{const roles={...value.roles};if(roles[e.id]===role)delete roles[e.id];else roles[e.id]=role;patch({roles});}}/>)}
             <ChoiceTile compact kind="toggle" label={value.withheld===e.id?'Restore':'Set aside'} chosen={value.withheld===e.id} onClick={()=>patch({withheld:value.withheld===e.id?'':e.id})}/>
           </div>
@@ -222,17 +239,22 @@ function OwnPressure({project,value,onChange,onSave}:{project:CourseworkProject;
       <p>Would the same claim still follow? What would you now need to find out?</p>
     </div></div>
     <div className="cw7s-rewrite">
-      <AreaField label="The claim I can defend, or question still open" rows={3} maxLength={4000} value={value.claim} onChange={e=>patch({claim:e.target.value})}/>
-      <AreaField label="How the evidence supports my thinking" rows={3} maxLength={8000} value={value.reasoning} onChange={e=>patch({reasoning:e.target.value})}/>
-      <AreaField label="The limit I would keep visible" rows={3} maxLength={5000} value={value.limitation} onChange={e=>patch({limitation:e.target.value})}/>
-      <Field label="One thing I would investigate next" value={value.next} maxLength={500} onChange={e=>patch({next:e.target.value})}/>
+      <AreaField ref={claimRef} label="The claim I can defend, or question still open" rows={3} maxLength={4000} value={value.claim} onChange={e=>patch({claim:e.target.value})}/>
+      <AreaField ref={reasoningRef} label="How the evidence supports my thinking" rows={3} maxLength={8000} value={value.reasoning} onChange={e=>patch({reasoning:e.target.value})}/>
+      <AreaField ref={limitRef} label="The limit I would keep visible" rows={3} maxLength={5000} value={value.limitation} onChange={e=>patch({limitation:e.target.value})}/>
+      <Field ref={nextRef} label="One thing I would investigate next" value={value.next} maxLength={500} onChange={e=>patch({next:e.target.value})}/>
       <p className="cw7s-muted">Saving updates this connection and retains its original claim. Setting evidence aside is only a thought experiment; it does not archive or delete a note.</p>
-      <Button kind="main" {...waitFor(!value.claim.trim()||!value.reasoning.trim()||!value.limitation.trim()||!value.next.trim()||!evidence.some(e=>value.roles[e.id]))} onClick={()=>void onSave(value)}><Glyph icon={Check} size={16}/>Save revised connection</Button>
+      <Button kind="main" missing={missingStep(needs)} onClick={()=>void onSave(value)}><Glyph icon={Check} size={16}/>Save revised connection</Button>
     </div>
   </>;
 }
 function Practice({value,onChange,onSave}:{value:PracticeDraft;onChange:(v:PracticeDraft)=>void;onSave:(v:PracticeDraft)=>Promise<void>}) {
   const patch=(v:Partial<PracticeDraft>)=>onChange({...value,...v});const chosen=practiceEvidence.filter(e=>value.roles[e.id]).length;
+  const claimRef=useRef<HTMLTextAreaElement>(null);const limitRef=useRef<HTMLTextAreaElement>(null);const nextRef=useRef<HTMLInputElement>(null);
+  const needs:Need[]=[];
+  if(!value.claim.trim())needs.push({verb:'Add',object:'your practice claim',ref:claimRef});
+  if(!value.limitation.trim())needs.push({verb:'Add',object:'your practice limitation',ref:limitRef});
+  if(!value.next.trim())needs.push({verb:'Add',object:'what you would investigate next',ref:nextRef});
   return <>
     <div className="cw7s-practice-label">Fictional example · digital scheduling · no material is copied into your Evidence or Connections</div>
     <div className="cw7s-claim"><p className="cw7s-claim-text">“Digital scheduling improves employee wellbeing.”</p></div>
@@ -252,24 +274,33 @@ function Practice({value,onChange,onSave}:{value:PracticeDraft;onChange:(v:Pract
     </div>
     <div className="cw7s-compare"><Button {...waitFor(chosen<3)} onClick={()=>patch({revealed:!value.revealed})}>{value.revealed?'Hide the reasoning':'Compare with a worked reading'}</Button><span className="cw7s-meta">{chosen}/3 evidence roles chosen · no score</span></div>
     {value.revealed&&<div className="cw7s-stress"><div className="cw7s-stress-in"><h3>Take away the interview support.</h3><p>{value.withheld?'The remaining notes do not establish a general wellbeing benefit. What would you need before making that claim?':'If the strongest supporting note disappeared, would the conclusion still follow?'}</p></div><Button aria-pressed={value.withheld} onClick={()=>patch({withheld:!value.withheld})}><Glyph icon={value.withheld?RotateCcw:X} size={16}/>{value.withheld?'Restore the note':'Set the first note aside'}</Button></div>}
-    <AreaField label="My practice claim or question" maxLength={4000} value={value.claim} onChange={e=>patch({claim:e.target.value})}/>
-    <AreaField label="My practice limitation" maxLength={3000} value={value.limitation} onChange={e=>patch({limitation:e.target.value})}/>
-    <Field label="What I would investigate next in this example" maxLength={500} value={value.next} onChange={e=>patch({next:e.target.value})}/>
-    <Button kind="main" {...waitFor(!value.claim.trim()||!value.limitation.trim()||!value.next.trim())} onClick={()=>void onSave(value)}>Save practice reflection</Button>
+    <AreaField ref={claimRef} label="My practice claim or question" maxLength={4000} value={value.claim} onChange={e=>patch({claim:e.target.value})}/>
+    <AreaField ref={limitRef} label="My practice limitation" maxLength={3000} value={value.limitation} onChange={e=>patch({limitation:e.target.value})}/>
+    <Field ref={nextRef} label="What I would investigate next in this example" maxLength={500} value={value.next} onChange={e=>patch({next:e.target.value})}/>
+    <Button kind="main" missing={missingStep(needs)} onClick={()=>void onSave(value)}>Save practice reflection</Button>
   </>;
 }
 function Feedback({value,onChange,onNew,onSave}:{value:FeedbackDraft;onChange:(v:FeedbackDraft)=>void;onNew:()=>void;onSave:(v:FeedbackDraft)=>Promise<void>}) {
   const [example,setExample]=useState(false);const patch=(p:Partial<FeedbackDraft>)=>onChange({...value,...p});
+  const commentRef=useRef<HTMLTextAreaElement>(null);const meaningRef=useRef<HTMLTextAreaElement>(null);const actionRef=useRef<HTMLTextAreaElement>(null);const proofRef=useRef<HTMLTextAreaElement>(null);const questionRef=useRef<HTMLTextAreaElement>(null);
+  const stepRefs={meaning:meaningRef,action:actionRef,proof:proofRef};
+  const needs:Need[]=[];
+  if(!value.comment.trim())needs.push({verb:'Add',object:'the feedback you received',ref:commentRef});
+  if(value.mode==='action'){
+    if(!value.meaning.trim())needs.push({verb:'Add',object:'what your teacher is asking for',ref:meaningRef});
+    if(!value.action.trim())needs.push({verb:'Add',object:'one action you will take',ref:actionRef});
+    if(!value.proof.trim())needs.push({verb:'Add',object:'what you will be able to show afterwards',ref:proofRef});
+  } else if(!value.question.trim())needs.push({verb:'Add',object:'the question you will bring to your teacher',ref:questionRef});
   return <>
-    <div className="cw7s-origin"><AreaField label="The feedback I received" help="Keep your teacher’s wording. Your interpretation belongs below." rows={3} maxLength={4000} value={value.comment} onChange={e=>patch({comment:e.target.value})} placeholder="Paste or record the actual comment."/></div>
+    <div className="cw7s-origin"><AreaField ref={commentRef} label="The feedback I received" help="Keep your teacher’s wording. Your interpretation belongs below." rows={3} maxLength={4000} value={value.comment} onChange={e=>patch({comment:e.target.value})} placeholder="Paste or record the actual comment."/></div>
     <div className="cw7s-mode" role="group" aria-label="How to handle feedback">
       <ChoiceTile kind="toggle" label="I can turn this into an action" chosen={value.mode==='action'} onClick={()=>patch({mode:'action'})}/>
       <ChoiceTile kind="toggle" label="I need to clarify it first" chosen={value.mode==='question'} onClick={()=>patch({mode:'question'})}/>
     </div>
-    {value.mode==='action'?<div className="cw7s-flow">{[{key:'meaning',label:'What I think my teacher is asking for'},{key:'action',label:'One action I will take'},{key:'proof',label:'What I will be able to show afterwards'}].map((f,i)=><div className="cw7s-step" key={f.key}><span className="cw7s-step-n ui-readout">0{i+1}</span><AreaField label={f.label} rows={3} maxLength={3000} value={value[f.key as 'meaning'|'action'|'proof']} onChange={e=>patch({[f.key]:e.target.value})}/></div>)}</div>
-      :<div className="cw7s-clarify"><h3>A precise question is progress.</h3><AreaField label="The question I will bring to my teacher" rows={4} maxLength={3000} value={value.question} onChange={e=>patch({question:e.target.value})} placeholder="When you said…, did you mean…? I was planning to…"/></div>}
+    {value.mode==='action'?<div className="cw7s-flow">{[{key:'meaning',label:'What I think my teacher is asking for'},{key:'action',label:'One action I will take'},{key:'proof',label:'What I will be able to show afterwards'}].map((f,i)=><div className="cw7s-step" key={f.key}><span className="cw7s-step-n ui-readout">0{i+1}</span><AreaField ref={stepRefs[f.key as 'meaning'|'action'|'proof']} label={f.label} rows={3} maxLength={3000} value={value[f.key as 'meaning'|'action'|'proof']} onChange={e=>patch({[f.key]:e.target.value})}/></div>)}</div>
+      :<div className="cw7s-clarify"><h3>A precise question is progress.</h3><AreaField ref={questionRef} label="The question I will bring to my teacher" rows={4} maxLength={3000} value={value.question} onChange={e=>patch({question:e.target.value})} placeholder="When you said…, did you mean…? I was planning to…"/></div>}
     <div className="cw7s-row">
-      <Button kind="main" {...waitFor(!value.comment.trim()||(value.mode==='action'?(!value.meaning.trim()||!value.action.trim()||!value.proof.trim()):!value.question.trim()))} onClick={()=>void onSave(value)}><Glyph icon={Plus} size={16}/>{value.mode==='action'?'Save feedback and action':'Save feedback and teacher question'}</Button>
+      <Button kind="main" missing={missingStep(needs)} onClick={()=>void onSave(value)}><Glyph icon={Plus} size={16}/>{value.mode==='action'?'Save feedback and action':'Save feedback and teacher question'}</Button>
       <TextButton onClick={()=>setExample(v=>!v)}>{example?'Hide example':'See a worked example'}</TextButton>
     </div>
     <details className="cw7s-another"><summary>Start another feedback record</summary><p>Save this feedback into Evidence and Plan first if you want to keep it. A saved draft is replaced when you start and save another. Starting another clears these entry fields; previously saved Evidence and Plan records remain.</p><Button onClick={onNew}>Start another comment</Button></details>

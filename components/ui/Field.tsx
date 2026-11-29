@@ -63,6 +63,13 @@ export const Field = React.forwardRef<HTMLInputElement, FieldProps>(function Fie
   );
 });
 
+/** Fields side by side in a row (Alex, 29 Nov 2026: "These should be aligned"): the labels start on one line
+ *  and the boxes sit on one line, however a label wraps; notes under the boxes line up too. Each child is a
+ *  Field (or anything laid out as `.ui-field`: a label, its box, a note). One column each, equal widths. */
+export function FieldRow({ children, className = '' }: { children: ReactNode; className?: string }) {
+  return <div className={`ui-part ui-field-row ${className}`.trim()}>{children}</div>;
+}
+
 export interface AreaFieldProps extends TextareaHTMLAttributes<HTMLTextAreaElement> {
   /** The label above the field, if the screen shows one (a module's own words). */
   label?: ReactNode;

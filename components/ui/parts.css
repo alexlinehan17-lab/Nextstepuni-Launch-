@@ -768,6 +768,15 @@ html[data-message-room] .ui-sheet-foot { padding-top: calc(var(--message-room, 0
 /* ── 6. Field, rows, the sheet of paper, the pressable box ───────────────── */
 
 .ui-field { display: flex; flex-direction: column; gap: var(--space-2); }
+/* Fields side by side (FieldRow): each field's label, box and note sit on three shared rows, so labels start
+   together and boxes line up however a label wraps (Alex, 29 Nov 2026). */
+.ui-field-row { display: grid; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; column-gap: var(--space-3); row-gap: 0; align-items: start; }
+@supports (grid-template-rows: subgrid) {
+  .ui-field-row > .ui-field { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: var(--space-2); align-content: start; }
+  .ui-field-row > .ui-field > .ui-field-label { grid-row: 1; align-self: start; }
+  .ui-field-row > .ui-field > :not(.ui-field-label):not(.ui-field-help):not(.ui-field-error) { grid-row: 2; }
+  .ui-field-row > .ui-field > :is(.ui-field-help, .ui-field-error) { grid-row: 3; }
+}
 .ui-field-label { color: var(--ink-primary); font-size: 13px; line-height: 18px; }
 .ui-field-wrap { position: relative; display: block; }
 .ui-field-input {

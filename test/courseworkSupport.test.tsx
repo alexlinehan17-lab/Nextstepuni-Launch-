@@ -36,7 +36,9 @@ describe('Integrated coursework support',()=>{
     fireEvent.click(within(article).getByRole('button',{name:'Keep on my shelf'}));await saved('Resource shelf saved.');
     fireEvent.click(within(article).getByRole('button',{name:'Open resource notes'}));
     fill('A detail worth keeping from the resource','The source describes businesses at sector level.');fill('How this helps my question','Useful context, not a measure of wellbeing in my café.');
-    expect(screen.getByRole('button',{name:'Save takeaway to Evidence'})).toHaveAttribute('aria-disabled','true');
+    // Area 11 (piece 10): Save says what is missing (the source's page) instead of going pale, and takes the student there.
+    expect(screen.getByRole('button',{name:'Save takeaway to Evidence'})).toHaveAttribute('data-missing');
+    click('Add the page, section or table.');expect(screen.getByLabelText('Page, section, table or access detail')).toHaveFocus();
     fill('Page, section, table or access detail','Project resources by theme, accessed 30 October 2026');click('Save takeaway to Evidence');await saved('Takeaway saved in Evidence.');
     const project=store.get().projects[0];expect(project.support?.bookmarks).toContain('data-cso-business-2027');expect(project.evidence.at(-1)).toMatchObject({kind:'Source',author:'Central Statistics Office',locator:'Project resources by theme, accessed 30 October 2026',notes:'The source describes businesses at sector level.'});expect(project.evidence.at(-1)?.url).toContain('cso.ie');
   });
