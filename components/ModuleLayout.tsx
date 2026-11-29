@@ -128,7 +128,9 @@ export const ModuleLayout: React.FC<ModuleLayoutProps> = ({
     clearModuleResumeRequest(moduleId);
   }, [moduleId, progress, sections, readingMode]);
 
-  // Scroll to top whenever the active section changes
+  // Scroll to top whenever the active section changes. The old section leaves at once (exit duration 0):
+  // it used to fade out while this scroll pulled it back to its top, so the step just read came back into
+  // view before the new one faded in (area 9 Part 2, kind f). One short fade, the new step's.
   useEffect(() => {
     window.scrollTo({ top: 0 });
     if (mainRef.current) {
@@ -354,7 +356,7 @@ function ReaderView(props: ReaderViewProps) {
     <main className="rd-step" ref={mainRef as React.RefObject<HTMLElement>}>
       <ReaderStepContext.Provider value={{ index: activeSection, total, name: sectionName(sections[activeSection]?.eyebrow) }}>
         <ModuleReferencesProvider value={references ?? []}>
-          <AnimatePresence mode="wait" initial={false}><motion.div key={sections[activeSection]?.id ?? activeSection} initial={{ opacity: 0, y: reducedMotion ? 0 : 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: reducedMotion ? 0 : .22 }} className="mr-page-content rd-page">
+          <AnimatePresence mode="wait" initial={false}><motion.div key={sections[activeSection]?.id ?? activeSection} initial={{ opacity: 0, y: reducedMotion ? 0 : 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, transition: { duration: 0 } }} transition={{ duration: reducedMotion ? 0 : .22 }} className="mr-page-content rd-page">
             {content}
             <div className="rd-save">{saveStatus}</div>
             <div className="mr-page-signoff rd-signoff"><span>A little further than before.</span><Readout className="mw-ink3">{pad2(activeSection + 1)}</Readout></div>
@@ -430,7 +432,7 @@ function ReaderView(props: ReaderViewProps) {
             <div className="rd-dsheet-face">
               <ReaderStepContext.Provider value={{ index: activeSection, total, name: sectionName(sections[activeSection]?.eyebrow) }}>
                 <ModuleReferencesProvider value={references ?? []}>
-                  <AnimatePresence mode="wait" initial={false}><motion.div key={sections[activeSection]?.id ?? activeSection} initial={{ opacity: 0, y: reducedMotion ? 0 : 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: reducedMotion ? 0 : .22 }} className="mr-page-content rd-page">
+                  <AnimatePresence mode="wait" initial={false}><motion.div key={sections[activeSection]?.id ?? activeSection} initial={{ opacity: 0, y: reducedMotion ? 0 : 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, transition: { duration: 0 } }} transition={{ duration: reducedMotion ? 0 : .22 }} className="mr-page-content rd-page">
                     {content}
                     <div className="rd-save">{saveStatus}</div>
                     <div className="mr-page-signoff rd-signoff"><span>A little further than before.</span><Readout className="mw-ink3">{pad2(activeSection + 1)}</Readout></div>
