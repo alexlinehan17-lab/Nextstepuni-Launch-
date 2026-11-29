@@ -2297,7 +2297,7 @@ const GAP_OPTS: { k: GapKind; label: string }[] = [
   { k: 'timing', label: 'Ran out of time' },
 ];
 
-const RevealContent: React.FC<{
+export const RevealContent: React.FC<{
   q: PaperAnswerQuestion;
   wide: boolean;
   reduced: boolean;
@@ -2403,9 +2403,7 @@ const RevealContent: React.FC<{
       </MotionDiv>
     </>
   );
-  const foot = (
-    <>
-      {selfMark && (
+  const selfMarking = selfMark ? (
         <div className="pv-selfmark">
           <div className="pv-selfmark-head">
             <p className="t-label">How did you do against the scheme?</p>
@@ -2445,24 +2443,27 @@ const RevealContent: React.FC<{
             </>
           )}
         </div>
-      )}
+  ) : null;
+  const end = (
       <div className="pv-reveal-end">
         <span className="pv-reveal-copy">{copyright ?? '© State Examinations Commission'}</span>
         <TextButton arrow="forward" aria-disabled={!firstPage || undefined} onClick={() => { if (firstPage) onFullScheme(firstPage); }}>
           View full scheme
         </TextButton>
       </div>
-    </>
   );
-  // On a phone: the shared Sheet, Close at the top left, the self-mark pinned at its foot.
+  // On a phone: the shared Sheet, Close at the top left. Self-mark scrolls with the scheme, under it, so the
+  // scheme has the whole sheet (Alex, 29 Nov 2026); "View full scheme" stays pinned at the foot.
   if (!wide) {
     return (
       <Sheet open={open} onClose={onClose} title={title} titleAlign="start" titleSize="small" actions={steps ?? undefined}
-        footer={foot} className="pv-reveal-sheet">
+        footer={end} className="pv-reveal-sheet">
         {body}
+        {selfMarking}
       </Sheet>
     );
   }
+  const foot = <>{selfMarking}{end}</>;
   // On a tablet (the tray) and a laptop (beside the paper): the same head as a sheet's.
   return (
     <>

@@ -101,6 +101,10 @@
 .pv-reveal-size > .t-meta { margin-right: auto; color: var(--ink-secondary); }
 .pv-reveal-crop { flex: 1 1 auto; min-height: 0; overflow: auto; overscroll-behavior: contain; }
 .pv-reveal-sheet .pv-reveal-crop { margin: 0 calc(-1 * var(--space-2)); }
+/* On a phone the sheet's body scrolls the scheme and the self-mark under it together (Alex, 29 Nov 2026): the crop
+   keeps its own height, and the self-mark sits under it after a hairline, as it did over the pinned foot. */
+.pv-reveal-sheet .pv-reveal-crop { flex: none; }
+.pv-reveal-sheet .ui-sheet-body > .pv-selfmark { flex: none; padding-block: var(--space-3); border-top: 1px solid var(--hairline); }
 .pv-reveal-note { margin: 0 0 var(--space-3); color: var(--ink-primary); font-size: 15px; line-height: 21px; }
 .pv-reveal-say { margin: 0; padding: var(--space-8) var(--space-4); color: var(--ink-secondary); font-size: 15px; line-height: 21px; text-align: center; }
 .pv-reveal-loading { padding: var(--space-8) 0; }
