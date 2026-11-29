@@ -2,15 +2,8 @@
   "status": "active",
   "branch": "codex/russian-batch6-20261129",
   "base": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7",
-  "currentSitting": "2014 ol next",
+  "currentSitting": "Batch 6 four sitting replays complete; batch checks and PR next",
   "remainingSittings": [
-    {
-      "year": 2014,
-      "level": "ol",
-      "asksCountedFromPapers": 50,
-      "candidateCards": 50,
-      "note": ""
-    },
     {
       "year": 2014,
       "level": "hl",
@@ -94,7 +87,7 @@
       "sourceReview": 43
     }
   ],
-  "next": "Re-check the next sitting, commit and push it; open a PR after every four sittings. Check shared STATUS.md for MERGES LANDED before taking main once and regenerating. Then resolve both Atlas directions.",
+  "next": "Run batch 6 checks and open its PR. Nine sitting replays remain, starting 2014 Higher. Preserve the five queued branch refs.",
   "otherActiveWork": "#386 refreshed and pushed at 66244332255d9e2906510dedeaea9d4af3845ad9; 45 approved filings; final main refresh after MERGES LANDED.",
   "constraints": [
     "No main merge or deploy",
@@ -165,9 +158,18 @@
       "changedCards": 2,
       "newCards": 0,
       "checksPassed": 4444
+    },
+    {
+      "year": 2014,
+      "level": "ol",
+      "asksCarded": 50,
+      "asksCountedFromPapers": 50,
+      "changedCards": 4,
+      "newCards": 0,
+      "checksPassed": 4441
     }
   ],
-  "updatedAt": "2026-11-29T21:37:03.491888+00:00",
+  "updatedAt": "2026-11-29T21:39:40.135440+00:00",
   "pullRequest": {
     "number": 434,
     "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/434",
