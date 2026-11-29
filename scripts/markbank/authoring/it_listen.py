@@ -761,6 +761,18 @@ def cards(year, level, refuse, row_for, concept_for):
 # a directive) cannot see it. Each option is a cut of the scheme's own line,
 # checked present in the scheme before it is used, never typed.
 OVERRIDES = {
+    # 2013 Higher Dialogue 2 Q1 "What present did Enrico's friends decide to buy
+    # him and why?": "1. Skis 3 marks" over "Because he had broken them 1
+    # mark". The second line is the "why", not a shorter answer: the
+    # dialogue's printed 18 marks need its 1 (4 + 5 + 5 + 4).
+    (2013, 'hl', 2, 1): {'total': 4, 'points': [('Skis', 3), ('Because he had broken them', 1)]},
+    # 2013 Higher Dialogue 3 Q2: "Food, climate and culture are similar to
+    # Italy (- one element 3 marks) 4 marks": one answer worth 4, and 3 where
+    # one of its three elements is missing.
+    (2013, 'hl', 3, 2): {'total': 4, 'points': [('Food, climate and culture are similar to Italy', 4)],
+                         'note': ['Food, climate and culture are similar to Italy (- one element 3 marks) 4 marks'],
+                         'contextNote': ('The scheme prints “Food, climate and culture are similar to Italy (- one '
+                                         'element 3 marks) 4 marks”.')},
     # "1. (Last) May 4 marks", the first line under the Dialogue 3 head, lost
     # by the reader.
     (2022, 'ol', 3, 1): {'total': 4, 'points': [('(Last) May', 4)]},

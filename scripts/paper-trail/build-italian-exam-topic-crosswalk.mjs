@@ -346,13 +346,14 @@ addCustom(italianPaper(2018, 'ordinary'), {
 });
 
 // Section B3, "OR Essay on prescribed text: Answer A or B", is printed on page
-// 10 of every Higher booklet 2014-2025, with one title per prescribed novel.
+// 10 of every Higher booklet 2013-2025, with one title per prescribed novel.
 // The titles below are as printed there. These novels are superseded, so the
 // essays sit in the broad Literary bucket (see CURRICULUM_CROSSWALK) with the
 // same curriculum node, italian-2-1, as the 2026 essays.
 const HISTORIC_ESSAY_TITLES = {
   // 2017's heading prints "lo non ho paura" (a lower-case l); the question
   // under it on the same page, and page 6, print the title "Io non ho paura".
+  2013: ['Il giorno della civetta', 'Marcovaldo'],
   2014: ['Il giorno della civetta', 'Marcovaldo'],
   2015: ['Io non ho paura', 'Marcovaldo'],
   2016: ['Io non ho paura', 'Marcovaldo'],
@@ -379,6 +380,10 @@ const addHistoricEssays = (paper, numbers) => {
 for (const year of [2014, 2015, 2016, 2017, 2018]) {
   for (const lang of ['ev', 'iv']) addHistoricEssays(italianPaper(year, 'higher', 'single', lang), ['22', '23']);
 }
+// 2013 the same in the English-version map. Its Irish-version map numbers the
+// paper by whole question (1-5, then Roinn C as 6), so rows 22 and 23 would
+// not follow on there; Irish-version papers are outside the plan for now.
+addHistoricEssays(italianPaper(2013, 'higher', 'single', 'ev'), ['22', '23']);
 
 // The classic 2019-2025 answer maps omit the essay and the complete writing
 // section. These card boundaries were checked against each official SEC

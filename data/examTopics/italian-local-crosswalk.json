@@ -17,15 +17,15 @@
     "sourceBlockedAssociations": 23,
     "matchedLocalCardLinks": 478,
     "localPaperVariants": 98,
-    "localPhysicalMappings": 1031,
-    "distinctStudentFacingQuestions": 754,
+    "localPhysicalMappings": 1033,
+    "distinctStudentFacingQuestions": 756,
     "referenceMappedLocalQuestions": 388,
-    "retainedLocalQuestions": 643,
+    "retainedLocalQuestions": 645,
     "hostedPaperAnchorMaps": 98,
     "preservedBaselineVariants": 32,
     "preservedBaselineCards": 456,
     "newlyAddedPaperVariants": 66,
-    "newlyAddedPhysicalMappings": 575,
+    "newlyAddedPhysicalMappings": 577,
     "emptyReferenceTopics": [
       "italian-higher-essay-writing-il-treno-dei-bambini",
       "italian-higher-essay-writing-le-otto-montagne",
@@ -15257,6 +15257,30 @@
         "italian-higher-written-composition-opinion-piece"
       ],
       "provenance": "reference"
+    },
+    {
+      "level": "higher",
+      "lang": "ev",
+      "year": 2013,
+      "fileid": "LC013ALP000EV.pdf",
+      "paperKey": "single",
+      "n": "22",
+      "topicIds": [
+        "italian-higher-reading-comprehension-literary-unseen"
+      ],
+      "provenance": "retained-local"
+    },
+    {
+      "level": "higher",
+      "lang": "ev",
+      "year": 2013,
+      "fileid": "LC013ALP000EV.pdf",
+      "paperKey": "single",
+      "n": "23",
+      "topicIds": [
+        "italian-higher-reading-comprehension-literary-unseen"
+      ],
+      "provenance": "retained-local"
     },
     {
       "level": "higher",

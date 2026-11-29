@@ -2912,7 +2912,7 @@ const technologyAdditions = {
   ordinary: [TECHNOLOGY_ORDINARY, 600, '08bec3e9d34162f043903934b63c8ba8a91a25c57ebe1f76264e3c4b79054a9b'],
 } as const;
 const italianAdditions = {
-  higher: [ITALIAN_HIGHER, 708, '45895480e480637c9d69a7144f5e526bca6e14d421850b13399a1c4fbd3fd047'],
+  higher: [ITALIAN_HIGHER, 775, '20f7303f1dbdd63d9c4d09310d7b5763dd7d900d9d93c4873aa82410de3b76e1'],
   ordinary: [ITALIAN_ORDINARY, 594, '9066ee51202bc70844c40804b6cdbf9e656e713dc0a83e3149d4bb44bfacc9bc'],
 } as const;
 const dcgAdditions = {

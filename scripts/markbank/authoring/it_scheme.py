@@ -91,8 +91,9 @@ UNIT_A = re.compile(r'^SECTION\s+A\s+READING\s+COMPREHENSION\b', re.I)
 # "B 1. Unseen passage" and "B 2. Prescribed novel".
 UNIT_B_HL = re.compile(r'^SECTION\s+B\s+Unseen\s+Literary\s+Passage\b'
                        r'|^B\s*1\.?\s*Unseen\s+passage\b'
-                       # 2014: "B1.Literary Passage (Unseen)"
-                       r'|^B\s*1\.?\s*Literary\s+Passage\s*\(\s*Unseen\s*\)'
+                       # 2014: "B1.Literary Passage (Unseen)"; 2013: "Literary
+                       # Passage (Unseen)" under "SECTION B (60 marks)"
+                       r'|^(?:B\s*1\.?\s*)?Literary\s+Passage\s*\(\s*Unseen\s*\)'
                        # 2015-2017: "SECTION B (60 marks)" over "Unseen Literary
                        # Passage", or "Unseen Literary Passage <title>"
                        r'|^Unseen\s+Literary\s+Passage\b', re.I)
@@ -126,6 +127,7 @@ DIALOGUE = re.compile(r'^Dialog(?:ue|o)\s+(\d)\b\s*(.*)$', re.I)
 NUM_MARK = re.compile(r'^(\d{1,2})\s*\.\s*(?:\(\s*([a-h])\s*\)\s*)?(.*)$', re.S)
 LETTER_MARK = re.compile(r'^\(\s*([a-h])\s*\)\s*(.*)$', re.S)
 MATCH_MARK = re.compile(r'^([a-h])\s*\)\s*(.*)$', re.S)
+SPLIT_THEN_TARIFF = re.compile(r'\(\s*\d+\s*(?:[+xX×]\s*\d+\s*)+\)\s*\d{1,3}\s*marks?\s*$', re.I)
 # A shorter answer the scheme labels as one: "(partial answer 3 marks)".
 PARTIAL = re.compile(r'^(?:[•●▪■]\s*)?(.*\S)\s*\(\s*partial\s+answer\s+(\d{1,2})\s*marks?\s*\)\s*$', re.I)
 # A tariff on a line of its own: 2015 Higher B1 prints "6 marks (3+3)" under
@@ -169,7 +171,10 @@ LADDER = re.compile(r'^[≈~]{2,}\s*')
 # bracket plus a trailing mark, not balance.
 # Not a multiple-choice answer printed with its label: 2014 Higher "(b) (iii)
 # un atteggiamento di rispetto 3 marks" is the ask's answer and tariff.
-PAREN_RUNG = re.compile(r'^\((?!\s*(?:i{1,3}|iv|vi{0,3}|ix)\s*\)).*\b\d{1,2}\s*marks?\b\.?\s*\)?\s*$', re.I)
+# Nor a split printed before its tariff: 2013 Higher "(3+2) 5 marks" on a line
+# of its own, and "5. (5+5+5+5) 20 marks".
+PAREN_RUNG = re.compile(r'^\((?!\s*(?:i{1,3}|iv|vi{0,3}|ix)\s*\))(?!\s*\d+\s*(?:\+\s*\d+\s*)+\))'
+                        r'.*\b\d{1,2}\s*marks?\b\.?\s*\)?\s*$', re.I)
 # The mark printed at the end of a line, WITH an optional closing bracket: what
 # _rung strips off a lesser answer to read its value.
 # The SEC sometimes sets the mark against the last word with no space: 2019
@@ -221,6 +226,9 @@ SECTION_LINE = re.compile(r'^SECTION\s+[A-C]\b[^()]*\(?\s*\d{1,3}\s*marks?\s*\)?
 # name and never an answer: it is quoted in the row's note.
 INSTRUCTION = re.compile(r'\b(?:points?|elements?)\s+(?:is|are)\s+required\b'
                          r'|\b(?:the\s+)?candidates?\s+must\s+refer\b'
+                         # 2013 Higher A Q5 "Two benefits and two disadvantages
+                         # should be mentioned." over its two headings
+                         r'|\bshould\s+be\s+mentioned\b'
                          r'|^N\.?\s?B\.?\s*[=:]|^any\s+suitable\s+points\b|\bfor\s+example:?\s*$'
                          # a starred footnote, not a starred answer ("*To
                          # educate family members" is an answer; "*Educate can
@@ -313,6 +321,11 @@ WRAPS = {
                    # B1 Q5: the second half of one "Difference" point ("she …
                    # / he …") printed on a line without its bullet
                    ('her teachers were praising her.\nHe skipped school/', 'her teachers were praising her. He skipped school/')],
+    # 2013 Higher Dialogue 2 Q2(b) prints its head, "Two of (2+1) 3 marks", on
+    # the line ABOVE "(b) Gift cards/voucher…", under (a)'s answer: the head is
+    # set back on (b)'s own line, no word changed.
+    (2013, 'hl'): [('2. (a) €10 2 marks\nTwo of (2+1) 3 marks\n(b) Gift cards/voucher for downloading music\n',
+                    '2. (a) €10 2 marks\n(b) Two of (2+1) 3 marks\nGift cards/voucher for downloading music\n')],
     # 2018 Ordinary B Question 4, ask 3 prices two prizes on two lines, "2nd
     # prize … 3 marks" and "3rd prize A book (1m) written your favourite" /
     # "Writer/ of your choice (1m) 2 marks"; the question's 10 marks need both.
@@ -428,6 +441,21 @@ class Ask:
                 f'{self.total} marks in {len(self.parts or [])} part(s)>')
 
 
+# 2010-2013 Higher print an answer's split BEFORE its tariff, "sulle – nella –
+# alle – al (3+3) 6 marks", "5. (5+5+5+5) 20 marks", where every later scheme
+# prints "6 marks (3+3)". The line is read with the tariff first, its words and
+# numbers unchanged, and only where the split adds up to the tariff printed
+# beside it. No scheme from 2014 on prints the form (checked, 29 Nov 2026).
+SPLIT_FIRST = re.compile(r'\(\s*(\d{1,2}(?:\s*\+\s*\d{1,2})+)\s*\)\s*(\d{1,3})\s*(marks?)\s*$', re.I)
+
+
+def _tariff_first(line):
+    m = SPLIT_FIRST.search(line)
+    if not m or sum(int(t) for t in re.findall(r'\d+', m.group(1))) != int(m.group(2)):
+        return line
+    return f'{line[:m.start()]}{m.group(2)} {m.group(3)} ({m.group(1)})'
+
+
 class ItScheme:
     """One published Italian marking scheme, read as a list of asks."""
 
@@ -439,7 +467,7 @@ class ItScheme:
         for old, new in list(MISPRINTS.get((year, level), ())) + list(WRAPS.get((year, level), ())):
             assert old in raw, f'{year} {level}: misprint {old!r} is not in the scheme'
             raw = raw.replace(old, new)
-        self.lines = [l.rstrip() for l in raw.split('\n')]
+        self.lines = [_tariff_first(l.rstrip()) for l in raw.split('\n')]
         self.asks = []
         self.refused = []
         self.section_totals = {}       # section token -> the tariff it prints
@@ -693,7 +721,10 @@ class ItScheme:
         head = None
         for n, text in enumerate(lines):
             m = TARIFF.search(text)
-            if m and not PAREN_RUNG.match(text):
+            # A bracketed line that ends on a split and its tariff is the
+            # tariff: 2013 Higher B1 2(b) "(6 of any of these required) (6 x 1)
+            # 6 marks".
+            if m and (not PAREN_RUNG.match(text) or SPLIT_THEN_TARIFF.search(text)):
                 head = (n, m)
                 break
         if head is None:
@@ -1270,10 +1301,15 @@ def confirm_headings(part, question):
                 live.add(first_answer)
                 part.seq = [['ans', first_answer, False, False]] + list(part.seq)
                 restored = lead_restored = True
-        elif not _printed_in(part.lead, question):
+        elif not _printed_in(part.lead, question) or CONTINUED.search(part.lead):
             # The head line's own words are the first ANSWER, not a heading:
             # "1. (a) Rest 8 marks (3+3+2)" over "Dance" and "Food"; "4.
             # January (1), February (1), March (1) and April (1) 4 marks".
+            # So are words that stop where no heading can, on "non" or a
+            # solidus, whatever they share with the question: 2013 Higher A
+            # 1(a) "Per quest’anno scolastico le due classi dell’istituto
+            # superiore Manzoni non 5 marks" over "adotteranno i tradizionali
+            # libri e quaderni ma i tablet.".
             live.add(part.lead)
             part.seq = [['ans', part.lead, False, False]] + list(part.seq)
             part.lead = None

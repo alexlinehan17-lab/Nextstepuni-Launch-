@@ -168,6 +168,16 @@ READING_OPTIONS = {
         'claimMax': 2, 'perOption': 2,
         'options': ['Stimolando', 'catturando', 'monitorando', 'osservando', 'apportando'],
         'note': 'Two of 4 marks: Stimolando/catturando/monitorando/osservando/apportando (2 marks each)'},
+    # 2013 Higher B1 2(b): eight words on one line, "(6 of any of these
+    # required) (6 x 1) 6 marks": any six of the eight.
+    (2013, 'hl', 'B1', 2, 'b'): {
+        'claimMax': 6, 'perOption': 1,
+        'options': ['lago', 'fare i tuffi', '(tornavo a) galla', 'Mister Tuffo', 'tuffavo', '(facevo il) bagno',
+                    'vasca', 'sott’acqua'],
+        'check': ['lago, fare i tuffi, (tornavo a) galla, Mister Tuffo, tuffavo, (facevo il) bagno, vasca, sott’acqua,',
+                  '(6 of any of these required) (6 x 1) 6 marks'],
+        'contextNote': ('The scheme prints “lago, fare i tuffi, (tornavo a) galla, Mister Tuffo, tuffavo, (facevo '
+                        'il) bagno, vasca, sott’acqua,” and “(6 of any of these required) (6 x 1) 6 marks”.')},
     # 2014 Higher A 1(b) "Any two of:" prints its first answer's alternatives
     # over four lines with the tariff after the first ("Avere un collegamento a
     # Internet/ 6 marks (3+3)"): the option is that first line, and the note
@@ -183,6 +193,14 @@ READING_OPTIONS = {
                         'lines, its tariff after the first: “Avere un collegamento a Internet/ 6 marks (3+3)”, '
                         '“puoi trovare solo su internet e i social network/”, “Ci si connette al sito/”, “è '
                         'sufficiente avere un computer”.')},
+    # 2013 Higher A 3(b) "Trovate nella terza sezione due preposizioni
+    # articolate": "sulle – nella – alle – al (3+3) 6 marks", any two of the four.
+    (2013, 'hl', 'A', 3, 'b'): {
+        'claimMax': 2, 'perOption': 3,
+        'options': ['sulle', 'nella', 'alle', 'al'],
+        'check': ['sulle – nella – alle – al (3+3) 6 marks'],
+        'contextNote': ('The scheme prints “sulle – nella – alle – al (3+3) 6 marks”: any two of the four, '
+                        '3 marks each.')},
     # 2015 Higher B1 2(a) "trovate sei parole che si riferiscono alla casa":
     # "Six of 6 marks (1+1+1+1+1+1)" over seven words on one line, set apart
     # by dashes, any six of the seven.
@@ -242,6 +260,45 @@ def options_card(P, S, year, level, section, item, letter, cards):
 # Cards whose rows the reader cannot settle, set here from the printed lines
 # (each piece asserted in the scheme): the review of 20 Nov.
 READING_ROWS = {
+    # 2013 Higher A 4(a) "Cosa dice il prof. Grillini e cosa hanno dimostrato i
+    # risultati": "I ragazzi imparano di più/il livello di apprendimento è più
+    # alto (3+2) 5 marks" over "e sono più coinvolti. (Any one answer 3 marks)"
+    # and "Il tablet è più dinamico e interattivo. (2 marks)": any one of the
+    # first line's answers for the 3, and the 2 for the second line.
+    (2013, 'hl', 'A', 4, 'a'): {
+        'tariff': 'fixed',
+        'rows': [{'id': 'r-1', 'kind': 'anyN', 'marks': None, 'verbatim': 'The answers the scheme accepts in full',
+                  'group': {'claimMax': 1, 'perOption': 3, 'options': [
+                      'I ragazzi imparano di più', 'il livello di apprendimento è più alto', 'sono più coinvolti']},
+                  'contextNote': ('The scheme prints “I ragazzi imparano di più/il livello di apprendimento è più '
+                                  'alto (3+2) 5 marks” over “e sono più coinvolti. (Any one answer 3 marks)”.')},
+                 {'id': 'r-2', 'kind': 'point', 'marks': 2, 'verbatim': 'Il tablet è più dinamico e interattivo.',
+                  'contextNote': 'The scheme prints “Il tablet è più dinamico e interattivo. (2 marks)”.'}],
+        'check': ['I ragazzi imparano di più/il livello di apprendimento è più alto (3+2) 5 marks',
+                  'e sono più coinvolti. (Any one answer 3 marks)', 'Il tablet è più dinamico e interattivo. (2 marks)']},
+    # 2013 Higher B1 3(a) "Trovate le due frasi …": "Ho smesso di studiare
+    # presto, (3+3) 6 marks" over "ho sempre avuto un brutto rapporto con la
+    # scuola.": the two printed sentences, 3 marks each.
+    (2013, 'hl', 'B1', 3, 'a'): {
+        'tariff': 'fixed',
+        'rows': [{'id': 'r-1', 'kind': 'point', 'marks': 3, 'verbatim': 'Ho smesso di studiare presto'},
+                 {'id': 'r-2', 'kind': 'point', 'marks': 3,
+                  'verbatim': 'ho sempre avuto un brutto rapporto con la scuola.'}],
+        'check': ['Ho smesso di studiare presto, (3+3) 6 marks ho sempre avuto un brutto rapporto con la scuola.']},
+    # 2013 Higher B2B 1(a) "Two of 6 marks" over three answers, then "or" and
+    # a fourth: no split printed, so the printed total, self-assessed
+    # (CARD-STANDARD section 5, tariff clarification of 20 Nov).
+    (2013, 'hl', 'B2B', 1, 'a'): {
+        'tariff': 'questionTotal',
+        'rows': [{'id': 'r-1', 'kind': 'criterion', 'marks': None, 'verbatim': 'Il formaggio era fatto di plastica',
+                  'contextNote': ('The scheme prints “Two of 6 marks” over the first three answers, then “or” over '
+                                  '“Il cibo non è più genuino,sano o fresco.”, and does not say what one answer is '
+                                  'worth: judge your answer against the total.')},
+                 {'id': 'r-2', 'kind': 'criterion', 'marks': None, 'verbatim': 'il burro era fatto di candele'},
+                 {'id': 'r-3', 'kind': 'criterion', 'marks': None, 'verbatim': 'il pesce era vecchio burro il pesce'},
+                 {'id': 'r-4', 'kind': 'criterion', 'marks': None, 'verbatim': 'Il cibo non è più genuino,sano o fresco.'}],
+        'check': ['1. (a) Two of 6 marks',
+                  'il pesce era vecchio burro il pesce or Il cibo non è più genuino,sano o fresco.']},
     # 2014 Ordinary B1 2(b) "3 marks (2+1)" over "(i) 4 or 5 hours a day,", the
     # shorter answer "(Part time/4-5 hours 1 mark)", and "(ii) Working a seven
     # day rota with time off in lieu": two pieces, 2 and 1.
@@ -453,6 +510,33 @@ NOTE_TO_OPTION = {
         ['The answer “You must use the coupon during January/ February /March /April will only be acceptable as an',
          'answer in Question 3 if not used as an answer in Question 4.']),
 }
+
+
+# Answers that run across a split AND a tariff printed in the middle of them:
+# 2010-2013 Higher set "(3+2) 5 marks" at the end of an answer's first line
+# ("... per tre volte ha navigato (3+2) 5 marks" over "troppo al largo/naviga
+# su Internet."). The build traces an answer across a printed tariff or across
+# a printed split, never both, so the split stays where the SEC printed it, as
+# live cards keep one (it-2022-hl-a-2-b "... positivo/ (3+2) è un vantaggio"),
+# and only the tariff comes out. (card id, the words before it, the split.)
+SPLIT_KEPT = [
+    ('it-2013-hl-a-2-a', 'per gli studenti/i genitori/la famiglia/ ', '(4+1)'),
+    ('it-2013-hl-a-4-b', 'per tre volte ha navigato ', '(3+2)'),
+    ('it-2013-hl-b1-4-a', 'conoscenze, ma un maggior ', '(3+2)'),
+]
+
+
+def _split_kept(cards, year, level):
+    ws = None
+    for cid, before, split in SPLIT_KEPT:
+        if not cid.startswith(f'it-{year}-{level}-'):
+            continue
+        ws = ws or it_writing.Scheme(year, level)
+        ws.check(f'{before.rstrip()} {split}')
+        card = next(c for c in cards if c['id'] == cid)
+        hits = [r for r in card['rows'] if before in (r.get('verbatim') or '')]
+        assert len(hits) == 1 and hits[0]['verbatim'].count(before) == 1, cid
+        hits[0]['verbatim'] = hits[0]['verbatim'].replace(before, f'{before}{split} ')
 
 
 def _note_fixes(cards, year, level):
@@ -776,6 +860,7 @@ def sitting(year, level):
     cards += it_writing.higher(year) if level == 'hl' else it_writing.ordinary(year)
     _misprint_notes(cards, year, level)
     _note_fixes(cards, year, level)
+    _split_kept(cards, year, level)
     cards = [_settle_glyphs(c) for c in cards]
     return cards, refused
 
