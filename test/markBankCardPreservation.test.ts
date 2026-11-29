@@ -2933,8 +2933,8 @@ const technologyAdditions = {
   ordinary: [TECHNOLOGY_ORDINARY, 600, '08bec3e9d34162f043903934b63c8ba8a91a25c57ebe1f76264e3c4b79054a9b'],
 } as const;
 const italianAdditions = {
-  higher: [ITALIAN_HIGHER, 504, 'ee6281632adf4f9d97a15549ba06d413df80cf84b4f06ef778666013053ce7e7'],
-  ordinary: [ITALIAN_ORDINARY, 465, '8ed9802011754a0fe21aa3c7802709d9ac4aa0aaaafee620f309bbdf52de78c6'],
+  higher: [ITALIAN_HIGHER, 708, '45895480e480637c9d69a7144f5e526bca6e14d421850b13399a1c4fbd3fd047'],
+  ordinary: [ITALIAN_ORDINARY, 594, '9066ee51202bc70844c40804b6cdbf9e656e713dc0a83e3149d4bb44bfacc9bc'],
 } as const;
 const dcgAdditions = {
   higher: [DCG_HIGHER, 460, 'f3f80dccc2dbf842c64db715d43b83169290d4cb7315d9eb2087ad8b29c0a4c1'],
@@ -3071,7 +3071,10 @@ describe('Mark Bank card preservation', () => {
     // Higher added whole, 68 cards for its 68 asks; 2018 Ordinary added whole,
     // 63 cards for its 69 asks; 2017 Higher added whole, 68 cards for its 68
     // asks; 2017 Ordinary added whole, 65 cards for its 71 asks; 2016
-    // Ordinary added whole, 68 cards for its 68 asks.
+    // Ordinary added whole, 68 cards for its 68 asks; 2016 Higher added whole,
+    // 68 cards for its 68 asks; 2015 Higher added whole, 68 cards for its 68
+    // asks; 2015 Ordinary added whole, 62 cards for its 62 asks; 2014 Higher
+    // added whole, 68 cards for its 68 asks.
     const additions = cards.map(card => card.id).filter(isItalianAdded);
     expect(additions).toHaveLength(count);
     expect(additions.filter(id => id in CARD_ID_ALIASES)).toEqual([]);
