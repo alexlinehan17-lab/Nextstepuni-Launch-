@@ -8,4 +8,8 @@ Source-only preparation while Russian batch #434 and the main merge queue await 
 
 2011 Common: **45 asks**, two fewer than the saved 47-card draft, with the same 210 offered marks. B1 and C1(b) are single “state and explain” instructions; the final coordinator rule keeps each whole. The source record preserves both the old draft and corrected count. All 32 paper, four case-study and 28 scheme pages read; ten contact sheets inspected. The draft needs the two over-splits combined before it is authored. See `2011-count-correction.md`.
 
-The full subject denominator is not yet recounted. Remaining preparation: 2010, 2022 deferred and 2023 deferred, followed by the approved 2015–2026 corrections. Russian remains the first release priority. See each JSON record for source hashes, exact counts and limits.
+2010 Common: 48 asks counted from 40 printed leaves, matching the saved draft and its 210 offered marks. All 32 paper and 20 scheme pages read; nine source contact sheets inspected. The three underlined job-advertisement terms and original population table are preserved. Forty-seven filing methods are prepared; A5 retains its later recall/content disagreement. The full case is in the main paper; the missing local case supplement is not evidence of SEC non-publication.
+
+The four older June papers total **181 asks counted**, compared with 183 cards in the saved drafts; the two extra cards are the 2011 over-splits above. These are source counts, not a claim that these cards are live.
+
+The full subject denominator is not yet recounted. Remaining preparation: 2022 deferred and 2023 deferred, followed by the approved 2015–2026 corrections. Russian remains the first release priority. See each JSON record for source hashes, exact counts and limits.
