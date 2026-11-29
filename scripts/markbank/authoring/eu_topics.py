@@ -8,7 +8,8 @@ strand that matters is the paper's own task types, and a card is filed by the
 task it was printed as:
 
     portuguese-2-0  Reading Comprehension — one text, open questions (Parte I)
-    portuguese-2-2  Commentary (~300 words, the classic paper's second part)
+    portuguese-2-1  Guided Commentary on the Text (~100 words, Parte II)
+    portuguese-2-2  Discursive Commentary on a Quotation (~300 words, Parte III)
     portuguese-2-3  Reading Comprehension — two texts (Parte A, from 2022)
     portuguese-2-4  Written Production (Parte B, from 2022)
     portuguese-2-5  Listening Comprehension Test (its own booklet, from 2022)
@@ -39,7 +40,9 @@ import re
 # invents an id the deck does not hold.
 TOPICS = {'portuguese': {'classic_vocab': 'portuguese-2-0',
                 'classic_reading': 'portuguese-2-0',
-                'classic_essay': 'portuguese-2-2',
+                # Parte II is curriculum.ts's "Guided Commentary on the Text
+                # (~100 Words, Parte II)", as the Topic Atlas files it (2011)
+                'classic_essay': 'portuguese-2-1',
                 'classic_essay2': 'portuguese-2-2',
                 'reading': 'portuguese-2-3',
                 'writing': 'portuguese-2-4',
@@ -91,11 +94,13 @@ TOPICS = {'portuguese': {'classic_vocab': 'portuguese-2-0',
  'maltese': {'classic_vocab': 'maltese-0-0',
              'classic_reading': 'maltese-0-1',
              'classic_essay': 'maltese-1-0',
-             'classic_essay2': 'maltese-1-0'},
+             # "Essay on a set title (Part III)" (#415): the essay is filed under
+             # its own Part III heading, as the other eleven languages' are.
+             'classic_essay2': 'maltese-1-1'},
  'ukrainian': {'classic_vocab': 'ukrainian-0-0',
                'classic_reading': 'ukrainian-0-1',
                'classic_essay': 'ukrainian-1-0',
-               'classic_essay2': 'ukrainian-1-0'}}
+               'classic_essay2': 'ukrainian-1-1'}}
 
 
 def topic_for(subject, era, section, letter=None):

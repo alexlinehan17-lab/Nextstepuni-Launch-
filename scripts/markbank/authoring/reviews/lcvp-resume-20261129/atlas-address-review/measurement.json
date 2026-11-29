@@ -1,13 +1,13 @@
 {
-  "recordedAt": "2026-11-29T17:45:45.241108+00:00",
-  "mainPin": "a2c2c1025d4682a4aed9a07ec4d8ce8297402199",
+  "recordedAt": "2026-11-29T18:01:10.112835+00:00",
+  "mainPin": "6eeafaa8e2b13c8b1a109bd836b6a22f92206ebc",
   "sourceFileSha256": {
-    "data/paperTrail/paperTopicTags-runtime.json": "8ceadf3d5dfd592ad8e434dbf173aad6a8b63156fd06d8bd81ea3449c678c162",
+    "data/paperTrail/paperTopicTags-runtime.json": "f64a8bb0400ba4b4677e8cd0703b614550887e5c79ab5732c05a845c0b2d69a2",
     "data/atlasModel/lcvp.json": "3067315df49cc50f96cc36ef395535c8400947265e23a229e6d189083cc6866f",
     "test/fixtures/atlasModelKnownMisses.json": "ee3564587abdae717190ae40915006dc7ab836a70007c0c3e2e0f59471894fc0",
     "scripts/markbank/authored/lcvp.json": "fffce0f1e7d347efc6835510377b27cfdc11105d540e8bd416e9556b79ae460f",
     "scripts/atlas-model/cardAtlasAddress.ts": "db81bd91013e01fedea3d0d5589a6178ac1a9fd6a5351423a77d660d692857b2",
-    "paperTrailData.ts": "7665a5a7ec807fdc8372d4129ae787454fada01b29bb4ffd133538188230d364"
+    "paperTrailData.ts": "8e0cb6765a036c78726debfb8488f03ebfba7c89e8d56837ac6ae55079f6e513"
   },
   "baseline": {
     "actualGeneratedCardAddressesChecked": 518,

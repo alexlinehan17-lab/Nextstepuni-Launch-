@@ -30,7 +30,9 @@ assert not {c['id'] for c in cards} & main_ids
 for source in reading['sources']:
     assert sha(Path(source['path']).read_bytes()) == source['sha256']
     assert source['pagesRead'] == list(range(1,source['pages']+1))
-(out/f'candidate-{len(cards)}.json').write_bytes(raw)
+candidate_path = out/f'candidate-{len(cards)}.json'
+assert not candidate_path.exists() or candidate_path.read_bytes() == raw, 'A later source correction exists; do not overwrite it with the frozen draft'
+candidate_path.write_bytes(raw)
 filing_source = here / f'filing-review/{year}-original-filing-additions.json'
 (out/'original-filing-additions.json').write_bytes(filing_source.read_bytes())
 filings = read(filing_source)

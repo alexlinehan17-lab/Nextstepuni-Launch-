@@ -47,7 +47,8 @@ battery = re.search(r'(\d+)%', power)
 assert 'AC Power' in power or (battery and int(battery.group(1)) > 25), 'AC power or battery above 25% required'
 pin = git('rev-parse', 'origin/main').decode().strip()
 run_name = out.name + datetime.now(timezone.utc).strftime('-generator-%Y%m%dT%H%M%SZ')
-scratch = repo / 'tmp/lcvp-release-review' / run_name
+# Keep isolated, incomplete generator fixtures outside the app compiler tree.
+scratch = args.plans / 'codex-resume-20261129/generator-scratch' / run_name
 scratch.mkdir(parents=True)
 inputs = {}
 inventory = json.loads((args.plans / 'REVIEW/2026-11-20-lcvp-june-builder-recovery/june-generator-input-inventory.json').read_text())

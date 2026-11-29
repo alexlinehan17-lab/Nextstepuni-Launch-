@@ -1,6 +1,6 @@
 {
-  "preparedAt": "2026-11-29T17:36:43.732617+00:00",
-  "observedMain": "a2c2c1025d4682a4aed9a07ec4d8ce8297402199",
+  "preparedAt": "2026-11-29T18:01:09.956127+00:00",
+  "observedMain": "6eeafaa8e2b13c8b1a109bd836b6a22f92206ebc",
   "mainAuthoredSha256": "fffce0f1e7d347efc6835510377b27cfdc11105d540e8bd416e9556b79ae460f",
   "sourceAsks": 905,
   "availableWrittenSittings": 19,
@@ -1075,7 +1075,7 @@
   "futureInputs": [
     {
       "path": "../2010-replay-inputs/candidate-48.json",
-      "sha256": "abf05b904313b3f64a23e64d74ad55848e99a8d36d0b19ebddde2e69cc0520e9",
+      "sha256": "b48ed952885e89516f8024cea34a44f2e61b301427255191b387dd445d16a5be",
       "asks": 48,
       "marks": 210
     },
@@ -1114,11 +1114,11 @@
     "../approved-inputs/preservation-manifest.json",
     "../remaining-eleven-live-review/approval.json"
   ],
-  "reviewCandidateSha256": "7bbbc6c41abdd96028b84bdc360814e751cafc50cd320d0411fd8f55c98c5c74",
+  "reviewCandidateSha256": "886d58990078764d5f157a73d620064b0677042f7f7d1562ad4ac2cd6debfc34",
   "applicationChanged": false,
   "limits": [
     "Structural source-input projection only, not actual builder, full content acceptance, canonical filing or Atlas reconciliation.",
-    "16 approved asks still hit the shared singleton-parts rule; four source-label drafts and Communication need the standing coordinator review.",
+    "16 approved asks still hit the shared singleton-parts rule; four source-label drafts need coordinator review. Communication was approved by the coordinator on 29 November at 17:54 and awaits application in the next LCVP PR.",
     "Deferred LCVP needs the shared sitting recognizer fix.",
     "Final filing evidence and the explicit 2016 missing-answer amendment remain recorded dependencies.",
     "Shared Select all and selectable zero-mark notice defects remain open.",
