@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-29",
+  "reader": "Codex",
+  "paperPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "auralPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schemePagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "writtenAsks": 26,
+  "listeningAsks": 16,
+  "totalAsks": 42,
+  "countsBySection": {
+    "IR1": 9,
+    "IR2": 4,
+    "LA2": 1,
+    "MM": 1,
+    "SD": 1,
+    "CD": 8,
+    "SA": 1,
+    "EW": 1,
+    "L1": 4,
+    "L2": 5,
+    "L3": 3,
+    "L4": 4
+  },
+  "changesToReplay": [
+    "ru-2011-ol-ir1-i",
+    "ru-2011-ol-la2",
+    "ru-2011-ol-sa",
+    "ru-2011-ol-ew"
+  ],
+  "approval": "scripts/markbank/authoring/reviews/russian-after-release-20261119/approval.json",
+  "findings": [
+    "IR1(i): scheme PDF page 4 prints six marks for the complete start/end time/date/year answer and no per-detail split. Preserve the approved whole-question six-mark guidance; do not multiply its general two-mark-per-concept instruction into an invented twelve-mark allocation.",
+    "Language awareness scheme PDF page 5 prints four blank lines with two marks per correct answer, no examples. Retain the eight-mark total and exact approved missing-answer notice.",
+    "Short answers scheme PDF page 9 and extended writing pages 10–11 supply complete rubrics without model answers; add approved notices.",
+    "Paper pages 10–11 contain ten missing words over nine interview turns; the concert question has two gaps. Scheme PDF page 7 gives two marks per correct word. Preserve the complete exercise.",
+    "Listening scheme PDF pages 12–15 gives five marks per point. Sixteen printed asks request twenty scoring points; Section I Q2, Section III Q2/Q3 and Section IV Q1 each request two details."
+  ],
+  "sources": {
+    "paper": {
+      "pages": 20,
+      "sha256": "66f722cae32f9fe493d4b0c6fc5c3ace6127e75d0ea70e588f14bd3af9c338b7"
+    },
+    "aural": {
+      "pages": 8,
+      "sha256": "714fb158cd3dbeeb8c556fb529881376db8154a1c6615ad8a3c8a4f4da8bb8ed"
+    },
+    "scheme": {
+      "pages": 16,
+      "sha256": "e4160e18369177d720c75bfba145a13289b352affa583db0881a37b058df1716"
+    }
+  }
+}

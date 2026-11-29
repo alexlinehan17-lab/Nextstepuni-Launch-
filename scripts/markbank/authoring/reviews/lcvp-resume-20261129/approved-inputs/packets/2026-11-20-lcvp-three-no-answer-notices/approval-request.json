@@ -1,0 +1,11 @@
+{
+  "askedAt": "2026-11-20T00:20:59.621405+00:00",
+  "status": "awaiting Alex",
+  "proposalSha256": "7e9cff7f6590a15d28bfe13fbc8141391ce6b3c5d4c901be01cca000d7baf802",
+  "cardsSha256": "96c531a21ba0a7481e535e62c1358cf6d3c16ddda558f54070aca231275426d5",
+  "backupDriveId": "1Sn0evXvSm4262_FdzDcq0Ou4CSxiMvX3",
+  "existingCards": 3,
+  "resultingAsks": 3,
+  "marks": 26,
+  "scope": "One whole and two partial no-answer notices; separate from earlier requests"
+}

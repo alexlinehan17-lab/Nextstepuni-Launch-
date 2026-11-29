@@ -1,0 +1,1622 @@
+{
+  "year": 2022,
+  "scope": "Approved correction subset only; not the whole sitting denominator.",
+  "beforeCards": 5,
+  "resultingAsks": 9,
+  "sameMarks": 27,
+  "pairs": [
+    {
+      "packet": "2026-11-19-lcvp-live-linked-parts",
+      "before": {
+        "id": "lcvp-2022-cl-c2a",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "c2a",
+        "level": "common",
+        "year": 2022,
+        "section": "C",
+        "questionRef": "2022 CL Section C Q2(a)",
+        "questionText": "(i) Name the career you would like to investigate. (ii) Outline three duties that would be involved in the above named career.",
+        "stem": "A career investigation is useful when making a choice about your future career.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "career",
+            "kind": "point",
+            "verbatim": "One valid career",
+            "marks": 1,
+            "contextNote": "Name ONE career, 1 mark. All three duties must refer to THAT SAME career; no personal model is invented."
+          },
+          {
+            "id": "duties",
+            "kind": "criterion",
+            "verbatim": "Three relevant duties",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "THREE relevant duties for the career you named, 1 mark each. No source model duties are printed or invented.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2022 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            21
+          ],
+          "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2022-cl-c2a",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c2a",
+          "level": "common",
+          "year": 2022,
+          "section": "C",
+          "questionRef": "2022 CL Section C Q2(a)(i)",
+          "questionText": "(i) Name the career you would like to investigate.",
+          "stem": "A career investigation is useful when making a choice about your future career.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "unprinted": true,
+              "contextNote": "Printed criterion: One valid career. Printed allocation: One valid career     1 mark. The source gives marking criteria but no personal answer. No personal example is supplied."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2022 allocation for printed part (i)."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              21
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2022-cl-c2aii",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c2aii",
+          "level": "common",
+          "year": 2022,
+          "section": "C",
+          "questionRef": "2022 CL Section C Q2(a)(ii)",
+          "questionText": "(ii) Outline three duties that would be involved in the above named career.",
+          "stem": "A career investigation is useful when making a choice about your future career.\n(i) Name the career you would like to investigate.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "unprinted": true,
+              "contextNote": "Printed criterion: Three relevant duties. Printed allocation: Three relevant duties     3 marks (3 x 1m). All three duties concern the career selected in (i). The source gives marking criteria but no personal answer. No personal example is supplied.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2022 allocation for printed part (ii)."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              21
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "paperPhysicalPage": 21,
+      "schemePhysicalPage": 10,
+      "schemePrintedPage": 10,
+      "printedSchemeAllocations": [
+        "One valid career     1 mark",
+        "Three relevant duties     3 marks (3 x 1m)"
+      ],
+      "sourceImages": [
+        "second-reader-evidence/2022-main/paper-06.png",
+        "second-reader-evidence/2022-main/scheme-03.png"
+      ]
+    },
+    {
+      "packet": "2026-11-19-lcvp-ten-agreed-corrections",
+      "before": {
+        "id": "lcvp-2022-cl-b2i",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "b2i",
+        "level": "common",
+        "year": 2022,
+        "section": "B",
+        "questionRef": "2022 CL Section B Q2(i)",
+        "questionText": "Describe one reward and one risk associated with diversification.",
+        "stem": "Alex and Rami both worked in the retail sector for many years. In 2015, having identified a gap in the market for young fashion, they set up their own shop selling a number of popular clothing fashion brands. They rented a premises on the main street of a busy large town which meant they had plenty of passing trade. As with many businesses such as theirs, overheads, including rent and wages for four full-time staff were quite high. However, after five years of hard work, the business was doing so well they were thinking of expanding - setting up a second shop diversifying into accessories and footwear. Then the COVID-19 pandemic happened. During the first lockdown in March 2020 everything closed down. At that point, Alex and Rami found themselves with a lot of stock and more on the way from suppliers. These clothes were already paid for but now there were no customers to sell them to. As the shop had only a very basic online presence, their loyal customers had no option but to shop elsewhere online if they wanted to buy clothes. Having reviewed their current situation, the partners decided to research what their competitors were doing. They discovered that in order for their business to survive they needed to establish an online presence. Alex and Rami sought help from their Local Enterprise Office (LEO) with a view to creating an online shop promoting their clothes to potential customers in the virtual world. Through the Government’s National Digital Strategy, they were eligible for the Trading Online Voucher Scheme. They used their voucher to pay for the design and development of their website and social media accounts. They invested in photography and video equipment in order to take professional quality photographs and videos. They also set up a secure payment system and adopted a transparent and fair returns policy. On their online platforms, Alex and Rami wrote clear product descriptions, issued daily updates and carried out weekly fashion shows. They made themselves available by email, chat and phone in order to answer queries from customers and to offer personal style advice. They contacted a couple of well-known personalities to become influencers for their online shop promoting their clothes and generating sales. Soon their dedication and innovation paid off and the orders started to come in. Six months post-lockdown online sales have overtaken shop sales. They are now looking to hire new staff in the areas of website development and maintenance, product promotion, digital marketing and cyber security. Other local businesses having seen their success have asked Alex to mentor them, whilst Rami looks after the day to day running of the business. Given the success of the diversification of the business into online sales they have updated their business objectives to include business consultancy. Alex and Rami are seriously considering not renewing their lease on the shop premises in 6 months’ time in order to concentrate on the online business.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 2,
+        "rows": [
+          {
+            "id": "reward",
+            "kind": "point",
+            "verbatim": "Opportunity to make the business bigger by expanding into more profitable areas Minimises the risk of loss as you spread the risk so less chance of failure Increased sales and revenue help achieve higher profits",
+            "marks": 1,
+            "contextNote": "ONE reward, 1 mark; keep all three source examples. A risk cannot replace the required reward."
+          },
+          {
+            "id": "risk",
+            "kind": "point",
+            "verbatim": "Costs associated with expansion. May lose money if the product line fails Might reduce productivity/quality of work if there is a strain put on staff/operation of the existing business Can confuse customers when they specialise in a specific brand",
+            "marks": 1,
+            "contextNote": "ONE risk, 1 mark; all four source examples retained. Both categories are required."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2022 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Alex and Rami — complete case study",
+          "pages": [
+            10
+          ],
+          "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              12
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2022-cl-b2i",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "b2i",
+          "level": "common",
+          "year": 2022,
+          "section": "B",
+          "questionRef": "2022 CL Section B Q2(i) — Reward",
+          "questionText": "Describe one reward and one risk associated with diversification.",
+          "stem": "Alex and Rami both worked in the retail sector for many years. In 2015, having identified a gap in the market for young fashion, they set up their own shop selling a number of popular clothing fashion brands. They rented a premises on the main street of a busy large town which meant they had plenty of passing trade. As with many businesses such as theirs, overheads, including rent and wages for four full-time staff were quite high. However, after five years of hard work, the business was doing so well they were thinking of expanding - setting up a second shop diversifying into accessories and footwear. Then the COVID-19 pandemic happened. During the first lockdown in March 2020 everything closed down. At that point, Alex and Rami found themselves with a lot of stock and more on the way from suppliers. These clothes were already paid for but now there were no customers to sell them to. As the shop had only a very basic online presence, their loyal customers had no option but to shop elsewhere online if they wanted to buy clothes. Having reviewed their current situation, the partners decided to research what their competitors were doing. They discovered that in order for their business to survive they needed to establish an online presence. Alex and Rami sought help from their Local Enterprise Office (LEO) with a view to creating an online shop promoting their clothes to potential customers in the virtual world. Through the Government’s National Digital Strategy, they were eligible for the Trading Online Voucher Scheme. They used their voucher to pay for the design and development of their website and social media accounts. They invested in photography and video equipment in order to take professional quality photographs and videos. They also set up a secure payment system and adopted a transparent and fair returns policy. On their online platforms, Alex and Rami wrote clear product descriptions, issued daily updates and carried out weekly fashion shows. They made themselves available by email, chat and phone in order to answer queries from customers and to offer personal style advice. They contacted a couple of well-known personalities to become influencers for their online shop promoting their clothes and generating sales. Soon their dedication and innovation paid off and the orders started to come in. Six months post-lockdown online sales have overtaken shop sales. They are now looking to hire new staff in the areas of website development and maintenance, product promotion, digital marketing and cyber security. Other local businesses having seen their success have asked Alex to mentor them, whilst Rami looks after the day to day running of the business. Given the success of the diversification of the business into online sales they have updated their business objectives to include business consultancy. Alex and Rami are seriously considering not renewing their lease on the shop premises in 6 months’ time in order to concentrate on the online business.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "reward",
+              "kind": "point",
+              "verbatim": "Opportunity to make the business bigger by expanding into more profitable areas Minimises the risk of loss as you spread the risk so less chance of failure Increased sales and revenue help achieve higher profits",
+              "marks": 1,
+              "contextNote": "Practice scope: Reward. The complete joint question is shown verbatim. This card gives the printed one mark for this category only. All three reward examples remain; the other category has its own card."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Reward - 1m"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Alex and Rami — complete case study",
+            "pages": [
+              10
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                12
+              ],
+              "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        },
+        {
+          "id": "lcvp-2022-cl-b2i-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "b2i-2",
+          "level": "common",
+          "year": 2022,
+          "section": "B",
+          "questionRef": "2022 CL Section B Q2(i) — Risk",
+          "questionText": "Describe one reward and one risk associated with diversification.",
+          "stem": "Alex and Rami both worked in the retail sector for many years. In 2015, having identified a gap in the market for young fashion, they set up their own shop selling a number of popular clothing fashion brands. They rented a premises on the main street of a busy large town which meant they had plenty of passing trade. As with many businesses such as theirs, overheads, including rent and wages for four full-time staff were quite high. However, after five years of hard work, the business was doing so well they were thinking of expanding - setting up a second shop diversifying into accessories and footwear. Then the COVID-19 pandemic happened. During the first lockdown in March 2020 everything closed down. At that point, Alex and Rami found themselves with a lot of stock and more on the way from suppliers. These clothes were already paid for but now there were no customers to sell them to. As the shop had only a very basic online presence, their loyal customers had no option but to shop elsewhere online if they wanted to buy clothes. Having reviewed their current situation, the partners decided to research what their competitors were doing. They discovered that in order for their business to survive they needed to establish an online presence. Alex and Rami sought help from their Local Enterprise Office (LEO) with a view to creating an online shop promoting their clothes to potential customers in the virtual world. Through the Government’s National Digital Strategy, they were eligible for the Trading Online Voucher Scheme. They used their voucher to pay for the design and development of their website and social media accounts. They invested in photography and video equipment in order to take professional quality photographs and videos. They also set up a secure payment system and adopted a transparent and fair returns policy. On their online platforms, Alex and Rami wrote clear product descriptions, issued daily updates and carried out weekly fashion shows. They made themselves available by email, chat and phone in order to answer queries from customers and to offer personal style advice. They contacted a couple of well-known personalities to become influencers for their online shop promoting their clothes and generating sales. Soon their dedication and innovation paid off and the orders started to come in. Six months post-lockdown online sales have overtaken shop sales. They are now looking to hire new staff in the areas of website development and maintenance, product promotion, digital marketing and cyber security. Other local businesses having seen their success have asked Alex to mentor them, whilst Rami looks after the day to day running of the business. Given the success of the diversification of the business into online sales they have updated their business objectives to include business consultancy. Alex and Rami are seriously considering not renewing their lease on the shop premises in 6 months’ time in order to concentrate on the online business.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "risk",
+              "kind": "point",
+              "verbatim": "Costs associated with expansion. May lose money if the product line fails Might reduce productivity/quality of work if there is a strain put on staff/operation of the existing business Can confuse customers when they specialise in a specific brand",
+              "marks": 1,
+              "contextNote": "Practice scope: Risk. The complete joint question is shown verbatim. This card gives the printed one mark for this category only. All four risk examples remain; the other category has its own card."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Risk - 1m"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Alex and Rami — complete case study",
+            "pages": [
+              10
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                12
+              ],
+              "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "One reward and one risk are both required. Beyond its overall 2 (1+1), the scheme explicitly labels Reward - 1m and Risk - 1m with separate pools. These are separately answered categories, so split one plus one.",
+      "labels": [
+        "Reward",
+        "Risk"
+      ],
+      "paperPhysicalPages": [
+        10,
+        12
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2022-main-paper-03.png",
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2022-main-scheme-02.png"
+      ],
+      "printedSchemeAllocations": [
+        "Reward - 1m",
+        "Risk - 1m"
+      ],
+      "fullSchemeBlock": "Q.2  (i) Describe one reward and one risk associated with diversification.\n2 marks (1+1) \nReward - 1m \nOpportunity to make the business bigger by expanding into more profitable areas \nMinimises the risk of loss as you spread the risk so less chance of failure \nIncreased sales and revenue help achieve higher profits \nRisk - 1m \nCosts associated with expansion. \nMay lose money if the product line fails  \nMight reduce productivity/quality of work if there is a strain put on staff/operation of the \nexisting business \nCan confuse customers when they specialise in a specific brand",
+      "schemePhysicalPages": [
+        6
+      ],
+      "schemePrintedPages": [
+        6
+      ],
+      "sourceReview": "../2026-11-19-lcvp-unlettered-asks/proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-eight-source-corrections",
+      "before": {
+        "id": "lcvp-2022-cl-c5d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-4",
+        "conceptId": "challenges-might-local-area-face-over",
+        "level": "common",
+        "year": 2022,
+        "section": "C",
+        "questionRef": "2022 CL Section C Q5(d)",
+        "questionText": "What challenges might your local area face over the next five years? How might these be overcome?",
+        "stem": "Learning about your local area.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "profile-1",
+            "kind": "criterion",
+            "verbatim": "Challenge",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "THREE coherent challenge/solution profiles. Each challenge is worth TWO content marks (1+1); its matching way to overcome is worth ONE. Do not reverse these allocations. Full original paired examples and open local alternative: Lack of affordable housing/homelessness - discussion with council/politicians to plan for this. | Availability of jobs - attract in new employers so that jobs can be created. Work with local colleges or SOLAS to provide training so that locals have the skills for new jobs or due to high employment rates it may be hard to fill certain positions in workplaces. Allow asylum seekers the opportunity to work. | Transport/infrastructure - locals can go to council to raise concerns and lobby for improved road network. | School places - locals should plan in advance so that there are schools for the primary & second level population. Approach department for new schools or extensions to existing schools. | Environmental issues – Pollution/area specific solutions/voluntary groups/available funding/ car charging points. | Lack of facilities – Garda station/post office/childcare/youth clubs/playground – politicians/ local authorities/available funding/premises/land. | Vandalism/drug addiction/alcoholism - community groups/surveillance cameras/available funding. | Any local point relevant to their local area.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Challenge",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "way to overcome",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-2",
+            "kind": "criterion",
+            "verbatim": "Challenge",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Challenge",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "way to overcome",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-3",
+            "kind": "criterion",
+            "verbatim": "Challenge",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Challenge",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "way to overcome",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2022 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            32
+          ],
+          "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2022-cl-c5d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-4",
+          "conceptId": "challenges-might-local-area-face-over",
+          "level": "common",
+          "year": 2022,
+          "section": "C",
+          "questionRef": "2022 CL Section C Q5(d) — Three challenges",
+          "questionText": "What challenges might your local area face over the next five years?",
+          "stem": "Learning about your local area.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "Challenge",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: Three challenges. Three challenges at two marks each, printed 1+1. Use the same three chosen challenges across both asks. Full original paired examples and open local alternative: Lack of affordable housing/homelessness - discussion with council/politicians to plan for this. | Availability of jobs - attract in new employers so that jobs can be created. Work with local colleges or SOLAS to provide training so that locals have the skills for new jobs or due to high employment rates it may be hard to fill certain positions in workplaces. Allow asylum seekers the opportunity to work. | Transport/infrastructure - locals can go to council to raise concerns and lobby for improved road network. | School places - locals should plan in advance so that there are schools for the primary & second level population. Approach department for new schools or extensions to existing schools. | Environmental issues – Pollution/area specific solutions/voluntary groups/available funding/ car charging points. | Lack of facilities – Garda station/post office/childcare/youth clubs/playground – politicians/ local authorities/available funding/premises/land. | Vandalism/drug addiction/alcoholism - community groups/surveillance cameras/available funding. | Any local point relevant to their local area.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Challenge",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "Challenge",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: Three challenges. Three challenges at two marks each, printed 1+1. Use the same three chosen challenges across both asks. ",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Challenge",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-3",
+              "kind": "criterion",
+              "verbatim": "Challenge",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: Three challenges. Three challenges at two marks each, printed 1+1. Use the same three chosen challenges across both asks. ",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Challenge",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "3 x 3 marks (1+1+1) | Challenge (1+1) way to overcome (1m)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              32
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2022-cl-c5d-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-4",
+          "conceptId": "challenges-might-local-area-face-over-r7-part-2",
+          "level": "common",
+          "year": 2022,
+          "section": "C",
+          "questionRef": "2022 CL Section C Q5(d) — Ways to overcome the same challenges",
+          "questionText": "How might these be overcome?",
+          "stem": "Learning about your local area.\n\nWhat challenges might your local area face over the next five years?",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "way to overcome",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: Ways to overcome the same challenges. One way for each of the same three challenges, one mark each. Use the same three chosen challenges across both asks. Full original paired examples and open local alternative: Lack of affordable housing/homelessness - discussion with council/politicians to plan for this. | Availability of jobs - attract in new employers so that jobs can be created. Work with local colleges or SOLAS to provide training so that locals have the skills for new jobs or due to high employment rates it may be hard to fill certain positions in workplaces. Allow asylum seekers the opportunity to work. | Transport/infrastructure - locals can go to council to raise concerns and lobby for improved road network. | School places - locals should plan in advance so that there are schools for the primary & second level population. Approach department for new schools or extensions to existing schools. | Environmental issues – Pollution/area specific solutions/voluntary groups/available funding/ car charging points. | Lack of facilities – Garda station/post office/childcare/youth clubs/playground – politicians/ local authorities/available funding/premises/land. | Vandalism/drug addiction/alcoholism - community groups/surveillance cameras/available funding. | Any local point relevant to their local area.",
+              "parts": [
+                {
+                  "id": "component-2",
+                  "verbatim": "way to overcome",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "way to overcome",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: Ways to overcome the same challenges. One way for each of the same three challenges, one mark each. Use the same three chosen challenges across both asks. ",
+              "parts": [
+                {
+                  "id": "component-2",
+                  "verbatim": "way to overcome",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-3",
+              "kind": "criterion",
+              "verbatim": "way to overcome",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: Ways to overcome the same challenges. One way for each of the same three challenges, one mark each. Use the same three chosen challenges across both asks. ",
+              "parts": [
+                {
+                  "id": "component-2",
+                  "verbatim": "way to overcome",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "3 x 3 marks (1+1+1) | Challenge (1+1) way to overcome (1m)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              32
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The paper asks which challenges and then how to overcome them. The scheme explicitly labels two marks for each challenge and one for its way to overcome, supporting 6+3.",
+      "paperPhysicalPages": [
+        30,
+        32
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "schemePrintedPages": [
+        17
+      ],
+      "fullSchemeBlock": "Scheme physical page 17\n17 \n(d) What challenges might your local area face over the next five years? How might these be\novercome?\n3 x 3 marks (1+1+1) \n                Challenge (1+1) way to overcome (1m) \n1. Lack of affordable housing/homelessness - discussion with council/politicians to plan for this.\n2. Availability of jobs - attract in new employers so that jobs can be created. Work with local \ncolleges or SOLAS to provide training so that locals have the skills for new jobs or due to high \nemployment rates it may be hard to fill certain positions in workplaces. Allow asylum seekers \nthe opportunity to work.\n3. Transport/infrastructure - locals can go to council to raise concerns and lobby for improved \nroad network.\n4. School places - locals should plan in advance so that there are schools for the primary & \nsecond level population.  Approach department for new schools or extensions to existing \nschools.\n5. Environmental issues – Pollution/area specific solutions/voluntary groups/available funding/\ncar charging points.\n6. Lack of facilities – Garda station/post office/childcare/youth clubs/playground – politicians/\nlocal authorities/available funding/premises/land.\n7. Vandalism/drug addiction/alcoholism - community groups/surveillance cameras/available \nfunding.\n8. Any local point relevant to their local area. \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2021-2022/second-reader-evidence/2022-paper-08.png",
+        "../2026-11-19-lcvp-r7-2021-2022/second-reader-evidence/2022-scheme-05.png"
+      ],
+      "readerExposure": "Both root and second source/category decisions frozen before comparison.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2021-2022/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-eight-source-corrections",
+      "before": {
+        "id": "lcvp-2022-cl-c7c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-1",
+        "conceptId": "ways-prepare-job-interview-stating-each",
+        "level": "common",
+        "year": 2022,
+        "section": "C",
+        "questionRef": "2022 CL Section C Q7(c)",
+        "questionText": "Describe four ways you would prepare for a job interview, stating why in each case.",
+        "stem": "A rigorous recruitment process is essential to select the right candidate for the job.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Describe four ways you would prepare for a job interview, stating why in each case. Four valid points 4 x 2 marks (1m (way) + 1m (why))",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "contextNote": "Choose any 4 distinct responses across the full pool. Original allocation: Describe four ways you would prepare for a job interview, stating why in each case. Four valid points 4 x 2 marks (1m (way) + 1m (why)) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Carefully examine the job description, the more you can align yourself to these details, there is more chance of you getting this job. | 2. Research the company, their products or services online/in the newspapers/trade magazines. This shows you are interested in the business, you will have questions to ask the interviewer and you will know the answers to their questions. | 3. Do an interview preparation course/practice questions/do a mock interview with a friend or family member. This will help to improve your confidence, give you a chance to practice your interview. | 4. Interview etiquette - proper handshake/maintaining eye contact/sitting up straight/gestures/ diction, so you come across well in the interview. | 5. Pick appropriate clothes to wear for the interview/make sure your clothes are clean and appropriate for the interview/you should also be well groomed. This will make a good first impression. | 6. Plan your transport to the interview/do a dry run the day before to make sure you know where to go and how long it will take to get there. This will ensure you will arrive on time for the interview/be early. | 7. Reread your application form or CV, to refresh your memory and prepare for potential questions on them. | 8. Prepare in advance additional documents you may have been asked to bring to the interview/ safe pass/certification, so as to not be looking for these minutes before your interview. | 9. Prepare questions you would like to ask at the end of you interview, shows you have given some thought to the job/contract/duties etc. | 10. Mentally prepare, good night’s sleep, eat well before the interview so you’re not tired, hungry - there is less stress on you and you are ready for the interview. Each response must pair the preparation WAY with its matching WHY, 1+1.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-4",
+                "verbatim": "Response 4",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2022 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            37
+          ],
+          "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2022-cl-c7c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-1",
+          "conceptId": "ways-prepare-job-interview-stating-each",
+          "level": "common",
+          "year": 2022,
+          "section": "C",
+          "questionRef": "2022 CL Section C Q7(c) — Four interview preparations",
+          "questionText": "Describe four ways you would prepare for a job interview, stating why in each case.",
+          "stem": "A rigorous recruitment process is essential to select the right candidate for the job.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Four ways",
+              "marks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "contextNote": "Practice scope: Four interview preparations. Four ways at one mark each. Select the same four preparations across both asks. The scheme gives 1m (way) + 1m (why) for each pair. Complete original guidance: 1. Carefully examine the job description, the more you can align yourself to these details, there is more chance of you getting this job. | 2. Research the company, their products or services online/in the newspapers/trade magazines. This shows you are interested in the business, you will have questions to ask the interviewer and you will know the answers to their questions. | 3. Do an interview preparation course/practice questions/do a mock interview with a friend or family member. This will help to improve your confidence, give you a chance to practice your interview. | 4. Interview etiquette - proper handshake/maintaining eye contact/sitting up straight/gestures/ diction, so you come across well in the interview. | 5. Pick appropriate clothes to wear for the interview/make sure your clothes are clean and appropriate for the interview/you should also be well groomed. This will make a good first impression. | 6. Plan your transport to the interview/do a dry run the day before to make sure you know where to go and how long it will take to get there. This will ensure you will arrive on time for the interview/be early. | 7. Reread your application form or CV, to refresh your memory and prepare for potential questions on them. | 8. Prepare in advance additional documents you may have been asked to bring to the interview/ safe pass/certification, so as to not be looking for these minutes before your interview. | 9. Prepare questions you would like to ask at the end of you interview, shows you have given some thought to the job/contract/duties etc. | 10. Mentally prepare, good night’s sleep, eat well before the interview so you’re not tired, hungry - there is less stress on you and you are ready for the interview. Each response must pair the preparation WAY with its matching WHY, 1+1.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Way 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Way 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Way 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-4",
+                  "verbatim": "Way 4",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Four valid points | 4 x 2 marks (1m (way) + 1m (why))"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              37
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2022-cl-c7c-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-1",
+          "conceptId": "ways-prepare-job-interview-stating-each-r7-part-2",
+          "level": "common",
+          "year": 2022,
+          "section": "C",
+          "questionRef": "2022 CL Section C Q7(c) — Reasons for those four preparations",
+          "questionText": "Describe four ways you would prepare for a job interview, stating why in each case.",
+          "stem": "A rigorous recruitment process is essential to select the right candidate for the job.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Four matching reasons",
+              "marks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "contextNote": "Practice scope: Reasons for those four preparations. One matched reason per same way, one mark each. Select the same four preparations across both asks. The scheme gives 1m (way) + 1m (why) for each pair. Complete original guidance: 1. Carefully examine the job description, the more you can align yourself to these details, there is more chance of you getting this job. | 2. Research the company, their products or services online/in the newspapers/trade magazines. This shows you are interested in the business, you will have questions to ask the interviewer and you will know the answers to their questions. | 3. Do an interview preparation course/practice questions/do a mock interview with a friend or family member. This will help to improve your confidence, give you a chance to practice your interview. | 4. Interview etiquette - proper handshake/maintaining eye contact/sitting up straight/gestures/ diction, so you come across well in the interview. | 5. Pick appropriate clothes to wear for the interview/make sure your clothes are clean and appropriate for the interview/you should also be well groomed. This will make a good first impression. | 6. Plan your transport to the interview/do a dry run the day before to make sure you know where to go and how long it will take to get there. This will ensure you will arrive on time for the interview/be early. | 7. Reread your application form or CV, to refresh your memory and prepare for potential questions on them. | 8. Prepare in advance additional documents you may have been asked to bring to the interview/ safe pass/certification, so as to not be looking for these minutes before your interview. | 9. Prepare questions you would like to ask at the end of you interview, shows you have given some thought to the job/contract/duties etc. | 10. Mentally prepare, good night’s sleep, eat well before the interview so you’re not tired, hungry - there is less stress on you and you are ready for the interview. Each response must pair the preparation WAY with its matching WHY, 1+1.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Reason 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Reason 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Reason 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-4",
+                  "verbatim": "Reason 4",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Four valid points | 4 x 2 marks (1m (way) + 1m (why))"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              37
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The printed question asks for preparation ways and why in each case. The scheme explicitly labels 1m (way) + 1m (why), four times. Split into two linked four-mark asks; this is not inferred from generic increments.",
+      "paperPhysicalPages": [
+        17,
+        37
+      ],
+      "schemePhysicalPages": [
+        20,
+        21
+      ],
+      "schemePrintedPages": [
+        20,
+        21
+      ],
+      "fullSchemeBlock": "Scheme physical page 20\n20 \nQ.7  A rigorous recruitment process is essential to select the right candidate for the job.\n(a)\nWhy are job applicants asked to submit references or name referees on their CV?\nFour valid points \n4\n \nx\n \n1m\n \n1. References are used to check the reliability of the potential employee/background check.\n2. References are used to check the quality of their work.\n3. Their suitability for the job.\n4. Referees provide vital information for a potential employer.\n5. Referees verify that details/information given are correct. \n(b)\nList four pieces of advice you would give to a friend when filling out a job application form.\nFour valid points \n4 x 1 mark \n1. Follow instructions carefully/use black ink/block capitals/include photo/documents if\nrequested. \n2. Take a photocopy of the blank form and practice filling it in.\n3. Print details/ensure it is legible/complete on computer if option is available/watch spelling/\nask someone to proofread it.\n4. Answer all parts/be honest/make sure you sign it. \n5. Keep a copy of the completed form for interview preparation.\n6. Submit in good time so you are not disqualified for being late/note the closing date.\n7. Don’t rush filling in the form/do not leave it to the last minute/take your time. \n8. Advice relating to content.\n(c)\nDescribe four ways you would prepare for a job interview, stating why in each case.\nFour valid points \n        4 x 2 marks (1m (way) + 1m (why)) \n1. Carefully examine the job description, the more you can align yourself to these details, there\nis more chance of you getting this job.\n2. Research the company, their products or services online/in the newspapers/trade magazines.\nThis shows you are interested in the business, you will have questions to ask the interviewer\nand you will know the answers to their questions.\n3. Do an interview preparation course/practice questions/do a mock interview with a friend or\nfamily member. This will help to improve your confidence, give you a chance to practice your\ninterview.\n4. Interview etiquette - proper handshake/maintaining eye contact/sitting up straight/gestures/\ndiction, so you come across well in the interview.\n\n\nScheme physical page 21\n21 \n5. Pick appropriate clothes to wear for the interview/make sure your clothes are clean and \nappropriate for the interview/you should also be well groomed. This will make a good first \nimpression.\n6. Plan your transport to the interview/do a dry run the day before to make sure you know where \nto go and how long it will take to get there. This will ensure you will arrive on time for the \ninterview/be early.\n7. Reread your application form or CV, to refresh your memory and prepare for potential \nquestions on them.\n8. Prepare in advance additional documents you may have been asked to bring to the interview/\nsafe pass/certification, so as to not be looking for these minutes before your interview.\n9. Prepare questions you would like to ask at the end of you interview, shows you have given \nsome thought to the job/contract/duties etc.\n10. Mentally prepare, good night’s sleep, eat well before the interview so you’re not tired, hungry - \nthere is less stress on you and you are ready for the interview.  \n(d)\n(i) What preparation should an interviewer do prior to an interview?\n3 marks (3 x 1m) \n1.\nPrepare interview questions that will allow them get to know the candidate.\n2.\nMake sure that all questions are fair, no bias etc.\n3.\nEnsure that interview arrangements - room, waiting room, signage are to standard, glass of\nwater.\n4.\nCheck all technology is working - for an online interview/recording the interview.\n5.\nReview candidates CV or application form so that they can ask relevant questions.\n6.\nLiaise with other interviewers to set questions, discuss the job description.\n7.\nPlan a time schedule so as to ask all candidates all questions.\n8.\nPrepare a scoring sheet.\n(ii) Why is it necessary for an interviewer to have good interviewing skills?\n3 x 2m (1+1) \n1. They will ask the right questions. They know to keep the questions relevant.\n2. Have the ability to put interviewees at ease, they will allow candidates to sell themselves.\n3. They know not to ask any discriminatory questions thus avoiding an appeal.\n4. They know how to ascertain if a candidate is appropriate for the job, meets criteria needed.\n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2021-2022/second-reader-evidence/2022-paper-05.png",
+        "../2026-11-19-lcvp-r7-2021-2022/additional-second-reader-evidence/2022-paper-10.png",
+        "../2026-11-19-lcvp-r7-2021-2022/second-reader-evidence/2022-scheme-05.png",
+        "../2026-11-19-lcvp-r7-2021-2022/additional-second-reader-evidence/2022-scheme-06.png"
+      ],
+      "readerExposure": "The supplied input included the existing full card and the parent’s note about the explicit way/why allocation. I independently checked both original scheme pages and paper, but this discovery/allocation cue was informed, not blind. No root decision file was opened.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2021-2022/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-20-lcvp-thirteen-no-answer-notices",
+      "before": {
+        "id": "lcvp-2022-cl-c2b",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "c2b",
+        "level": "common",
+        "year": 2022,
+        "section": "C",
+        "questionRef": "2022 CL Section C Q2(b)",
+        "questionText": "Describe an out-of-school learning experience you could undertake to help you choose your future career.",
+        "stem": "A career investigation is useful when making a choice about your future career.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "experience",
+            "kind": "point",
+            "verbatim": "name the experience",
+            "marks": 1,
+            "contextNote": "Name ONE out-of-school learning experience, 1 mark. Full original options: Work experience/job | Work shadowing | Relevant taster course | Careers exhibition | Interview a person in your chosen career | College open days"
+          },
+          {
+            "id": "description",
+            "kind": "criterion",
+            "verbatim": "description",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "THREE valid description points about that SAME experience, 1 mark each. The source gives six possible experiences, not a completed personal description; none is invented.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2022 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            21
+          ],
+          "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2022-cl-c2b",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c2b",
+          "level": "common",
+          "year": 2022,
+          "section": "C",
+          "questionRef": "2022 CL Section C Q2(b)",
+          "questionText": "Describe an out-of-school learning experience you could undertake to help you choose your future career.",
+          "stem": "A career investigation is useful when making a choice about your future career.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "experience",
+              "kind": "point",
+              "verbatim": "name the experience",
+              "marks": 1,
+              "contextNote": "Name ONE out-of-school learning experience, 1 mark. Full original options: Work experience/job | Work shadowing | Relevant taster course | Careers exhibition | Interview a person in your chosen career | College open days"
+            },
+            {
+              "id": "description",
+              "kind": "criterion",
+              "verbatim": "description",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "THREE valid description points about that SAME experience, 1 mark each. The source gives six possible experiences, not a completed personal description; none is invented.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: The six printed learning-experience names have no descriptions. Keep every name; the notice applies only to the missing descriptions."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2022 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              21
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Notice scope: The six printed learning-experience names have no descriptions. Keep every name; the notice applies only to the missing descriptions.",
+      "scope": "partial",
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "sourceImages": [
+        "evidence/2022-paper-06.png",
+        "evidence/2022-scheme-03.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 10\n10 \nQ.2  A career investigation is useful when making a choice about your future career.\n(a)\n(i) Name the career you would like to investigate.\nOne valid career \n1\n \nmark               \n(ii) Outline three duties that would be involved in the above named career.\nThree relevant duties \n3 marks (3 x 1m) \n(b)\nDescribe an out-of-school experience you could undertake to help you choose your future\ncareer. \n1m\n \n–\n \nname\n \nthe\n \nexperience\n3 x 1m - description \n1. Work experience/job\n2. Work shadowing\n3. Relevant taster course\n4. Careers exhibition\n5. Interview a person in your chosen career\n6. College open days\n(c)\nDescribe the challenges of undertaking a career investigation.\n8 marks - 4 x 2m (1+1) \n1. Deciding on the career they would investigate in line with their aptitudes/interests.\n2. Identifying personal aptitudes and interests.\n3. Having the correct skills to carry out the investigation.\n4. Identifying skills and qualities required to pursue a specific career.\n5. Describing/finding/understanding relevant qualifications and training required for entry to the\nselected career\n6. Planning and setting up opportunities to interview a person in a selected career\n7. Planning and setting up opportunities to work shadow a person in a selected career/carry out\nwork experience.\n8. Integrating information from a variety of sources to prepare a final report.\n9. Reflecting on and evaluating the experience.\n10. Not having access or finding the relevant/reliable information you need to make an informed\ndecision.\n11. Only one pathway e.g. Garda, finding another pathway/related area for access into the career.\n",
+      "independentReadings": {
+        "cardId": "lcvp-2022-cl-c2b",
+        "scope": "partial",
+        "root": "partial: six experience names printed; the separately identified three description marks have no model descriptions",
+        "second": [
+          {
+            "part": 1,
+            "scope": "partial",
+            "finding": "The scheme names six experiences but supplies no description for the separately identified3×1 description marks. Preserve each name and add the fixed last notice scoped to its missing description; no extra marks.",
+            "askId": "lcvp-2022-cl-c2b",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+          }
+        ]
+      },
+      "sourceCensus": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2022-full-source-census",
+      "rootSha256": "d6081dfdd7f18083f5f1d47c05692df9e0ae92bda1a4a92c13f595fe83413696",
+      "secondSha256": "90c7d12a1b71d99ddb41c61d8a5ddffbd9b0e05ed322816045c3e9ee6d794b33"
+    }
+  ],
+  "filings": {
+    "lcvp-2022-cl-c2a": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2022-cl-c2aii": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2022-cl-b2i": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2022-cl-b2i-2": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2022-cl-c5d": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2022-cl-c5d-2": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2022-cl-c7c": [
+      [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "r2"
+    ],
+    "lcvp-2022-cl-c7c-2": [
+      [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "r2"
+    ],
+    "lcvp-2022-cl-c2b": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ]
+  },
+  "sourceBindings": [
+    {
+      "cardId": "lcvp-2022-cl-c2a",
+      "beforeId": "lcvp-2022-cl-c2a",
+      "year": 2022,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "13",
+      "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        21
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        21,
+        22,
+        23
+      ],
+      "expectedSchemePages": [
+        10
+      ],
+      "mapSchemePages": [
+        10,
+        11
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2022-cl-c2aii",
+      "beforeId": "lcvp-2022-cl-c2a",
+      "year": 2022,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "13",
+      "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        21
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        21,
+        22,
+        23
+      ],
+      "expectedSchemePages": [
+        10
+      ],
+      "mapSchemePages": [
+        10,
+        11
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2022-cl-b2i",
+      "beforeId": "lcvp-2022-cl-b2i",
+      "year": 2022,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "10",
+      "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        12
+      ],
+      "separateSharedExtractPages": [
+        10
+      ],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        12
+      ],
+      "expectedSchemePages": [
+        6
+      ],
+      "mapSchemePages": [
+        6,
+        7
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2022-cl-b2i-2",
+      "beforeId": "lcvp-2022-cl-b2i",
+      "year": 2022,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "10",
+      "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        12
+      ],
+      "separateSharedExtractPages": [
+        10
+      ],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        12
+      ],
+      "expectedSchemePages": [
+        6
+      ],
+      "mapSchemePages": [
+        6,
+        7
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2022-cl-c5d",
+      "beforeId": "lcvp-2022-cl-c5d",
+      "year": 2022,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "16",
+      "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        32
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        30,
+        31,
+        32
+      ],
+      "expectedSchemePages": [
+        17
+      ],
+      "mapSchemePages": [
+        16,
+        17
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2022-cl-c5d-2",
+      "beforeId": "lcvp-2022-cl-c5d",
+      "year": 2022,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "16",
+      "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        32
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        30,
+        31,
+        32
+      ],
+      "expectedSchemePages": [
+        17
+      ],
+      "mapSchemePages": [
+        16,
+        17
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2022-cl-c7c",
+      "beforeId": "lcvp-2022-cl-c7c",
+      "year": 2022,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "18",
+      "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        37
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        36,
+        37,
+        38
+      ],
+      "expectedSchemePages": [
+        20,
+        21
+      ],
+      "mapSchemePages": [
+        20,
+        21
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-job-seeking-skills"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2022-cl-c7c-2",
+      "beforeId": "lcvp-2022-cl-c7c",
+      "year": 2022,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "18",
+      "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        37
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        36,
+        37,
+        38
+      ],
+      "expectedSchemePages": [
+        20,
+        21
+      ],
+      "mapSchemePages": [
+        20,
+        21
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-job-seeking-skills"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2022-cl-c2b",
+      "beforeId": "lcvp-2022-cl-c2b",
+      "year": 2022,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "13",
+      "answerMap": "scripts/paper-trail/answers/2022/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        21
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        21,
+        22,
+        23
+      ],
+      "expectedSchemePages": [
+        10
+      ],
+      "mapSchemePages": [
+        10,
+        11
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    }
+  ],
+  "appliedToApplication": false
+}

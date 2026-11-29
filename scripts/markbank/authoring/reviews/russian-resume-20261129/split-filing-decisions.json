@@ -1,0 +1,163 @@
+{
+  "date": "2026-11-29",
+  "status": "reviewed preparation; apply with each approved sitting, not before its new cards exist",
+  "standard": "CARD-STANDARD.md section 9; original-paper reading and agreement with the existing Atlas heading",
+  "asks": {
+    "ru-2012-hl-la1": {
+      "headings": [
+        "russian-3-2"
+      ],
+      "how": "x",
+      "newCard": false,
+      "questionRef": "2012 HL Section LA1 Q(i)",
+      "questionSha256": "66cbce6987a9b0de0527f405cb737643c518b565cc4d5af01e73d6d19dd7da1d",
+      "sourceReading": "2012-hl-reading.json",
+      "reason": "A separately printed language-awareness prompt. The card topic and the existing printed language-awareness parent agree on Language Awareness; the new part anchor retains that heading.",
+      "existingFilingPreserved": true
+    },
+    "ru-2011-hl-c2": {
+      "headings": [
+        "russian-3-1"
+      ],
+      "how": "rs",
+      "newCard": false,
+      "questionRef": "2011 HL Section C2 Q1",
+      "questionSha256": "878c8762cd5f693084508daf2d400911aa80db13d6df2a56f9564ee97ff3b188",
+      "sourceReading": "2011-hl-reading.json",
+      "reason": "A separately printed summary-writing task. The card topic and the existing Atlas summary row agree on Summary Writing.",
+      "existingFilingPreserved": true
+    },
+    "ru-2010-hl-la1": {
+      "headings": [
+        "russian-3-2"
+      ],
+      "how": "x",
+      "newCard": false,
+      "questionRef": "2010 HL Section LA1 Q1(i)",
+      "questionSha256": "c9d816c07af1dfaa5ec97a8f807df265433203fbfb2b87a6a24c9adc203e5c28",
+      "sourceReading": "2010-hl-reading.json",
+      "reason": "A separately printed language-awareness prompt. The card topic and the existing printed language-awareness parent agree on Language Awareness; the new part anchor retains that heading.",
+      "existingFilingPreserved": true
+    },
+    "ru-2011-hl-c2-2": {
+      "headings": [
+        "russian-3-1"
+      ],
+      "how": "x",
+      "newCard": true,
+      "questionRef": "2011 HL Section C2 Q2",
+      "questionSha256": "be231647cb407e2c89c77999825249564fb73889050c42a064418c30d1ec5dc6",
+      "sourceReading": "2011-hl-reading.json",
+      "reason": "A separately printed summary-writing task. The card topic and the existing Atlas summary row agree on Summary Writing.",
+      "existingFilingPreserved": false
+    },
+    "ru-2011-hl-c2-3": {
+      "headings": [
+        "russian-3-1"
+      ],
+      "how": "x",
+      "newCard": true,
+      "questionRef": "2011 HL Section C2 Q3",
+      "questionSha256": "57d7d4101741db8b1ef8e871dc3212ee8130df8c27d273a0d77aaee9e2208103",
+      "sourceReading": "2011-hl-reading.json",
+      "reason": "A separately printed summary-writing task. The card topic and the existing Atlas summary row agree on Summary Writing.",
+      "existingFilingPreserved": false
+    },
+    "ru-2011-hl-c2-4": {
+      "headings": [
+        "russian-3-1"
+      ],
+      "how": "x",
+      "newCard": true,
+      "questionRef": "2011 HL Section C2 Q4",
+      "questionSha256": "a3018f65f7cc88801365614afa46bd2f704039dbabd29d90ddff8e2dda848120",
+      "sourceReading": "2011-hl-reading.json",
+      "reason": "A separately printed summary-writing task. The card topic and the existing Atlas summary row agree on Summary Writing.",
+      "existingFilingPreserved": false
+    },
+    "ru-2012-hl-la1-ii": {
+      "headings": [
+        "russian-3-2"
+      ],
+      "how": "x",
+      "newCard": true,
+      "questionRef": "2012 HL Section LA1 Q(ii)",
+      "questionSha256": "ae92803989a0d189eb51dad6dca01b4b9cdcd15b6432864dfe7786ed8b1987f9",
+      "sourceReading": "2012-hl-reading.json",
+      "reason": "A separately printed language-awareness prompt. The card topic and the existing printed language-awareness parent agree on Language Awareness; the new part anchor retains that heading.",
+      "existingFilingPreserved": false
+    },
+    "ru-2012-hl-la1-iii": {
+      "headings": [
+        "russian-3-2"
+      ],
+      "how": "x",
+      "newCard": true,
+      "questionRef": "2012 HL Section LA1 Q(iii)",
+      "questionSha256": "954d2fff924d44794125102ad7f55cbd919b370bea79959dcbfcf73062c689d3",
+      "sourceReading": "2012-hl-reading.json",
+      "reason": "A separately printed language-awareness prompt. The card topic and the existing printed language-awareness parent agree on Language Awareness; the new part anchor retains that heading.",
+      "existingFilingPreserved": false
+    },
+    "ru-2010-hl-la1-1-ii": {
+      "headings": [
+        "russian-3-2"
+      ],
+      "how": "x",
+      "newCard": true,
+      "questionRef": "2010 HL Section LA1 Q1(ii)",
+      "questionSha256": "90d28570f83c19d742d8df873fc5c3929241b1d51c3bb316218d9a721009847b",
+      "sourceReading": "2010-hl-reading.json",
+      "reason": "A separately printed language-awareness prompt. The card topic and the existing printed language-awareness parent agree on Language Awareness; the new part anchor retains that heading.",
+      "existingFilingPreserved": false
+    },
+    "ru-2010-hl-la1-2-i": {
+      "headings": [
+        "russian-3-2"
+      ],
+      "how": "x",
+      "newCard": true,
+      "questionRef": "2010 HL Section LA1 Q2(i)",
+      "questionSha256": "102576e100c5c9767978460853f8acc4dac443283c32bbaeb7a639477cccdc5a",
+      "sourceReading": "2010-hl-reading.json",
+      "reason": "A separately printed language-awareness prompt. The card topic and the existing printed language-awareness parent agree on Language Awareness; the new part anchor retains that heading.",
+      "existingFilingPreserved": false
+    },
+    "ru-2010-hl-la1-2-ii": {
+      "headings": [
+        "russian-3-2"
+      ],
+      "how": "x",
+      "newCard": true,
+      "questionRef": "2010 HL Section LA1 Q2(ii)",
+      "questionSha256": "3eab3fdd26ae4b02cb0950bd70e5549d17e739c2185f6b5c5ee4ce70d2d6f51a",
+      "sourceReading": "2010-hl-reading.json",
+      "reason": "A separately printed language-awareness prompt. The card topic and the existing printed language-awareness parent agree on Language Awareness; the new part anchor retains that heading.",
+      "existingFilingPreserved": false
+    },
+    "ru-2010-hl-la1-3": {
+      "headings": [
+        "russian-3-2"
+      ],
+      "how": "x",
+      "newCard": true,
+      "questionRef": "2010 HL Section LA1 Q3",
+      "questionSha256": "10d61bcbfd1a5e957a70b42857f54520597e19841591f696742e62f9978c4c87",
+      "sourceReading": "2010-hl-reading.json",
+      "reason": "A separately printed language-awareness prompt. The card topic and the existing printed language-awareness parent agree on Language Awareness; the new part anchor retains that heading.",
+      "existingFilingPreserved": false
+    },
+    "ru-2010-hl-la1-4": {
+      "headings": [
+        "russian-3-2"
+      ],
+      "how": "x",
+      "newCard": true,
+      "questionRef": "2010 HL Section LA1 Q4",
+      "questionSha256": "1655a405c5a66efc627ef8dc609925b1b3b7e5bf82a1a888bcedb9a3fa0dd200",
+      "sourceReading": "2010-hl-reading.json",
+      "reason": "A separately printed language-awareness prompt. The card topic and the existing printed language-awareness parent agree on Language Awareness; the new part anchor retains that heading.",
+      "existingFilingPreserved": false
+    }
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "year": 2023,
+  "level": "common",
+  "sitting": "deferred",
+  "language": "ev",
+  "manualOriginalLeaves": 43,
+  "manualPaperAsks": 52,
+  "manualPricedTasks": 52,
+  "sources": [
+    {
+      "kind": "deferredexams",
+      "year": 2023,
+      "fileid": "LC462CLP000EV.pdf",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12"
+    },
+    {
+      "kind": "deferredmarkingschemes",
+      "year": 2023,
+      "fileid": "LC462CLP000EV.pdf",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa"
+    }
+  ],
+  "visualSweep": {
+    "paper": "Complete 40-page reading and all eleven paper/scheme contact sheets inspected on 29 November; original reading preserved at ../2023-deferred-reading.json. C4(b) names three separately marked sections on paper page 25.",
+    "writtenScheme": "Complete 20-page scheme read on 29 November; original page 15 gives 3 x 2m (0/2) and three separate guidance blocks. Existing final named-item rule applied; no new independent reading claimed."
+  },
+  "tasks": [
+    {
+      "id": "lcvp-2023-cl-deferred-a1",
+      "questionRef": "2023 CL Section A Q1 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a2",
+      "questionRef": "2023 CL Section A Q2 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a3",
+      "questionRef": "2023 CL Section A Q3 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a4",
+      "questionRef": "2023 CL Section A Q4 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a5",
+      "questionRef": "2023 CL Section A Q5 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a6",
+      "questionRef": "2023 CL Section A Q6 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a7",
+      "questionRef": "2023 CL Section A Q7 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a8",
+      "questionRef": "2023 CL Section A Q8 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-b1",
+      "questionRef": "2023 CL Section B Q1 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-b2i",
+      "questionRef": "2023 CL Section B Q2(i) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-b2ii",
+      "questionRef": "2023 CL Section B Q2(ii) — ways — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-b2ii-2",
+      "questionRef": "2023 CL Section B Q2(ii) — reasons — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-b3i",
+      "questionRef": "2023 CL Section B Q3(i) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-b3ii",
+      "questionRef": "2023 CL Section B Q3(ii) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-b3iii",
+      "questionRef": "2023 CL Section B Q3(iii) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c1a",
+      "questionRef": "2023 CL Section C Q1(a) — name — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c1a-2",
+      "questionRef": "2023 CL Section C Q1(a) — services — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c1b",
+      "questionRef": "2023 CL Section C Q1(b) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c1c",
+      "questionRef": "2023 CL Section C Q1(c) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c1di",
+      "questionRef": "2023 CL Section C Q1(d)(i) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c1dii",
+      "questionRef": "2023 CL Section C Q1(d)(ii) — methods — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c1dii-2",
+      "questionRef": "2023 CL Section C Q1(d)(ii) — reasons — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c2a",
+      "questionRef": "2023 CL Section C Q2(a) — career — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c2a-2",
+      "questionRef": "2023 CL Section C Q2(a) — qualities — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c2b",
+      "questionRef": "2023 CL Section C Q2(b) — sources — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c2b-2",
+      "questionRef": "2023 CL Section C Q2(b) — relevance — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c2c",
+      "questionRef": "2023 CL Section C Q2(c) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c2d",
+      "questionRef": "2023 CL Section C Q2(d) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c3a",
+      "questionRef": "2023 CL Section C Q3(a) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c3b",
+      "questionRef": "2023 CL Section C Q3(b) — need — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c3b-2",
+      "questionRef": "2023 CL Section C Q3(b) — solutions — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c3c",
+      "questionRef": "2023 CL Section C Q3(c) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c3d",
+      "questionRef": "2023 CL Section C Q3(d) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c4a",
+      "questionRef": "2023 CL Section C Q4(a) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c4b",
+      "questionRef": "2023 CL Section C Q4(b) — Services provided — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c4b-2",
+      "questionRef": "2023 CL Section C Q4(b) — Finance — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c4b-3",
+      "questionRef": "2023 CL Section C Q4(b) — Staffing — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c4c",
+      "questionRef": "2023 CL Section C Q4(c) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c4d",
+      "questionRef": "2023 CL Section C Q4(d) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c5a",
+      "questionRef": "2023 CL Section C Q5(a) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c5b",
+      "questionRef": "2023 CL Section C Q5(b) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c5c",
+      "questionRef": "2023 CL Section C Q5(c) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c5d",
+      "questionRef": "2023 CL Section C Q5(d) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6a",
+      "questionRef": "2023 CL Section C Q6(a) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6b",
+      "questionRef": "2023 CL Section C Q6(b) — skills — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6b-2",
+      "questionRef": "2023 CL Section C Q6(b) — qualities — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6c",
+      "questionRef": "2023 CL Section C Q6(c) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6d",
+      "questionRef": "2023 CL Section C Q6(d) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c7a",
+      "questionRef": "2023 CL Section C Q7(a) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c7b",
+      "questionRef": "2023 CL Section C Q7(b) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c7c",
+      "questionRef": "2023 CL Section C Q7(c) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c7d",
+      "questionRef": "2023 CL Section C Q7(d) — Deferred sitting"
+    }
+  ]
+}

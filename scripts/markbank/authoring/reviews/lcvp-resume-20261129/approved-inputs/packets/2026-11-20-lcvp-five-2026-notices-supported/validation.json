@@ -1,0 +1,14 @@
+{
+  "allQuestionsIdentitiesAndInternalTopicsUnchanged": true,
+  "allPrintedModelsAndScoreStepsPreserved": true,
+  "partialNoticeCardsKeepEveryOriginalRow": true,
+  "allFiveFindingsAndHeadingsAgreed": true,
+  "noOverlapWithEarlierRequests": true,
+  "noLaneWrites": true,
+  "pending": [
+    "Alex approval",
+    "Fresh archive check when SEC access returns",
+    "Current-main comparison",
+    "Application checks"
+  ]
+}

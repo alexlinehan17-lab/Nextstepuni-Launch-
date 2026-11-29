@@ -1,0 +1,24 @@
+{
+  "files": [
+    {
+      "path": "scripts/markbank/authoring/lcvp/2022-cl-deferred-review.json",
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/scripts/markbank/authoring/reviews/lcvp-resume-20261129/2022-deferred-replay-inputs/2022-cl-deferred-review.json",
+      "sha256": "02a3037d30f1895ce3cb8bf886a76d10fb210c61fbdee9a5f4b86b7986df8676"
+    },
+    {
+      "path": "examiner-reports/lcvp/schemes/2022-cl-deferred.md",
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/scripts/markbank/authoring/reviews/lcvp-resume-20261129/2022-deferred-replay-inputs/2022-cl-deferred.md",
+      "sha256": "e9da40354eaed0d0d4acf20b51321510c3b71472e9f1f2b86c6807329035c467"
+    },
+    {
+      "path": "paper-trail-corpus/deferredexams/2022/LC462CLP000EV.pdf",
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/deferredexams/2022/LC462CLP000EV.pdf",
+      "sha256": "e345113703ad6ab2ed12634e6f6cba9b71795cc89cb20437fe61529443096835"
+    },
+    {
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2"
+    }
+  ]
+}

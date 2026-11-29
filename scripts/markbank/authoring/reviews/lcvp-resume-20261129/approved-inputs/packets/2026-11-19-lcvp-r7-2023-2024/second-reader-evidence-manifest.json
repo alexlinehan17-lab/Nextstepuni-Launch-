@@ -1,0 +1,154 @@
+{
+  "at": "2026-11-19T22:13:24.813155+00:00",
+  "frozenDecisionSha256": "d94bad4edbc84a76930cada19fefccdff0ca78dd89e1536d0df69c7ef5faf0d1",
+  "memberCount": 29,
+  "memberBytes": 7333740,
+  "members": [
+    {
+      "path": "second-reader.json",
+      "bytes": 246455,
+      "sha256": "d94bad4edbc84a76930cada19fefccdff0ca78dd89e1536d0df69c7ef5faf0d1"
+    },
+    {
+      "path": "second-reader-source-extracts.json",
+      "bytes": 94515,
+      "sha256": "142c5824e2511abc4683a89e5ba59febdca1e174e6f04e1c6cb3070632b5991a"
+    },
+    {
+      "path": "second-reader-filing-hints.json",
+      "bytes": 8469,
+      "sha256": "64f29e1b0407a64dbae7a621019655f51a8577095ecb7ba6d448959b766426f2"
+    },
+    {
+      "path": "prepare-second-reader.py",
+      "bytes": 26633,
+      "sha256": "41a1d3f13a3644e97ca91ad3bf3c3921a985c91c1f20ae2713509f43017b1bb1"
+    },
+    {
+      "path": "SECOND-READER-REPORT.md",
+      "bytes": 3321,
+      "sha256": "b8128a9733197f25acb4b54d6164bc6a41952d7c0231c0a6445a9b83109fd08e"
+    },
+    {
+      "path": "second-reader-validation.json",
+      "bytes": 4430,
+      "sha256": "3e4e1305870fbede7d0594b4a221d6defc325bf8989c07b240342602bfae0727"
+    },
+    {
+      "path": "second-reader-evidence/2023-paper-01.png",
+      "bytes": 307322,
+      "sha256": "2aa4226b0d5405b5ee3984c2ecce728bf1a72bc298b196bc9a9007754a78a821"
+    },
+    {
+      "path": "second-reader-evidence/2023-paper-02.png",
+      "bytes": 92460,
+      "sha256": "3aed4f7b8356cb9257376cdab6a83432cca13797f31d69b803af931a0e487180"
+    },
+    {
+      "path": "second-reader-evidence/2023-paper-03.png",
+      "bytes": 341891,
+      "sha256": "5c89b7733b3b2e490e83293951386d610323cb3a8e903dfaa4c0d21605ecfd96"
+    },
+    {
+      "path": "second-reader-evidence/2023-paper-05.png",
+      "bytes": 101590,
+      "sha256": "22cbbd21cb737892778144a2b572970bd30ba3bab4204fd6054994a0de72bd55"
+    },
+    {
+      "path": "second-reader-evidence/2023-paper-06.png",
+      "bytes": 102186,
+      "sha256": "52802b074bcb63fa4d13b484108ce96cb8b1e39f7836987b610c160a9a7420df"
+    },
+    {
+      "path": "second-reader-evidence/2023-paper-07.png",
+      "bytes": 117468,
+      "sha256": "6f87adc2e725afbc3357dceaee22ffa6851621864827ce1e35c757ea2873b18b"
+    },
+    {
+      "path": "second-reader-evidence/2023-paper-08.png",
+      "bytes": 111052,
+      "sha256": "07c1f021d5dde91e9be7f79b207a3244eb4d164aa0604bcaca03525d79826c80"
+    },
+    {
+      "path": "second-reader-evidence/2023-paper-09.png",
+      "bytes": 103138,
+      "sha256": "44b8645db8abf4fd856d4b4552300f0a21e9fb2208b08325b3cbda52ddba4701"
+    },
+    {
+      "path": "second-reader-evidence/2023-scheme-02.png",
+      "bytes": 594630,
+      "sha256": "cb942cb732725641edacfee0dc3004e7f5fb7f4a3b464ebcbd3ec7cfb46ccb74"
+    },
+    {
+      "path": "second-reader-evidence/2023-scheme-03.png",
+      "bytes": 584411,
+      "sha256": "0f8abbe9b6680f4c7cf3d835a555db4c523bf7a6596be678152dddb675c6a5e3"
+    },
+    {
+      "path": "second-reader-evidence/2023-scheme-04.png",
+      "bytes": 596345,
+      "sha256": "9d423b2f26667fdd2cd9d06507739b4fb708d094087efa6a1ccb6d4bfc3a24e1"
+    },
+    {
+      "path": "second-reader-evidence/2023-scheme-05.png",
+      "bytes": 595110,
+      "sha256": "55c32c749f5be1f5d36771ed0b32062ce635379624969b7437fed98f794e1e37"
+    },
+    {
+      "path": "second-reader-evidence/2023-scheme-06.png",
+      "bytes": 103623,
+      "sha256": "8d0bf73306b2d6e3edce1436b3e1fa8dd5708a5be05600a1b1c07e4505b0b2f7"
+    },
+    {
+      "path": "second-reader-evidence/2024-paper-03.png",
+      "bytes": 313364,
+      "sha256": "de1065b48ee96ebcfa17c758eba3c6cbe4b3dcf618205686fee7a31078931141"
+    },
+    {
+      "path": "second-reader-evidence/2024-paper-04.png",
+      "bytes": 426988,
+      "sha256": "f309bffa86e4991eec2356e555d9b8b18aa5f532b720e1cb2c9591269fe8d079"
+    },
+    {
+      "path": "second-reader-evidence/2024-paper-05.png",
+      "bytes": 108647,
+      "sha256": "e495eed3c6cad62e2d4fda289161ad0a380848844e4ff7f2c8c1238c5a7014ca"
+    },
+    {
+      "path": "second-reader-evidence/2024-paper-06.png",
+      "bytes": 98973,
+      "sha256": "596736153d248fbb644a32a22d0b43068c1e82ee817c92323353f9db07ec9eff"
+    },
+    {
+      "path": "second-reader-evidence/2024-paper-07.png",
+      "bytes": 119949,
+      "sha256": "1164b41c369bb7bc714c61ea590da0b0c2145e197184f347ee6a81538075fe8b"
+    },
+    {
+      "path": "second-reader-evidence/2024-paper-08.png",
+      "bytes": 97610,
+      "sha256": "a06ff3c65f2e07d339bc0e486d7941b5182e8ddfc679234ed0960cdc26e144a7"
+    },
+    {
+      "path": "second-reader-evidence/2024-paper-09.png",
+      "bytes": 98411,
+      "sha256": "078c71f17d5ee098a2ac217620275d9ee3b423d4c1222b0e83b1ed940e5c65f7"
+    },
+    {
+      "path": "second-reader-evidence/2024-scheme-02.png",
+      "bytes": 615978,
+      "sha256": "b461f516f59264a730de56813f5ca40507cdbca036417b5028fb58a8e61137b0"
+    },
+    {
+      "path": "second-reader-evidence/2024-scheme-03.png",
+      "bytes": 629994,
+      "sha256": "af2f5cfd69cd16b1cca6e9f64688014031fbd24cadc6d8ea4a2883e536146506"
+    },
+    {
+      "path": "second-reader-evidence/2024-scheme-04.png",
+      "bytes": 688777,
+      "sha256": "61198c0af021015aa7a190a2fd43325da102586a0671c30763e0215bfcc071f6"
+    }
+  ],
+  "scope": "Only this second reader’s own outputs and cached image copies; root/other packets untouched. Manifest excludes itself."
+}

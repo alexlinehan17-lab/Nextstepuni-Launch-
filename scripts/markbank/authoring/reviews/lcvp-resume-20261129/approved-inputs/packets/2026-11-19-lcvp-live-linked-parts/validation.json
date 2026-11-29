@@ -1,0 +1,21 @@
+{
+  "at": "2026-11-19T21:37:37.144751+00:00",
+  "proposalSha256": "44c4d7eb683520a7c12810c2b0469acbefde0f9590c38026a0c5bc81aa3fcdca",
+  "cardsSha256": "3c00e330c8924569a57f8005243007e3d8d96009ad7d4ec9cef68bb1ef49eaa2",
+  "reviewSha256": "4bb1ae4f92540d1badb6d7a55e325bde9dd646f79cd173a56feb78999edc4328",
+  "liveChanges": 6,
+  "newCards": 6,
+  "printedAsks": 12,
+  "marksBefore": 24,
+  "marksAfter": 24,
+  "sourceReadingsAgree": true,
+  "headingReadingsAgree": 12,
+  "allSixIdsAndConceptIdsPreserved": true,
+  "existingInternalTopicsPreserved": true,
+  "unrelatedBaselineCardsPreserved": 512,
+  "questionTextAndAllRowWordsIncludedInHtml": true,
+  "localLinksChecked": true,
+  "browserOrApplicationVerification": false,
+  "applied": false,
+  "approvalPending": true
+}

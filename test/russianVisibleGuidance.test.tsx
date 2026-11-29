@@ -221,7 +221,10 @@ describe('Russian source directions visible in the practice session',()=>{
   it('shows the 2016 whole-exercise dialogue limit and already-complete question',async()=>{
     reveal('sd','ol',2016);
     await waitFor(()=>expect(screen.getByText(/Complete all three interviews/)).toBeVisible());
-    expect(screen.getByText(/numeric self-scoring is unavailable/)).toHaveTextContent('Question 4 in the first interview is already complete');
+    const guidance=screen.getByText(/Assess the whole response against the printed total/);
+    expect(guidance).toHaveTextContent('20 marks for the whole exercise and no per-gap allocations');
+    expect(guidance).toHaveTextContent('Question 4 in the first interview is already complete');
+    expect(screen.queryByText(/numeric self-scoring is unavailable/)).not.toBeInTheDocument();
     await waitFor(()=>expect(screen.getByText('скольки/ скольких')).toBeVisible());
   });
   it('shows both the 2016 Russian exception and the repeated-information condition',async()=>{
@@ -476,10 +479,12 @@ describe('Russian source directions visible in the practice session',()=>{
     await waitFor(()=>expect(screen.getByText(/no per-phrase allocation is inferred/)).toBeVisible());
     expect(screen.getByRole('button',{name:/^Award 5\.5 marks for/})).toBeVisible();
   });
-  it('shows the2018 handwriting allocation limitation',async()=>{
+  it('shows the 2018 handwriting total and the exact missing-answer notice',async()=>{
     reveal('la1','ol',2018);
     await waitFor(()=>expect(screen.getByText(/The scheme gives 6 marks for both phrases/)).toBeVisible());
-    expect(screen.getByText(/numeric self-scoring is unavailable/)).toHaveTextContent('without per-phrase allocations or a handwritten exemplar');
+    expect(screen.getByText(/The scheme gives 6 marks for both phrases/)).toHaveTextContent('without separate marks for each phrase');
+    expect(screen.getAllByText(/The scheme prints no answer for this part\./)[0]).toBeVisible();
+    expect(screen.queryByText(/numeric self-scoring is unavailable/)).not.toBeInTheDocument();
   });
   it('shows the2018 listening rate and no-credit examples',async()=>{
     reveal('l1-4','ol',2018);
