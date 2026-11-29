@@ -1,0 +1,676 @@
+{
+  "at": "2026-11-19T22:07:30.901006+00:00",
+  "reader": "root independent first pass",
+  "secondReaderSeen": false,
+  "inputSha256": "40a2644e6a967423472ce224942e9693f439f656ee2995f53e89f686044d823a",
+  "decisions": [
+    {
+      "id": "lcvp-2023-cl-a6",
+      "split": false,
+      "resultingCards": 1,
+      "marks": [
+        6
+      ],
+      "scope": [
+        "Complete question with historical universal award"
+      ],
+      "headings": [
+        "Work Placement"
+      ],
+      "paperPages": [
+        6
+      ],
+      "schemePages": [
+        5
+      ],
+      "reason": "Keep complete pending shared historical-award treatment. The printed final award is six to every candidate; the contradictory fallback count must remain visible. Accepted answers concern provision of a meaningful placement, not facts dependent on the named person; content heading under coordinator ruling3.",
+      "r4": "Eight practice models printed. No R4 notice; shared automatic award is already with coordinator.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2023-cl-b2ii",
+      "split": false,
+      "resultingCards": 1,
+      "marks": [
+        6
+      ],
+      "scope": [
+        "Advantages and disadvantages with shared third choice"
+      ],
+      "headings": [
+        "Introduction to Working Life"
+      ],
+      "paperPages": [
+        9,
+        11
+      ],
+      "schemePages": [
+        6,
+        7
+      ],
+      "reason": "The scheme requires one advantage, one disadvantage and one other, each two marks. The third response can come from either group. Retain one choice card: do not invent a 4/2 or 2/4 allocation.",
+      "r4": "Models in both pools; no R4 notice.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2023-cl-b3i",
+      "split": true,
+      "resultingCards": 3,
+      "marks": [
+        2,
+        2,
+        2
+      ],
+      "scope": [
+        "Two research types",
+        "Example of each type",
+        "Advantage of each type"
+      ],
+      "headings": [
+        "Enterprise Skills",
+        "Enterprise Skills",
+        "Enterprise Skills"
+      ],
+      "paperPages": [
+        9,
+        12
+      ],
+      "schemePages": [
+        7
+      ],
+      "reason": "Separate printed Identify, give an example, Give an advantage commands, with explicit 1m type, 1m example, 1m advantage for each of two types. Keep two types together on each card and preceding original prompts as shared context; do not make one card per example.",
+      "r4": "Type and example models printed; advantage has only Any relevant advantage and no repetition. Fixed R4 notice on advantage card, retain 2x1 criterion.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2023-cl-b3ii",
+      "split": false,
+      "resultingCards": 1,
+      "marks": [
+        6
+      ],
+      "scope": [
+        "Three planning areas"
+      ],
+      "headings": [
+        "Enterprise Activity"
+      ],
+      "paperPages": [
+        9,
+        12
+      ],
+      "schemePages": [
+        7,
+        8
+      ],
+      "reason": "Opening sentence is context. Sole task describes three areas not already mentioned; 3x2 with no marks for headings.",
+      "r4": "Advertising is only a heading and receives no marks alone; scoped R4 notice needed for missing expansion. Keep other original guidance.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2023-cl-c2a",
+      "split": false,
+      "resultingCards": 1,
+      "marks": [
+        4
+      ],
+      "scope": [
+        "Two secretary duties"
+      ],
+      "headings": [
+        "Enterprise Activity"
+      ],
+      "paperPages": [
+        19
+      ],
+      "schemePages": [
+        11
+      ],
+      "reason": "Committee context then one task, two duties at two marks each.",
+      "r4": "Seven actual duties; no whole R4 notice.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2023-cl-c2d",
+      "split": false,
+      "resultingCards": 1,
+      "marks": [
+        9
+      ],
+      "scope": [
+        "Three remaining team stages"
+      ],
+      "headings": [
+        "Enterprise Skills"
+      ],
+      "paperPages": [
+        19,
+        21
+      ],
+      "schemePages": [
+        12
+      ],
+      "reason": "Forming is given. Name and Explain are internal criteria, 3x3, for one Describe task; no separate command to name.",
+      "r4": "Three named and explained stages printed; no R4 notice.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2023-cl-c3c",
+      "split": false,
+      "resultingCards": 1,
+      "marks": [
+        6
+      ],
+      "scope": [
+        "Social-media benefits"
+      ],
+      "headings": [
+        "Enterprise Skills"
+      ],
+      "paperPages": [
+        22,
+        23
+      ],
+      "schemePages": [
+        14
+      ],
+      "reason": "One Identify and explain task. Source re-view confirms 3 x 2 marks (1+1), not 3 x 3; no source conflict. No separately labelled naming allocation.",
+      "r4": "Eight actual benefits; no R4 notice.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2023-cl-c3d",
+      "split": false,
+      "resultingCards": 1,
+      "marks": [
+        9
+      ],
+      "scope": [
+        "Ways to improve online reputation"
+      ],
+      "headings": [
+        "Enterprise Skills"
+      ],
+      "paperPages": [
+        22,
+        24
+      ],
+      "schemePages": [
+        14
+      ],
+      "reason": "Negative reviews are context. One task for remedies, 3x3 generic components.",
+      "r4": "Eight actual remedies; retain without invented expansions.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2023-cl-c4b",
+      "split": false,
+      "resultingCards": 1,
+      "marks": [
+        4
+      ],
+      "scope": [
+        "Two location reasons"
+      ],
+      "headings": [
+        "Local Business Enterprises"
+      ],
+      "paperPages": [
+        25
+      ],
+      "schemePages": [
+        15
+      ],
+      "reason": "Consider location supplies context, not a separately marked answer. Two reasons at two marks.",
+      "r4": "Six actual reasons; no R4 notice.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2023-cl-c4d",
+      "split": true,
+      "resultingCards": 2,
+      "marks": [
+        6,
+        3
+      ],
+      "scope": [
+        "Explain three evaluation methods",
+        "Reasons for those choices"
+      ],
+      "headings": [
+        "Local Business Enterprises",
+        "Local Business Enterprises"
+      ],
+      "paperPages": [
+        25,
+        27
+      ],
+      "schemePages": [
+        16
+      ],
+      "reason": "Two printed sentences and explicit Method 1, Explanation 1, Reason 1. First instruction includes method plus explanation (3x2); second gives 3x1. No repeated reasons.",
+      "r4": "Retain all eight models. Scheme gives method/outcome examples but no separate reasons for choosing them: scope fixed notice to unsupplied reasons, do not author reasons.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2023-cl-c5d",
+      "split": false,
+      "resultingCards": 1,
+      "marks": [
+        9
+      ],
+      "scope": [
+        "Explain ways employers attract employees"
+      ],
+      "headings": [
+        "Introduction to Working Life"
+      ],
+      "paperPages": [
+        28,
+        30
+      ],
+      "schemePages": [
+        18
+      ],
+      "reason": "Explain your answers elaborates one remedy task. Printed Statement and two expansions does not supply independent reasons/justifications task. Keep 3x3.",
+      "r4": "Fifteen actual remedies; preserve models and criteria without supplying expansions.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2023-cl-c6a",
+      "split": true,
+      "resultingCards": 2,
+      "marks": [
+        2,
+        2
+      ],
+      "scope": [
+        "Name two Leaving Certificate subjects",
+        "Outline their usefulness in business"
+      ],
+      "headings": [
+        "Local Business Enterprises",
+        "Local Business Enterprises"
+      ],
+      "paperPages": [
+        31
+      ],
+      "schemePages": [
+        19
+      ],
+      "reason": "Paper asks names and usefulness; scheme explicitly gives 1 subject and 1 operation for each of two subjects.",
+      "r4": "Only Name a Leaving Cert Subject and explanation criterion: both cards need R4 fixed notice; retain 2x1 each.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2023-cl-c6d",
+      "split": false,
+      "resultingCards": 1,
+      "marks": [
+        9
+      ],
+      "scope": [
+        "Reasons to evaluate the visit out"
+      ],
+      "headings": [
+        "Enterprise Skills"
+      ],
+      "paperPages": [
+        31,
+        33
+      ],
+      "schemePages": [
+        19
+      ],
+      "reason": "State and explain reasons is one instruction, three reasons at three marks; no separate category award.",
+      "r4": "Six actual reasons; no whole R4 notice.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2023-cl-c7b",
+      "split": true,
+      "resultingCards": 2,
+      "marks": [
+        1,
+        6
+      ],
+      "scope": [
+        "Identify one responsible enterprise",
+        "Outline stakeholder effects"
+      ],
+      "headings": [
+        "Local Business Enterprises",
+        "Local Business Enterprises"
+      ],
+      "paperPages": [
+        34
+      ],
+      "schemePages": [
+        20
+      ],
+      "reason": "Scheme explicitly gives enterprise 1 and three effects 2 each. Second card must retain selected enterprise context.",
+      "r4": "Fast food restaurant is a printed example and seven stakeholder examples are present; do not call whole response answerless.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2023-cl-c7d",
+      "split": false,
+      "resultingCards": 1,
+      "marks": [
+        8
+      ],
+      "scope": [
+        "Four actions promoting inclusivity"
+      ],
+      "headings": [
+        "Introduction to Working Life"
+      ],
+      "paperPages": [
+        34,
+        36
+      ],
+      "schemePages": [
+        21
+      ],
+      "reason": "Inclusivity statement is context. One task for four actions, 4x2 statement+expansion.",
+      "r4": "Thirteen actual actions; concise wording alone is not evidence of no answer.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2024-cl-b3iii",
+      "split": true,
+      "resultingCards": 2,
+      "marks": [
+        1,
+        3
+      ],
+      "scope": [
+        "Choose option for Sandra",
+        "Three reasons for the choice"
+      ],
+      "headings": [
+        "Local Business Enterprises",
+        "Local Business Enterprises"
+      ],
+      "paperPages": [
+        9,
+        12
+      ],
+      "schemePages": [
+        5
+      ],
+      "reason": "Choice explicitly one mark, three reasons one each. Keep complete case and chosen-option context; preserve both option pools and no repeated reasons.",
+      "r4": "Two choices with six/eight actual reasons; no R4 notice.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2024-cl-c1bi",
+      "split": true,
+      "resultingCards": 2,
+      "marks": [
+        1,
+        3
+      ],
+      "scope": [
+        "Name research type",
+        "Explain that type"
+      ],
+      "headings": [
+        "Enterprise Skills",
+        "Enterprise Skills"
+      ],
+      "paperPages": [
+        16
+      ],
+      "schemePages": [
+        6
+      ],
+      "reason": "Two printed commands with explicit type 1 and explanation 3x1. Keep forecast table and original prompt on both.",
+      "r4": "Desk/Secondary and definition printed; no R4 notice.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2024-cl-c2d",
+      "split": true,
+      "resultingCards": 2,
+      "marks": [
+        6,
+        3
+      ],
+      "scope": [
+        "Describe three evaluation methods",
+        "Reasons for each choice"
+      ],
+      "headings": [
+        "Enterprise Skills",
+        "Enterprise Skills"
+      ],
+      "paperPages": [
+        19,
+        21
+      ],
+      "schemePages": [
+        8,
+        9
+      ],
+      "reason": "Two printed sentences; explicit method 1, expansion 1, reason 1. First instruction 3x2, second 3x1. Retain no repetition rule.",
+      "r4": "Seven models with functional explanation/reason content: preserve full models, scope notice only where chosen reason absent rather than declare all reasons absent.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2024-cl-c3d",
+      "split": true,
+      "resultingCards": 2,
+      "marks": [
+        3,
+        6
+      ],
+      "scope": [
+        "Three community issues",
+        "Ways to overcome each issue"
+      ],
+      "headings": [
+        "Local Voluntary/Community Enterprises",
+        "Local Voluntary/Community Enterprises"
+      ],
+      "paperPages": [
+        22,
+        24
+      ],
+      "schemePages": [
+        10
+      ],
+      "reason": "Two printed sentences and explicit Challenge/Issue 1, two ways to overcome 1 each. Three issues then six remedies, not 2 marks for one remedy.",
+      "r4": "Seven source pairs. Preserve all; fixed notice scoped to missing second ways for options with only one remedy, no invented remedies.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2024-cl-c5c",
+      "split": true,
+      "resultingCards": 2,
+      "marks": [
+        3,
+        3
+      ],
+      "scope": [
+        "Identify resources for fair",
+        "Why each is needed"
+      ],
+      "headings": [
+        "Enterprise Activity",
+        "Enterprise Activity"
+      ],
+      "paperPages": [
+        28,
+        29
+      ],
+      "schemePages": [
+        13
+      ],
+      "reason": "Two printed sentences and explicit Identify Resource 1, Why needed 1, repeated three times. Event planning resources, not career information.",
+      "r4": "Six source resources. Preserve printed functional examples; scoped R4 for absent why-needed answers (e.g. finance lists fee/sponsorship rather than purpose).",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2024-cl-c6c",
+      "split": false,
+      "resultingCards": 1,
+      "marks": [
+        6
+      ],
+      "scope": [
+        "Three employee benefits of four-day week"
+      ],
+      "headings": [
+        "Introduction to Working Life"
+      ],
+      "paperPages": [
+        31,
+        32
+      ],
+      "schemePages": [
+        14
+      ],
+      "reason": "Four-day-week opening is context; one Describe task at 3x2.",
+      "r4": "Six actual benefits; no R4 notice.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    },
+    {
+      "id": "lcvp-2024-cl-c7d",
+      "split": false,
+      "resultingCards": 1,
+      "marks": [
+        9
+      ],
+      "scope": [
+        "Explain actions to retain staff"
+      ],
+      "headings": [
+        "Introduction to Working Life"
+      ],
+      "paperPages": [
+        34,
+        36
+      ],
+      "schemePages": [
+        16
+      ],
+      "reason": "Turnover is context. What employers can do plus explain answers remains one action task, generic 3x3 not separately marked semantic tasks.",
+      "r4": "Fourteen actual actions; no invented expansions or whole-answer R4 notice.",
+      "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+    }
+  ],
+  "images": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2023-main/scheme-02.png",
+      "sha256": "cb942cb732725641edacfee0dc3004e7f5fb7f4a3b464ebcbd3ec7cfb46ccb74",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2023-main/scheme-03.png",
+      "sha256": "0f8abbe9b6680f4c7cf3d835a555db4c523bf7a6596be678152dddb675c6a5e3",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2023-main/scheme-04.png",
+      "sha256": "9d423b2f26667fdd2cd9d06507739b4fb708d094087efa6a1ccb6d4bfc3a24e1",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2023-main/scheme-05.png",
+      "sha256": "55c32c749f5be1f5d36771ed0b32062ce635379624969b7437fed98f794e1e37",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2023-main/scheme-06.png",
+      "sha256": "8d0bf73306b2d6e3edce1436b3e1fa8dd5708a5be05600a1b1c07e4505b0b2f7",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2023-main/paper-02.png",
+      "sha256": "3aed4f7b8356cb9257376cdab6a83432cca13797f31d69b803af931a0e487180",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2023-main/paper-03.png",
+      "sha256": "5c89b7733b3b2e490e83293951386d610323cb3a8e903dfaa4c0d21605ecfd96",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2023-main/paper-05.png",
+      "sha256": "22cbbd21cb737892778144a2b572970bd30ba3bab4204fd6054994a0de72bd55",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2023-main/paper-06.png",
+      "sha256": "52802b074bcb63fa4d13b484108ce96cb8b1e39f7836987b610c160a9a7420df",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2023-main/paper-07.png",
+      "sha256": "6f87adc2e725afbc3357dceaee22ffa6851621864827ce1e35c757ea2873b18b",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2023-main/paper-08.png",
+      "sha256": "07c1f021d5dde91e9be7f79b207a3244eb4d164aa0604bcaca03525d79826c80",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2023-main/paper-09.png",
+      "sha256": "44b8645db8abf4fd856d4b4552300f0a21e9fb2208b08325b3cbda52ddba4701",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/scheme-02.png",
+      "sha256": "b461f516f59264a730de56813f5ca40507cdbca036417b5028fb58a8e61137b0",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/scheme-03.png",
+      "sha256": "af2f5cfd69cd16b1cca6e9f64688014031fbd24cadc6d8ea4a2883e536146506",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/scheme-04.png",
+      "sha256": "61198c0af021015aa7a190a2fd43325da102586a0671c30763e0215bfcc071f6",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-03.png",
+      "sha256": "de1065b48ee96ebcfa17c758eba3c6cbe4b3dcf618205686fee7a31078931141",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-04.png",
+      "sha256": "f309bffa86e4991eec2356e555d9b8b18aa5f532b720e1cb2c9591269fe8d079",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-05.png",
+      "sha256": "e495eed3c6cad62e2d4fda289161ad0a380848844e4ff7f2c8c1238c5a7014ca",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-06.png",
+      "sha256": "596736153d248fbb644a32a22d0b43068c1e82ee817c92323353f9db07ec9eff",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-07.png",
+      "sha256": "1164b41c369bb7bc714c61ea590da0b0c2145e197184f347ee6a81538075fe8b",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-08.png",
+      "sha256": "a06ff3c65f2e07d339bc0e486d7941b5182e8ddfc679234ed0960cdc26e144a7",
+      "visuallyRead": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-09.png",
+      "sha256": "078c71f17d5ee098a2ac217620275d9ee3b423d4c1222b0e83b1ed940e5c65f7",
+      "visuallyRead": true
+    }
+  ],
+  "scope": "Cached original-source review only. No application edit or fresh SEC request; all live changes require an exact proposal and Alex approval. No heavy run during power hold."
+}

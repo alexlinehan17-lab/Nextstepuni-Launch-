@@ -1,0 +1,259 @@
+{
+  "frozenAt": "2026-11-19T21:41:50.103459+00:00",
+  "reader": "root",
+  "secondReaderSeen": false,
+  "exposure": "Existing combined live cards and original paper/scheme images; no second-reader decision opened or received.",
+  "scope": "Exactly five candidates; not subject-wide clearance.",
+  "rows": [
+    {
+      "liveId": "lcvp-2021-cl-b3i",
+      "decision": "split into two separately answered tasks",
+      "marks": [
+        2,
+        2
+      ],
+      "labels": [
+        "Challenges",
+        "Ways to overcome"
+      ],
+      "reason": "Two separate questions, each allocated 2 x 1 marks. Keep two challenges together and two corresponding remedies together. Source has 14 challenge models but no separate remedy models; add R4 on remedy card.",
+      "headingIds": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ]
+      ],
+      "idTreatment": "Keep live ID and concept on first task; second receives existing ID plus -2 and its own new concept.",
+      "questionTreatment": "For separate sentences, lift the exact sentence and carry all required context. For reward/risk and advantages/disadvantages, retain the complete printed question verbatim with an explicit source-derived task label in questionRef; no invented wording or missing referent.",
+      "sources": [
+        {
+          "kind": "exampapers",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+          "sha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+          "physicalPage": 13
+        },
+        {
+          "kind": "markingschemes",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2021/LC462CLP000EV.pdf",
+          "sha256": "3ac15fb1ca2dc4c37401c3f5d9472323c51d07e04e285bd16905469efe37ca98",
+          "physicalPage": 10
+        }
+      ],
+      "images": [
+        {
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2021-main/paper-04.png",
+          "sha256": "9b417022797152f8cafa0908778679608d7bb17475fb384f086159304780fc25",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2021-main/scheme-03.png",
+          "sha256": "779e75db14df11cb80fae328c6c5ddba56180d4610270bfb7365cb9de2501ea1",
+          "actuallyViewed": true
+        }
+      ]
+    },
+    {
+      "liveId": "lcvp-2021-cl-c3b",
+      "decision": "split into two separately answered tasks",
+      "marks": [
+        2,
+        2
+      ],
+      "labels": [
+        "Advantages",
+        "Disadvantages"
+      ],
+      "reason": "The printed part mandates two response categories; source separates two advantages and two disadvantages, each 2 x 1 marks. Keep each category as one two-response card. All 6 advantage and 9 disadvantage models retained.",
+      "headingIds": [
+        [
+          "link-modules-common-2-enterprise-skills"
+        ],
+        [
+          "link-modules-common-2-enterprise-skills"
+        ]
+      ],
+      "idTreatment": "Keep live ID and concept on first task; second receives existing ID plus -2 and its own new concept.",
+      "questionTreatment": "For separate sentences, lift the exact sentence and carry all required context. For reward/risk and advantages/disadvantages, retain the complete printed question verbatim with an explicit source-derived task label in questionRef; no invented wording or missing referent.",
+      "sources": [
+        {
+          "kind": "exampapers",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+          "sha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+          "physicalPage": 24
+        },
+        {
+          "kind": "markingschemes",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2021/LC462CLP000EV.pdf",
+          "sha256": "3ac15fb1ca2dc4c37401c3f5d9472323c51d07e04e285bd16905469efe37ca98",
+          "physicalPage": 15
+        }
+      ],
+      "images": [
+        {
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2021-main/paper-06.png",
+          "sha256": "0ec4636fbf5bb1710536ea32bfbecff3005b9f038fdedc7d7ef5afd6f63b788b",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2021-main/scheme-04.png",
+          "sha256": "9f7ba8aef49245cdba4bedeb34fd9b17b6d36ac2f38786ae908c447c3f6837ce",
+          "actuallyViewed": true
+        }
+      ]
+    },
+    {
+      "liveId": "lcvp-2022-cl-b2i",
+      "decision": "split into two separately answered tasks",
+      "marks": [
+        1,
+        1
+      ],
+      "labels": [
+        "Reward",
+        "Risk"
+      ],
+      "reason": "Source separately gives 1 mark to one reward and 1 to one risk. Both categories are mandatory; not a choose-one pool. Retain all 3 reward and 4 risk options.",
+      "headingIds": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ]
+      ],
+      "idTreatment": "Keep live ID and concept on first task; second receives existing ID plus -2 and its own new concept.",
+      "questionTreatment": "For separate sentences, lift the exact sentence and carry all required context. For reward/risk and advantages/disadvantages, retain the complete printed question verbatim with an explicit source-derived task label in questionRef; no invented wording or missing referent.",
+      "sources": [
+        {
+          "kind": "exampapers",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2022/LC462CLP000EV.pdf",
+          "sha256": "aed2d4bfd2d92123bb891bf3d139f0e256472209385b5884811ab1e1ef729600",
+          "physicalPage": 12
+        },
+        {
+          "kind": "markingschemes",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+          "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+          "physicalPage": 6
+        }
+      ],
+      "images": [
+        {
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2022-main/paper-03.png",
+          "sha256": "06e1a688e048ea76cf7f349ed17abf7d59389ef0cfc48aa2a5c926e4e8edad2c",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2022-main/scheme-02.png",
+          "sha256": "c99e86091d91a75425103002208783a98ca5407e4ff663a411754ec375373d8d",
+          "actuallyViewed": true
+        }
+      ]
+    },
+    {
+      "liveId": "lcvp-2025-cl-c4a",
+      "decision": "split into two separately answered tasks",
+      "marks": [
+        2,
+        2
+      ],
+      "labels": [
+        "Name of the business",
+        "Product/Service it provides"
+      ],
+      "reason": "Two separately answered sentences, each explicitly allocated 2 marks. Product/service must refer to same named business. Neither has a personal model; include R4 notices and printed criteria.",
+      "headingIds": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ]
+      ],
+      "idTreatment": "Keep live ID and concept on first task; second receives existing ID plus -2 and its own new concept.",
+      "questionTreatment": "For separate sentences, lift the exact sentence and carry all required context. For reward/risk and advantages/disadvantages, retain the complete printed question verbatim with an explicit source-derived task label in questionRef; no invented wording or missing referent.",
+      "sources": [
+        {
+          "kind": "exampapers",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+          "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+          "physicalPage": 25
+        },
+        {
+          "kind": "markingschemes",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+          "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+          "physicalPage": 13
+        }
+      ],
+      "images": [
+        {
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2025-main/paper-07.png",
+          "sha256": "28127a82487fccb4f741b92fd775cc669d8be5ef7ef1e2f817e895c5cef3f483",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2025-main/scheme-04.png",
+          "sha256": "75309b55c21f87a2603abd4cb57ac62fcc9ebcbd2264b6e1e7e07b4f7e22fc48",
+          "actuallyViewed": true
+        }
+      ]
+    },
+    {
+      "liveId": "lcvp-2026-cl-c5c",
+      "decision": "split into two separately answered tasks",
+      "marks": [
+        3,
+        6
+      ],
+      "labels": [
+        "Out of school activity",
+        "Information learned"
+      ],
+      "reason": "Two separate instructions: explain the experience (1 for name + 2 for explanation), then give two learned details (2 x 3). Keep name and explanation within the single first instruction; do not split every scoring component. Preserve 7 activity models and R4 notice for unprinted explanation; second is R4 with 3+3 control. Both refer to same career/activity.",
+      "headingIds": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        [
+          "link-modules-common-1-career-investigation"
+        ]
+      ],
+      "idTreatment": "Keep live ID and concept on first task; second receives existing ID plus -2 and its own new concept.",
+      "questionTreatment": "For separate sentences, lift the exact sentence and carry all required context. For reward/risk and advantages/disadvantages, retain the complete printed question verbatim with an explicit source-derived task label in questionRef; no invented wording or missing referent.",
+      "sources": [
+        {
+          "kind": "exampapers",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+          "sha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+          "physicalPage": 29
+        },
+        {
+          "kind": "markingschemes",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+          "sha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+          "physicalPage": 17
+        }
+      ],
+      "images": [
+        {
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-08.png",
+          "sha256": "41291f6773afdd640aa186585b46bad9848789285d6b790cc5a016baa1902a68",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/scheme-05.png",
+          "sha256": "dcadb4f818039471ee7e59afc71528fbd1795003a854a1324b6cc7f602961f1d",
+          "actuallyViewed": true
+        }
+      ]
+    }
+  ],
+  "cardsBefore": 5,
+  "asksAfter": 10,
+  "marksBefore": 23,
+  "marksAfter": 23,
+  "applied": false
+}

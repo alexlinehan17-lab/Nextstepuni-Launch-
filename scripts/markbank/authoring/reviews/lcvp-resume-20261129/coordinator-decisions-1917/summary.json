@@ -1,0 +1,26 @@
+{
+  "at": "2026-11-29T19:36:12.688214+00:00",
+  "status": "Prepared review data only; submitted branches frozen.",
+  "cards": 905,
+  "filings": 905,
+  "finalThirdReaderFilings": 39,
+  "additionalActionPlanLiveFilings": 3,
+  "myOwnPlaceAgreements": 8,
+  "myOwnPlaceLaterReadingDifferences": 5,
+  "sourceRowRepairs": 4,
+  "unneeded2016NoticeRemoved": true,
+  "otherCardsUnchanged": 900,
+  "questionsMarksIdentitiesUnchanged": true,
+  "bindings": 905,
+  "liveHeadingChangesAgainstSubmitted": 33,
+  "pendingFilingIds": [
+    "lcvp-2021-cl-c3b",
+    "lcvp-2021-cl-c3b-2",
+    "lcvp-2021-cl-c3c",
+    "lcvp-2024-cl-c3d",
+    "lcvp-2024-cl-c3d-2"
+  ],
+  "candidateSha256": "e80ac1a9ea36d072e701526ade49a53fce7b6ddbf8ced07788e9e8299049c2bc",
+  "applicationChanged": false,
+  "generatedOrBrowserChecksClaimed": false
+}

@@ -1,0 +1,2861 @@
+{
+  "base": "bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+  "inputs": [
+    {
+      "path": "approved-inputs/effective-approved-filings.json",
+      "sha256": "2fd74e056f69be6440751958a3da3bee91a88b46375a8fb60b4ff51d0febb94b",
+      "filings": 128
+    },
+    {
+      "path": "2010-replay-inputs/original-filing-additions.json",
+      "sha256": "523f93951c6ce3c06d0c1e913c0d017123461f353e40ef2397e69cc398d70a54",
+      "filings": 47
+    },
+    {
+      "path": "2011-corrected-inputs/filing-additions-45.json",
+      "sha256": "04529f463c4574ddc3992bdc46df86823acceb67c59458697b539a91d31e60a7",
+      "filings": 45
+    },
+    {
+      "path": "2012-replay-inputs/original-filing-additions.json",
+      "sha256": "aedfaeb9088a775cb00813e7b716e9dedc87e9d4a49e74a35db7c4ec4120a87d",
+      "filings": 45
+    },
+    {
+      "path": "2013-replay-inputs/original-filing-additions.json",
+      "sha256": "507a83a6e48137e818cacf155157077180b985bc15df332edebd41950a4e0433",
+      "filings": 35
+    },
+    {
+      "path": "2022-deferred-replay-inputs/original-filing-additions.json",
+      "sha256": "b1ce7ba5884ee238837b4635e0813c34f9851ec8b6e6e340e45396895007acd8",
+      "filings": 48
+    },
+    {
+      "path": "2023-deferred-corrected-inputs/original-filing-additions.json",
+      "sha256": "b8a642d822afc9f6a35fa90d1329462eeb734056a9ea9e0c3b950096e13da78c",
+      "filings": 48
+    }
+  ],
+  "origins": {
+    "lcvp-2015-cl-a1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-a2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-a3": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2015-cl-a4": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-a5": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-a6": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-a7": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2015-cl-a8": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-b1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-b2i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-b2ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-b2iii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-b3i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-b3ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2015-cl-c1a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2015-cl-c1b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c1c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c1d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c2ai": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2015-cl-c2aii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c2b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c2c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c2d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c3a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c3b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c3c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c3d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c4ai": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c4aii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c4b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c4ci": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c4cii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c4d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c5a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c5bi": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2015-cl-c5bii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c5c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2015-cl-c5d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2015-cl-c6a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c6bi": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c6bii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c6c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2015-cl-c6d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-a1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-a2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-a3": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-a4": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-a5": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-a6": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-a7": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-a8": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-b1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-b2a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2016-cl-b2b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-b3a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-b3b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2016-cl-c1ai": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c1aii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c1b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2016-cl-c1c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c1d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c2a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c2b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c2c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c2d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c3a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c3b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c3c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c3d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2016-cl-c4a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c4b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c4c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c4d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2016-cl-c5a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c5b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c5c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c5di": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c5dii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c6a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2016-cl-c6b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c6c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2016-cl-c6d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-a1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-a2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-a3": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-a4": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-a5": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2017-cl-a6": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-a7": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-a8": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-b1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-b2a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-b2b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-b2c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-b3a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-b3b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c1a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2017-cl-c1b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2017-cl-c1c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c1d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2017-cl-c2a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c2b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c2c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c2d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c3a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2017-cl-c3b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c3c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c3d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c4a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2017-cl-c4b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c4c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c4d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c5a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c5b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c5c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c5d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2017-cl-c6a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c6b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c6c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2017-cl-c6d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-a1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-a2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-a3": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-a4": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-a5": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-a6": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-a7": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-a8": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2018-cl-b1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-b2i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2018-cl-b2ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-b3i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-b3ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c1a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c1bi": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c1bii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c1c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2018-cl-c1d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2018-cl-c2a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2018-cl-c2bi": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c2bii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c2c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c2d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2018-cl-c3a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c3b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2018-cl-c3c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c3d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c4ai": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c4aii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c4b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c4c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2018-cl-c4d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c5a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c5b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c5c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c5d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c6a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c6b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2018-cl-c6c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2018-cl-c6d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2019-cl-a1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-a2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-a3": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-a4": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-a5i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-a5ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-a6": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-a7": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-a8": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-b1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-b2i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-b2ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-b2iii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-b3i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2019-cl-b3ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2019-cl-c1a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2019-cl-c1b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c1c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c1di": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c1dii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c2a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c2bi": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c2bii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c2c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c2di": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c2dii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c3ai": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c3aii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c3b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c3c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c3di": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c3dii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c4a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2019-cl-c4b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c4c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c4d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c5ai": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c5aii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c5b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c5c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c5d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2019-cl-c6a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c6b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2019-cl-c6c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2019-cl-c6d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-a1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-a2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-a3": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-a4": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-a5": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-a6i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-a6ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-a7i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-a7ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-a8i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-a8ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-b1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-b2i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-b2ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-b3i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-b3ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c1a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c1b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c1c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c1di": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c1dii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c2ai": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c2aii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c2b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c2c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c2d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c3a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c3b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c3c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c3di": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c3dii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c4ai": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2020-cl-c4aii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c4b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c4c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c4d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c5ai": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c5aii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c5b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c5c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c5d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c6a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c6b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c6c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c6di": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2020-cl-c6dii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-a1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-a2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-a3": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-a4": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-a5": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-a6i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2021-cl-a6ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2021-cl-a7": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-a8i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-a8ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-b1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-b2i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-b2ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-b3i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2021-cl-b3ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c1a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c1b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c1c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c1di": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c1dii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c2a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2021-cl-c2b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c2c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c2d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c3a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "Saved independent full-paper readings agree; original dates/exposure retained in my-own-place-review.json."
+    ],
+    "lcvp-2021-cl-c3b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2021-cl-c3c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c3d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "Saved independent full-paper readings agree; original dates/exposure retained in my-own-place-review.json."
+    ],
+    "lcvp-2021-cl-c4a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c4b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c4c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c4d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c5a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c5b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c5c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c5di": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c5dii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c6a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c6b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c6c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c6d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c7a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c7b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c7c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c7d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2022-cl-a1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-a2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-a3": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-a4": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-a5": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-a6": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-a7": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-a8": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-b1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-b2i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2022-cl-b2ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-b2iii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-b3i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-b3ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-b3iii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c1a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c1b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c1c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c1d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c2a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2022-cl-c2b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2022-cl-c2c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c2d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c3a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c3b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c3c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c3d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c4a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c4b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c4c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c4d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c5a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c5b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c5c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "Saved independent full-paper readings agree; original dates/exposure retained in my-own-place-review.json."
+    ],
+    "lcvp-2022-cl-c5d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2022-cl-c6ai": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c6aii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c6b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c6c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c6d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c7a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c7b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c7c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2022-cl-c7di": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2022-cl-c7dii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-a1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-a2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-a3": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-a4": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-a5": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-a6": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-a7": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-a8": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-b1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-b2i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-b2ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-b3i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2023-cl-b3ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-b3iii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c1a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c1b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c1c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c1d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c2a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c2b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2023-cl-c2c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2023-cl-c2d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c3a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c3b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c3c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c3d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c4a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c4b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c4c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "Third-reader file; coordinator final at 19:17 UTC, item 6."
+    ],
+    "lcvp-2023-cl-c4d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2023-cl-c5a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c5b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c5ci": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c5cii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c5d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "Third-reader file; coordinator final at 19:17 UTC, item 6."
+    ],
+    "lcvp-2023-cl-c6a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2023-cl-c6b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2023-cl-c6c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c6d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c7a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c7b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2023-cl-c7c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2023-cl-c7d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-a1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-a2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-a3": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-a4": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-a5": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-a6": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-a7": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-a8": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-b1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-b2i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-b2ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-b3i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-b3ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-b3iii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-c1a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c1bi": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-c1bii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c1ci": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c1cii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c1d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-c2a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-c2b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c2c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c2d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-c3a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "Saved independent full-paper readings agree; original dates/exposure retained in my-own-place-review.json."
+    ],
+    "lcvp-2024-cl-c3b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json",
+      "Saved independent full-paper readings agree; original dates/exposure retained in my-own-place-review.json."
+    ],
+    "lcvp-2024-cl-c3c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "Saved independent full-paper readings agree; original dates/exposure retained in my-own-place-review.json."
+    ],
+    "lcvp-2024-cl-c3d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-c4a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c4b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c4c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c4di": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c4dii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-c5a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c5b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c5c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-c5d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c6a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c6b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c6c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c6d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c7aii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-c7b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c7c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2024-cl-c7d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-a1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-a2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-a3": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-a4": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-a5": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-a6i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-a6ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-a7": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-a8": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-b1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-b2i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-b2ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2025-cl-b2iii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-b3i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "Coordinator 19:17 action-plan ruling: both the task and community activity headings."
+    ],
+    "lcvp-2025-cl-b3ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2025-cl-b3iii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "Coordinator 19:17 action-plan ruling: both the task and community activity headings."
+    ],
+    "lcvp-2025-cl-c1a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c1b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2025-cl-c1c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json",
+      "Saved independent full-paper readings agree; original dates/exposure retained in my-own-place-review.json."
+    ],
+    "lcvp-2025-cl-c1d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "Saved independent full-paper readings agree; original dates/exposure retained in my-own-place-review.json."
+    ],
+    "lcvp-2025-cl-c2a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2025-cl-c2b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "Third-reader file; coordinator final at 19:17 UTC, item 6."
+    ],
+    "lcvp-2025-cl-c2c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c2d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2025-cl-c3a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c3b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c3c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c3d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c4a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2025-cl-c4b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2025-cl-c4c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c4d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2025-cl-c5a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c5b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c5c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c5d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2025-cl-c6a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c6b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c6c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2025-cl-c6d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c7ai": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c7aii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c7b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c7c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2025-cl-c7d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-a1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-a2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-a3": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-a4": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-a5": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-a6": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-a7": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-a8": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2026-cl-b1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-b2i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-b2ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2026-cl-b2iii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-b3i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-b3ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-b3iii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json",
+      "Coordinator 19:17 action-plan ruling: both the task and community activity headings."
+    ],
+    "lcvp-2026-cl-c1a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c1b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c1c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c1d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c2a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c2b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2026-cl-c2c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2026-cl-c2d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c3a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c3b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c3c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c3d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c4a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c4b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2026-cl-c4c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2026-cl-c4d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2026-cl-c5a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2026-cl-c5b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c5c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2026-cl-c5d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c6a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c6b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c6c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c6d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c7a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c7bi": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c7bii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c7c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2026-cl-c7d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-a1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-a2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-a3": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-a4": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-a5": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-a6": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-a7": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-a8": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-b1": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-b2i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-b2ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-b3i": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-b3ii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c1a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c1b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c1c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c1c-2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c1d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c2a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c2a-2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c2b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c2c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c2c-2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c2d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c3a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c3b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c3c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c3d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c4a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c4b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c4c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c4c-2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c4d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c4d-2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c5a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c5a-2": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c5b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c5ci": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c5cii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c5di": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c5dii": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c6a": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c6b": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c6c": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2014-cl-c6d": [
+      "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+    ],
+    "lcvp-2021-cl-c2aii": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2022-cl-c2aii": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-c2aii": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-c7ai": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2025-cl-c2aii": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2026-cl-c5aii": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2021-cl-b3i-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2021-cl-c3b-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2022-cl-b2i-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2025-cl-c4a-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2026-cl-c5c-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2025-cl-c2d-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2025-cl-c4d-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2026-cl-c2c-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2023-cl-b3i-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2023-cl-b3i-3": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2023-cl-c4d-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2023-cl-c6a-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2023-cl-c7b-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-b3iii-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-c1bi-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-c2d-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-c3d-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2024-cl-c5c-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2019-cl-b3i-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2019-cl-c1a-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2019-cl-c4a-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2019-cl-c5d-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2020-cl-c4ai-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2022-cl-c5d-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2022-cl-c7c-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2017-cl-c1a-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2017-cl-c3a-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2018-cl-a8-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2018-cl-b2i-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2018-cl-c1c-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2018-cl-c2a-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2018-cl-c4c-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2017-cl-c1b-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2018-cl-c2d-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2016-cl-b3b-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2016-cl-c6a-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2015-cl-a3-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2015-cl-a7-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2015-cl-c5c-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2016-cl-c4d-2": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2016-cl-c4d-3": [
+      "approved-inputs/effective-approved-filings.json"
+    ],
+    "lcvp-2010-cl-a1": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-a2": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-a3": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-a4": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-a6": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-a7": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-a8": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-b1i": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-b1ii": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-b2ii": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-b2ii-2": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-b3i": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-b3i-2": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-b3ii": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-b3iii": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c1a": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c1b": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c1c": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c1d": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c2a": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c2a-2": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c2b": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c2c": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c2d": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c3b": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c3c": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c3d": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c4a": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c4a-2": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c4b": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c4c": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c4di": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c4dii": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c5a": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c5b": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c5c": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c5d": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c6a": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c6b": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c6c": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c6c-2": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c6d": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-b2i": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-b2i-2": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c3a": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c3a-2": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-c3a-3": [
+      "2010-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2011-cl-a1": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-a2": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-a3": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-a4": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-a5": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-a6": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-a7": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-a7-2": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-a8": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-b1": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-b2i": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-b2ii": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-b3i": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-b3ii": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-b3iii": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c1a": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c1b": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c1c": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c1d": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c2a": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c2b": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c2c": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c2di": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c2dii": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c2dii-2": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c3a": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c3b": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c3b-2": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c3c": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c3c-2": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c3d": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c4a": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c4b": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c4c": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c4c-2": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c4d": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c5a": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c5b": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c5c": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c5d": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c6a": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c6b": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c6c": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c6d": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2011-cl-c6d-2": [
+      "2011-corrected-inputs/filing-additions-45.json"
+    ],
+    "lcvp-2012-cl-a1": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-a2": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-a4": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-a5": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-a7": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-a8": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-b1": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-b2i": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-b2ii": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-b2iii": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-b2iii-2": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-b3i": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-b3ii": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c1a": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c1bi": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c1bii": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c1c": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c1d": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c2a": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c2b": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c2c": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c2d": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c3a": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c3b": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c3c": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c3di": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c3dii": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c4a": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c4b": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c4b-2": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c4c": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c4c-2": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c4di": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c4dii": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c5a": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c5a-2": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c5b": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c5b-2": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c5c": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c5di": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c5dii": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c6a": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c6b": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c6c": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2012-cl-c6d": [
+      "2012-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-a1": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-a2": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-a4": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-a5": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-a6": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-a7": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-a8": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-b1": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-b2i": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-b2ii": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-b2iii": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-b3i": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-b3ii": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c1a": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c1b": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c1b-2": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c1c": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c1d": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c1d-2": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c2a": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c2b": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c2c": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c2d": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c3d": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c4a": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c4b": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c4c": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c4d": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c5a": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c5b": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c5d": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c6a": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c6b": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c6d": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2013-cl-c5c": [
+      "2013-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-a1": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-a2": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-a3": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-a4": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-a5": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-a6": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-a7": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-a8": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-b2i": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-b2ii": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-b2iii": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c1a": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c1b": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c1c": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c2a": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c2b": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c2cii": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c3b": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c3d": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c4b": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c4c": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c4c-2": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c4d": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c4d-2": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c5a": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c5d": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c6ai": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c6aii": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c6b": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c7a": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c7b": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-b1": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-b3i": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-b3i-2": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c1d": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c2ci": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c2d": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c3a": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c4a": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c5b": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c5c": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c6d": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c7d": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-b3ii": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c3c": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c6c": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c6c-2": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2022-cl-deferred-c7c": [
+      "2022-deferred-replay-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-a1": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-a2": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-a3": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-a5": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-a7": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-a8": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-b1": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-b2i": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-b2ii": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-b2ii-2": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-b3i": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-b3ii": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-b3iii": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c1a": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c1a-2": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c1b": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c1c": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c1di": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c1dii": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c1dii-2": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c2a": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c2a-2": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c2b": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c2b-2": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c2c": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c2d": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c3a": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c3b": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c3b-2": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c3c": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c3d": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c4a": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c4b": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json",
+      "Third-reader file; coordinator final at 19:17 UTC, item 6."
+    ],
+    "lcvp-2023-cl-deferred-c4c": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c4d": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c5a": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c5b": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c5c": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c5d": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c6a": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c6b": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c6b-2": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c6c": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c6d": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c7a": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c7b": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c7c": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2023-cl-deferred-c7d": [
+      "2023-deferred-corrected-inputs/original-filing-additions.json"
+    ],
+    "lcvp-2010-cl-a5": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 5."
+    ],
+    "lcvp-2012-cl-a3": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 5."
+    ],
+    "lcvp-2012-cl-a6": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 5."
+    ],
+    "lcvp-2013-cl-a3": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 5."
+    ],
+    "lcvp-2013-cl-c3a": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 5."
+    ],
+    "lcvp-2013-cl-c3c": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 5."
+    ],
+    "lcvp-2013-cl-c3c-2": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 5."
+    ],
+    "lcvp-2013-cl-c3b": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 5."
+    ],
+    "lcvp-2013-cl-c6c": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 5."
+    ],
+    "lcvp-2023-cl-deferred-a4": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 5."
+    ],
+    "lcvp-2023-cl-deferred-a6": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 5."
+    ],
+    "lcvp-2015-cl-c1a-2": [
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2016-cl-b2aii": [
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2017-cl-a5-2": [
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2017-cl-c4a-2": [
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2018-cl-c1d-2": [
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2018-cl-c1d-3": [
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2021-cl-a6i-2": [
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2025-cl-b3ii-2": [
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2025-cl-c6c-2": [
+      "third reading, confirmed by a blind fourth"
+    ],
+    "lcvp-2023-cl-c4c-2": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 6."
+    ],
+    "lcvp-2023-cl-c4c-3": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 6."
+    ],
+    "lcvp-2023-cl-c4c-4": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 6."
+    ],
+    "lcvp-2023-cl-c5d-2": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 6."
+    ],
+    "lcvp-2025-cl-c2b-2": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 6."
+    ],
+    "lcvp-2023-cl-deferred-c4b-2": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 6."
+    ],
+    "lcvp-2023-cl-deferred-c4b-3": [
+      "Third-reader file; coordinator final at 19:17 UTC, item 6."
+    ]
+  }
+}

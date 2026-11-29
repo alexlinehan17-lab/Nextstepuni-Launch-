@@ -1,0 +1,182 @@
+[
+ {
+  "cardId": "lcvp-2015-cl-c1a",
+  "headingIds": [
+   "link-modules-common-2-an-enterprise-activity"
+  ],
+  "reason": "Name an LCVP activity the student took part in that involved planning (the naming half of the ask).",
+  "confidence": "two headings defensible",
+  "otherDefensible": [
+   "link-modules-common-2-enterprise-skills"
+  ]
+ },
+ {
+  "cardId": "lcvp-2015-cl-c1a-2",
+  "headingIds": [
+   "link-modules-common-2-an-enterprise-activity"
+  ],
+  "reason": "Give a brief outline of the LCVP activity the student named as one that involved planning.",
+  "confidence": "two headings defensible",
+  "otherDefensible": [
+   "link-modules-common-2-enterprise-skills"
+  ]
+ },
+ {
+  "cardId": "lcvp-2016-cl-b2a",
+  "headingIds": [
+   "link-modules-common-2-local-voluntarycommunity-enterprises"
+  ],
+  "reason": "Outline what a chosen stakeholder (for example a local business or agency) can bring to a community development committee.",
+  "confidence": "two headings defensible",
+  "otherDefensible": [
+   "link-modules-common-case-study"
+  ]
+ },
+ {
+  "cardId": "lcvp-2016-cl-b2aii",
+  "headingIds": [
+   "link-modules-common-2-local-voluntarycommunity-enterprises"
+  ],
+  "reason": "Give two benefits a chosen stakeholder gains from becoming involved with a community development committee.",
+  "confidence": "two headings defensible",
+  "otherDefensible": [
+   "link-modules-common-case-study"
+  ]
+ },
+ {
+  "cardId": "lcvp-2017-cl-a5",
+  "headingIds": [
+   "link-modules-common-audio-visual",
+   "link-modules-common-1-career-investigation"
+  ],
+  "reason": "Judge, from the DVD, whether Cathal has a realistic career path thought out (the yes/no half of the ask).",
+  "confidence": "clear",
+  "otherDefensible": []
+ },
+ {
+  "cardId": "lcvp-2017-cl-a5-2",
+  "headingIds": [
+   "link-modules-common-audio-visual",
+   "link-modules-common-1-career-investigation"
+  ],
+  "reason": "Justify, from what Cathal says in the DVD about his strengths, planned course and the industry, whether his career path is realistic.",
+  "confidence": "clear",
+  "otherDefensible": []
+ },
+ {
+  "cardId": "lcvp-2017-cl-c4a",
+  "headingIds": [
+   "link-modules-common-2-local-business-enterprises"
+  ],
+  "reason": "Name the local business the class visited on a visit-out.",
+  "confidence": "clear",
+  "otherDefensible": []
+ },
+ {
+  "cardId": "lcvp-2017-cl-c4a-2",
+  "headingIds": [
+   "link-modules-common-2-local-business-enterprises"
+  ],
+  "reason": "Outline two objectives the class has for a planned visit-out to a local business.",
+  "confidence": "clear",
+  "otherDefensible": []
+ },
+ {
+  "cardId": "lcvp-2018-cl-c1d",
+  "headingIds": [
+   "link-modules-common-2-enterprise-skills"
+  ],
+  "reason": "Outline why planning matters to the continued success of an enterprise.",
+  "confidence": "two headings defensible",
+  "otherDefensible": [
+   "link-modules-common-2-local-business-enterprises"
+  ]
+ },
+ {
+  "cardId": "lcvp-2018-cl-c1d-2",
+  "headingIds": [
+   "link-modules-common-2-enterprise-skills"
+  ],
+  "reason": "Outline why good managerial skills matter to the continued success of an enterprise.",
+  "confidence": "two headings defensible",
+  "otherDefensible": [
+   "link-modules-common-2-local-business-enterprises"
+  ]
+ },
+ {
+  "cardId": "lcvp-2018-cl-c1d-3",
+  "headingIds": [
+   "link-modules-common-2-local-business-enterprises"
+  ],
+  "reason": "Outline why product development matters to the continued success of an enterprise.",
+  "confidence": "two headings defensible",
+  "otherDefensible": [
+   "link-modules-common-2-enterprise-skills"
+  ]
+ },
+ {
+  "cardId": "lcvp-2021-cl-a6i",
+  "headingIds": [
+   "link-modules-common-1-job-seeking-skills",
+   "link-modules-common-audio-visual"
+  ],
+  "reason": "Name and explain one skill Mark shows in the recorded job interview.",
+  "confidence": "two headings defensible",
+  "otherDefensible": [
+   "link-modules-common-1-career-investigation"
+  ]
+ },
+ {
+  "cardId": "lcvp-2021-cl-a6i-2",
+  "headingIds": [
+   "link-modules-common-1-job-seeking-skills",
+   "link-modules-common-audio-visual"
+  ],
+  "reason": "Name and explain one quality Mark shows in the recorded job interview.",
+  "confidence": "two headings defensible",
+  "otherDefensible": [
+   "link-modules-common-1-career-investigation"
+  ]
+ },
+ {
+  "cardId": "lcvp-2025-cl-b3ii",
+  "headingIds": [
+   "link-modules-common-case-study"
+  ],
+  "reason": "Identify, from the Glenhale case, one specific suggestion locals may have made to improve their town centre.",
+  "confidence": "two headings defensible",
+  "otherDefensible": [
+   "link-modules-common-2-local-voluntarycommunity-enterprises"
+  ]
+ },
+ {
+  "cardId": "lcvp-2025-cl-b3ii-2",
+  "headingIds": [
+   "link-modules-common-2-enterprise-skills"
+  ],
+  "reason": "Draw up an action plan (aims, research, resources and steps, schedule, costings, evaluation) for the chosen town-centre suggestion.",
+  "confidence": "two headings defensible",
+  "otherDefensible": [
+   "link-modules-common-2-an-enterprise-activity",
+   "link-modules-common-case-study"
+  ]
+ },
+ {
+  "cardId": "lcvp-2025-cl-c6c",
+  "headingIds": [
+   "link-modules-common-1-introduction-to-working-life"
+  ],
+  "reason": "Discuss two advantages of technology for an employee working from home.",
+  "confidence": "clear",
+  "otherDefensible": []
+ },
+ {
+  "cardId": "lcvp-2025-cl-c6c-2",
+  "headingIds": [
+   "link-modules-common-1-introduction-to-working-life"
+  ],
+  "reason": "Discuss two disadvantages of technology for an employee working from home.",
+  "confidence": "clear",
+  "otherDefensible": []
+ }
+]

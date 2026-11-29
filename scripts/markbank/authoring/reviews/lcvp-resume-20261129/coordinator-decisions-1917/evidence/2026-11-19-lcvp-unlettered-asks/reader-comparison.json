@@ -1,0 +1,13 @@
+{
+  "at": "2026-11-19T21:46:59.842942+00:00",
+  "rootSha256": "6c76132f73e02ef454c56b0d052562b937acfd1efe43ca8e5864d4d40bc23958",
+  "secondSha256": "85972b57c52852a4868921475ee707121e733ab544c917aacfd9b111f8740d51",
+  "allFiveSplitsAgree": true,
+  "allTenHeadingsAgree": true,
+  "allAllocationsAgree": true,
+  "combinedMarks": 23,
+  "liveChangesProposed": 5,
+  "newCardsProposed": 5,
+  "approvalRequested": false,
+  "next": "Prepare exact before/after cards and include in the wider R7 review; do not apply live changes."
+}

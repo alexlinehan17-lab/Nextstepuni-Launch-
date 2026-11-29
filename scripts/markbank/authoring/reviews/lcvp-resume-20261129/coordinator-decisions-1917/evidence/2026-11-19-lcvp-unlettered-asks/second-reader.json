@@ -1,0 +1,620 @@
+{
+  "at": "2026-11-19T21:45:26.574020+00:00",
+  "reviewer": "Codex second worker /root/russian_independent_review",
+  "status": "Frozen independent source and part-heading proposal; not applied or approved",
+  "main": "dbe3664e06128076a08624fdd89a00f66cb1a6b6",
+  "inputSha256": "694fc503f232e44859983195e497e2c34c318c4e1642496335f748b5c06651f3",
+  "authoredSha256": "fffce0f1e7d347efc6835510377b27cfdc11105d540e8bd416e9556b79ae460f",
+  "scope": "Five existing live English June LCVP cards; no whole-deck or whole-sitting completeness claim.",
+  "exposure": "The input supplied the current five authored card bodies, their controls, stems and internal topic IDs. Earlier work involved the same sittings and adjacent source pages. I read these originals afresh and used original immutable-main whole-question crosswalk/Atlas hints. This is independent of the parent’s current decisions, not pristine blindness to existing cards. No root reader, root filing or other reader result was opened for this review.",
+  "method": {
+    "r7": "Separate answers with separate printed allocations; keep freely chosen pools and internal components of one requested explanation together.",
+    "r9": "Part-specific content/skill, one current heading per proposed ask; whole-question hints are evidence rather than answers.",
+    "rules": [
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/PLAN-2026-11-18.md",
+        "sha256": "3425fe63aed5ba57ddf88c5b3ad4397c548947e5d1b0b788d73ef43d47139225"
+      },
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/CARD-STANDARD.md",
+        "sha256": "5be10274233150b25dc3a5516737e344aecb9b8a084c2cbb9c3f64e331ae6b50"
+      },
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/standard-model/stage1/READING.md",
+        "sha256": "842d99ccdebbac7471f47f9dd1fe1972e0f480d9b46228de32df69560a304349"
+      },
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/standard-model/stage1r/lists/lcvp.json",
+        "sha256": "f3a0231c2f60d7f08faaa83607fb4c8327a38d06ba2ea91c17903a67eec72668"
+      }
+    ],
+    "reading": "All five original question blocks, complete corresponding scheme blocks and required preceding case/career context viewed in the 12 cached images listed. Extracted text supplies searchable provenance; the decisions do not rely on text alone.",
+    "noActions": "No new render, SEC/network request, heavy process, branch/deck mutation, commit, shared STATUS edit or approval request."
+  },
+  "summary": {
+    "liveCardsReviewed": 5,
+    "split": 5,
+    "retainedWhole": 0,
+    "proposedAsks": 10,
+    "addedAsks": 5,
+    "oldMarks": 23,
+    "proposedMarks": 23,
+    "preservedLiveIds": 5,
+    "preservedLiveConceptIds": 5,
+    "wholeR4Notices": 4,
+    "partialR4Notices": 1,
+    "singleHeadingAsks": 10,
+    "newIdAndConceptCollisions": 0
+  },
+  "originals": [
+    {
+      "year": 2021,
+      "kind": "exampapers",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+      "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+      "sha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445"
+    },
+    {
+      "year": 2021,
+      "kind": "markingschemes",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2021/LC462CLP000EV.pdf",
+      "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2021/LC462CLP000EV.pdf",
+      "sha256": "3ac15fb1ca2dc4c37401c3f5d9472323c51d07e04e285bd16905469efe37ca98"
+    },
+    {
+      "year": 2022,
+      "kind": "exampapers",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2022/LC462CLP000EV.pdf",
+      "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2022/LC462CLP000EV.pdf",
+      "sha256": "aed2d4bfd2d92123bb891bf3d139f0e256472209385b5884811ab1e1ef729600"
+    },
+    {
+      "year": 2022,
+      "kind": "markingschemes",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+      "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338"
+    },
+    {
+      "year": 2025,
+      "kind": "exampapers",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+      "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+      "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce"
+    },
+    {
+      "year": 2025,
+      "kind": "markingschemes",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+      "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+      "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af"
+    },
+    {
+      "year": 2026,
+      "kind": "exampapers",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+      "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+      "sha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50"
+    },
+    {
+      "year": 2026,
+      "kind": "markingschemes",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "sha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e"
+    }
+  ],
+  "sourceExtracts": "second-reader-source-extracts.json",
+  "filingHints": "second-reader-filing-hints.json",
+  "imagesActuallyViewed": [
+    {
+      "originalCachedImage": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2021-main/paper-03.png",
+      "copy": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2021-main-paper-03.png",
+      "sha256": "c32d0eda9466375c3ffd9e770bb7fd33f8a31709f919f698519ceff63728c957",
+      "physicalPagesActuallyRead": [
+        10
+      ],
+      "method": "Existing original-page image opened with view_image; no new render."
+    },
+    {
+      "originalCachedImage": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2021-main/paper-04.png",
+      "copy": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2021-main-paper-04.png",
+      "sha256": "9b417022797152f8cafa0908778679608d7bb17475fb384f086159304780fc25",
+      "physicalPagesActuallyRead": [
+        13
+      ],
+      "method": "Existing original-page image opened with view_image; no new render."
+    },
+    {
+      "originalCachedImage": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2021-main/paper-06.png",
+      "copy": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2021-main-paper-06.png",
+      "sha256": "0ec4636fbf5bb1710536ea32bfbecff3005b9f038fdedc7d7ef5afd6f63b788b",
+      "physicalPagesActuallyRead": [
+        24
+      ],
+      "method": "Existing original-page image opened with view_image; no new render."
+    },
+    {
+      "originalCachedImage": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2021-main/scheme-03.png",
+      "copy": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2021-main-scheme-03.png",
+      "sha256": "779e75db14df11cb80fae328c6c5ddba56180d4610270bfb7365cb9de2501ea1",
+      "physicalPagesActuallyRead": [
+        10
+      ],
+      "method": "Existing original-page image opened with view_image; no new render."
+    },
+    {
+      "originalCachedImage": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2021-main/scheme-15-full.png",
+      "copy": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2021-main-scheme-15-full.png",
+      "sha256": "2f0c7042f6875a0300d839d56a6f37a54bac2f3d9112d885f4cdb21926877d0e",
+      "physicalPagesActuallyRead": [
+        15
+      ],
+      "method": "Existing original-page image opened with view_image; no new render."
+    },
+    {
+      "originalCachedImage": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2022-main/paper-03.png",
+      "copy": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2022-main-paper-03.png",
+      "sha256": "06e1a688e048ea76cf7f349ed17abf7d59389ef0cfc48aa2a5c926e4e8edad2c",
+      "physicalPagesActuallyRead": [
+        10,
+        12
+      ],
+      "method": "Existing original-page image opened with view_image; no new render."
+    },
+    {
+      "originalCachedImage": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2022-main/scheme-02.png",
+      "copy": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2022-main-scheme-02.png",
+      "sha256": "c99e86091d91a75425103002208783a98ca5407e4ff663a411754ec375373d8d",
+      "physicalPagesActuallyRead": [
+        6
+      ],
+      "method": "Existing original-page image opened with view_image; no new render."
+    },
+    {
+      "originalCachedImage": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2025-main/paper-07.png",
+      "copy": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2025-main-paper-07.png",
+      "sha256": "28127a82487fccb4f741b92fd775cc669d8be5ef7ef1e2f817e895c5cef3f483",
+      "physicalPagesActuallyRead": [
+        25
+      ],
+      "method": "Existing original-page image opened with view_image; no new render."
+    },
+    {
+      "originalCachedImage": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2025-main/scheme-04.png",
+      "copy": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2025-main-scheme-04.png",
+      "sha256": "75309b55c21f87a2603abd4cb57ac62fcc9ebcbd2264b6e1e7e07b4f7e22fc48",
+      "physicalPagesActuallyRead": [
+        13
+      ],
+      "method": "Existing original-page image opened with view_image; no new render."
+    },
+    {
+      "originalCachedImage": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-07.png",
+      "copy": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2026-main-paper-07.png",
+      "sha256": "9e1426734470425f074124426d385abea2a29ef59d1ab77848f7262dde2be04a",
+      "physicalPagesActuallyRead": [
+        28
+      ],
+      "method": "Existing original-page image opened with view_image; no new render."
+    },
+    {
+      "originalCachedImage": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-08.png",
+      "copy": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2026-main-paper-08.png",
+      "sha256": "41291f6773afdd640aa186585b46bad9848789285d6b790cc5a016baa1902a68",
+      "physicalPagesActuallyRead": [
+        29
+      ],
+      "method": "Existing original-page image opened with view_image; no new render."
+    },
+    {
+      "originalCachedImage": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/scheme-05.png",
+      "copy": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2026-main-scheme-05.png",
+      "sha256": "dcadb4f818039471ee7e59afc71528fbd1795003a854a1324b6cc7f602961f1d",
+      "physicalPagesActuallyRead": [
+        17
+      ],
+      "method": "Existing original-page image opened with view_image; no new render."
+    }
+  ],
+  "reviews": [
+    {
+      "liveId": "lcvp-2021-cl-b3i",
+      "liveConceptId": "challenges-exist-other-than-competition-businesses",
+      "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+      "address": "2021 CL Section B Q3(i)",
+      "literalFullPaperPrompt": "What challenges exist, other than competition, for businesses? How might these challenges be overcome?",
+      "precedingContextRequiredInBothParts": "Grosvenor Hotel The Grosvenor Hotel is a small family run business situated in a historic town on the Wild Atlantic Way. The hotel has 45 bedrooms, a function room that can hold up to 200 people, a small dining room and a bar which hosts live music. The hotel employs 40 people, many of the staff are local to the town itself and have worked at the hotel for many years. The hotel supports the local community and economy. During the summer tourist season extra part-time staff are employed in the bar, kitchen and housekeeping sections of the hotel. Up until recently the Grosvenor Hotel was the only hotel in the town. However, an international chain of hotels has received planning permission to build a state of the art hotel on the outskirts of the town. This hotel will be open for the coming tourist season. It will have 150 bedrooms, a ballroom which can hold up to 300 people, a restaurant and a bar. It will also have a swimming pool, leisure centre and a spa. The owners of the Grosvenor Hotel are very concerned about the new hotel and the impact it will have on their business. They decided to commission a report from a business consultant who specialises in the travel and tourism sector. He conducted extensive market research to identify their target market and to establish ideas for diversification. Once the data from the market research was analysed the business consultant met with the owners to discuss the report. He reminded them that while they are a small hotel they can use this as their unique selling point. He outlined some of the positives, for example, the character and history of the hotel, the personal attention the guests receive and the location of the hotel. A number of negative factors were also highlighted; the dated décor in some of the rooms and accessibility for guests with disabilities. The owners reflected on the report, prioritised a number of the recommendations and drew up a business plan. They realised they needed to invest money in the hotel to bring all the bedrooms up to the same standard. As the hotel is an old Georgian building they have arranged for a visit from the National Disability Authority to advise them on the changes they need to undertake to make it more accessible for people with disabilities. Rebranding the hotel and creating a new logo was another area that required both attention and investment. The owners decided to update their website and establish a presence on social media. They contacted Fáilte Ireland for advice and assistance with marketing and promoting the hotel. Creating mutually beneficial partnerships with the local community and local businesses was another recommendation from the business consultant. The owners reached out to the local golf club and water sports centre as they realise activity holidays are very popular with tourists. The owners invested their personal savings along with securing a business loan from their local bank to finance the project. With a limited budget and time frame the owners set about safeguarding the future of their hotel.",
+      "paperPhysicalPages": [
+        10,
+        13
+      ],
+      "schemePhysicalPage": 10,
+      "schemePrintedPage": 10,
+      "fullSchemeBlock": "Q.3  (i) What challenges exist, other than competition, for businesses? How might these\nchallenges be overcome? \nTwo valid challenges  \n 2 x 1 mark \nTwo ways to overcome \n     2 x 1 mark\n1. Securing finance/lack of finance/limited budget\n2. Availability of trained and experienced staff/retention of staff\n3. Management workload/time management\n4. Availability of raw materials/problems in the supply chain/JIT\n5. Availability of suitable premises for expansion/parking/broadband\n6. Location: accessible for customers/near staff/transport links/infrastructure\n7. Unforeseen business closure: Covid-19/flood/storm damage\n8. Brexit\n9. Quality of product/service/décor outdated/rooms outdated/accessibility for guests with \ndisabilities\n10. Consumer tastes\n11. Promotion\n12. Legalities/public support/comply with building regulations (accessibility)\n13. High Wages/Increasing costs.\n14. Recession",
+      "oldTotalMarks": 4,
+      "decision": "split",
+      "allocation": [
+        2,
+        2
+      ],
+      "r7Reason": "Two separate printed questions request challenges and ways to overcome them. The scheme separately gives two valid challenges 2 × 1 mark and two ways to overcome 2 × 1 mark. Keep each two-response category together; do not keep challenge/solution profiles as two combined cards.",
+      "choiceTreatment": "The paper does not choose between challenges and solutions: both are required. Within each category the scheme requires two responses. Retain all 14 printed challenge options as one choice pool, with a two-response cap.",
+      "linkageAndSharedControls": "The second sentence says these challenges: retain the full original prompt, full Grosvenor Hotel case and the two challenges selected for the first ask as context. No printed rule in this block makes a valid solution automatically zero because the first card was wrong; do not invent cross-card deductions. The printed B3 total is 10; 4 belongs to (i) and 6 to (ii), which remains untouched.",
+      "parts": [
+        {
+          "scope": "challenges",
+          "literalPaperSpans": [
+            "What challenges exist, other than competition, for businesses?"
+          ],
+          "marks": 2,
+          "printedSchemeAllocation": "Two valid challenges — 2 x 1 mark",
+          "responseControls": "Two one-mark responses chosen from the complete 14-option scheme pool.",
+          "r4": {
+            "status": "model supplied",
+            "noticeRequired": false,
+            "modelCoverage": "All 14 printed challenge options retained."
+          },
+          "headingReason": "Identifies challenges faced by businesses.",
+          "headingEvidence": "Generic business knowledge; the case supplies context, not a recall answer.",
+          "proposedId": "lcvp-2021-cl-b3i",
+          "proposedConceptId": "challenges-exist-other-than-competition-businesses",
+          "preservesLiveIdentity": true,
+          "printedAddress": "2021 CL Section B Q3(i)",
+          "scopeLabelIsEditorialNotNewPrintedRomanPart": true,
+          "headingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "independent-source-reread; no other reader decisions seen"
+        },
+        {
+          "scope": "ways to overcome the selected challenges",
+          "literalPaperSpans": [
+            "How might these challenges be overcome?"
+          ],
+          "marks": 2,
+          "printedSchemeAllocation": "Two ways to overcome — 2 x 1 mark",
+          "responseControls": "Two one-mark criterion responses; preserve the chosen-challenge linkage.",
+          "r4": {
+            "status": "whole missing model",
+            "noticeRequired": true,
+            "notice": "The scheme prints no answer for this part.",
+            "reason": "The complete (i) block supplies challenge labels but no solution model. Do not borrow the separate partnership answers from (ii)."
+          },
+          "headingReason": "Explains how businesses can overcome their selected challenges.",
+          "headingEvidence": "The answer requires business remedies, not recall from the case.",
+          "proposedId": "lcvp-2021-cl-b3i-2",
+          "proposedConceptId": "challenges-exist-other-than-competition-businesses-2",
+          "preservesLiveIdentity": false,
+          "printedAddress": "2021 CL Section B Q3(i)",
+          "scopeLabelIsEditorialNotNewPrintedRomanPart": true,
+          "headingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "independent-source-reread; no other reader decisions seen"
+        }
+      ]
+    },
+    {
+      "liveId": "lcvp-2021-cl-c3b",
+      "liveConceptId": "advantages-disadvantages-using-questionnaire-method-gathering",
+      "internalTopicIdUnchanged": "lcvp-link-modules-1-4",
+      "address": "2021 CL Section C Q3(b)",
+      "literalFullPaperPrompt": "Outline two advantages and two disadvantages of using a questionnaire as a method of gathering information.",
+      "precedingContextRequiredInBothParts": "My Own Place develops an understanding of the area you live in.",
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPage": 15,
+      "schemePrintedPage": 15,
+      "fullSchemeBlock": "(b)\nOutline two advantages and two disadvantages of using a questionnaire as a method of\ngathering information.\nTwo Advantages \n          2 x 1 mark \n1. Inexpensive: cost-efficient way to quickly collect large amounts of information\n2. Quick and easy way to collect results with online versions e.g. survey monkey\n3. Gather information from a large audience: send people a link to the survey, they can be\nanywhere in the world\n4. Data can be used to compare and contrast with other research and can be used to\nmeasure change\n5. Results can be shown on charts and graphs\n6. Anonymity puts people at ease and encourages them to answer truthfully\nTwo Disadvantages \n            2 x 1 mark \n1. Respondents may not answer the questions honestly/biased questions/biased\nanswers/leading questions/closed questions\n2. If a question is omitted it may not be possible to ask the respondent again especially if\nthere is anonymity\n3. Respondents can ignore certain questions: they may not be willing to answer a question\nas they do not want to reveal information about themselves\n4. Respondents may misinterpret questions due to poor design and ambiguous language\ntherefore skewing the results\n5. It can be difficult to get an adequate response to a postal questionnaire or one that\nrequires the respondent to return it\n6. Questionnaire fatigue: if it is too long or complex\n7. Not suitable for the visually impaired\n8. Can be expensive to administer/print/distribute\n9. Can be difficult to get an appropriate sample to complete the questionnaire/not\nrepresentative of everyone as only sent to certain people in the population.",
+      "oldTotalMarks": 4,
+      "decision": "split",
+      "allocation": [
+        2,
+        2
+      ],
+      "r7Reason": "The paper requires two advantages AND two disadvantages. These are mandatory distinct response categories, and the scheme explicitly gives each its own 2 × 1 mark allocation and model pool. Split by category, not into four single-point cards.",
+      "choiceTreatment": "Keep each any-two pool on one card: six advantages and nine disadvantages. No choice between categories.",
+      "linkageAndSharedControls": "Retain the full My Own Place lead-in and full joint sentence before both selected spans. The verb Outline and the questionnaire context apply to both. No printed cross-category deduction, linkage condition or lower shared cap; 2 + 2 = the printed four marks.",
+      "parts": [
+        {
+          "scope": "two advantages",
+          "literalPaperSpans": [
+            "Outline two advantages",
+            "of using a questionnaire as a method of gathering information."
+          ],
+          "sharedWordingNote": "Discontiguous selection from the original joint prompt; preserve the full literal prompt, not an invented printed sentence.",
+          "marks": 2,
+          "printedSchemeAllocation": "Two Advantages — 2 x 1 mark",
+          "responseControls": "Any two of all six source advantages, one mark each.",
+          "r4": {
+            "status": "model supplied",
+            "noticeRequired": false,
+            "modelCoverage": "All six printed options supply answers."
+          },
+          "headingReason": "Evaluates a questionnaire as an information-gathering method.",
+          "headingEvidence": "Part asks generic research-method advantages, not local-community facts or portfolio writing; old whole-question headings are coarser.",
+          "proposedId": "lcvp-2021-cl-c3b",
+          "proposedConceptId": "advantages-disadvantages-using-questionnaire-method-gathering",
+          "preservesLiveIdentity": true,
+          "printedAddress": "2021 CL Section C Q3(b)",
+          "scopeLabelIsEditorialNotNewPrintedRomanPart": true,
+          "headingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "filingMethod": "independent-source-reread; no other reader decisions seen"
+        },
+        {
+          "scope": "two disadvantages",
+          "literalPaperSpans": [
+            "Outline",
+            "and two disadvantages of using a questionnaire as a method of gathering information."
+          ],
+          "sharedWordingNote": "The original shared verb and connecting and are retained as source selections; show the complete prompt for context.",
+          "marks": 2,
+          "printedSchemeAllocation": "Two Disadvantages — 2 x 1 mark",
+          "responseControls": "Any two of all nine source disadvantages, one mark each.",
+          "r4": {
+            "status": "model supplied",
+            "noticeRequired": false,
+            "modelCoverage": "All nine printed options supply answers."
+          },
+          "headingReason": "Evaluates a questionnaire as an information-gathering method.",
+          "headingEvidence": "Generic research-method limitations belong to Enterprise Skills; neither Work Placement nor local-community content is required.",
+          "proposedId": "lcvp-2021-cl-c3b-2",
+          "proposedConceptId": "advantages-disadvantages-using-questionnaire-method-gathering-2",
+          "preservesLiveIdentity": false,
+          "printedAddress": "2021 CL Section C Q3(b)",
+          "scopeLabelIsEditorialNotNewPrintedRomanPart": true,
+          "headingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "filingMethod": "independent-source-reread; no other reader decisions seen"
+        }
+      ]
+    },
+    {
+      "liveId": "lcvp-2022-cl-b2i",
+      "liveConceptId": "b2i",
+      "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+      "address": "2022 CL Section B Q2(i)",
+      "literalFullPaperPrompt": "Describe one reward and one risk associated with diversification.",
+      "precedingContextRequiredInBothParts": "Alex and Rami both worked in the retail sector for many years. In 2015, having identified a gap in the market for young fashion, they set up their own shop selling a number of popular clothing fashion brands. They rented a premises on the main street of a busy large town which meant they had plenty of passing trade. As with many businesses such as theirs, overheads, including rent and wages for four full-time staff were quite high. However, after five years of hard work, the business was doing so well they were thinking of expanding - setting up a second shop diversifying into accessories and footwear. Then the COVID-19 pandemic happened. During the first lockdown in March 2020 everything closed down. At that point, Alex and Rami found themselves with a lot of stock and more on the way from suppliers. These clothes were already paid for but now there were no customers to sell them to. As the shop had only a very basic online presence, their loyal customers had no option but to shop elsewhere online if they wanted to buy clothes. Having reviewed their current situation, the partners decided to research what their competitors were doing. They discovered that in order for their business to survive they needed to establish an online presence. Alex and Rami sought help from their Local Enterprise Office (LEO) with a view to creating an online shop promoting their clothes to potential customers in the virtual world. Through the Government’s National Digital Strategy, they were eligible for the Trading Online Voucher Scheme. They used their voucher to pay for the design and development of their website and social media accounts. They invested in photography and video equipment in order to take professional quality photographs and videos. They also set up a secure payment system and adopted a transparent and fair returns policy. On their online platforms, Alex and Rami wrote clear product descriptions, issued daily updates and carried out weekly fashion shows. They made themselves available by email, chat and phone in order to answer queries from customers and to offer personal style advice. They contacted a couple of well-known personalities to become influencers for their online shop promoting their clothes and generating sales. Soon their dedication and innovation paid off and the orders started to come in. Six months post-lockdown online sales have overtaken shop sales. They are now looking to hire new staff in the areas of website development and maintenance, product promotion, digital marketing and cyber security. Other local businesses having seen their success have asked Alex to mentor them, whilst Rami looks after the day to day running of the business. Given the success of the diversification of the business into online sales they have updated their business objectives to include business consultancy. Alex and Rami are seriously considering not renewing their lease on the shop premises in 6 months’ time in order to concentrate on the online business.",
+      "paperPhysicalPages": [
+        10,
+        12
+      ],
+      "schemePhysicalPage": 6,
+      "schemePrintedPage": 6,
+      "fullSchemeBlock": "Q.2  (i) Describe one reward and one risk associated with diversification.\n2 marks (1+1) \nReward - 1m \nOpportunity to make the business bigger by expanding into more profitable areas \nMinimises the risk of loss as you spread the risk so less chance of failure \nIncreased sales and revenue help achieve higher profits \nRisk - 1m \nCosts associated with expansion. \nMay lose money if the product line fails  \nMight reduce productivity/quality of work if there is a strain put on staff/operation of the \nexisting business \nCan confuse customers when they specialise in a specific brand",
+      "oldTotalMarks": 2,
+      "decision": "split",
+      "allocation": [
+        1,
+        1
+      ],
+      "r7Reason": "One reward and one risk are both required. Beyond its overall 2 (1+1), the scheme explicitly labels Reward - 1m and Risk - 1m with separate pools. These are separately answered categories, so split one plus one.",
+      "choiceTreatment": "Choose one response from the three reward models and one from the four risk models. Reward OR risk is not a printed choice.",
+      "linkageAndSharedControls": "Keep the complete Alex and Rami case and full joint prompt. Both answers concern diversification, but there is no printed matching-pair requirement or cross-card deduction. B2 total nine also covers (ii) and (iii), which remain untouched.",
+      "parts": [
+        {
+          "scope": "one reward",
+          "literalPaperSpans": [
+            "Describe one reward",
+            "associated with diversification."
+          ],
+          "sharedWordingNote": "Shared Describe and diversification object remain visible in the full prompt.",
+          "marks": 1,
+          "printedSchemeAllocation": "Reward - 1m",
+          "responseControls": "One source-supported reward, one mark.",
+          "r4": {
+            "status": "model supplied",
+            "noticeRequired": false,
+            "modelCoverage": "Three printed reward examples."
+          },
+          "headingReason": "Explains a reward associated with business diversification.",
+          "headingEvidence": "Requires the business concept, not recall or recruitment content from neighbouring parts.",
+          "proposedId": "lcvp-2022-cl-b2i",
+          "proposedConceptId": "b2i",
+          "preservesLiveIdentity": true,
+          "printedAddress": "2022 CL Section B Q2(i)",
+          "scopeLabelIsEditorialNotNewPrintedRomanPart": true,
+          "headingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "independent-source-reread; no other reader decisions seen"
+        },
+        {
+          "scope": "one risk",
+          "literalPaperSpans": [
+            "Describe",
+            "and one risk associated with diversification."
+          ],
+          "sharedWordingNote": "Shared verb retained; preserve the full original prompt including and.",
+          "marks": 1,
+          "printedSchemeAllocation": "Risk - 1m",
+          "responseControls": "One source-supported risk, one mark.",
+          "r4": {
+            "status": "model supplied",
+            "noticeRequired": false,
+            "modelCoverage": "Four printed risk examples."
+          },
+          "headingReason": "Explains a risk associated with business diversification.",
+          "headingEvidence": "A business-content ask; the neighbouring job-description task does not determine its heading.",
+          "proposedId": "lcvp-2022-cl-b2i-2",
+          "proposedConceptId": "b2i-2",
+          "preservesLiveIdentity": false,
+          "printedAddress": "2022 CL Section B Q2(i)",
+          "scopeLabelIsEditorialNotNewPrintedRomanPart": true,
+          "headingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "independent-source-reread; no other reader decisions seen"
+        }
+      ]
+    },
+    {
+      "liveId": "lcvp-2025-cl-c4a",
+      "liveConceptId": "business-enterprise-visited-product-service-provides",
+      "internalTopicIdUnchanged": "lcvp-link-modules-1-1",
+      "address": "2025 CL Section C Q4(a)",
+      "literalFullPaperPrompt": "Name a business enterprise that you visited. Identify the product/service it provides.",
+      "precedingContextRequiredInBothParts": "Your Link Modules class took part in a visit out to a local business enterprise.",
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPage": 13,
+      "schemePrintedPage": 12,
+      "fullSchemeBlock": "Q.4  Your LCVP class took part in a visit out to a business enterprise. \n \n(a)  \nName a business enterprise that you visited. Identify the product/service it \n \nprovides.     \n \n \n \n \n \n \n \n \n     4 marks \n \n \nName of the business  \n \n \n \n \n \n \n     2 marks \n \nProduct/Service it provides  \n \n \n \n \n \n     2 marks",
+      "oldTotalMarks": 4,
+      "decision": "split",
+      "allocation": [
+        2,
+        2
+      ],
+      "r7Reason": "Two distinct printed imperatives name the visited enterprise and identify its product/service. The scheme gives Name of the business 2 marks and Product/Service it provides 2 marks separately. Split two plus two.",
+      "choiceTreatment": "The student chooses a visited business, then gives that same business’s product/service; product/service is one response, not two compulsory categories.",
+      "linkageAndSharedControls": "Preserve the exact paper stem, which says Link Modules and local business enterprise (the scheme paraphrases it). The second card retains the business chosen on the first. No printed automatic zero if the first card is wrong; no new invented business example. Four marks total.",
+      "parts": [
+        {
+          "scope": "name the visited business",
+          "literalPaperSpans": [
+            "Name a business enterprise that you visited."
+          ],
+          "marks": 2,
+          "printedSchemeAllocation": "Name of the business — 2 marks",
+          "responseControls": "One criterion response out of two; the source supplies no partial-mark instruction.",
+          "r4": {
+            "status": "whole missing model",
+            "noticeRequired": true,
+            "notice": "The scheme prints no answer for this part.",
+            "reason": "Only a criterion and marks are printed, with no named example."
+          },
+          "headingReason": "Identifies the local business visited by the class.",
+          "headingEvidence": "The answer is about the business enterprise studied.",
+          "proposedId": "lcvp-2025-cl-c4a",
+          "proposedConceptId": "business-enterprise-visited-product-service-provides",
+          "preservesLiveIdentity": true,
+          "printedAddress": "2025 CL Section C Q4(a)",
+          "scopeLabelIsEditorialNotNewPrintedRomanPart": true,
+          "headingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "independent-source-reread; no other reader decisions seen"
+        },
+        {
+          "scope": "identify that business’s product/service",
+          "literalPaperSpans": [
+            "Identify the product/service it provides."
+          ],
+          "marks": 2,
+          "printedSchemeAllocation": "Product/Service it provides — 2 marks",
+          "responseControls": "One criterion response out of two; keep it linked to the selected business.",
+          "r4": {
+            "status": "whole missing model",
+            "noticeRequired": true,
+            "notice": "The scheme prints no answer for this part.",
+            "reason": "Only a product/service criterion and marks are printed, with no business-specific model."
+          },
+          "headingReason": "Identifies the visited business’s product or service.",
+          "headingEvidence": "The same local business remains the subject; visit organisation is not asked here.",
+          "proposedId": "lcvp-2025-cl-c4a-2",
+          "proposedConceptId": "business-enterprise-visited-product-service-provides-2",
+          "preservesLiveIdentity": false,
+          "printedAddress": "2025 CL Section C Q4(a)",
+          "scopeLabelIsEditorialNotNewPrintedRomanPart": true,
+          "headingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "filingMethod": "independent-source-reread; no other reader decisions seen"
+        }
+      ]
+    },
+    {
+      "liveId": "lcvp-2026-cl-c5c",
+      "liveConceptId": "c5c",
+      "internalTopicIdUnchanged": "lcvp-link-modules-0-2",
+      "address": "2026 CL Section C Q5(c)",
+      "literalFullPaperPrompt": "Explain an out of school activity you engaged in to investigate this career. Give two pieces of information that you learned from this activity.",
+      "precedingContextRequiredInBothParts": "Career Investigation. (i) What job would you like to do when you leave school? (ii) What qualification would help you to achieve this career?",
+      "paperPhysicalPages": [
+        28,
+        29
+      ],
+      "schemePhysicalPage": 17,
+      "schemePrintedPage": 16,
+      "fullSchemeBlock": "(c) \nExplain an out of school activity you engaged in to investigate this career.                             \nGive two pieces of information that you learned from this activity.  \n9 marks \n                                                                                                                1m – name the experience \n1m + 1m – Explain the experience \n2 pieces of information = 6 marks – 2@3m(1+1+1) \n1. Work experience/job  \n2. Work shadowing  \n3. Relevant taster course  \n4. Careers exhibition  \n5. Interview a person in your chosen career  \n6. College open days \n7. Volunteering/internships.",
+      "oldTotalMarks": 9,
+      "decision": "split",
+      "allocation": [
+        3,
+        6
+      ],
+      "r7Reason": "The first printed sentence asks for one explanation of an activity; the scheme’s name 1 plus explanation 1+1 are components of that single response. The second sentence separately requires two pieces of information, explicitly allocated six marks. Split 3 + 6; do not invent a third printed naming ask or split the two freely chosen information responses.",
+      "choiceTreatment": "One chosen out-of-school career activity. All seven named activity examples stay with the first ask. Both pieces of learned information stay together under the second ask.",
+      "linkageAndSharedControls": "Retain Career Investigation, the preceding chosen-career/qualification questions, the full two-sentence prompt and the chosen activity. Information must come from this activity. No printed cross-card deduction or cap below nine; the original name/explain breakdown stays visible within the first three-mark card.",
+      "parts": [
+        {
+          "scope": "explain the career-investigation activity",
+          "literalPaperSpans": [
+            "Explain an out of school activity you engaged in to investigate this career."
+          ],
+          "marks": 3,
+          "printedSchemeAllocation": "1m – name the experience; 1m + 1m – Explain the experience",
+          "responseControls": "One named activity (one mark) plus its explanation (two one-mark components), retained within one three-mark ask.",
+          "r4": {
+            "status": "partial missing model",
+            "noticeRequired": true,
+            "notice": "The scheme prints no answer for this part.",
+            "scope": "The personal explanation of the experience (two marks).",
+            "reason": "Seven activity labels are printed, but none supplies the personal explanation. Retain all seven; add a scoped last-row zero-mark notice rather than an invented account."
+          },
+          "headingReason": "Explains an activity used to investigate the chosen career.",
+          "headingEvidence": "Career Investigation is the purpose across all seven activity options, including options other than work placement.",
+          "proposedId": "lcvp-2026-cl-c5c",
+          "proposedConceptId": "c5c",
+          "preservesLiveIdentity": true,
+          "printedAddress": "2026 CL Section C Q5(c)",
+          "scopeLabelIsEditorialNotNewPrintedRomanPart": true,
+          "headingIds": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "filingMethod": "independent-source-reread; no other reader decisions seen"
+        },
+        {
+          "scope": "two pieces of information learned",
+          "literalPaperSpans": [
+            "Give two pieces of information that you learned from this activity."
+          ],
+          "marks": 6,
+          "printedSchemeAllocation": "2 pieces of information = 6 marks – 2@3m(1+1+1)",
+          "responseControls": "Two three-mark responses, each retaining 1+1+1; no invented semantic names for the three increments.",
+          "r4": {
+            "status": "whole missing model",
+            "noticeRequired": true,
+            "notice": "The scheme prints no answer for this part.",
+            "reason": "The block lists possible activities but no learned-information examples."
+          },
+          "headingReason": "Reports career information learned from the chosen investigation activity.",
+          "headingEvidence": "The ask concerns outcomes of the career investigation, not generic employability or one particular activity option.",
+          "proposedId": "lcvp-2026-cl-c5c-2",
+          "proposedConceptId": "c5c-2",
+          "preservesLiveIdentity": false,
+          "printedAddress": "2026 CL Section C Q5(c)",
+          "scopeLabelIsEditorialNotNewPrintedRomanPart": true,
+          "headingIds": [
+            "link-modules-common-1-career-investigation"
+          ],
+          "filingMethod": "independent-source-reread; no other reader decisions seen"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "All five decisions affect existing live cards and therefore remain proposals pending the required live-card approval.",
+    "No attempt to adjudicate unrelated neighbouring parts, including 2026 C5(d).",
+    "R4 findings concern absence of model answers within the complete published scheme blocks, not absence of a published scheme.",
+    "The recording of exact source selections for shared verbs is not a production-card build; a later implementation must keep the complete joint prompt visible."
+  ]
+}

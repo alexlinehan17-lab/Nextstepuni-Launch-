@@ -1,0 +1,505 @@
+[
+  {
+    "cardId": "lcvp-2015-cl-a7",
+    "before": [
+      [
+        "link-modules-common-2-an-enterprise-activity",
+        "link-modules-common-audio-visual"
+      ],
+      "r2"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2017-cl-a5",
+    "before": [
+      [
+        "link-modules-common-audio-visual"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "link-modules-common-1-career-investigation",
+        "link-modules-common-audio-visual"
+      ],
+      "r3"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-a8",
+    "before": [
+      [
+        "link-modules-common-audio-visual",
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r3"
+    ],
+    "after": [
+      [
+        "link-modules-common-audio-visual"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-b2i",
+    "before": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises",
+        "link-modules-common-case-study"
+      ],
+      "r2"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-c1d",
+    "before": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r3"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-c2d",
+    "before": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "rs"
+    ],
+    "after": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2018-cl-c6d",
+    "before": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2019-cl-b3i",
+    "before": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r3"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2019-cl-b3ii",
+    "before": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2019-cl-c6c",
+    "before": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2021-cl-a6ii",
+    "before": [
+      [
+        "link-modules-common-audio-visual"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2021-cl-c3a",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2021-cl-c3b",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2021-cl-c3d",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2022-cl-c5c",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2022-cl-c5d",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2023-cl-b3i",
+    "before": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2023-cl-c5d",
+    "before": [
+      [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "r3"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-b1",
+    "before": [
+      [
+        "link-modules-common-2-enterprise-skills",
+        "link-modules-common-case-study"
+      ],
+      "r2"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c1bi",
+    "before": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r3"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c2d",
+    "before": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c3a",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c3b",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c3c",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2024-cl-c3d",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-b2ii",
+    "before": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-b3i",
+    "before": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-an-enterprise-activity",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r3"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-b3iii",
+    "before": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-an-enterprise-activity",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r3"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-c1b",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-c1c",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-c1d",
+    "before": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ]
+  },
+  {
+    "cardId": "lcvp-2025-cl-c6c",
+    "before": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "r3"
+    ]
+  },
+  {
+    "cardId": "lcvp-2026-cl-b3iii",
+    "before": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "after": [
+      [
+        "link-modules-common-2-an-enterprise-activity",
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r3"
+    ]
+  }
+]
