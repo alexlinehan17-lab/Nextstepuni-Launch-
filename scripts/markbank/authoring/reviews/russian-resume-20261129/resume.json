@@ -2,15 +2,8 @@
   "status": "active",
   "branch": "codex/russian-batch6-20261129",
   "base": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7",
-  "currentSitting": "2015 ol next",
+  "currentSitting": "2015 hl next",
   "remainingSittings": [
-    {
-      "year": 2015,
-      "level": "ol",
-      "asksCountedFromPapers": 54,
-      "candidateCards": 54,
-      "note": ""
-    },
     {
       "year": 2015,
       "level": "hl",
@@ -108,7 +101,7 @@
       "sourceReview": 43
     }
   ],
-  "next": "2015 Ordinary, 2015 Higher, 2014 Ordinary; commit and push each sitting. Open batch 6 PR after these four. The five queued branches remain unchanged.",
+  "next": "Re-check the next sitting, commit and push it; open a PR after every four sittings. Check shared STATUS.md for MERGES LANDED before taking main once and regenerating. Then resolve both Atlas directions.",
   "otherActiveWork": "#386 refreshed and pushed at 66244332255d9e2906510dedeaea9d4af3845ad9; 45 approved filings; final main refresh after MERGES LANDED.",
   "constraints": [
     "No main merge or deploy",
@@ -161,9 +154,18 @@
       "changedCards": 1,
       "newCards": 0,
       "checksPassed": 4444
+    },
+    {
+      "year": 2015,
+      "level": "ol",
+      "asksCarded": 54,
+      "asksCountedFromPapers": 54,
+      "changedCards": 3,
+      "newCards": 0,
+      "checksPassed": 4440
     }
   ],
-  "updatedAt": "2026-11-29T21:24:04.683917+00:00",
+  "updatedAt": "2026-11-29T21:33:09.077081+00:00",
   "pullRequest": {
     "number": 434,
     "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/434",
