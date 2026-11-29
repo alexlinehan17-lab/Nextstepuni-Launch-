@@ -2,15 +2,8 @@
   "status": "active",
   "branch": "codex/russian-completion-20261129",
   "base": "ca12634f41ab551ec4774f85835c252c8a854428",
-  "currentSitting": "2018 Higher next",
+  "currentSitting": "2017 hl next",
   "remainingSittings": [
-    {
-      "year": 2018,
-      "level": "hl",
-      "asksCountedFromPapers": 39,
-      "candidateCards": 39,
-      "note": ""
-    },
     {
       "year": 2017,
       "level": "hl",
@@ -136,7 +129,7 @@
       "sourceReview": 43
     }
   ],
-  "next": "2018 Higher, 2017 Higher and 2016 Ordinary; commit and push each, then open the four-sitting PR. Re-read shared STATUS.md for MERGES LANDED and take main once then.",
+  "next": "Re-check the next sitting, commit and push it; open a PR after every four sittings. Check shared STATUS.md for MERGES LANDED before taking main once and regenerating. Then resolve both Atlas directions.",
   "otherActiveWork": "#386 refreshed and pushed at 66244332255d9e2906510dedeaea9d4af3845ad9; 45 approved filings; final main refresh after MERGES LANDED.",
   "constraints": [
     "No main merge or deploy",
@@ -153,6 +146,16 @@
       "asksCountedFromPapers": 43,
       "changedCards": 4,
       "checksPassed": 4429
+    },
+    {
+      "year": 2018,
+      "level": "hl",
+      "asksCarded": 39,
+      "asksCountedFromPapers": 39,
+      "changedCards": 2,
+      "newCards": 0,
+      "checksPassed": 4436
     }
-  ]
+  ],
+  "updatedAt": "2026-11-29T13:56:02.721196+00:00"
 }
