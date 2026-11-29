@@ -1160,6 +1160,484 @@
   }
  },
  {
+  "id": "lt-2015-hl-i-2",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2015,
+  "section": "U1",
+  "topicId": "lithuanian-2-0",
+  "conceptId": "kokias-galimybes-teikia-medijos",
+  "questionRef": "2015 HL Section I Q2",
+  "questionText": "Kokias galimybes teikia medijos?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 5,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "Medijos padeda greitai perteikti ir pasiekti informaciją žmonėms, kuriuos skiria vieta bei laikas. Jos suteikia galimybę pažinti kultūras ir gauti žinių, keliauti po pasaulį virtualiu būdu, formuoja žmonių elgesį ir įsitikinimus, daro įtaką asmeniniam, grupės, šalies ar tarptautiniam gyvenimui, leidžia žmogui realizuoti savo svajones, pabėgti nuo realaus gyvenimo.",
+    "marks": 5,
+    "id": "r-1",
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+   }
+  ],
+  "notes": "The paper prints the tariff as \"(5 taškai)\"; the scheme answers it with one model paragraph (scheme lines 54-59), carded whole at that price (ruling (A), 21 Nov 2026). The paper prints this ask on page 4.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "QUESTION 2",
+   "title": "Reading text — answer in Lithuanian",
+   "pages": [
+    2,
+    3
+   ],
+   "attribution": "SEC Lithuanian 2015 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+  }
+ },
+ {
+  "id": "lt-2015-hl-i-3",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2015,
+  "section": "U1",
+  "topicId": "lithuanian-2-0",
+  "conceptId": "mediju-pasaulis-gali-kelti-gresme",
+  "questionRef": "2015 HL Section I Q3",
+  "questionText": "Kodėl medijų pasaulis gali kelti grėsmę? `",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 5,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "Dauguma paauglių rizikuoja prarasti ryšį su realybe susikoncentruodami tik į virtualų pasaulį. Berniukų įgyti kompiuterinių žaidimų pasiekimai nepadeda surasti savo vietos realiame gyvenime. Mergaičių bendravimas virtualioje erdvėje neatstoja tikros draugystės ryšių.",
+    "marks": 5,
+    "id": "r-1",
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+   }
+  ],
+  "notes": "The paper prints the tariff as \"(5 taškai)\"; the scheme answers it with one model paragraph (scheme lines 60-64), carded whole at that price (ruling (A), 21 Nov 2026). The paper prints this ask on page 4.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "QUESTION 3",
+   "title": "Reading text — answer in Lithuanian",
+   "pages": [
+    2,
+    3
+   ],
+   "attribution": "SEC Lithuanian 2015 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+  }
+ },
+ {
+  "id": "lt-2015-hl-i-4",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2015,
+  "section": "U1",
+  "topicId": "lithuanian-2-0",
+  "conceptId": "ivardinkite-pakomentuokite-jaunuoliu-baziniai-poreikiai",
+  "questionRef": "2015 HL Section I Q4",
+  "questionText": "Remdamiesi tekstu įvardinkite ir pakomentuokite, kokie yra jaunuolių baziniai poreikiai?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 5,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "Tekste minimi du baziniai poreikiai. Pirmas jaunuolių bazinis poreikis yra noras „būti bendro reikalo dalyviais“. Jie nori tarpusavyje bendrauti, leisti laiką drauge. Antras poreikis yra noras kažko pasiekti. Kiekvienas norime save realizuoti, todėl išsikeliame tikslus ir norime juos įgyvendinti. Realiame gyvenime reikia įdėti daugiau pastangų, kad pasiektume gerų rezultatų.",
+    "marks": 5,
+    "id": "r-1",
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+   }
+  ],
+  "notes": "The paper prints the tariff as \"(5 taškai)\"; the scheme answers it with one model paragraph (scheme lines 65-71), carded whole at that price (ruling (A), 21 Nov 2026). The paper prints this ask on page 4.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "QUESTION 4",
+   "title": "Reading text — answer in Lithuanian",
+   "pages": [
+    2,
+    3
+   ],
+   "attribution": "SEC Lithuanian 2015 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+  }
+ },
+ {
+  "id": "lt-2015-hl-i-5",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2015,
+  "section": "U1",
+  "topicId": "lithuanian-2-0",
+  "conceptId": "berniuku-mergaiciu-poreikiai-mediju-pasaulyje",
+  "questionRef": "2015 HL Section I Q5",
+  "questionText": "Kokie yra berniukų ir mergaičių poreikiai medijų pasaulyje?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 5,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "Berniukai nori kompensuoti savo bejėgiškumo jausmą kompiuterinių žaidimų pagalba. Jie trokšta pasiekti greitą rezultatą, įgyti naujos patirties. Naikindami monstrus jie stengiasi laimėti, pasiekti kalno viršūnę. Mergaitės turi stipresnį poreikį bendrauti, jos stengiasi kompensuoti tikros draugystės trūkumą bendraudamos virtualioje erdvėje.",
+    "marks": 5,
+    "id": "r-1",
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+   }
+  ],
+  "notes": "The paper prints the tariff as \"(5 taškai)\"; the scheme answers it with one model paragraph (scheme lines 72-77), carded whole at that price (ruling (A), 21 Nov 2026). The paper prints this ask on page 4.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "QUESTION 5",
+   "title": "Reading text — answer in Lithuanian",
+   "pages": [
+    2,
+    3
+   ],
+   "attribution": "SEC Lithuanian 2015 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+  }
+ },
+ {
+  "id": "lt-2015-hl-i-6",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2015,
+  "section": "U1",
+  "topicId": "lithuanian-2-0",
+  "conceptId": "kaip-metafora-iliustruoja-siuolaikines-visuomenes-problema",
+  "questionRef": "2015 HL Section I Q6",
+  "questionText": "Kaip ši metafora iliustruoja šiuolaikinės visuomenės problemą? „Mes rizikuojame tapti iliuzijos belaisviais – kaip tie oloje gyvenę žmonės iš Platono alegorinio pasakojimo, kurie, matydami šešėlius, judančius ant sienos, tikėjo, jog mato tikrus žmones“.",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 5,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "„Mes rizikuojame tapti iliuzijos belaisviais – kaip tie oloje gyvenę žmonės iš Platono alegorinio pasakojimo, kurie, matydami šešėlius, judančius ant sienos, tikėjo, jog mato tikrus žmones“. Tikrovės ir fantazijos susipynimas realiame pasaulyje klaidina žmogų. Jis nežino, kas yra tikra, todėl gali pasiklysti medijų sukurtame iliuzijų pasaulyje. Bendraudamas su šešėliu ar su išgalvotu personažu jis patenka į medijų sukurtus spąstus, neatskiria realybės nuo fantazijos.",
+    "marks": 5,
+    "id": "r-1",
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+   }
+  ],
+  "notes": "The paper prints the tariff as \"(5 taškai)\"; the scheme answers it with one model paragraph (scheme lines 78-85), carded whole at that price (ruling (A), 21 Nov 2026). The paper prints this ask on page 4.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "QUESTION 6",
+   "title": "Reading text — answer in Lithuanian",
+   "pages": [
+    2,
+    3
+   ],
+   "attribution": "SEC Lithuanian 2015 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+  }
+ },
+ {
+  "id": "lt-2015-hl-ii",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2015,
+  "section": "II",
+  "topicId": "lithuanian-2-2",
+  "conceptId": "klausima-kaip-elgtis-jaunam-zmogui-kad",
+  "questionRef": "2015 HL Section II",
+  "questionText": "Remdamiesi tekstu atsakykite į šį klausimą: kaip elgtis jaunam žmogui, kad jis nepasiklystų virtualiame pasaulyje? Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių).",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 30,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "Jis turi mąstyti kritiškai: - nemeluoti sau pačiam nei kitiems, - nekurti, neišgalvoti kito personažo, neužsidėti kaukės, būti savimi, - rašyti tiesą, - nepatikėti viskuo, atskirti melą nuo tiesos, - turėti savo nuomonę. Jis turi būti atsargus dalindamasis informacija viešai: - tai turi įtakos jo asmeniniam gyvenimui (darbdavys gali pasirinkti kitą kandidatą, jei rastų kompromotuojančių nuotraukų ar video internete), - tai gali sukelti nusikaltėlių susidomėjimą. Jis neturi tapti priklausomas nuo medijų, netapti jų įkaitu. „Medijų vartotojas turi atsirinkti, kas jam reikalinga informacijos gausoje, turėti savo nuomonę ir neprarasti savų vertybių, neleisti, kad medijos juo manipuliuotų“.",
+    "marks": null,
+    "id": "r-1",
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%",
+    "marks": 9,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "id": "r-2",
+    "contextNote": "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus bus atsižvelgiama į šiuos dalykus:”"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%",
+    "marks": 9,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "id": "r-3"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "3. Kalbinė raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%",
+    "marks": 9,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "id": "r-4"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "id": "r-5"
+   }
+  ],
+  "notes": "The paper prints \"II DALIS (30/100)\"; the scheme shows its model or description (scheme lines 103-115), marked on the PASTABA percentages (10b): 9/9/9/3. The paper prints this ask on page 4."
+ },
+ {
+  "id": "lt-2015-hl-iii-1",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2015,
+  "section": "III",
+  "topicId": "lithuanian-2-3",
+  "conceptId": "kauke-nukrinta-esme-pasilieka-lukrecijus",
+  "questionRef": "2015 HL Section III Q1",
+  "questionText": "„Kaukė nukrinta, o esmė pasilieka“. (Lukrecijus)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 40,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).",
+    "marks": null,
+    "id": "r-1",
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%",
+    "marks": 12,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "id": "r-2",
+    "contextNote": "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus bus atsižvelgiama į šiuos dalykus:”"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%",
+    "marks": 12,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "id": "r-3"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "3. Kalbinė raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%",
+    "marks": 12,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "id": "r-4"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "id": "r-5"
+   }
+  ],
+  "notes": "The paper prints \"III DALIS (40/100)\"; the scheme shows its model or description (scheme lines 122-124), marked on the PASTABA percentages (10b): 12/12/12/4. The paper prints this ask on page 4.",
+  "stem": "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių)."
+ },
+ {
+  "id": "lt-2015-hl-iii-2",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2015,
+  "section": "III",
+  "topicId": "lithuanian-2-3",
+  "conceptId": "turtingiausi-tie-kurie-pasitenkina-mazais-dalykais",
+  "questionRef": "2015 HL Section III Q2",
+  "questionText": "„Turtingiausi yra tie, kurie pasitenkina mažais dalykais“. (Sokratas)",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 40,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).",
+    "marks": null,
+    "id": "r-1",
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%",
+    "marks": 12,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "id": "r-2",
+    "contextNote": "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus bus atsižvelgiama į šiuos dalykus:”"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%",
+    "marks": 12,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "id": "r-3"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "3. Kalbinė raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%",
+    "marks": 12,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "id": "r-4"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "id": "r-5"
+   }
+  ],
+  "notes": "The paper prints \"III DALIS (40/100)\"; the scheme shows its model or description (scheme lines 122-124), marked on the PASTABA percentages (10b): 12/12/12/4. The paper prints this ask on page 4.",
+  "stem": "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių)."
+ },
+ {
   "id": "lt-2016-hl-i-1-a",
   "subjectId": "lithuanian",
   "level": "higher",

@@ -1,0 +1,144 @@
+{
+ "v": 1,
+ "paperFileid": "LC550ALP000EV.pdf",
+ "schemeFileid": "",
+ "component": "000",
+ "band": [
+  1,
+  1
+ ],
+ "copyright": "© State Examinations Commission",
+ "paperOnly": 1,
+ "q": [
+  {
+   "n": "1",
+   "label": "I DALIS · Q1",
+   "pP": 3,
+   "pY": [
+    0.7309,
+    1
+   ],
+   "region": [
+    {
+     "p": 1
+    }
+   ],
+   "mode": "pagejump",
+   "conf": 0.5
+  },
+  {
+   "n": "2",
+   "label": "I DALIS · Q2",
+   "pP": 4,
+   "pY": [
+    0.0918,
+    1
+   ],
+   "region": [
+    {
+     "p": 1
+    }
+   ],
+   "mode": "pagejump",
+   "conf": 0.5
+  },
+  {
+   "n": "3",
+   "label": "I DALIS · Q3",
+   "pP": 4,
+   "pY": [
+    0.1578,
+    1
+   ],
+   "region": [
+    {
+     "p": 1
+    }
+   ],
+   "mode": "pagejump",
+   "conf": 0.5
+  },
+  {
+   "n": "4",
+   "label": "I DALIS · Q4",
+   "pP": 4,
+   "pY": [
+    0.2113,
+    1
+   ],
+   "region": [
+    {
+     "p": 1
+    }
+   ],
+   "mode": "pagejump",
+   "conf": 0.5
+  },
+  {
+   "n": "5",
+   "label": "I DALIS · Q5",
+   "pP": 4,
+   "pY": [
+    0.2668,
+    1
+   ],
+   "region": [
+    {
+     "p": 1
+    }
+   ],
+   "mode": "pagejump",
+   "conf": 0.5
+  },
+  {
+   "n": "6",
+   "label": "I DALIS · Q6",
+   "pP": 4,
+   "pY": [
+    0.316,
+    1
+   ],
+   "region": [
+    {
+     "p": 1
+    }
+   ],
+   "mode": "pagejump",
+   "conf": 0.5
+  },
+  {
+   "n": "7",
+   "label": "II DALIS",
+   "pP": 4,
+   "pY": [
+    0.5131,
+    1
+   ],
+   "region": [
+    {
+     "p": 1
+    }
+   ],
+   "mode": "pagejump",
+   "conf": 0.5
+  },
+  {
+   "n": "8",
+   "label": "III DALIS",
+   "pP": 4,
+   "pY": [
+    0.6938,
+    1
+   ],
+   "region": [
+    {
+     "p": 1
+    }
+   ],
+   "mode": "pagejump",
+   "conf": 0.5,
+   "endP": 4,
+   "endY": 0.8833
+  }
+ ]
+}

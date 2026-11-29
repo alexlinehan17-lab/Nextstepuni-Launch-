@@ -575,6 +575,7 @@ export const VAULT_PREFER_ANCHORS = new Map<string, (fileid: string) => boolean>
  * (scripts/paper-trail/lithuanian_anchors.py) carry the printed starts.
  */
 export const VAULT_PREFER_ANCHOR_PAPERS = new Set([
+  'lithuanian|2015|LC550ALP000EV.pdf',
   'lithuanian|2016|LC550ALP000EV.pdf',
   'lithuanian|2017|LC550ALP000EV.pdf',
   'lithuanian|2022|LC550GLP000EV.pdf',

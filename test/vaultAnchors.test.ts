@@ -178,7 +178,7 @@ describe('answerMapUrls', () => {
       const lang = fileid.endsWith('IV.pdf') ? 'iv' : 'ev';
       expect(resolveSibling({ subjectId, year: Number(year), level, lang, fileid, paperKey: 'single', n: '3' })?.preferAnchors, key).toBe(true);
     }
-    expect(VAULT_PREFER_ANCHOR_PAPERS.size).toBe(9);
+    expect(VAULT_PREFER_ANCHOR_PAPERS.size).toBe(10);
     // The same file id in a year whose sidecar matches its rows keeps the Storage sidecar first.
     const same = resolveSibling({ subjectId: 'lithuanian', year: 2023, level: 'ordinary', lang: 'ev', fileid: 'LC550GLP000EV.pdf', paperKey: 'single', n: '1' });
     expect(same?.preferAnchors).toBe(false);

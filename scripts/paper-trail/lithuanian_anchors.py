@@ -39,7 +39,7 @@ PAPERS = [
 ]
 # The old examination (Higher 2010-2021): the maps of these years number the three parts (I, II, III DALIS),
 # where the Atlas lists I DALIS Q1-Q6 as rows 1-6, II DALIS as row 7 and III DALIS as row 8.
-OLD_PAPERS = [(2017, 'LC550ALP000EV.pdf'), (2016, 'LC550ALP000EV.pdf')]
+OLD_PAPERS = [(2017, 'LC550ALP000EV.pdf'), (2016, 'LC550ALP000EV.pdf'), (2015, 'LC550ALP000EV.pdf')]
 ORDINALS = ['Pirma', 'Antra', 'Trečia', 'Ketvirta', 'Penkta']   # first .. fifth task, as printed
 HEAD = re.compile(r'^(Pirma|Antra|Trečia|Ketvirta|Penkta) užduot')
 LABEL = re.compile(r'(Reading Comprehension|Léamhthuiscint|Question|Ceist) (\d)\b')
