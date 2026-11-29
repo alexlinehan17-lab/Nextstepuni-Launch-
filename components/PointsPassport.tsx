@@ -4,7 +4,7 @@
  */
 
 import LaunchpadSelect from './launchpad/LaunchpadSelect';
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useLayoutEffect, useRef, useCallback } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { MotionDiv } from './Motion';
 import { TrendingUp, Plus, Trash2, ArrowRight, Shield, Target, Pencil } from 'lucide-react';
@@ -50,6 +50,14 @@ type PassportTab = 'overview' | 'mocks' | 'planner' | 'scenarios' | 'bargains';
 
 const CAOPointsSimulator = React.lazy(() => import('./CAOPointsSimulator'));
 
+/** The tallest a bar can be (625 points), px: the agreed chart (before-building 3). */
+const CHART_BAR_MAX = 128;
+/** A recorded mock's date as the app writes a date in a list: "27 Nov" (a day key "2026-11-27"). */
+function shortMockDate(date: string): string {
+  const day = /^\d{4}-\d{2}-\d{2}$/.test(date) ? new Date(`${date}T00:00:00`) : null;
+  return day && !Number.isNaN(day.getTime()) ? day.toLocaleDateString('en-IE', { day: 'numeric', month: 'short' }) : date;
+}
+
 interface MockResult {
   id: string;
   label: string; // e.g. "Christmas Mocks", "Pre-LC Mocks"
@@ -91,6 +99,13 @@ const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSet
   const { mockResults: mockResultsHook } = useInnovationData();
   const loaded = mockResultsHook.isLoaded;
 
+  // The trajectory slides sideways when its mocks do not fit, and opens on the newest and Now
+  // (before-building 3): its right end is shown before the first paint, so nothing jumps.
+  const chartSlideRef = useRef<HTMLDivElement | null>(null);
+  const attachChartSlide = useCallback((slide: HTMLDivElement | null) => {
+    chartSlideRef.current = slide;
+    if (slide) slide.scrollLeft = slide.scrollWidth;
+  }, []);
   // Derive MockResult[] for local display from unified mocks
   const mockResults: MockResult[] = useMemo(() => {
     return mockResultsHook.mocks.map(m => ({
@@ -247,6 +262,10 @@ const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSet
       isMock: false,
     };
   }, [mockResults, profile, currentPoints]);
+  useLayoutEffect(() => {
+    const slide = chartSlideRef.current;
+    if (slide) slide.scrollLeft = slide.scrollWidth;
+  }, [mockResults.length]);
 
   const startEditScenario = (slot: ScenarioSlot) => {
     const existing = scenarios[slot];
@@ -399,26 +418,34 @@ const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSet
             {mockResults.length > 0 && (
               <section className="pp7-section" aria-label="Points trajectory">
                 <p className="t-label pp7-label">Points trajectory</p>
+                {/* Fixed-width columns in a strip that slides sideways when they do not fit (to the screen's
+                    edges on a phone), opening on the newest mocks and Now; arrow keys slide it. */}
+                <div className="pp7-slide" ref={attachChartSlide} tabIndex={0} aria-label="Points trajectory">
                 <div className="pp7-chart">
                   {/* mockResults is newest-first: oldest to newest left to right, each delta against the previous. */}
                   {[...mockResults].reverse().map((mock, idx, chrono) => {
-                    const pct = Math.min(100, (mock.totalPoints / 625) * 100);
+                    const barPx = Math.round(Math.min(1, mock.totalPoints / 625) * CHART_BAR_MAX);
                     const prevPts = idx > 0 ? chrono[idx - 1].totalPoints : null;
                     const delta = prevPts !== null ? mock.totalPoints - prevPts : null;
                     return (
-                      <div key={mock.id}>
-                        <span className="t-readout">{mock.totalPoints}</span>
-                        {delta !== null && <span className="t-meta">{delta >= 0 ? '+' : ''}{delta}</span>}
-                        <MotionDiv className="pp7-chart-bar" initial={{ height: 0 }} animate={{ height: `${pct}%` }} transition={{ delay: idx * 0.1, duration: 0.5 }} />
-                        <span className="t-meta">{mock.label}</span>
+                      <div key={mock.id} className="pp7-col">
+                        <div className="pp7-plot">
+                          <span className="t-readout">{mock.totalPoints}</span>
+                          {delta !== null && <span className="pp7-delta">{delta >= 0 ? '+' : ''}{delta}</span>}
+                          <MotionDiv className="pp7-chart-bar" initial={{ height: 0 }} animate={{ height: barPx }} transition={{ delay: idx * 0.1, duration: 0.5 }} />
+                        </div>
+                        <span className="pp7-col-label">{mock.label}</span>
                       </div>
                     );
                   })}
-                  <div>
-                    <span className="t-readout">{currentPoints}</span>
-                    <MotionDiv className="pp7-chart-bar pp7-chart-bar--now" initial={{ height: 0 }} animate={{ height: `${Math.min(100, (currentPoints / 625) * 100)}%` }} transition={{ delay: mockResults.length * 0.1, duration: 0.5 }} />
-                    <span className="t-meta">Now</span>
+                  <div className="pp7-col">
+                    <div className="pp7-plot">
+                      <span className="t-readout">{currentPoints}</span>
+                      <MotionDiv className="pp7-chart-bar pp7-chart-bar--now" initial={{ height: 0 }} animate={{ height: Math.round(Math.min(1, currentPoints / 625) * CHART_BAR_MAX) }} transition={{ delay: mockResults.length * 0.1, duration: 0.5 }} />
+                    </div>
+                    <span className="pp7-col-label pp7-col-label--now">Now</span>
                   </div>
+                </div>
                 </div>
               </section>
             )}
@@ -428,7 +455,7 @@ const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSet
                 <p className="t-label pp7-label">Recorded mocks</p>
                 {mockResults.map((mock) => (
                   <div key={mock.id} className="pp7-mock-row">
-                    <div><span>{mock.label}</span><span className="t-meta">{mock.date}</span></div>
+                    <div><span>{mock.label}</span><span className="t-meta">{shortMockDate(mock.date)}</span></div>
                     <span className="t-readout">{mock.totalPoints} points</span>
                     <IconButton label={`Remove ${mock.label}`} icon={<Glyph icon={Trash2} size={20} />} onClick={() => setPendingDeleteMock(mock)} />
                   </div>
