@@ -1,0 +1,5 @@
+{
+  "cancelledQueuedPid": 558,
+  "heldSharedLock": false,
+  "reason": "The single-file test and single-file lint are outside the user-defined heavy-command categories. Cancelled only the verified own waiter before running directly; no shared active process interrupted."
+}
