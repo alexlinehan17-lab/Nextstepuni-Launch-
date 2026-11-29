@@ -32,7 +32,7 @@
  * share a surface. `test/markBankSession.test.tsx` asserts it.
  */
 
-import { atlasLinkForCard } from '../PaperTrail/atlasModel';
+import { archiveSubjectId, atlasLinkForCard } from '../PaperTrail/atlasModel';
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import ActionButton from '../ui/ActionButton';
 import { LogOut, Maximize2, Minimize2, X } from 'lucide-react';
@@ -331,6 +331,24 @@ export interface SessionScreenProps {
     locked?: boolean;
   };
 }
+
+/**
+ * "Open original paper": Paper Trail, open at the card's own booklet. The
+ * subject is the one the archive files the paper under (archiveSubjectId), not
+ * the deck id: with the deck id, Home Economics (home-economics-s-and-s), Link
+ * Modules (link-modules), Maths, Applied Maths, DCG and Early Modern History
+ * cards opened Paper Trail's front page instead of the paper. The edition is the
+ * booklet's own: Paper Trail files an Irish-version booklet (…IV) as `iv` and
+ * every other one (…EV, and the bilingual …BV) as `ev`, so an Irish card asking
+ * for `ev` opened the Irish paper list instead of its paper.
+ */
+export const originalPaperHref = (card: Pick<SecCard, 'subjectId' | 'questionRef' | 'year' | 'level' | 'paperFileid'>): string | undefined => {
+  if (!card.paperFileid) return undefined;
+  const paper = card.paperFileid.endsWith('.pdf') ? card.paperFileid : `${card.paperFileid}.pdf`;
+  const subject = archiveSubjectId(card.subjectId, { questionRef: card.questionRef });
+  const lang = /IV(?:-deferred)?\.pdf$/i.test(paper) ? 'iv' : 'ev';
+  return `/?view=innovation-zone&tool=paper-trail&subject=${encodeURIComponent(subject)}&year=${card.year}&level=${card.level}&lang=${lang}&paper=${encodeURIComponent(paper)}`;
+};
 
 /* ------------------------------------------------------------- mark logic ---- */
 
@@ -3000,6 +3018,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         key={`${sourceFileid}-${source.label}-${index}`}
         source={source}
         subjectId={assessmentCard.subjectId}
+        questionRef={assessmentCard.questionRef}
         year={assessmentCard.year}
         paperFileid={sourceFileid}
       />
@@ -3348,7 +3367,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
               </figure>
             )}
 
-            {paperLayout && assessmentCard.paperFileid && <a className="mb-original-paper" href={`/?view=innovation-zone&tool=paper-trail&subject=${encodeURIComponent(assessmentCard.subjectId)}&year=${assessmentCard.year}&level=${assessmentCard.level}&lang=ev&paper=${encodeURIComponent(assessmentCard.paperFileid.endsWith('.pdf')?assessmentCard.paperFileid:assessmentCard.paperFileid+'.pdf')}`} target="_blank" rel="noopener noreferrer">Open original paper ↗</a>}
+            {paperLayout && assessmentCard.paperFileid && <a className="mb-original-paper" href={originalPaperHref(assessmentCard)} target="_blank" rel="noopener noreferrer">Open original paper ↗</a>}
             {/* The single model (atlasModel.ts): the card knows its Topic Atlas question and heading. */}
             {paperLayout && atlasLink && <a className="mb-original-paper" data-testid="mb-atlas-link" style={{ display: 'flex', marginTop: 10 }} href={atlasLink.href} target="_blank" rel="noopener noreferrer">In the Topic Atlas: {atlasLink.heading.label} · {atlasLink.question} ↗</a>}
             {/* Irish listening cards show their readers beside the recording, above. */}
