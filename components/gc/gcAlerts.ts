@@ -38,6 +38,12 @@ function getLastActiveDate(student: GCStudentFullData): string | null {
   return keys[0];
 }
 
+/** A day key ("2026-11-18") as a warning's sentence writes it: "18 Nov" (Alex, 29 Nov 2026). */
+function shortDay(dateStr: string): string {
+  const day = new Date(`${dateStr}T00:00:00`);
+  return Number.isNaN(day.getTime()) ? dateStr : day.toLocaleDateString('en-IE', { day: 'numeric', month: 'short' });
+}
+
 function daysSinceDate(dateStr: string): number {
   return Math.floor((Date.now() - new Date(dateStr).getTime()) / DAY_MS);
 }
@@ -63,7 +69,7 @@ function engagementDropoff(s: GCStudentFullData): EarlyWarningAlert | null {
     studentName: s.user.name,
     studentAvatar: s.user.avatar,
     title: daysSince >= 7 ? 'Inactive for over a week' : `Inactive ${daysSince} days`,
-    description: `Was previously active (${totalDays} active days), last seen ${lastDate}.`,
+    description: `Was previously active (${totalDays} active days), last seen ${shortDay(lastDate)}.`,
     metric: daysSince,
   };
 }

@@ -99,13 +99,12 @@ interface GCStudentDetailProps {
 // Recommendable IZ tools, tagged by curriculum so the recommend-tool modal
 // can hide senior-only tools when the recommended student is JC. 'both' =
 // tool works for both curricula (Spaced Rep Timetable, Comeback Engine,
-// Future Finder/Subject Explorer per Phase 2 builds).
+// Future Finder/Subject Explorer per Phase 2 builds). War Room and the Academic Journey Simulator have
+// left the Launchpad, so they are not offered (Alex, 29 Nov 2026); one already sent still reads in Updates.
 const INNOVATION_TOOLS: { id: string; title: string; jcTitle?: string; curriculum: 'junior' | 'senior' | 'both' }[] = [
-  { id: 'journey',          title: 'Academic Journey Simulator', curriculum: 'senior' },
   { id: 'cao-simulator',    title: 'Points Passport · Grade Planner', curriculum: 'senior' },
   { id: 'flashcards',       title: 'Flashcard Studio',           curriculum: 'both' },
   { id: 'planner',          title: 'Planner & Study', curriculum: 'both' },
-  { id: 'war-room',         title: 'War Room',                   curriculum: 'senior' },
   { id: 'comeback',         title: 'Comeback Engine',            curriculum: 'both' },
   { id: 'future-finder',    title: 'Future Finder', jcTitle: 'Subject Explorer', curriculum: 'both' },
   { id: 'learning-dna',     title: 'Learning DNA',               curriculum: 'both' },

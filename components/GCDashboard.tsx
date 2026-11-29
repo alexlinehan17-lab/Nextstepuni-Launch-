@@ -306,7 +306,8 @@ export const GCDashboard: React.FC<GCDashboardProps> = ({ school, onLogout, allC
 
   // The places. On a laptop the staff sidebar lists them as today (Notes, which went nowhere, is left out
   // as the agreed board shows); on a phone the four along the bottom (Practice and Key dates were out of
-  // reach on a phone before). School access stays a counsellor's page only, as today.
+  // reach on a phone before). School access stays a counsellor's page only; on a phone it opens from the
+  // account sheet, as the Admin's does (Alex, 29 Nov 2026), and Back returns to the place it was opened from.
   const wide = useWide();
   const sidebarItems = [
     { id: 'gc-overview', label: 'Overview', icon: House },
@@ -323,6 +324,7 @@ export const GCDashboard: React.FC<GCDashboardProps> = ({ school, onLogout, allC
     { id: 'gc-events', label: 'Key dates', icon: CalendarDays },
   ];
   const [accountOpen, setAccountOpen] = useState(false);
+  const [accessReturn, setAccessReturn] = useState('gc-overview');
   // The phone's bar gains its hairline once the page has scrolled under it (tokens.md, "Bars").
   const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
@@ -444,9 +446,17 @@ export const GCDashboard: React.FC<GCDashboardProps> = ({ school, onLogout, allC
     }, 0);
   };
 
+  const openSchoolAccess = () => {
+    setAccessReturn(activeNav === 'gc-staff-access' ? accessReturn : activeNav);
+    setAccountOpen(false);
+    handleNavClick('gc-staff-access');
+  };
+
   const dataAsOf = lastLoadedAt ? lastLoadedAt.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) : null;
   const truncatedLine = truncated ? 'Showing the first 1000 accounts — some students may be missing.' : null;
-  const currentTab = activeNav === 'gc-analytics' || activeNav === 'gc-staff-access' ? 'gc-overview' : activeNav;
+  const currentTab = activeNav === 'gc-analytics' ? 'gc-overview'
+    : activeNav === 'gc-staff-access' ? (tabItems.some(tab => tab.id === accessReturn) ? accessReturn : 'gc-overview')
+      : activeNav;
   const studentsPlace = !wide && activeNav === 'gc-students';
 
   const page = isLoading ? (
@@ -538,8 +548,11 @@ export const GCDashboard: React.FC<GCDashboardProps> = ({ school, onLogout, allC
           )}
         </div>}
 
-        {/* ─── Phone: the place's bar, your account at the top right ─── */}
-        {!wide && (
+        {/* ─── Phone: School access is a page with Back; else the place's bar, your account at the top right ─── */}
+        {!wide && activeNav === 'gc-staff-access' && role === 'gc' && (
+          <TopBar className="gc8-placebar" ruled={scrolled} leave={{ kind: 'back', onPress: () => handleNavClick(accessReturn), label: 'Back' }} />
+        )}
+        {!wide && !(activeNav === 'gc-staff-access' && role === 'gc') && (
           <TopBar
             className="gc8-placebar"
             ruled={scrolled}
@@ -565,6 +578,8 @@ export const GCDashboard: React.FC<GCDashboardProps> = ({ school, onLogout, allC
         art={<span className="gc8-user-box"><User className="ui-icon" width={20} height={20} strokeWidth={1.75} aria-hidden="true" /></span>}
       >
         <List>
+          {/* In the Admin's order: School access, Refresh, Log out. */}
+          {role === 'gc' && <Row icon={<Lock />} title="School access" onPress={openSchoolAccess} />}
           <Row
             icon={<RefreshCw />}
             title="Refresh"
