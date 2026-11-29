@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import type { StudySessionRecord } from '../../studySessionData';
 import ThemeArtwork from '../ThemeArtwork';
 import KobraScope from '../approved-ui-runtime';
@@ -134,7 +134,7 @@ export default function FieldNotes({
         {rhythm}
         {facts}
         <Button variant="ghost" className="fn-progress" onClick={onProgress}>
-          Your progress <ArrowUpRight />
+          Your progress <ArrowRight />
         </Button>
       </aside>
     </KobraScope>
