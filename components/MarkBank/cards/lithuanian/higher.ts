@@ -1401,6 +1401,167 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2020, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
+    id: "lt-2020-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kokios-lietuviu-tautines-kulturos-istorijos-dalys",
+    section: "U1", questionRef: "2020 HL Section I Q2",
+    questionText: "Kokios lietuvių tautinės kultūros, istorijos dalys minimos tekste?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Kugelis, bulviniai blynai, Kūčios, nuolatinės okupacijos, Nepriklausomybės aktas, krepšinis, margučiai, lietuvių kalba.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2020 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2020, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
+    id: "lt-2020-hl-i-3", topicId: "lithuanian-2-0", conceptId: "kaip-elenos-bradunaites-aglinskienes-nuomone-reikia",
+    section: "U1", questionRef: "2020 HL Section I Q3",
+    questionText: "Kaip, Elenos Bradūnaitės-Aglinskienės nuomone reikia elgtis gyvenant užsienyje, kad išlaikytum lietuvybę?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Namuose kalbėti tik lietuviškai, mokytis ir vaikus mokyti turtingos, ne vien buitinės lietuvių kalbos. Laikytis tradicinių papročių, švęsti Kūčias, marginti kiaušinius. Gyvenimo partneriu rinktis lietuvį arba lietuvę. Galvoti apie tautą ir jos išlikimą, savo pasiekimus, išsilavinimą panaudoti Lietuvos valstybės gerovei, progresui. Svarbu didžiuotis Lietuva, lietuviškais papročiais, kultūriniu palikimu.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2020 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2020, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
+    id: "lt-2020-hl-i-4", topicId: "lithuanian-2-0", conceptId: "aprasykite-kokius-skirtumus-elena-bradunaite-aglinskiene",
+    section: "U1", questionRef: "2020 HL Section I Q4",
+    questionText: "Aprašykite kokius skirtumus Elena Bradūnaitė-Aglinskienė pastebi tarp Havajų ir JAV bei Lietuvos.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Lietuvoje galima patirti visus keturis metų laikus – žiemą, pavasarį, vasarą ir rudenį, kurie visi skirtingi. Tai maža šalis, todėl lengva palaikyti ryšius su giminėmis, šeimos nariais, dažnai susitikti. Be to, Lietuvoje kultūrinis gyvenimas intensyvus ir turtingas, „reikia „persiplėšti“, kad spėtum viską, kas domina, aplankyti. Lietuvoje santykiai tarp žmonių nėra labai draugiški. Gatvėje ar kitose viešose vietose žmonės nesišypso vienas kitam, nemoka džiaugtis vieni kitais. Lietuviai turi nepilnavertiškumo kompleksą, nevertina savo kultūros, papročių. Be to, lietuviai per daug vertina materialias vertybes, per daug rūpinasi ekonomika, vaikosi vartojimo madų.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2020 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2020, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
+    id: "lt-2020-hl-i-5", topicId: "lithuanian-2-0", conceptId: "jusu-nuomone-pasvarstykite-kalba-svarbi-tapatybes",
+    section: "U1", questionRef: "2020 HL Section I Q5",
+    questionText: "Remdamiesi tekstu ir Jūsų nuomone, pasvarstykite kodėl kalba yra svarbi tapatybės dalis ir „didžiausias turtas, kurį tėvai“ gali perduoti.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Mokėdamas kalbą gali geriau pažinti tos šalies kultūrą, istoriją ir dabartinį gyvenimą. Suprasti jos šalies papročius ir vertybes, dalyvauti viešajame tos šalies gyvenime. Didžiuotis tos šalies kultūriniu paveldu. Mokant kalbą galima lengvai bendrauti su giminaičiais, džiaugtis šeimos ratu, jaustis jo dalimi. Kalba susijusi ir su savęs suvokimu, pasaulio matymu, emocijų raiška. Elenos Bradūnaitės-Aglinskienės nuomone vaikystės kalba lengviau reikšti emocijas nei vėliau ne šeimoje, bet mokykloje, gatvėje išmokta kalba. Todėl ji, kaip ir daugelis žmonių mano, kad netekus vaikystės kalbos, galime netekto ir didelės dalies savęs. Nors šiuolaikiniai kalbos tyrinėjimai tokią nuomonę neigia ir įrodo, kad emocijas galima taip pat adekvačiai reikšti ir vėliau išmokta kalba. Mokėdamas kalbą, gali lengvai keliauti ir jaustis kaip namie keliose šalyse priklausyti daugiau nei vienai šaliai, turėti platesnė nei viena tapatybę, prisidėti prie pasaulio įvairovės.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2020 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2020, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
+    id: "lt-2020-hl-i-6", topicId: "lithuanian-2-0", conceptId: "jusu-nuomone-pakomentuokite-suki-parvezkit-lietuvai",
+    section: "U1", questionRef: "2020 HL Section I Q6",
+    questionText: "Remdamiesi tekstu ir Jūsų nuomone, pakomentuokite šį šūkį „parvežkit Lietuvai pasaulį, o pasauliui pristatykite Lietuvą!“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Kai straipsnio herojė buvo maža, tėvai ją mokė, kad visa, ką ji išmoksta, turi panaudoti Lietuvos labui. Ji gyveno JAV, nes tuo metu Lietuva buvo okupuota Sovietų Sąjungos. To meto emigrantai laukė, kada Lietuva vėl taps nepriklausoma, kad galėtų vėl grįžti ten gyventi ir savo žinias panaudoti Lietuvos kūrimui. Dabar Lietuva yra nepriklausoma valstybė ir lietuviai gali netrukdomi gyventi Lietuvoje arba bet kurioje kitoje šalyje. Gyvendami kitose šalyse lietuviai gali skleisti gerąją patirtį arba naudingas žinias apie kitų šalių patirtį Lietuvoje, o savo gyvenamose šalyse gali skleisti žinias apie Lietuvą, kurti teigiamą Lietuvos įvaizdį svetur.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2020 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2020, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
+    id: "lt-2020-hl-ii", topicId: "lithuanian-2-2", conceptId: "jusu-patirtimi-pakomentuokite-globalizacijos-pliusus-minusus",
+    section: "II", questionRef: "2020 HL Section II",
+    questionText: "Remdamiesi tekstu ir Jūsų patirtimi, pakomentuokite globalizacijos pliusus ir minusus (100 - 150 žodžių).",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Elenos Bradūnaitės-Aglinskienės nuomone globalizacija turi ir privalumų ir trūkumų. Svarbiausias jos privalumas – kultūrų, kalbų, tapatybių įvairovė. Ji daro pasaulį margesnį, įdomesnį. Be to, kultūrų įvairovė užtikrina ir jų išlikimą. Antras globalizacijos privalumas yra lengvesnis žmonių bendravimas, galimybė keliauti ir visur jaustis kaip namie, gyventi skirtingose šalyse, susikurti pilnavertį gyvenimą gyvenant keliose šalyse. Tačiau globalizacija pasaulį suvienodina, nutrina kultūrinius skirtumus. Dabar žmonės valgo ir rengiasi panašiai, klauso panašios muzikos. Todėl globalizacijos sąlygomis sunkiau išlaikyti tautinę tapatybę. Mano nuomone globalizacija yra gerai. Man patinka keliauti ir tai, kad Europoje turime tą pačią valiutą, visur susikalbame anglų kalba. Tačiau nereikia pamiršti, kad globalizacija prasidėjo nuo kolonizacijos. Kai kurios šalys vis dar išnaudoja kitas ir lobsta kitų sąskaita. Todėl džiaugiantis globalizacijos privalumais reikia atsakingai, nepamirštant galvoti apie nelygybę pasaulyje ir apie tai, kaip ją panaikinti.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2020, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
+    id: "lt-2020-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "imanoma-xxi-amziuje-islaikyti-tautine-tapatybe",
+    section: "III", questionRef: "2020 HL Section III Q1",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "Ar įmanoma XXI amžiuje išlaikyti tautinę tapatybę gyvenant ne tėvų gimtojoje šalyje?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2020, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2020 Higher Level — © State Examinations Commission.",
+    id: "lt-2020-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "krizes-metu-isryskeja-geriausios-blogiausios-zmoniu",
+    section: "III", questionRef: "2020 HL Section III Q2",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "Krizės metu išryškėja geriausios ir blogiausios žmonių savybės.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2021, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2021 Higher Level — © State Examinations Commission.",
