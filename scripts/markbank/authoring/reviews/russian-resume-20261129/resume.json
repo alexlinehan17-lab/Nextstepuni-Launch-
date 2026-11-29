@@ -2,15 +2,8 @@
   "status": "active",
   "branch": "codex/russian-completion-20261129",
   "base": "ca12634f41ab551ec4774f85835c252c8a854428",
-  "currentSitting": "2017 hl next",
+  "currentSitting": "2016 ol next",
   "remainingSittings": [
-    {
-      "year": 2017,
-      "level": "hl",
-      "asksCountedFromPapers": 39,
-      "candidateCards": 39,
-      "note": ""
-    },
     {
       "year": 2016,
       "level": "ol",
@@ -155,7 +148,16 @@
       "changedCards": 2,
       "newCards": 0,
       "checksPassed": 4436
+    },
+    {
+      "year": 2017,
+      "level": "hl",
+      "asksCarded": 39,
+      "asksCountedFromPapers": 39,
+      "changedCards": 2,
+      "newCards": 0,
+      "checksPassed": 4433
     }
   ],
-  "updatedAt": "2026-11-29T13:56:02.721196+00:00"
+  "updatedAt": "2026-11-29T13:59:37.898917+00:00"
 }
