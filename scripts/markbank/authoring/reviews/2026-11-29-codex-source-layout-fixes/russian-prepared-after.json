@@ -1,0 +1,341 @@
+{
+  "id": "ru-2010-hl-gw",
+  "subjectId": "russian",
+  "level": "higher",
+  "year": 2010,
+  "section": "GW",
+  "topicId": "russian-3-9",
+  "conceptId": "piece-continuous-prose-russian-140-words",
+  "questionRef": "2010 HL Section GW Q3",
+  "questionText": "Write a piece of continuous prose in Russian (140 words) in answer to ONE of the following. In your answer make sure to include ALL the points listed. 1. LETTER Write a letter to book a place in a summer school. In your letter supply the following details: ➢ personal details ➢ why you have selected that summer school ➢ how you heard about the school ➢ the dates that would suit you 2. NARRATIVE Write an account of a dream that came true. ➢ what was your dream? ➢ how long had you hoped it would come true? ➢ when did it come true? OR Write your version of a famous fairy tale. ОR Write about an episode from your childhood when you went to visit a relative. Include: ➢ how you got there ➢ who was with you ➢ some things you did (give 3 details) ➢ how you felt when you got home 3. DISCUSSION Is English enough? OR Should animals be kept in confinement for our amusement? OR School holidays are too long!",
+  "totalMarks": 40,
+  "sourceMaterial": {
+    "kind": "source-text",
+    "label": "Official question and source",
+    "title": "2010 Higher Russian — GW",
+    "pages": [
+      14
+    ],
+    "attribution": "© State Examinations Commission.",
+    "presentationNote": "Read the complete printed source and instructions before answering."
+  },
+  "notes": "Source reviewed against the original paper and marking scheme, pages 13, 14, 15.",
+  "review": {
+    "paperPages": [
+      14
+    ],
+    "schemePages": [
+      13,
+      14,
+      15
+    ],
+    "component": "000",
+    "guidancePages": [
+      3
+    ],
+    "reviewedAt": "2026-11-19",
+    "noPrintedAnswer": {
+      "fixedLine": "The scheme prints no answer for this part.",
+      "schemePages": [
+        13,
+        14,
+        15
+      ],
+      "evidence": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2010-hl.json"
+    }
+  },
+  "kind": "rubric",
+  "rubric": {
+    "system": "language-writing",
+    "criteria": [
+      {
+        "id": "content",
+        "label": "Communication/content (C)",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "guidance": [
+          "Award content marks first (ex 15). Use the letters (A - F) when showing individual content points and, where applicable, superscript numbers for successive points within that content area (A1, A2, A3); at the end of the exercise display total content points (C = …). No marks are awarded for additional information/content: use square brackets to bracket off irrelevant material […]; exclude when judging the expression mark. Award 1 mark for each content detail/phrase/concept/idea. Ensure that at least ONE detail is provided from each of the categories A – D, A – E or A - F. 1. LETTER Write a letter to book a place in a summer school. In your letter give the following details: А opening /closing the letter B personal details C why you have selected that summer school D how you heard about the school E the dates that would suit you (F additional relevant information) 2. NARRATIVE i. Write an account of a dream that came true. А what was your dream? B how long had you hoped it would come true? C when did it come true? (D additional relevant information) ii. Write your version of a famous fairy tale. A opening B development (C additional relevant information) D closure iii. Write about an episode from your childhood when you went to visit a relative. Include:",
+          "A how you got there B who was with you C some things you did (give 3 details) D how you felt when you got home (E additional relevant information) 3. DISCUSSION i. Is English enough? ii. Should animals be kept in confinement for our amusement? iii. School holidays are too long! A why the proposition/question is legitimate B that/ why you agree; that/why you disagree C evidence/argument to support point of view D conclusion"
+        ]
+      },
+      {
+        "id": "expression",
+        "label": "Language + expression (E)",
+        "maxMarks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "guidance": [
+          "Take a global view of the language use (E = Expression) to locate the candidate’s work in the most appropriate category.",
+          "Put square box around repeated errors, do not re-penalise. Use wavy line for spelling mistakes and errors of vocabulary. Underline serious mistakes.",
+          "Waivers:  For those who have been granted a spelling and grammar waiver, errors in spelling and in certain grammatical elements are not penalised. In assessing the work of these candidates, a modified marking scheme will apply. "
+        ],
+        "bands": [
+          {
+            "label": "11-15",
+            "marks": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "guidance": [
+              "Vocabulary use good – rich, idiomatic and appropriate. Spelling mistakes rare, grammar generally correct: Good level of accuracy in verb endings, agreements; correct use of tense…"
+            ]
+          },
+          {
+            "label": "6-10",
+            "marks": [
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "guidance": [
+              "Vocabulary use quite good – generally adequate and appropriate, with perhaps some Russian idiom. Not too many spelling mistakes. Few serious/frequent minor grammar errors: verb forms, tense, agreements, endings correct more often than not, especially at the upper end of the category."
+            ]
+          },
+          {
+            "label": "0 – 5",
+            "marks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "guidance": [
+              "Vocabulary very inadequate, possibly with English words and interference from English syntax. Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inconsistent, inappropriate; few correct agreements."
+            ]
+          }
+        ],
+        "limits": [
+          {
+            "id": "lower-e",
+            "scaleLabel": "Lower E",
+            "maxMarks": 10,
+            "when": {
+              "any": [
+                {
+                  "criterionIds": [
+                    "content"
+                  ],
+                  "atMost": 7
+                },
+                {
+                  "length": "words",
+                  "below": 60
+                }
+              ]
+            },
+            "bands": [
+              {
+                "label": "7-10",
+                "marks": [
+                  7,
+                  8,
+                  9,
+                  10
+                ],
+                "guidance": [
+                  "Vocabulary use good – rich, idiomatic and appropriate. Spelling mistakes rare, grammar generally correct: Good level of accuracy in verb endings, agreements; correct use of tense…"
+                ]
+              },
+              {
+                "label": "4-6",
+                "marks": [
+                  4,
+                  5,
+                  6
+                ],
+                "guidance": [
+                  "Vocabulary use quite good – generally adequate and appropriate, with perhaps some Russian idiom. Not too many spelling mistakes. Few serious/frequent minor grammar errors: verb forms, tense, agreements, endings correct more often than not, especially at the upper end of the category."
+                ]
+              },
+              {
+                "label": "0 – 3",
+                "marks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "guidance": [
+                  "Vocabulary very inadequate, possibly with English words and interference from English syntax. Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inconsistent, inappropriate; few correct agreements."
+                ]
+              }
+            ],
+            "guidance": [
+              "If the content mark is 7 or less, or the question is too short (less than 60 words), mark expression out of 10 and write ‘lower E’ to indicate this."
+            ]
+          },
+          {
+            "id": "lower-a",
+            "scaleLabel": "Lower A",
+            "minMarks": 7,
+            "maxMarks": 12,
+            "when": {
+              "any": [
+                {
+                  "flag": "lower-a",
+                  "prompt": "If the expression is very fluent, with a high degree of lexical, syntactic and idiomatic variety but serious problems with basic accuracy (spelling, word boundaries + inflectional morphology)// errors in every 2nd or 3rd word, mark expression between 7 and 12 (7/8 + 9/10 + 11/12) and write ‘lower A’ to indicate this."
+                }
+              ]
+            },
+            "guidance": [
+              "If the expression is very fluent, with a high degree of lexical, syntactic and idiomatic variety but serious problems with basic accuracy (spelling, word boundaries + inflectional morphology)// errors in every 2nd or 3rd word, mark expression between 7 and 12 (7/8 + 9/10 + 11/12) and write ‘lower A’ to indicate this.",
+              "11-12 Vocabulary use good – rich, idiomatic and appropriate. No problem with use of tense, aspect and case. No difficulty with complex syntactical structures. Tone and register appropriate. Spelling mistakes common, problems with word boundaries",
+              "9 -11 Vocabulary use quite good – generally adequate and appropriate, with perhaps some Russian idiom. Few complex syntactical structures. Tone and register not appropriate. OK use of aspect and tense.",
+              "7 -8 Vocabulary use OK and idiomatic, though some interference form English. Interference from English language syntactical constructions. Problems with tense, aspect and case"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "coherence",
+        "label": "Textual coherence (TC)",
+        "maxMarks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "guidance": [
+          "3. Textual coherence: Take a global view of the textual coherence/cohesion (TC) to locate the candidate’s work in the most appropriate category."
+        ],
+        "bands": [
+          {
+            "label": "9-10",
+            "marks": [
+              9,
+              10
+            ],
+            "guidance": [
+              "Excellent organisation. A high degree of coherence throughout."
+            ]
+          },
+          {
+            "label": "7-8",
+            "marks": [
+              7,
+              8
+            ],
+            "guidance": [
+              "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+            ]
+          },
+          {
+            "label": "5-6",
+            "marks": [
+              5,
+              6
+            ],
+            "guidance": [
+              "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+            ]
+          },
+          {
+            "label": "3-4",
+            "marks": [
+              3,
+              4
+            ],
+            "guidance": [
+              "Limited ability to organise material and develop ideas. Structure lacks coherence."
+            ]
+          },
+          {
+            "label": "1-2",
+            "marks": [
+              1,
+              2
+            ],
+            "guidance": [
+              "Very limited ability to organise material and develop ideas. Structure almost wholly lacking in coherence."
+            ]
+          },
+          {
+            "label": "0",
+            "marks": [
+              0
+            ],
+            "guidance": [
+              "So ill-organised and lacking coherence that no credit can be given."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "soft-sign-penalty",
+        "label": "Soft sign penalty",
+        "kind": "deduction",
+        "deductFrom": "expression",
+        "maxMarks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "guidance": [
+          "Penalise students who randomly use/fail to use soft sign in present tense forms or infinitives (– 2)."
+        ]
+      }
+    ],
+    "taskRequirements": [
+      "1. LETTER Write a letter to book a place in a summer school. In your letter give the following details: А opening /closing the letter B personal details C why you have selected that summer school D how you heard about the school E the dates that would suit you (F additional relevant information) 2. NARRATIVE i. Write an account of a dream that came true. А what was your dream? B how long had you hoped it would come true? C when did it come true? (D additional relevant information) ii. Write your version of a famous fairy tale. A opening B development (C additional relevant information) D closure iii. Write about an episode from your childhood when you went to visit a relative. Include:",
+      "A how you got there B who was with you C some things you did (give 3 details) D how you felt when you got home (E additional relevant information) 3. DISCUSSION i. Is English enough? ii. Should animals be kept in confinement for our amusement? iii. School holidays are too long! A why the proposition/question is legitimate B that/ why you agree; that/why you disagree C evidence/argument to support point of view D conclusion",
+      "If a candidate answers TWO or MORE Questions, mark ALL and take the best mark. Only if a candidate obtains full marks on the firs/second questions the examiner is not required to mark the subsequent one(s).",
+      "Round brackets () enclose information which is valid but not essential for marks"
+    ],
+    "markingGuideNote": "The scheme prints no answer for this part. Assess the chosen response manually against its complete printed categories, one mark per content detail. Parenthesized additional-relevant-information categories retain the source’s general “valid but not essential” rule. The content paragraph itself says no marks for additional information/content; both original statements remain visible, without an invented category tariff or silently rewritten rule. Lower A has a descriptor conflict: the prose gives 9/10, while the table prints 9–11 and also 11–12. Both exact versions are retained. The numeric range remains 7–12; no descriptor is trimmed, no precedence is invented, and no minimum is automatically awarded."
+  },
+  "answerLanguageRule": {
+    "otherLanguageMultiplier": 0,
+    "sourceText": "Language of answer: If an answer is supplied in the wrong language: When it should be English: award NO marks (except in the listening comprehension where there is no penalty for answering in the wrong language) When it should be Russian: award NO marks",
+    "schemePages": [
+      3
+    ]
+  }
+}

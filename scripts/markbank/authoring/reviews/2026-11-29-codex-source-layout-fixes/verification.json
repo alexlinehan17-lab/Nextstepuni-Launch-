@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-29T19:41:31.054516+00:00",
+  "cards": 2,
+  "applicationChanged": false,
+  "onlyChangedField": "questionText",
+  "questionsInspectedOnOriginalPages": true,
+  "allIDsConceptsAnswersMarksUnchangedFromPreparedInputs": true,
+  "russianBulletReplacements": 11,
+  "lcvpTermOrder": "i, ii, iii, iv",
+  "renderThroughHeavyWrapper": true,
+  "generatorOrBrowserPassClaimed": false,
+  "limits": [
+    "Unapplied while evening branches are frozen.",
+    "The previous Russian mark/answer approvals remain separate and unchanged.",
+    "The previously reported LCVP segmented-literal check established exact words but did not validate the numeric order; this page-layout review corrects that limitation."
+  ]
+}

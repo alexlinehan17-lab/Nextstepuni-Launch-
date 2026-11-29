@@ -1,0 +1,14 @@
+[
+  {
+    "label": "russian-2010-hl",
+    "path": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2010/LC099ALP000EV.pdf",
+    "page": 14,
+    "sha256": "b31909e020b82ba2a6748f8b2ff59aa6bc5b0fc2c9351e7290d54c7e2215b475"
+  },
+  {
+    "label": "lcvp-2020-main",
+    "path": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2020/LC462CLP000EV.pdf",
+    "page": 10,
+    "sha256": "2834437686d332ead96ce729989f46b8018dd2b3348914b5e55c45a9beeeef37"
+  }
+]

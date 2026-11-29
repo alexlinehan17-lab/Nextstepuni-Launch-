@@ -1,0 +1,13 @@
+{
+  "physicalPage": 10,
+  "visuallyVerified": true,
+  "order": [
+    "(i) mentor",
+    "(ii) bookkeeping",
+    "(iii) sole trader",
+    "(iv) upskill"
+  ],
+  "layout": "Two printed columns: i and ii at left; iii and iv at right. The question reads in numbered order.",
+  "allTermsLiteral": true,
+  "marksUnchanged": 6
+}
