@@ -194,6 +194,17 @@ READING_OPTIONS = {
                         'lines, its tariff after the first: “Avere un collegamento a Internet/ 6 marks (3+3)”, '
                         '“puoi trovare solo su internet e i social network/”, “Ci si connette al sito/”, “è '
                         'sufficiente avere un computer”.')},
+    # 2012 Ordinary A1 Q6 "Give two reasons why he likes Cairns": "(i) Because
+    # of its (huge) beaches and ocean 5 marks (2+2+1)" over "(ii) It is a
+    # magical place": two answers and a split of three, so the printed 5
+    # marks, self-assessed (as 2013 Ordinary LB2 Q3).
+    (2012, 'ol', 'A1', 6, None): {
+        'questionTotal': True,
+        'options': ['(i) Because of its (huge) beaches and ocean', '(ii) It is a magical place'],
+        'check': ['(i) Because of its (huge) beaches and ocean 5 marks (2+2+1)', '(ii) It is a magical place'],
+        'contextNote': ('The scheme prints “(i) Because of its (huge) beaches and ocean 5 marks (2+2+1)” over '
+                        '“(ii) It is a magical place” and does not say which answer earns which part: judge your '
+                        'two answers against the 5 marks.')},
     # 2012 Higher A 1(a) "dite perché ... l'anno off è molto importante per i
     # giovani": "È un'opportunità per riflettere su cosa si vuole fare in
     # futuro/ (3+3) 6 marks" over its second wording, then three more reasons
@@ -659,6 +670,34 @@ def _question_fixes(P, cards, year, level):
         card['questionText'] = '\n'.join(l for l in lines if l not in words)
 
 
+# Asks of several priced parts whose shorter answers belong to different
+# parts: each part's shorter answers go on that part's own row (where they
+# become its printed steps), never all on the first. 2012 Ordinary A2 Q3
+# prints "(173 million 1 mark)" under Citizens and "(3,000 2 marks)" under
+# Events; B2 (c) prints "(Book a course/ Go for eight weeks1 mark)" under (i).
+LESSER_ON_OWN_ROW = {'it-2012-ol-a2-3', 'it-2012-ol-b2-c'}
+
+
+def _lesser_on_own_row(S, reading, year, level):
+    for card in reading:
+        if card['id'] not in LESSER_ON_OWN_ROW:
+            continue
+        ask = next(a for a in S.asks
+                   if it_all.card_id(year, level, a.section, a.item, a.letter) == card['id'])
+        assert len(ask.parts) == len(card['rows']), card['id']
+        language = it_all.answer_language(level, card['questionText'])
+        for k, (row, part) in enumerate(zip(card['rows'], ask.parts)):
+            note = it_all.ladder_note(part.rungs, language) if part.rungs else ''
+            if k:
+                note = note.replace(it_all.language_note(language), '').strip()
+            elif not part.rungs:
+                note = it_all.language_note(language)
+            if note:
+                row['contextNote'] = note
+            else:
+                row.pop('contextNote', None)
+
+
 def _split_kept(cards, year, level):
     import re as _re
     ws = None
@@ -844,7 +883,48 @@ SPLIT_PARTS = {
     # 2015 Ordinary A2 1(b) "Where and when did the “greeters” movement
     # start?": "New York 2 marks" over "1992 1 mark".
     (2015, 'ol', 'A2', 1, 'b'): ('1992', 1),
+    # 2012 Ordinary A2 Q3 "How many of each ... Citizens / Events / Countries":
+    # "Countries: 120 1 mark", under "Events: Over 3,000 3 marks".
+    (2012, 'ol', 'A2', 3, None): ('Countries: 120', 1),
 }
+
+# An ask whose printed parts the reader cannot cut, set here part by part,
+# each answer and mark asserted in the scheme: 2012 Ordinary B2 (c) "(1) What
+# is the special offer ...? (2) What two things must one do ...? (i) (ii)",
+# priced "(c) (1) A free flight 1 mark" / "(2)" / "(i) Book an eight-week
+# course 2 marks" / "(Book a course/ Go for eight weeks1 mark)" / "(ii) Leave
+# immediately 1 mark". (answer, marks, [(shorter answer, marks)]).
+ASK_PARTS = {
+    (2012, 'ol', 'B2', None, 'c'): [
+        ('(1) A free flight', 1, []),
+        ('(i) Book an eight-week course', 2, [('Book a course/ Go for eight weeks', 1)]),
+        ('(ii) Leave immediately', 1, [])],
+}
+
+
+def _ask_parts(S, year, level):
+    import copy
+    for (y, lvl, section, item, letter), parts in ASK_PARTS.items():
+        if (y, lvl) != (year, level):
+            continue
+        ask = next(a for a in S.asks if (a.section, a.item, a.letter) == (section, item, letter))
+        ws = it_writing.Scheme(year, level)
+        out = []
+        for text, marks, rungs in parts:
+            ws.check(f'{text} {marks} mark', *[f'{r}{m} mark' if f'{r}{m} mark' in ws.flat else f'{r} {m} mark'
+                                              for r, m in rungs])
+            q = copy.copy(ask.parts[0])
+            q.total, q.split, q.claim, q.directive = marks, None, None, None
+            q.stated, q.answers, q.rungs, q.notation = text, [text], list(rungs), f'{marks} marks'
+            q.rung_after = [text] * len(rungs)
+            q.seq = q.lead = q.groups = None
+            out.append(q)
+        ask.parts, ask.total = out, sum(m for _t, m, _r in parts)
+        asks = [a for a in S.asks if a.section == section]
+        if sum(a.total for a in asks) == S.section_totals.get(section):
+            for a in asks:
+                if a.fault and a.fault.startswith(f'section {section} prices its items'):
+                    a.fault = None
 
 
 def _split_parts(S, year, level):
@@ -853,17 +933,31 @@ def _split_parts(S, year, level):
         if (y, lvl) != (year, level):
             continue
         ask = next(a for a in S.asks if (a.section, a.item, a.letter) == (section, item, letter))
-        p = ask.parts[0]
-        assert len(ask.parts) == 1 and len(p.rungs) == 1 and p.rungs[0][1] == marks \
-            and text.startswith(p.rungs[0][0]), (section, item, p.rungs)
         it_writing.Scheme(year, level).check(f'{text} {marks} mark')
+        if len(ask.parts) == 1:
+            p = ask.parts[0]
+            assert len(p.rungs) == 1 and p.rungs[0][1] == marks \
+                and text.startswith(p.rungs[0][0]), (section, item, p.rungs)
+            at = 0
+            p.rungs = []
+        else:
+            # The line read as a shorter answer of the ask's LAST priced part:
+            # 2012 Ordinary A2 Q3 "Events: Over 3,000 3 marks" over "(3,000 2
+            # marks)" and "Countries: 120 1 mark", the third answer.
+            at = next(k for k, p in enumerate(ask.parts)
+                      if any(r[1] == marks and text.startswith(r[0]) for r in p.rungs))
+            p = ask.parts[at]
+            j = next(k for k, r in enumerate(p.rungs) if r[1] == marks and text.startswith(r[0]))
+            p.rungs = p.rungs[:j] + p.rungs[j + 1:]
+            if p.rung_after and j < len(p.rung_after):
+                p.rung_after = p.rung_after[:j] + p.rung_after[j + 1:]
         q = copy.copy(p)
         q.total, q.split, q.claim, q.directive = marks, None, None, None
         q.stated, q.answers, q.rungs, q.notation = text, [text], [], f'{marks} marks'
         q.seq = q.lead = q.groups = None     # its one answer is the line above, nothing held aside
-        p.rungs = []
-        ask.parts = [p, q]
-        ask.total = p.total + q.total
+        q.rung_after = None
+        ask.parts = ask.parts[:at + 1] + [q] + ask.parts[at + 1:]
+        ask.total = sum(x.total for x in ask.parts)
         asks = [a for a in S.asks if a.section == section]
         if sum(a.total for a in asks) == S.section_totals.get(section):
             for a in asks:
@@ -1086,6 +1180,7 @@ def sitting(year, level):
     S = ItScheme(year, level)
     _unweld(S, year, level)
     _split_parts(S, year, level)
+    _ask_parts(S, year, level)
     _option_parts(S, year, level)
     _remainder_asks(S, year, level)
     cards, refused = [], []
@@ -1113,6 +1208,7 @@ def sitting(year, level):
                    if it_all.question_ref(year, level, sec, it, le) == r['ref'])
         question_total_card(P, S, year, level, *key, reading)
         refused.remove(r)
+    _lesser_on_own_row(S, reading, year, level)
     cards += [split_priced(c) for c in reading]
     cards += it_listen.cards(year, level, refuse, it_all._row_for, it_all.concept_for)
     cards += it_writing.higher(year) if level == 'hl' else it_writing.ordinary(year)

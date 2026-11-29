@@ -112,6 +112,15 @@ APPENDIX = re.compile(r'^APPENDIX\b|^Script\s+for\s+Listening', re.I)
 # reading comprehensions and its five publicity pieces. The title and the marks
 # may both be on this line, or the title may be here and the marks on the next.
 QUESTION_HEAD = re.compile(r'^Question\s+(\d)\b\s*(.*)$')
+# 2012 Ordinary heads its questions "1. LUKE MCLEAN 45 marks", or "2." on a
+# line of its own over "STAND UP 35 marks": the number, then the piece's title
+# in capitals and the question's marks. Never an ask, whose words are not all
+# capitals ("1. Three of 9 marks (3+3+3)").
+CAPS_TITLE = r"([A-Z0-9][A-Z0-9 .,'’&!?:/-]*[A-Z0-9.!?])\s+(\d{1,3})\s*marks?"
+QUESTION_HEAD_CAPS = re.compile(rf'^(\d)\.\s+{CAPS_TITLE}\s*$')
+QUESTION_NUMBER_ALONE = re.compile(r'^(\d)\.\s*$')
+TITLE_CAPS = re.compile(rf'^{CAPS_TITLE}\s*$')
+LETTERS_WITHOUT_NUMBER = {(2012, 'ol')}
 # The Higher prescribed-novel routes: "A." and "B." on a line of their own,
 # each naming its novel. 2021 heads them "A. Marcovaldo (Italo Calvino)".
 NOVEL_ROUTE = re.compile(r'^([AB])\s*[.)]\s*(\S.*)$')
@@ -556,6 +565,17 @@ class ItScheme:
                     marks.append((i, unit, token, self._marks_on(i, look=2)))
                     self.titles[token] = ' '.join(m.group(2).split())
                     continue
+                m = QUESTION_HEAD_CAPS.match(s)
+                nxt = next((l.strip() for l in self.lines[i + 1:i + 3] if l.strip()), '')
+                alone = QUESTION_NUMBER_ALONE.match(s)
+                t = TITLE_CAPS.match(nxt) if alone else None
+                if (m and re.search(r'[A-Z]{3}', m.group(2))) or (t and re.search(r'[A-Z]{3}', t.group(1))):
+                    number, title, total = (m.group(1), m.group(2), m.group(3)) if m else \
+                        (alone.group(1), t.group(1), t.group(2))
+                    token = f'{unit}{number}'
+                    marks.append((i, unit, token, int(total)))
+                    self.titles[token] = ' '.join(title.split())
+                    continue
             if unit == 'B' and self.level == 'hl':
                 m = NOVEL_ROUTE.match(s)
                 bare = None if m else NOVEL_ROUTE_BARE.match(s)
@@ -653,6 +673,11 @@ class ItScheme:
                 heads.append((i, item, m.group(2) or None, m.group(3)))
                 continue
             m = LETTER_MARK.match(s)
+            if m and item is None and unit == 'B' and (self.year, self.level) in LETTERS_WITHOUT_NUMBER:
+                # 2012 Ordinary letters every publicity piece's asks "(a)" to
+                # "(f)" with no number above them, as the paper does.
+                heads.append((i, None, m.group(1), m.group(2)))
+                continue
             if m and item is not None:
                 # NOT guarded by PAREN_RUNG. "(b) One of 5 marks" opens an ask
                 # and also looks exactly like an Ordinary lesser answer — it
@@ -719,7 +744,7 @@ class ItScheme:
         # a printed page number looks like, and dropping those is what keeps
         # "10" and "## Page 11" out of the middle of an answer that runs across
         # a page break. Read after the join, all forty matching asks vanished.
-        if item is None:
+        if item is None and not (unit == 'B' and (self.year, self.level) in LETTERS_WITHOUT_NUMBER):
             answer = next((l.strip() for l in block if l.strip()), '')
             if not answer:
                 return None
@@ -744,6 +769,11 @@ class ItScheme:
             if m and (not PAREN_RUNG.match(text) or SPLIT_THEN_TARIFF.search(text)):
                 head = (n, m)
                 break
+        if head is None and lines and PAREN_RUNG.match(lines[0]) and TARIFF.search(lines[0]):
+            # The ask's own line opens with a bracket and prints no other
+            # tariff: 2012 Ordinary B5 (e) "(Celebrity chefs running) “low
+            # cost” restaurants 1 mark" is the answer and its mark.
+            head = (0, TARIFF.search(lines[0]))
         if head is None:
             return 'the scheme prints no tariff for this ask'
         n, m = head

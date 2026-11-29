@@ -568,12 +568,19 @@ def ordinary(year):
     # Each option's card opens the page its own task is printed on: (b)
     # Dialogue is on the page after the choice (2014-2026), not on p1.
     task_page = option_pages(year, 'ol', 1, p1)
+    # The question's own head: "Question 1 30 marks", or "1. INFORMAL WRITING
+    # 30 marks" (2012).
+    q1_head = S.lines[S.at(r'^(?:Question 1|1\.\s*INFORMAL WRITING) 30 marks', c0)]
+    # 2012 heads the dialogue only by its format line, "Dialogue format,
+    # beginning, ending 5 marks (2+2+1)", after "OR"; and prices the format
+    # 5 marks (2+2+1) and content 18 where later years print 7 (2+2+2+1) and 16.
+    fmt_line = r'(?:7 marks \(2\+2\+2\+1\)|5 marks \(2\+2\+1\))'
     for letter, head, stop in (('a', r'^\(a\)\s*E-mail/Letter', r'^OR$'),
-                               ('b', r'^\(b\)\s*Dialogue', r'^Question 2 FORM')):
+                               ('b', r'^\(b\)\s*Dialogue|^Dialogue format,', r'^(?:Question 2 FORM|2\.\s*QUESTIONARIO)')):
         i = S.at(head, c0)
         block = S.span(head, stop, c0)
-        fmt_end = next(k for k, l in enumerate(block) if re.search(r'7 marks \(2\+2\+2\+1\)', l))
-        fmt = block[1:fmt_end + 1]
+        fmt_end = next(k for k, l in enumerate(block) if re.search(fmt_line, l))
+        fmt = block[1:fmt_end + 1] if fmt_end else block[:1]
         ci = next(k for k, l in enumerate(block) if l.startswith('Content and communication'))
         li = next(k for k, l in enumerate(block) if l.startswith('Language'))
         content = block[ci:li]
@@ -592,19 +599,24 @@ def ordinary(year):
         bands = bands_from(lang[:rule_at])
         task = choice.get(letter)
         assert task, f'{year} OL C1: no "({letter})" on a line of its own'
+        # Each criterion's maximum as the scheme prints it on its own line.
+        fmt_max = int(re.search(fmt_line, block[fmt_end]).group(0)[0])
+        content_max = int(re.search(r'Content and communication:?\s*(\d+) marks', block[ci]).group(1))
+        lang_max = int(re.search(r'(\d+) marks', block[li]).group(1))
+        assert fmt_max + content_max + lang_max == 30, (year, letter, fmt_max, content_max, lang_max)
         out.append(rubric_card(year, 'ol', 1, letter, [letter], [
-            criterion('format', fmt[0] if len(fmt) == 1 else 'Format', 7, fmt),
-            criterion('content', 'Content and communication', 16, content),
+            criterion('format', fmt[0] if len(fmt) == 1 else 'Format', fmt_max, fmt),
+            criterion('content', 'Content and communication', content_max, content),
             criterion('language', re.sub(r'\s+7 marks$', '', block[li].split(':')[0].replace(' 7 marks (2+2+2+1)', '')),
-                      7, [block[li]], bands, lower_scale(0, rule, 7))],
-            [S.lines[S.at(r'^Question 1 30 marks', c0)], block[0], rule], '\n'.join(join_lines(task)),
+                      lang_max, [block[li]], bands, lower_scale(0, rule, 7))],
+            [q1_head, block[0], rule], '\n'.join(join_lines(task)),
             task_page[letter], 30,
-            note=S.lines[S.at(r'^Question 1 30 marks', c0)], pages=opages))
+            note=q1_head, pages=opages))
     # C2 form-filling: two boxes, each priced by its best N answers
     # 2013 and earlier head the form "Question 2 QUESTIONARIO 22 marks"; the
     # waiver appendix after it prints "Question 2 Form-filling: Candidates
     # will not be penalised …", which is not the question.
-    head2 = r'^Question 2 (?:FORM-FILLING|QUESTIONARIO)'
+    head2 = r'^(?:Question 2|2\.)\s*(?:FORM-FILLING|QUESTIONARIO)'
     i2 = S.at(head2, c0)
     # It ends where Question 3 begins: "3. <title>" or "Question 3" (2019,
     # 2022), never inside Question 3's own numbered lines.
@@ -655,11 +667,17 @@ def ordinary(year):
     # An examiner's instruction printed in capitals in brackets under the
     # lines (2016: "(IF THE LAST PIECE OF THE SEQUENCE IS IN THE EIGHT SPOT
     # AWARD THE MARK)") is quoted on the card, never read as part of a line.
-    caps, in_caps = [], False
+    caps, in_caps, conds = [], False, []
     for l in q3[1:]:
         if in_caps or re.match(r"^\([A-Z][A-Z ,'’-]{8,}", l):
             caps.append(l)
             in_caps = not l.rstrip().endswith(')')
+            continue
+        # 2012 prints its conditions under the eight lines: "Number 3 must be
+        # the final sentence in sequence", "Marks will be awarded if 7 and 5
+        # are in sequence": quoted on the card, never part of a line.
+        if rows and re.match(r'^(?:Number \d+ must be|Marks will be awarded if)\b', l):
+            conds.append(l)
             continue
         # 2016 prints its first line "1 Mi alzo …" with no stop after the 1.
         m = re.match(r'^(\d)\.\s*(.*)$', l) or (not rows and re.match(r'^(1)\s+(\S.*)$', l))
@@ -680,6 +698,7 @@ def ordinary(year):
         S.check(t)
     if caps:
         S.check(' '.join(caps))
+    S.check(*conds)
     # The eight sentences to order are set in two columns on the page, which a
     # row reader welds together; the card carries the paper's English
     # instruction - the English column, read word by word, from the question's
@@ -718,7 +737,9 @@ def ordinary(year):
     })
     out[-1]['rows'][0]['contextNote'] = ('The scheme prints the order line by line; each line '
                                          'in its place is one mark.' + ORDER_MISMATCH.get(year, '')
-                                         + (f' The scheme adds: "{flat(" ".join(caps))}".' if caps else ''))
+                                         + (f' The scheme adds: "{flat(" ".join(caps))}".' if caps else '')
+                                         + (' The scheme adds: ' + '; '.join(f'“{flat(c)}”' for c in conds) + '.'
+                                            if conds else ''))
     return out
 
 

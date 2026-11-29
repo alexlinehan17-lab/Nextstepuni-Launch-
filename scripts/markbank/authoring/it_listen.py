@@ -766,6 +766,23 @@ OVERRIDES = {
     # mark". The second line is the "why", not a shorter answer: the
     # dialogue's printed 18 marks need its 1 (4 + 5 + 5 + 4).
     (2013, 'hl', 2, 1): {'total': 4, 'points': [('Skis', 3), ('Because he had broken them', 1)]},
+    # 2012 Ordinary Dialogue 1 Q2 "Give two details about Roscigno": "Two of 4
+    # marks (3+1)" over six lines, one detail each.
+    (2012, 'ol', 1, 2): {'total': 4, 'rows': [
+        {'kind': 'anyN', 'verbatim': 'The answers the scheme accepts in full', 'marks': None,
+         'group': {'claimMax': 2, 'perOption': 3, 'perOptionSteps': [3, 1], 'options': [
+             'It is small', 'old', 'in the hills', 'south of Naples', '800 inhabitants', 'It has a music festival']},
+         'contextNote': 'The scheme prints “Two of 4 marks (3+1)” over these six lines, one detail to a line.'}]},
+    # 2012 Ordinary Dialogue 2 Q3: "(a) At least, three or four 3 marks (2+1)"
+    # and "(b) Fruit juice, (freshly squeezed) orange juice, (green) tea 3 marks
+    # (2+1)" for "(i) (ii)": any two of the three drinks, 2 then 1.
+    (2012, 'ol', 2, 3): {'total': 6, 'rows': [
+        {'kind': 'point', 'verbatim': '(a) — At least, three or four', 'marks': 3},
+        {'kind': 'anyN', 'verbatim': '(b) — The answers the scheme accepts in full', 'marks': None,
+         'group': {'claimMax': 2, 'perOption': 2, 'perOptionSteps': [2, 1], 'options': [
+             'Fruit juice', '(freshly squeezed) orange juice', '(green) tea']},
+         'contextNote': ('(b): the scheme prints “Fruit juice, (freshly squeezed) orange juice, (green) tea 3 marks '
+                         '(2+1)”.')}]},
     # 2012 Higher Dialogue 1 Q2 "Give three details about the village of
     # Roscigno": "Three of 3 marks (1+1+1)" over six lines, one detail each
     # ("It is small", "old", "in the hills", ...), which the reader joined at
