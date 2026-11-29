@@ -1,0 +1,676 @@
+{
+  "preparedAt": "2026-11-20T10:36:52.030946+00:00",
+  "status": "Unapplied; exact live-card approval required",
+  "main": "2d06c74594a1e80115e697333908f8d33e8c9a84",
+  "pairs": [
+    {
+      "before": {
+        "id": "lcvp-2016-cl-c3d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-3",
+        "conceptId": "work-placement-evaluation",
+        "level": "common",
+        "year": 2016,
+        "section": "C",
+        "questionRef": "2016 CL Section C Q3(d)",
+        "questionText": "Write out the evaluation you completed for your work experience/work shadowing placement.",
+        "stem": "Participation in LCVP work experience/work shadowing gives you an invaluable insight into the world of work.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "heading-1",
+            "kind": "point",
+            "verbatim": "Career Aspirations",
+            "marks": null,
+            "contextNote": "Numeric scoring held. Evaluation in light of ALL FIVE original headings. Printed total 9; literal allocation “4 @ 2m (0/2)” and “1 @ 1m”. Neither source assigns these values to particular headings or supplies a choose/best-four/ordered-response rule. Preserve the complete evaluation; confidence review only pending authoritative clarification. No positional or claim-order weights are inferred."
+          },
+          {
+            "id": "heading-2",
+            "kind": "point",
+            "verbatim": "Future Studies",
+            "marks": null
+          },
+          {
+            "id": "heading-3",
+            "kind": "point",
+            "verbatim": "What has been learned can be applied to work in the: Home",
+            "marks": null
+          },
+          {
+            "id": "heading-4",
+            "kind": "point",
+            "verbatim": "School",
+            "marks": null
+          },
+          {
+            "id": "heading-5",
+            "kind": "point",
+            "verbatim": "Community",
+            "marks": null
+          }
+        ],
+        "tariffModel": {
+          "kind": "questionTotal",
+          "notation": "Original 2016 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            22
+          ],
+          "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2016-cl-c3d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-3",
+          "conceptId": "work-placement-evaluation",
+          "level": "common",
+          "year": 2016,
+          "section": "C",
+          "questionRef": "2016 CL Section C Q3(d)",
+          "questionText": "Write out the evaluation you completed for your work experience/work shadowing placement.",
+          "stem": "Participation in LCVP work experience/work shadowing gives you an invaluable insight into the world of work.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 9,
+          "rows": [
+            {
+              "id": "heading-1",
+              "kind": "point",
+              "verbatim": "Career Aspirations",
+              "marks": null,
+              "contextNote": "Assess the complete evaluation against the printed total of 9 marks, considering all five headings. The scheme prints “4 @ 2m (0/2)” and “1 @ 1m” without identifying which heading receives each value. All five headings remain as guidance; their individual weights are not assigned."
+            },
+            {
+              "id": "heading-2",
+              "kind": "point",
+              "verbatim": "Future Studies",
+              "marks": null
+            },
+            {
+              "id": "heading-3",
+              "kind": "point",
+              "verbatim": "What has been learned can be applied to work in the: Home",
+              "marks": null
+            },
+            {
+              "id": "heading-4",
+              "kind": "point",
+              "verbatim": "School",
+              "marks": null
+            },
+            {
+              "id": "heading-5",
+              "kind": "point",
+              "verbatim": "Community",
+              "marks": null
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": null,
+              "unprinted": true,
+              "contextNote": "The scheme prints assessment headings and marking directions but no completed response. The printed total and all marking directions above remain."
+            }
+          ],
+          "tariffModel": {
+            "kind": "questionTotal",
+            "notation": "Original 2016 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              22
+            ],
+            "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Keep the complete whole-question guidance already proposed in the earlier review, and add the fixed no-answer line after the five original guidance rows. The response is still assessed against its printed total.",
+      "scope": "whole",
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "sourceImages": [
+        "evidence/2016-paper-06.png",
+        "evidence/2016-scheme-03.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 12\n10 \n \n(d) \nWrite out the evaluation you completed for your work experience/work shadowing placement.\n \n9 marks \nEvaluation in light of: \n1. Career Aspirations \n2. Future Studies \n3. What has been learned can be applied to work in the:  Home \n4. School \n5. Community \n \n4 @ 2m (0/2) \n1 @ 1m                         \nQ.4                                                                                              \n Choco Ltd needs to recruit an Accounts Manager. The following is a job advertisement for the         \nposition. \n \n(a) \nState four ways Choco Ltd. could advertise this position. \n4  marks \n1. Newspapers \n2. Job centre/Solas Training Centers \n3. Recruitment agency \n4. On-line/Internet/Website \n5. Radio \n6. TV-Aertel \n7. Employment magazines \n8. Internal notice board/word of mouth \n9. Job Fairs \n10. Social media e.g. twitter/instagram/facebook \n \n 4 items @ 1m each \n \n \n(b) \nExplain two of the underlined words in the advertisement. \n \n \n6 marks \n \nInterpersonal skills: skills we use to communicate and interact with each other. \n \nCovering letter: a letter that accompanies a CV/explains why you should be given an interview. \n \nReferences: a letter/email/phonecall that sets out your suitability/skills/qualities/employment history/from \nprevious employer/personal contact/educational establishment/can be added to a CV \n \nPersonnel Manager: the person who is in charge of the department that deals with \nemployment/training/support etc.   \n2 @ 3m \n \n(2 + 1) \n",
+      "independentReadings": {
+        "cardId": "lcvp-2016-cl-c3d",
+        "scope": "whole",
+        "root": "whole",
+        "second": [
+          {
+            "part": 1,
+            "scope": "whole",
+            "finding": "The scheme gives evaluation headings Career Aspirations, Future Studies, Home, School and Community with printed marks, but no model evaluation.",
+            "askId": "lcvp-2016-cl-c3d",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding: SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Printed marks and criterion/fixed line; retain all directions and any quoted source fragment."
+          }
+        ]
+      },
+      "rootSha256": "8dbcb66cefabf54789c97eb897735221ed04b160961a68f27afd34c24cd2866c",
+      "secondSha256": "1ecf69e4b3063be9e3146205c5aff6432585a5f593040e1478a9c0d3fc075354",
+      "supersedes": {
+        "folder": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-whole-question",
+        "cardsSha256": "26657e4ea93f72554303f92425e92b5dbc66fcdf9e36be4f17b6d86ba2b4cc6c",
+        "requestSha256": "2b392e8c23d58475db5bc0e6f81452b9cffc9479e22fd8756b3d7b0e9d2edfb5",
+        "cardId": "lcvp-2016-cl-c3d",
+        "earlierProposedCard": {
+          "id": "lcvp-2016-cl-c3d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-3",
+          "conceptId": "work-placement-evaluation",
+          "level": "common",
+          "year": 2016,
+          "section": "C",
+          "questionRef": "2016 CL Section C Q3(d)",
+          "questionText": "Write out the evaluation you completed for your work experience/work shadowing placement.",
+          "stem": "Participation in LCVP work experience/work shadowing gives you an invaluable insight into the world of work.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 9,
+          "rows": [
+            {
+              "id": "heading-1",
+              "kind": "point",
+              "verbatim": "Career Aspirations",
+              "marks": null,
+              "contextNote": "Assess the complete evaluation against the printed total of 9 marks, considering all five headings. The scheme prints “4 @ 2m (0/2)” and “1 @ 1m” without identifying which heading receives each value. All five headings remain as guidance; their individual weights are not assigned."
+            },
+            {
+              "id": "heading-2",
+              "kind": "point",
+              "verbatim": "Future Studies",
+              "marks": null
+            },
+            {
+              "id": "heading-3",
+              "kind": "point",
+              "verbatim": "What has been learned can be applied to work in the: Home",
+              "marks": null
+            },
+            {
+              "id": "heading-4",
+              "kind": "point",
+              "verbatim": "School",
+              "marks": null
+            },
+            {
+              "id": "heading-5",
+              "kind": "point",
+              "verbatim": "Community",
+              "marks": null
+            }
+          ],
+          "tariffModel": {
+            "kind": "questionTotal",
+            "notation": "Original 2016 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              22
+            ],
+            "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        "scope": "Supersedes only this card in the pending eight-guidance review; the other six proposed changes are unchanged."
+      }
+    },
+    {
+      "before": {
+        "id": "lcvp-2018-cl-c6c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-3",
+        "conceptId": "draft-marketing-section-have-included-report",
+        "level": "common",
+        "year": 2018,
+        "section": "C",
+        "questionRef": "2018 CL Section C Q6(c)",
+        "questionText": "Draft the marketing section you would have included in your report on this activity.",
+        "stem": "Your LCVP class has been involved in carrying out an enterprise activity.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "model-1",
+            "kind": "point",
+            "verbatim": "Market research/target market",
+            "marks": null,
+            "contextNote": "Numeric scoring held. Original source lists FIVE headings, then “2 points under each heading”, “No marks for headings” and “4@2(1+1)”, with total 8. All five headings and the full task remain; confidence review only pending authoritative clarification. No choose-four rule, removed research heading, repaired total or partial allocation is inferred."
+          },
+          {
+            "id": "model-2",
+            "kind": "point",
+            "verbatim": "Product/Packaging/USP/design",
+            "marks": null
+          },
+          {
+            "id": "model-3",
+            "kind": "point",
+            "verbatim": "Price",
+            "marks": null
+          },
+          {
+            "id": "model-4",
+            "kind": "point",
+            "verbatim": "Place",
+            "marks": null
+          },
+          {
+            "id": "model-5",
+            "kind": "point",
+            "verbatim": "Promotion",
+            "marks": null
+          }
+        ],
+        "tariffModel": {
+          "kind": "questionTotal",
+          "notation": "Original 2018 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            32
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2018-cl-c6c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-3",
+          "conceptId": "draft-marketing-section-have-included-report",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q6(c)",
+          "questionText": "Draft the marketing section you would have included in your report on this activity.",
+          "stem": "Your LCVP class has been involved in carrying out an enterprise activity.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 8,
+          "rows": [
+            {
+              "id": "model-1",
+              "kind": "point",
+              "verbatim": "Market research/target market",
+              "marks": null,
+              "contextNote": "Assess the complete response against the printed total of 8 marks. The scheme lists five headings and prints “2 points under each heading”, “No marks for headings” and “4@2(1+1)”. These instructions conflict. All five headings remain as guidance; the scheme gives no unambiguous allocation across them."
+            },
+            {
+              "id": "model-2",
+              "kind": "point",
+              "verbatim": "Product/Packaging/USP/design",
+              "marks": null
+            },
+            {
+              "id": "model-3",
+              "kind": "point",
+              "verbatim": "Price",
+              "marks": null
+            },
+            {
+              "id": "model-4",
+              "kind": "point",
+              "verbatim": "Place",
+              "marks": null
+            },
+            {
+              "id": "model-5",
+              "kind": "point",
+              "verbatim": "Promotion",
+              "marks": null
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": null,
+              "unprinted": true,
+              "contextNote": "The scheme prints assessment headings and marking directions but no completed response. The printed total and all marking directions above remain."
+            }
+          ],
+          "tariffModel": {
+            "kind": "questionTotal",
+            "notation": "Original 2018 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              32
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Keep the complete whole-question guidance already proposed in the earlier review, and add the fixed no-answer line after the five original guidance rows. The response is still assessed against its printed total.",
+      "scope": "whole",
+      "paperPhysicalPages": [
+        32
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "sourceImages": [
+        "evidence/2018-paper-08.png",
+        "evidence/2018-scheme-05.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 18\n16 \n \n    \n \n \n \n  \n (d) What recommendations would you give to students planning their first LCVP class activity.                                \n \n \n9 Marks \n             \n1. \nSet realistic goals/have clear aims/so everyone is clear on what needs to be done. \n2. \nPick suitable research methods/carry out research/ get advice before making plans.  No \npoint planning for something which will not work. \n3. \nSet out a time plan in advance, make a list of all that has to be considered and completed.  \nThis means you can ask for help in good time. \n4. \nAction steps/delegate roles/make sure the correct people are in charge of the correct jobs, \nthis leads to efficient completion of tasks. \n5. \nPlan finances/resourses required for the activity. \n6. \nBe aware that it is a team event and involves everyone, this means that everyone will pull \ntogether, help those who need it to complete their task. \n7. \nHave regular meetings and stick to the time plan, this will relieve stress. \n \n                                                                                                                                      3@3m(1+1+1) \n \n \nQ.6 Your LCVP class has been involved in carrying out an enterprise activity. \n \n              \n \n(a) List three methods of generating an idea for a class project. \n \n \n3 marks \n \n1. \nBrainstorming/suggestion box/mind map/class discussion/placemats. \n2. \nAsking other students/ask teacher /family/friends.  \n3. \nResearching projects online. \n4. \nReviewing needs in school/locality/ Study hobbies/interests/look at what is on sale in the \nshops. \n5. \nAdapt competitiors ideas/Ideas from abroad. \n6. \nFinding solutions to problems. \n7. \nDo market research/survey/questionnaire \n8. \nCopy idea from a previous business. \n \n \n \n \n \n \n \n \n \n \n \n \n3@1m \n(b)    Explain what is meant by the term “marketing mix”. \n6 marks \n \nA combination of /  Product, Price, Place and Promotion / to achieve goals, sell a product/service  \n \n1m \n         /  \n4@1m  \n \n            /     \n1m \n \n \n \n(c) Draft the marketing section you would have included in your report on this activity. \n \n \n8 marks \n1. \nMarket research/target market \n2. \nProduct/Packaging/USP/design \n3. \nPrice \n4. \nPlace \n5. \nPromotion \n \n \n \n \n \n \n \n \n \n2 points under each heading \n \n \n \n \n \n \n \n \n \nNo marks for headings \n \n \n \n \n \n \n \n \n \n4@2(1+1) \n  \n \n \n",
+      "independentReadings": {
+        "cardId": "lcvp-2018-cl-c6c",
+        "scope": "whole",
+        "root": "whole",
+        "second": [
+          {
+            "part": 1,
+            "scope": "whole",
+            "finding": "Only five headings and marking directions are printed; no marketing report text or two points under any heading are supplied.",
+            "askId": "lcvp-2018-cl-c6c",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding: SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Printed marks and criterion/fixed line; retain every printed marking direction."
+          }
+        ]
+      },
+      "rootSha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+      "secondSha256": "7093570c4d86b4c917810af293b3c752812057f8683e4a3bbfa33bfa3c02ef53",
+      "supersedes": {
+        "folder": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-whole-question",
+        "cardsSha256": "26657e4ea93f72554303f92425e92b5dbc66fcdf9e36be4f17b6d86ba2b4cc6c",
+        "requestSha256": "2b392e8c23d58475db5bc0e6f81452b9cffc9479e22fd8756b3d7b0e9d2edfb5",
+        "cardId": "lcvp-2018-cl-c6c",
+        "earlierProposedCard": {
+          "id": "lcvp-2018-cl-c6c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-3",
+          "conceptId": "draft-marketing-section-have-included-report",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q6(c)",
+          "questionText": "Draft the marketing section you would have included in your report on this activity.",
+          "stem": "Your LCVP class has been involved in carrying out an enterprise activity.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 8,
+          "rows": [
+            {
+              "id": "model-1",
+              "kind": "point",
+              "verbatim": "Market research/target market",
+              "marks": null,
+              "contextNote": "Assess the complete response against the printed total of 8 marks. The scheme lists five headings and prints “2 points under each heading”, “No marks for headings” and “4@2(1+1)”. These instructions conflict. All five headings remain as guidance; the scheme gives no unambiguous allocation across them."
+            },
+            {
+              "id": "model-2",
+              "kind": "point",
+              "verbatim": "Product/Packaging/USP/design",
+              "marks": null
+            },
+            {
+              "id": "model-3",
+              "kind": "point",
+              "verbatim": "Price",
+              "marks": null
+            },
+            {
+              "id": "model-4",
+              "kind": "point",
+              "verbatim": "Place",
+              "marks": null
+            },
+            {
+              "id": "model-5",
+              "kind": "point",
+              "verbatim": "Promotion",
+              "marks": null
+            }
+          ],
+          "tariffModel": {
+            "kind": "questionTotal",
+            "notation": "Original 2018 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              32
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        "scope": "Supersedes only this card in the pending eight-guidance review; the other six proposed changes are unchanged."
+      }
+    },
+    {
+      "before": {
+        "id": "lcvp-2026-cl-b3iii",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-3",
+        "conceptId": "b3iii",
+        "level": "common",
+        "year": 2026,
+        "section": "B",
+        "questionRef": "2026 CL Section B Q3(iii)",
+        "questionText": "Construct an action plan for Slí Abhaile to set up the hostel, using relevant headings.",
+        "stem": "Slí Abhaile Michael worked for a multinational company in the IT sector as a manufacturing technician. The company underwent a restructuring process leading to large scale job losses in its Irish facility. Unfortunately, Michael lost his job and was made unemployed for the first time in his life. He found it difficult to get another job as his skillset was specific to the IT sector. With his redundancy and savings used up, Michael could no longer afford to pay his rent and was evicted. Michael found himself homeless and turned to Depaul Ireland for help and support. They gave him temporary accommodation in a hostel and helped him to secure a place on a training course allowing him to upskill. Thankfully, on completion of the course, he secured a job and managed to get permanent accommodation. He was able to rebuild his life. Remembering the friendship and support he received from Depaul Ireland, Michael found ways to give back to the charity whenever he could. He helped with fundraising campaigns and volunteered on the soup run one night a week. As part of a new job, Michael was relocated to Drumbridge, a medium size town, in the south west. Recently, Michael noticed that there were people sleeping rough in the town centre. The impact of the recent surge in homelessness on the local community has been seen economically and socially in the town. Michael soon realised there wasn’t any homeless charity providing supports in the town. He decided to help by starting a soup run and distributing personal care packs to any homeless people he encountered. It was just himself and his wife, Rita, to begin with which meant they could only help a small number of people. Through setting up a social media account showing the work that they are doing, Michael and Rita now have 20 volunteers helping out regularly, which means they can help a greater number of clients. This account has also helped them to secure sponsorship and donations. As demand for their services grew, Michael decided to set up a charity, Slí Abhaile. He contacted the Charity Regulator who advised him that the trustees of the charity (Michael and Rita) must apply for a Registered Charity number, as it is a legal requirement. Michael has decided to form a committee, ‘The Slí Abhaile Action Group’, as he has many plans for the charity. He hopes to expand the range of supports he is currently offering, including a hostel in the medium term and building social housing in the long term. The action group will need a variety of skills and expertise to help develop and execute these plans successfully.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 2,
+        "rows": [
+          {
+            "id": "action-plan-content",
+            "kind": "criterion",
+            "verbatim": "Construct an action plan",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "The source allocates 2@1m to content and explicitly states NO MARKS FOR HEADINGS. Two valid content points are claimable; selecting a heading alone earns no mark. The complete original scaffold is: Aims/Objectives | Research methods | Analysis of research | Resources | Action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none has been invented.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2026 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Slí Abhaile — complete case study",
+          "pages": [
+            9
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              12
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2026-cl-b3iii",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-3",
+          "conceptId": "b3iii",
+          "level": "common",
+          "year": 2026,
+          "section": "B",
+          "questionRef": "2026 CL Section B Q3(iii)",
+          "questionText": "Construct an action plan for Slí Abhaile to set up the hostel, using relevant headings.",
+          "stem": "Slí Abhaile Michael worked for a multinational company in the IT sector as a manufacturing technician. The company underwent a restructuring process leading to large scale job losses in its Irish facility. Unfortunately, Michael lost his job and was made unemployed for the first time in his life. He found it difficult to get another job as his skillset was specific to the IT sector. With his redundancy and savings used up, Michael could no longer afford to pay his rent and was evicted. Michael found himself homeless and turned to Depaul Ireland for help and support. They gave him temporary accommodation in a hostel and helped him to secure a place on a training course allowing him to upskill. Thankfully, on completion of the course, he secured a job and managed to get permanent accommodation. He was able to rebuild his life. Remembering the friendship and support he received from Depaul Ireland, Michael found ways to give back to the charity whenever he could. He helped with fundraising campaigns and volunteered on the soup run one night a week. As part of a new job, Michael was relocated to Drumbridge, a medium size town, in the south west. Recently, Michael noticed that there were people sleeping rough in the town centre. The impact of the recent surge in homelessness on the local community has been seen economically and socially in the town. Michael soon realised there wasn’t any homeless charity providing supports in the town. He decided to help by starting a soup run and distributing personal care packs to any homeless people he encountered. It was just himself and his wife, Rita, to begin with which meant they could only help a small number of people. Through setting up a social media account showing the work that they are doing, Michael and Rita now have 20 volunteers helping out regularly, which means they can help a greater number of clients. This account has also helped them to secure sponsorship and donations. As demand for their services grew, Michael decided to set up a charity, Slí Abhaile. He contacted the Charity Regulator who advised him that the trustees of the charity (Michael and Rita) must apply for a Registered Charity number, as it is a legal requirement. Michael has decided to form a committee, ‘The Slí Abhaile Action Group’, as he has many plans for the charity. He hopes to expand the range of supports he is currently offering, including a hostel in the medium term and building social housing in the long term. The action group will need a variety of skills and expertise to help develop and execute these plans successfully.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "action-plan-content",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Original printed criterion: Construct an action plan. The source allocates 2@1m to content and explicitly states NO MARKS FOR HEADINGS. Two valid content points are claimable; selecting a heading alone earns no mark. The complete original scaffold is: Aims/Objectives | Research methods | Analysis of research | Resources | Action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none has been invented.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ],
+              "unprinted": true
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2026 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Slí Abhaile — complete case study",
+            "pages": [
+              9
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                12
+              ],
+              "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "The scheme gives two marks for content but prints only headings and says NO MARKS FOR HEADINGS; no completed plan is printed. All existing one-mark controls are preserved.",
+      "scope": "whole",
+      "paperPhysicalPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "sourceImages": [
+        "evidence/2026-paper-03.png",
+        "evidence/2026-scheme-02.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 8\n7 \n \n(iii)    Construct an action plan for Slí Abhaile to set up the hostel, using relevant \nheadings.  \n \n \n \n \n \n \n               2@1m \n \n \nNO MARKS FOR HEADINGS \n \nAction Plan:  \n1. Aims/Objectives \n2. Research methods \n3. Analysis of research \n4. Resources  \n5. Action steps  \n6. Schedule of time \n7. Costings/finance \n8. Evaluation methods \n \n \n",
+      "independentReadings": {
+        "cardId": "lcvp-2026-cl-b3iii",
+        "scope": "whole",
+        "root": "whole",
+        "second": [
+          {
+            "part": 1,
+            "scope": "whole",
+            "finding": "Only eight plan headings are printed, with NO MARKS FOR HEADINGS. No hostel-specific plan content is supplied. Preserve all criteria,2@1 and fixed no-answer line.",
+            "askId": "lcvp-2026-cl-b3iii",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Printed marks and criterion/fixed line."
+          }
+        ]
+      },
+      "rootSha256": "5d76756b2d1263f198ff6211115bbe726b1dd577053f215a34c65f064a3f5797",
+      "secondSha256": "8d224aacf1b32bcd27cb30dc8e186ea4b75c4984f83567a450d441cf2e13655e",
+      "supersedes": null
+    }
+  ],
+  "totals": {
+    "beforeCards": 3,
+    "afterAsks": 3,
+    "beforeMarks": 19,
+    "afterMarks": 19,
+    "newCards": 0
+  }
+}

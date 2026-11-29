@@ -1,0 +1,498 @@
+{
+  "frozenAt": "2026-11-19T21:29:40.226094+00:00",
+  "reader": "Codex second worker",
+  "inputSha256": "873f73965489d4c0b51b5c418083003cba2da63ea654be70bb3cf0f44ef87854",
+  "mainPin": "dbe3664e06128076a08624fdd89a00f66cb1a6b6",
+  "exposure": "Read the supplied existing live cards and their current combined treatment before the original sources. The parent’s new boundary decisions were not opened or received. Earlier LCVP subject/source work and current R7/third-reader standards are known. This is an independent fresh source adjudication, not pristine blindness.",
+  "scope": "Exactly six supplied live combined cards; not a full subject split sweep. Excludes printed term choices and the separately pending 2016 B2(a) review.",
+  "rules": [
+    "PLAN-2026-11-18.md R7",
+    "CARD-STANDARD.md section 5",
+    "R4 for printed criteria without a model answer"
+  ],
+  "counts": {
+    "existingLiveCardsReviewed": 6,
+    "printedAsks": 12,
+    "proposedCards": 12,
+    "additionalCardsIfApproved": 6,
+    "offeredMarksBefore": 24,
+    "offeredMarksAfter": 24,
+    "wholeKept": 0
+  },
+  "items": [
+    {
+      "liveId": "lcvp-2021-cl-c2a",
+      "liveConceptId": "c2a",
+      "liveReference": "2021 CL Section C Q2(a)",
+      "liveTotal": 4,
+      "paperPhysicalPage": 21,
+      "schemePhysicalPage": 13,
+      "schemePrintedPage": 13,
+      "paperSha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+      "schemeSha256": "3ac15fb1ca2dc4c37401c3f5d9472323c51d07e04e285bd16905469efe37ca98",
+      "fullPrintedStem": "Work experience/shadowing is an important first step into the world of work.",
+      "printedCombinedTotal": 4,
+      "printedSchemeAllocations": [
+        "Name of employer/placement     2 marks",
+        "Two valid reasons     2 x 1 mark"
+      ],
+      "decision": "split into two cards under R7",
+      "reason": "Two separately labelled mandatory printed asks; the scheme explicitly allocates marks separately. The second depends on the first choice, but that context does not erase the separate assessment.",
+      "parts": [
+        {
+          "printedPart": "i",
+          "questionTextFromPaper": "Identify an employer/placement where you would like to do work experience.",
+          "marks": 2,
+          "permittedTotalMarks": [
+            0,
+            2
+          ],
+          "requiredContextBeforeReveal": "Work experience/shadowing is an important first step into the world of work.",
+          "needsChosenResponseContext": false,
+          "responseContext": "The printed stem is sufficient; no preceding answer is required.",
+          "retainExistingIdAndConcept": true,
+          "personalModelPrinted": false,
+          "fixedNoticeRequiredByR4": "The scheme prints no answer for this part."
+        },
+        {
+          "printedPart": "ii",
+          "questionTextFromPaper": "List two reasons why you chose this employer to carry out your work experience/ shadowing.",
+          "marks": 2,
+          "permittedTotalMarks": [
+            0,
+            1,
+            2
+          ],
+          "requiredContextBeforeReveal": "Work experience/shadowing is an important first step into the world of work.\n(i) Identify an employer/placement where you would like to do work experience.",
+          "needsChosenResponseContext": true,
+          "responseContext": "Both reasons must concern the same employer/placement selected in (i).",
+          "retainExistingIdAndConcept": false,
+          "personalModelPrinted": false,
+          "fixedNoticeRequiredByR4": "The scheme prints no answer for this part."
+        }
+      ],
+      "sumOfPartMarks": 4,
+      "additionalCrossPartCapPrinted": false,
+      "linkingWordsPrinted": "this employer",
+      "linkageMeaning": "Both reasons must concern the same employer/placement selected in (i).",
+      "crossCardDeductionInstruction": "No automatic zero, deduction or score dependency on the first card is printed for this pair. Preserve the contextual relationship; do not invent cross-card scoring.",
+      "controlDetail": "Keep each multi-response printed ask together: 2021(ii) two reasons, 2022(ii) three duties, 2025(i) two subjects and 2025(ii) two outlines. These are not per-response cards.",
+      "existingIdentityTreatment": "Keep the existing live ID and concept on part (i); add one identity for part (ii).",
+      "imagesActuallyViewed": [
+        "2021-main/paper-06.png",
+        "2021-main/scheme-13-full.png"
+      ],
+      "sourceLimitation": "Cached source only; no archive recheck or publication claim. General scheme introductions read separately. No UI or source-builder verification in this read-only boundary review."
+    },
+    {
+      "liveId": "lcvp-2022-cl-c2a",
+      "liveConceptId": "c2a",
+      "liveReference": "2022 CL Section C Q2(a)",
+      "liveTotal": 4,
+      "paperPhysicalPage": 21,
+      "schemePhysicalPage": 10,
+      "schemePrintedPage": 10,
+      "paperSha256": "aed2d4bfd2d92123bb891bf3d139f0e256472209385b5884811ab1e1ef729600",
+      "schemeSha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+      "fullPrintedStem": "A career investigation is useful when making a choice about your future career.",
+      "printedCombinedTotal": 4,
+      "printedSchemeAllocations": [
+        "One valid career     1 mark",
+        "Three relevant duties     3 marks (3 x 1m)"
+      ],
+      "decision": "split into two cards under R7",
+      "reason": "Two separately labelled mandatory printed asks; the scheme explicitly allocates marks separately. The second depends on the first choice, but that context does not erase the separate assessment.",
+      "parts": [
+        {
+          "printedPart": "i",
+          "questionTextFromPaper": "Name the career you would like to investigate.",
+          "marks": 1,
+          "permittedTotalMarks": [
+            0,
+            1
+          ],
+          "requiredContextBeforeReveal": "A career investigation is useful when making a choice about your future career.",
+          "needsChosenResponseContext": false,
+          "responseContext": "The printed stem is sufficient; no preceding answer is required.",
+          "retainExistingIdAndConcept": true,
+          "personalModelPrinted": false,
+          "fixedNoticeRequiredByR4": "The scheme prints no answer for this part."
+        },
+        {
+          "printedPart": "ii",
+          "questionTextFromPaper": "Outline three duties that would be involved in the above named career.",
+          "marks": 3,
+          "permittedTotalMarks": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "requiredContextBeforeReveal": "A career investigation is useful when making a choice about your future career.\n(i) Name the career you would like to investigate.",
+          "needsChosenResponseContext": true,
+          "responseContext": "All three duties concern the career selected in (i).",
+          "retainExistingIdAndConcept": false,
+          "personalModelPrinted": false,
+          "fixedNoticeRequiredByR4": "The scheme prints no answer for this part."
+        }
+      ],
+      "sumOfPartMarks": 4,
+      "additionalCrossPartCapPrinted": false,
+      "linkingWordsPrinted": "the above named career",
+      "linkageMeaning": "All three duties concern the career selected in (i).",
+      "crossCardDeductionInstruction": "No automatic zero, deduction or score dependency on the first card is printed for this pair. Preserve the contextual relationship; do not invent cross-card scoring.",
+      "controlDetail": "Keep each multi-response printed ask together: 2021(ii) two reasons, 2022(ii) three duties, 2025(i) two subjects and 2025(ii) two outlines. These are not per-response cards.",
+      "existingIdentityTreatment": "Keep the existing live ID and concept on part (i); add one identity for part (ii).",
+      "imagesActuallyViewed": [
+        "2022-main/paper-06.png",
+        "2022-main/scheme-03.png"
+      ],
+      "sourceLimitation": "Cached source only; no archive recheck or publication claim. General scheme introductions read separately. No UI or source-builder verification in this read-only boundary review."
+    },
+    {
+      "liveId": "lcvp-2024-cl-c2a",
+      "liveConceptId": "c2a",
+      "liveReference": "2024 CL Section C Q2(a)",
+      "liveTotal": 4,
+      "paperPhysicalPage": 19,
+      "schemePhysicalPage": 7,
+      "schemePrintedPage": 6,
+      "paperSha256": "59764baea4b1a88cfbe2be04276a3be6b21ff324ae113ec6da6bf1c4e9fecf74",
+      "schemeSha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "fullPrintedStem": "Your Link Modules class is organising a visit in from a business enterprise.",
+      "printedCombinedTotal": 4,
+      "printedSchemeAllocations": [
+        "Name of any business     2 mark (0/2)",
+        "Any valid reason     2 marks (0/2)"
+      ],
+      "decision": "split into two cards under R7",
+      "reason": "Two separately labelled mandatory printed asks; the scheme explicitly allocates marks separately. The second depends on the first choice, but that context does not erase the separate assessment.",
+      "parts": [
+        {
+          "printedPart": "i",
+          "questionTextFromPaper": "Name the business enterprise you invited to your school.",
+          "marks": 2,
+          "permittedTotalMarks": [
+            0,
+            2
+          ],
+          "requiredContextBeforeReveal": "Your Link Modules class is organising a visit in from a business enterprise.",
+          "needsChosenResponseContext": false,
+          "responseContext": "The printed stem is sufficient; no preceding answer is required.",
+          "retainExistingIdAndConcept": true,
+          "personalModelPrinted": false,
+          "fixedNoticeRequiredByR4": "The scheme prints no answer for this part."
+        },
+        {
+          "printedPart": "ii",
+          "questionTextFromPaper": "Explain why you chose to invite this business to your school.",
+          "marks": 2,
+          "permittedTotalMarks": [
+            0,
+            2
+          ],
+          "requiredContextBeforeReveal": "Your Link Modules class is organising a visit in from a business enterprise.\n(i) Name the business enterprise you invited to your school.",
+          "needsChosenResponseContext": true,
+          "responseContext": "The reason concerns the same business enterprise invited to school in (i).",
+          "retainExistingIdAndConcept": false,
+          "personalModelPrinted": false,
+          "fixedNoticeRequiredByR4": "The scheme prints no answer for this part."
+        }
+      ],
+      "sumOfPartMarks": 4,
+      "additionalCrossPartCapPrinted": false,
+      "linkingWordsPrinted": "this business",
+      "linkageMeaning": "The reason concerns the same business enterprise invited to school in (i).",
+      "crossCardDeductionInstruction": "No automatic zero, deduction or score dependency on the first card is printed for this pair. Preserve the contextual relationship; do not invent cross-card scoring.",
+      "controlDetail": "Keep each multi-response printed ask together: 2021(ii) two reasons, 2022(ii) three duties, 2025(i) two subjects and 2025(ii) two outlines. These are not per-response cards.",
+      "existingIdentityTreatment": "Keep the existing live ID and concept on part (i); add one identity for part (ii).",
+      "imagesActuallyViewed": [
+        "2024-main/paper-05.png",
+        "2024-main/scheme-02.png"
+      ],
+      "sourceLimitation": "Cached source only; no archive recheck or publication claim. General scheme introductions read separately. No UI or source-builder verification in this read-only boundary review."
+    },
+    {
+      "liveId": "lcvp-2024-cl-c7aii",
+      "liveConceptId": "brief-overview-role-activity",
+      "liveReference": "2024 CL Section C Q7(a)",
+      "liveTotal": 4,
+      "paperPhysicalPage": 34,
+      "schemePhysicalPage": 15,
+      "schemePrintedPage": 14,
+      "paperSha256": "59764baea4b1a88cfbe2be04276a3be6b21ff324ae113ec6da6bf1c4e9fecf74",
+      "schemeSha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "fullPrintedStem": "Teamwork is an important part of any enterprise.",
+      "printedCombinedTotal": 4,
+      "printedSchemeAllocations": [
+        "4 marks 2@2m (0/2)",
+        "Name of the activity     2 marks (0/2)",
+        "Brief explanation of the role     2 marks (0/2)"
+      ],
+      "decision": "split into two cards under R7",
+      "reason": "Two separately labelled mandatory printed asks; the scheme explicitly allocates marks separately. The second depends on the first choice, but that context does not erase the separate assessment.",
+      "parts": [
+        {
+          "printedPart": "i",
+          "questionTextFromPaper": "Name one LCVP team activity in which you participated.",
+          "marks": 2,
+          "permittedTotalMarks": [
+            0,
+            2
+          ],
+          "requiredContextBeforeReveal": "Teamwork is an important part of any enterprise.",
+          "needsChosenResponseContext": false,
+          "responseContext": "The printed stem is sufficient; no preceding answer is required.",
+          "retainExistingIdAndConcept": false,
+          "personalModelPrinted": false,
+          "fixedNoticeRequiredByR4": "The scheme prints no answer for this part."
+        },
+        {
+          "printedPart": "ii",
+          "questionTextFromPaper": "Give a brief overview of your role in this activity.",
+          "marks": 2,
+          "permittedTotalMarks": [
+            0,
+            2
+          ],
+          "requiredContextBeforeReveal": "Teamwork is an important part of any enterprise.\n(i) Name one LCVP team activity in which you participated.",
+          "needsChosenResponseContext": true,
+          "responseContext": "The student’s role must be in the same LCVP team activity selected in (i).",
+          "retainExistingIdAndConcept": true,
+          "personalModelPrinted": false,
+          "fixedNoticeRequiredByR4": "The scheme prints no answer for this part."
+        }
+      ],
+      "sumOfPartMarks": 4,
+      "additionalCrossPartCapPrinted": false,
+      "linkingWordsPrinted": "this activity",
+      "linkageMeaning": "The student’s role must be in the same LCVP team activity selected in (i).",
+      "crossCardDeductionInstruction": "No automatic zero, deduction or score dependency on the first card is printed for this pair. Preserve the contextual relationship; do not invent cross-card scoring.",
+      "controlDetail": "Keep each multi-response printed ask together: 2021(ii) two reasons, 2022(ii) three duties, 2025(i) two subjects and 2025(ii) two outlines. These are not per-response cards.",
+      "existingIdentityTreatment": "Keep lcvp-2024-cl-c7aii and concept brief-overview-role-activity on part (ii), whose role task matches the established identity. The existing combined reference Q7(a) is not evidence that the ID belongs on the activity-name part. Add a separate identity for (i), without renaming or deleting the live one.",
+      "imagesActuallyViewed": [
+        "2024-main/paper-09.png",
+        "2024-main/scheme-04.png"
+      ],
+      "sourceLimitation": "Cached source only; no archive recheck or publication claim. General scheme introductions read separately. No UI or source-builder verification in this read-only boundary review."
+    },
+    {
+      "liveId": "lcvp-2025-cl-c2a",
+      "liveConceptId": "c2a",
+      "liveReference": "2025 CL Section C Q2(a)",
+      "liveTotal": 4,
+      "paperPhysicalPage": 19,
+      "schemePhysicalPage": 10,
+      "schemePrintedPage": 9,
+      "paperSha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+      "schemeSha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+      "fullPrintedStem": "You have been asked to complete an investigation on a career of your choice.",
+      "printedCombinedTotal": 4,
+      "printedSchemeAllocations": [
+        "(i) Two subjects     2 marks     2@1m",
+        "(ii) Outline     2 marks     2@1m"
+      ],
+      "decision": "split into two cards under R7",
+      "reason": "Two separately labelled mandatory printed asks; the scheme explicitly allocates marks separately. The second depends on the first choice, but that context does not erase the separate assessment.",
+      "parts": [
+        {
+          "printedPart": "i",
+          "questionTextFromPaper": "Name two Leaving Certificate subjects you are studying.",
+          "marks": 2,
+          "permittedTotalMarks": [
+            0,
+            1,
+            2
+          ],
+          "requiredContextBeforeReveal": "You have been asked to complete an investigation on a career of your choice.",
+          "needsChosenResponseContext": false,
+          "responseContext": "The printed stem is sufficient; no preceding answer is required.",
+          "retainExistingIdAndConcept": true,
+          "personalModelPrinted": false,
+          "fixedNoticeRequiredByR4": "The scheme prints no answer for this part."
+        },
+        {
+          "printedPart": "ii",
+          "questionTextFromPaper": "Outline how these subjects have helped in completing your work experience.",
+          "marks": 2,
+          "permittedTotalMarks": [
+            0,
+            1,
+            2
+          ],
+          "requiredContextBeforeReveal": "You have been asked to complete an investigation on a career of your choice.\n(i) Name two Leaving Certificate subjects you are studying.",
+          "needsChosenResponseContext": true,
+          "responseContext": "The two one-mark outlines refer to the two Leaving Certificate subjects named in (i), in relation to the student’s work experience.",
+          "retainExistingIdAndConcept": false,
+          "personalModelPrinted": false,
+          "fixedNoticeRequiredByR4": "The scheme prints no answer for this part."
+        }
+      ],
+      "sumOfPartMarks": 4,
+      "additionalCrossPartCapPrinted": false,
+      "linkingWordsPrinted": "these subjects",
+      "linkageMeaning": "The two one-mark outlines refer to the two Leaving Certificate subjects named in (i), in relation to the student’s work experience.",
+      "crossCardDeductionInstruction": "No automatic zero, deduction or score dependency on the first card is printed for this pair. Preserve the contextual relationship; do not invent cross-card scoring.",
+      "controlDetail": "Keep each multi-response printed ask together: 2021(ii) two reasons, 2022(ii) three duties, 2025(i) two subjects and 2025(ii) two outlines. These are not per-response cards.",
+      "existingIdentityTreatment": "Keep the existing live ID and concept on part (i); add one identity for part (ii).",
+      "imagesActuallyViewed": [
+        "2025-main/paper-05.png",
+        "2025-main/scheme-03.png"
+      ],
+      "sourceLimitation": "Cached source only; no archive recheck or publication claim. General scheme introductions read separately. No UI or source-builder verification in this read-only boundary review."
+    },
+    {
+      "liveId": "lcvp-2026-cl-c5a",
+      "liveConceptId": "c5a",
+      "liveReference": "2026 CL Section C Q5(a)",
+      "liveTotal": 4,
+      "paperPhysicalPage": 28,
+      "schemePhysicalPage": 16,
+      "schemePrintedPage": 15,
+      "paperSha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+      "schemeSha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+      "fullPrintedStem": "Career Investigation.",
+      "printedCombinedTotal": 4,
+      "printedSchemeAllocations": [
+        "Any career mentioned     (0/2m)",
+        "One valid qualification/training     (0/2m)"
+      ],
+      "decision": "split into two cards under R7",
+      "reason": "Two separately labelled mandatory printed asks; the scheme explicitly allocates marks separately. The second depends on the first choice, but that context does not erase the separate assessment.",
+      "parts": [
+        {
+          "printedPart": "i",
+          "questionTextFromPaper": "What job would you like to do when you leave school?",
+          "marks": 2,
+          "permittedTotalMarks": [
+            0,
+            2
+          ],
+          "requiredContextBeforeReveal": "Career Investigation.",
+          "needsChosenResponseContext": false,
+          "responseContext": "The printed stem is sufficient; no preceding answer is required.",
+          "retainExistingIdAndConcept": true,
+          "personalModelPrinted": false,
+          "fixedNoticeRequiredByR4": "The scheme prints no answer for this part."
+        },
+        {
+          "printedPart": "ii",
+          "questionTextFromPaper": "What qualification would help you to achieve this career?",
+          "marks": 2,
+          "permittedTotalMarks": [
+            0,
+            2
+          ],
+          "requiredContextBeforeReveal": "Career Investigation.\n(i) What job would you like to do when you leave school?",
+          "needsChosenResponseContext": true,
+          "responseContext": "The qualification/training in (ii) must help achieve the career/job selected in (i).",
+          "retainExistingIdAndConcept": false,
+          "personalModelPrinted": false,
+          "fixedNoticeRequiredByR4": "The scheme prints no answer for this part."
+        }
+      ],
+      "sumOfPartMarks": 4,
+      "additionalCrossPartCapPrinted": false,
+      "linkingWordsPrinted": "this career",
+      "linkageMeaning": "The qualification/training in (ii) must help achieve the career/job selected in (i).",
+      "crossCardDeductionInstruction": "No automatic zero, deduction or score dependency on the first card is printed for this pair. Preserve the contextual relationship; do not invent cross-card scoring.",
+      "controlDetail": "Keep each multi-response printed ask together: 2021(ii) two reasons, 2022(ii) three duties, 2025(i) two subjects and 2025(ii) two outlines. These are not per-response cards.",
+      "existingIdentityTreatment": "Keep the existing live ID and concept on part (i); add one identity for part (ii).",
+      "imagesActuallyViewed": [
+        "2026-main/paper-07.png",
+        "2026-main/scheme-04.png"
+      ],
+      "sourceLimitation": "Cached source only; no archive recheck or publication claim. General scheme introductions read separately. No UI or source-builder verification in this read-only boundary review."
+    }
+  ],
+  "images": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2021-main/paper-06.png",
+      "copy": "second-reader-evidence/2021-main/paper-06.png",
+      "sha256": "0ec4636fbf5bb1710536ea32bfbecff3005b9f038fdedc7d7ef5afd6f63b788b",
+      "actuallyViewed": true,
+      "renderedNow": false
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2021-main/scheme-13-full.png",
+      "copy": "second-reader-evidence/2021-main/scheme-13-full.png",
+      "sha256": "b02175cb4aadcb6f0a69685a2f904bab4f8a24689c32b698609dfb7932876300",
+      "actuallyViewed": true,
+      "renderedNow": false
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2022-main/paper-06.png",
+      "copy": "second-reader-evidence/2022-main/paper-06.png",
+      "sha256": "f6acac1a2f50593eaad3ff93e203423f5520ccdd20804f424aeef52ecd685dc1",
+      "actuallyViewed": true,
+      "renderedNow": false
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2022-main/scheme-03.png",
+      "copy": "second-reader-evidence/2022-main/scheme-03.png",
+      "sha256": "4d11981e061d105dcfb24b2f5f74224fe400f8b0607436e0a67956e7a8ab7b13",
+      "actuallyViewed": true,
+      "renderedNow": false
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-05.png",
+      "copy": "second-reader-evidence/2024-main/paper-05.png",
+      "sha256": "e495eed3c6cad62e2d4fda289161ad0a380848844e4ff7f2c8c1238c5a7014ca",
+      "actuallyViewed": true,
+      "renderedNow": false
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-09.png",
+      "copy": "second-reader-evidence/2024-main/paper-09.png",
+      "sha256": "078c71f17d5ee098a2ac217620275d9ee3b423d4c1222b0e83b1ed940e5c65f7",
+      "actuallyViewed": true,
+      "renderedNow": false
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/scheme-02.png",
+      "copy": "second-reader-evidence/2024-main/scheme-02.png",
+      "sha256": "b461f516f59264a730de56813f5ca40507cdbca036417b5028fb58a8e61137b0",
+      "actuallyViewed": true,
+      "renderedNow": false
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/scheme-04.png",
+      "copy": "second-reader-evidence/2024-main/scheme-04.png",
+      "sha256": "61198c0af021015aa7a190a2fd43325da102586a0671c30763e0215bfcc071f6",
+      "actuallyViewed": true,
+      "renderedNow": false
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2025-main/paper-05.png",
+      "copy": "second-reader-evidence/2025-main/paper-05.png",
+      "sha256": "75da5879355c7ceab212afca4b26a8671ef26f8c697fc3d610a74fa7ad3aba48",
+      "actuallyViewed": true,
+      "renderedNow": false
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2025-main/scheme-03.png",
+      "copy": "second-reader-evidence/2025-main/scheme-03.png",
+      "sha256": "c12ed915bec330731d18144ed68081e4a03bca72b4925337476d70cbe73761cb",
+      "actuallyViewed": true,
+      "renderedNow": false
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-07.png",
+      "copy": "second-reader-evidence/2026-main/paper-07.png",
+      "sha256": "9e1426734470425f074124426d385abea2a29ef59d1ab77848f7262dde2be04a",
+      "actuallyViewed": true,
+      "renderedNow": false
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/scheme-04.png",
+      "copy": "second-reader-evidence/2026-main/scheme-04.png",
+      "sha256": "7b6005ddf39d32e252ec7de8feb59ed878ec3159f52bc1ff8c039263ebfceee3",
+      "actuallyViewed": true,
+      "renderedNow": false
+    }
+  ],
+  "liveMutation": false,
+  "approvalRequestSent": false,
+  "heavyRunOrRenderingOrSECRequest": false,
+  "furtherWork": "Parent compares its independent reading, prepares exact authored before/after proposals and obtains Alex approval before changing live cards. All twelve no-model notices require retained original-source evidence under the current archive-blocked workflow."
+}

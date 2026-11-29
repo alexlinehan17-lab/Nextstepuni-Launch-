@@ -1,0 +1,991 @@
+{
+  "checkedAt": "2026-11-29T15:57:28.897Z",
+  "branchHead": "f49e18439d19c0f9734e167cbbcab2dc90c43566",
+  "observedMain": "e076bf0a6de1cc50a29fcf2a186b54e8586cfaf5",
+  "builderSha256": "68ee57664a107babbc8f5b7188c420ac6c55da0c70e6a463780f7aec4c2572cf",
+  "predicateSha256": "8a9f61b2bb357920a5aa3922c26ee5c75c75c02a78f5272ad92bdb04889f51e1",
+  "typesSha256": "14270a4a7ac3f2d28c89e7b33eca565f6d033ba8e3d6a7f98fcbee694cee94db",
+  "scope": "Current small pure predicate and source-label matching only. No full generator or browser run; no application or shared-code changes.",
+  "checkedApprovedAsks": 128,
+  "currentInvalidPartsCards": 16,
+  "singletonRows": 44,
+  "proposedMinimumOneInvalidPartsCards": 0,
+  "results": [
+    {
+      "id": "lcvp-2025-cl-c2d-2",
+      "totalMarks": 3,
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedMinimumOnePartsFault": null,
+      "singletonRows": [
+        {
+          "id": "profile-1",
+          "partId": "component-3",
+          "rowLabel": "Reason",
+          "partLabel": "Reason",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-2",
+          "partId": "component-3",
+          "rowLabel": "Reason",
+          "partLabel": "Reason",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-3",
+          "partId": "component-3",
+          "rowLabel": "Reason",
+          "partLabel": "Reason",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2025-cl-c4d",
+      "totalMarks": 3,
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedMinimumOnePartsFault": null,
+      "singletonRows": [
+        {
+          "id": "profile-1",
+          "partId": "component-1",
+          "rowLabel": "Challenge description",
+          "partLabel": "Challenge description",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-2",
+          "partId": "component-1",
+          "rowLabel": "Challenge description",
+          "partLabel": "Challenge description",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-3",
+          "partId": "component-1",
+          "rowLabel": "Challenge description",
+          "partLabel": "Challenge description",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2025-cl-c4d-2",
+      "totalMarks": 6,
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedMinimumOnePartsFault": null,
+      "singletonRows": [
+        {
+          "id": "profile-1",
+          "partId": "component-2",
+          "rowLabel": "Way(s) to overcome",
+          "partLabel": "Way(s) to overcome",
+          "rowMarks": 2,
+          "partMarks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ],
+          "partPermittedMarks": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "profile-2",
+          "partId": "component-2",
+          "rowLabel": "Way(s) to overcome",
+          "partLabel": "Way(s) to overcome",
+          "rowMarks": 2,
+          "partMarks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ],
+          "partPermittedMarks": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "profile-3",
+          "partId": "component-2",
+          "rowLabel": "Way(s) to overcome",
+          "partLabel": "Way(s) to overcome",
+          "rowMarks": 2,
+          "partMarks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ],
+          "partPermittedMarks": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2026-cl-c2c",
+      "totalMarks": 3,
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedMinimumOnePartsFault": null,
+      "singletonRows": [
+        {
+          "id": "barrier-1",
+          "partId": "name",
+          "rowLabel": "Name of barrier",
+          "partLabel": "Name of barrier",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "barrier-2",
+          "partId": "name",
+          "rowLabel": "Name of barrier",
+          "partLabel": "Name of barrier",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "barrier-3",
+          "partId": "name",
+          "rowLabel": "Name of barrier",
+          "partLabel": "Name of barrier",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2026-cl-c2c-2",
+      "totalMarks": 6,
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedMinimumOnePartsFault": null,
+      "singletonRows": [
+        {
+          "id": "barrier-1",
+          "partId": "overcome",
+          "rowLabel": "Description of how to overcome",
+          "partLabel": "Description of how to overcome",
+          "rowMarks": 2,
+          "partMarks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ],
+          "partPermittedMarks": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "barrier-2",
+          "partId": "overcome",
+          "rowLabel": "Description of how to overcome",
+          "partLabel": "Description of how to overcome",
+          "rowMarks": 2,
+          "partMarks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ],
+          "partPermittedMarks": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "barrier-3",
+          "partId": "overcome",
+          "rowLabel": "Description of how to overcome",
+          "partLabel": "Description of how to overcome",
+          "rowMarks": 2,
+          "partMarks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ],
+          "partPermittedMarks": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2023-cl-b3i",
+      "totalMarks": 2,
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedMinimumOnePartsFault": null,
+      "singletonRows": [
+        {
+          "id": "research-1",
+          "partId": "type",
+          "rowLabel": "Primary/Field",
+          "partLabel": "type",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "research-2",
+          "partId": "type",
+          "rowLabel": "Secondary/Desk",
+          "partLabel": "type",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2023-cl-b3i-2",
+      "totalMarks": 2,
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedMinimumOnePartsFault": null,
+      "singletonRows": [
+        {
+          "id": "research-1",
+          "partId": "example",
+          "rowLabel": "Primary/Field",
+          "partLabel": "example",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "research-2",
+          "partId": "example",
+          "rowLabel": "Secondary/Desk",
+          "partLabel": "example",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2024-cl-c2d-2",
+      "totalMarks": 3,
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedMinimumOnePartsFault": null,
+      "singletonRows": [
+        {
+          "id": "profile-1",
+          "partId": "component-3",
+          "rowLabel": "Reason method chosen",
+          "partLabel": "Reason method chosen",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-2",
+          "partId": "component-3",
+          "rowLabel": "Reason method chosen",
+          "partLabel": "Reason method chosen",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-3",
+          "partId": "component-3",
+          "rowLabel": "Reason method chosen",
+          "partLabel": "Reason method chosen",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2024-cl-c3d",
+      "totalMarks": 3,
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedMinimumOnePartsFault": null,
+      "singletonRows": [
+        {
+          "id": "profile-1",
+          "partId": "component-1",
+          "rowLabel": "Challenge/Issue",
+          "partLabel": "Challenge/Issue",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-2",
+          "partId": "component-1",
+          "rowLabel": "Challenge/Issue",
+          "partLabel": "Challenge/Issue",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-3",
+          "partId": "component-1",
+          "rowLabel": "Challenge/Issue",
+          "partLabel": "Challenge/Issue",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2024-cl-c5c",
+      "totalMarks": 3,
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedMinimumOnePartsFault": null,
+      "singletonRows": [
+        {
+          "id": "profile-1",
+          "partId": "component-1",
+          "rowLabel": "Resource",
+          "partLabel": "Resource",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-2",
+          "partId": "component-1",
+          "rowLabel": "Resource",
+          "partLabel": "Resource",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-3",
+          "partId": "component-1",
+          "rowLabel": "Resource",
+          "partLabel": "Resource",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2024-cl-c5c-2",
+      "totalMarks": 3,
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedMinimumOnePartsFault": null,
+      "singletonRows": [
+        {
+          "id": "profile-1",
+          "partId": "component-2",
+          "rowLabel": "Why needed",
+          "partLabel": "Why needed",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-2",
+          "partId": "component-2",
+          "rowLabel": "Why needed",
+          "partLabel": "Why needed",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-3",
+          "partId": "component-2",
+          "rowLabel": "Why needed",
+          "partLabel": "Why needed",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2019-cl-c5d",
+      "totalMarks": 3,
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedMinimumOnePartsFault": null,
+      "singletonRows": [
+        {
+          "id": "profile-1",
+          "partId": "component-1",
+          "rowLabel": "challenge",
+          "partLabel": "challenge",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-2",
+          "partId": "component-1",
+          "rowLabel": "challenge",
+          "partLabel": "challenge",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-3",
+          "partId": "component-1",
+          "rowLabel": "challenge",
+          "partLabel": "challenge",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2022-cl-c5d",
+      "totalMarks": 6,
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedMinimumOnePartsFault": null,
+      "singletonRows": [
+        {
+          "id": "profile-1",
+          "partId": "component-1",
+          "rowLabel": "Challenge",
+          "partLabel": "Challenge",
+          "rowMarks": 2,
+          "partMarks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ],
+          "partPermittedMarks": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "profile-2",
+          "partId": "component-1",
+          "rowLabel": "Challenge",
+          "partLabel": "Challenge",
+          "rowMarks": 2,
+          "partMarks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ],
+          "partPermittedMarks": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "profile-3",
+          "partId": "component-1",
+          "rowLabel": "Challenge",
+          "partLabel": "Challenge",
+          "rowMarks": 2,
+          "partMarks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ],
+          "partPermittedMarks": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2022-cl-c5d-2",
+      "totalMarks": 3,
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedMinimumOnePartsFault": null,
+      "singletonRows": [
+        {
+          "id": "profile-1",
+          "partId": "component-2",
+          "rowLabel": "way to overcome",
+          "partLabel": "way to overcome",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-2",
+          "partId": "component-2",
+          "rowLabel": "way to overcome",
+          "partLabel": "way to overcome",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-3",
+          "partId": "component-2",
+          "rowLabel": "way to overcome",
+          "partLabel": "way to overcome",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2018-cl-c1c",
+      "totalMarks": 2,
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedMinimumOnePartsFault": null,
+      "singletonRows": [
+        {
+          "id": "profile-1",
+          "partId": "component-1",
+          "rowLabel": "Name of agency",
+          "partLabel": "Name of agency",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "profile-2",
+          "partId": "component-1",
+          "rowLabel": "Name of agency",
+          "partLabel": "Name of agency",
+          "rowMarks": 1,
+          "partMarks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ],
+          "partPermittedMarks": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2018-cl-c1c-2",
+      "totalMarks": 6,
+      "currentPartsFault": "invalid criterion row parts",
+      "proposedMinimumOnePartsFault": null,
+      "singletonRows": [
+        {
+          "id": "profile-1",
+          "partId": "component-2",
+          "rowLabel": "Type of support",
+          "partLabel": "Type of support",
+          "rowMarks": 3,
+          "partMarks": 3,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "partPermittedMarks": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "profile-2",
+          "partId": "component-2",
+          "rowLabel": "Type of support",
+          "partLabel": "Type of support",
+          "rowMarks": 3,
+          "partMarks": 3,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "partPermittedMarks": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "sourceLabelDraftChecks": [
+    {
+      "id": "lcvp-2023-cl-c4d",
+      "approvedClaims": [
+        {
+          "id": "profile-1",
+          "claim": "Method + Explanation of Method",
+          "matches": false
+        },
+        {
+          "id": "profile-2",
+          "claim": "Method + Explanation of Method",
+          "matches": false
+        },
+        {
+          "id": "profile-3",
+          "claim": "Method + Explanation of Method",
+          "matches": false
+        }
+      ],
+      "draftClaims": [
+        {
+          "id": "profile-1",
+          "claim": "Method",
+          "matches": true
+        },
+        {
+          "id": "profile-2",
+          "claim": "Method",
+          "matches": true
+        },
+        {
+          "id": "profile-3",
+          "claim": "Method",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2024-cl-c3d-2",
+      "approvedClaims": [
+        {
+          "id": "profile-1",
+          "claim": "First way to overcome + Second way to overcome",
+          "matches": false
+        },
+        {
+          "id": "profile-2",
+          "claim": "First way to overcome + Second way to overcome",
+          "matches": false
+        },
+        {
+          "id": "profile-3",
+          "claim": "First way to overcome + Second way to overcome",
+          "matches": false
+        }
+      ],
+      "draftClaims": [
+        {
+          "id": "profile-1",
+          "claim": "2 ways to overcome",
+          "matches": true
+        },
+        {
+          "id": "profile-2",
+          "claim": "2 ways to overcome",
+          "matches": true
+        },
+        {
+          "id": "profile-3",
+          "claim": "2 ways to overcome",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2022-cl-c7c-2",
+      "approvedClaims": [
+        {
+          "id": "responses",
+          "claim": "Four matching reasons",
+          "matches": false
+        }
+      ],
+      "draftClaims": [
+        {
+          "id": "responses",
+          "claim": "Four valid points",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "lcvp-2018-cl-c2d",
+      "approvedClaims": [
+        {
+          "id": "evaluation",
+          "claim": "Describe how your work experience/shadowing has influenced you in your choice of career.",
+          "matches": false
+        }
+      ],
+      "draftClaims": [
+        {
+          "id": "evaluation",
+          "claim": "Describe how the work experience/shadowing has influenced you in your choice of career.",
+          "matches": true
+        }
+      ]
+    }
+  ],
+  "proposedRuleApplied": false,
+  "sourceLabelDraftsApplied": false,
+  "limitations": [
+    "Allowing one part requires coordinator ownership, regression checks and current UI review.",
+    "Flattening a part changes control labels and claim keys; it is not a neutral data repair.",
+    "Live answer-row wording fixes follow the 20 November standing ruling and need the coordinator list review, not another Alex permission request.",
+    "The preserved four-card drafts are not the effective approved payloads."
+  ]
+}

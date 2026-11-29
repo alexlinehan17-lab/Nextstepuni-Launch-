@@ -1,0 +1,26 @@
+{
+  "at": "2026-11-20T11:45:41.091272+00:00",
+  "scope": "Current source-review status, preserving the earlier preparation and audit unchanged.",
+  "proposalSha256": "336cf5e24694b17a242b1ebd264fecd2a0cf70cdd92b0e57797078ccb0f7eae8",
+  "cardsSha256": "8b8c3b32daedad6f42f1a6a05bdc02af7fd6934277b2727a2e08f24ff5023fa4",
+  "exactSecondReaderAudit": {
+    "path": "second-reader-exact-audit.json",
+    "sha256": "5ff89cf08497a9c80fc8dc6b9901ec60067aa1dac4f728293810504af1629d00"
+  },
+  "generator": {
+    "path": "generator-isolation/run-20261120T113240Z-e15ced6f/result.json",
+    "sha256": "f4e92fbd039932928c58ba6e283c5091b92965c9021a2b5e39a82bef0178e34c",
+    "success": true,
+    "asks": 3,
+    "marks": 19
+  },
+  "pending": [
+    "Alex approval under the live-card stop rule",
+    "Fresh SEC archive check after the shared block lifts",
+    "Coordinator-owned whole-question hold and informational-notice interaction fixes",
+    "Current application/source-opening/Atlas checks and release by coordinator"
+  ],
+  "noAdditionalSection3InterpretationApprovalRequired": true,
+  "applicationReady": false,
+  "applied": false
+}

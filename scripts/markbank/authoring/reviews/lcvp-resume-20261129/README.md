@@ -18,4 +18,4 @@ The four older June papers total **181 asks counted**, compared with 183 cards i
 
 All six pending sitting source recounts are preserved: **281 asks counted**. This equals the old combined draft total only because the 2011 minus-two and proposed 2023 deferred plus-two cancel; the per-paper differences must be resolved explicitly. These records add no runtime cards.
 
-The full subject denominator is not yet recounted. Remaining preparation: the approved 2015–2026 corrections. Russian remains the first release priority. See each JSON record for source hashes, exact counts and limits.
+The full subject denominator is not yet recounted. The approved 2015–2026 correction inputs are preserved in `approved-inputs/`: 81 existing cards becoming 128 asks, with the same 482 marks. All before-cards match current main. Sixteen approved asks still fail the builder's minimum-two-parts rule; four source-backed row-label drafts need coordinator list review under the standing ruling. No approved payload or application card was changed. Russian remains the first release priority. See each JSON record for source hashes, exact counts and limits.

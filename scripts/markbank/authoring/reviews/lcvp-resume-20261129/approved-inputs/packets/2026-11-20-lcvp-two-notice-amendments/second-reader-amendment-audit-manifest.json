@@ -1,0 +1,27 @@
+{
+  "signedBy": "Codex /root/russian_independent_review",
+  "at": "2026-11-20T10:26:26.320960+00:00",
+  "files": [
+    {
+      "path": "audit-second-reader.py",
+      "bytes": 9354,
+      "sha256": "533c1e1b02fbe02b791a364fceb1176c2b79b5d1825022773f056dfd04789b2b"
+    },
+    {
+      "path": "second-reader-exact-amendment-audit.json",
+      "bytes": 8178,
+      "sha256": "3e450bb56b2b8695c03d030f948d9cdb895d61df04c63f8024e4a9971bc01371"
+    },
+    {
+      "path": "SECOND-READER-EXACT-AMENDMENT-AUDIT.md",
+      "bytes": 2394,
+      "sha256": "aa560039c4b0c792646c9e536dde22462daa3579c29a440030b6605e0264862b"
+    }
+  ],
+  "immutableInputs": {
+    "proposal.json": "0e24c184b623e9957e985bf8cc12959dee318d35054fc99d291d0a52e394ddfd",
+    "proposed-cards.json": "60f8e48f343ada070377df13d792f4623ed15cbf7375f305eebafb58b135556b",
+    "proposed-filings.json": "8260b779306d7c5537745fbce6711bc1ca93ead19f017aa3cae5d80b4e668bcf",
+    "validation.json": "14ab80a4b2785fa60b264f2cac3b2e63b78002a4e8ca525f5a15304260593d16"
+  }
+}

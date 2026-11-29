@@ -1,0 +1,2828 @@
+{
+  "year": 2025,
+  "scope": "Approved correction subset only; not the whole sitting denominator.",
+  "beforeCards": 9,
+  "resultingAsks": 13,
+  "sameMarks": 56,
+  "pairs": [
+    {
+      "packet": "2026-11-19-lcvp-live-linked-parts",
+      "before": {
+        "id": "lcvp-2025-cl-c2a",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "c2a",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q2(a)",
+        "questionText": "(i) Name two Leaving Certificate subjects you are studying. (ii) Outline how these subjects have helped in completing your work experience.",
+        "stem": "You have been asked to complete an investigation on a career of your choice.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "profile-1",
+            "kind": "criterion",
+            "verbatim": "Subject",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Two different Leaving Certificate subjects you study; each subject name earns 1 mark and its matching outline of how it helped YOUR work experience earns 1 mark. Original allocation: (i) Two subjects 2 marks 2@1m (ii) Outline 2 marks 2@1m. No prescribed subject pair or model personal response is printed.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Subject",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Outline for this subject",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-2",
+            "kind": "criterion",
+            "verbatim": "Subject",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Subject",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Outline for this subject",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            19
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2025-cl-c2a",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c2a",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q2(a)(i)",
+          "questionText": "(i) Name two Leaving Certificate subjects you are studying.",
+          "stem": "You have been asked to complete an investigation on a career of your choice.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Printed criterion: Two subjects. Printed allocation: (i) Two subjects     2 marks     2@1m. The source gives marking criteria but no personal answer. No personal example is supplied.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2025 allocation for printed part (i)."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              19
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2025-cl-c2aii",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-3",
+          "conceptId": "c2aii",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q2(a)(ii)",
+          "questionText": "(ii) Outline how these subjects have helped in completing your work experience.",
+          "stem": "You have been asked to complete an investigation on a career of your choice.\n(i) Name two Leaving Certificate subjects you are studying.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Printed criterion: Outline. Printed allocation: (ii) Outline     2 marks     2@1m. The two one-mark outlines refer to the two Leaving Certificate subjects named in (i), in relation to the student’s work experience. The source gives marking criteria but no personal answer. No personal example is supplied.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2025 allocation for printed part (ii)."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              19
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "paperPhysicalPage": 19,
+      "schemePhysicalPage": 10,
+      "schemePrintedPage": 9,
+      "printedSchemeAllocations": [
+        "(i) Two subjects     2 marks     2@1m",
+        "(ii) Outline     2 marks     2@1m"
+      ],
+      "sourceImages": [
+        "second-reader-evidence/2025-main/paper-05.png",
+        "second-reader-evidence/2025-main/scheme-03.png"
+      ]
+    },
+    {
+      "packet": "2026-11-19-lcvp-ten-agreed-corrections",
+      "before": {
+        "id": "lcvp-2025-cl-c1c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-4",
+        "conceptId": "group-local-area-wants-improve-facilities",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q1(c)",
+        "questionText": "A group in your local area wants to improve facilities for young people. Design a questionnaire, with five questions, this group would use to carry out the research.",
+        "stem": "Consider your local area.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "layout-1",
+            "kind": "point",
+            "verbatim": "Heading",
+            "marks": 1,
+            "contextNote": "Required questionnaire layout component, 1 or 0. The source prints a grid, not a model questionnaire; no model is invented."
+          },
+          {
+            "id": "layout-2",
+            "kind": "point",
+            "verbatim": "variety of question styles",
+            "marks": 1
+          },
+          {
+            "id": "layout-3",
+            "kind": "point",
+            "verbatim": "instructions",
+            "marks": 1
+          },
+          {
+            "id": "questions",
+            "kind": "criterion",
+            "verbatim": "5 questions required",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "contextNote": "Five questions for the SAME local youth-facilities questionnaire, 1 mark each, in addition to all three layout components.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-4",
+                "verbatim": "Response 4",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-5",
+                "verbatim": "Response 5",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            17
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2025-cl-c1c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-4",
+          "conceptId": "group-local-area-wants-improve-facilities",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q1(c)",
+          "questionText": "A group in your local area wants to improve facilities for young people. Design a questionnaire, with five questions, this group would use to carry out the research.",
+          "stem": "Consider your local area.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 8,
+          "rows": [
+            {
+              "id": "questionnaire",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 8,
+              "unprinted": true,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "contextNote": "Printed criteria: Layout — Heading / variety of question styles / instructions, 3 @ 1 mark. Questions — 5 questions required, 5 @ 1 mark. The scheme supplies no model questionnaire. Keep this as one complete eight-mark response for the same local youth-facilities investigation.",
+              "parts": [
+                {
+                  "id": "layout-1",
+                  "verbatim": "Heading",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "layout-2",
+                  "verbatim": "variety of question styles",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "layout-3",
+                  "verbatim": "instructions",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "question-1",
+                  "verbatim": "Question 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "question-2",
+                  "verbatim": "Question 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "question-3",
+                  "verbatim": "Question 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "question-4",
+                  "verbatim": "Question 4",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "question-5",
+                  "verbatim": "Question 5",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2025 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              17
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "One imperative asks the student to design one questionnaire containing five questions. Layout and questions are elements of that single document, not independently printed asks. Keep one eight-mark card with its three layout and five question criteria.",
+      "labels": [
+        "design the complete questionnaire"
+      ],
+      "paperPhysicalPages": [
+        16,
+        17
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "schemePrintedPages": [
+        8
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-paper-04.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-paper-05.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-scheme-03.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2026-main-paper-04.png"
+      ],
+      "fullSchemeBlock": "(c) \nA group in your local area wants to improve facilities for young people.  \nDesign a questionnaire, with five questions, this group would use to carry out  \nthe research. \n \n \n \n \n \n \n \n \n    (8 marks) \n \nLayout:   \nHeading / variety of question styles / instructions \n \n3 @ 1 mark \n \nQuestions: \n5 questions required  \n \n \n \n5 @ 1 mark",
+      "sourceReview": "../2026-11-19-lcvp-r7-2025-2026/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-ten-agreed-corrections",
+      "before": {
+        "id": "lcvp-2025-cl-c2d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "sources-information-used-when-investigating-chosen",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q2(d)",
+        "questionText": "Describe three sources of information you used when investigating your chosen career. Give a reason for choosing each source.",
+        "stem": "You have been asked to complete an investigation on a career of your choice.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "profile-1",
+            "kind": "criterion",
+            "verbatim": "Source",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "THREE complete source + description + reason profiles. Original allocation: 3@3m (1+1+1). Keep the description and reason matched to the SAME source. Full original guidance: Career Guidance Teacher: this is where the student will book an appointment to review test results/suitability for career/course options | Internet/websites e.g. Careers Portal/Qualifax/CAO/college websites | Open Day/Career fairs: organised day to talk to lecturers/students/ attend lectures/get to see facilities/speak to students/lecturers/careers exhibition e.g. His /her options variety of third level institutions in one place | Work Experience/shadowing: this is where a student will get to experience the day to day duties involved in the career | Interview: talking to someone doing this job allows you to ask questions e.g. salary, advantages and disadvantages of the job | College prospectus/brochures/newspaper articles/pamphlets/library | Self-assessment/aptitude tests: These are tests students can take to show their abilities/aptitude towards a particular career/highlights personal attributes",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Source",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Description",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-3",
+                "verbatim": "Reason",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-2",
+            "kind": "criterion",
+            "verbatim": "Source",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Source",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Description",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-3",
+                "verbatim": "Reason",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-3",
+            "kind": "criterion",
+            "verbatim": "Source",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Source",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Description",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-3",
+                "verbatim": "Reason",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            21
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2025-cl-c2d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "sources-information-used-when-investigating-chosen",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q2(d) — Describe three career-information sources",
+          "questionText": "Describe three sources of information you used when investigating your chosen career.",
+          "stem": "You have been asked to complete an investigation on a career of your choice.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "Source + Description",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: describe three career-information sources. Three sources, each name plus description. Both remain inside this first ask. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists. Complete original scheme guidance, including the matching other task for context: (d) Describe three sources of information you used when investigating your chosen career. Give a reason for choosing each source. 9 marks Source + Description + Reason 3@3m (1+1+1) 1. Career Guidance Teacher: this is where the student will book an appointment to review test results/suitability for career/course options 2. Internet/websites e.g. Careers Portal/Qualifax/CAO/college websites 3. Open Day/Career fairs: organised day to talk to lecturers/students/ attend lectures/get to see facilities/speak to students/lecturers/careers exhibition e.g. His /her options variety of third level institutions in one place 4. Work Experience/shadowing: this is where a student will get to experience the day to day duties involved in the career 5. Interview: talking to someone doing this job allows you to ask questions e.g. salary, advantages and disadvantages of the job 6. College prospectus/brochures/newspaper articles/pamphlets/library 7. Self-assessment/aptitude tests: These are tests students can take to show their abilities/aptitude towards a particular career/highlights personal attributes",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Source",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "Description",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "Source + Description",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: describe three career-information sources. Three sources, each name plus description. Both remain inside this first ask. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Source",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "Description",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-3",
+              "kind": "criterion",
+              "verbatim": "Source + Description",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: describe three career-information sources. Three sources, each name plus description. Both remain inside this first ask. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Source",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "Description",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: Descriptions for source options 2 and 6. Internet/websites with site examples, and prospectus/brochures/newspaper/pamphlets/library, are supplied as names only; no description of using those sources is printed. This notice adds no marks; the original printed criteria remain."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Source + Description within 3@3m (1+1+1): 3 × (1+1) = 6"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              21
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2025-cl-c2d-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "sources-information-used-when-investigating-chosen-2",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q2(d) — Reasons for choosing those sources",
+          "questionText": "Give a reason for choosing each source.",
+          "stem": "You have been asked to complete an investigation on a career of your choice.\n\nDescribe three sources of information you used when investigating your chosen career.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "Reason",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: reasons for choosing those sources. One reason for each of the same three sources; no extra invented models. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists. Complete original scheme guidance, including the matching other task for context: (d) Describe three sources of information you used when investigating your chosen career. Give a reason for choosing each source. 9 marks Source + Description + Reason 3@3m (1+1+1) 1. Career Guidance Teacher: this is where the student will book an appointment to review test results/suitability for career/course options 2. Internet/websites e.g. Careers Portal/Qualifax/CAO/college websites 3. Open Day/Career fairs: organised day to talk to lecturers/students/ attend lectures/get to see facilities/speak to students/lecturers/careers exhibition e.g. His /her options variety of third level institutions in one place 4. Work Experience/shadowing: this is where a student will get to experience the day to day duties involved in the career 5. Interview: talking to someone doing this job allows you to ask questions e.g. salary, advantages and disadvantages of the job 6. College prospectus/brochures/newspaper articles/pamphlets/library 7. Self-assessment/aptitude tests: These are tests students can take to show their abilities/aptitude towards a particular career/highlights personal attributes",
+              "parts": [
+                {
+                  "id": "component-3",
+                  "verbatim": "Reason",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "Reason",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: reasons for choosing those sources. One reason for each of the same three sources; no extra invented models. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists.",
+              "parts": [
+                {
+                  "id": "component-3",
+                  "verbatim": "Reason",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-3",
+              "kind": "criterion",
+              "verbatim": "Reason",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: reasons for choosing those sources. One reason for each of the same three sources; no extra invented models. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists.",
+              "parts": [
+                {
+                  "id": "component-3",
+                  "verbatim": "Reason",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: Reasons for choosing source options 2 and 6. These two entries supply only source names. Retain the functional information printed for the other five entries, which can support a reason (for example direct experience of day-to-day duties); do not invent extra reasons. This notice adds no marks; the original printed criteria remain."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Reason within 3@3m (1+1+1): 3 × 1 = 3"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              21
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Two printed sentences ask for descriptions of three sources and reasons for choosing each. The scheme explicitly names Source + Description + Reason against 3@3m (1+1+1). Keep source and description together under the first printed request (6); put the three reasons under the second (3). Do not invent an additional naming ask.",
+      "labels": [
+        "describe three career-information sources",
+        "reasons for choosing those sources"
+      ],
+      "paperPhysicalPages": [
+        19,
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "schemePrintedPages": [
+        10
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-paper-05.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-scheme-03.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-paper-06.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2026-main-paper-05.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2026-main-scheme-03.png"
+      ],
+      "fullSchemeBlock": "(d) \nDescribe three sources of information you used when investigating your chosen \ncareer. Give a reason for choosing each source. \n           \n \n     9 marks          \n \n Source + Description + Reason  \n \n \n \n \n      3@3m (1+1+1) \n \n1. Career Guidance Teacher: this is where the student will \nbook an appointment to review test results/suitability for career/course options \n2. Internet/websites e.g. Careers Portal/Qualifax/CAO/college websites \n3. Open Day/Career fairs: organised day to talk to lecturers/students/ attend \nlectures/get to see facilities/speak to students/lecturers/careers exhibition e.g. His\n/her options variety of third level institutions in one place \n4. Work Experience/shadowing: this is where a student will \nget to experience the day to day duties involved in the career \n5. Interview: talking to someone doing this job allows you to ask questions e.g.  \nsalary, advantages and disadvantages of the job \n6. College prospectus/brochures/newspaper articles/pamphlets/library \n7. Self-assessment/aptitude tests: These are tests students can take to show their \nabilities/aptitude towards a particular career/highlights personal attributes",
+      "sourceReview": "../2026-11-19-lcvp-r7-2025-2026/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-ten-agreed-corrections",
+      "before": {
+        "id": "lcvp-2025-cl-c4a",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "business-enterprise-visited-product-service-provides",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q4(a)",
+        "questionText": "Name a business enterprise that you visited. Identify the product/service it provides.",
+        "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "business",
+            "kind": "criterion",
+            "verbatim": "Name of the business",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "contextNote": "Name the business YOU visited, 2 or 0. The next required component must match this same business; no model business is invented."
+          },
+          {
+            "id": "product-service",
+            "kind": "criterion",
+            "verbatim": "Product/Service it provides",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "contextNote": "Required product or service of that SAME business, 2 or 0. No internal 1-mark step is printed."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            25
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2025-cl-c4a",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "business-enterprise-visited-product-service-provides",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q4(a) — Name of the business",
+          "questionText": "Name a business enterprise that you visited.",
+          "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Printed criterion: Name of the business. Printed allocation: 2 marks. Name the visited business. The scheme supplies no personal model and no internal one-mark step."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Name of the business — 2 marks"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              25
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2025-cl-c4a-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "business-enterprise-visited-product-service-provides-2",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q4(a) — Product/Service it provides",
+          "questionText": "Identify the product/service it provides.",
+          "stem": "Your Link Modules class took part in a visit out to a local business enterprise.\n\nName a business enterprise that you visited.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Printed criterion: Product/Service it provides. Printed allocation: 2 marks. Identify the product/service of the same visited business; the preceding printed prompt is retained as context. The scheme supplies no personal model and no internal one-mark step."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Product/Service it provides — 2 marks"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              25
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Two distinct printed imperatives name the visited enterprise and identify its product/service. The scheme gives Name of the business 2 marks and Product/Service it provides 2 marks separately. Split two plus two.",
+      "labels": [
+        "Name of the business",
+        "Product/Service it provides"
+      ],
+      "paperPhysicalPages": [
+        25
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2025-main-paper-07.png",
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2025-main-scheme-04.png"
+      ],
+      "printedSchemeAllocations": [
+        "Name of the business — 2 marks",
+        "Product/Service it provides — 2 marks"
+      ],
+      "fullSchemeBlock": "Q.4  Your LCVP class took part in a visit out to a business enterprise. \n \n(a)  \nName a business enterprise that you visited. Identify the product/service it \n \nprovides.     \n \n \n \n \n \n \n \n \n     4 marks \n \n \nName of the business  \n \n \n \n \n \n \n     2 marks \n \nProduct/Service it provides  \n \n \n \n \n \n     2 marks",
+      "schemePhysicalPages": [
+        13
+      ],
+      "schemePrintedPages": [
+        12
+      ],
+      "sourceReview": "../2026-11-19-lcvp-unlettered-asks/proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-ten-agreed-corrections",
+      "before": {
+        "id": "lcvp-2025-cl-c4d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "c4d",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q4(d)",
+        "questionText": "Describe the challenges facing this business enterprise and how they can be overcome.",
+        "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "profile-1",
+            "kind": "criterion",
+            "verbatim": "Challenge description",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "THREE different complete challenge/solution profiles. Original allocation: Challenge description 1m; Way(s) to overcome 2m (1+1). Solutions must match the SAME challenge. Full original table, each cell kept intact: 1. Funding cashflow/securing funding/managing debt Proper budgeting/monitor expenses/look at all alternative funding sources/options/develop a repayment schedule/strategy How to over come keeping costs as low as possible/ negotiate with suppliers/negotiate with landlords on rent/negotiate with banks on interest rates/restructure repayments /make workers redundant | 2. Staffing retaining staff/finding new staff/filling skills gap in a business How to over come Offer good wages/bonus options/good work environment/partner with universities/colleges/invest in employee training/consider temporary hire of individuals with necessary skills | 3. Location May be a located in an area with no parking/poor transport links/poor broadband/too remote How to over come Enhance its online presence, offer delivery, facilities for parking or transport solutions. Flexible work options and low- band width tech can address poor broadband or transport links. Clear communication about access and services option | 4. Competition Staying competitive/adapting to a new market How to over come Do market research and analysis/ have a unique product/service/flexible and responsive to customers’ needs Introduce new product lines/diversify/expand into other countries | 5. Brexit/ U.S. Tariffs Disrupts trade flow, increasing costs and creating regulatory uncertainty How to over come Diversify into other export markets/source locally where possible | 6. Increasing Business Costs It has become more expensive to run a business due to increased cost of raw materials, labour costs, rent electricity costs etc. How to over come Shop around to get cheaper prices Reduce waste in the business by turning off electrical appliances/negotiate with banks to get the best rates/train staff to be more efficient | 7. Customer relations Poor communication with customers/slow response times, poor service/ negative feedback or reviews online/complaints How to over come Flexible responsive to customer needs/ know what the customer wants/give clear information about a product/service/address customer inquiries/complaint/ provide good customer service | 8. Technology staying current/adopting new technologies How to over come Purchase/upgrade/ invest in new technology equipment/ train staff on new technologies/stay informed",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Challenge description",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Way(s) to overcome",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-2",
+            "kind": "criterion",
+            "verbatim": "Challenge description",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Challenge description",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Way(s) to overcome",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-3",
+            "kind": "criterion",
+            "verbatim": "Challenge description",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Challenge description",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Way(s) to overcome",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            27
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2025-cl-c4d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "c4d",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q4(d) — Describe challenges facing the visited business",
+          "questionText": "Describe the challenges facing this business enterprise and how they can be overcome.",
+          "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "Challenge description",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: describe challenges facing the visited business. Three challenge descriptions at one each; number derived explicitly from 9/(1+2). The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed. Complete original scheme guidance, including the matching other task for context: (d) Describe the challenges facing this organisation and how they can be overcome. (9 mark) Challenge description 1m Way(s) to overcome 2m (1+1) 1. Funding cashflow/securing funding/managing debt Proper budgeting/monitor expenses/look at all alternative funding sources/options/develop a repayment schedule/strategy How to over come keeping costs as low as possible/ negotiate with suppliers/negotiate with landlords on rent/negotiate with banks on interest rates/restructure repayments /make workers redundant 2. Staffing retaining staff/finding new staff/filling skills gap in a business How to over come Offer good wages/bonus options/good work environment/partner with universities/colleges/invest in employee training/consider temporary hire of individuals with necessary skills 3. Location May be a located in an area with no parking/poor transport links/poor broadband/too remote How to over come Enhance its online presence, offer delivery, facilities for parking or transport solutions. Flexible work options and low- band width tech can address poor broadband or transport links. Clear communication about access and services option 4. Competition Staying competitive/adapting to a new market How to over come Do market research and analysis/ have a unique product/service/flexible and responsive to customers’ needs Introduce new product lines/diversify/expand into other countries 5. Brexit/ U.S. Tariffs Disrupts trade flow, increasing costs and creating regulatory uncertainty How to over come Diversify into other export markets/source locally where possible 6. Increasing Business Costs It has become more expensive to run a business due to increased cost of raw materials, labour costs, rent electricity costs etc. How to over come Shop around to get cheaper prices Reduce waste in the business by turning off electrical appliances/negotiate with banks to get the best rates/train staff to be more efficient 7. Customer relations Poor communication with customers/slow response times, poor service/ negative feedback or reviews online/complaints How to over come Flexible responsive to customer needs/ know what the customer wants/give clear information about a product/service/address customer inquiries/complaint/ provide good customer service 8. Technology staying current/adopting new technologies How to over come Purchase/upgrade/ invest in new technology equipment/ train staff on new technologies/stay informed",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Challenge description",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "Challenge description",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: describe challenges facing the visited business. Three challenge descriptions at one each; number derived explicitly from 9/(1+2). The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Challenge description",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-3",
+              "kind": "criterion",
+              "verbatim": "Challenge description",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: describe challenges facing the visited business. Three challenge descriptions at one each; number derived explicitly from 9/(1+2). The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Challenge description",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Challenge description 1m; overall 9 mark with Way(s) to overcome 2m (1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              27
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2025-cl-c4d-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "c4d-2",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q4(d) — Ways to overcome those challenges",
+          "questionText": "Describe the challenges facing this business enterprise and how they can be overcome.",
+          "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "Way(s) to overcome",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: ways to overcome those challenges. Three matching remedies, two marks each (1+1). Keep chosen challenges visible. The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed. Complete original scheme guidance, including the matching other task for context: (d) Describe the challenges facing this organisation and how they can be overcome. (9 mark) Challenge description 1m Way(s) to overcome 2m (1+1) 1. Funding cashflow/securing funding/managing debt Proper budgeting/monitor expenses/look at all alternative funding sources/options/develop a repayment schedule/strategy How to over come keeping costs as low as possible/ negotiate with suppliers/negotiate with landlords on rent/negotiate with banks on interest rates/restructure repayments /make workers redundant 2. Staffing retaining staff/finding new staff/filling skills gap in a business How to over come Offer good wages/bonus options/good work environment/partner with universities/colleges/invest in employee training/consider temporary hire of individuals with necessary skills 3. Location May be a located in an area with no parking/poor transport links/poor broadband/too remote How to over come Enhance its online presence, offer delivery, facilities for parking or transport solutions. Flexible work options and low- band width tech can address poor broadband or transport links. Clear communication about access and services option 4. Competition Staying competitive/adapting to a new market How to over come Do market research and analysis/ have a unique product/service/flexible and responsive to customers’ needs Introduce new product lines/diversify/expand into other countries 5. Brexit/ U.S. Tariffs Disrupts trade flow, increasing costs and creating regulatory uncertainty How to over come Diversify into other export markets/source locally where possible 6. Increasing Business Costs It has become more expensive to run a business due to increased cost of raw materials, labour costs, rent electricity costs etc. How to over come Shop around to get cheaper prices Reduce waste in the business by turning off electrical appliances/negotiate with banks to get the best rates/train staff to be more efficient 7. Customer relations Poor communication with customers/slow response times, poor service/ negative feedback or reviews online/complaints How to over come Flexible responsive to customer needs/ know what the customer wants/give clear information about a product/service/address customer inquiries/complaint/ provide good customer service 8. Technology staying current/adopting new technologies How to over come Purchase/upgrade/ invest in new technology equipment/ train staff on new technologies/stay informed",
+              "parts": [
+                {
+                  "id": "component-2",
+                  "verbatim": "Way(s) to overcome",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "Way(s) to overcome",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: ways to overcome those challenges. Three matching remedies, two marks each (1+1). Keep chosen challenges visible. The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed.",
+              "parts": [
+                {
+                  "id": "component-2",
+                  "verbatim": "Way(s) to overcome",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-3",
+              "kind": "criterion",
+              "verbatim": "Way(s) to overcome",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: ways to overcome those challenges. Three matching remedies, two marks each (1+1). Keep chosen challenges visible. The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed.",
+              "parts": [
+                {
+                  "id": "component-2",
+                  "verbatim": "Way(s) to overcome",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Way(s) to overcome 2m (1+1); overall 9 mark with Challenge description 1m"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              27
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The paper asks for challenges and how they can be overcome. The scheme explicitly separates Challenge description 1m and Way(s) to overcome 2m (1+1), under nine marks. Split the challenge category 3 and remedy category 6, retaining the selected three challenge/remedy links.",
+      "labels": [
+        "describe challenges facing the visited business",
+        "ways to overcome those challenges"
+      ],
+      "paperPhysicalPages": [
+        25,
+        27
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "schemePrintedPages": [
+        13
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-paper-07.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-scheme-04.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2026-main-paper-07.png"
+      ],
+      "fullSchemeBlock": "(d) \nDescribe the challenges facing this organisation and how they can be overcome.\n \n \n \n \n \n \n \n \n \n \n                  (9 mark)\n \n \n \n \n \n \n \n \n \nChallenge description 1m \n \n \n \n \n \n \n \n \n   Way(s) to overcome   2m (1+1) \n \n \n \n \n \n \n \n \n \n \n \n1. Funding  \ncashflow/securing funding/managing \ndebt \nProper budgeting/monitor expenses/look \nat all alternative funding \nsources/options/develop a repayment \nschedule/strategy \nHow to over come \nkeeping costs as low as possible/ \nnegotiate with suppliers/negotiate with \nlandlords on rent/negotiate with banks \non interest rates/restructure repayments \n/make workers redundant \n2. Staffing \nretaining staff/finding new \nstaff/filling skills gap in a business \nHow to over come \nOffer good wages/bonus \noptions/good work \nenvironment/partner with \nuniversities/colleges/invest in \nemployee training/consider \ntemporary hire of individuals with \nnecessary skills \n \n \n3. Location \nMay be a located in an area with no \nparking/poor transport links/poor \nbroadband/too remote \nHow to over come \nEnhance its online presence, offer \ndelivery, facilities for parking or transport \nsolutions.  Flexible work options and low- \nband width tech can address poor \nbroadband or transport links. Clear \ncommunication about access and \nservices option \n4. Competition \nStaying competitive/adapting to a \nnew market \nHow to over come \nDo market research and analysis/ \nhave a unique \nproduct/service/flexible and \nresponsive to customers’ needs \nIntroduce new product \nlines/diversify/expand into other \ncountries \n5. Brexit/ U.S. Tariffs \nDisrupts trade flow, increasing costs and \ncreating regulatory uncertainty \nHow to over come \nDiversify into other export \nmarkets/source locally where possible \n6. Increasing Business Costs \nIt has become more expensive to run \na business due to increased cost of \nraw materials, labour costs, rent \nelectricity costs etc. \nHow to over come \nShop around to get cheaper prices \nReduce waste in the business by \nturning off electrical \nappliances/negotiate with banks to \nget the best rates/train staff to be \nmore efficient \n7. Customer relations \nPoor communication with \ncustomers/slow response times, poor \nservice/ negative feedback or reviews \nonline/complaints \nHow to over come \nFlexible responsive to customer needs/ \nknow what the customer wants/give \nclear information about a \nproduct/service/address customer \ninquiries/complaint/ provide good \ncustomer service  \n8. Technology \nstaying current/adopting new \ntechnologies \nHow to over come \nPurchase/upgrade/ invest in new \ntechnology equipment/ train staff on \nnew technologies/stay informed",
+      "sourceReview": "../2026-11-19-lcvp-r7-2025-2026/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-20-lcvp-thirteen-no-answer-notices",
+      "before": {
+        "id": "lcvp-2025-cl-b2ii",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-3",
+        "conceptId": "ways-could-ask-people-glenhale-their",
+        "level": "common",
+        "year": 2025,
+        "section": "B",
+        "questionRef": "2025 CL Section B Q2(ii)",
+        "questionText": "Describe three ways you could ask the people of Glenhale for their opinion as part of the public consultation process.",
+        "stem": "Glenhale Glenhale, a market town, is located in the midlands of Ireland with easy access to a motorway offering connectivity to two large cities. It is steeped in architectural and historical heritage with a castle and gardens attracting tourists during the summer months. The town has a very active historical society who have identified a number of sites which, if developed, could increase the town's tourism potential. Glenhale has a business and innovation park on the outskirts of the town. There is potential for growth in the pharmaceutical and food sectors. Enterprise Ireland and the IDA are actively seeking appropriate enterprises to occupy the last remaining business units to ensure there are adequate job opportunities for local people. The local education and training centres are offering courses relevant to the pharmaceutical and food sectors, attracting students from outside the town. The town has five primary schools and one large co-educational secondary school. Three of the primary schools are located in the town centre. During school drop off and collection times there is major traffic congestion and the town is inaccessible to the local people trying to get to work or use the businesses in the town. Business owners have complained that it is affecting footfall, sales and ability to recruit staff. Fewer businesses are setting up in the town centre due to issues with traffic congestion, including major international retailers who chose alternative towns. To maintain the vibrancy and vitality of the town centre, the Glenhale Improvement Team was formed which consisted of all local major stakeholders. At its inaugural meeting many issues were identified including the areas of traffic congestion in the town. Developing tourism potential and securing suitable industry for the area were also discussed. The Glenhale Improvement Team set about undertaking a public consultation process to identify the concerns and suggestions of the local community in relation to the development of the town centre. Locals were surveyed for their thoughts. After analysing the suggestions put forward the Glenhale Improvement Team have prioritised and costed some of the suggestions made and created a number of action plans to put these projects in place. They communicate with the local townspeople about their progress via an email mailing list, a dedicated website and social media accounts. They also use these channels to appeal for volunteers to assist with certain aspects of the projects. They have appealed to local businesses to stay open while the traffic congestion solutions are being put in place. The Glenhale Improvement Team model is a collaborative approach which has promoted genuine solutions to sustain and revive the town centre.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Describe three ways you could ask the people of Glenhale for their opinion as part of the public consultation process. 3@ 2m (1+1) Valid expansion required/no repetition",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Describe three ways you could ask the people of Glenhale for their opinion as part of the public consultation process. 3@ 2m (1+1) Valid expansion required/no repetition Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Survey/Questionnaire | 2. Interview/direct questioning | 3. Focus group/discussion | 4. Social media platforms | 5. Public meetings | 6. Suggestion Box",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Glenhale — complete case study",
+          "pages": [
+            9
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              11
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2025-cl-b2ii",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-3",
+          "conceptId": "ways-could-ask-people-glenhale-their",
+          "level": "common",
+          "year": 2025,
+          "section": "B",
+          "questionRef": "2025 CL Section B Q2(ii)",
+          "questionText": "Describe three ways you could ask the people of Glenhale for their opinion as part of the public consultation process.",
+          "stem": "Glenhale Glenhale, a market town, is located in the midlands of Ireland with easy access to a motorway offering connectivity to two large cities. It is steeped in architectural and historical heritage with a castle and gardens attracting tourists during the summer months. The town has a very active historical society who have identified a number of sites which, if developed, could increase the town's tourism potential. Glenhale has a business and innovation park on the outskirts of the town. There is potential for growth in the pharmaceutical and food sectors. Enterprise Ireland and the IDA are actively seeking appropriate enterprises to occupy the last remaining business units to ensure there are adequate job opportunities for local people. The local education and training centres are offering courses relevant to the pharmaceutical and food sectors, attracting students from outside the town. The town has five primary schools and one large co-educational secondary school. Three of the primary schools are located in the town centre. During school drop off and collection times there is major traffic congestion and the town is inaccessible to the local people trying to get to work or use the businesses in the town. Business owners have complained that it is affecting footfall, sales and ability to recruit staff. Fewer businesses are setting up in the town centre due to issues with traffic congestion, including major international retailers who chose alternative towns. To maintain the vibrancy and vitality of the town centre, the Glenhale Improvement Team was formed which consisted of all local major stakeholders. At its inaugural meeting many issues were identified including the areas of traffic congestion in the town. Developing tourism potential and securing suitable industry for the area were also discussed. The Glenhale Improvement Team set about undertaking a public consultation process to identify the concerns and suggestions of the local community in relation to the development of the town centre. Locals were surveyed for their thoughts. After analysing the suggestions put forward the Glenhale Improvement Team have prioritised and costed some of the suggestions made and created a number of action plans to put these projects in place. They communicate with the local townspeople about their progress via an email mailing list, a dedicated website and social media accounts. They also use these channels to appeal for volunteers to assist with certain aspects of the projects. They have appealed to local businesses to stay open while the traffic congestion solutions are being put in place. The Glenhale Improvement Team model is a collaborative approach which has promoted genuine solutions to sustain and revive the town centre.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Describe three ways you could ask the people of Glenhale for their opinion as part of the public consultation process. 3@ 2m (1+1) Valid expansion required/no repetition",
+              "marks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Describe three ways you could ask the people of Glenhale for their opinion as part of the public consultation process. 3@ 2m (1+1) Valid expansion required/no repetition Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Survey/Questionnaire | 2. Interview/direct questioning | 3. Focus group/discussion | 4. Social media platforms | 5. Public meetings | 6. Suggestion Box",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: All six consultation methods are names or equivalent names, without the required valid expansions. All six printed methods remain."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2025 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Glenhale — complete case study",
+            "pages": [
+              9
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                11
+              ],
+              "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "Notice scope: All six consultation methods are names or equivalent names, without the required valid expansions. All six printed methods remain.",
+      "scope": "partial",
+      "paperPhysicalPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "sourceImages": [
+        "evidence/2025-paper-03.png",
+        "evidence/2025-scheme-02.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 7\n6 \n \nQ.2  (i)  \nWhy is it important for the committee to engage in market research? \n \n  \n \n \n \n \n \n \n \n \n \n      3 @ 1m \n \n1. To gather up to-date knowledge/set goals \n2. To identify local concerns  \n3. To get suggestions \n4. To gain insight into customer behaviour \n5. To stay competitive \n6. To make informed decisions \n7. To manage risk \n8. To measure success \n \n(ii)  \nDescribe three ways you could ask the people of Glenhale for their opinion as \npart of the public consultation process. \n \n \n          3@ 2m (1+1) \n \n \nValid expansion required/no repetition \n \n \n1. Survey/Questionnaire \n \n2. Interview/direct questioning \n \n3. Focus group/discussion \n \n4. Social media platforms \n \n5. Public meetings \n \n6. Suggestion Box \n \n \n(iii)  \nOf the methods described in part (ii) above, which one do you consider to be \nthe most successful method. Give reasons for your answer            \n \n \n \n \n \n \n \n \n \n    3 reasons           3 @ 1m \n \n \nAnswers may refer to the following: \n \n \n1. Cost effective \n \n \n2. Quality of information received \n \n \n3. Potential to ask for other questions/flexibility to ask a wide range of \nquestions \n \n \n4. Speed/rapid data collection/results \n \n \n5. Responses from a large sample/response rate \n \n \n6. Validity/reliability \n \n \n7. Easy to fill \n \n \n8. Accessible \n \n \n9. Anonymous \n \n \n \n \n",
+      "independentReadings": {
+        "cardId": "lcvp-2025-cl-b2ii",
+        "scope": "partial",
+        "root": "partial: all six methods are named, but expressly required valid expansions are not printed",
+        "second": [
+          {
+            "part": 1,
+            "scope": "partial",
+            "finding": "All six methods are names or equivalent names: Survey/Questionnaire, Interview/direct questioning, Focus group/discussion, Social media platforms, Public meetings, Suggestion Box. The scheme requires valid expansion but supplies none. Preserve these printed names and scope the fixed notice to the missing expansions.",
+            "askId": "lcvp-2025-cl-b2ii",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+          }
+        ]
+      },
+      "sourceCensus": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2025-full-source-census",
+      "rootSha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+      "secondSha256": "55c463edae2b56ba380d510fd062807e348966745d9801df69d0ed13e4268701"
+    },
+    {
+      "packet": "2026-11-20-lcvp-thirteen-no-answer-notices",
+      "before": {
+        "id": "lcvp-2025-cl-c1b",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-4",
+        "conceptId": "benefits-recreational-facilities-organised-activities-teenagers",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q1(b)",
+        "questionText": "Outline the benefits of recreational facilities and organised activities for teenagers in local areas.",
+        "stem": "Consider your local area.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Outline the benefits of recreational facilities and organised activities for teenagers in local areas. 4 marks 2@2 (1+1) + valid expansion",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "contextNote": "Choose any 2 distinct responses across the full pool. Original allocation: Outline the benefits of recreational facilities and organised activities for teenagers in local areas. 4 marks 2@2 (1+1) + valid expansion Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Reduces anti-social behaviour eg vandalism/loitering etc. | 2. Helps physical wellbeing/improves fitness and cardiovascular health/improved sleep | 3. Helps mental wellbeing/reducing stress/gives them something to do | 4. Helps develop social skills/shared experiences/improved relationships/builds confidence/self-esteem/sense of belonging | 5. Develops team building skills which will helps them in the future | 6. Personal skills/qualities developed or learned The source also prints “Etc.”.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            16
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2025-cl-c1b",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-4",
+          "conceptId": "benefits-recreational-facilities-organised-activities-teenagers",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q1(b)",
+          "questionText": "Outline the benefits of recreational facilities and organised activities for teenagers in local areas.",
+          "stem": "Consider your local area.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Outline the benefits of recreational facilities and organised activities for teenagers in local areas. 4 marks 2@2 (1+1) + valid expansion",
+              "marks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "contextNote": "Choose any 2 distinct responses across the full pool. Original allocation: Outline the benefits of recreational facilities and organised activities for teenagers in local areas. 4 marks 2@2 (1+1) + valid expansion Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Reduces anti-social behaviour eg vandalism/loitering etc. | 2. Helps physical wellbeing/improves fitness and cardiovascular health/improved sleep | 3. Helps mental wellbeing/reducing stress/gives them something to do | 4. Helps develop social skills/shared experiences/improved relationships/builds confidence/self-esteem/sense of belonging | 5. Develops team building skills which will helps them in the future | 6. Personal skills/qualities developed or learned The source also prints “Etc.”.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: Option 6 (Personal skills/qualities developed or learned) has no specific skill example or expansion. Keep every printed option and all explanations supplied elsewhere."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2025 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              16
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Notice scope: Option 6 (Personal skills/qualities developed or learned) has no specific skill example or expansion. Keep every printed option and all explanations supplied elsewhere.",
+      "scope": "partial",
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "sourceImages": [
+        "evidence/2025-paper-04.png",
+        "evidence/2025-scheme-03.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 9\n8 \n \nSection C  \n \n \n   General Questions \n \n100 marks \n \n \nQ.1     Consider your local area.    \n            \n  \n(a)  \nState two reasons why you think your school is located where it is.  \n     4 marks \n \n \n \n \n \n \n \n \n \n \n           2@2m (0/2) \n1. In a town/ large student population \n2. Proximity to road network /out of the way of major roads \n3. Close to facilities, library, town hall, community centres \n4. Easily accessible to students, walk, cycle, good bus route \n5. Tradition in the area/always there \n6. Etc. \n \n \n(b) \n Outline the benefits of recreational facilities and organised activities for teenagers \nin local areas.  \n \n \n \n \n \n    4 marks         2@2 (1+1) \n \n \n \n \n \n \n \n \n               + valid expansion \n1. Reduces anti-social behaviour eg vandalism/loitering etc. \n2. Helps physical wellbeing/improves fitness and cardiovascular health/improved \nsleep \n3. Helps mental wellbeing/reducing stress/gives them something to do \n4. Helps develop social skills/shared experiences/improved relationships/builds \nconfidence/self-esteem/sense of belonging \n5. Develops team building skills which will helps them in the future \n6. Personal skills/qualities developed or learned \n7. Etc. \n \n(c) \nA group in your local area wants to improve facilities for young people.  \nDesign a questionnaire, with five questions, this group would use to carry out  \nthe research. \n \n \n \n \n \n \n \n \n    (8 marks) \n \nLayout:   \nHeading / variety of question styles / instructions \n \n3 @ 1 mark \n \nQuestions: \n5 questions required  \n \n \n \n5 @ 1 mark \n \n \n(d)  \nWhat factors would the group in part (c) need to consider to ensure the success of the \nresearch. \n \n \n \n \n \n \n \n                     9 marks \n \n  \n \n \n \n \n \n \n \n \n       3@3m (1+1+1) \n \n1. Timeline/steps: plan ahead/ outline research steps/time schedule/realistic \ntimeline  \n2. Questions: clearly defined/provide focus/narrow/specific/answerable/avoid bias  \n3. Target respondents: target group/sample size/age range/incentives/ \n4. Location/distribution method: online platforms/right location where target \naudience will see it/appropriate time \n5. Collate and analyse data: technology requirements/gather data/interpret/draw \nconclusions \n6. Cost/resources required: paper based/printing/mailing costs/online/respondents \nneeds/personnel/software \n",
+      "independentReadings": {
+        "cardId": "lcvp-2025-cl-c1b",
+        "scope": "partial",
+        "root": "partial: option6 Personal skills/qualities developed or learned names the benefit without requested expansion",
+        "second": [
+          {
+            "part": 1,
+            "scope": "partial",
+            "finding": "Option6 Personal skills/qualities developed or learned gives neither a particular skill example nor an expansion. Scope the no-answer notice to its required expansion; preserve actual expansions in options1–5 and Etc.",
+            "askId": "lcvp-2025-cl-c1b",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+          }
+        ]
+      },
+      "sourceCensus": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2025-full-source-census",
+      "rootSha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+      "secondSha256": "55c463edae2b56ba380d510fd062807e348966745d9801df69d0ed13e4268701"
+    },
+    {
+      "packet": "2026-11-20-lcvp-thirteen-no-answer-notices",
+      "before": {
+        "id": "lcvp-2025-cl-c4b",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "key-areas-informed-about-during-visit",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q4(b)",
+        "questionText": "Outline four key areas you were informed about during this visit.",
+        "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "visit-content",
+            "kind": "criterion",
+            "verbatim": "Outline four key areas",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "contextNote": "Four CONTENT points from YOUR visit, 4 x 1 mark. The source explicitly states No marks for headings. These are the complete original scaffold areas, not paid label selections: Background/history of entrepreneur | Description of Product/Service | Marketing | Health & Safety | Staffing | Finance | Challenges faced | Future plans | Environment/CSR/Sustainability | Production/Manufacturing process | Etc",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-4",
+                "verbatim": "Response 4",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            25
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2025-cl-c4b",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "key-areas-informed-about-during-visit",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q4(b)",
+          "questionText": "Outline four key areas you were informed about during this visit.",
+          "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "visit-content",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "contextNote": "Printed criterion: Outline four key areas Four CONTENT points from YOUR visit, 4 x 1 mark. The source explicitly states No marks for headings. These are the complete original scaffold areas, not paid label selections: Background/history of entrepreneur | Description of Product/Service | Marketing | Health & Safety | Staffing | Finance | Challenges faced | Future plans | Environment/CSR/Sustainability | Production/Manufacturing process | Etc The scheme gives marks for the response but supplies no model answer.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-4",
+                  "verbatim": "Response 4",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ],
+              "unprinted": true
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2025 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              25
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The scheme gives 4 marks for this response but supplies criteria or prompts without a model answer. The fixed no-answer line is added while all printed guidance and score steps remain.",
+      "scope": "whole",
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "sourceImages": [
+        "evidence/2025-paper-07.png",
+        "evidence/2025-scheme-04.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 13\n12 \n \nQ.4  Your LCVP class took part in a visit out to a business enterprise. \n \n(a)  \nName a business enterprise that you visited. Identify the product/service it \n \nprovides.     \n \n \n \n \n \n \n \n \n     4 marks \n \n \nName of the business  \n \n \n \n \n \n \n     2 marks \n \nProduct/Service it provides  \n \n \n \n \n \n     2 marks \n \n \n(b) \nOutline four key areas you were informed about during this visit. \n     4 marks \n \n \n \n \n \n \n \n \n \n \n \n 4 x 1 mark \nNo marks for headings \n1. Background/history of entrepreneur \n2. Description of Product/Service \n \n \n3. Marketing \n4. Health & Safety \n5. Staffing \n6. Finance \n7. Challenges faced \n8. Future plans \n9. Environment/CSR/Sustainability \n10. Production/Manufacturing process \n11. Etc \n \n(c) \nWhat steps should be taken to ensure that this visit is organised and run \n \nefficiently? \n \n \n \n \n \n \n \n \n     8 marks \n \n \n \n \n \n \n \n \n \n \n \n   4x2 (1+1) \n1. Contact the enterprise/arrange a date and time \n2. Get permission from principal/parents/permission slips \n3. Research the company/prepare questions to ask \n4. Ask the teacher to review/ questions prepared/plan of action for the day \n5. Arrange transport/collect money \n6. Prepare necessary materials for the visit/questionnaire/notebook & pen \n7. Decide who is doing to do what/assign roles \n8. Business makes necessary preparation, ppe,powerpoint, booklet \n9. Etc \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "independentReadings": {
+        "cardId": "lcvp-2025-cl-c4b",
+        "scope": "whole",
+        "root": "whole",
+        "second": [
+          {
+            "part": 1,
+            "scope": "whole",
+            "finding": "The entire pool contains headings/categories only, with No marks for headings. It supplies no actual information learned during a visit. Preserve all categories and the fixed no-answer line.",
+            "askId": "lcvp-2025-cl-c4b",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Printed marks and criterion/fixed line."
+          }
+        ]
+      },
+      "sourceCensus": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2025-full-source-census",
+      "rootSha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+      "secondSha256": "55c463edae2b56ba380d510fd062807e348966745d9801df69d0ed13e4268701"
+    },
+    {
+      "packet": "2026-11-20-lcvp-thirteen-no-answer-notices",
+      "before": {
+        "id": "lcvp-2025-cl-c5d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-3",
+        "conceptId": "key-areas-information-include-body-report",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q5(d)",
+        "questionText": "Describe four key areas of information that you would include in the body of the report on this activity.",
+        "stem": "Your Link Modules class has been asked to fundraise for a charity of your choice.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Describe four key areas of information that you would include in the body of the report on this activity. 8 marks 4@2m (1+1)",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "contextNote": "Choose any 4 distinct responses across the full pool. Original allocation: Describe four key areas of information that you would include in the body of the report on this activity. 8 marks 4@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Summary of activity/Introduction/Background/Purpose | 2. Finance/Projected costs/money raised/ Sponsorship/donations | 3. Allocation of roles/Committee members selected | 4. Organising the event/Resources needed | 5. Planning- Date/time /location | 6. Market research/marketing/advertising | 7. Day of event/my responsibilities on the day The source also prints “Etc.”.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-4",
+                "verbatim": "Response 4",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            30
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2025-cl-c5d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-3",
+          "conceptId": "key-areas-information-include-body-report",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q5(d)",
+          "questionText": "Describe four key areas of information that you would include in the body of the report on this activity.",
+          "stem": "Your Link Modules class has been asked to fundraise for a charity of your choice.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 8,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Describe four key areas of information that you would include in the body of the report on this activity. 8 marks 4@2m (1+1)",
+              "marks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "contextNote": "Choose any 4 distinct responses across the full pool. Original allocation: Describe four key areas of information that you would include in the body of the report on this activity. 8 marks 4@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Summary of activity/Introduction/Background/Purpose | 2. Finance/Projected costs/money raised/ Sponsorship/donations | 3. Allocation of roles/Committee members selected | 4. Organising the event/Resources needed | 5. Planning- Date/time /location | 6. Market research/marketing/advertising | 7. Day of event/my responsibilities on the day The source also prints “Etc.”.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-4",
+                  "verbatim": "Response 4",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: The scheme names seven report areas and their components but gives no developed description of the actual fundraising activity. All areas, components, examples and marking instructions remain."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2025 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              30
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Notice scope: The scheme names seven report areas and their components but gives no developed description of the actual fundraising activity. All areas, components, examples and marking instructions remain.",
+      "scope": "partial",
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "sourceImages": [
+        "evidence/2025-paper-08.png",
+        "evidence/2025-scheme-04.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 16\n15 \n \n(d) \nDescribe four key areas of information that you would include in the body of the \nreport on this activity.  \n \n                                                                                                                                             8 marks \n \n                                                                                                                                     4@2m (1+1)  \n1. Summary of activity/Introduction/Background/Purpose \n2. Finance/Projected costs/money raised/ Sponsorship/donations \n3. Allocation of roles/Committee members selected \n4. Organising the event/Resources needed \n5. Planning- Date/time /location \n6. Market research/marketing/advertising \n7. Day of event/my responsibilities on the day \n8. Etc                                                                                                            \n \n \n \nQ.6  \nTechnology is keeping people connected in today’s business world. \n \n(a) \nWhy are Information and Communication Technology (ICT) skills important in the  \nworld of business today?  \n \n \n \n \n \n                   4 marks \n \n \n \n \n \n \n \n \n \n \n             4 @1 mark \n1. Source raw materials \n \n \n \n \n2. Marketing your product/service/ Social media promotion \n3. Selling to customers online \n \n \n \n4. Communication/connection \n \n \n \n \n5. Create business documents  \n \n \n \n6. Manage customer information   \n \n \n7. Manage files \n \n \n \n \n \n8. For budgeting/stock/financial control  \n \n \n9. Product design and manufacture  \n \n  \n10. Creation of posters/brochures/marketing materials \n11. For better employment chances/makes you better at your job \n12. Enables remote working \n13. To be able to use the available resources from the internet/ to improve/protect \nyour business \n14. Etc \n \n  \n \n \n",
+      "independentReadings": {
+        "cardId": "lcvp-2025-cl-c5d",
+        "scope": "partial",
+        "root": "partial: seven areas/components are named, but no account of the actual activity is printed; preserve all source labels and examples",
+        "second": [
+          {
+            "part": 1,
+            "scope": "partial",
+            "finding": "The scheme names report areas and subheadings (summary/background, finance and funding, roles, resources, date/time/location, market research and responsibilities) but gives no developed description of the chosen fundraising activity. Keep every printed area/subheading and scope the notice to missing activity-specific descriptive information.",
+            "askId": "lcvp-2025-cl-c5d",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+          }
+        ]
+      },
+      "sourceCensus": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2025-full-source-census",
+      "rootSha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+      "secondSha256": "55c463edae2b56ba380d510fd062807e348966745d9801df69d0ed13e4268701"
+    }
+  ],
+  "filings": {
+    "lcvp-2025-cl-c2a": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2025-cl-c2aii": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ],
+    "lcvp-2025-cl-c4a": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2025-cl-c4a-2": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2025-cl-c1c": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ],
+    "lcvp-2025-cl-c2d": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2025-cl-c2d-2": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2025-cl-c4d": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2025-cl-c4d-2": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2025-cl-b2ii": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ],
+    "lcvp-2025-cl-c1b": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2025-cl-c4b": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2025-cl-c5d": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ]
+  },
+  "sourceBindings": [
+    {
+      "cardId": "lcvp-2025-cl-c2a",
+      "beforeId": "lcvp-2025-cl-c2a",
+      "year": 2025,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "13",
+      "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        19
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        19,
+        20,
+        21
+      ],
+      "expectedSchemePages": [
+        10
+      ],
+      "mapSchemePages": [
+        10,
+        11
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2025-cl-c2aii",
+      "beforeId": "lcvp-2025-cl-c2a",
+      "year": 2025,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "13",
+      "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        19
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        19,
+        20,
+        21
+      ],
+      "expectedSchemePages": [
+        10
+      ],
+      "mapSchemePages": [
+        10,
+        11
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-work-placement"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2025-cl-c1c",
+      "beforeId": "lcvp-2025-cl-c1c",
+      "year": 2025,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "12",
+      "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        17
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        16,
+        17,
+        18
+      ],
+      "expectedSchemePages": [
+        9
+      ],
+      "mapSchemePages": [
+        9
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-enterprise-skills"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2025-cl-c2d",
+      "beforeId": "lcvp-2025-cl-c2d",
+      "year": 2025,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "13",
+      "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        21
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        19,
+        20,
+        21
+      ],
+      "expectedSchemePages": [
+        11
+      ],
+      "mapSchemePages": [
+        10,
+        11
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2025-cl-c2d-2",
+      "beforeId": "lcvp-2025-cl-c2d",
+      "year": 2025,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "13",
+      "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        21
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        19,
+        20,
+        21
+      ],
+      "expectedSchemePages": [
+        11
+      ],
+      "mapSchemePages": [
+        10,
+        11
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2025-cl-c4a",
+      "beforeId": "lcvp-2025-cl-c4a",
+      "year": 2025,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "15",
+      "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        25
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        25,
+        26,
+        27
+      ],
+      "expectedSchemePages": [
+        13
+      ],
+      "mapSchemePages": [
+        13,
+        14
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2025-cl-c4a-2",
+      "beforeId": "lcvp-2025-cl-c4a",
+      "year": 2025,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "15",
+      "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        25
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        25,
+        26,
+        27
+      ],
+      "expectedSchemePages": [
+        13
+      ],
+      "mapSchemePages": [
+        13,
+        14
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2025-cl-c4d",
+      "beforeId": "lcvp-2025-cl-c4d",
+      "year": 2025,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "15",
+      "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        27
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        25,
+        26,
+        27
+      ],
+      "expectedSchemePages": [
+        14
+      ],
+      "mapSchemePages": [
+        13,
+        14
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2025-cl-c4d-2",
+      "beforeId": "lcvp-2025-cl-c4d",
+      "year": 2025,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "15",
+      "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        27
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        25,
+        26,
+        27
+      ],
+      "expectedSchemePages": [
+        14
+      ],
+      "mapSchemePages": [
+        13,
+        14
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2025-cl-b2ii",
+      "beforeId": "lcvp-2025-cl-b2ii",
+      "year": 2025,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "10",
+      "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        11
+      ],
+      "separateSharedExtractPages": [
+        9
+      ],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        11
+      ],
+      "expectedSchemePages": [
+        7
+      ],
+      "mapSchemePages": [
+        7
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-enterprise-skills"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2025-cl-c1b",
+      "beforeId": "lcvp-2025-cl-c1b",
+      "year": 2025,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "12",
+      "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        16
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        16,
+        17,
+        18
+      ],
+      "expectedSchemePages": [
+        9
+      ],
+      "mapSchemePages": [
+        9
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2025-cl-c4b",
+      "beforeId": "lcvp-2025-cl-c4b",
+      "year": 2025,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "15",
+      "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        25
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        25,
+        26,
+        27
+      ],
+      "expectedSchemePages": [
+        13
+      ],
+      "mapSchemePages": [
+        13,
+        14
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2025-cl-c5d",
+      "beforeId": "lcvp-2025-cl-c5d",
+      "year": 2025,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "16",
+      "answerMap": "scripts/paper-trail/answers/2025/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        30
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        28,
+        29,
+        30
+      ],
+      "expectedSchemePages": [
+        16
+      ],
+      "mapSchemePages": [
+        15,
+        16
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-an-enterprise-activity"
+        ],
+        "r2"
+      ]
+    }
+  ],
+  "appliedToApplication": false
+}

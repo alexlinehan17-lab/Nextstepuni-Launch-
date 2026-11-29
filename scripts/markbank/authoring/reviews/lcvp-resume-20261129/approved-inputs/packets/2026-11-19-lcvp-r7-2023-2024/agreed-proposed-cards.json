@@ -1,0 +1,1606 @@
+[
+  {
+    "id": "lcvp-2023-cl-b3i",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "different-types-research-may-have-been",
+    "level": "common",
+    "year": 2023,
+    "section": "B",
+    "questionRef": "2023 CL Section B Q3(i) — Two research types",
+    "questionText": "Identify two different types of research that may have been used by the Community Development Committee and give an example of each. Give an advantage of each method.",
+    "stem": "Ballyfert Ballyfert is a small, picturesque town with a population of approximately 1,200 people. It is situated on the popular Wild Atlantic Way tourist route and it is very dependent on its tourism trade. In recent years it has suffered from rural depopulation. A large number of young people have left to attend third level education in other parts of the country. Upon graduation they have moved to big cities to secure employment and have not returned to live in Ballyfert. The town is now hosting 320 refugees and the local people have extended a very warm welcome to them. The local community held a family festival to help increase visitors to the local area and integrate the refugees. One of the main events at the festival was an open‐air market, where local producers showcased their produce and the refugees performed cookery demonstrations of their country’s cuisine. Locals and tourists sampled the produce on show. The event was a great success. A local Community Development Committee has been in existence for a number of years. They noticed a change in the demographics of Ballyfert. They undertook some research which identified two key areas that needed to be focused on. Firstly, in order to make it more attractive for locals to stay, and to encourage people to relocate to Ballyfert, suitable work spaces would have to be available. The committee is aware that future trends in the workplace include more employees working remotely and support for new innovations. The Covid‐19 pandemic has shown the benefits of remote working and having a better work life balance. Secondly, the research also found that to support the integration of the refugees in the local community, a number of initiatives needed to be set up. Suggestions made included English language classes, Start Your Own Business programmes and also clothing and toy appeals. The Community Development Committee must plan continuously so that they can capitalise on their findings. To do this, they requested advice from the Western Development Commission on different types of remote working facilities and Innovation Centres. They were informed that there are numerous options available, for which suitable vacant properties have been identified. It also learned that one of the key areas to the success of the plan is broadband provision. The committee is relieved that Ballyfert has recently benefitted from the National Broadband Plan and the town now has access to high‐speed broadband. The Community Development Committee had a lot of work to do to put their plan into action, all suggestions made are now up and running. A public meeting was called by the chairperson to outline the plans to the community and everyone was invited to become involved. The Community Development Committee plan has now been in operation for six months. A recent evaluation of the plan showed that Ballyfert’s population is growing, bringing back life, activity, enterprise and innovation to the town. The capacity of the community is increasing, leading it to be more sustainable in the long term.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "research-1",
+        "kind": "criterion",
+        "verbatim": "Primary/Field",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Two research types. Two types at one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Primary/Field. Complete original example pool: Survey/questionnaire | Face to face interviews | Focus groups | Suggestion boxes | Visit to other locations/observation | Telephone interviews | Postal surveys. The source gives no completed model advantage; none is invented.",
+        "parts": [
+          {
+            "id": "type",
+            "verbatim": "type",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "research-2",
+        "kind": "criterion",
+        "verbatim": "Secondary/Desk",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Two research types. Two types at one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Secondary/Desk. Complete original example pool: Publications/census | Internet | Case studies | Press releases etc.. The source gives no completed model advantage; none is invented.",
+        "parts": [
+          {
+            "id": "type",
+            "verbatim": "type",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "2 x 3 mark (1+1+1) | 1m for type | 1m for example | 1m for advantage | Any relevant advantage – no repetition"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Ballyfert — complete case study",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2023-cl-b3i-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "different-types-research-may-have-been-r7-part-2",
+    "level": "common",
+    "year": 2023,
+    "section": "B",
+    "questionRef": "2023 CL Section B Q3(i) — Example of each type",
+    "questionText": "Identify two different types of research that may have been used by the Community Development Committee and give an example of each. Give an advantage of each method.",
+    "stem": "Ballyfert Ballyfert is a small, picturesque town with a population of approximately 1,200 people. It is situated on the popular Wild Atlantic Way tourist route and it is very dependent on its tourism trade. In recent years it has suffered from rural depopulation. A large number of young people have left to attend third level education in other parts of the country. Upon graduation they have moved to big cities to secure employment and have not returned to live in Ballyfert. The town is now hosting 320 refugees and the local people have extended a very warm welcome to them. The local community held a family festival to help increase visitors to the local area and integrate the refugees. One of the main events at the festival was an open‐air market, where local producers showcased their produce and the refugees performed cookery demonstrations of their country’s cuisine. Locals and tourists sampled the produce on show. The event was a great success. A local Community Development Committee has been in existence for a number of years. They noticed a change in the demographics of Ballyfert. They undertook some research which identified two key areas that needed to be focused on. Firstly, in order to make it more attractive for locals to stay, and to encourage people to relocate to Ballyfert, suitable work spaces would have to be available. The committee is aware that future trends in the workplace include more employees working remotely and support for new innovations. The Covid‐19 pandemic has shown the benefits of remote working and having a better work life balance. Secondly, the research also found that to support the integration of the refugees in the local community, a number of initiatives needed to be set up. Suggestions made included English language classes, Start Your Own Business programmes and also clothing and toy appeals. The Community Development Committee must plan continuously so that they can capitalise on their findings. To do this, they requested advice from the Western Development Commission on different types of remote working facilities and Innovation Centres. They were informed that there are numerous options available, for which suitable vacant properties have been identified. It also learned that one of the key areas to the success of the plan is broadband provision. The committee is relieved that Ballyfert has recently benefitted from the National Broadband Plan and the town now has access to high‐speed broadband. The Community Development Committee had a lot of work to do to put their plan into action, all suggestions made are now up and running. A public meeting was called by the chairperson to outline the plans to the community and everyone was invited to become involved. The Community Development Committee plan has now been in operation for six months. A recent evaluation of the plan showed that Ballyfert’s population is growing, bringing back life, activity, enterprise and innovation to the town. The capacity of the community is increasing, leading it to be more sustainable in the long term.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "research-1",
+        "kind": "criterion",
+        "verbatim": "Primary/Field",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Example of each type. One example for each of the same two types, one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Primary/Field. Complete original example pool: Survey/questionnaire | Face to face interviews | Focus groups | Suggestion boxes | Visit to other locations/observation | Telephone interviews | Postal surveys. The source gives no completed model advantage; none is invented.",
+        "parts": [
+          {
+            "id": "example",
+            "verbatim": "example",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "research-2",
+        "kind": "criterion",
+        "verbatim": "Secondary/Desk",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Example of each type. One example for each of the same two types, one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Secondary/Desk. Complete original example pool: Publications/census | Internet | Case studies | Press releases etc.. The source gives no completed model advantage; none is invented.",
+        "parts": [
+          {
+            "id": "example",
+            "verbatim": "example",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "2 x 3 mark (1+1+1) | 1m for type | 1m for example | 1m for advantage | Any relevant advantage – no repetition"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Ballyfert — complete case study",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2023-cl-b3i-3",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "different-types-research-may-have-been-r7-part-3",
+    "level": "common",
+    "year": 2023,
+    "section": "B",
+    "questionRef": "2023 CL Section B Q3(i) — Advantage of each type",
+    "questionText": "Give an advantage of each method.",
+    "stem": "Ballyfert Ballyfert is a small, picturesque town with a population of approximately 1,200 people. It is situated on the popular Wild Atlantic Way tourist route and it is very dependent on its tourism trade. In recent years it has suffered from rural depopulation. A large number of young people have left to attend third level education in other parts of the country. Upon graduation they have moved to big cities to secure employment and have not returned to live in Ballyfert. The town is now hosting 320 refugees and the local people have extended a very warm welcome to them. The local community held a family festival to help increase visitors to the local area and integrate the refugees. One of the main events at the festival was an open‐air market, where local producers showcased their produce and the refugees performed cookery demonstrations of their country’s cuisine. Locals and tourists sampled the produce on show. The event was a great success. A local Community Development Committee has been in existence for a number of years. They noticed a change in the demographics of Ballyfert. They undertook some research which identified two key areas that needed to be focused on. Firstly, in order to make it more attractive for locals to stay, and to encourage people to relocate to Ballyfert, suitable work spaces would have to be available. The committee is aware that future trends in the workplace include more employees working remotely and support for new innovations. The Covid‐19 pandemic has shown the benefits of remote working and having a better work life balance. Secondly, the research also found that to support the integration of the refugees in the local community, a number of initiatives needed to be set up. Suggestions made included English language classes, Start Your Own Business programmes and also clothing and toy appeals. The Community Development Committee must plan continuously so that they can capitalise on their findings. To do this, they requested advice from the Western Development Commission on different types of remote working facilities and Innovation Centres. They were informed that there are numerous options available, for which suitable vacant properties have been identified. It also learned that one of the key areas to the success of the plan is broadband provision. The committee is relieved that Ballyfert has recently benefitted from the National Broadband Plan and the town now has access to high‐speed broadband. The Community Development Committee had a lot of work to do to put their plan into action, all suggestions made are now up and running. A public meeting was called by the chairperson to outline the plans to the community and everyone was invited to become involved. The Community Development Committee plan has now been in operation for six months. A recent evaluation of the plan showed that Ballyfert’s population is growing, bringing back life, activity, enterprise and innovation to the town. The capacity of the community is increasing, leading it to be more sustainable in the long term.\n\nIdentify two different types of research that may have been used by the Community Development Committee and give an example of each.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Practice scope: Advantage of each type. One advantage per same method at one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed direction: Any relevant advantage – no repetition. The scheme supplies no advantage model.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "2 x 3 mark (1+1+1) | 1m for type | 1m for example | 1m for advantage | Any relevant advantage – no repetition"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Ballyfert — complete case study",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2023-cl-c4d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "methods-business-may-use-evaluate-its",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q4(d) — Explain three evaluation methods",
+    "questionText": "Explain three methods a business may use to evaluate its success.",
+    "stem": "A business requires many elements to be successful.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Method + Explanation of Method",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Explain three evaluation methods. Three method-and-explanation responses at 2 marks, 1+1. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context. Complete original guidance: Profits/turnover/sales - increased from previous years. Meeting targeted profits/Improved share price | Comparisons with competitors/market share/being the dominant business in a particular industry or for a particular product | Winning awards/recognition from the industry/ISO awards | Good staff relations/no strikes/low staff turnover/committed hardworking staff | Customer loyalty/customers stay with the business, keep coming back/customer feedback | Size of the business/expansion/gaining new markets/new products/diversification | Continuity/length of time in business | Evaluate the success by comparing your business plan to your progress/achieving aims",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Method",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "Explanation of Method",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Method + Explanation of Method",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Explain three evaluation methods. Three method-and-explanation responses at 2 marks, 1+1. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Method",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "Explanation of Method",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "Method + Explanation of Method",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Explain three evaluation methods. Three method-and-explanation responses at 2 marks, 1+1. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Method",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "Explanation of Method",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Three methods explained | 3 x 3 marks (1+1+1) | No repetition of reasons | 1 for Method | 1 for Explanation of Method | 1 for reason of choosing Method"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        27
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2023-cl-c4d-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "methods-business-may-use-evaluate-its-r7-part-2",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q4(d) — Reasons for those choices",
+    "questionText": "Give reasons why the business may have chosen these methods.",
+    "stem": "A business requires many elements to be successful.\n\nExplain three methods a business may use to evaluate its success.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "unprinted": true,
+        "contextNote": "Practice scope: Reasons for those choices. Three distinct reasons at one mark each, matched to the same methods. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context. The eight models describe success indicators or comparisons, but print no separate reason for selecting each method. Preserve them as method guidance; do not invent the missing justifications. Original marking directions: Three methods explained | 3 x 3 marks (1+1+1) | No repetition of reasons | 1 for Method | 1 for Explanation of Method | 1 for reason of choosing Method Method guidance retained for context: Profits/turnover/sales - increased from previous years. Meeting targeted profits/Improved share price | Comparisons with competitors/market share/being the dominant business in a particular industry or for a particular product | Winning awards/recognition from the industry/ISO awards | Good staff relations/no strikes/low staff turnover/committed hardworking staff | Customer loyalty/customers stay with the business, keep coming back/customer feedback | Size of the business/expansion/gaining new markets/new products/diversification | Continuity/length of time in business | Evaluate the success by comparing your business plan to your progress/achieving aims",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Three methods explained | 3 x 3 marks (1+1+1) | No repetition of reasons | 1 for Method | 1 for Explanation of Method | 1 for reason of choosing Method"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        27
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2023-cl-c6a",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "c6a",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q6(a) — Name two Leaving Certificate subjects",
+    "questionText": "Name two Leaving Certificate subjects you are studying and outline how both would be useful in helping you to understand the operation of a business.",
+    "stem": "The visit out and visit in activities in Link Modules can provide many learning opportunities.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Practice scope: Name two Leaving Certificate subjects. Two subjects at one mark each. Retain the full visit-out/visit-in stem and the same two chosen subjects on the second part. The scheme gives only criteria; do not invent subjects or usefulness examples. Two subjects named is a criterion with no example subject. Original marking directions: 1m for subject, 1m for operation of business | Two subjects named (1 +1) | How the subject was useful in understanding the operation of the business (1+1)",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "1m for subject, 1m for operation of business | Two subjects named (1 +1) | How the subject was useful in understanding the operation of the business (1+1)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        31
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2023-cl-c6a-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "c6a-r7-part-2",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q6(a) — Outline their usefulness in business",
+    "questionText": "Name two Leaving Certificate subjects you are studying and outline how both would be useful in helping you to understand the operation of a business.",
+    "stem": "The visit out and visit in activities in Link Modules can provide many learning opportunities.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Practice scope: Outline their usefulness in business. One usefulness statement for each named subject, one mark each. Retain the full visit-out/visit-in stem and the same two chosen subjects on the second part. The scheme gives only criteria; do not invent subjects or usefulness examples. How the subject was useful is a criterion with no model usefulness answer. Original marking directions: 1m for subject, 1m for operation of business | Two subjects named (1 +1) | How the subject was useful in understanding the operation of the business (1+1)",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "1m for subject, 1m for operation of business | Two subjects named (1 +1) | How the subject was useful in understanding the operation of the business (1+1)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        31
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2023-cl-c7b",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "c7b",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q7(b) — Identify one responsible enterprise",
+    "questionText": "Identify an enterprise that has an active CSR policy and explain how this policy impacts on the stakeholders (e.g. employees, suppliers etc.) of this enterprise.",
+    "stem": "Corporate Social Responsibility plays a valuable role in society.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 1,
+    "rows": [
+      {
+        "id": "enterprise",
+        "kind": "point",
+        "verbatim": "1m for enterprise e.g. Fast food restaurant",
+        "marks": 1,
+        "contextNote": "Practice scope: Identify one responsible enterprise. One enterprise at one mark. Retain the chosen enterprise on the second part. Keep the printed Fast food restaurant example; do not replace it with an invented named company or call the entire answer absent. Preserve all seven stakeholder models. Identify ONE enterprise with an active CSR policy, 1 mark. All three impacts must concern this SAME enterprise; the printed fast-food restaurant is illustrative."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "1m for enterprise e.g. Fast food restaurant | 3 X 2 marks (1 + 1) impacts on stakeholders | Statement & expansion"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        34
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2023-cl-c7b-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "c7b-r7-part-2",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q7(b) — Outline stakeholder effects",
+    "questionText": "Identify an enterprise that has an active CSR policy and explain how this policy impacts on the stakeholders (e.g. employees, suppliers etc.) of this enterprise.",
+    "stem": "Corporate Social Responsibility plays a valuable role in society.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "stakeholder-impacts",
+        "kind": "criterion",
+        "verbatim": "impacts on stakeholders",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "contextNote": "Practice scope: Outline stakeholder effects. Three stakeholder impacts at 2 marks each, 1+1. Retain the chosen enterprise on the second part. Keep the printed Fast food restaurant example; do not replace it with an invented named company or call the entire answer absent. Preserve all seven stakeholder models. THREE stakeholder impacts, statement + matching expansion, 1+1 each. Complete original models: Customers – More fruit and vegetables on their menu/less salt/low fat dairy/calorie count given Employees – Training/apprenticeships/promotion of diversity/gender equality/ageism Suppliers – Human rights/Ethical practices/Carbon footprint/Sustainable resources/production Community - Charities/ disaster relief/ donations /sponsorship Environment - Waste reduction/recycling/electric vehicles Government – Pay taxes on time/ providing employment Shareholders – receive higher dividend",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "1m for enterprise e.g. Fast food restaurant | 3 X 2 marks (1 + 1) impacts on stakeholders | Statement & expansion"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        34
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-b3iii",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "b3iii",
+    "level": "common",
+    "year": 2024,
+    "section": "B",
+    "questionRef": "2024 CL Section B Q3(iii) — Choose option for Sandra",
+    "questionText": "Which option would you recommend for Sandra?",
+    "stem": "So Soft by Sandra Sandra always had an interest in fashion and graduated from college with a degree in Business. Having worked as a fashion buyer for several years, she was promoted to team leader. She enjoyed her job and gained experience in contract negotiation, budgetary control, logistics, predicting future trends and people management. A few years later, Sandra had a baby born with sensitive skin. She found it very difficult to source baby clothes in Ireland that did not irritate his skin. She realised there was a gap in the market for sustainable organic clothing for children and babies. Following her return to work after maternity leave, Sandra was made redundant. Her employer left the Irish market due to a downturn in the global economy. Remembering her organic clothing idea, Sandra arranged a meeting with her Local Enterprise Office (LEO). They explained the importance of preparing a business plan and advised her how to secure funding for her new venture. She was also informed that she may be eligible for social welfare supports. With this knowledge, Sandra decided to take the risk to start up So Soft by Sandra. Using her own savings, a small loan from her local bank, and a grant from LEO, Sandra launched her online business. She became a member of a local co‐operative, buying recycled organic clothing from local suppliers and using the services of dressmakers to make her clothes. It was important to Sandra to stay true to her core values and to reduce waste while promoting a circular economy. After two years of trading, Sandra felt that there was no more capacity to expand in the organic baby clothes market. She had already added organic baby accessories and personalised gifts to her product range. Sticking to her theme of a circular economy and having completed online surveys and focus groups with clients, Sandra now offers an online marketplace, called Babyboo, where pre‐loved baby clothes can be bought and sold. Sandra’s business model takes 15% of each sale made on the Babyboo platform. By reselling baby clothes, Sandra is keeping these clothes in use for longer. Despite the hard work involved in running a small business, Sandra does not regret moving from being an employee to being a business owner. She has won several industry awards for her innovative product design and sustainable business practices. Sandra has been offered the opportunity to sell her clothing range and accessories in a large Dublin department store. It will mean that she will reach a wider audience and grow her business but it will require further financial investment. At the same time, the online fashion retailer, Zebra, has offered her €1 million for her Babyboo platform. She is presently examining the various options available to her.\n\nSandra’s options for the future include selling to Zebra or expanding into the large Dublin department store.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 1,
+    "rows": [
+      {
+        "id": "option",
+        "kind": "criterion",
+        "verbatim": "Option",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Choose option for Sandra. One option at one mark. Preserve full So Soft by Sandra case and the sentence giving both options. Retain six sale-route and eight department-store-route reasons. The student chooses one route; do not add both routes together. Choose ONE of the two complete printed options, 1 mark. All THREE reasons must support that SAME option. Option 1 - Sell Babyboo to Zebra | Option 2 - Expand into the Department store"
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "4 marks – Option 1m | + 3 valid reasons 3@1m"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "So Soft by Sandra — complete case study",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2024-cl-b3iii-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "b3iii-r7-part-2",
+    "level": "common",
+    "year": 2024,
+    "section": "B",
+    "questionRef": "2024 CL Section B Q3(iii) — Three reasons for the choice",
+    "questionText": "Give reasons for your choice.",
+    "stem": "So Soft by Sandra Sandra always had an interest in fashion and graduated from college with a degree in Business. Having worked as a fashion buyer for several years, she was promoted to team leader. She enjoyed her job and gained experience in contract negotiation, budgetary control, logistics, predicting future trends and people management. A few years later, Sandra had a baby born with sensitive skin. She found it very difficult to source baby clothes in Ireland that did not irritate his skin. She realised there was a gap in the market for sustainable organic clothing for children and babies. Following her return to work after maternity leave, Sandra was made redundant. Her employer left the Irish market due to a downturn in the global economy. Remembering her organic clothing idea, Sandra arranged a meeting with her Local Enterprise Office (LEO). They explained the importance of preparing a business plan and advised her how to secure funding for her new venture. She was also informed that she may be eligible for social welfare supports. With this knowledge, Sandra decided to take the risk to start up So Soft by Sandra. Using her own savings, a small loan from her local bank, and a grant from LEO, Sandra launched her online business. She became a member of a local co‐operative, buying recycled organic clothing from local suppliers and using the services of dressmakers to make her clothes. It was important to Sandra to stay true to her core values and to reduce waste while promoting a circular economy. After two years of trading, Sandra felt that there was no more capacity to expand in the organic baby clothes market. She had already added organic baby accessories and personalised gifts to her product range. Sticking to her theme of a circular economy and having completed online surveys and focus groups with clients, Sandra now offers an online marketplace, called Babyboo, where pre‐loved baby clothes can be bought and sold. Sandra’s business model takes 15% of each sale made on the Babyboo platform. By reselling baby clothes, Sandra is keeping these clothes in use for longer. Despite the hard work involved in running a small business, Sandra does not regret moving from being an employee to being a business owner. She has won several industry awards for her innovative product design and sustainable business practices. Sandra has been offered the opportunity to sell her clothing range and accessories in a large Dublin department store. It will mean that she will reach a wider audience and grow her business but it will require further financial investment. At the same time, the online fashion retailer, Zebra, has offered her €1 million for her Babyboo platform. She is presently examining the various options available to her.\n\nSandra’s options for the future include selling to Zebra or expanding into the large Dublin department store. Which option would you recommend for Sandra?",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "reasons",
+        "kind": "criterion",
+        "verbatim": "3 valid reasons",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "contextNote": "Practice scope: Three reasons for the choice. Three valid reasons at one mark each, within selected route. Preserve full So Soft by Sandra case and the sentence giving both options. Retain six sale-route and eight department-store-route reasons. The student chooses one route; do not add both routes together. Three distinct matching reasons, 1 mark each. Both full source pools are preserved: Option 1 - Sell Babyboo to Zebra: Make a lot of money/€1 million on sale / Less responsibility / Better work life balance / More time and energy to focus on So Soft / Reinvest money into So Soft / Start a new business with the €1 million proceeds from the sale of Babyboo | Option 2 - Expand into the Department store: Retain control of the business/core values / Grow her sales and business / Make greater profits / Self-Actualisation / Company could become more valuable / Professional marketing including merchandising, advertising and display / Opportunity for collaboration with other brands or baby products / Access to established customer base",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "4 marks – Option 1m | + 3 valid reasons 3@1m"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "So Soft by Sandra — complete case study",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2024-cl-c1bi",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "c1bi",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q1(b)(i) — Name research type",
+    "questionText": "What is the term used to describe this type of market research?",
+    "stem": "Marketing is an essential part of business. Information, like that in the table below, is available to all businesses. Forecast Growth in Irish Economy Years 2022 2023 2024 2025 % 9.5 2.9 2.6 2.3 (www.centralbank.ie, 2023)",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 1,
+    "rows": [
+      {
+        "id": "research-type",
+        "kind": "point",
+        "verbatim": "Desk/Secondary",
+        "marks": 1,
+        "contextNote": "Practice scope: Name research type. One term at one mark; Desk/Secondary. Retain the original table and source attribution: Forecast Growth in Irish Economy, 2022–2025, 9.5/2.9/2.6/2.3, centralbank.ie 2023. Preserve the complete definition of desk research after reveal. Carry the chosen term and original table into the explanation part. Required type of research, 1 mark; explanation is a separate required three-mark component."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Type of Research 1m | Explanation 3@1m | Type of Research = Desk/Secondary (1m)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original growth table, attribution and question",
+      "pages": [
+        16
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c1bi-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "c1bi-r7-part-2",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q1(b)(i) — Explain that type",
+    "questionText": "Explain your answer.",
+    "stem": "Marketing is an essential part of business. Information, like that in the table below, is available to all businesses. Forecast Growth in Irish Economy Years 2022 2023 2024 2025 % 9.5 2.9 2.6 2.3 (www.centralbank.ie, 2023)\n\nWhat is the term used to describe this type of market research?",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "explanation",
+        "kind": "criterion",
+        "verbatim": "Desk Research is a type of market research that involves collecting/and examining information/that already exists/and is easy to get such as published government reports to get initial ideas about your research topic/helps to make decisions.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "contextNote": "Practice scope: Explain that type. Three one-mark explanation components from the full printed model. Retain the original table and source attribution: Forecast Growth in Irish Economy, 2022–2025, 9.5/2.9/2.6/2.3, centralbank.ie 2023. Preserve the complete definition of desk research after reveal. Carry the chosen term and original table into the explanation part. Explanation 3@1m. Credit three valid content points in the complete source definition; no additional mandatory phrase set is inferred.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Type of Research 1m | Explanation 3@1m | Type of Research = Desk/Secondary (1m)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original growth table, attribution and question",
+      "pages": [
+        16
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c2d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "methods-could-be-used-evaluate-visit",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q2(d) — Describe three evaluation methods",
+    "questionText": "Describe three methods that could be used to evaluate the visit in.",
+    "stem": "Your Link Modules class is organising a visit in from a business enterprise.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Method + Expansion",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Describe three evaluation methods. Three method-and-expansion responses at 2 marks, 1+1. Preserve all seven full models over scheme pages 8–9, including explanations and selection reasons. No repetition of reasons. Keep visit-in stem and same three chosen methods. Complete original guidance: Analyse the success of the activity/were the aims achieved – comparison to the action plan/schedule of time/information received etc. Measure the results against the aims/objectives. This is a good method to choose as it allows you to see clearly if the aims of the activity have been met, discover what we would do differently next time | Group discussion – everyone gets a chance to speak/review of how the team worked/disagreements/how were disputes settled – easy to do/inexpensive/variety of opinions given | Ask teacher/visitor/another adult – can give objective opinion on how they think the event went - This allows the class to practise communication skills If questions are unclear they can be explained It is very easy to organise and carry out There is no cost involved/honest feedback/review of the activity can be received | Survey/Questionnaire – can be given to all parties involved-anonymous/easy to administer/collate results/generally inexpensive/good response rate/objectivity | Compare your performance with other teams/other year groups – will be able to see the similarities and differences. Review teamwork – what teamwork elements worked well/didn’t work well? Did all team members work well as a team? Were all class members aware of their role and function? How were any conflicts handled? | Self-evaluation – students can gain an insight into what was learned/set future goals for improvement/consider what strengths and weaknesses they have – may critique their own future work within a team | Quality of portfolio item written – if you have enough information to complete the portfolio item. This is an easy method to use as class members must produce a report for the Portfolio of Coursework. Reports can be discussed/compared for quality and content",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Method",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "Expansion",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Method + Expansion",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Describe three evaluation methods. Three method-and-expansion responses at 2 marks, 1+1. Preserve all seven full models over scheme pages 8–9, including explanations and selection reasons. No repetition of reasons. Keep visit-in stem and same three chosen methods.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Method",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "Expansion",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "Method + Expansion",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Describe three evaluation methods. Three method-and-expansion responses at 2 marks, 1+1. Preserve all seven full models over scheme pages 8–9, including explanations and selection reasons. No repetition of reasons. Keep visit-in stem and same three chosen methods.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Method",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "Expansion",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "9 marks 3@3m (1 + 1 + 1) | Method, expansion, and reason method chosen | No repetition of reason allowed"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        21
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c2d-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "methods-could-be-used-evaluate-visit-r7-part-2",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q2(d) — Reasons for each choice",
+    "questionText": "Give one reason for each method chosen.",
+    "stem": "Your Link Modules class is organising a visit in from a business enterprise.\n\nDescribe three methods that could be used to evaluate the visit in.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Reason method chosen",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Reasons for each choice. One reason for each of the same three methods, one mark each. Preserve all seven full models over scheme pages 8–9, including explanations and selection reasons. No repetition of reasons. Keep visit-in stem and same three chosen methods. Complete original guidance: Analyse the success of the activity/were the aims achieved – comparison to the action plan/schedule of time/information received etc. Measure the results against the aims/objectives. This is a good method to choose as it allows you to see clearly if the aims of the activity have been met, discover what we would do differently next time | Group discussion – everyone gets a chance to speak/review of how the team worked/disagreements/how were disputes settled – easy to do/inexpensive/variety of opinions given | Ask teacher/visitor/another adult – can give objective opinion on how they think the event went - This allows the class to practise communication skills If questions are unclear they can be explained It is very easy to organise and carry out There is no cost involved/honest feedback/review of the activity can be received | Survey/Questionnaire – can be given to all parties involved-anonymous/easy to administer/collate results/generally inexpensive/good response rate/objectivity | Compare your performance with other teams/other year groups – will be able to see the similarities and differences. Review teamwork – what teamwork elements worked well/didn’t work well? Did all team members work well as a team? Were all class members aware of their role and function? How were any conflicts handled? | Self-evaluation – students can gain an insight into what was learned/set future goals for improvement/consider what strengths and weaknesses they have – may critique their own future work within a team | Quality of portfolio item written – if you have enough information to complete the portfolio item. This is an easy method to use as class members must produce a report for the Portfolio of Coursework. Reports can be discussed/compared for quality and content",
+        "parts": [
+          {
+            "id": "component-3",
+            "verbatim": "Reason method chosen",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Reason method chosen",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Reasons for each choice. One reason for each of the same three methods, one mark each. Preserve all seven full models over scheme pages 8–9, including explanations and selection reasons. No repetition of reasons. Keep visit-in stem and same three chosen methods.",
+        "parts": [
+          {
+            "id": "component-3",
+            "verbatim": "Reason method chosen",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "Reason method chosen",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Reasons for each choice. One reason for each of the same three methods, one mark each. Preserve all seven full models over scheme pages 8–9, including explanations and selection reasons. No repetition of reasons. Keep visit-in stem and same three chosen methods.",
+        "parts": [
+          {
+            "id": "component-3",
+            "verbatim": "Reason method chosen",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "9 marks 3@3m (1 + 1 + 1) | Method, expansion, and reason method chosen | No repetition of reason allowed"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        21
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c3d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-4",
+    "conceptId": "issues-might-arise-local-communities-these",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q3(d) — Three community issues",
+    "questionText": "Identify three issues that might arise in local communities.",
+    "stem": "My Own Place encourages change for the future.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Challenge/Issue",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Three community issues. Three issues at one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions. Complete original guidance: Challenge/Issue → Way to overcome (Examples) | Housing/homelessness → Discussion with council/politicians | Employment/availability of jobs/lack of workers → Attract new employers to the local areas/work with education partners to provide training to attract certain industries | Transport/Infrastructure → Lobby transport companies/council to provide infrastructure/local link buses | Education/school places → Contact Dept. of Education to increase places | Environment/Litter/pollution → Promote environmental awareness in the local area/voluntary groups/clean ups/electric car charging points | Lack of facilities → Politicians/Local Authority/Funding/Fundraise/Donations | Social issues (vandalism/crime/gangs/addiction) → Community groups /cameras/available funding | Any other relevant point",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Challenge/Issue",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Challenge/Issue",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Three community issues. Three issues at one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Challenge/Issue",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "Challenge/Issue",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Three community issues. Three issues at one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Challenge/Issue",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "9 marks 3@3m (1 + 1 + 1) | Challenge/Issue 1m + 2 ways to overcome 1m, 1m"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        24
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c3d-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-4",
+    "conceptId": "issues-might-arise-local-communities-these-r7-part-2",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q3(d) — Ways to overcome each issue",
+    "questionText": "Explain how these issues may be overcome.",
+    "stem": "My Own Place encourages change for the future.\n\nIdentify three issues that might arise in local communities.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "First way to overcome + Second way to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Ways to overcome each issue. Two distinct ways for each of the same three issues, one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions. Complete original guidance: Challenge/Issue → Way to overcome (Examples) | Housing/homelessness → Discussion with council/politicians | Employment/availability of jobs/lack of workers → Attract new employers to the local areas/work with education partners to provide training to attract certain industries | Transport/Infrastructure → Lobby transport companies/council to provide infrastructure/local link buses | Education/school places → Contact Dept. of Education to increase places | Environment/Litter/pollution → Promote environmental awareness in the local area/voluntary groups/clean ups/electric car charging points | Lack of facilities → Politicians/Local Authority/Funding/Fundraise/Donations | Social issues (vandalism/crime/gangs/addiction) → Community groups /cameras/available funding | Any other relevant point",
+        "parts": [
+          {
+            "id": "component-2",
+            "verbatim": "First way to overcome",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-3",
+            "verbatim": "Second way to overcome",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "First way to overcome + Second way to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Ways to overcome each issue. Two distinct ways for each of the same three issues, one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions.",
+        "parts": [
+          {
+            "id": "component-2",
+            "verbatim": "First way to overcome",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-3",
+            "verbatim": "Second way to overcome",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "First way to overcome + Second way to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Ways to overcome each issue. Two distinct ways for each of the same three issues, one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions.",
+        "parts": [
+          {
+            "id": "component-2",
+            "verbatim": "First way to overcome",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-3",
+            "verbatim": "Second way to overcome",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: For Education/school places the only model is Contact Dept. of Education to increase places. A second way is not printed. Retain this model and every other table row; scope the notice to the missing additional way. The existing printed criteria carry the marks; this notice adds no marks."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "9 marks 3@3m (1 + 1 + 1) | Challenge/Issue 1m + 2 ways to overcome 1m, 1m"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        24
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c5c",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "resources-needed-run-apprenticeship-fair-each",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q5(c) — Identify resources for fair",
+    "questionText": "Identify the resources needed to run this Apprenticeship Fair.",
+    "stem": "Your Link Modules class has decided to run an Apprenticeship Fair for the students in your school.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Resource",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Identify resources for fair. Three resources at one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair. Complete original guidance: Exhibitors – businesses/colleges to come into school and students | Staffing – e.g. need teachers involved to help with organising the event e.g. Career Guidance teacher/Caretakers | Materials – exhibitor booths/refreshments/socket points/free merchandise | Facilities – location of the exhibition/right venue | Finance – attendance fee/sponsorship | Internet and ICT - customise an event page/promotion of the fair/set up registration Any relevant statement why the resource is needed for the Apprenticeship Fair",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Resource",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Resource",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Identify resources for fair. Three resources at one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Resource",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "Resource",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Identify resources for fair. Three resources at one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Resource",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Identify the Resource = 1m | Why needed = 1m | 6 marks 3@2m (1 + 1) | Any relevant statement why the resource is needed for the Apprenticeship Fair"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        29
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c5c-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "resources-needed-run-apprenticeship-fair-each-r7-part-2",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q5(c) — Why each is needed",
+    "questionText": "Outline why each resource is needed.",
+    "stem": "Your Link Modules class has decided to run an Apprenticeship Fair for the students in your school.\n\nIdentify the resources needed to run this Apprenticeship Fair.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Why needed",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Why each is needed. One reason for each of the same three resources, one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair. Complete original guidance: Exhibitors – businesses/colleges to come into school and students | Staffing – e.g. need teachers involved to help with organising the event e.g. Career Guidance teacher/Caretakers | Materials – exhibitor booths/refreshments/socket points/free merchandise | Facilities – location of the exhibition/right venue | Finance – attendance fee/sponsorship | Internet and ICT - customise an event page/promotion of the fair/set up registration Any relevant statement why the resource is needed for the Apprenticeship Fair",
+        "parts": [
+          {
+            "id": "component-2",
+            "verbatim": "Why needed",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Why needed",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Why each is needed. One reason for each of the same three resources, one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair.",
+        "parts": [
+          {
+            "id": "component-2",
+            "verbatim": "Why needed",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "Why needed",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Why each is needed. One reason for each of the same three resources, one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair.",
+        "parts": [
+          {
+            "id": "component-2",
+            "verbatim": "Why needed",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: Options 1 Exhibitors, 3 Materials, 4 Facilities and 5 Finance list people/items/examples without a model explaining why they are needed. Options 2 and 6 do supply purpose clauses. Keep all six and scope the fixed-line notice to absent reasons. The existing printed criteria carry the marks; this notice adds no marks."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Identify the Resource = 1m | Why needed = 1m | 6 marks 3@2m (1 + 1) | Any relevant statement why the resource is needed for the Apprenticeship Fair"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        29
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  }
+]
