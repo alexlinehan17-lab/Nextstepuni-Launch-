@@ -1,0 +1,2309 @@
+[
+  {
+    "cardId": "lcvp-2019-cl-c3b",
+    "pointer": "/rows/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Agenda items",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2019/LC462CLP000EV.pdf",
+      "sha256": "a342ee8e6a4394b8bb3e49e2809f165ebfb951dabe272783ee58129147037259",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      12
+    ],
+    "currentText": "Agenda items",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 5,
+    "kindOnCard": "anyN",
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2019-cl-c5d-2",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "Way relevant to challenge 1",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2019/LC462CLP000EV.pdf",
+      "sha256": "a342ee8e6a4394b8bb3e49e2809f165ebfb951dabe272783ee58129147037259",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "currentText": "Way relevant to challenge 1",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2019-cl-c5d-2",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Way relevant to challenge 2",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2019/LC462CLP000EV.pdf",
+      "sha256": "a342ee8e6a4394b8bb3e49e2809f165ebfb951dabe272783ee58129147037259",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "currentText": "Way relevant to challenge 2",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2019-cl-c5d-2",
+    "pointer": "/rows/0/parts/2/verbatim",
+    "kind": "row-or-part",
+    "text": "Way relevant to challenge 3",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2019/LC462CLP000EV.pdf",
+      "sha256": "a342ee8e6a4394b8bb3e49e2809f165ebfb951dabe272783ee58129147037259",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "currentText": "Way relevant to challenge 3",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2020-cl-c4d",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Explanation",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2020/LC462CLP000EV.pdf",
+      "sha256": "64a81c98ffb5ac3bd511c23e4f0215c8c5a06430c7332496123d8adcd9cf90c4",
+      "pageCountFromReadingRecord": 22
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "currentText": "Explanation",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2020-cl-c4d",
+    "pointer": "/rows/1/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Explanation",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2020/LC462CLP000EV.pdf",
+      "sha256": "64a81c98ffb5ac3bd511c23e4f0215c8c5a06430c7332496123d8adcd9cf90c4",
+      "pageCountFromReadingRecord": 22
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "currentText": "Explanation",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2020-cl-c4d",
+    "pointer": "/rows/2/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Explanation",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2020/LC462CLP000EV.pdf",
+      "sha256": "64a81c98ffb5ac3bd511c23e4f0215c8c5a06430c7332496123d8adcd9cf90c4",
+      "pageCountFromReadingRecord": 22
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "currentText": "Explanation",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-c7c",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "Way 1",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+      "pageCountFromReadingRecord": 23
+    },
+    "schemePhysicalPages": [
+      20,
+      21
+    ],
+    "currentText": "Way 1",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-c7c",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Way 2",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+      "pageCountFromReadingRecord": 23
+    },
+    "schemePhysicalPages": [
+      20,
+      21
+    ],
+    "currentText": "Way 2",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-c7c",
+    "pointer": "/rows/0/parts/2/verbatim",
+    "kind": "row-or-part",
+    "text": "Way 3",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+      "pageCountFromReadingRecord": 23
+    },
+    "schemePhysicalPages": [
+      20,
+      21
+    ],
+    "currentText": "Way 3",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-c7c",
+    "pointer": "/rows/0/parts/3/verbatim",
+    "kind": "row-or-part",
+    "text": "Way 4",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+      "pageCountFromReadingRecord": 23
+    },
+    "schemePhysicalPages": [
+      20,
+      21
+    ],
+    "currentText": "Way 4",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-c7c-2",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "Reason 1",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+      "pageCountFromReadingRecord": 23
+    },
+    "schemePhysicalPages": [
+      20,
+      21
+    ],
+    "currentText": "Reason 1",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-c7c-2",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Reason 2",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+      "pageCountFromReadingRecord": 23
+    },
+    "schemePhysicalPages": [
+      20,
+      21
+    ],
+    "currentText": "Reason 2",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-c7c-2",
+    "pointer": "/rows/0/parts/2/verbatim",
+    "kind": "row-or-part",
+    "text": "Reason 3",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+      "pageCountFromReadingRecord": 23
+    },
+    "schemePhysicalPages": [
+      20,
+      21
+    ],
+    "currentText": "Reason 3",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-c7c-2",
+    "pointer": "/rows/0/parts/3/verbatim",
+    "kind": "row-or-part",
+    "text": "Reason 4",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+      "pageCountFromReadingRecord": 23
+    },
+    "schemePhysicalPages": [
+      20,
+      21
+    ],
+    "currentText": "Reason 4",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2024-cl-c2b",
+    "pointer": "/rows/2/verbatim",
+    "kind": "row-or-part",
+    "text": "Other agenda items",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      8
+    ],
+    "currentText": "Other agenda items",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 4,
+    "kindOnCard": "anyN",
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2024-cl-c2d",
+    "pointer": "/rows/0/verbatim",
+    "kind": "row-or-part",
+    "text": "Method + Expansion",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      8,
+      9
+    ],
+    "currentText": "Method + Expansion",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 2,
+    "kindOnCard": "criterion",
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2024-cl-c2d",
+    "pointer": "/rows/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Method + Expansion",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      8,
+      9
+    ],
+    "currentText": "Method + Expansion",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 2,
+    "kindOnCard": "criterion",
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2024-cl-c2d",
+    "pointer": "/rows/2/verbatim",
+    "kind": "row-or-part",
+    "text": "Method + Expansion",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      8,
+      9
+    ],
+    "currentText": "Method + Expansion",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 2,
+    "kindOnCard": "criterion",
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2024-cl-c3d-2",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "First way to overcome",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      10
+    ],
+    "currentText": "First way to overcome",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2024-cl-c3d-2",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Second way to overcome",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      10
+    ],
+    "currentText": "Second way to overcome",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2024-cl-c3d-2",
+    "pointer": "/rows/1/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "First way to overcome",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      10
+    ],
+    "currentText": "First way to overcome",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2024-cl-c3d-2",
+    "pointer": "/rows/1/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Second way to overcome",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      10
+    ],
+    "currentText": "Second way to overcome",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2024-cl-c3d-2",
+    "pointer": "/rows/2/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "First way to overcome",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      10
+    ],
+    "currentText": "First way to overcome",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2024-cl-c3d-2",
+    "pointer": "/rows/2/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Second way to overcome",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      10
+    ],
+    "currentText": "Second way to overcome",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2025-cl-c1c",
+    "pointer": "/rows/0/parts/3/verbatim",
+    "kind": "row-or-part",
+    "text": "Question 1",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+      "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      9
+    ],
+    "currentText": "Question 1",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2025-cl-c1c",
+    "pointer": "/rows/0/parts/4/verbatim",
+    "kind": "row-or-part",
+    "text": "Question 2",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+      "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      9
+    ],
+    "currentText": "Question 2",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2025-cl-c1c",
+    "pointer": "/rows/0/parts/5/verbatim",
+    "kind": "row-or-part",
+    "text": "Question 3",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+      "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      9
+    ],
+    "currentText": "Question 3",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2025-cl-c1c",
+    "pointer": "/rows/0/parts/6/verbatim",
+    "kind": "row-or-part",
+    "text": "Question 4",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+      "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      9
+    ],
+    "currentText": "Question 4",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2025-cl-c1c",
+    "pointer": "/rows/0/parts/7/verbatim",
+    "kind": "row-or-part",
+    "text": "Question 5",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+      "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      9
+    ],
+    "currentText": "Question 5",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2026-cl-c7d",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "Group method",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "sha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+      "pageCountFromReadingRecord": 22
+    },
+    "schemePhysicalPages": [
+      21
+    ],
+    "currentText": "Group method",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 3,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2026-cl-c7d",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Personal method",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "sha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+      "pageCountFromReadingRecord": 22
+    },
+    "schemePhysicalPages": [
+      21
+    ],
+    "currentText": "Personal method",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 3,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2026-cl-c7d",
+    "pointer": "/rows/0/parts/2/verbatim",
+    "kind": "row-or-part",
+    "text": "Other group or personal method",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "sha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+      "pageCountFromReadingRecord": 22
+    },
+    "schemePhysicalPages": [
+      21
+    ],
+    "currentText": "Other group or personal method",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 3,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2017-cl-b2c",
+    "pointer": "/rows/0/verbatim",
+    "kind": "row-or-part",
+    "text": "What objectives might Amy set in the preparation of her Business Plan?",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      7
+    ],
+    "currentText": "What objectives might Amy set in the preparation of her Business Plan?",
+    "category": "Printed question label differing only in capitalization; not answer content",
+    "marks": 4,
+    "kindOnCard": "anyN",
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2017-cl-c1d",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      9
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2017-cl-c1d",
+    "pointer": "/rows/1/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      9
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2017-cl-c1d",
+    "pointer": "/rows/2/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      9
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2017-cl-c6d",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Statement 1",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      14
+    ],
+    "currentText": "Statement 1",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2017-cl-c6d",
+    "pointer": "/rows/0/parts/2/verbatim",
+    "kind": "row-or-part",
+    "text": "Statement 2",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      14
+    ],
+    "currentText": "Statement 2",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2017-cl-c6d",
+    "pointer": "/rows/1/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Statement 1",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      14
+    ],
+    "currentText": "Statement 1",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2017-cl-c6d",
+    "pointer": "/rows/1/parts/2/verbatim",
+    "kind": "row-or-part",
+    "text": "Statement 2",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      14
+    ],
+    "currentText": "Statement 2",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2017-cl-c6d",
+    "pointer": "/rows/2/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Statement 1",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      14
+    ],
+    "currentText": "Statement 1",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2017-cl-c6d",
+    "pointer": "/rows/2/parts/2/verbatim",
+    "kind": "row-or-part",
+    "text": "Statement 2",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+      "pageCountFromReadingRecord": 16
+    },
+    "schemePhysicalPages": [
+      14
+    ],
+    "currentText": "Statement 2",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2016-cl-c6d",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2016-cl-c6d",
+    "pointer": "/rows/1/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2016-cl-c6d",
+    "pointer": "/rows/2/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+      "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2015-cl-c5c",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "Subject 1",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2015/LC462CLP000EV.pdf",
+      "sha256": "6905321d42cfa0d8da3e9b167a1441fb5bb328eb033a169addcb5cdbbe3288a1",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      14
+    ],
+    "currentText": "Subject 1",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2015-cl-c5c",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Subject 2",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2015/LC462CLP000EV.pdf",
+      "sha256": "6905321d42cfa0d8da3e9b167a1441fb5bb328eb033a169addcb5cdbbe3288a1",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      14
+    ],
+    "currentText": "Subject 2",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2015-cl-c5c-2",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "Relevance of subject 1",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2015/LC462CLP000EV.pdf",
+      "sha256": "6905321d42cfa0d8da3e9b167a1441fb5bb328eb033a169addcb5cdbbe3288a1",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      14
+    ],
+    "currentText": "Relevance of subject 1",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2015-cl-c5c-2",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Relevance of subject 2",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2015/LC462CLP000EV.pdf",
+      "sha256": "6905321d42cfa0d8da3e9b167a1441fb5bb328eb033a169addcb5cdbbe3288a1",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      14
+    ],
+    "currentText": "Relevance of subject 2",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c1d",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      9
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c1d",
+    "pointer": "/rows/1/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      9
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c1d",
+    "pointer": "/rows/2/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      9
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c5c",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      15
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c5d",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      15
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c5d",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      15
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c5d",
+    "pointer": "/rows/0/parts/2/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      15
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c5d",
+    "pointer": "/rows/1/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      15
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c5d",
+    "pointer": "/rows/1/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      15
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c5d",
+    "pointer": "/rows/1/parts/2/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      15
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c5d",
+    "pointer": "/rows/2/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      15
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c5d",
+    "pointer": "/rows/2/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      15
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c5d",
+    "pointer": "/rows/2/parts/2/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      15
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c6a",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c6a",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c6a",
+    "pointer": "/rows/1/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c6a",
+    "pointer": "/rows/1/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c6b",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2010-cl-c6b",
+    "pointer": "/rows/1/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2010/LC462CLP000EV.pdf",
+      "sha256": "488a5897231de7d8bc7d4ea99b987ec23d5eff05ea9f88539dcf2380843e7b70",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-b2ii",
+    "pointer": "/rows/0/verbatim",
+    "kind": "row-or-part",
+    "text": "Sara will be running this business on her own (sole trader). What impact will Information and Communications Technology (ICT) have on Sweet Dreams?",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      8
+    ],
+    "currentText": "Sara will be running this business on her own (sole trader). What impact will Information and Communication Technology (ICT) have on Sweet Dreams?",
+    "category": "Exact printed question label after source repair; not answer content",
+    "marks": 8,
+    "kindOnCard": "criterion",
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-b3ii",
+    "pointer": "/rows/0/verbatim",
+    "kind": "row-or-part",
+    "text": "Discuss, under relevant headings, the main issues that Sara must consider for in her new enterprise start-up.",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      10
+    ],
+    "currentText": "Discuss, under relevant headings, the main issues that Sara must plan for in her new enterprise start-up.",
+    "category": "Exact printed question label after source repair; not answer content",
+    "marks": 6,
+    "kindOnCard": "criterion",
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-c1d",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      12
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-c1d",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "2m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      12
+    ],
+    "currentText": "2m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-c1d",
+    "pointer": "/rows/1/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      12
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-c1d",
+    "pointer": "/rows/1/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "2m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      12
+    ],
+    "currentText": "2m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-c1d",
+    "pointer": "/rows/2/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      12
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-c1d",
+    "pointer": "/rows/2/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "2m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      12
+    ],
+    "currentText": "2m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-c2c",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      13
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-c2c",
+    "pointer": "/rows/1/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      13
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-c2c",
+    "pointer": "/rows/2/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      13
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-c4d",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      19
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-c4d",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "2m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      19
+    ],
+    "currentText": "2m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-c4d",
+    "pointer": "/rows/1/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      19
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-c4d",
+    "pointer": "/rows/1/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "2m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      19
+    ],
+    "currentText": "2m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-c4d",
+    "pointer": "/rows/2/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      19
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2011-cl-c4d",
+    "pointer": "/rows/2/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "2m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pageCountFromReadingRecord": 28
+    },
+    "schemePhysicalPages": [
+      19
+    ],
+    "currentText": "2m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2012-cl-c1c",
+    "pointer": "/rows/0/parts/2/verbatim",
+    "kind": "row-or-part",
+    "text": "Opening- Dear.. / Closing- Yours..",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      10
+    ],
+    "currentText": "Opening- Dear.. / Closing- Yours..",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2012-cl-c6a",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Example 1",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      18
+    ],
+    "currentText": "Example 1",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2012-cl-c6a",
+    "pointer": "/rows/0/parts/2/verbatim",
+    "kind": "row-or-part",
+    "text": "Example 2",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      18
+    ],
+    "currentText": "Example 2",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-deferred-c3c",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "2m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      13
+    ],
+    "currentText": "2m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-deferred-c3c",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "2m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      13
+    ],
+    "currentText": "2m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-deferred-c3c",
+    "pointer": "/rows/1/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "2m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      13
+    ],
+    "currentText": "2m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-deferred-c3c",
+    "pointer": "/rows/1/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "2m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      13
+    ],
+    "currentText": "2m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-deferred-c4c-2",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "2m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      14
+    ],
+    "currentText": "2m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-deferred-c4c-2",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "2m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      14
+    ],
+    "currentText": "2m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 2,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-deferred-c4c-2",
+    "pointer": "/rows/0/parts/2/verbatim",
+    "kind": "row-or-part",
+    "text": "1m",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      14
+    ],
+    "currentText": "1m",
+    "category": "Numeric scoring control: text equals this component mark value",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-deferred-c6c",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "Source 1",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16,
+      17
+    ],
+    "currentText": "Source 1",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-deferred-c6c",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Source 2",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16,
+      17
+    ],
+    "currentText": "Source 2",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-deferred-c6c",
+    "pointer": "/rows/0/parts/2/verbatim",
+    "kind": "row-or-part",
+    "text": "Source 3",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16,
+      17
+    ],
+    "currentText": "Source 3",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-deferred-c6c",
+    "pointer": "/rows/0/parts/3/verbatim",
+    "kind": "row-or-part",
+    "text": "Source 4",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16,
+      17
+    ],
+    "currentText": "Source 4",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-deferred-c6c-2",
+    "pointer": "/rows/0/parts/0/verbatim",
+    "kind": "row-or-part",
+    "text": "Relevance of source 1",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16,
+      17
+    ],
+    "currentText": "Relevance of source 1",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-deferred-c6c-2",
+    "pointer": "/rows/0/parts/1/verbatim",
+    "kind": "row-or-part",
+    "text": "Relevance of source 2",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16,
+      17
+    ],
+    "currentText": "Relevance of source 2",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-deferred-c6c-2",
+    "pointer": "/rows/0/parts/2/verbatim",
+    "kind": "row-or-part",
+    "text": "Relevance of source 3",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16,
+      17
+    ],
+    "currentText": "Relevance of source 3",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  },
+  {
+    "cardId": "lcvp-2022-cl-deferred-c6c-2",
+    "pointer": "/rows/0/parts/3/verbatim",
+    "kind": "row-or-part",
+    "text": "Relevance of source 4",
+    "status": "needs page inspection",
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+      "pageCountFromReadingRecord": 20
+    },
+    "schemePhysicalPages": [
+      16,
+      17
+    ],
+    "currentText": "Relevance of source 4",
+    "category": "Named control or joined source label; retain for interpretation",
+    "marks": 1,
+    "kindOnCard": null,
+    "controlOrQuoteClassificationOnly": true,
+    "sourceAllocationApprovedByThisReview": false
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "at": "2026-11-29T20:37:05.853924+00:00",
+  "path": "components/MarkBank/cards/lcvp/common.ts",
+  "commits": {
+    "frozenSubmission": "bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+    "mergedMain": "47fb0f0669d7877e9fd264c2c5b89f0b8b309072"
+  },
+  "files": {
+    "frozenSubmission": {
+      "sha256": "ab71baa3ff028729d99420b4e859a6083fde98b1da21d4315577d2c7e27ca460",
+      "bytes": 1730252
+    },
+    "mergedMain": {
+      "sha256": "ab71baa3ff028729d99420b4e859a6083fde98b1da21d4315577d2c7e27ca460",
+      "bytes": 1730252
+    }
+  },
+  "byteIdentical": true,
+  "sourceAskResultReusable": "Only against the previously checked binding version; 2021 B1 term-order correction requires the updated binding audit.",
+  "limitations": "Identity/marks/question/source-page coverage only; does not establish all answers, headings or source playback.",
+  "asks": {
+    "covered": 506,
+    "counted": 905,
+    "open": 399,
+    "proof": "submitted-386-result.json, generated cards from exact frozen commit",
+    "bindingVersion": "bindings-with-term-order-fix.json (2020 fix only)"
+  },
+  "pendingUpdatedBinding": "answer-source-review/2011-question-labels/bindings-with-source-label-repairs.json includes 2021 B1 correction"
+}

@@ -1,0 +1,29 @@
+{
+  "at": "2026-11-29T20:40:01.490410+00:00",
+  "status": "Queued, no results claimed",
+  "jobs": [
+    {
+      "session": 5562,
+      "task": "Read-only guidance-fragment source screen",
+      "state": "queued through heavy.sh"
+    },
+    {
+      "session": 39900,
+      "task": "2021 B1 term order, four real-screen browser cases",
+      "state": "queued through heavy.sh"
+    },
+    {
+      "session": 29473,
+      "task": "Render two original 2011 paper pages for label confirmation",
+      "state": "queued through heavy.sh"
+    },
+    {
+      "session": 6599,
+      "task": "Check merged 2014 deck and latest prepared input against bindings including the 2021 term-order correction",
+      "state": "queued through heavy.sh"
+    }
+  ],
+  "sourceRepairsPushedAt": "581a64bcc434bf0ec57ddda1297997bb7c8720ce",
+  "goalActive": true,
+  "applicationBranchesFrozen": true
+}

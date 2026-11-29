@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-29T20:36:33.631721+00:00",
+  "atoms": 104,
+  "counts": {
+    "Named control or joined source label; retain for interpretation": 54,
+    "Printed question label differing only in capitalization; not answer content": 1,
+    "Numeric scoring control: text equals this component mark value": 47,
+    "Exact printed question label after source repair; not answer content": 2
+  },
+  "applicationChanged": false,
+  "limits": [
+    "Numeric labels identify controls rather than model answers; this does not verify the underlying mark allocation.",
+    "Named labels remain for interpretation; text non-match alone does not prove a faulty answer.",
+    "Only the two separately documented unpublished 2011 labels have changed in the prepared draft."
+  ]
+}
