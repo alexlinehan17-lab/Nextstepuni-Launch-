@@ -358,8 +358,17 @@ def old_cards(year, keys=None):
                 lead_reprint.add(i)
             else:
                 break
-        answer_lines = [i for i in body if i not in topic_at.values() and not reprinted(i) and i not in lead_reprint
-                        and not CONNECTOR.match(S.lines[i])]
+        # a reprinted line is the question's only where it continues the leading
+        # reprint or a topic line (a topic wrapped onto the next line); the
+        # question's own words inside the scheme's answer are the answer (2012 II
+        # ends "… laiminga mokykla ir / laimingas žaibas.", the paper's words)
+        reprint = set(lead_reprint) | set(topic_at.values())
+        for t in topic_at.values():
+            j = t + 1
+            while j < end and j not in topic_at.values() and reprinted(j):
+                reprint.add(j)
+                j += 1
+        answer_lines = [i for i in body if i not in reprint and not CONNECTOR.match(S.lines[i])]
         for a in sec_asks:
             if keys and a.key not in keys:
                 continue

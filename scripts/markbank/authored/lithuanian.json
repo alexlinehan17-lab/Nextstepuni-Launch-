@@ -620,6 +620,508 @@
   }
  },
  {
+  "id": "lt-2012-hl-i-2",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2012,
+  "section": "U1",
+  "topicId": "lithuanian-2-0",
+  "conceptId": "kaimo-mokyklos-bruozai-autoriui-padeda-suvokti",
+  "questionRef": "2012 HL Section I Q2",
+  "questionText": "Kokie kaimo mokyklos bruožai autoriui padeda suvokti „kuo gyvenimas vis dėlto laikosi“?",
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "totalMarks": 5,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "Romybė – tyla, ramybė, švelnūs kvapai, nuolankūs veidai, paklusnūs vaikai, šnabždesys",
+    "marks": null,
+    "id": "r-1",
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer."
+   },
+   {
+    "kind": "point",
+    "verbatim": "Gyvybė – sveikas juokas, tikri veidai",
+    "marks": null,
+    "id": "r-2"
+   },
+   {
+    "kind": "point",
+    "verbatim": "Tikruma – tikros vertybės, pirmutinė klasė, mokykla, paskutinis skambutis",
+    "marks": null,
+    "id": "r-3"
+   },
+   {
+    "kind": "point",
+    "verbatim": "Paprastumas",
+    "marks": null,
+    "id": "r-4"
+   },
+   {
+    "kind": "point",
+    "verbatim": "Šventinė nuotaika",
+    "marks": null,
+    "id": "r-5"
+   }
+  ],
+  "notes": "The paper prints \"(5 taškai)\" for the question; the scheme answers it with a list of 5 answers (scheme lines 22-30) and prints no mark for each, so the card is scored on the question's 5 marks as a whole (coordinator ruling 29 Nov 2026). The paper prints this ask on page 3.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "QUESTION 2",
+   "title": "Reading text — answer in Lithuanian",
+   "pages": [
+    2,
+    3
+   ],
+   "attribution": "SEC Lithuanian 2012 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+  }
+ },
+ {
+  "id": "lt-2012-hl-i-3",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2012,
+  "section": "U1",
+  "topicId": "lithuanian-2-0",
+  "conceptId": "autorius-nori-pasakyti-posakiu-isdziuvusioje-tarsi",
+  "questionRef": "2012 HL Section I Q3",
+  "questionText": "Ką autorius nori pasakyti posakiu „išdžiūvusioje ir tarsi bevaisėje Lietuvos panoramoje“",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 5,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "Autorius pavartoja šį posakį tarsi kontrastą sultingo kaimo vaiko įvaizdžiui. Žodžio išdžiūvusi tiesioginė reikšmė yra sausa, nedirbama žemė. Žodžio bevaisė tiesioginė reikšmė yra nevaisinga, neduodanti derliaus, be gyvybės ženklų. Autorius šiuo posakiu turbūt norėjo pasakyti, kad Lietuvos gyvenime trūksta gyvybės, pokyčių, tikrų vertybių.",
+    "marks": 5,
+    "id": "r-1",
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+   }
+  ],
+  "notes": "The paper prints the tariff as \"(5 taškai)\"; the scheme answers it with one model paragraph (scheme lines 31-38), carded whole at that price (ruling (A), 21 Nov 2026). The paper prints this ask on page 3.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "QUESTION 3",
+   "title": "Reading text — answer in Lithuanian",
+   "pages": [
+    2,
+    3
+   ],
+   "attribution": "SEC Lithuanian 2012 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+  }
+ },
+ {
+  "id": "lt-2012-hl-i-4",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2012,
+  "section": "U1",
+  "topicId": "lithuanian-2-0",
+  "conceptId": "jusu-nuomone-autorius-nori-papasakoti-senioko",
+  "questionRef": "2012 HL Section I Q4",
+  "questionText": "Kodėl, jūsų nuomone, autorius nori papasakoti senioko istoriją šiame tekste?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 5,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "Nes norima papasakoti apie žaibo pavojų ir galimas nelaimingas pasekmes, parodyti žmogaus ir gamtos gyvybės santykį, galimybes atsinaujinti.",
+    "marks": 5,
+    "id": "r-1",
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+   }
+  ],
+  "notes": "The paper prints the tariff as \"(5 taškai)\"; the scheme answers it with one model paragraph (scheme lines 39-42), carded whole at that price (ruling (A), 21 Nov 2026). The paper prints this ask on page 3.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "QUESTION 4",
+   "title": "Reading text — answer in Lithuanian",
+   "pages": [
+    2,
+    3
+   ],
+   "attribution": "SEC Lithuanian 2012 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+  }
+ },
+ {
+  "id": "lt-2012-hl-i-5",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2012,
+  "section": "U1",
+  "topicId": "lithuanian-2-0",
+  "conceptId": "naujuju-laiku-turtuoliu-bruozai-minimi-autoriaus",
+  "questionRef": "2012 HL Section I Q5",
+  "questionText": "Kokie naujųjų laikų turtuolių bruožai minimi tekste? Kokia autoriaus nuomonė apie naujųjų laikų turtuolius? Kokias problemas jie kelia visuomenei?",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 5,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "Naujųjų laikų turtuoliai yra greitai praturtėję žmonės. Jie yra snobai, šykštūs, išlaidūs. Jie siekia bet kokia kaina pranokti kitus, neatsilikti nuo kitų. Yra tuščiagarbiai. Autoriaus požiūris į naujųjų laikų turtuolius yra neigiamas, jis piktinasi jų elgesiu. Šie turtuoliai formuoja visuomenės masinį skonį, daro neigiamą įtaką kitiems žmonėms.",
+    "marks": 5,
+    "id": "r-1",
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+   }
+  ],
+  "notes": "The paper prints the tariff as \"(5 taškai)\"; the scheme answers it with one model paragraph (scheme lines 43-50), carded whole at that price (ruling (A), 21 Nov 2026). The paper prints this ask on page 3.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "QUESTION 5",
+   "title": "Reading text — answer in Lithuanian",
+   "pages": [
+    2,
+    3
+   ],
+   "attribution": "SEC Lithuanian 2012 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+  }
+ },
+ {
+  "id": "lt-2012-hl-i-6",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2012,
+  "section": "U1",
+  "topicId": "lithuanian-2-0",
+  "conceptId": "autorius-mano-kad-lietuva-gali-isgelbeti",
+  "questionRef": "2012 HL Section I Q6",
+  "questionText": "Kodėl autorius mano, kad Lietuvą gali išgelbėti gyva kaimo mokykla ir žaibas? Atsakymus argumentuokite.",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 5,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "Autorius mano, kad kaimo mokykla yra gyvybės, dvasinių vertybių, tyrumo, paprastumo simbolis. Žaibas yra gamtos galios, naujovių, perversmo, pokyčių, apsivalymo simbolis. Autorius mano, kad žaibas apvalytų žmonių sielas, suteiktų naujų idėjų ir minčių kaip išgelbėti Lietuvą. Kaimo mokykla autoriui yra tarsi vertybių pamatas, egzistencijos, mokslo, pažinimo šaknys. Jis mano, kad kaimo mokyklos dvasinės vertybės turėtų išgelbėti Lietuvą.",
+    "marks": 5,
+    "id": "r-1",
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+   }
+  ],
+  "notes": "The paper prints the tariff as \"(5 taškai)\"; the scheme answers it with one model paragraph (scheme lines 51-59), carded whole at that price (ruling (A), 21 Nov 2026). The paper prints this ask on page 3.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "QUESTION 6",
+   "title": "Reading text — answer in Lithuanian",
+   "pages": [
+    2,
+    3
+   ],
+   "attribution": "SEC Lithuanian 2012 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+  }
+ },
+ {
+  "id": "lt-2012-hl-ii",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2012,
+  "section": "II",
+  "topicId": "lithuanian-2-2",
+  "conceptId": "pakomentuokite-sia-istrauka-savo-teiginius-argumentuokite",
+  "questionRef": "2012 HL Section II",
+  "questionText": "Pakomentuokite šią ištrauką. Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių). „Retai pasitaiko tokie dalykai – laiminga mokykla ir laimingas žaibas“.",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 30,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "Laiminga mokykla yra tada, kai yra šilti, abipusiu supratimu paremti bendruomenės narių santykiai, geros ugdymo sąlygos, vaikai žino savo tėvų ir protėvių šaknis, gali užuosti žemę, jausti vėją, rytmetinę drėgmę. Šiuo metu uždaromos kaimo mokyklos, mažinamas mokytojų skaičius. Žaibas yra laimingas kai negriauna, nenaikina, nežudo, bet kai moko džiaugtis, sugeba padėti atrasti dvasinį visavertį gyvenimą. Žaibas gali būti asocijuojamas su reforma, pokyčiais, nauju gyvenimu. Dabartinėmis sąlygomis labai retai pasitaiko tokie dalykai: laiminga mokykla ir laimingas žaibas.",
+    "marks": null,
+    "id": "r-1",
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "1. Temos suvokimas Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%",
+    "marks": 9,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "id": "r-2",
+    "contextNote": "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama į šiuos dalykus:”"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "2. Teksto struktūra ir vientisumas Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%",
+    "marks": 9,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "id": "r-3"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "3. Kalbine raiška Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%",
+    "marks": 9,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "id": "r-4"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "4. Kalbos normų laikymasis Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "id": "r-5"
+   }
+  ],
+  "notes": "The paper prints \"II DALIS (30/100)\"; the scheme shows its model or description (scheme lines 79-87), marked on the PASTABA percentages (10b): 9/9/9/3. The paper prints this ask on page 4."
+ },
+ {
+  "id": "lt-2012-hl-iii-1",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2012,
+  "section": "III",
+  "topicId": "lithuanian-2-3",
+  "conceptId": "gamta-atgimstancios-galios-saltinis",
+  "questionRef": "2012 HL Section III Q1",
+  "questionText": "Gamta – atgimstančios galios šaltinis",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 40,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).",
+    "marks": null,
+    "id": "r-1",
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "1. Temos suvokimas Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%",
+    "marks": 12,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "id": "r-2",
+    "contextNote": "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama į šiuos dalykus:”"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "2. Teksto struktūra ir vientisumas Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%",
+    "marks": 12,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "id": "r-3"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "3. Kalbine raiška Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%",
+    "marks": 12,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "id": "r-4"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "4. Kalbos normų laikymasis Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "id": "r-5"
+   }
+  ],
+  "notes": "The paper prints \"III DALIS (40/100)\"; the scheme shows its model or description (scheme lines 93-95), marked on the PASTABA percentages (10b): 12/12/12/4. The paper prints this ask on page 4.",
+  "stem": "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių)."
+ },
+ {
+  "id": "lt-2012-hl-iii-2",
+  "subjectId": "lithuanian",
+  "level": "higher",
+  "year": 2012,
+  "section": "III",
+  "topicId": "lithuanian-2-3",
+  "conceptId": "musu-modernioje-visuomeneje-viskas-orientuota-cia",
+  "questionRef": "2012 HL Section III Q2",
+  "questionText": "Mūsų modernioje visuomenėje viskas orientuota į čia ir dabar",
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 40,
+  "rows": [
+   {
+    "kind": "point",
+    "verbatim": "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).",
+    "marks": null,
+    "id": "r-1",
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "1. Temos suvokimas Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%",
+    "marks": 12,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "id": "r-2",
+    "contextNote": "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama į šiuos dalykus:”"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "2. Teksto struktūra ir vientisumas Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%",
+    "marks": 12,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "id": "r-3"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "3. Kalbine raiška Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%",
+    "marks": 12,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "id": "r-4"
+   },
+   {
+    "kind": "criterion",
+    "verbatim": "4. Kalbos normų laikymasis Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "id": "r-5"
+   }
+  ],
+  "notes": "The paper prints \"III DALIS (40/100)\"; the scheme shows its model or description (scheme lines 93-95), marked on the PASTABA percentages (10b): 12/12/12/4. The paper prints this ask on page 4.",
+  "stem": "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių)."
+ },
+ {
   "id": "lt-2013-hl-i-1-a",
   "subjectId": "lithuanian",
   "level": "higher",
