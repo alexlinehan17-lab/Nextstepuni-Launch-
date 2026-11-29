@@ -1,0 +1,223 @@
+{
+  "year": 2022,
+  "level": "common",
+  "sitting": "deferred",
+  "language": "ev",
+  "manualOriginalLeaves": 44,
+  "manualPaperAsks": 48,
+  "manualPricedTasks": 48,
+  "sources": [
+    {
+      "kind": "deferredexams",
+      "year": 2022,
+      "fileid": "LC462CLP000EV.pdf",
+      "path": "paper-trail-corpus/deferredexams/2022/LC462CLP000EV.pdf",
+      "sha256": "e345113703ad6ab2ed12634e6f6cba9b71795cc89cb20437fe61529443096835"
+    },
+    {
+      "kind": "deferredmarkingschemes",
+      "year": 2022,
+      "fileid": "LC462CLP000EV.pdf",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2"
+    }
+  ],
+  "visualSweep": {
+    "paper": "Complete 40-page paper read on 29 November; eleven source contact sheets inspected. See ../2022-deferred-reading.json for the original record and all pages.",
+    "writtenScheme": "Complete 20-page scheme read on 29 November; exact source hashes unchanged. The previously settled third-reader split and original model letter are preserved."
+  },
+  "tasks": [
+    {
+      "id": "lcvp-2022-cl-deferred-a1",
+      "questionRef": "2022 CL Section A Q1 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a2",
+      "questionRef": "2022 CL Section A Q2 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a3",
+      "questionRef": "2022 CL Section A Q3 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a4",
+      "questionRef": "2022 CL Section A Q4 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a5",
+      "questionRef": "2022 CL Section A Q5 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a6",
+      "questionRef": "2022 CL Section A Q6 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a7",
+      "questionRef": "2022 CL Section A Q7 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a8",
+      "questionRef": "2022 CL Section A Q8 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b1",
+      "questionRef": "2022 CL Section B Q1 — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b2i",
+      "questionRef": "2022 CL Section B Q2(i) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b2ii",
+      "questionRef": "2022 CL Section B Q2(ii) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b2iii",
+      "questionRef": "2022 CL Section B Q2(iii) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3i",
+      "questionRef": "2022 CL Section B Q3(i) — positive effect — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3i-2",
+      "questionRef": "2022 CL Section B Q3(i) — negative effect — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3ii",
+      "questionRef": "2022 CL Section B Q3(ii) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c1a",
+      "questionRef": "2022 CL Section C Q1(a) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c1b",
+      "questionRef": "2022 CL Section C Q1(b) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c1c",
+      "questionRef": "2022 CL Section C Q1(c) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c1d",
+      "questionRef": "2022 CL Section C Q1(d) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c2a",
+      "questionRef": "2022 CL Section C Q2(a) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c2b",
+      "questionRef": "2022 CL Section C Q2(b) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c2ci",
+      "questionRef": "2022 CL Section C Q2(c)(i) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c2cii",
+      "questionRef": "2022 CL Section C Q2(c)(ii) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c2d",
+      "questionRef": "2022 CL Section C Q2(d) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c3a",
+      "questionRef": "2022 CL Section C Q3(a) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c3b",
+      "questionRef": "2022 CL Section C Q3(b) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c3c",
+      "questionRef": "2022 CL Section C Q3(c) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c3d",
+      "questionRef": "2022 CL Section C Q3(d) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c4a",
+      "questionRef": "2022 CL Section C Q4(a) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c4b",
+      "questionRef": "2022 CL Section C Q4(b) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c4c",
+      "questionRef": "2022 CL Section C Q4(c) — sources — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c4c-2",
+      "questionRef": "2022 CL Section C Q4(c) — developed support — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c4d",
+      "questionRef": "2022 CL Section C Q4(d) — challenges — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c4d-2",
+      "questionRef": "2022 CL Section C Q4(d) — solutions — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c5a",
+      "questionRef": "2022 CL Section C Q5(a) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c5b",
+      "questionRef": "2022 CL Section C Q5(b) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c5c",
+      "questionRef": "2022 CL Section C Q5(c) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c5d",
+      "questionRef": "2022 CL Section C Q5(d) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c6ai",
+      "questionRef": "2022 CL Section C Q6(a)(i) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c6aii",
+      "questionRef": "2022 CL Section C Q6(a)(ii) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c6b",
+      "questionRef": "2022 CL Section C Q6(b) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c6c",
+      "questionRef": "2022 CL Section C Q6(c) — sources — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c6c-2",
+      "questionRef": "2022 CL Section C Q6(c) — relevance — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c6d",
+      "questionRef": "2022 CL Section C Q6(d) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c7a",
+      "questionRef": "2022 CL Section C Q7(a) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c7b",
+      "questionRef": "2022 CL Section C Q7(b) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c7c",
+      "questionRef": "2022 CL Section C Q7(c) — Deferred sitting"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-c7d",
+      "questionRef": "2022 CL Section C Q7(d) — Deferred sitting"
+    }
+  ]
+}

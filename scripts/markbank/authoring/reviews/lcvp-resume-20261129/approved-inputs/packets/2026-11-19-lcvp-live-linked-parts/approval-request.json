@@ -1,0 +1,17 @@
+{
+  "requestedAt": "2026-11-19T21:38:13.975927+00:00",
+  "tool": "request_user_input_async",
+  "status": "pending",
+  "reason": "Alex: stop and ask if a card already live would change",
+  "review": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/review.html",
+  "proposalSha256": "44c4d7eb683520a7c12810c2b0469acbefde0f9590c38026a0c5bc81aa3fcdca",
+  "changes": {
+    "liveCards": 6,
+    "newCards": 6,
+    "printedAsks": 12,
+    "combinedMarks": 24,
+    "allExistingIdsAndConceptsPreserved": true,
+    "fixedNoAnswerNoticesIncluded": true,
+    "independentHeadingsAgreed": 12
+  }
+}

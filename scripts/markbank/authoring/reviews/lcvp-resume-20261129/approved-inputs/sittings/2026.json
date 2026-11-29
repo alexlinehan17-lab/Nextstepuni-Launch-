@@ -1,0 +1,2777 @@
+{
+  "year": 2026,
+  "scope": "Approved correction subset only; not the whole sitting denominator.",
+  "beforeCards": 10,
+  "resultingAsks": 13,
+  "sameMarks": 61,
+  "pairs": [
+    {
+      "packet": "2026-11-19-lcvp-live-linked-parts",
+      "before": {
+        "id": "lcvp-2026-cl-c5a",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "c5a",
+        "level": "common",
+        "year": 2026,
+        "section": "C",
+        "questionRef": "2026 CL Section C Q5(a)",
+        "questionText": "(i) What job would you like to do when you leave school? (ii) What qualification would help you to achieve this career?",
+        "stem": "Career Investigation.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "career",
+            "kind": "criterion",
+            "verbatim": "Any career mentioned",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "contextNote": "Choose your career. The next required row must name a valid qualification/training for THIS SAME career; no career combinations or invented models."
+          },
+          {
+            "id": "qualification",
+            "kind": "criterion",
+            "verbatim": "One valid qualification/training",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "contextNote": "Required qualification/training matching the career named above; 2 or 0 marks."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2026 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            28
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2026-cl-c5a",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c5a",
+          "level": "common",
+          "year": 2026,
+          "section": "C",
+          "questionRef": "2026 CL Section C Q5(a)(i)",
+          "questionText": "(i) What job would you like to do when you leave school?",
+          "stem": "Career Investigation.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Printed criterion: Any career mentioned. Printed allocation: Any career mentioned     (0/2m). The source gives marking criteria but no personal answer. No personal example is supplied."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2026 allocation for printed part (i)."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              28
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2026-cl-c5aii",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c5aii",
+          "level": "common",
+          "year": 2026,
+          "section": "C",
+          "questionRef": "2026 CL Section C Q5(a)(ii)",
+          "questionText": "(ii) What qualification would help you to achieve this career?",
+          "stem": "Career Investigation.\n(i) What job would you like to do when you leave school?",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Printed criterion: One valid qualification/training. Printed allocation: One valid qualification/training     (0/2m). The qualification/training in (ii) must help achieve the career/job selected in (i). The source gives marking criteria but no personal answer. No personal example is supplied."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2026 allocation for printed part (ii)."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              28
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "paperPhysicalPage": 28,
+      "schemePhysicalPage": 16,
+      "schemePrintedPage": 15,
+      "printedSchemeAllocations": [
+        "Any career mentioned     (0/2m)",
+        "One valid qualification/training     (0/2m)"
+      ],
+      "sourceImages": [
+        "second-reader-evidence/2026-main/paper-07.png",
+        "second-reader-evidence/2026-main/scheme-04.png"
+      ]
+    },
+    {
+      "packet": "2026-11-19-lcvp-ten-agreed-corrections",
+      "before": {
+        "id": "lcvp-2026-cl-c2c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-0",
+        "conceptId": "c2c",
+        "level": "common",
+        "year": 2026,
+        "section": "C",
+        "questionRef": "2026 CL Section C Q2(c)",
+        "questionText": "Name three barriers to good communication and describe how they might be overcome.",
+        "stem": "Enterprise Skills.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "barrier-1",
+            "kind": "criterion",
+            "verbatim": "Name of barrier",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Choose THREE different barriers. Each response requires the barrier name (1) and how to overcome THAT barrier (1+1). No repetition of descriptions. Complete original paired profiles: Language: the person giving the information uses terms that are too technical or difficult for the receiver to understand Overcome: Use simple language that everyone can understand | Authority: Too many people may be giving one-person instructions Overcome: Have a clear chain of command so that the receiver knows who is in charge. | Noise: People cannot hear the message that is being conveyed/interference Overcome: Give the message at a time when the receiver can hear/is not distracted | Time: The message may be relayed in a rush/the receiver does not have time to listen/understand/respond to the message Overcome: Ensure that the message is given at a time when it can be given slowly and clearly and received with time to ask question/seek clarification if questions arise | Information Overload: A person may be receiving too much information at one time, leading to confusion or communications being missed Overcome: Reduce the number of communications being directed at one time/to one person | No Record: Important messages are not given in writing, which may lead to disagreements later over what was relayed Overcome: Always make sure, if important, that written evidence of the message exists to avoid confusion later | Emotional state: stress/anger/conflict/lack of confidence/prejudice/doesn’t get on with the person/ not listening/ can affect how messages are sent, received or interpreted Overcome: stay calm and respectful, practice active listening, manage your own emotions, try create a supportive environment where people can express themselves | Cultural differences: people have different values, beliefs, body language/ways of expression, which can lead to misunderstandings Overcome: be respectful, open minded, learn about other cultures, avoid assumption and stereotypes / ask for clarification if unsure.",
+            "parts": [
+              {
+                "id": "name",
+                "verbatim": "Name of barrier",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "overcome",
+                "verbatim": "Description of how to overcome",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "barrier-2",
+            "kind": "criterion",
+            "verbatim": "Name of barrier",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different barrier and its matching solution. Name 1; explanation 0–2 on the printed 1+1 allocation.",
+            "parts": [
+              {
+                "id": "name",
+                "verbatim": "Name of barrier",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "overcome",
+                "verbatim": "Description of how to overcome",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "barrier-3",
+            "kind": "criterion",
+            "verbatim": "Name of barrier",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different barrier and its matching solution. Name 1; explanation 0–2 on the printed 1+1 allocation.",
+            "parts": [
+              {
+                "id": "name",
+                "verbatim": "Name of barrier",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "overcome",
+                "verbatim": "Description of how to overcome",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2026 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            20
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2026-cl-c2c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-0",
+          "conceptId": "c2c",
+          "level": "common",
+          "year": 2026,
+          "section": "C",
+          "questionRef": "2026 CL Section C Q2(c) — Name three communication barriers",
+          "questionText": "Name three barriers to good communication and describe how they might be overcome.",
+          "stem": "Enterprise Skills.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "barrier-1",
+              "kind": "criterion",
+              "verbatim": "Name of barrier",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: name three communication barriers. Three names at one mark each, one retained choice pool. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule. Complete original scheme guidance, including the matching other task for context: (c) Name three barriers to good communication and describe how they might be overcome. 9 marks 3@3m Name of barrier: 1m Description of how to overcome: 1+1 No repetition of descriptions 1. Language: the person giving the information uses terms that are too technical or difficult for the receiver to understand Overcome: Use simple language that everyone can understand 2. Authority: Too many people may be giving one-person instructions Overcome: Have a clear chain of command so that the receiver knows who is in charge. 11 3. Noise: People cannot hear the message that is being conveyed/interference Overcome: Give the message at a time when the receiver can hear/is not distracted 4. Time: The message may be relayed in a rush/the receiver does not have time to listen/understand/respond to the message Overcome: Ensure that the message is given at a time when it can be given slowly and clearly and received with time to ask question/seek clarification if questions arise 5. Information Overload: A person may be receiving too much information at one time, leading to confusion or communications being missed Overcome: Reduce the number of communications being directed at one time/to one person 6. No Record: Important messages are not given in writing, which may lead to disagreements later over what was relayed Overcome: Always make sure, if important, that written evidence of the message exists to avoid confusion later 7. Emotional state: stress/anger/conflict/lack of confidence/prejudice/doesn’t get on with the person/ not listening/ can affect how messages are sent, received or interpreted Overcome: stay calm and respectful, practice active listening, manage your own emotions, try create a supportive environment where people can express themselves 8. Cultural differences: people have different values, beliefs, body language/ways of expression, which can lead to misunderstandings Overcome: be respectful, open minded, learn about other cultures, avoid assumption and stereotypes / ask for clarification if unsure.",
+              "parts": [
+                {
+                  "id": "name",
+                  "verbatim": "Name of barrier",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "barrier-2",
+              "kind": "criterion",
+              "verbatim": "Name of barrier",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: name three communication barriers. Three names at one mark each, one retained choice pool. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule.",
+              "parts": [
+                {
+                  "id": "name",
+                  "verbatim": "Name of barrier",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "barrier-3",
+              "kind": "criterion",
+              "verbatim": "Name of barrier",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: name three communication barriers. Three names at one mark each, one retained choice pool. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule.",
+              "parts": [
+                {
+                  "id": "name",
+                  "verbatim": "Name of barrier",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Name of barrier: 1m; 3@3m total"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              20
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2026-cl-c2c-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-0",
+          "conceptId": "c2c-2",
+          "level": "common",
+          "year": 2026,
+          "section": "C",
+          "questionRef": "2026 CL Section C Q2(c) — Describe how those barriers may be overcome",
+          "questionText": "Name three barriers to good communication and describe how they might be overcome.",
+          "stem": "Enterprise Skills.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "barrier-1",
+              "kind": "criterion",
+              "verbatim": "Description of how to overcome",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: describe how those barriers may be overcome. Three linked remedy descriptions at two each; No repetition of descriptions. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule. Complete original scheme guidance, including the matching other task for context: (c) Name three barriers to good communication and describe how they might be overcome. 9 marks 3@3m Name of barrier: 1m Description of how to overcome: 1+1 No repetition of descriptions 1. Language: the person giving the information uses terms that are too technical or difficult for the receiver to understand Overcome: Use simple language that everyone can understand 2. Authority: Too many people may be giving one-person instructions Overcome: Have a clear chain of command so that the receiver knows who is in charge. 11 3. Noise: People cannot hear the message that is being conveyed/interference Overcome: Give the message at a time when the receiver can hear/is not distracted 4. Time: The message may be relayed in a rush/the receiver does not have time to listen/understand/respond to the message Overcome: Ensure that the message is given at a time when it can be given slowly and clearly and received with time to ask question/seek clarification if questions arise 5. Information Overload: A person may be receiving too much information at one time, leading to confusion or communications being missed Overcome: Reduce the number of communications being directed at one time/to one person 6. No Record: Important messages are not given in writing, which may lead to disagreements later over what was relayed Overcome: Always make sure, if important, that written evidence of the message exists to avoid confusion later 7. Emotional state: stress/anger/conflict/lack of confidence/prejudice/doesn’t get on with the person/ not listening/ can affect how messages are sent, received or interpreted Overcome: stay calm and respectful, practice active listening, manage your own emotions, try create a supportive environment where people can express themselves 8. Cultural differences: people have different values, beliefs, body language/ways of expression, which can lead to misunderstandings Overcome: be respectful, open minded, learn about other cultures, avoid assumption and stereotypes / ask for clarification if unsure.",
+              "parts": [
+                {
+                  "id": "overcome",
+                  "verbatim": "Description of how to overcome",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "barrier-2",
+              "kind": "criterion",
+              "verbatim": "Description of how to overcome",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: describe how those barriers may be overcome. Three linked remedy descriptions at two each; No repetition of descriptions. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule.",
+              "parts": [
+                {
+                  "id": "overcome",
+                  "verbatim": "Description of how to overcome",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "barrier-3",
+              "kind": "criterion",
+              "verbatim": "Description of how to overcome",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: describe how those barriers may be overcome. Three linked remedy descriptions at two each; No repetition of descriptions. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule.",
+              "parts": [
+                {
+                  "id": "overcome",
+                  "verbatim": "Description of how to overcome",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Description of how to overcome: 1+1; three responses"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              20
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Both printed tasks are separately marked: Name of barrier: 1m; Description of how to overcome: 1+1, with 3@3m and three barriers requested. Split barrier names 3 plus remedies 6. Preserve all eight paired profiles and the continuation page.",
+      "labels": [
+        "name three communication barriers",
+        "describe how those barriers may be overcome"
+      ],
+      "paperPhysicalPages": [
+        19,
+        20
+      ],
+      "schemePhysicalPages": [
+        11,
+        12
+      ],
+      "schemePrintedPages": [
+        10,
+        11
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-paper-05.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-scheme-03.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2026-main-paper-05.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2026-main-scheme-03.png"
+      ],
+      "fullSchemeBlock": "(c) \nName three barriers to good communication and describe how they might be \novercome.    \n9 marks \n3@3m \nName of barrier: 1m \nDescription of how to overcome: 1+1 \nNo repetition of descriptions \n \n1. \nLanguage: the person giving the information uses terms that are too technical or \ndifficult for the receiver to understand \n \nOvercome: Use simple language that everyone can understand \n \n2. \nAuthority: Too many people may be giving one-person instructions \nOvercome: Have a clear chain of command so that the receiver knows who is in \ncharge. \n\n11 \n \n \n3. \nNoise: People cannot hear the message that is being conveyed/interference \nOvercome: Give the message at a time when the receiver can hear/is not distracted \n \n4. \nTime: The message may be relayed in a rush/the receiver does not have time to \nlisten/understand/respond to the message \nOvercome: Ensure that the message is given at a time when it can be given slowly \nand clearly and received with time to ask question/seek clarification if questions arise \n \n5. \nInformation Overload: A person may be receiving too much information at one time, \nleading to confusion or communications being missed \n \nOvercome: Reduce the number of communications being directed at one time/to \none person \n \n6. \nNo Record: Important messages are not given in writing, which may lead to \ndisagreements later over what was relayed \nOvercome: Always make sure, if important, that written evidence of the message \nexists to avoid confusion later \n \n7. Emotional state: stress/anger/conflict/lack of confidence/prejudice/doesn’t get on \nwith the person/ not listening/ can affect how messages are sent, received or \ninterpreted \n          Overcome: stay calm and respectful, practice active listening, manage your own \nemotions, try create a supportive environment where people can express themselves \n \n8.  Cultural differences: people have different values, beliefs, body language/ways of \nexpression, which can lead to misunderstandings \n          Overcome: be respectful, open minded, learn about other cultures, avoid assumption \nand stereotypes / ask for clarification if unsure.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2025-2026/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-ten-agreed-corrections",
+      "before": {
+        "id": "lcvp-2026-cl-c4b",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-3",
+        "conceptId": "c4b",
+        "level": "common",
+        "year": 2026,
+        "section": "C",
+        "questionRef": "2026 CL Section C Q4(b)",
+        "questionText": "Interpersonal skills are very important in the workplace. Describe two different situations where interpersonal skills could be demonstrated during work placement.",
+        "stem": "Work experience/shadowing is a great learning experience.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Interpersonal skills are very important in the workplace. Describe two different situations where interpersonal skills could be demonstrated during work placement. 4 marks 2@2m (1+1)",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "contextNote": "Choose any 2 distinct responses across the full pool. Original allocation: Interpersonal skills are very important in the workplace. Describe two different situations where interpersonal skills could be demonstrated during work placement. 4 marks 2@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Dealing with customers/clients, answering queries/professionalism | 2. Asking others for help with a task/interacting with other staff/teamwork/ collaboration | 3. Interviewing a supervisor/owner about the type of work/preparing my career investigation | 4. Dealing with a difficult task/stressful situation/problem solving | 5. Feedback/review | 6. Active listening / participating in meetings / note taking / eye contact / clarifying duties The source also prints “Etc.”.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2026 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            25
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2026-cl-c4b",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-3",
+          "conceptId": "c4b",
+          "level": "common",
+          "year": 2026,
+          "section": "C",
+          "questionRef": "2026 CL Section C Q4(b)",
+          "questionText": "Interpersonal skills are very important in the workplace. Describe two different situations where interpersonal skills could be demonstrated during work placement.",
+          "stem": "Work experience/shadowing is a great learning experience.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Interpersonal skills are very important in the workplace. Describe two different situations where interpersonal skills could be demonstrated during work placement. 4 marks 2@2m (1+1)",
+              "marks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "contextNote": "Choose any 2 distinct responses across the full pool. Original allocation: Interpersonal skills are very important in the workplace. Describe two different situations where interpersonal skills could be demonstrated during work placement. 4 marks 2@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Dealing with customers/clients, answering queries/professionalism | 2. Asking others for help with a task/interacting with other staff/teamwork/ collaboration | 3. Interviewing a supervisor/owner about the type of work/preparing my career investigation | 4. Dealing with a difficult task/stressful situation/problem solving | 5. Feedback/review | 6. Active listening / participating in meetings / note taking / eye contact / clarifying duties The source also prints “Etc.”.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: The description of source option 5, Feedback/review. The scheme supplies only this two-word situation label. Retain it as printed and add the scoped missing-description notice; do not invent a feedback scenario. This notice adds no marks; the original printed criteria remain."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2026 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              25
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The first sentence is context. The sole instruction is to describe two situations, with two interchangeable choices from the same pool. The scheme gives 2@2m (1+1); keep one four-mark ask rather than splitting the two freely selected examples.",
+      "labels": [
+        "two situations demonstrating interpersonal skills"
+      ],
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "schemePrintedPages": [
+        14
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-paper-07.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2026-main-scheme-04.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2026-main-paper-07.png"
+      ],
+      "fullSchemeBlock": "(b) \n Interpersonal skills are very important in the workplace. Describe two different \nsituations where interpersonal skills could be demonstrated during work \nplacement. \n \n \n \n \n \n \n                     4 marks                                   \n                                                                                                                                        2@2m (1+1) \n1. Dealing with customers/clients, answering queries/professionalism \n2. Asking others for help with a task/interacting with other staff/teamwork/ \ncollaboration \n3. Interviewing a supervisor/owner about the type of work/preparing my career \ninvestigation \n4. Dealing with a difficult task/stressful situation/problem solving \n5. Feedback/review \n6. Active listening / participating in meetings / note taking / eye contact / clarifying \nduties \n7. Etc.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2025-2026/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-ten-agreed-corrections",
+      "before": {
+        "id": "lcvp-2026-cl-c5c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "c5c",
+        "level": "common",
+        "year": 2026,
+        "section": "C",
+        "questionRef": "2026 CL Section C Q5(c)",
+        "questionText": "Explain an out of school activity you engaged in to investigate this career. Give two pieces of information that you learned from this activity.",
+        "stem": "Career Investigation. (i) What job would you like to do when you leave school? (ii) What qualification would help you to achieve this career?",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "experience-name",
+            "kind": "criterion",
+            "verbatim": "name the experience",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ],
+            "contextNote": "Choose ONE out-of-school experience you actually used to investigate the SAME career. All original activity models: Work experience/job | Work shadowing | Relevant taster course | Careers exhibition | Interview a person in your chosen career | College open days | Volunteering/internships."
+          },
+          {
+            "id": "experience-explanation",
+            "kind": "criterion",
+            "verbatim": "Explain the experience",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Explain that SAME experience using the source’s 1m + 1m allocation."
+          },
+          {
+            "id": "information-learned",
+            "kind": "criterion",
+            "verbatim": "2 pieces of information",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "contextNote": "Two pieces learned from that SAME experience, 3 marks each (1+1+1). The source does not print a personal experience or learned-information model; none is invented.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2026 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            29
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original career and qualification context",
+            "pages": [
+              28
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2026-cl-c5c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c5c",
+          "level": "common",
+          "year": 2026,
+          "section": "C",
+          "questionRef": "2026 CL Section C Q5(c) — Out of school activity",
+          "questionText": "Explain an out of school activity you engaged in to investigate this career.",
+          "stem": "Career Investigation. (i) What job would you like to do when you leave school? (ii) What qualification would help you to achieve this career?",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "experience-name",
+              "kind": "criterion",
+              "verbatim": "name the experience",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Choose ONE out-of-school experience you actually used to investigate the SAME career. All original activity models: Work experience/job | Work shadowing | Relevant taster course | Careers exhibition | Interview a person in your chosen career | College open days | Volunteering/internships."
+            },
+            {
+              "id": "experience-explanation",
+              "kind": "criterion",
+              "verbatim": "Explain the experience",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Explain that SAME experience using the source’s 1m + 1m allocation."
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "This notice covers the two-mark personal explanation of the experience. The scheme prints seven activity names but no explanation of the chosen experience. The original 1 + 2 allocation remains above; this notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "1m – name the experience; 1m + 1m – Explain the experience"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              29
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original career and qualification context",
+              "pages": [
+                28
+              ],
+              "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        },
+        {
+          "id": "lcvp-2026-cl-c5c-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c5c-2",
+          "level": "common",
+          "year": 2026,
+          "section": "C",
+          "questionRef": "2026 CL Section C Q5(c) — Information learned",
+          "questionText": "Give two pieces of information that you learned from this activity.",
+          "stem": "Career Investigation. (i) What job would you like to do when you leave school? (ii) What qualification would help you to achieve this career?\n\nExplain an out of school activity you engaged in to investigate this career.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "unprinted": true,
+              "contextNote": "Printed criterion: 2 pieces of information. Printed allocation: 6 marks — 2@3m(1+1+1). Both pieces must come from the same career-investigation activity. The preceding activity prompt is retained as context; no learned-information model is supplied.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "2 pieces of information = 6 marks – 2@3m(1+1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              29
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original career and qualification context",
+              "pages": [
+                28
+              ],
+              "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "The first printed sentence asks for one explanation of an activity; the scheme’s name 1 plus explanation 1+1 are components of that single response. The second sentence separately requires two pieces of information, explicitly allocated six marks. Split 3 + 6; do not invent a third printed naming ask or split the two freely chosen information responses.",
+      "labels": [
+        "Out of school activity",
+        "Information learned"
+      ],
+      "paperPhysicalPages": [
+        28,
+        29
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2026-main-paper-07.png",
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2026-main-paper-08.png",
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2026-main-scheme-05.png"
+      ],
+      "printedSchemeAllocations": [
+        "1m – name the experience; 1m + 1m – Explain the experience",
+        "2 pieces of information = 6 marks – 2@3m(1+1+1)"
+      ],
+      "fullSchemeBlock": "(c) \nExplain an out of school activity you engaged in to investigate this career.                             \nGive two pieces of information that you learned from this activity.  \n9 marks \n                                                                                                                1m – name the experience \n1m + 1m – Explain the experience \n2 pieces of information = 6 marks – 2@3m(1+1+1) \n1. Work experience/job  \n2. Work shadowing  \n3. Relevant taster course  \n4. Careers exhibition  \n5. Interview a person in your chosen career  \n6. College open days \n7. Volunteering/internships.",
+      "schemePhysicalPages": [
+        17
+      ],
+      "schemePrintedPages": [
+        16
+      ],
+      "sourceReview": "../2026-11-19-lcvp-unlettered-asks/proposal.json"
+    },
+    {
+      "packet": "2026-11-20-lcvp-five-2026-notices-supported",
+      "before": {
+        "id": "lcvp-2026-cl-a8",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-0",
+        "conceptId": "a8",
+        "level": "common",
+        "year": 2026,
+        "section": "A",
+        "questionRef": "2026 CL Section A Q8",
+        "questionText": "Describe the factors that contribute to the success of a business.",
+        "stem": "",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Describe the factors that contribute to the success of a business. 6 marks 3@2m (1+1) No repetition of expansions",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Describe the factors that contribute to the success of a business. 6 marks 3@2m (1+1) No repetition of expansions Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Managing finance / not living outside your means, applies this to her business as well / money put aside to fall back on | 2. Good quality product/service / USP / good aftersales service | 3. Interest in your project / passions | 4. Good staff relations /staff wellbeing / investing in your people/staff, changing work practices before making people redundant / staff’s ability to work as a team | 5. Customer loyalty / support from the community | 6. Resilience / Ability to adapt / innovation | 7. Open communication | 8. Marketing/sales | 9. Proper planning / having a good business plan and reviewing it regularly | 10. Winning awards / getting recognition from the industry you operate in | 11. Good management / ability to motivate employees / to diversify if needed The source also prints “Etc.”.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2026 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            8
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "videoMaterial": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2026 LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2026 Common Level English audiovisual recording.",
+          "presentationNote": "Watch the original sequence with its sound before answering. The paper allows three minutes to read Section A, then the complete sequence, its three parts, and the complete sequence again. Use the original source link if embedded playback is unavailable."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original audiovisual instructions",
+            "pages": [
+              3
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2026-cl-a8",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-0",
+          "conceptId": "a8",
+          "level": "common",
+          "year": 2026,
+          "section": "A",
+          "questionRef": "2026 CL Section A Q8",
+          "questionText": "Describe the factors that contribute to the success of a business.",
+          "stem": "",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Describe the factors that contribute to the success of a business. 6 marks 3@2m (1+1) No repetition of expansions",
+              "marks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Describe the factors that contribute to the success of a business. 6 marks 3@2m (1+1) No repetition of expansions Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Managing finance / not living outside your means, applies this to her business as well / money put aside to fall back on | 2. Good quality product/service / USP / good aftersales service | 3. Interest in your project / passions | 4. Good staff relations /staff wellbeing / investing in your people/staff, changing work practices before making people redundant / staff’s ability to work as a team | 5. Customer loyalty / support from the community | 6. Resilience / Ability to adapt / innovation | 7. Open communication | 8. Marketing/sales | 9. Proper planning / having a good business plan and reviewing it regularly | 10. Winning awards / getting recognition from the industry you operate in | 11. Good management / ability to motivate employees / to diversify if needed The source also prints “Etc.”.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: Options 3, 5, 6, 7 and 8 name business-success factors or synonyms without developed descriptions. Keep all printed factors and expansions; the notice applies to these unprinted expansions."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2026 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              8
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "videoMaterial": {
+            "kind": "source-video",
+            "label": "OFFICIAL VIDEO",
+            "title": "2026 LCVP audiovisual examination",
+            "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC462CLP031EV.mov",
+            "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC462CLP031EV.mov",
+            "secFileid": "LC462CLP031EV.mov",
+            "attribution": "State Examinations Commission — original 2026 Common Level English audiovisual recording.",
+            "presentationNote": "Watch the original sequence with its sound before answering. The paper allows three minutes to read Section A, then the complete sequence, its three parts, and the complete sequence again. Use the original source link if embedded playback is unavailable."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original audiovisual instructions",
+              "pages": [
+                3
+              ],
+              "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "Notice scope: Options 3, 5, 6, 7 and 8 name business-success factors or synonyms without developed descriptions. Keep all printed factors and expansions; the notice applies to these unprinted expansions.",
+      "scope": "partial",
+      "paperPhysicalPages": [
+        8
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "sourceImages": [
+        "evidence/2026-paper-02.png",
+        "evidence/2026-scheme-02.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 5\n4 \n \nQ.6  \nWhy does Aisling consult with staff? \n \n \n \n6 marks  \n \n \n \n \n \n \n \n \n \n \n3@2m \n \n1. They are making the goods / meeting the customers / keeping things running day      \n     to day \n2. It helps build trust between her and her employees / makes the business more      \n     efficient \n3. It encourages problem solving / to get solutions / to make the best decisions /     \n     brings new ideas / incentives on commission \n4. It keeps everyone motivated/allows all employees to feel an important part of      \n     the business \n5. When making changes / keeps everyone on the same page / in line \n \n \nQ.7  \nWhy does Aisling prefer not to make staff redundant? \n \n6 marks  \n                                                                                                                          \n3@2m (1+1) \n \n 1. Hiring/training staff is expensive/time-consuming / \n     when the economy improves she doesn’t have to retrain staff \n2. Hurts morale and productivity of those still working in the business / high staff  \n     turnover is unproductive \n3. Encourages loyalty among staff / her turnover of staff is very low / she has had     \n     the same staff for years \n4. Don’t lose staff as they are an asset to the business / new staff take time to settle      \n    in \n \n \n \n \n \n \n \n \n \n \n \n \nQ.8  \nDescribe the factors that contribute to the success of a business.       6 marks  \n \n \n \n \n \n \n \n \n \n         \n      3@2m (1+1) \nNo repetition of expansions \n \n1. Managing finance / not living outside your means, applies this to her business as \nwell / money put aside to fall back on \n2. Good quality product/service / USP / good aftersales service \n3. Interest in your project / passions \n4. Good staff relations /staff wellbeing / investing in your people/staff, changing \nwork practices before making people redundant / staff’s ability to work as a \nteam \n5. Customer loyalty / support from the community \n6. Resilience / Ability to adapt / innovation \n7. Open communication \n8. Marketing/sales \n9. Proper planning / having a good business plan and reviewing it regularly \n10. Winning awards / getting recognition from the industry you operate in \n11. Good management / ability to motivate employees / to diversify if needed \n12. Etc. \n \n \n \n \n \n",
+      "independentReadings": {
+        "cardId": "lcvp-2026-cl-a8",
+        "scope": "partial",
+        "root": "partial: options3 Interest/passions,5 Customer loyalty/support,6 Resilience/adaptation/innovation,7 Open communication and8 Marketing/sales list factors or synonyms without the required expansions",
+        "second": [
+          {
+            "part": 1,
+            "scope": "partial",
+            "finding": "Options3 Interest in your project/passions,5 Customer loyalty/support from the community,6 Resilience/Ability to adapt/innovation,7 Open communication and8 Marketing/sales name factors without a developed description. Preserve all names and actual developed models elsewhere; scope the notice to the missing expansions required by the printed no-repetition-of-expansions instruction.",
+            "askId": "lcvp-2026-cl-a8",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+          }
+        ]
+      },
+      "sourceCensus": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2026-full-source-census",
+      "rootSha256": "5d76756b2d1263f198ff6211115bbe726b1dd577053f215a34c65f064a3f5797",
+      "secondSha256": "8d224aacf1b32bcd27cb30dc8e186ea4b75c4984f83567a450d441cf2e13655e"
+    },
+    {
+      "packet": "2026-11-20-lcvp-five-2026-notices-supported",
+      "before": {
+        "id": "lcvp-2026-cl-b2ii",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-2",
+        "conceptId": "b2ii",
+        "level": "common",
+        "year": 2026,
+        "section": "B",
+        "questionRef": "2026 CL Section B Q2(ii)",
+        "questionText": "Outline the benefits to any stakeholder of being involved in the Slí Abhaile Action Group.",
+        "stem": "Slí Abhaile Michael worked for a multinational company in the IT sector as a manufacturing technician. The company underwent a restructuring process leading to large scale job losses in its Irish facility. Unfortunately, Michael lost his job and was made unemployed for the first time in his life. He found it difficult to get another job as his skillset was specific to the IT sector. With his redundancy and savings used up, Michael could no longer afford to pay his rent and was evicted. Michael found himself homeless and turned to Depaul Ireland for help and support. They gave him temporary accommodation in a hostel and helped him to secure a place on a training course allowing him to upskill. Thankfully, on completion of the course, he secured a job and managed to get permanent accommodation. He was able to rebuild his life. Remembering the friendship and support he received from Depaul Ireland, Michael found ways to give back to the charity whenever he could. He helped with fundraising campaigns and volunteered on the soup run one night a week. As part of a new job, Michael was relocated to Drumbridge, a medium size town, in the south west. Recently, Michael noticed that there were people sleeping rough in the town centre. The impact of the recent surge in homelessness on the local community has been seen economically and socially in the town. Michael soon realised there wasn’t any homeless charity providing supports in the town. He decided to help by starting a soup run and distributing personal care packs to any homeless people he encountered. It was just himself and his wife, Rita, to begin with which meant they could only help a small number of people. Through setting up a social media account showing the work that they are doing, Michael and Rita now have 20 volunteers helping out regularly, which means they can help a greater number of clients. This account has also helped them to secure sponsorship and donations. As demand for their services grew, Michael decided to set up a charity, Slí Abhaile. He contacted the Charity Regulator who advised him that the trustees of the charity (Michael and Rita) must apply for a Registered Charity number, as it is a legal requirement. Michael has decided to form a committee, ‘The Slí Abhaile Action Group’, as he has many plans for the charity. He hopes to expand the range of supports he is currently offering, including a hostel in the medium term and building social housing in the long term. The action group will need a variety of skills and expertise to help develop and execute these plans successfully.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Outline the benefits to any stakeholder of being involved in the Slí Abhaile Action Group. 3@ 2m (1+1) Valid expansion required/no repetition",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Outline the benefits to any stakeholder of being involved in the Slí Abhaile Action Group. 3@ 2m (1+1) Valid expansion required/no repetition Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Ability to influence decisions / have a voice | 2. Builds trust and good will | 3. Builds their reputation / tax breaks / improves CV | 4. Give them a chance to network with other stakeholders | 5. Allow for skills development | 6. Personal fulfilment/ gives purpose and meaning to personal values / align with charities mission | 7. Can see change/ impact of contribution / donation / volunteering | 8. Sense of belonging / identity / improved mental health",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2026 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Slí Abhaile — complete case study",
+          "pages": [
+            9
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              11
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2026-cl-b2ii",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-2",
+          "conceptId": "b2ii",
+          "level": "common",
+          "year": 2026,
+          "section": "B",
+          "questionRef": "2026 CL Section B Q2(ii)",
+          "questionText": "Outline the benefits to any stakeholder of being involved in the Slí Abhaile Action Group.",
+          "stem": "Slí Abhaile Michael worked for a multinational company in the IT sector as a manufacturing technician. The company underwent a restructuring process leading to large scale job losses in its Irish facility. Unfortunately, Michael lost his job and was made unemployed for the first time in his life. He found it difficult to get another job as his skillset was specific to the IT sector. With his redundancy and savings used up, Michael could no longer afford to pay his rent and was evicted. Michael found himself homeless and turned to Depaul Ireland for help and support. They gave him temporary accommodation in a hostel and helped him to secure a place on a training course allowing him to upskill. Thankfully, on completion of the course, he secured a job and managed to get permanent accommodation. He was able to rebuild his life. Remembering the friendship and support he received from Depaul Ireland, Michael found ways to give back to the charity whenever he could. He helped with fundraising campaigns and volunteered on the soup run one night a week. As part of a new job, Michael was relocated to Drumbridge, a medium size town, in the south west. Recently, Michael noticed that there were people sleeping rough in the town centre. The impact of the recent surge in homelessness on the local community has been seen economically and socially in the town. Michael soon realised there wasn’t any homeless charity providing supports in the town. He decided to help by starting a soup run and distributing personal care packs to any homeless people he encountered. It was just himself and his wife, Rita, to begin with which meant they could only help a small number of people. Through setting up a social media account showing the work that they are doing, Michael and Rita now have 20 volunteers helping out regularly, which means they can help a greater number of clients. This account has also helped them to secure sponsorship and donations. As demand for their services grew, Michael decided to set up a charity, Slí Abhaile. He contacted the Charity Regulator who advised him that the trustees of the charity (Michael and Rita) must apply for a Registered Charity number, as it is a legal requirement. Michael has decided to form a committee, ‘The Slí Abhaile Action Group’, as he has many plans for the charity. He hopes to expand the range of supports he is currently offering, including a hostel in the medium term and building social housing in the long term. The action group will need a variety of skills and expertise to help develop and execute these plans successfully.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Outline the benefits to any stakeholder of being involved in the Slí Abhaile Action Group. 3@ 2m (1+1) Valid expansion required/no repetition",
+              "marks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Outline the benefits to any stakeholder of being involved in the Slí Abhaile Action Group. 3@ 2m (1+1) Valid expansion required/no repetition Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Ability to influence decisions / have a voice | 2. Builds trust and good will | 3. Builds their reputation / tax breaks / improves CV | 4. Give them a chance to network with other stakeholders | 5. Allow for skills development | 6. Personal fulfilment/ gives purpose and meaning to personal values / align with charities mission | 7. Can see change/ impact of contribution / donation / volunteering | 8. Sense of belonging / identity / improved mental health",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: Options 1–5 name stakeholder benefits or parallel alternatives without the required developed expansions. Keep all eight options and every printed detail."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2026 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Slí Abhaile — complete case study",
+            "pages": [
+              9
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                11
+              ],
+              "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "Notice scope: Options 1–5 name stakeholder benefits or parallel alternatives without the required developed expansions. Keep all eight options and every printed detail.",
+      "scope": "partial",
+      "paperPhysicalPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "sourceImages": [
+        "evidence/2026-paper-03.png",
+        "evidence/2026-scheme-02.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 6\n5 \n \nSection B  \n \n \n   Case Study \n \n \n        30 marks \n \n \nQ.1  Explain three sources of finance that could be used to start a charity. \n   6 marks  \n \n  \n \n \n \n \n \n \n \n \n      3m @ 2 (1+1) \n1. Government funding/grants \n2. Donations/individuals or corporations \n3. Sponsorship/provide financial support for brand exposure \n4. Fundraising/events to boost finances and profile \n5. Personal funds \n6. Crowdfunding/Go fund me \n7. Loans \n \n \nQ.2  (i) List two stakeholders that should be involved in the Slí Abhaile Action Group.  \n \n    \n \n \n \n \n \n \n \n \n \n    2 @ 1m \n1. Michael \n2. Rita  \n3. Volunteers \n4. Service Users \n5. Other voluntary groups in the local area e.g. Depaul Ireland \n6. Members of local government (councils etc.) \n7. Members of the local community \n8. Suppliers \n9. Donors/sponsors/investors \n10. Businesses in the local area \n \n (ii) Outline the benefits to any stakeholder of being involved in the Slí Abhaile \nAction Group. \n \n \n \n \n \n \n  3@ 2m (1+1) \n          \n \n \n             \n     Valid expansion required/no repetition \n \n1. \nAbility to influence decisions / have a voice \n2. \nBuilds trust and good will  \n3. \nBuilds their reputation / tax breaks / improves CV \n4. \nGive them a chance to network with other stakeholders \n5. \nAllow for skills development \n6. \nPersonal fulfilment/ gives purpose and meaning to personal values / align with \ncharities mission \n7. \nCan see change/ impact of contribution / donation / volunteering \n8. \nSense of belonging / identity / improved mental health \n \n \n \n \n \n",
+      "independentReadings": {
+        "cardId": "lcvp-2026-cl-b2ii",
+        "scope": "partial",
+        "root": "partial: options1 Influence/voice,2 Trust/goodwill,3 Reputation/tax breaks/CV,4 Networking and5 Skills development state benefits without expansions; retain other source detail",
+        "second": [
+          {
+            "part": 1,
+            "scope": "partial",
+            "finding": "Options1–5 supply short benefit labels or parallel alternatives (influence decisions/have a voice; trust and goodwill; reputation/tax breaks/CV; networking; skills development) but no developed expansion for the selected stakeholder. The scheme explicitly requires valid expansion. Keep all printed text and fuller detail in6–8; scope the notice to missing expansions in1–5.",
+            "askId": "lcvp-2026-cl-b2ii",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+          }
+        ]
+      },
+      "sourceCensus": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2026-full-source-census",
+      "rootSha256": "5d76756b2d1263f198ff6211115bbe726b1dd577053f215a34c65f064a3f5797",
+      "secondSha256": "8d224aacf1b32bcd27cb30dc8e186ea4b75c4984f83567a450d441cf2e13655e"
+    },
+    {
+      "packet": "2026-11-20-lcvp-five-2026-notices-supported",
+      "before": {
+        "id": "lcvp-2026-cl-c2b",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-0",
+        "conceptId": "c2b",
+        "level": "common",
+        "year": 2026,
+        "section": "C",
+        "questionRef": "2026 CL Section C Q2(b)",
+        "questionText": "Explain the steps you might take to improve personal enterprise skills.",
+        "stem": "Enterprise Skills.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Explain the steps you might take to improve personal enterprise skills. 4 marks 2@2m (1+1)",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "contextNote": "Choose any 2 distinct responses across the full pool. Original allocation: Explain the steps you might take to improve personal enterprise skills. 4 marks 2@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Make sure to understand clearly what personal enterprise skills are | 2. Do research on what skills are good to have and how to improve them e.g. read books/websites/videos/follow on social media | 3. Develop a personal development plan | 4. Ask for feedback from a trusted person on skills needed to improve | 5. Do a training course/workshop/webinar/online course | 6. Practice the skill whenever you can/start a small project | 7. Network/peers/clients/partners/mentors/other entrepreneurs | 8. Get experience using the skill by volunteering / work shadowing",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2026 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            19
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2026-cl-c2b",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-0",
+          "conceptId": "c2b",
+          "level": "common",
+          "year": 2026,
+          "section": "C",
+          "questionRef": "2026 CL Section C Q2(b)",
+          "questionText": "Explain the steps you might take to improve personal enterprise skills.",
+          "stem": "Enterprise Skills.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Explain the steps you might take to improve personal enterprise skills. 4 marks 2@2m (1+1)",
+              "marks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "contextNote": "Choose any 2 distinct responses across the full pool. Original allocation: Explain the steps you might take to improve personal enterprise skills. 4 marks 2@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Make sure to understand clearly what personal enterprise skills are | 2. Do research on what skills are good to have and how to improve them e.g. read books/websites/videos/follow on social media | 3. Develop a personal development plan | 4. Ask for feedback from a trusted person on skills needed to improve | 5. Do a training course/workshop/webinar/online course | 6. Practice the skill whenever you can/start a small project | 7. Network/peers/clients/partners/mentors/other entrepreneurs | 8. Get experience using the skill by volunteering / work shadowing",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: Options 1 and 3 do not explain how to understand enterprise skills or use a personal development plan. Keep every printed option and all actual methods or examples."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2026 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              19
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Notice scope: Options 1 and 3 do not explain how to understand enterprise skills or use a personal development plan. Keep every printed option and all actual methods or examples.",
+      "scope": "partial",
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "sourceImages": [
+        "evidence/2026-paper-05.png",
+        "evidence/2026-scheme-03.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 11\n10 \n \nQ.2  Enterprise Skills. \n \n (a) What are the characteristics of a good leader? \n \n \n         4 marks \n2@2m (0/2)  \n1. \nA good planner to ensure goals are achieved and carried out  \n2. \nA good decision maker so that progress can be made  \n3. \nA good communicator and listener \n4. \nAbility to solve problems \n5. \nFair in all their dealings with people (integrity /honesty/empathy), results in high \nlevels of trust by employees \n6. \nBeing innovative and not afraid to try out new things  \n7. \nA good motivator so that he/she can encourage others in the organisation \n8. \nThe ability to delegate and not take on all task themselves  \n9. \nDecisive/able to make a decision and take the consequences \n10. \nLoyal: stands up for and defends the team in times of crisis  \n11. \nEnthusiastic/positive attitude/energises the team  \n12. \nConscientiousness: accountable for reaching the organisation’s goals. Having a sense \nof responsibility or duty motivates the team to follow suit \n13. \nTime management \n14. \nCompetent: has complete knowledge and familiarity of the work of the team \n15. \nEtc. \n \n(b) \nExplain the steps you might take to improve personal enterprise skills. \n4 marks \n \n \n2@2m (1+1) \n1. \nMake sure to understand clearly what personal enterprise skills are \n2. \nDo research on what skills are good to have and how to improve them e.g. read \nbooks/websites/videos/follow on social media \n3. \nDevelop a personal development plan  \n4. \nAsk for feedback from a trusted person on skills needed to improve \n5. \nDo a training course/workshop/webinar/online course \n6. \nPractice the skill whenever you can/start a small project \n7. \nNetwork/peers/clients/partners/mentors/other entrepreneurs \n8. \nGet experience using the skill by volunteering / work shadowing \n \n \n (c) \nName three barriers to good communication and describe how they might be \novercome.    \n9 marks \n3@3m \nName of barrier: 1m \nDescription of how to overcome: 1+1 \nNo repetition of descriptions \n \n1. \nLanguage: the person giving the information uses terms that are too technical or \ndifficult for the receiver to understand \n \nOvercome: Use simple language that everyone can understand \n \n2. \nAuthority: Too many people may be giving one-person instructions \nOvercome: Have a clear chain of command so that the receiver knows who is in \ncharge. \n",
+      "independentReadings": {
+        "cardId": "lcvp-2026-cl-c2b",
+        "scope": "partial",
+        "root": "partial: options1 Understand enterprise skills and3 Develop personal development plan lack explanations of the steps",
+        "second": [
+          {
+            "part": 1,
+            "scope": "partial",
+            "finding": "Option1 says to understand personal enterprise skills but does not explain how to do so; option3 names a personal development plan without explaining its contents or use. Keep both and all actual methods/examples in the other options; scoped notice for those missing explanations.",
+            "askId": "lcvp-2026-cl-c2b",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+          }
+        ]
+      },
+      "sourceCensus": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2026-full-source-census",
+      "rootSha256": "5d76756b2d1263f198ff6211115bbe726b1dd577053f215a34c65f064a3f5797",
+      "secondSha256": "8d224aacf1b32bcd27cb30dc8e186ea4b75c4984f83567a450d441cf2e13655e"
+    },
+    {
+      "packet": "2026-11-20-lcvp-five-2026-notices-supported",
+      "before": {
+        "id": "lcvp-2026-cl-c4c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-3",
+        "conceptId": "c4c",
+        "level": "common",
+        "year": 2026,
+        "section": "C",
+        "questionRef": "2026 CL Section C Q4(c)",
+        "questionText": "Write the email you could have sent when seeking your work experience/shadowing placement.",
+        "stem": "Work experience/shadowing is a great learning experience.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "email-1",
+            "kind": "point",
+            "verbatim": "To: email address",
+            "marks": 1,
+            "contextNote": "Required component of YOUR placement request email, 1 or 0 marks. The source prints this eight-component grid, not a model email; none is invented."
+          },
+          {
+            "id": "email-2",
+            "kind": "point",
+            "verbatim": "Subject line",
+            "marks": 1
+          },
+          {
+            "id": "email-3",
+            "kind": "point",
+            "verbatim": "Salutation",
+            "marks": 1
+          },
+          {
+            "id": "email-4",
+            "kind": "point",
+            "verbatim": "Introduction",
+            "marks": 1
+          },
+          {
+            "id": "email-5",
+            "kind": "point",
+            "verbatim": "Reason for email",
+            "marks": 1
+          },
+          {
+            "id": "email-6",
+            "kind": "point",
+            "verbatim": "Dates",
+            "marks": 1
+          },
+          {
+            "id": "email-7",
+            "kind": "point",
+            "verbatim": "CV attached",
+            "marks": 1
+          },
+          {
+            "id": "email-8",
+            "kind": "point",
+            "verbatim": "Closing",
+            "marks": 1
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2026 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            26
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2026-cl-c4c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-3",
+          "conceptId": "c4c",
+          "level": "common",
+          "year": 2026,
+          "section": "C",
+          "questionRef": "2026 CL Section C Q4(c)",
+          "questionText": "Write the email you could have sent when seeking your work experience/shadowing placement.",
+          "stem": "Work experience/shadowing is a great learning experience.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 8,
+          "rows": [
+            {
+              "id": "email-1",
+              "kind": "point",
+              "verbatim": "To: email address",
+              "marks": 1,
+              "contextNote": "Required component of YOUR placement request email, 1 or 0 marks. The source prints this eight-component grid, not a model email; none is invented."
+            },
+            {
+              "id": "email-2",
+              "kind": "point",
+              "verbatim": "Subject line",
+              "marks": 1
+            },
+            {
+              "id": "email-3",
+              "kind": "point",
+              "verbatim": "Salutation",
+              "marks": 1
+            },
+            {
+              "id": "email-4",
+              "kind": "point",
+              "verbatim": "Introduction",
+              "marks": 1
+            },
+            {
+              "id": "email-5",
+              "kind": "point",
+              "verbatim": "Reason for email",
+              "marks": 1
+            },
+            {
+              "id": "email-6",
+              "kind": "point",
+              "verbatim": "Dates",
+              "marks": 1
+            },
+            {
+              "id": "email-7",
+              "kind": "point",
+              "verbatim": "CV attached",
+              "marks": 1
+            },
+            {
+              "id": "email-8",
+              "kind": "point",
+              "verbatim": "Closing",
+              "marks": 1
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: The scheme prints the required email components and their marks but no model email. Every original component row is retained; this final notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2026 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              26
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Notice scope: The scheme prints the required email components and their marks but no model email. Every original component row is retained; this final notice adds no marks.",
+      "scope": "whole",
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "sourceImages": [
+        "evidence/2026-paper-07.png",
+        "evidence/2026-scheme-04.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 15\n14 \n \nQ.4  Work experience/shadowing is a great learning experience. \n \n(a)  \nState two personal goals you may have had in relation to your work experience/ \nshadowing.      \n \n \n \n \n \n                        4 marks \n \n \n \n \n \n \n \n \n \n \n         2@2m (0/2) \n \n1. To decide if this job/career is for me.  \n2. To experience the world of work/time keeping/longer day.   \n3. To learn a new skill/teamwork/communication.  \n4. To be more confident when interacting with adults.  \n5. To improve my CV by having work experience or a referee.   \n6. To be able to write up my Diary of Work Experience for my portfolio.  \n7. To gain a contact for future employment/summer work/part-time job. \n8. Etc. \n \n(b) \n Interpersonal skills are very important in the workplace. Describe two different \nsituations where interpersonal skills could be demonstrated during work \nplacement. \n \n \n \n \n \n \n                     4 marks                                   \n                                                                                                                                        2@2m (1+1) \n1. Dealing with customers/clients, answering queries/professionalism \n2. Asking others for help with a task/interacting with other staff/teamwork/ \ncollaboration \n3. Interviewing a supervisor/owner about the type of work/preparing my career \ninvestigation \n4. Dealing with a difficult task/stressful situation/problem solving \n5. Feedback/review \n6. Active listening / participating in meetings / note taking / eye contact / clarifying \nduties \n7. Etc. \n \n \n(c) \nWrite the email you could have sent when seeking your work experience/ \nshadowing placement. \n \n \n \n \n \n \n8 marks\n \n \n                              \nSummary of marks: \n \nTo: email address  \n1m \nSubject line \n \n1m \nSalutation  \n \n1m \nIntroduction   \n1m \nReason for email  \n1m \nDates  \n \n1m \nCV attached \n \n1m \nClosing  \n \n1m \nTotal   \n \n8m \n \n \n \n",
+      "independentReadings": {
+        "cardId": "lcvp-2026-cl-c4c",
+        "scope": "whole",
+        "root": "whole",
+        "second": [
+          {
+            "part": 1,
+            "scope": "whole",
+            "finding": "Only the eight criterion labels and marks are printed, not a model email, addresses, salutation, dates or closing. Preserve every criterion and fixed no-answer line.",
+            "askId": "lcvp-2026-cl-c4c",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Printed marks and criterion/fixed line."
+          }
+        ]
+      },
+      "sourceCensus": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2026-full-source-census",
+      "rootSha256": "5d76756b2d1263f198ff6211115bbe726b1dd577053f215a34c65f064a3f5797",
+      "secondSha256": "8d224aacf1b32bcd27cb30dc8e186ea4b75c4984f83567a450d441cf2e13655e"
+    },
+    {
+      "packet": "2026-11-20-lcvp-five-2026-notices-supported",
+      "before": {
+        "id": "lcvp-2026-cl-c4d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-4",
+        "conceptId": "c4d",
+        "level": "common",
+        "year": 2026,
+        "section": "C",
+        "questionRef": "2026 CL Section C Q4(d)",
+        "questionText": "Outline the areas you would address as part of the evaluation of your work experience/ shadowing diary.",
+        "stem": "Work experience/shadowing is a great learning experience.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Outline the areas you would address as part of the evaluation of your work experience/shadowing diary. 9 mark 3@3m (1+1+1)",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Outline the areas you would address as part of the evaluation of your work experience/shadowing diary. 9 mark 3@3m (1+1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Evaluation of key accomplishments/results/skills learnt/information gained | 2. Career aspiration/future studies - Do they still want/does not want to pursue the career and why. How are they going to achieve the career/career plan/course? | 3. How what is learnt can be applied at - home? | 4. How what is learnt can be applied at - school? | 5. How what is learnt can be applied in the - community?",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2026 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            27
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2026-cl-c4d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-4",
+          "conceptId": "c4d",
+          "level": "common",
+          "year": 2026,
+          "section": "C",
+          "questionRef": "2026 CL Section C Q4(d)",
+          "questionText": "Outline the areas you would address as part of the evaluation of your work experience/ shadowing diary.",
+          "stem": "Work experience/shadowing is a great learning experience.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 9,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "contextNote": "Printed criterion: Outline the areas you would address as part of the evaluation of your work experience/shadowing diary. 9 mark 3@3m (1+1+1) Choose any 3 distinct responses across the full pool. Original allocation: Outline the areas you would address as part of the evaluation of your work experience/shadowing diary. 9 mark 3@3m (1+1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Evaluation of key accomplishments/results/skills learnt/information gained | 2. Career aspiration/future studies - Do they still want/does not want to pursue the career and why. How are they going to achieve the career/career plan/course? | 3. How what is learnt can be applied at - home? | 4. How what is learnt can be applied at - school? | 5. How what is learnt can be applied in the - community? The scheme gives marks for the response but supplies no model answer.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "unprinted": true
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2026 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              27
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The scheme gives 9 marks for this response but supplies criteria or prompts without a model answer. The fixed no-answer line is added while all printed guidance and score steps remain.",
+      "scope": "whole",
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "sourceImages": [
+        "evidence/2026-paper-07.png",
+        "evidence/2026-scheme-04.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 16\n15 \n \n(d) \nOutline the areas you would address as part of the evaluation of your work \nexperience/shadowing diary. \n \n \n \n \n \n9 mark \n3@3m (1+1+1) \n \n1. Evaluation of key accomplishments/results/skills learnt/information gained  \n2. Career aspiration/future studies - Do they still want/does not want to pursue the \ncareer and why. How are they going to achieve the career/career plan/course?  \n3. How what is learnt can be applied at - home?   \n4. How what is learnt can be applied at - school?  \n5. How what is learnt can be applied in the - community? \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n   \n \n \nQ.5   \nCareer Investigation. \n(a) \n(i) \nWhat job would you like to do when you leave school?  \n \n4 marks      \n \n \nAny career mentioned \n \n \n \n \n \n \n(0/2m) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(ii) \nWhat qualification would help you to achieve this career? \n \n \nOne valid qualification/training                                                                     (0/2m) \n \n \n \n(b) \nWhat are the benefits of carrying out a career investigation? \n4 marks \n2@2m (1+1) \n1. Get information on the work involved/duties of the career \n2. Find out the skills/qualities necessary for the career/ identify personal skills gaps \n3. Find entry routes/qualifications needed/ into the career/pathways/ do you have the \nnecessary subjects/levels \n4. Find out if you are suitable/if you would still like to pursue this career/academic \nmotivation \n5. You may get to carry out work experience/interview someone in the career \n6. Evaluate the career: You can find out the pros/cons of the career, so you can make \nan informed decision \n7. Evaluate undertaking the career investigation: You get to develop \nskills/research/interview/report writing etc. \n8. Can be used to create an item for their portfolio. \n \n \n \n",
+      "independentReadings": {
+        "cardId": "lcvp-2026-cl-c4d",
+        "scope": "whole",
+        "root": "whole",
+        "second": [
+          {
+            "part": 1,
+            "scope": "whole",
+            "finding": "The five entries are evaluation criteria and prompts, not a completed personal evaluation. No accomplishments, chosen career decision or home/school/community applications are supplied. Preserve all criteria, three responses and fixed no-answer line.",
+            "askId": "lcvp-2026-cl-c4d",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Printed marks and criterion/fixed line."
+          }
+        ]
+      },
+      "sourceCensus": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2026-full-source-census",
+      "rootSha256": "5d76756b2d1263f198ff6211115bbe726b1dd577053f215a34c65f064a3f5797",
+      "secondSha256": "8d224aacf1b32bcd27cb30dc8e186ea4b75c4984f83567a450d441cf2e13655e"
+    },
+    {
+      "packet": "2026-11-20-lcvp-three-supplemental-notices",
+      "before": {
+        "id": "lcvp-2026-cl-b3iii",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-3",
+        "conceptId": "b3iii",
+        "level": "common",
+        "year": 2026,
+        "section": "B",
+        "questionRef": "2026 CL Section B Q3(iii)",
+        "questionText": "Construct an action plan for Slí Abhaile to set up the hostel, using relevant headings.",
+        "stem": "Slí Abhaile Michael worked for a multinational company in the IT sector as a manufacturing technician. The company underwent a restructuring process leading to large scale job losses in its Irish facility. Unfortunately, Michael lost his job and was made unemployed for the first time in his life. He found it difficult to get another job as his skillset was specific to the IT sector. With his redundancy and savings used up, Michael could no longer afford to pay his rent and was evicted. Michael found himself homeless and turned to Depaul Ireland for help and support. They gave him temporary accommodation in a hostel and helped him to secure a place on a training course allowing him to upskill. Thankfully, on completion of the course, he secured a job and managed to get permanent accommodation. He was able to rebuild his life. Remembering the friendship and support he received from Depaul Ireland, Michael found ways to give back to the charity whenever he could. He helped with fundraising campaigns and volunteered on the soup run one night a week. As part of a new job, Michael was relocated to Drumbridge, a medium size town, in the south west. Recently, Michael noticed that there were people sleeping rough in the town centre. The impact of the recent surge in homelessness on the local community has been seen economically and socially in the town. Michael soon realised there wasn’t any homeless charity providing supports in the town. He decided to help by starting a soup run and distributing personal care packs to any homeless people he encountered. It was just himself and his wife, Rita, to begin with which meant they could only help a small number of people. Through setting up a social media account showing the work that they are doing, Michael and Rita now have 20 volunteers helping out regularly, which means they can help a greater number of clients. This account has also helped them to secure sponsorship and donations. As demand for their services grew, Michael decided to set up a charity, Slí Abhaile. He contacted the Charity Regulator who advised him that the trustees of the charity (Michael and Rita) must apply for a Registered Charity number, as it is a legal requirement. Michael has decided to form a committee, ‘The Slí Abhaile Action Group’, as he has many plans for the charity. He hopes to expand the range of supports he is currently offering, including a hostel in the medium term and building social housing in the long term. The action group will need a variety of skills and expertise to help develop and execute these plans successfully.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 2,
+        "rows": [
+          {
+            "id": "action-plan-content",
+            "kind": "criterion",
+            "verbatim": "Construct an action plan",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "The source allocates 2@1m to content and explicitly states NO MARKS FOR HEADINGS. Two valid content points are claimable; selecting a heading alone earns no mark. The complete original scaffold is: Aims/Objectives | Research methods | Analysis of research | Resources | Action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none has been invented.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2026 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Slí Abhaile — complete case study",
+          "pages": [
+            9
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              12
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2026-cl-b3iii",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-3",
+          "conceptId": "b3iii",
+          "level": "common",
+          "year": 2026,
+          "section": "B",
+          "questionRef": "2026 CL Section B Q3(iii)",
+          "questionText": "Construct an action plan for Slí Abhaile to set up the hostel, using relevant headings.",
+          "stem": "Slí Abhaile Michael worked for a multinational company in the IT sector as a manufacturing technician. The company underwent a restructuring process leading to large scale job losses in its Irish facility. Unfortunately, Michael lost his job and was made unemployed for the first time in his life. He found it difficult to get another job as his skillset was specific to the IT sector. With his redundancy and savings used up, Michael could no longer afford to pay his rent and was evicted. Michael found himself homeless and turned to Depaul Ireland for help and support. They gave him temporary accommodation in a hostel and helped him to secure a place on a training course allowing him to upskill. Thankfully, on completion of the course, he secured a job and managed to get permanent accommodation. He was able to rebuild his life. Remembering the friendship and support he received from Depaul Ireland, Michael found ways to give back to the charity whenever he could. He helped with fundraising campaigns and volunteered on the soup run one night a week. As part of a new job, Michael was relocated to Drumbridge, a medium size town, in the south west. Recently, Michael noticed that there were people sleeping rough in the town centre. The impact of the recent surge in homelessness on the local community has been seen economically and socially in the town. Michael soon realised there wasn’t any homeless charity providing supports in the town. He decided to help by starting a soup run and distributing personal care packs to any homeless people he encountered. It was just himself and his wife, Rita, to begin with which meant they could only help a small number of people. Through setting up a social media account showing the work that they are doing, Michael and Rita now have 20 volunteers helping out regularly, which means they can help a greater number of clients. This account has also helped them to secure sponsorship and donations. As demand for their services grew, Michael decided to set up a charity, Slí Abhaile. He contacted the Charity Regulator who advised him that the trustees of the charity (Michael and Rita) must apply for a Registered Charity number, as it is a legal requirement. Michael has decided to form a committee, ‘The Slí Abhaile Action Group’, as he has many plans for the charity. He hopes to expand the range of supports he is currently offering, including a hostel in the medium term and building social housing in the long term. The action group will need a variety of skills and expertise to help develop and execute these plans successfully.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "action-plan-content",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Original printed criterion: Construct an action plan. The source allocates 2@1m to content and explicitly states NO MARKS FOR HEADINGS. Two valid content points are claimable; selecting a heading alone earns no mark. The complete original scaffold is: Aims/Objectives | Research methods | Analysis of research | Resources | Action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none has been invented.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ],
+              "unprinted": true
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2026 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Slí Abhaile — complete case study",
+            "pages": [
+              9
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                12
+              ],
+              "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "The scheme gives two marks for content but prints only headings and says NO MARKS FOR HEADINGS; no completed plan is printed. All existing one-mark controls are preserved.",
+      "scope": "whole",
+      "paperPhysicalPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "sourceImages": [
+        "evidence/2026-paper-03.png",
+        "evidence/2026-scheme-02.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 8\n7 \n \n(iii)    Construct an action plan for Slí Abhaile to set up the hostel, using relevant \nheadings.  \n \n \n \n \n \n \n               2@1m \n \n \nNO MARKS FOR HEADINGS \n \nAction Plan:  \n1. Aims/Objectives \n2. Research methods \n3. Analysis of research \n4. Resources  \n5. Action steps  \n6. Schedule of time \n7. Costings/finance \n8. Evaluation methods \n \n \n",
+      "independentReadings": {
+        "cardId": "lcvp-2026-cl-b3iii",
+        "scope": "whole",
+        "root": "whole",
+        "second": [
+          {
+            "part": 1,
+            "scope": "whole",
+            "finding": "Only eight plan headings are printed, with NO MARKS FOR HEADINGS. No hostel-specific plan content is supplied. Preserve all criteria,2@1 and fixed no-answer line.",
+            "askId": "lcvp-2026-cl-b3iii",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Printed marks and criterion/fixed line."
+          }
+        ]
+      },
+      "rootSha256": "5d76756b2d1263f198ff6211115bbe726b1dd577053f215a34c65f064a3f5797",
+      "secondSha256": "8d224aacf1b32bcd27cb30dc8e186ea4b75c4984f83567a450d441cf2e13655e",
+      "supersedes": null
+    }
+  ],
+  "filings": {
+    "lcvp-2026-cl-c5a": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-c5aii": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-c5c": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-c5c-2": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-c2c": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-c2c-2": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-c4b": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-a8": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-b2ii": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-c2b": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-c4c": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-c4d": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ],
+    "lcvp-2026-cl-b3iii": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r3"
+    ]
+  },
+  "sourceBindings": [
+    {
+      "cardId": "lcvp-2026-cl-c5a",
+      "beforeId": "lcvp-2026-cl-c5a",
+      "year": 2026,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "16",
+      "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        28
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        28,
+        29,
+        30
+      ],
+      "expectedSchemePages": [
+        16
+      ],
+      "mapSchemePages": [
+        16,
+        17
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2026-cl-c5aii",
+      "beforeId": "lcvp-2026-cl-c5a",
+      "year": 2026,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "16",
+      "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        28
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        28,
+        29,
+        30
+      ],
+      "expectedSchemePages": [
+        16
+      ],
+      "mapSchemePages": [
+        16,
+        17
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2026-cl-c2c",
+      "beforeId": "lcvp-2026-cl-c2c",
+      "year": 2026,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "13",
+      "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        20
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        19,
+        20,
+        21
+      ],
+      "expectedSchemePages": [
+        11,
+        12
+      ],
+      "mapSchemePages": [
+        11,
+        12
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-enterprise-skills"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2026-cl-c2c-2",
+      "beforeId": "lcvp-2026-cl-c2c",
+      "year": 2026,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "13",
+      "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        20
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        19,
+        20,
+        21
+      ],
+      "expectedSchemePages": [
+        11,
+        12
+      ],
+      "mapSchemePages": [
+        11,
+        12
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-enterprise-skills"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2026-cl-c4b",
+      "beforeId": "lcvp-2026-cl-c4b",
+      "year": 2026,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "15",
+      "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        25
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        25,
+        26,
+        27
+      ],
+      "expectedSchemePages": [
+        15
+      ],
+      "mapSchemePages": [
+        15,
+        16
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-work-placement"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2026-cl-c5c",
+      "beforeId": "lcvp-2026-cl-c5c",
+      "year": 2026,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "16",
+      "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        28,
+        29
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        28,
+        29,
+        30
+      ],
+      "expectedSchemePages": [
+        17
+      ],
+      "mapSchemePages": [
+        16,
+        17
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2026-cl-c5c-2",
+      "beforeId": "lcvp-2026-cl-c5c",
+      "year": 2026,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "16",
+      "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        28,
+        29
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        28,
+        29,
+        30
+      ],
+      "expectedSchemePages": [
+        17
+      ],
+      "mapSchemePages": [
+        16,
+        17
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2026-cl-a8",
+      "beforeId": "lcvp-2026-cl-a8",
+      "year": 2026,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "8",
+      "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        8
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [
+        3
+      ],
+      "mapPaperPages": [
+        8
+      ],
+      "expectedSchemePages": [
+        5
+      ],
+      "mapSchemePages": [
+        5
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2026-cl-b2ii",
+      "beforeId": "lcvp-2026-cl-b2ii",
+      "year": 2026,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "10",
+      "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        11
+      ],
+      "separateSharedExtractPages": [
+        9
+      ],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        11
+      ],
+      "expectedSchemePages": [
+        6
+      ],
+      "mapSchemePages": [
+        6,
+        7
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2026-cl-c2b",
+      "beforeId": "lcvp-2026-cl-c2b",
+      "year": 2026,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "13",
+      "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        19
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        19,
+        20,
+        21
+      ],
+      "expectedSchemePages": [
+        11
+      ],
+      "mapSchemePages": [
+        11,
+        12
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-enterprise-skills"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2026-cl-c4c",
+      "beforeId": "lcvp-2026-cl-c4c",
+      "year": 2026,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "15",
+      "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        26
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        25,
+        26,
+        27
+      ],
+      "expectedSchemePages": [
+        15
+      ],
+      "mapSchemePages": [
+        15,
+        16
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-work-placement"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2026-cl-c4d",
+      "beforeId": "lcvp-2026-cl-c4d",
+      "year": 2026,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "15",
+      "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        27
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        25,
+        26,
+        27
+      ],
+      "expectedSchemePages": [
+        16
+      ],
+      "mapSchemePages": [
+        15,
+        16
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-work-placement"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2026-cl-b3iii",
+      "beforeId": "lcvp-2026-cl-b3iii",
+      "year": 2026,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "11",
+      "answerMap": "scripts/paper-trail/answers/2026/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        12
+      ],
+      "separateSharedExtractPages": [
+        9
+      ],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        12
+      ],
+      "expectedSchemePages": [
+        8
+      ],
+      "mapSchemePages": [
+        7,
+        8
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-an-enterprise-activity"
+        ],
+        "r3"
+      ]
+    }
+  ],
+  "appliedToApplication": false
+}

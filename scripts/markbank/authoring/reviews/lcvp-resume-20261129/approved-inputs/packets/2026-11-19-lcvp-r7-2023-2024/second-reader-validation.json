@@ -1,0 +1,130 @@
+{
+  "at": "2026-11-19T22:13:24.812474+00:00",
+  "frozenDecisionSha256": "d94bad4edbc84a76930cada19fefccdff0ca78dd89e1536d0df69c7ef5faf0d1",
+  "validation": "Lightweight source/identity checks only, not app tests",
+  "checks": {
+    "all22LiteralQuestionsInOriginalPaper": true,
+    "all33QuestionSpansInLiteralPrompt": true,
+    "allPrintedAllocationQuotesInFullSchemePages": true,
+    "all22OriginalIdsConceptsPreserved": true,
+    "new11IdsConceptsNoPinnedMainCollision": true,
+    "all33HeadingsAllowedAndReasonsAtMost12Words": true,
+    "marks149Preserved": true,
+    "all4PdfHashesMatch": true,
+    "all23ImagesCopiedByteIdentical": true,
+    "noRootDecisionsOpenedBeforeFreeze": true
+  },
+  "precedingContext": [
+    {
+      "id": "lcvp-2023-cl-a6",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2023-cl-b2ii",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2023-cl-b3i",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2023-cl-b3ii",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2023-cl-c2a",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2023-cl-c2d",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2023-cl-c3c",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2023-cl-c3d",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2023-cl-c4b",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2023-cl-c4d",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2023-cl-c5d",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2023-cl-c6a",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2023-cl-c6d",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2023-cl-c7b",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2023-cl-c7d",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2024-cl-b3iii",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2024-cl-c1bi",
+      "passed": true,
+      "method": "Separate printed stem, introduction, table and attribution; intervening Q1(a) is not part of the shared context."
+    },
+    {
+      "id": "lcvp-2024-cl-c2d",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2024-cl-c3d",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2024-cl-c5c",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2024-cl-c6c",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    },
+    {
+      "id": "lcvp-2024-cl-c7d",
+      "passed": true,
+      "method": "Complete stem is a whitespace-normalized contiguous original-paper span."
+    }
+  ],
+  "imageScope": "23 existing four-page contact sheets viewed; only selected questions, contextual stems/cases and full scheme blocks are claimed read. Not a whole-paper visual census."
+}

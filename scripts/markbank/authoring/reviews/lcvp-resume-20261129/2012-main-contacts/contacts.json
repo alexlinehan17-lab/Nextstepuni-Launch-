@@ -1,0 +1,63 @@
+[
+  {
+    "file": "paper-01.jpg",
+    "kind": "paper",
+    "pdfPages": [
+      8,
+      10
+    ],
+    "sourceSha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9"
+  },
+  {
+    "file": "paper-02.jpg",
+    "kind": "paper",
+    "pdfPages": [
+      23,
+      24
+    ],
+    "sourceSha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9"
+  },
+  {
+    "file": "paper-03.jpg",
+    "kind": "paper",
+    "pdfPages": [
+      26
+    ],
+    "sourceSha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9"
+  },
+  {
+    "file": "scheme-01.jpg",
+    "kind": "scheme",
+    "pdfPages": [
+      8,
+      9
+    ],
+    "sourceSha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b"
+  },
+  {
+    "file": "scheme-02.jpg",
+    "kind": "scheme",
+    "pdfPages": [
+      10,
+      14
+    ],
+    "sourceSha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b"
+  },
+  {
+    "file": "scheme-03.jpg",
+    "kind": "scheme",
+    "pdfPages": [
+      15,
+      16
+    ],
+    "sourceSha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b"
+  },
+  {
+    "file": "scheme-04.jpg",
+    "kind": "scheme",
+    "pdfPages": [
+      17
+    ],
+    "sourceSha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b"
+  }
+]

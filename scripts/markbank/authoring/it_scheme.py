@@ -91,6 +91,8 @@ UNIT_A = re.compile(r'^SECTION\s+A\s+READING\s+COMPREHENSION\b', re.I)
 # "B 1. Unseen passage" and "B 2. Prescribed novel".
 UNIT_B_HL = re.compile(r'^SECTION\s+B\s+Unseen\s+Literary\s+Passage\b'
                        r'|^B\s*1\.?\s*Unseen\s+passage\b'
+                       # 2014: "B1.Literary Passage (Unseen)"
+                       r'|^B\s*1\.?\s*Literary\s+Passage\s*\(\s*Unseen\s*\)'
                        # 2015-2017: "SECTION B (60 marks)" over "Unseen Literary
                        # Passage", or "Unseen Literary Passage <title>"
                        r'|^Unseen\s+Literary\s+Passage\b', re.I)
@@ -124,6 +126,19 @@ DIALOGUE = re.compile(r'^Dialog(?:ue|o)\s+(\d)\b\s*(.*)$', re.I)
 NUM_MARK = re.compile(r'^(\d{1,2})\s*\.\s*(?:\(\s*([a-h])\s*\)\s*)?(.*)$', re.S)
 LETTER_MARK = re.compile(r'^\(\s*([a-h])\s*\)\s*(.*)$', re.S)
 MATCH_MARK = re.compile(r'^([a-h])\s*\)\s*(.*)$', re.S)
+# A shorter answer the scheme labels as one: "(partial answer 3 marks)".
+PARTIAL = re.compile(r'^(?:[•●▪■]\s*)?(.*\S)\s*\(\s*partial\s+answer\s+(\d{1,2})\s*marks?\s*\)\s*$', re.I)
+# A tariff on a line of its own: 2015 Higher B1 prints "6 marks (3+3)" under
+# the passage's title, above "1. (a)", as the first ask's tariff.
+BARE_TARIFF = re.compile(r'^\d{1,3}\s*marks?\s*(?:\(\s*[\d\s+xX×]+\s*\))?\s*$', re.I)
+# The same marker with no stop after the number, which 2015 Higher prints:
+# "3 (a)", "2 (a) Six of 6 marks", "1(a) 8 marks", "4 (a) Che non era
+# cambiato niente". Only a number followed directly by a bracketed letter.
+NUM_LETTER_MARK = re.compile(r'^(\d{1,2})\s*\(\s*([a-h])\s*\)\s*(.*)$', re.S)
+# And with no stop before a count: 2015 Ordinary prints "2 Three of 6 marks
+# (2+2+2)" and "3 Two of: 4 marks (2+2)". Only a number followed by a count.
+NUM_COUNT_MARK = re.compile(r'^(\d{1,2})()\s+((?:any\s+)?(?:one|two|three|four|five|six|seven|eight)\s+of\b.*)$',
+                            re.S | re.I)
 
 # The tariff, wherever in the block it is first printed. The split may be a sum
 # ("(3+3+3)"), a product ("(8x2 marks)") or absent.
@@ -133,15 +148,16 @@ TARIFF = re.compile(
 # How many answers the scheme says it wants. It says so in words, never in
 # digits, and always before the tariff: "Any two of", "Three of:", "One of",
 # "Any three actions of the following", "Any one of the following two".
-COUNT_WORD = {'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5}
+# Up to eight: 2015 Higher B1 2(a) prints "Six of 6 marks (1+1+1+1+1+1)".
+COUNT_WORD = {'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6, 'seven': 7, 'eight': 8}
 # A directive printed WITH the split beside it: "Three of (5+5+5+5)".
 DIRECTIVE_SPLIT = re.compile(
-    r'^(?:any\s+)?(one|two|three|four|five)\s+of\s*:?\s*'
+    r'^(?:any\s+)?(one|two|three|four|five|six|seven|eight)\s+of\s*:?\s*'
     r'\(\s*(\d{1,2}(?:\s*\+\s*\d{1,2})+)\s*\)\s*$', re.I)
 DIRECTIVE_PREFIX = re.compile(
-    r'^(?:any\s+)?(one|two|three|four|five)\s+of\s*:\s*', re.I)
+    r'^(?:any\s+)?(one|two|three|four|five|six|seven|eight)\s+of\s*:\s*', re.I)
 DIRECTIVE = re.compile(
-    r'^(?:any\s+)?(one|two|three|four|five)\b[a-z\s’\']*\bof\b'
+    r'^(?:any\s+)?(one|two|three|four|five|six|seven|eight)\b[a-z\s’\']*\bof\b'
     r'(?:\s+the\s+(?:following|folloiwing)(?:\s+two)?)?\s*:?\s*$', re.I)
 
 # The row of tildes Higher prints between the full answer and the shorter forms
@@ -151,7 +167,9 @@ LADDER = re.compile(r'^[≈~]{2,}\s*')
 # The closing bracket is not reliable — the SEC prints "(He is an artist / He
 # started doing art in Turin (Torino)) 1 mark)" — so the test is the opening
 # bracket plus a trailing mark, not balance.
-PAREN_RUNG = re.compile(r'^\(.*\b\d{1,2}\s*marks?\b\.?\s*\)?\s*$', re.I)
+# Not a multiple-choice answer printed with its label: 2014 Higher "(b) (iii)
+# un atteggiamento di rispetto 3 marks" is the ask's answer and tariff.
+PAREN_RUNG = re.compile(r'^\((?!\s*(?:i{1,3}|iv|vi{0,3}|ix)\s*\)).*\b\d{1,2}\s*marks?\b\.?\s*\)?\s*$', re.I)
 # The mark printed at the end of a line, WITH an optional closing bracket: what
 # _rung strips off a lesser answer to read its value.
 # The SEC sometimes sets the mark against the last word with no space: 2019
@@ -202,7 +220,7 @@ SECTION_LINE = re.compile(r'^SECTION\s+[A-C]\b[^()]*\(?\s*\d{1,3}\s*marks?\s*\)?
 # points from the novel. For example:", a starred footnote). Never a group's
 # name and never an answer: it is quoted in the row's note.
 INSTRUCTION = re.compile(r'\b(?:points?|elements?)\s+(?:is|are)\s+required\b'
-                         r'|^(?:the\s+)?candidates?\s+must\s+refer\b'
+                         r'|\b(?:the\s+)?candidates?\s+must\s+refer\b'
                          r'|^N\.?\s?B\.?\s*[=:]|^any\s+suitable\s+points\b|\bfor\s+example:?\s*$'
                          # a starred footnote, not a starred answer ("*To
                          # educate family members" is an answer; "*Educate can
@@ -215,10 +233,10 @@ INSTRUCTION = re.compile(r'\b(?:points?|elements?)\s+(?:is|are)\s+required\b'
                          r'|^maximum\s+of\s+\d+\s+marks?\b', re.I)
 # The paper's instruction echoed on the scheme's head line: "Give four
 # details", "One point for Nicole one point for Aurora", "Details: Two of:".
-ECHO = re.compile(r'^give\s+(?:one|two|three|four|five)\b|\bpoints?\s+for\b'
-                  r'|\b(?:one|two|three|four|five)\s+of\s*[.:]?\s*$', re.I)
+ECHO = re.compile(r'^give\s+(?:one|two|three|four|five|six|seven|eight)\b|\bpoints?\s+for\b'
+                  r'|\b(?:one|two|three|four|five|six|seven|eight)\s+of\s*[.:]?\s*$', re.I)
 # A count printed before the first answer on the head line: "One of Chef/cook".
-LEAD_COUNT = re.compile(r'^(?:any\s+)?(?:one|two|three|four|five)\s+of\b\s*:?\s*', re.I)
+LEAD_COUNT = re.compile(r'^(?:any\s+)?(?:one|two|three|four|five|six|seven|eight)\s+of\b\s*:?\s*', re.I)
 # A condition the scheme prints after one answer: "(2 elements required)".
 REQUIRED = re.compile(r'\s*\(\s*(?:\d|one|two|three|four)\s+elements?\s+required\s*\)\s*$', re.I)
 # Characters the extraction leaves where the scheme printed a tick or a cross.
@@ -231,7 +249,7 @@ ASIDE = re.compile(r'^\(.*\)\.?$|^if\b|^\d+\s+(?:to\s+\d+\s+)?elements?\b', re.I
 # videos 1 mark)", "Temperature 3 mark)".
 # A heading that prices its own points: 2025 Higher A Q5 prints "Etta Polico:
 # Any two of 5 marks (3+2)" inside its twenty marks.
-PRICED_HEAD = re.compile(r'^([^:]{2,40}):\s*(?:any\s+)?(one|two|three|four|five)\s+of\s*:?\s*'
+PRICED_HEAD = re.compile(r'^([^:]{2,40}):\s*(?:any\s+)?(one|two|three|four|five|six|seven|eight)\s+of\s*:?\s*'
                          r'(\d{1,2})\s*marks?\s*\(\s*(\d{1,2}(?:\s*\+\s*\d{1,2})+)\s*\)\s*$', re.I)
 CLOSED_RUNG = re.compile(r'^\(?(.*?\S)\s*(\d{1,2})\s*marks?\s*\)\s*$', re.I)
 NOTE = re.compile(
@@ -285,7 +303,16 @@ WRAPS = {
     # 2017 Higher B1 the same: "4 marks" over "1. (a)".
     (2017, 'hl'): [('4 marks\n1. (a)\nSua madre era scomparsa', '1. (a) 4 marks\nSua madre era scomparsa')],
     # 2016 Higher B1 the same: "6marks (3+3)" over "1. (a)".
-    (2016, 'hl'): [('6marks (3+3)\n1. (a)\n', '1. (a) 6 marks (3+3)\n')],
+    (2016, 'hl'): [('6marks (3+3)\n1. (a)\n', '1. (a) 6 marks (3+3)\n'),
+                   # B2B 1(b): the answer list and a 0-mark answer share a line,
+                   # so the whole line read as one answer worth 0
+                   ('alberi- rape All’aperto 0m\n', 'alberi- rape\nAll’aperto 0m\n'),
+                   # B2B 1(a): a lesser answer printed with its mark welded on
+                   # ("costoso1m"), so it read as a full answer worth three
+                   ('Il treno per tornare a casa e costoso1m\n', 'Il treno per tornare a casa e costoso 1m\n'),
+                   # B1 Q5: the second half of one "Difference" point ("she …
+                   # / he …") printed on a line without its bullet
+                   ('her teachers were praising her.\nHe skipped school/', 'her teachers were praising her. He skipped school/')],
     # 2018 Ordinary B Question 4, ask 3 prices two prizes on two lines, "2nd
     # prize … 3 marks" and "3rd prize A book (1m) written your favourite" /
     # "Writer/ of your choice (1m) 2 marks"; the question's 10 marks need both.
@@ -447,7 +474,12 @@ class ItScheme:
                 continue
             if UNIT_B_HL.match(s):
                 unit = 'B'
-                marks.append((i, 'B', 'B1', self._marks_on(i)))
+                # 2015-2017 print the total on "SECTION B (60 marks)" ABOVE the
+                # passage's head; the line below it is the first ask's tariff
+                # (2016: "6marks (3+3)"), never the section's.
+                above = re.match(r'^SECTION\s+B\s*\(\s*(\d{1,3})\s*marks?\s*\)\s*$',
+                                 self.lines[i - 1].strip(), re.I) if i else None
+                marks.append((i, 'B', 'B1', int(above.group(1)) if above else self._marks_on(i)))
                 continue
             if UNIT_B2_HL.match(s):
                 unit = 'B'
@@ -570,10 +602,10 @@ class ItScheme:
             s = self.lines[i].strip()
             if not s or PAGE.match(s):
                 continue
-            m = NUM_MARK.match(s)
+            m = NUM_MARK.match(s) or NUM_LETTER_MARK.match(s) or NUM_COUNT_MARK.match(s)
             if m:
                 item = int(m.group(1))
-                heads.append((i, item, m.group(2), m.group(3)))
+                heads.append((i, item, m.group(2) or None, m.group(3)))
                 continue
             m = LETTER_MARK.match(s)
             if m and item is not None:
@@ -604,6 +636,13 @@ class ItScheme:
             blocks.append([i, item, letter,
                            ([rest] if rest.strip() else [])
                            + [l.strip() for l in self.lines[i + 1:stop]]])
+        if heads and not TARIFF.search(heads[0][3] or ''):
+            # The first ask's tariff printed ABOVE its marker, on a line of its
+            # own after the passage's title (2015 Higher B1).
+            above = [self.lines[k].strip() for k in range(start, heads[0][0])
+                     if BARE_TARIFF.match(self.lines[k].strip())]
+            if len(above) == 1:
+                blocks[0][3] = above + blocks[0][3]
         blocks = _transplant(blocks)
         for i, item, letter, lines in blocks:
             ask = self._parse(token, unit, item, letter, i, lines, section_split)
@@ -747,9 +786,24 @@ class ItScheme:
             # the SEC's lesser answer printed without a tilde row over it, not
             # a new component. 2023 Ordinary A2 Q3(a) prints exactly that.
             m2 = TARIFF.search(t)
+            # A line that prints its own split adding up to its tariff is a
+            # priced component whatever it is worth: 2014 Higher A 3(a) prices
+            # "come: ... 4 marks" and then "perché: (i) ... (ii) ... (iii) ...
+            # 3marks (1+1+1)". A lesser answer never prints a split.
+            own_split = bool(m2 and m2.group(2) and '+' in m2.group(2)
+                             and sum(int(x) for x in re.findall(r'\d+', m2.group(2))) == int(m2.group(1)))
             if (m2 and parts[-1].stated and m2.end() >= len(t.rstrip())
-                    and int(m2.group(1)) >= (parts[-1].split or [parts[-1].total])[0]):
+                    and (own_split or int(m2.group(1)) >= (parts[-1].split or [parts[-1].total])[0])):
                 parts.append(_open_part(t[:m2.start()].strip(), m2))
+                continue
+            pm = PARTIAL.match(t)
+            if pm:
+                # "• Andrea believed that he didn't look like his brother at
+                # all (partial answer 3 marks)" (2015 Higher B1 Q5) is a
+                # shorter answer, bullet or no bullet.
+                parts[-1].rungs.append((' '.join(pm.group(1).split()), int(pm.group(2))))
+                parts[-1].rung_after = (parts[-1].rung_after or []) + [
+                    parts[-1].answers[-1] if parts[-1].answers else None]
                 continue
             # The bullet is KEPT here and stripped in _settle, which needs it:
             # an unbulleted line inside a bulleted list is a heading, not an
@@ -1194,7 +1248,7 @@ def confirm_headings(part, question):
     # text as a whole From the passage 20 marks"), or an instruction only.
     if part.lead and not part.stem and not re.search(r'[^\W\d_]', part.lead):
         part.lead = None        # "6. (a) . 2 marks": nothing printed but the stop
-    if part.lead and not part.stem and re.match(r'^(?:one|two|three|four|five)\s+required\b', part.lead, re.I):
+    if part.lead and not part.stem and re.match(r'^(?:one|two|three|four|five|six|seven|eight)\s+required\b', part.lead, re.I):
         part.lead = None        # "4. Two required 4 marks (3+1)": the count, read from the split
     lead_restored = False
     if part.lead and not part.stem:
@@ -1486,7 +1540,7 @@ def confirm_headings(part, question):
     for k, (_t, _m) in enumerate(part.rungs):
         where = flat_(after[k])
         part.rung_groups.append(next((g[0] for g in named for a in g[1]
-                                      if where and a.startswith(where[:30])), None))
+                                      if where and where[:30] in a), None))
     headed = [g for g in named if g[0]]
     # One heading the scheme marks, over the second run of answers only: 2025
     # Higher B2A Q5 prints its passage points under "The candidate must refer
@@ -1667,7 +1721,11 @@ def _join(lines, mode='wrap'):
         # event/For cycling" / "(enthusiasts) 4 marks)".
         if out and out[-1].startswith('(') and out[-1].count('(') > out[-1].count(')'):
             joins = True
+        # Nor onto a shorter answer closed by its bracketed mark in words, "leggendo
+        # un articolo (1 mark)" over "perché: (i)era semplice … 3marks (1+1+1)"
+        # (2014 Higher A 3(a)); a priced piece's "(1m)" still joins.
         if out and (DIRECTIVE.match(out[-1]) or BARE_MARK.search(out[-1])
+                    or re.search(r'\(\s*\d{1,2}\s*marks?\s*\)\s*$', out[-1], re.I)
                     or (PAREN_RUNG.match(s) and s.startswith('(') and s.rstrip().endswith(')')
                         and not out[-1].startswith('('))):
             joins = False

@@ -1,0 +1,135 @@
+{
+  "at": "2026-11-20T11:43:37.978742+00:00",
+  "reviewer": "Codex second reader /root/russian_independent_review",
+  "status": "Read-only diagnosis and separate drafts only; no generator/browser/shared/lane/approved-packet mutation",
+  "generatorPin": "c369eabcd0156424cf604783dd399d0c5cf64fd2",
+  "actualFailedRun": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-125-generator-preflight/generator-isolation/run-20261120T113312Z-99eab7a1",
+  "actualResultSha256": "cc4eba0a0d4eb6b7e158ad42951d357605f83d78ae72f80cd1eb126ab14510ea",
+  "actualLogSha256": "0f32b9cb85f2b62e014a1f41a7c27aeb0feb46d865675a9c94b0deead0a59ef2",
+  "droppedAsks": 20,
+  "droppedMarks": 77,
+  "singletonAsks": 16,
+  "singletonRows": 44,
+  "sourceLabelAsks": 4,
+  "schemaOnlyNoUserFacingChangeClaimed": false,
+  "all44OriginalPacketFilesUnchanged": true,
+  "frozen125FixtureAndEvidenceUnchanged": true,
+  "files": {
+    "2018-scheme-09.txt": {
+      "sha256": "fa43a1a3bf3ae5d7d592afc74fff3bcec73c88b012698968a4013931b3708231",
+      "bytes": 2268
+    },
+    "2018-scheme-10.txt": {
+      "sha256": "6caed9c7c495d440cc481668eebdcc8e780e426c834c51a2dbe3c4862cbe4d9d",
+      "bytes": 531
+    },
+    "2018-scheme-13.txt": {
+      "sha256": "494310904091c6c945d7ab56ecdda1233583a03e3836096f002a2bfff712bee4",
+      "bytes": 1985
+    },
+    "2019-scheme-16.txt": {
+      "sha256": "ec861e5e1c16a200d2be830a32bd3bbb29be2ce53a1c89f36abe9976f1210392",
+      "bytes": 1457
+    },
+    "2022-scheme-17.txt": {
+      "sha256": "cf1644e9d254109a204923a0a667df52a25999a9f3e2bb73964d3f85d0127ce6",
+      "bytes": 1319
+    },
+    "2022-scheme-20.txt": {
+      "sha256": "b8ea4d77abd82faf444ee7203b275905905bcdd6a7d8e85b5fc1da0725e6ecc9",
+      "bytes": 2146
+    },
+    "2022-scheme-21.txt": {
+      "sha256": "0d5eb19ddcbc40f061f31d9ea2e5647424d4043fa534d293700018acca277784",
+      "bytes": 2133
+    },
+    "2023-scheme-07.txt": {
+      "sha256": "fdb02c5cab50f5594c9d164efff962080877cdbdbf835733c660975665c63c8b",
+      "bytes": 1819
+    },
+    "2023-scheme-16.txt": {
+      "sha256": "4d11fa4d46f16db70a8438c1d3d56feb0106a3b995c3a1ae736b91241dc92377",
+      "bytes": 1753
+    },
+    "2024-scheme-08.txt": {
+      "sha256": "b166e78195890cc87b140afa05aff036c1e082fc60a81b35c80c0268dfd4a757",
+      "bytes": 2662
+    },
+    "2024-scheme-09.txt": {
+      "sha256": "2ff5eb3f17a196ea6d46040bade7dad730459ced54d8c876e11561c7e0ab1648",
+      "bytes": 1688
+    },
+    "2024-scheme-10.txt": {
+      "sha256": "5cc19f1a21fc7eb3e9bb4c506e29d69230472d2db10a55d79a5b2232e3eec371",
+      "bytes": 1771
+    },
+    "2024-scheme-13.txt": {
+      "sha256": "870d931c1960b363bfc1f2f4d829c86a52f3d468e6d6882c8658f900e786b158",
+      "bytes": 2364
+    },
+    "2025-scheme-11.txt": {
+      "sha256": "d93a73db973018d2f8586b7d17e43e33e707dd41aa6ec8739a85bb3b296dc3f8",
+      "bytes": 2550
+    },
+    "2025-scheme-14.txt": {
+      "sha256": "edac6945d3aaf7f9ea1f999e5c74374d65773699017f105016115fccb1d98d72",
+      "bytes": 2642
+    },
+    "2026-scheme-11.txt": {
+      "sha256": "12e2484d3c701a941330b2985b8c249579be0cd883cac6cfa30391d5217e7fae",
+      "bytes": 2320
+    },
+    "2026-scheme-12.txt": {
+      "sha256": "49d96232199503f8a29dafce6a69fff301363e8c94266bce95573c75c6956929",
+      "bytes": 2819
+    },
+    "REPORT.md": {
+      "sha256": "1ba099fc452c323d36df61793fa5069000de6a2f4ca52436dd6748b547fbb10a",
+      "bytes": 6584
+    },
+    "check-predicates-only.mjs": {
+      "sha256": "cbfbe5e14294d86c09ec9cf0f2c7de20178d4577fa936b9ae1c27c5a8e7d3378",
+      "bytes": 3504
+    },
+    "exact-parts-predicate.js.txt": {
+      "sha256": "8a9f61b2bb357920a5aa3922c26ee5c75c75c02a78f5272ad92bdb04889f51e1",
+      "bytes": 767
+    },
+    "original-dropped-20-cards.json": {
+      "sha256": "353690af939749d038efca7050f7fe42e4406fbc21827f531d1b4e1ae19a00bb",
+      "bytes": 98361
+    },
+    "per-card-diagnosis.json": {
+      "sha256": "51b8317f70b028658f9d8a22a5a91f265c80b56a02f5e8d5d4dece9eb663c129",
+      "bytes": 47086
+    },
+    "proposed-source-labels-4-cards.json": {
+      "sha256": "8d40d97baa607150d2f799b6650ff5dff8ee34ed5136b17a95e298d8cfb6ec4a",
+      "bytes": 17464
+    },
+    "pure-predicate-proof.json": {
+      "sha256": "ae94484058e233399d9858441fbd7d770859ee7a74e999e6dbc526044eb0ec22",
+      "bytes": 29391
+    },
+    "representation-alternative-16-cards.json": {
+      "sha256": "c613d3bbd935fed0dc2c27b4e9803460b7a9d1a2bf7f6cd022a0f7ff654503d8",
+      "bytes": 70408
+    },
+    "runtime-code-evidence.json": {
+      "sha256": "23a3adf3d824b5c28fb4c9ff49b256e3d80029cedf527b0e520a36f217a04a19",
+      "bytes": 8283
+    },
+    "singleton-standard-proposal.patch": {
+      "sha256": "ba5f3f12bf12e8466838a7850256bf5faad430f60c2abdd6b6c831f1a60b1ac8",
+      "bytes": 1454
+    },
+    "source-extract-manifest.json": {
+      "sha256": "0d87734f1600ac8f72e5cd32233ff80d338f2d43f34d65cce0a9e1bb2ffee599",
+      "bytes": 10114
+    },
+    "visual-source-evidence.json": {
+      "sha256": "f7dc4650422dd68e1625ad8f2efa77b6e2b73e4b75b561fd727f9058110a60e1",
+      "bytes": 1551
+    }
+  }
+}

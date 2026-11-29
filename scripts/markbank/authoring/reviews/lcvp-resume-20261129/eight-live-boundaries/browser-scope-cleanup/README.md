@@ -1,0 +1,1 @@
+16/16 manual scoring scenarios passed; all nine contact sheets inspected. These are the actual SessionScreen with review fixtures, using original PDF files locally and blocking SEC/media requests. The shared Select all and zero-mark missing-answer display issues remain open. See visual-review.json for the limits.

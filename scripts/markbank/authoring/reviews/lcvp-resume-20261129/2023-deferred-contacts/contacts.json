@@ -1,0 +1,100 @@
+[
+  {
+    "file": "paper-01.jpg",
+    "kind": "paper",
+    "pdfPages": [
+      1,
+      3
+    ],
+    "sourceSha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12"
+  },
+  {
+    "file": "paper-02.jpg",
+    "kind": "paper",
+    "pdfPages": [
+      11,
+      12
+    ],
+    "sourceSha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12"
+  },
+  {
+    "file": "paper-03.jpg",
+    "kind": "paper",
+    "pdfPages": [
+      16,
+      18
+    ],
+    "sourceSha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12"
+  },
+  {
+    "file": "paper-04.jpg",
+    "kind": "paper",
+    "pdfPages": [
+      19,
+      22
+    ],
+    "sourceSha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12"
+  },
+  {
+    "file": "paper-05.jpg",
+    "kind": "paper",
+    "pdfPages": [
+      25,
+      28
+    ],
+    "sourceSha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12"
+  },
+  {
+    "file": "paper-06.jpg",
+    "kind": "paper",
+    "pdfPages": [
+      31
+    ],
+    "sourceSha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12"
+  },
+  {
+    "file": "scheme-01.jpg",
+    "kind": "scheme",
+    "pdfPages": [
+      6,
+      7
+    ],
+    "sourceSha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa"
+  },
+  {
+    "file": "scheme-02.jpg",
+    "kind": "scheme",
+    "pdfPages": [
+      8,
+      9
+    ],
+    "sourceSha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa"
+  },
+  {
+    "file": "scheme-03.jpg",
+    "kind": "scheme",
+    "pdfPages": [
+      10,
+      11
+    ],
+    "sourceSha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa"
+  },
+  {
+    "file": "scheme-04.jpg",
+    "kind": "scheme",
+    "pdfPages": [
+      13,
+      15
+    ],
+    "sourceSha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa"
+  },
+  {
+    "file": "scheme-05.jpg",
+    "kind": "scheme",
+    "pdfPages": [
+      17,
+      18
+    ],
+    "sourceSha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa"
+  }
+]

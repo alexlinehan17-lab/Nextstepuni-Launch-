@@ -16,7 +16,7 @@
   },
   "agricultural-science": {
     "cards": 2549,
-    "contentHash": "66a41fdf30ffe221",
+    "contentHash": "e66c6c9f2f9275d1",
     "coveragePct": 100.0,
     "covered": 2927,
     "excluded": 0,
@@ -184,7 +184,7 @@
   },
   "construction-studies": {
     "cards": 1310,
-    "contentHash": "6fa9158d5820fad3",
+    "contentHash": "c95a458ba7823962",
     "coveragePct": 100.0,
     "covered": 874,
     "excluded": 0,
@@ -453,19 +453,19 @@
     "refsHash": "55377fc06aab0b52"
   },
   "italian": {
-    "cards": 1319,
-    "contentHash": "99147f59e9b73c62",
-    "coveragePct": 61.5,
-    "covered": 1397,
+    "cards": 1652,
+    "contentHash": "81b571786fc8f58d",
+    "coveragePct": 76.2,
+    "covered": 1730,
     "excluded": 0,
     "leaves": 2270,
-    "open": 873,
+    "open": 540,
     "orphans": 0,
     "papers": {
       "count": 66,
       "hash": "4f7a342aa9e434bd"
     },
-    "refsHash": "ab21483361d3ff5b"
+    "refsHash": "216b36dd070d3528"
   },
   "japanese": {
     "cards": 1941,
@@ -513,19 +513,19 @@
     "refsHash": "08d5e39f5136dbc3"
   },
   "lcvp": {
-    "cards": 518,
-    "contentHash": "ddbace4e97e0b756",
-    "coveragePct": 72.7,
-    "covered": 531,
+    "cards": 563,
+    "contentHash": "ab71baa3ff028729",
+    "coveragePct": 78.1,
+    "covered": 570,
     "excluded": 0,
     "leaves": 730,
-    "open": 199,
+    "open": 160,
     "orphans": 0,
     "papers": {
-      "count": 29,
-      "hash": "840bce65c1961a09"
+      "count": 25,
+      "hash": "aec10355e05833e6"
     },
-    "refsHash": "7fcb330db005a968"
+    "refsHash": "1c562edeb4cd0c1d"
   },
   "lithuanian": {
     "cards": 775,
@@ -574,7 +574,7 @@
   },
   "maths": {
     "cards": 5188,
-    "contentHash": "78caa4001fdce205",
+    "contentHash": "ec48a83e371de256",
     "coveragePct": 99.4,
     "covered": 5601,
     "excluded": 0,
@@ -724,7 +724,7 @@
   },
   "russian": {
     "cards": 1485,
-    "contentHash": "bb43e347028b3a5f",
+    "contentHash": "6ae32e47066b11f9",
     "coveragePct": 100.0,
     "covered": 1489,
     "excluded": 0,

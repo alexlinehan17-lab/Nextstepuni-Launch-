@@ -1,0 +1,945 @@
+{
+  "at": "2026-11-20T00:32:15.501412+00:00",
+  "reader": "root",
+  "secondCensusSeen": false,
+  "earlierExposure": "Earlier selected-source 2024 readings already known; previous approved split rules retained. No second full-census results read before freeze.",
+  "sources": [
+    {
+      "kind": "exampapers",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2024/LC462CLP000EV.pdf",
+      "sha256": "59764baea4b1a88cfbe2be04276a3be6b21ff324ae113ec6da6bf1c4e9fecf74"
+    },
+    {
+      "kind": "markingschemes",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4"
+    }
+  ],
+  "imagesViewed": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-01.png",
+      "sha256": "a5b98a980a4d8fdc428fbc4065b310431e39952b0160d3bcf431404f8aeeed1a"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-02.png",
+      "sha256": "1338b6230b7ebbd8e7ef6b52cdb239bf6a2bca9bc62762dda009986dfcd48b61"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-03.png",
+      "sha256": "de1065b48ee96ebcfa17c758eba3c6cbe4b3dcf618205686fee7a31078931141"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-04.png",
+      "sha256": "f309bffa86e4991eec2356e555d9b8b18aa5f532b720e1cb2c9591269fe8d079"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-05.png",
+      "sha256": "e495eed3c6cad62e2d4fda289161ad0a380848844e4ff7f2c8c1238c5a7014ca"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-06.png",
+      "sha256": "596736153d248fbb644a32a22d0b43068c1e82ee817c92323353f9db07ec9eff"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-07.png",
+      "sha256": "1164b41c369bb7bc714c61ea590da0b0c2145e197184f347ee6a81538075fe8b"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-08.png",
+      "sha256": "a06ff3c65f2e07d339bc0e486d7941b5182e8ddfc679234ed0960cdc26e144a7"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-09.png",
+      "sha256": "078c71f17d5ee098a2ac217620275d9ee3b423d4c1222b0e83b1ed940e5c65f7"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/paper-10.png",
+      "sha256": "b21d3131e4967531bd4bc6dee82e77d1d652254f6e64c79d5be11f12401d2855"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/scheme-01.png",
+      "sha256": "5736e9878239fe18b1fd234c202fbbab241e70b65cde1eade0a2fae8f0c3e26c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/scheme-02.png",
+      "sha256": "b461f516f59264a730de56813f5ca40507cdbca036417b5028fb58a8e61137b0"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/scheme-03.png",
+      "sha256": "af2f5cfd69cd16b1cca6e9f64688014031fbd24cadc6d8ea4a2883e536146506"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2024-main/scheme-04.png",
+      "sha256": "61198c0af021015aa7a190a2fd43325da102586a0671c30763e0215bfcc071f6"
+    }
+  ],
+  "paperPagesRead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "schemePagesRead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "count": 52,
+  "printedLeaves": 47,
+  "marksOffered": 235,
+  "examMarks": 160,
+  "sectionCounts": {
+    "A": 8,
+    "B": 7,
+    "C": 37
+  },
+  "rows": [
+    {
+      "ref": "A1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Recall Ava job title",
+      "r4": "none"
+    },
+    {
+      "ref": "A2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Recall purpose of Pax",
+      "r4": "none"
+    },
+    {
+      "ref": "A3",
+      "marks": 3,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Recall ways Pax recruits volunteers",
+      "r4": "none"
+    },
+    {
+      "ref": "A4",
+      "marks": 2,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "Two CV headings",
+      "r4": "none"
+    },
+    {
+      "ref": "A5",
+      "marks": 4,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "Advice on CV and covering letter other than headings",
+      "r4": "none"
+    },
+    {
+      "ref": "A6",
+      "marks": 6,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        2
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Teamwork benefits; preserve0/2 award steps",
+      "r4": "partial: option4 lists communication/collaboration/creativity/empathy and expressly requires an expansion, but supplies none for these names"
+    },
+    {
+      "ref": "A7",
+      "marks": 6,
+      "paperPhysicalPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        3
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "Interviewer preparation; preserve0/2 steps",
+      "r4": "none"
+    },
+    {
+      "ref": "A8",
+      "marks": 6,
+      "paperPhysicalPages": [
+        8
+      ],
+      "schemePhysicalPages": [
+        3
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "Effective feedback following interview",
+      "r4": "none"
+    },
+    {
+      "ref": "B1",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9,
+        10
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Three enterprising characteristics applied to Sandra",
+      "r4": "partial: ten characteristic names printed, but no explanations linked to Sandra; retain the relevance instruction"
+    },
+    {
+      "ref": "B2i",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9,
+        11
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Benefits of Local Enterprise Office support",
+      "r4": "none"
+    },
+    {
+      "ref": "B2ii",
+      "marks": 4,
+      "paperPhysicalPages": [
+        9,
+        11
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-case-study"
+      ],
+      "scope": "How Sandra promoted circular economy in case",
+      "r4": "none"
+    },
+    {
+      "ref": "B3i",
+      "marks": 4,
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Two business benefits of award",
+      "r4": "none"
+    },
+    {
+      "ref": "B3ii",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Three management abilities linked to success",
+      "r4": "partial: options3 Controlling resources,5 Motivating,6 Communication and8 Digital skills have no requested explanation"
+    },
+    {
+      "ref": "B3iii.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Choose sell or expand, explicit option1 mark",
+      "r4": "none"
+    },
+    {
+      "ref": "B3iii.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Three reasons for chosen option; both printed option pools retained with linked context",
+      "r4": "none"
+    },
+    {
+      "ref": "C1a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Explain two idea-generation methods",
+      "r4": "partial: eleven method names/examples printed but no requested explanations of the methods"
+    },
+    {
+      "ref": "C1bi.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Name research type, one mark; preserve forecast table",
+      "r4": "none"
+    },
+    {
+      "ref": "C1bi.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Explain chosen research type, three marks; preserve linked name and forecast",
+      "r4": "none"
+    },
+    {
+      "ref": "C1bii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "One conclusion using forecast year/percentage evidence",
+      "r4": "none"
+    },
+    {
+      "ref": "C1ci",
+      "marks": 2,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Definition of promotion",
+      "r4": "none"
+    },
+    {
+      "ref": "C1cii",
+      "marks": 4,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Two sportswear promotion methods",
+      "r4": "none"
+    },
+    {
+      "ref": "C1d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Three reasons for business failure",
+      "r4": "partial: thirteen reasons are printed, but scheme demands two valid expansions per reason without supplying those expansions consistently; retain every original reason and descriptor"
+    },
+    {
+      "ref": "C2ai",
+      "marks": 2,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Name invited business; preserve0/2",
+      "r4": "whole"
+    },
+    {
+      "ref": "C2aii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Why that business was chosen; linked enterprise; preserve0/2",
+      "r4": "whole"
+    },
+    {
+      "ref": "C2b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "One meeting agenda; heading1 and five items1 each; election-of-officers item compulsory",
+      "r4": "none"
+    },
+    {
+      "ref": "C2c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Three ICT applications for visit",
+      "r4": "partial: option7 Online meeting/Zoom/Teams/Google meet is named without its requested activity application"
+    },
+    {
+      "ref": "C2d.1",
+      "marks": 6,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        8,
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Describe three evaluation methods; method1 plus expansion1 each",
+      "r4": "none"
+    },
+    {
+      "ref": "C2d.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        8,
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Reason for each evaluation method; explicit reason1 each, no repeated reason; linked methods",
+      "r4": "partial: option5 explains comparison procedure without a separate reason for choosing it; retain all seven printed models and functional explanations"
+    },
+    {
+      "ref": "C3a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Four aspects of own local area",
+      "r4": "none"
+    },
+    {
+      "ref": "C3b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Design three questions about one chosen aspect; preserve0/2 and no repetition",
+      "r4": "whole"
+    },
+    {
+      "ref": "C3c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Three business benefits for local area",
+      "r4": "partial: options4 improved infrastructure and7 provides service/product are stated without requested outlines"
+    },
+    {
+      "ref": "C3d.1",
+      "marks": 3,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Three local issues, explicit1 mark each",
+      "r4": "none"
+    },
+    {
+      "ref": "C3d.2",
+      "marks": 6,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Two remedies per chosen issue, explicit1+1; linked issues",
+      "r4": "partial: Housing/homelessness and Education/school places each have only one remedy; preserve all source pairs"
+    },
+    {
+      "ref": "C4a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Two employability characteristics; one Explain instruction",
+      "r4": "none"
+    },
+    {
+      "ref": "C4b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "scope": "Three responsibilities to placement employer",
+      "r4": "none"
+    },
+    {
+      "ref": "C4c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "scope": "Six preparation points, one mark each",
+      "r4": "none"
+    },
+    {
+      "ref": "C4di",
+      "marks": 3,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "scope": "Three reasons for evaluating placement",
+      "r4": "none"
+    },
+    {
+      "ref": "C4dii",
+      "marks": 6,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "scope": "One account of own placement evaluation; career/future-study point compulsory; printed prompts are guidance not an answer",
+      "r4": "whole"
+    },
+    {
+      "ref": "C5a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "Four apprenticeship careers",
+      "r4": "none"
+    },
+    {
+      "ref": "C5b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "Three apprenticeship benefits",
+      "r4": "none"
+    },
+    {
+      "ref": "C5c.1",
+      "marks": 3,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "scope": "Identify three fair resources; explicit1 each",
+      "r4": "none"
+    },
+    {
+      "ref": "C5c.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "scope": "Why each resource needed; explicit1 each, linked resources",
+      "r4": "partial: option3 Materials gives examples only and5 Finance lists attendance fee/sponsorship rather than purpose; preserve all six models"
+    },
+    {
+      "ref": "C5d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Three employer reasons for running apprenticeship programme",
+      "r4": "none"
+    },
+    {
+      "ref": "C6a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Inclusive workplace definition, four components within one task",
+      "r4": "none"
+    },
+    {
+      "ref": "C6b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Three benefits of employment",
+      "r4": "none"
+    },
+    {
+      "ref": "C6c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        32
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Three benefits of four-day working week",
+      "r4": "none"
+    },
+    {
+      "ref": "C6d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Three health-and-safety regulation benefits; no repeated points",
+      "r4": "none"
+    },
+    {
+      "ref": "C7ai",
+      "marks": 2,
+      "paperPhysicalPages": [
+        34
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "scope": "Name participated team activity; preserve0/2",
+      "r4": "whole"
+    },
+    {
+      "ref": "C7aii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        34
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "scope": "Own role in same activity; preserve0/2 and linked context",
+      "r4": "whole"
+    },
+    {
+      "ref": "C7b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        34
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Three effective team-member characteristics",
+      "r4": "partial: option1 Good listener/communicator lacks requested outline; preserve all eight models"
+    },
+    {
+      "ref": "C7c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        35
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Three ways employer ensures effective teamwork",
+      "r4": "partial: option11 Engage in team-building exercises gives no requested description; preserve all eleven ways"
+    },
+    {
+      "ref": "C7d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        36
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Retention measures with elaboration; one action task with generic3x3 components, retain all14 printed remedies",
+      "r4": "none"
+    }
+  ],
+  "rules": [
+    "Count before matching baseline cards.",
+    "Paper index pages14–15 and extra answer space add no asks.",
+    "Five additional split groups B3(iii)1+3, C1(b)(i)1+3, C2(d)6+3, C3(d)3+6, C5(c)3+3.",
+    "C1(b)(i) marks research type1 and explanation3 separately.",
+    "Zero-or-two marking steps retained where printed; no invented intermediate credit.",
+    "R4 findings remain cached-source observations pending fresh archive checks.",
+    "Earlier approved and pending packets remain immutable."
+  ]
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "mode": "card",
+    "width": 390,
+    "theme": "light",
+    "cardId": "ru-2019-hl-l1",
+    "atlasLink": null,
+    "errors": []
+  },
+  {
+    "mode": "atlas",
+    "width": 390,
+    "theme": "light",
+    "year": 2018,
+    "level": "ordinary",
+    "fileid": "LC099GLP000EV.pdf",
+    "n": "1",
+    "asks": [],
+    "errors": []
+  },
+  {
+    "mode": "card",
+    "width": 390,
+    "theme": "dark",
+    "cardId": "ru-2019-hl-l1",
+    "atlasLink": null,
+    "errors": []
+  },
+  {
+    "mode": "atlas",
+    "width": 390,
+    "theme": "dark",
+    "year": 2018,
+    "level": "ordinary",
+    "fileid": "LC099GLP000EV.pdf",
+    "n": "1",
+    "asks": [],
+    "errors": []
+  },
+  {
+    "mode": "card",
+    "width": 1440,
+    "theme": "light",
+    "cardId": "ru-2019-hl-l1",
+    "atlasLink": null,
+    "errors": []
+  },
+  {
+    "mode": "atlas",
+    "width": 1440,
+    "theme": "light",
+    "year": 2018,
+    "level": "ordinary",
+    "fileid": "LC099GLP000EV.pdf",
+    "n": "1",
+    "asks": [],
+    "errors": []
+  },
+  {
+    "mode": "card",
+    "width": 1440,
+    "theme": "dark",
+    "cardId": "ru-2019-hl-l1",
+    "atlasLink": null,
+    "errors": []
+  },
+  {
+    "mode": "atlas",
+    "width": 1440,
+    "theme": "dark",
+    "year": 2018,
+    "level": "ordinary",
+    "fileid": "LC099GLP000EV.pdf",
+    "n": "1",
+    "asks": [],
+    "errors": []
+  }
+]

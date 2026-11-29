@@ -1,0 +1,9 @@
+  if (c.rows.some(row => row.parts && (
+    !row.permittedMarks || row.kind !== 'criterion' || !Array.isArray(row.parts) || row.parts.length < 2
+    || new Set(row.parts.map(part => part.id)).size !== row.parts.length
+    || row.parts.reduce((sum, part) => sum + part.marks, 0) !== row.marks
+    || row.parts.some(part => !part.id || !String(part.verbatim ?? '').trim() || !Number.isInteger(part.marks) || part.marks <= 0
+      || !Array.isArray(part.permittedMarks) || part.permittedMarks.length < 2 || part.permittedMarks[0] !== 0
+      || part.permittedMarks.at(-1) !== part.marks
+      || part.permittedMarks.some((mark, index, steps) => !Number.isInteger(mark) || mark < 0 || (index > 0 && mark <= steps[index - 1])))
+  ))) return 'invalid criterion row parts';

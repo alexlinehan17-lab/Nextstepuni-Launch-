@@ -1,0 +1,183 @@
+{
+  "at": "2026-11-19T22:10:45.758562+00:00",
+  "proposalSha256": "1ba595b7a8b55bc55c7b584bdff39b8ac1acc037351ebb70e104dbc536f25ea9",
+  "questions": [
+    {
+      "id": "lcvp-2021-cl-b3i",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+      "paperSha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+      "physicalPages": [
+        10,
+        13
+      ]
+    },
+    {
+      "id": "lcvp-2021-cl-b3i-2",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+      "paperSha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+      "physicalPages": [
+        10,
+        13
+      ]
+    },
+    {
+      "id": "lcvp-2021-cl-c3b",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+      "paperSha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+      "physicalPages": [
+        24
+      ]
+    },
+    {
+      "id": "lcvp-2021-cl-c3b-2",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+      "paperSha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+      "physicalPages": [
+        24
+      ]
+    },
+    {
+      "id": "lcvp-2022-cl-b2i",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2022/LC462CLP000EV.pdf",
+      "paperSha256": "aed2d4bfd2d92123bb891bf3d139f0e256472209385b5884811ab1e1ef729600",
+      "physicalPages": [
+        10,
+        12
+      ]
+    },
+    {
+      "id": "lcvp-2022-cl-b2i-2",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2022/LC462CLP000EV.pdf",
+      "paperSha256": "aed2d4bfd2d92123bb891bf3d139f0e256472209385b5884811ab1e1ef729600",
+      "physicalPages": [
+        10,
+        12
+      ]
+    },
+    {
+      "id": "lcvp-2025-cl-c1c",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+      "paperSha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+      "physicalPages": [
+        16,
+        17
+      ]
+    },
+    {
+      "id": "lcvp-2025-cl-c2d",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+      "paperSha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+      "physicalPages": [
+        19,
+        21
+      ]
+    },
+    {
+      "id": "lcvp-2025-cl-c2d-2",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+      "paperSha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+      "physicalPages": [
+        19,
+        21
+      ]
+    },
+    {
+      "id": "lcvp-2025-cl-c4a",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+      "paperSha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+      "physicalPages": [
+        25
+      ]
+    },
+    {
+      "id": "lcvp-2025-cl-c4a-2",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+      "paperSha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+      "physicalPages": [
+        25
+      ]
+    },
+    {
+      "id": "lcvp-2025-cl-c4d",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+      "paperSha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+      "physicalPages": [
+        25,
+        27
+      ]
+    },
+    {
+      "id": "lcvp-2025-cl-c4d-2",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+      "paperSha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+      "physicalPages": [
+        25,
+        27
+      ]
+    },
+    {
+      "id": "lcvp-2026-cl-c2c",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+      "paperSha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+      "physicalPages": [
+        19,
+        20
+      ]
+    },
+    {
+      "id": "lcvp-2026-cl-c2c-2",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+      "paperSha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+      "physicalPages": [
+        19,
+        20
+      ]
+    },
+    {
+      "id": "lcvp-2026-cl-c4b",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+      "paperSha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+      "physicalPages": [
+        25
+      ]
+    },
+    {
+      "id": "lcvp-2026-cl-c5c",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+      "paperSha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+      "physicalPages": [
+        28,
+        29
+      ]
+    },
+    {
+      "id": "lcvp-2026-cl-c5c-2",
+      "questionVerbatim": true,
+      "paper": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+      "paperSha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+      "physicalPages": [
+        28,
+        29
+      ]
+    }
+  ],
+  "all18QuestionsTraceToOriginalPaper": true,
+  "scope": "Text correspondence plus independently recorded visual page reads; no new rendering or application checks."
+}

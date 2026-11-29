@@ -1,0 +1,23 @@
+test_all_source_language_pools_and_two_form_phrase_survive (test_ru_2018_hl_sources.Original2018HigherSources) ... ok
+test_both_writing_tasks_have_the_fixed_no_answer_line_and_fresh_sec_evidence (test_ru_2018_hl_sources.Original2018HigherSources) ... ok
+test_conflicting_whole_choice_preserves_every_instruction (test_ru_2018_hl_sources.Original2018HigherSources) ... ok
+test_every_original_ask_retains_its_own_identity (test_ru_2018_hl_sources.Original2018HigherSources) ... ok
+test_listening_half_details_remain_one_two_mark_response_with_no_invented_atoms (test_ru_2018_hl_sources.Original2018HigherSources) ... ok
+test_missing_choice_range_grid_or_invented_price_fails (test_ru_2018_hl_sources.Original2018HigherSources) ... ok
+test_published_cards_equal_original_derivation (test_ru_2018_hl_sources.Original2018HigherSources) ... ok
+test_raw_scheme_artifact_preserves_every_original_page (test_ru_2018_hl_sources.Original2018HigherSources) ... ok
+test_summary_discretion_exception_is_bound_to_physical_page_six (test_ru_2018_hl_sources.Original2018HigherSources) ... ok
+test_summary_page_continuation_and_literal_website_difference_are_preserved (test_ru_2018_hl_sources.Original2018HigherSources) ... ok
+test_writing_ranges_and_year_specific_deduction_come_from_original_tables (test_ru_2018_hl_sources.Original2018HigherSources) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 4.262s
+
+OK
+1 Russian cards: 21 answer/guidance slices verified against their original scheme pages and explicitly accepted paper bindings.
+39 Russian cards: 246 answer/guidance slices verified against their original scheme pages and explicitly accepted paper bindings.
+1 Russian cards: 6 answer/guidance slices verified against their original scheme pages and explicitly accepted paper bindings.
+1 Russian cards: 7 answer/guidance slices verified against their original scheme pages and explicitly accepted paper bindings.
+1 Russian cards: 6 answer/guidance slices verified against their original scheme pages and explicitly accepted paper bindings.
+1 Russian cards: 7 answer/guidance slices verified against their original scheme pages and explicitly accepted paper bindings.
+1 Russian cards: 25 answer/guidance slices verified against their original scheme pages and explicitly accepted paper bindings.

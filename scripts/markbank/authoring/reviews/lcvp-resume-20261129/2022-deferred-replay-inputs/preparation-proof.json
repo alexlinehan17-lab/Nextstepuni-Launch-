@@ -1,0 +1,36 @@
+{
+  "preparedAt": "2026-11-29T17:34:15.821615+00:00",
+  "frozenDraftCommit": "8166f87df23e23d7f6f363ee910d4ec3cb32a77b",
+  "frozenDraftPath": "docs/markbank/review/lcvp/2026-11-19/2022-deferred/candidate.json",
+  "candidateSha256": "a66a9e40753549d3c29b2f57a3c1485b1a357f565c3e0e6521a7fa28a30a1280",
+  "candidateByteIdenticalToFrozenDraft": true,
+  "asks": 48,
+  "offeredMarks": 230,
+  "observedMain": "a2c2c1025d4682a4aed9a07ec4d8ce8297402199",
+  "allIdsAbsentFromMain": true,
+  "sourceReading": "../2022-deferred-reading.json",
+  "sourceHashesRechecked": [
+    {
+      "kind": "deferredexams",
+      "year": 2022,
+      "fileid": "LC462CLP000EV.pdf",
+      "path": "paper-trail-corpus/deferredexams/2022/LC462CLP000EV.pdf",
+      "sha256": "e345113703ad6ab2ed12634e6f6cba9b71795cc89cb20437fe61529443096835"
+    },
+    {
+      "kind": "deferredmarkingschemes",
+      "year": 2022,
+      "fileid": "LC462CLP000EV.pdf",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+      "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2"
+    }
+  ],
+  "filingMethodsPrepared": 48,
+  "filingMethodsPending": 0,
+  "appliedToApplication": false,
+  "limits": [
+    "No actual builder run repeated while the known shared deferred recognizer omits LCVP.",
+    "No recording identity, playback or release claim.",
+    "Final integration must carry these filings with the new cards."
+  ]
+}

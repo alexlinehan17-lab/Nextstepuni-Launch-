@@ -1,0 +1,1751 @@
+{
+  "year": 2019,
+  "scope": "Approved correction subset only; not the whole sitting denominator.",
+  "beforeCards": 6,
+  "resultingAsks": 10,
+  "sameMarks": 33,
+  "pairs": [
+    {
+      "packet": "2026-11-19-lcvp-eight-source-corrections",
+      "before": {
+        "id": "lcvp-2019-cl-b3i",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-3",
+        "conceptId": "suitable-enterprise-site",
+        "level": "common",
+        "year": 2019,
+        "section": "B",
+        "questionRef": "2019 CL Section B Q3(i)",
+        "questionText": "Name a suitable enterprise for the site. Explain why.",
+        "stem": "Ballytiernan Community Co-operative Ballytiernan is a picturesque village situated on the banks of a river. It is located twenty kilometres from the nearest city and has an adequate bus service. Agriculture is the main economic activity while tourism is also important to the local economy. The village is popular with anglers and has hosted many angling competitions in the past. It has two primary schools and a co‐educational community college which offers Post Leaving Certificate (PLC) courses. An active local development group is in existence. The Local Development Group has been working on concerns raised by anglers about illegal dumping at a number of locations along the banks of the river and in the river. The group is afraid this could ruin the reputation of the town as a clean and beautiful area. A farm set on fifty acres of land at the edge of the town was bequeathed to the community of Ballytiernan by a local farmer. His express wish was that the farm should be used for the benefit of the community and in particular to teach young people the art of horticulture, gardening and sustainable animal husbandry. He had always been an advocate for sustainable and ethical business practices. The farm has been given to the Local Development Group to manage. The Local Development Group in Ballytiernan formed the Ballytiernan Community Co‐operative (Co‐op) to manage the 50 acre farm. Its aim is to establish community based enterprises operating from the farm site. It has received assistance from the County Council, The Irish Co‐ operative Organisation Society, and Teagasc. The Co‐op runs the farm itself, using organic and sustainable farming practices. It has established a farm shop which sells farm produce and local crafts and a café which uses locally sourced produce. Space is available for other appropriate local enterprises. The farm is also being used by Leaving Certificate students and college students, particularly those doing courses in agriculture and horticulture for work experience and to complete the practical components of their courses. Allotments have been created which the local community can use for a small fee. A large tract of land has been designated for use by local clubs, schools and organisations. The local Foróige club and the Men’s Shed group have already been using the farm buildings. Schools in the area have been invited to submit proposals / plans for how they would use the designated land. The Co‐Op is aware of the huge potential of the site both for the local and the extended community and it has drawn up a plan to manage current projects. The Co‐op is also assessing the economic viability of a number of projects, including glamping in luxury yurts, a weekend music festival and an open farm. One of the local schools is interested in using the land.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "enterprise",
+            "kind": "point",
+            "verbatim": "Name",
+            "marks": 1,
+            "contextNote": "MUST be a SCHOOL BASED ACTIVITY/ENTERPRISE. Complete original pool: Primary school garden/plant native flowers/grow vegetables/allotment | TY horticulture module/grow vegetables and herbs/sell as part of mini company/bee hives collect honey and sell at local farmers market | LC Agricultural Science project/soil, crops, animals | Competitions/Awards: ECO UNESCO Young Environmentalist Awards/Young Scientist/Green Schools | Education and awareness of agriculture and horticulture and animal husbandry | Sporting facilities | Etc."
+          },
+          {
+            "id": "reason",
+            "kind": "criterion",
+            "verbatim": "1 valid reason",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "ONE reason for the SAME named school-based enterprise, 1+1. Original name 1 and reason 2 are separately printed; preserve the whole response."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2019 allocation; C6(b) conflicting count held"
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Ballytiernan Community Co-operative — complete case study",
+          "pages": [
+            9
+          ],
+          "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              12
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2019-cl-b3i",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-3",
+          "conceptId": "suitable-enterprise-site",
+          "level": "common",
+          "year": 2019,
+          "section": "B",
+          "questionRef": "2019 CL Section B Q3(i) — School enterprise",
+          "questionText": "Name a suitable enterprise for the site.",
+          "stem": "Ballytiernan Community Co-operative Ballytiernan is a picturesque village situated on the banks of a river. It is located twenty kilometres from the nearest city and has an adequate bus service. Agriculture is the main economic activity while tourism is also important to the local economy. The village is popular with anglers and has hosted many angling competitions in the past. It has two primary schools and a co‐educational community college which offers Post Leaving Certificate (PLC) courses. An active local development group is in existence. The Local Development Group has been working on concerns raised by anglers about illegal dumping at a number of locations along the banks of the river and in the river. The group is afraid this could ruin the reputation of the town as a clean and beautiful area. A farm set on fifty acres of land at the edge of the town was bequeathed to the community of Ballytiernan by a local farmer. His express wish was that the farm should be used for the benefit of the community and in particular to teach young people the art of horticulture, gardening and sustainable animal husbandry. He had always been an advocate for sustainable and ethical business practices. The farm has been given to the Local Development Group to manage. The Local Development Group in Ballytiernan formed the Ballytiernan Community Co‐operative (Co‐op) to manage the 50 acre farm. Its aim is to establish community based enterprises operating from the farm site. It has received assistance from the County Council, The Irish Co‐ operative Organisation Society, and Teagasc. The Co‐op runs the farm itself, using organic and sustainable farming practices. It has established a farm shop which sells farm produce and local crafts and a café which uses locally sourced produce. Space is available for other appropriate local enterprises. The farm is also being used by Leaving Certificate students and college students, particularly those doing courses in agriculture and horticulture for work experience and to complete the practical components of their courses. Allotments have been created which the local community can use for a small fee. A large tract of land has been designated for use by local clubs, schools and organisations. The local Foróige club and the Men’s Shed group have already been using the farm buildings. Schools in the area have been invited to submit proposals / plans for how they would use the designated land. The Co‐Op is aware of the huge potential of the site both for the local and the extended community and it has drawn up a plan to manage current projects. The Co‐op is also assessing the economic viability of a number of projects, including glamping in luxury yurts, a weekend music festival and an open farm. One of the local schools is interested in using the land.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "enterprise",
+              "kind": "point",
+              "verbatim": "Name",
+              "marks": 1,
+              "contextNote": "Practice scope: School enterprise. One school-based activity or enterprise at one mark. MUST be a SCHOOL BASED ACTIVITY/ENTERPRISE. Complete original pool: Primary school garden/plant native flowers/grow vegetables/allotment | TY horticulture module/grow vegetables and herbs/sell as part of mini company/bee hives collect honey and sell at local farmers market | LC Agricultural Science project/soil, crops, animals | Competitions/Awards: ECO UNESCO Young Environmentalist Awards/Young Scientist/Green Schools | Education and awareness of agriculture and horticulture and animal husbandry | Sporting facilities | Etc."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "MUST BE A SCHOOL BASED ACTIVITY/ENTERPRISE | Name 1 mark | 1 valid reason 2 marks (1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Ballytiernan Community Co-operative — complete case study",
+            "pages": [
+              9
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                12
+              ],
+              "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        },
+        {
+          "id": "lcvp-2019-cl-b3i-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-3",
+          "conceptId": "suitable-enterprise-site-r7-part-2",
+          "level": "common",
+          "year": 2019,
+          "section": "B",
+          "questionRef": "2019 CL Section B Q3(i) — Reason for that enterprise",
+          "questionText": "Explain why.",
+          "stem": "Ballytiernan Community Co-operative Ballytiernan is a picturesque village situated on the banks of a river. It is located twenty kilometres from the nearest city and has an adequate bus service. Agriculture is the main economic activity while tourism is also important to the local economy. The village is popular with anglers and has hosted many angling competitions in the past. It has two primary schools and a co‐educational community college which offers Post Leaving Certificate (PLC) courses. An active local development group is in existence. The Local Development Group has been working on concerns raised by anglers about illegal dumping at a number of locations along the banks of the river and in the river. The group is afraid this could ruin the reputation of the town as a clean and beautiful area. A farm set on fifty acres of land at the edge of the town was bequeathed to the community of Ballytiernan by a local farmer. His express wish was that the farm should be used for the benefit of the community and in particular to teach young people the art of horticulture, gardening and sustainable animal husbandry. He had always been an advocate for sustainable and ethical business practices. The farm has been given to the Local Development Group to manage. The Local Development Group in Ballytiernan formed the Ballytiernan Community Co‐operative (Co‐op) to manage the 50 acre farm. Its aim is to establish community based enterprises operating from the farm site. It has received assistance from the County Council, The Irish Co‐ operative Organisation Society, and Teagasc. The Co‐op runs the farm itself, using organic and sustainable farming practices. It has established a farm shop which sells farm produce and local crafts and a café which uses locally sourced produce. Space is available for other appropriate local enterprises. The farm is also being used by Leaving Certificate students and college students, particularly those doing courses in agriculture and horticulture for work experience and to complete the practical components of their courses. Allotments have been created which the local community can use for a small fee. A large tract of land has been designated for use by local clubs, schools and organisations. The local Foróige club and the Men’s Shed group have already been using the farm buildings. Schools in the area have been invited to submit proposals / plans for how they would use the designated land. The Co‐Op is aware of the huge potential of the site both for the local and the extended community and it has drawn up a plan to manage current projects. The Co‐op is also assessing the economic viability of a number of projects, including glamping in luxury yurts, a weekend music festival and an open farm. One of the local schools is interested in using the land.\n\nName a suitable enterprise for the site. Explain why.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Reason for that enterprise. One valid reason at two marks, printed 1+1. Printed directions: MUST BE A SCHOOL BASED ACTIVITY/ENTERPRISE | Name 1 mark | 1 valid reason 2 marks (1+1). Original guidance: ONE reason for the SAME named school-based enterprise, 1+1. Original name 1 and reason 2 are separately printed; preserve the whole response. Named enterprise context, not a model reason: MUST be a SCHOOL BASED ACTIVITY/ENTERPRISE. Complete original pool: Primary school garden/plant native flowers/grow vegetables/allotment | TY horticulture module/grow vegetables and herbs/sell as part of mini company/bee hives collect honey and sell at local farmers market | LC Agricultural Science project/soil, crops, animals | Competitions/Awards: ECO UNESCO Young Environmentalist Awards/Young Scientist/Green Schools | Education and awareness of agriculture and horticulture and animal husbandry | Sporting facilities | Etc."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "MUST BE A SCHOOL BASED ACTIVITY/ENTERPRISE | Name 1 mark | 1 valid reason 2 marks (1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Ballytiernan Community Co-operative — complete case study",
+            "pages": [
+              9
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                12
+              ],
+              "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "The paper asks for an enterprise name and then why it is suitable. The scheme explicitly gives one mark for Name and two for one valid reason: split 1+2.",
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "schemePrintedPages": [
+        7
+      ],
+      "fullSchemeBlock": "Scheme physical page 7\n7 \n \n(iii) Why does the Co-op need this assistance? \n \nThree valid reasons \nMust link to answers in part (ii) \n3 x 1 mark \n \n1.   To get advice / they lack the expertise/skills/identifying ways of doing things \n2.   Mentoring assistance offers knowledge/skills from individuals to help the Co-op make \nimportant decisions \n3.   Financial support - to have the funding necessary both to set up the facilities/businesses \nand to maintain them \n4.   To get training in specific areas \n5.   To enable the projects to be successful/to test the feasibility of projects \n6.   To supplement income generated by the co-op itself \n7.   To have employees to complete the task/projects \n8.   Etc. \n \n \n \nQ.3 One of the local schools is interested in using the land \n \n(i) \nName a suitable enterprise for the site. Explain why. \n \nMUST BE A SCHOOL BASED ACTIVITY/ENTERPRISE \n \nName \n1 mark \n \n1 valid reason \n2 marks (1+1) \n \n1.   Primary school garden/plant native flowers/grow vegetables/allotment \n2.   TY horticulture module/grow vegetables and herbs/sell as part of mini company/bee hives \ncollect honey and sell at local farmers market \n3.   LC Agricultural Science project/soil, crops, animals \n4.   Competitions/Awards: ECO UNESCO Young Environmentalist Awards/Young Scientist/Green \nSchools \n5.   Education and awareness of agriculture and horticulture and animal husbandry \n6.   Sporting facilities \n7.   Etc. \n \n \n \n \n(ii) \nOutline the proposal or plan they would submit to the co-op. Set it out under three \nheadings. \n3x 3 (1+1+1) marks \n \n \n➢  Product / service \n➢  Financial details \n➢  Management/People \n➢  Marketing \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-paper-03.png",
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-scheme-02.png"
+      ],
+      "readerExposure": "Existing card question text, stems, identities and internal topic hints were visible. Earlier related source/card review and the pending C5(a)(ii) R4 treatment were known. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after reading the original pages. Independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2019-2020/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-eight-source-corrections",
+      "before": {
+        "id": "lcvp-2019-cl-c1a",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-4",
+        "conceptId": "curriculum-vitae-cv-used-headings-should",
+        "level": "common",
+        "year": 2019,
+        "section": "C",
+        "questionRef": "2019 CL Section C Q1(a)",
+        "questionText": "What is a Curriculum Vitae (CV) used for? List three headings which should be included on a CV.",
+        "stem": "The world of work is dynamic and diverse.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "use",
+            "kind": "point",
+            "verbatim": "A CV is used when applying for a job/work experience/voluntary work/show skills/show experience",
+            "marks": 1
+          },
+          {
+            "id": "responses",
+            "kind": "anyN",
+            "verbatim": "Valid headings which should appear on a CV",
+            "marks": 3,
+            "openList": true,
+            "group": {
+              "claimMax": 3,
+              "perOption": 1,
+              "options": [
+                "Personal details",
+                "Skills/qualities",
+                "Education/qualifications",
+                "Work experience",
+                "Hobbies/interests",
+                "Achievements",
+                "Referees"
+              ]
+            },
+            "contextNote": "THREE distinct headings,1 each, from ALL SEVEN original choices in the two printed columns. The purpose of the CV receives its separate1 mark."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2019 allocation; C6(b) conflicting count held"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            16
+          ],
+          "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2019-cl-c1a",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-4",
+          "conceptId": "curriculum-vitae-cv-used-headings-should",
+          "level": "common",
+          "year": 2019,
+          "section": "C",
+          "questionRef": "2019 CL Section C Q1(a) — CV purpose",
+          "questionText": "What is a Curriculum Vitae (CV) used for?",
+          "stem": "The world of work is dynamic and diverse.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "use",
+              "kind": "point",
+              "verbatim": "A CV is used when applying for a job/work experience/voluntary work/show skills/show experience",
+              "marks": 1,
+              "contextNote": "Practice scope: CV purpose. One purpose at one mark. "
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "A CV is used when applying for a job/work experience/voluntary work/show skills/show experience | 1 mark | Valid headings which should appear on a CV: | 3 x 1 mark"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              16
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2019-cl-c1a-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-4",
+          "conceptId": "curriculum-vitae-cv-used-headings-should-r7-part-2",
+          "level": "common",
+          "year": 2019,
+          "section": "C",
+          "questionRef": "2019 CL Section C Q1(a) — Three CV headings",
+          "questionText": "List three headings which should be included on a CV.",
+          "stem": "The world of work is dynamic and diverse.\n\nWhat is a Curriculum Vitae (CV) used for? List three headings which should be included on a CV.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "anyN",
+              "verbatim": "Valid headings which should appear on a CV",
+              "marks": 3,
+              "openList": true,
+              "group": {
+                "claimMax": 3,
+                "perOption": 1,
+                "options": [
+                  "Personal details",
+                  "Skills/qualities",
+                  "Education/qualifications",
+                  "Work experience",
+                  "Hobbies/interests",
+                  "Achievements",
+                  "Referees"
+                ]
+              },
+              "contextNote": "Practice scope: Three CV headings. Three headings at one mark each. THREE distinct headings,1 each, from ALL SEVEN original choices in the two printed columns. The purpose of the CV receives its separate1 mark."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "A CV is used when applying for a job/work experience/voluntary work/show skills/show experience | 1 mark | Valid headings which should appear on a CV: | 3 x 1 mark"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              16
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The two printed questions ask for the purpose and three headings. Separate one-mark and three-mark allocations support 1+3.",
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "schemePrintedPages": [
+        8
+      ],
+      "fullSchemeBlock": "Scheme physical page 8\n8 \n \nSection C \nGeneral Questions \n30 marks \n \n \n \nQ.1 The world of work is dynamic and diverse. \n \n(a) \nWhat is a Curriculum Vitae (CV) used for? List three headings which should be included on a \nCV. \nA CV is used when applying for a job/work experience/voluntary work/show skills/show \nexperience \n1 mark \n \nValid headings which should appear on a CV: \n3 x 1 mark \n \n1.   Personal details \n2.   Skills/qualities \n3.   Education/qualifications \n4.   Work experience \n \n5.   Hobbies/interests \n6.   Achievements \n7.   Referees \n \n \n \n(b) \nState and explain three personal skills/qualities that help to make a job applicant more \nemployable. \n \nThree valid answers \n3 x 2 marks (1+1) \n \n1.   Hard working: productive, hardworking people are better for a business \n2.   Good communicator: individuals need to be able to communicate with managers, other workers \nand customers \n3.   Punctual: it is essential that all workers are on time for work \n4.   Team player: teamwork is a major feature of any work place, workers need to get on with other \nteam member and also perform their assigned tasks \n5.   Shows initiative: employers need workers who can work on their own and do not need constant \ndirection/positive attitude \n6.   Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not \nsteal from employer/loyal \n7.   Any other relevant personal skill/quality with valid explanations \n \n \n \n(c) \nOutline three legal responsibilities that employers have when employing workers under \n18 years of age. \n \nThree valid legal responsibilities \n3 x 2 marks (1+1) \n \n1.   Employer must keep a copy of their birth cert/passport \n2.   Detailed records must be kept of name/DOB/start time/end time/pay rate \n3.   Must comply with the law in relation to hours worked - early morning start times/late evening \nfinishing/21 days of holiday during term time \n4.   Breaks - young workers are entitled to more breaks \n5.   Written permission is required for u-16/consent from parent or guardian \n6.   Poster detailing the rights of young people in the workplace must be displayed \n7.   Provide the minimum wage for u-18s €6.86 per hour \n8.   Must provide employees with a copy of official summary of the Protection of Young Person’s \n(Employment Act) along with details of their employment/contract \n9.   Etc. \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-paper-04.png",
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-scheme-02.png"
+      ],
+      "readerExposure": "Existing card question text, stems, identities and internal topic hints were visible. Earlier related source/card review and the pending C5(a)(ii) R4 treatment were known. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after reading the original pages. Independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2019-2020/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-eight-source-corrections",
+      "before": {
+        "id": "lcvp-2019-cl-c4a",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "c4a",
+        "level": "common",
+        "year": 2019,
+        "section": "C",
+        "questionRef": "2019 CL Section C Q4(a)",
+        "questionText": "Name the business enterprise your class visited and describe two reasons why you chose this particular business enterprise.",
+        "stem": "A visit to a local business enterprise.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "business",
+            "kind": "point",
+            "verbatim": "Name of the business",
+            "marks": 1
+          },
+          {
+            "id": "reasons",
+            "kind": "criterion",
+            "verbatim": "Two reasons",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "TWO reasons for choosing the SAME named local business, 1 each; business name 1 separately. No personal model answer printed or invented.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2019 allocation; C6(b) conflicting count held"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            25
+          ],
+          "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2019-cl-c4a",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "c4a",
+          "level": "common",
+          "year": 2019,
+          "section": "C",
+          "questionRef": "2019 CL Section C Q4(a) — Business name",
+          "questionText": "Name the business enterprise your class visited and describe two reasons why you chose this particular business enterprise.",
+          "stem": "A visit to a local business enterprise.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Business name. One named business at one mark. Printed directions: Name of the business 1 mark | Two reasons 2 marks (1+1). Original guidance: Name of the business"
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Name of the business 1 mark | Two reasons 2 marks (1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              25
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2019-cl-c4a-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "c4a-r7-part-2",
+          "level": "common",
+          "year": 2019,
+          "section": "C",
+          "questionRef": "2019 CL Section C Q4(a) — Two reasons for choosing it",
+          "questionText": "Name the business enterprise your class visited and describe two reasons why you chose this particular business enterprise.",
+          "stem": "A visit to a local business enterprise.\n\nName the business enterprise your class visited and describe two reasons why you chose this particular business enterprise.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Two reasons for choosing it. Two reasons at one mark each. Printed directions: Name of the business 1 mark | Two reasons 2 marks (1+1). Original guidance: TWO reasons for choosing the SAME named local business, 1 each; business name 1 separately. No personal model answer printed or invented.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Name of the business 1 mark | Two reasons 2 marks (1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              25
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The business name and reasons for choosing it are separate printed tasks with explicit 1+2 allocations.",
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "schemePrintedPages": [
+        14
+      ],
+      "fullSchemeBlock": "Scheme physical page 14\n14 \n \nQ.4 A visit to a local business enterprise. \n(a) \nName the business enterprise your class visited and describe two reasons why you chose \nthis particular business entreprise. \nName of the business \n1 mark \n \nTwo reasons \n2 marks (1+1) \n(b) \nOutline four steps that should be taken in preparation for this visit. \nFour valid steps \n4 x 2 marks \n \n1.   Contact the enterprise to arrange date and time \n2.   Get permission from the principal/parents \n3.   Research the company/prepare questions to ask \n4.   Ask teacher to review the questions that were prepared \n5.   Arrange transport/collect money \n6.   Prepare necessary materials for the visit/questionnaire/notebook and pen \n7.   Decide who is doing what on the visit/assign roles to different people \n8.   Etc. \n \n \n(c) \nDescribe four key areas of information you were informed about during this visit. \nFour valid explanations \n4 x 2 marks (1+1) \n1.   Background/history of Entrepreneur/description of business \n2.   Product/Service provided \n3.   Marketing \n4.   Health & Safety \n5.   Staffing \n6.   Finance \n7.   Challenges faced \n8.   Future Plans \n9.   Environment/CSR/sustainability \n10. Production/manufacturing process \n \n \n(d) \nDoes the LCVP prepare students with the skills they need to succeed in the modern world \nof work? Give three reasons for your answer. \n \nThree valid reasons YES or NO \n3 x 2 marks (1+1) \n \n1.   Helps students to develop communication skills which will enable students to communicate \nwith employers/fellow employees/ customers in the future \n2.   Develop IT skills/typing which will enable them to engage effectively with IT in the future \n3.   Helps develop teamwork skills which will enable them to work as part of a team in their future \nworkplace \n4.   Helps them develop presentation skills which will help them when making presentations \nwithin their workplace in the future \n5.   Develop research skills… \n6.   May have developed leadership skills… \n7.   Report writing skills \n8.   Planning skills \n9.   Organisation skills \n10. Problem solving \n11. Time management \n12. Motivation \n13. Etc. \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-paper-07.png",
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-scheme-04.png"
+      ],
+      "readerExposure": "Existing card question text, stems, identities and internal topic hints were visible. Earlier related source/card review and the pending C5(a)(ii) R4 treatment were known. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after reading the original pages. Independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2019-2020/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-eight-source-corrections",
+      "before": {
+        "id": "lcvp-2019-cl-c5d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-2",
+        "conceptId": "c5d",
+        "level": "common",
+        "year": 2019,
+        "section": "C",
+        "questionRef": "2019 CL Section C Q5(d)",
+        "questionText": "Name three challenges facing voluntary organisations. Describe how these challenges can be overcome.",
+        "stem": "Voluntary organisations play a valuable role in our society.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "profile-1",
+            "kind": "criterion",
+            "verbatim": "challenge",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "THREE distinct challenges 1 each plus THREE matching descriptions of how they can be overcome 1 each. Keep each solution linked to its challenge. Full original 10-model challenge pool: Funding/sponsorship/donations - to enable the organisation to set up/offer a service/cover running costs | Lack of volunteers/staff/having suitable volunteers at the times you want. Hiring qualified skilled/ hardworking committed staff/properly qualified | Retaining volunteers/volunteers with lack of time/aging volunteers | Lack of Confidentiality/GDPR issues/volunteers with access to sensitive material | Bad publicity/controversy over salaries and payments/attitude of locals/getting the backing of the community so that they do not object to the organisations/attitudes of people to corruption in voluntary organisations | Legal issues – Garda vetting/ health and safety/start-up of the organisations/planning/ownership/obtaining suitable permits/compliance with regulations. | Assigning roles - who is responsible for the setup/roles, define who does what/deciding what people need to do. Lack of skills/expertise needed to manage or run the organisation | Marketing their service/product – finding clients, volunteers, creating awareness of the organisation | Dealing with competitors – dealing with competing voluntary organisations | Finding a suitable location. The scheme prints no completed solution examples; none is invented.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "challenge",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "description relevant to the challenge",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-2",
+            "kind": "criterion",
+            "verbatim": "challenge",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "challenge",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "description relevant to the challenge",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-3",
+            "kind": "criterion",
+            "verbatim": "challenge",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "challenge",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "description relevant to the challenge",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2019 allocation; C6(b) conflicting count held"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            30
+          ],
+          "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2019-cl-c5d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-2",
+          "conceptId": "c5d",
+          "level": "common",
+          "year": 2019,
+          "section": "C",
+          "questionRef": "2019 CL Section C Q5(d) — Three challenges",
+          "questionText": "Name three challenges facing voluntary organisations.",
+          "stem": "Voluntary organisations play a valuable role in our society.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "challenge",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: three distinct challenges, one mark each. Keep the same chosen challenges for the following solutions ask. THREE distinct challenges 1 each plus THREE matching descriptions of how they can be overcome 1 each. Keep each solution linked to its challenge. Full original 10-model challenge pool: Funding/sponsorship/donations - to enable the organisation to set up/offer a service/cover running costs | Lack of volunteers/staff/having suitable volunteers at the times you want. Hiring qualified skilled/ hardworking committed staff/properly qualified | Retaining volunteers/volunteers with lack of time/aging volunteers | Lack of Confidentiality/GDPR issues/volunteers with access to sensitive material | Bad publicity/controversy over salaries and payments/attitude of locals/getting the backing of the community so that they do not object to the organisations/attitudes of people to corruption in voluntary organisations | Legal issues – Garda vetting/ health and safety/start-up of the organisations/planning/ownership/obtaining suitable permits/compliance with regulations. | Assigning roles - who is responsible for the setup/roles, define who does what/deciding what people need to do. Lack of skills/expertise needed to manage or run the organisation | Marketing their service/product – finding clients, volunteers, creating awareness of the organisation | Dealing with competitors – dealing with competing voluntary organisations | Finding a suitable location. The scheme prints no completed solution examples; none is invented.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "challenge",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "challenge",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: three distinct challenges, one mark each. Keep the same chosen challenges for the following solutions ask. Use a different challenge.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "challenge",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-3",
+              "kind": "criterion",
+              "verbatim": "challenge",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: three distinct challenges, one mark each. Keep the same chosen challenges for the following solutions ask. Use a different challenge.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "challenge",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Three valid challenges | 3 x 1 mark | Three valid descriptions relevant to the challenges identified"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              30
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2019-cl-c5d-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-2",
+          "conceptId": "c5d-r7-part-2",
+          "level": "common",
+          "year": 2019,
+          "section": "C",
+          "questionRef": "2019 CL Section C Q5(d) — Ways to overcome them",
+          "questionText": "Describe how these challenges can be overcome.",
+          "stem": "Voluntary organisations play a valuable role in our society.\n\nName three challenges facing voluntary organisations. Describe how these challenges can be overcome.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Ways to overcome them. Three relevant ways at one mark each, linked to chosen challenges. Printed directions: Three valid challenges | 3 x 1 mark | Three valid descriptions relevant to the challenges identified. Original guidance: THREE distinct challenges 1 each plus THREE matching descriptions of how they can be overcome 1 each. Keep each solution linked to its challenge. Full original 10-model challenge pool: Funding/sponsorship/donations - to enable the organisation to set up/offer a service/cover running costs | Lack of volunteers/staff/having suitable volunteers at the times you want. Hiring qualified skilled/ hardworking committed staff/properly qualified | Retaining volunteers/volunteers with lack of time/aging volunteers | Lack of Confidentiality/GDPR issues/volunteers with access to sensitive material | Bad publicity/controversy over salaries and payments/attitude of locals/getting the backing of the community so that they do not object to the organisations/attitudes of people to corruption in voluntary organisations | Legal issues – Garda vetting/ health and safety/start-up of the organisations/planning/ownership/obtaining suitable permits/compliance with regulations. | Assigning roles - who is responsible for the setup/roles, define who does what/deciding what people need to do. Lack of skills/expertise needed to manage or run the organisation | Marketing their service/product – finding clients, volunteers, creating awareness of the organisation | Dealing with competitors – dealing with competing voluntary organisations | Finding a suitable location. The scheme prints no completed solution examples; none is invented.",
+              "parts": [
+                {
+                  "id": "reason-1",
+                  "verbatim": "Way relevant to challenge 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "reason-2",
+                  "verbatim": "Way relevant to challenge 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "reason-3",
+                  "verbatim": "Way relevant to challenge 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Three valid challenges | 3 x 1 mark | Three valid descriptions relevant to the challenges identified"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              30
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The scheme gives three one-mark challenges, then three one-mark descriptions of how to overcome them. The two printed instructions split 3+3.",
+      "paperPhysicalPages": [
+        28,
+        30
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "schemePrintedPages": [
+        16
+      ],
+      "fullSchemeBlock": "Scheme physical page 16\n16 \n \n(d) Name three challenges facing voluntary organisations. \n \nThree valid challenges \n3 x 1 mark \n \n1.   Funding/sponsorship/donations - to enable the organisation to set up/offer a service/cover \nrunning costs \n2.   Lack of volunteers/staff/having suitable volunteers at the times you want. Hiring qualified \nskilled/ hardworking committed staff/properly qualified \n3.   Retaining volunteers/volunteers with lack of time/aging volunteers \n4.   Lack of Confidentiality/GDPR issues/volunteers with access to sensitive material \n5.   Bad publicity/controversy over salaries and payments/attitude of locals/getting the backing of \nthe community so that they do not object to the organisations/attitudes of people to \ncorruption in voluntary organisations \n6.   Legal issues – Garda vetting/ health and safety/start-up of the \norganisations/planning/ownership/obtaining suitable permits/compliance with regulations. \n7.   Assigning roles - who is responsible for the setup/roles, define who does what/deciding what \npeople need to do. Lack of skills/expertise needed to manage or run the organisation \n8.   Marketing their service/product – finding clients, volunteers, creating awareness of the organisation \n9.   Dealing with competitors – dealing with competing voluntary organisations \n10. Finding a suitable location \n \nDescribe how these challenges can be overcome \n \nThree valid descriptions relevant to the challenges identified \n3 x 1 mark \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-paper-07.png",
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-paper-08.png",
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-scheme-04.png"
+      ],
+      "readerExposure": "Existing card question text, stems, identities and internal topic hints were visible. Earlier related source/card review and the pending C5(a)(ii) R4 treatment were known. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after reading the original pages. Independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2019-2020/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-20-lcvp-three-no-answer-notices",
+      "before": {
+        "id": "lcvp-2019-cl-b3ii",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-3",
+        "conceptId": "b3ii",
+        "level": "common",
+        "year": 2019,
+        "section": "B",
+        "questionRef": "2019 CL Section B Q3(ii)",
+        "questionText": "Outline the proposal or plan they would submit to the co‐op. Set out your proposal or plan under three headings.",
+        "stem": "Ballytiernan Community Co-operative Ballytiernan is a picturesque village situated on the banks of a river. It is located twenty kilometres from the nearest city and has an adequate bus service. Agriculture is the main economic activity while tourism is also important to the local economy. The village is popular with anglers and has hosted many angling competitions in the past. It has two primary schools and a co‐educational community college which offers Post Leaving Certificate (PLC) courses. An active local development group is in existence. The Local Development Group has been working on concerns raised by anglers about illegal dumping at a number of locations along the banks of the river and in the river. The group is afraid this could ruin the reputation of the town as a clean and beautiful area. A farm set on fifty acres of land at the edge of the town was bequeathed to the community of Ballytiernan by a local farmer. His express wish was that the farm should be used for the benefit of the community and in particular to teach young people the art of horticulture, gardening and sustainable animal husbandry. He had always been an advocate for sustainable and ethical business practices. The farm has been given to the Local Development Group to manage. The Local Development Group in Ballytiernan formed the Ballytiernan Community Co‐operative (Co‐op) to manage the 50 acre farm. Its aim is to establish community based enterprises operating from the farm site. It has received assistance from the County Council, The Irish Co‐ operative Organisation Society, and Teagasc. The Co‐op runs the farm itself, using organic and sustainable farming practices. It has established a farm shop which sells farm produce and local crafts and a café which uses locally sourced produce. Space is available for other appropriate local enterprises. The farm is also being used by Leaving Certificate students and college students, particularly those doing courses in agriculture and horticulture for work experience and to complete the practical components of their courses. Allotments have been created which the local community can use for a small fee. A large tract of land has been designated for use by local clubs, schools and organisations. The local Foróige club and the Men’s Shed group have already been using the farm buildings. Schools in the area have been invited to submit proposals / plans for how they would use the designated land. The Co‐Op is aware of the huge potential of the site both for the local and the extended community and it has drawn up a plan to manage current projects. The Co‐op is also assessing the economic viability of a number of projects, including glamping in luxury yurts, a weekend music festival and an open farm. One of the local schools is interested in using the land. Name a suitable enterprise for the site. Explain why.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "plan",
+            "kind": "criterion",
+            "verbatim": "Set it out under three headings.",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "contextNote": "THREE distinct relevant headings, each 3 marks (1+1+1). Keep the plan applied to the SAME school enterprise and site. Retain ALL FOUR printed heading models; the paper requires three headings but does not restrict them to a named list. The general scheme accepts other valid responses. Original complete heading pool: Product / service | Financial details | Management/People | Marketing",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2019 allocation; C6(b) conflicting count held"
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Ballytiernan Community Co-operative — complete case study",
+          "pages": [
+            9
+          ],
+          "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              12
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2019-cl-b3ii",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-3",
+          "conceptId": "b3ii",
+          "level": "common",
+          "year": 2019,
+          "section": "B",
+          "questionRef": "2019 CL Section B Q3(ii)",
+          "questionText": "Outline the proposal or plan they would submit to the co‐op. Set out your proposal or plan under three headings.",
+          "stem": "Ballytiernan Community Co-operative Ballytiernan is a picturesque village situated on the banks of a river. It is located twenty kilometres from the nearest city and has an adequate bus service. Agriculture is the main economic activity while tourism is also important to the local economy. The village is popular with anglers and has hosted many angling competitions in the past. It has two primary schools and a co‐educational community college which offers Post Leaving Certificate (PLC) courses. An active local development group is in existence. The Local Development Group has been working on concerns raised by anglers about illegal dumping at a number of locations along the banks of the river and in the river. The group is afraid this could ruin the reputation of the town as a clean and beautiful area. A farm set on fifty acres of land at the edge of the town was bequeathed to the community of Ballytiernan by a local farmer. His express wish was that the farm should be used for the benefit of the community and in particular to teach young people the art of horticulture, gardening and sustainable animal husbandry. He had always been an advocate for sustainable and ethical business practices. The farm has been given to the Local Development Group to manage. The Local Development Group in Ballytiernan formed the Ballytiernan Community Co‐operative (Co‐op) to manage the 50 acre farm. Its aim is to establish community based enterprises operating from the farm site. It has received assistance from the County Council, The Irish Co‐ operative Organisation Society, and Teagasc. The Co‐op runs the farm itself, using organic and sustainable farming practices. It has established a farm shop which sells farm produce and local crafts and a café which uses locally sourced produce. Space is available for other appropriate local enterprises. The farm is also being used by Leaving Certificate students and college students, particularly those doing courses in agriculture and horticulture for work experience and to complete the practical components of their courses. Allotments have been created which the local community can use for a small fee. A large tract of land has been designated for use by local clubs, schools and organisations. The local Foróige club and the Men’s Shed group have already been using the farm buildings. Schools in the area have been invited to submit proposals / plans for how they would use the designated land. The Co‐Op is aware of the huge potential of the site both for the local and the extended community and it has drawn up a plan to manage current projects. The Co‐op is also assessing the economic viability of a number of projects, including glamping in luxury yurts, a weekend music festival and an open farm. One of the local schools is interested in using the land. Name a suitable enterprise for the site. Explain why.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 9,
+          "rows": [
+            {
+              "id": "plan",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "contextNote": "Printed criterion: Set it out under three headings.. THREE distinct relevant headings, each 3 marks (1+1+1). Keep the plan applied to the SAME school enterprise and site. Retain ALL FOUR printed heading models; the paper requires three headings but does not restrict them to a named list. The general scheme accepts other valid responses. Original complete heading pool: Product / service | Financial details | Management/People | Marketing The scheme gives marks for the response but supplies no model answer.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "unprinted": true
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2019 allocation; C6(b) conflicting count held"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Ballytiernan Community Co-operative — complete case study",
+            "pages": [
+              9
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                12
+              ],
+              "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "The scheme gives nine marks for the proposal under three headings, but prints only the four heading names. The fixed no-answer line is added while every heading, criterion, score step and the same nine marks remain.",
+      "scope": "whole",
+      "paperPhysicalPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "sourceImages": [
+        "evidence/2019-paper-03.png",
+        "evidence/2019-scheme-02.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 7\n7 \n \n(iii) Why does the Co-op need this assistance? \n \nThree valid reasons \nMust link to answers in part (ii) \n3 x 1 mark \n \n1.   To get advice / they lack the expertise/skills/identifying ways of doing things \n2.   Mentoring assistance offers knowledge/skills from individuals to help the Co-op make \nimportant decisions \n3.   Financial support - to have the funding necessary both to set up the facilities/businesses \nand to maintain them \n4.   To get training in specific areas \n5.   To enable the projects to be successful/to test the feasibility of projects \n6.   To supplement income generated by the co-op itself \n7.   To have employees to complete the task/projects \n8.   Etc. \n \n \n \nQ.3 One of the local schools is interested in using the land \n \n(i) \nName a suitable enterprise for the site. Explain why. \n \nMUST BE A SCHOOL BASED ACTIVITY/ENTERPRISE \n \nName \n1 mark \n \n1 valid reason \n2 marks (1+1) \n \n1.   Primary school garden/plant native flowers/grow vegetables/allotment \n2.   TY horticulture module/grow vegetables and herbs/sell as part of mini company/bee hives \ncollect honey and sell at local farmers market \n3.   LC Agricultural Science project/soil, crops, animals \n4.   Competitions/Awards: ECO UNESCO Young Environmentalist Awards/Young Scientist/Green \nSchools \n5.   Education and awareness of agriculture and horticulture and animal husbandry \n6.   Sporting facilities \n7.   Etc. \n \n \n \n \n(ii) \nOutline the proposal or plan they would submit to the co-op. Set it out under three \nheadings. \n3x 3 (1+1+1) marks \n \n \n➢  Product / service \n➢  Financial details \n➢  Management/People \n➢  Marketing \n",
+      "independentReadings": {
+        "cardId": "lcvp-2019-cl-b3ii",
+        "scope": "whole",
+        "root": "whole",
+        "second": [
+          {
+            "part": 1,
+            "scope": "whole",
+            "finding": "Only four possible headings and3×3(1+1+1) are printed; no proposal text under any heading.",
+            "askId": "lcvp-2019-cl-b3ii",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding: SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Printed marks and criterion/fixed line; retain every printed marking direction."
+          }
+        ]
+      },
+      "rootSha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+      "secondSha256": "3817a88f8eb2e9bb03529f74e3c56bbf882b230c284bb27cfaf51589a495b667"
+    },
+    {
+      "packet": "2026-11-20-lcvp-three-no-answer-notices",
+      "before": {
+        "id": "lcvp-2019-cl-c6c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-0",
+        "conceptId": "ict-could-be-used-effectively-business",
+        "level": "common",
+        "year": 2019,
+        "section": "C",
+        "questionRef": "2019 CL Section C Q6(c)",
+        "questionText": "Describe how ICT could be used effectively by a business.",
+        "stem": "Information and Communications Technology (ICT) is the driving force of the world of work in the 21st century.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Describe how ICT could be used effectively by a business. Four valid descriptions 4 x 2 marks (1+1)",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "contextNote": "Choose any 4 distinct responses across the full pool. Original allocation: Describe how ICT could be used effectively by a business. Four valid descriptions 4 x 2 marks (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. The internet/website/online - could be used to source and order raw materials at the lowest possible cost/advertisement/marketing/recruitment of staff | 2. A social media presence could be created such as Facebook or Twitter to provide information and updates about the company’s products. It could also be used to take orders/Apps. | 3. Email could be used to contact customers/suppliers/staff | 4. Word processing could be used to create invoices and other necessary documents. The mail merge facility could be used for sending letters to customers | 5. A database programme could be used to set up the details for all customers / suppliers / staff / stock control | 6. File management – ease of access to information | 7. Spreadsheets could be used for budgeting purposes as well as presenting financial statements. | 8. CAD/CAM- product design and manufacture | 9. Desk-top publishing could be used for creating brochures to showcase the company’s products/printing labels/posters | 10. Allows for flexible work options/staff are always connected/working from home/video conferencing | 11. Online shopping/money transfers/banking | 12. Provide free WiFi to attract customers | 13. Observe if employees are using their time effectively/Monitoring employees/GPS | 14. Powerpoint keynote presentations The source also prints “Etc.”.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-4",
+                "verbatim": "Response 4",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2019 allocation; C6(b) conflicting count held"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            32
+          ],
+          "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2019-cl-c6c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-0",
+          "conceptId": "ict-could-be-used-effectively-business",
+          "level": "common",
+          "year": 2019,
+          "section": "C",
+          "questionRef": "2019 CL Section C Q6(c)",
+          "questionText": "Describe how ICT could be used effectively by a business.",
+          "stem": "Information and Communications Technology (ICT) is the driving force of the world of work in the 21st century.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 8,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Describe how ICT could be used effectively by a business. Four valid descriptions 4 x 2 marks (1+1)",
+              "marks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "contextNote": "Choose any 4 distinct responses across the full pool. Original allocation: Describe how ICT could be used effectively by a business. Four valid descriptions 4 x 2 marks (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. The internet/website/online - could be used to source and order raw materials at the lowest possible cost/advertisement/marketing/recruitment of staff | 2. A social media presence could be created such as Facebook or Twitter to provide information and updates about the company’s products. It could also be used to take orders/Apps. | 3. Email could be used to contact customers/suppliers/staff | 4. Word processing could be used to create invoices and other necessary documents. The mail merge facility could be used for sending letters to customers | 5. A database programme could be used to set up the details for all customers / suppliers / staff / stock control | 6. File management – ease of access to information | 7. Spreadsheets could be used for budgeting purposes as well as presenting financial statements. | 8. CAD/CAM- product design and manufacture | 9. Desk-top publishing could be used for creating brochures to showcase the company’s products/printing labels/posters | 10. Allows for flexible work options/staff are always connected/working from home/video conferencing | 11. Online shopping/money transfers/banking | 12. Provide free WiFi to attract customers | 13. Observe if employees are using their time effectively/Monitoring employees/GPS | 14. Powerpoint keynote presentations The source also prints “Etc.”.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-4",
+                  "verbatim": "Response 4",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: the scheme names Powerpoint keynote presentations in option 14 but prints no description of its effective business use. Every printed model remains above. This notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2019 allocation; C6(b) conflicting count held"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              32
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Notice scope: the scheme names Powerpoint keynote presentations in option 14 but prints no description of its effective business use. Every printed model remains above. This notice adds no marks.",
+      "scope": "partial",
+      "paperPhysicalPages": [
+        32
+      ],
+      "schemePhysicalPages": [
+        17,
+        18
+      ],
+      "sourceImages": [
+        "evidence/2019-paper-08.png",
+        "evidence/2019-scheme-05.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 17\n17 \n \nQ.6 \nInformation and Communication Technology (ICT) is the driving force of the world of \nwork in the 21st century. \n \n \n(a) \nName four ways you have used ICT during the LCVP. \n \nAny relevant answer \n4 x 1 mark \n \n1.   Publisher \n2.   Powerpoint \n3.   Word - writing letters/permission slips \n4.   Data bases \n5.   Excel - tables/charts \n6.   Desk top publishing \n7.   Online research \n8.   Youtube/videos \n9.   Use of apps – Snapchat... \n10. Recording interviews \n11. E-mailing \n12. Production of portfolio \nitems/reports/printing \n13. Revision \n14. Etc \n \n \n \n(b) \nWhy are IT skills necessary for an employee? \n \nTwo relevant answers \n4 x 1 mark \n \nEmployees need to: \n1.   Effectively communicate through e-mail to customers/suppliers/colleagues/online sales \n2.   Use/manage/update social media \n3.   Research online/checking out competitors \n4.   Create/design/code/maintain website \n5.   Create/design/develop/update Apps etc. \n6.   Be competent in word processing/type letters and reports \n7.   Use software specific to their job \n8.   Etc. \n \n \n \n(c) \nDescribe how ICT could be used effectively by a business. \n \nFour valid descriptions \n4 x 2 marks (1+1) \n \n1.   The internet/website/online - could be used to source and order raw materials at the lowest \npossible cost/advertisement/marketing/recruitment of staff \n2.   A social media presence could be created such as Facebook or Twitter to provide information \nand updates about the company’s products. It could also be used to take orders/Apps. \n3.   Email could be used to contact customers/suppliers/staff \n4.   Word processing could be used to create invoices and other necessary documents.  The mail \nmerge facility could be used for sending letters to customers \n5.   A database programme could be used to set up the details for all customers / suppliers / staff / \nstock control \n6.   File management – ease of access to information \n7.   Spreadsheets could be used for budgeting purposes as well as presenting financial statements. \n8.   CAD/CAM- product design and manufacture \n9.   Desk-top publishing could be used for creating brochures to showcase the company’s \nproducts/printing labels/posters \n\n\nScheme physical page 18\n18 \n \n10. Allows for flexible work options/staff are always connected/working from home/video \nconferencing \n11. Online shopping/money transfers/banking \n12. Provide free WiFi to attract customers \n13. Observe if employees are using their time effectively/Monitoring employees/GPS \n14. Powerpoint keynote presentations \n15. Etc \n \n \n \n \n(d) \nDiscuss three challenges that affect organisations and businesses that use ICT. \n \nThree valid challenges \n3 x 3 marks (1+1+1) \n \n1.   Cost - Technology requires a lot of capital investment/technology must be constantly \nupdated/obsolete very quickly/ergonomics solutions \n2.   Ongoing maintenance and IT support \n3.   Availability of broadband \n4.   Staff have to be trained to use the technology and get the most from it \n5.   Security/antivirus software must be updated regularly/information must be kept secure from \nhackers/competitors may gain vital information \n6.   GDPR implications for businesses since May 2018 – data protection \n7.   Fraud/you could be conned when doing business on the internet/phishing \n8.   Some customers and markets do not have the technology to do business in this way \n9.   E-commerce/must ensure customers payment details and credit card details are secure \n10. System failure/technology (hardware, software, broadband) can breakdown \n11. Workers well-being – Repetitive Strain Injury(RSI), Eye Strain, Unmotivated \n12. Negative/bad reviews of the business from customers/service/bad ratings \n",
+      "independentReadings": {
+        "cardId": "lcvp-2019-cl-c6c",
+        "scope": "partial",
+        "root": "partial: option 14 Powerpoint keynote presentations is named without the requested description of effective business use; all other printed models retained",
+        "second": [
+          {
+            "part": 1,
+            "scope": "partial",
+            "finding": "Option14 prints only Powerpoint keynote presentations, without describing its effective business use. Keep the exact phrase and all other models; scope a last zero-mark notice to the unprinted description for14.",
+            "askId": "lcvp-2019-cl-c6c",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding: SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Keep every printed model and add only a scoped last fixed-line notice with zero extra marks."
+          }
+        ]
+      },
+      "rootSha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+      "secondSha256": "3817a88f8eb2e9bb03529f74e3c56bbf882b230c284bb27cfaf51589a495b667"
+    }
+  ],
+  "filings": {
+    "lcvp-2019-cl-b3i": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ],
+    "lcvp-2019-cl-b3i-2": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ],
+    "lcvp-2019-cl-c1a": [
+      [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "r2"
+    ],
+    "lcvp-2019-cl-c1a-2": [
+      [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "r2"
+    ],
+    "lcvp-2019-cl-c4a": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2019-cl-c4a-2": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2019-cl-c5d": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2019-cl-c5d-2": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2019-cl-b3ii": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ],
+    "lcvp-2019-cl-c6c": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ]
+  },
+  "sourceBindings": [
+    {
+      "cardId": "lcvp-2019-cl-b3i",
+      "beforeId": "lcvp-2019-cl-b3i",
+      "year": 2019,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "11",
+      "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        12
+      ],
+      "separateSharedExtractPages": [
+        9
+      ],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        12
+      ],
+      "expectedSchemePages": [
+        7
+      ],
+      "mapSchemePages": [
+        7
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-an-enterprise-activity"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2019-cl-b3i-2",
+      "beforeId": "lcvp-2019-cl-b3i",
+      "year": 2019,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "11",
+      "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        12
+      ],
+      "separateSharedExtractPages": [
+        9
+      ],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        12
+      ],
+      "expectedSchemePages": [
+        7
+      ],
+      "mapSchemePages": [
+        7
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-an-enterprise-activity"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2019-cl-c1a",
+      "beforeId": "lcvp-2019-cl-c1a",
+      "year": 2019,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "12",
+      "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        16
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        16,
+        17,
+        18
+      ],
+      "expectedSchemePages": [
+        8
+      ],
+      "mapSchemePages": [
+        8,
+        9
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-job-seeking-skills"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2019-cl-c1a-2",
+      "beforeId": "lcvp-2019-cl-c1a",
+      "year": 2019,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "12",
+      "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        16
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        16,
+        17,
+        18
+      ],
+      "expectedSchemePages": [
+        8
+      ],
+      "mapSchemePages": [
+        8,
+        9
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-job-seeking-skills"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2019-cl-c4a",
+      "beforeId": "lcvp-2019-cl-c4a",
+      "year": 2019,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "15",
+      "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        25
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        25,
+        26,
+        27
+      ],
+      "expectedSchemePages": [
+        14
+      ],
+      "mapSchemePages": [
+        14
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2019-cl-c4a-2",
+      "beforeId": "lcvp-2019-cl-c4a",
+      "year": 2019,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "15",
+      "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        25
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        25,
+        26,
+        27
+      ],
+      "expectedSchemePages": [
+        14
+      ],
+      "mapSchemePages": [
+        14
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2019-cl-c5d",
+      "beforeId": "lcvp-2019-cl-c5d",
+      "year": 2019,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "16",
+      "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        30
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        28,
+        29,
+        30
+      ],
+      "expectedSchemePages": [
+        16
+      ],
+      "mapSchemePages": [
+        15,
+        16
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2019-cl-c5d-2",
+      "beforeId": "lcvp-2019-cl-c5d",
+      "year": 2019,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "16",
+      "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        30
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        28,
+        29,
+        30
+      ],
+      "expectedSchemePages": [
+        16
+      ],
+      "mapSchemePages": [
+        15,
+        16
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2019-cl-b3ii",
+      "beforeId": "lcvp-2019-cl-b3ii",
+      "year": 2019,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "11",
+      "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        12
+      ],
+      "separateSharedExtractPages": [
+        9
+      ],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        12
+      ],
+      "expectedSchemePages": [
+        7
+      ],
+      "mapSchemePages": [
+        7
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-an-enterprise-activity"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2019-cl-c6c",
+      "beforeId": "lcvp-2019-cl-c6c",
+      "year": 2019,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "17",
+      "answerMap": "scripts/paper-trail/answers/2019/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        32
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        31,
+        32,
+        33
+      ],
+      "expectedSchemePages": [
+        17,
+        18
+      ],
+      "mapSchemePages": [
+        17,
+        18
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "r2"
+      ]
+    }
+  ],
+  "appliedToApplication": false
+}
