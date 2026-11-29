@@ -1,0 +1,5 @@
+{"success": false, "mainPin": "98fe2418c11aea96a560b38b4ea35c7d0a258b35", "built": null, "dropped": null, "failure": "AssertionError('Link Modules: built 44 cards, dropped 4\\nLEDGER unavailable (python3 missing?) \u2014 run reconcile.py by hand\\n  DROPPED lcvp-2010-cl-a8: invalid criterion row parts\\n  DROPPED lcvp-2010-cl-c3b: invalid criterion row parts\\n  DROPPED lcvp-2010-cl-c3d: invalid criterion row parts\\n  DROPPED lcvp-2010-cl-c5c: invalid criterion row parts\\n  common: 44 cards -> components/MarkBank/cards/lcvp/common.ts\\n')"}
+Traceback (most recent call last):
+  File "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/check-2011-generator.py", line 160, in <module>
+    assert report['success'], 'Inspect generator-result.json before retrying'
+AssertionError: Inspect generator-result.json before retrying

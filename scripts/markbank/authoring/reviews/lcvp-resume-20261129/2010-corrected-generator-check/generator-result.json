@@ -1,0 +1,125 @@
+{
+  "checkedAt": "2026-11-29T18:34:30.483134+00:00",
+  "mainPin": "98fe2418c11aea96a560b38b4ea35c7d0a258b35",
+  "fixtureSha256": "b48ed952885e89516f8024cea34a44f2e61b301427255191b387dd445d16a5be",
+  "inputs": {
+    "components/MarkBank/cards/sizes.json": {
+      "sha256": "9aa5e0975e02aa0fe48ebaac26a972500909f9095b13b8fe760819f98a1c1dee",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:components/MarkBank/cards/sizes.json"
+    },
+    "paperTrailData.ts": {
+      "sha256": "8e0cb6765a036c78726debfb8488f03ebfba7c89e8d56837ac6ae55079f6e513",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:paperTrailData.ts"
+    },
+    "scripts/markbank/audioMaterial.mjs": {
+      "sha256": "154341273ca4a2179731f53f09bbafc33db4dc33410473d048aa258a73d589d8",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/audioMaterial.mjs"
+    },
+    "scripts/markbank/authoring/glyphmap.json": {
+      "sha256": "a0e32f8c0233f1cb2499a8b0e7538c79406d9b9552b3e2318159a77bfeadadeb",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/authoring/glyphmap.json"
+    },
+    "scripts/markbank/authoring/ligature_words.json": {
+      "sha256": "798f9eb4bc037127c376f8592042179d7823cd625451cc201baf794989d88f5a",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/authoring/ligature_words.json"
+    },
+    "scripts/markbank/build-deck.mjs": {
+      "sha256": "0319eef251b6736d365983d629483f1f4d255d11a2c04fec172d4c5a8b565aa4",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/build-deck.mjs"
+    },
+    "scripts/markbank/card-corrections.json": {
+      "sha256": "379b6cdc9c346a5078437d899dbb3c9b90ec6d79be753f7d3ceec86eb53af823",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/card-corrections.json"
+    },
+    "scripts/markbank/card-source-bindings.json": {
+      "sha256": "23eee78402bf3de0cdeccbe33f76dbd6a167e3d56e7ac55e66f13b2e60328913",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/card-source-bindings.json"
+    },
+    "scripts/markbank/contentFree.mjs": {
+      "sha256": "60d344e30b18bea538f827f4a371d10a1f887f71c1fe3460a4e66a9e0811f034",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/contentFree.mjs"
+    },
+    "scripts/markbank/economicsEditions.mjs": {
+      "sha256": "7abe7b4ee8b71fed375198ccd31a393f9697b0379108a95f767d533a552e8950",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/economicsEditions.mjs"
+    },
+    "scripts/markbank/homeEconomicsSources.mjs": {
+      "sha256": "2854aff2c4e3c484ac05e8ab327f2e3490a44c64442c8b686c034e166c6f9400",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/homeEconomicsSources.mjs"
+    },
+    "scripts/markbank/lcvpSources.mjs": {
+      "sha256": "c0cd8dc948f35470ec0cb9071747f357350f04c8c03b90c6a4c4c09ba616c397",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/lcvpSources.mjs"
+    },
+    "scripts/markbank/live-concept-ids.json": {
+      "sha256": "7349161fe4ff60770020a9794b2b7cfaf01747282ede0324d9af419368628a39",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/live-concept-ids.json"
+    },
+    "scripts/markbank/liveConceptIds.mjs": {
+      "sha256": "5077537c3cdfda19a0a424f53a66cf4917815b932c4e308f1a667bc2692845b1",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/liveConceptIds.mjs"
+    },
+    "scripts/markbank/mathematics/marking-rules.mjs": {
+      "sha256": "c06160901362fedb2a556a8e84bc56db4cf2a643f439e8e2917e80459e0cda24",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/mathematics/marking-rules.mjs"
+    },
+    "scripts/markbank/mathematics/review.mjs": {
+      "sha256": "90a1593efb49487f5c8a02a69e8197dffd24fe871245aff4c56e8d6feb01c175",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/mathematics/review.mjs"
+    },
+    "scripts/markbank/optionCap.mjs": {
+      "sha256": "a64eed3732dcf6edf59ad7cd6d58ee2a448e9caa514843234151bc7e0d59833f",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/optionCap.mjs"
+    },
+    "scripts/markbank/paperIndex.mjs": {
+      "sha256": "ec61355be073757d3b216a259e5232802f3bf93f2e11b96ac6982e50361eb8e5",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/paperIndex.mjs"
+    },
+    "scripts/markbank/physicsSources.mjs": {
+      "sha256": "2093f298fddab316d980edd470cf571323790ed0fa3169efc4cf09cdbcf1b36c",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/physicsSources.mjs"
+    },
+    "scripts/markbank/questionText.mjs": {
+      "sha256": "fc25d8f19c5601ffac2c066bd3133e1ff1540b9ba67fa9cbe59b8e1a91edba52",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/questionText.mjs"
+    },
+    "scripts/markbank/schemeText.mjs": {
+      "sha256": "ae924fbbcc104e3d0a6449a6a98b77babf6e6930a68be7843d4e4e301fee5559",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/schemeText.mjs"
+    },
+    "scripts/markbank/taskGroups.mjs": {
+      "sha256": "c0a5b15cda0770afbdf1afa08b511116f497e68eb8e522d47f7a9d99564821b9",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/taskGroups.mjs"
+    },
+    "scripts/markbank/videoMaterial.mjs": {
+      "sha256": "aa630cf448a2b81d81fe67dd9ebbfe80b402c757b692e4cd12a0f2275a89635e",
+      "source": "98fe2418c11aea96a560b38b4ea35c7d0a258b35:scripts/markbank/videoMaterial.mjs"
+    },
+    "examiner-reports/lcvp/schemes/2010-cl.md": {
+      "sha256": "82d62f8e700e718c8350b1dad3494ddbf0c9748b3ad26de6ed2cf72bcea410a7",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-release/june-transcripts/2010-cl.md"
+    },
+    "examiner-reports/lcvp/schemes/2011-cl.md": {
+      "sha256": "5acb742099cca916dc5f62b8083fcb79d2e754b87981d7e26bce3bea6e85b241",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-release/june-transcripts/2011-cl.md"
+    },
+    "examiner-reports/lcvp/schemes/2012-cl.md": {
+      "sha256": "1eb5b53f1cd717ac5750aba8a0af40c32d379b0eff1f606c10c0a84ff0d5fbb7",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-release/june-transcripts/2012-cl.md"
+    },
+    "examiner-reports/lcvp/schemes/2013-cl.md": {
+      "sha256": "90e83e86bc4c3c639b058777c90d42ea6a7937ccbe1b211f0be13e4d4373be9f",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-release/june-transcripts/2013-cl.md"
+    },
+    "candidate.json": {
+      "sha256": "b48ed952885e89516f8024cea34a44f2e61b301427255191b387dd445d16a5be",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/2010-corrected-generator-check/candidate-48.json"
+    }
+  },
+  "success": false,
+  "scope": "Actual current-main builder on 48 selected asks from 2010-corrected-generator-check; no full deck, filings, Atlas, browser, approval or release claim.",
+  "generatorExit": 0,
+  "failure": "AssertionError('Link Modules: built 44 cards, dropped 4\\nLEDGER unavailable (python3 missing?) \u2014 run reconcile.py by hand\\n  DROPPED lcvp-2010-cl-a8: invalid criterion row parts\\n  DROPPED lcvp-2010-cl-c3b: invalid criterion row parts\\n  DROPPED lcvp-2010-cl-c3d: invalid criterion row parts\\n  DROPPED lcvp-2010-cl-c5c: invalid criterion row parts\\n  common: 44 cards -> components/MarkBank/cards/lcvp/common.ts\\n')",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/check-2011-generator.py\", line 106, in <module>\n    assert f'built {expected_cards} cards, dropped 0' in log, log\nAssertionError: Link Modules: built 44 cards, dropped 4\nLEDGER unavailable (python3 missing?) \u2014 run reconcile.py by hand\n  DROPPED lcvp-2010-cl-a8: invalid criterion row parts\n  DROPPED lcvp-2010-cl-c3b: invalid criterion row parts\n  DROPPED lcvp-2010-cl-c3d: invalid criterion row parts\n  DROPPED lcvp-2010-cl-c5c: invalid criterion row parts\n  common: 44 cards -> components/MarkBank/cards/lcvp/common.ts\n\n",
+  "scratch": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/codex-resume-20261129/generator-scratch/2010-corrected-generator-check-generator-20261129T183430Z"
+}
