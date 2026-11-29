@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-20T10:31:04.337738+00:00",
+  "preparedBy": "Codex /root/russian_independent_review",
+  "executed": false,
+  "syntaxParsedOnly": true,
+  "files": [
+    {
+      "path": "prepare-run-isolated-seven-generator.py",
+      "sha256": "9294cc422e2c69bf3a63845178cb0a6987dfd74d516f69abca8c26de70786dd3",
+      "bytes": 9946
+    },
+    {
+      "path": "seven-generator-input-inventory.json",
+      "sha256": "ff0ce358f1feb5de8336007d52082320f50556d41bbd2ac60732f69e0f9238de",
+      "bytes": 6755
+    },
+    {
+      "path": "GENERATOR-ISOLATION-PLAN.md",
+      "sha256": "ce8981bc16a15a853a68917059169e7c3ffa5641455a2b5f67fe2b88cf53887b",
+      "bytes": 4863
+    }
+  ]
+}

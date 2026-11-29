@@ -1,0 +1,102 @@
+{
+  "recordedAt": "2026-11-29T17:29:57.679347+00:00",
+  "approvedBy": "Alex",
+  "answer": "Approve the listed mark allocations",
+  "questionItemId": "[\"request_user_input_async\",\"call_c256717c7bc84ab6bfcd39bf82b5fc9c\",0]",
+  "reviewCommit": "0970dd1e5f63a10a0cd0abbf713d7ca5b80297bc",
+  "reviewURL": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/blob/0970dd1e5f63a10a0cd0abbf713d7ca5b80297bc/scripts/markbank/authoring/reviews/lcvp-resume-20261129/remaining-eleven-live-review/README.md",
+  "existingCards": 11,
+  "resultingAsks": 25,
+  "sameMarks": 67,
+  "payloadSha256": "07eb51a461bd54b64b3b2fd52e969f1fb79f0c5598e42e549cda6e85c88b1273",
+  "marksByExistingId": {
+    "lcvp-2015-cl-c1a": {
+      "before": 4,
+      "after": [
+        2,
+        2
+      ]
+    },
+    "lcvp-2016-cl-b2a": {
+      "before": 6,
+      "after": [
+        2,
+        4
+      ]
+    },
+    "lcvp-2017-cl-a5": {
+      "before": 4,
+      "after": [
+        1,
+        3
+      ]
+    },
+    "lcvp-2017-cl-c4a": {
+      "before": 3,
+      "after": [
+        1,
+        2
+      ]
+    },
+    "lcvp-2018-cl-c1d": {
+      "before": 9,
+      "after": [
+        3,
+        3,
+        3
+      ]
+    },
+    "lcvp-2021-cl-a6i": {
+      "before": 4,
+      "after": [
+        2,
+        2
+      ]
+    },
+    "lcvp-2023-cl-c4c": {
+      "before": 8,
+      "after": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "lcvp-2023-cl-c5d": {
+      "before": 9,
+      "after": [
+        3,
+        6
+      ]
+    },
+    "lcvp-2025-cl-b3ii": {
+      "before": 6,
+      "after": [
+        1,
+        5
+      ]
+    },
+    "lcvp-2025-cl-c2b": {
+      "before": 6,
+      "after": [
+        3,
+        3
+      ]
+    },
+    "lcvp-2025-cl-c6c": {
+      "before": 8,
+      "after": [
+        4,
+        4
+      ]
+    }
+  },
+  "scope": "Approval of the exact listed live-card mark allocations, including the earlier pending 2016 split. All existing IDs and concept IDs remain.",
+  "notInferred": [
+    "Final section 9 filings",
+    "Resolution of the explicit 2016 notice amendment",
+    "Completion of the separate Communication answer-fix review",
+    "Shared code changes, merge or deployment"
+  ],
+  "applied": false
+}

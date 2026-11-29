@@ -1,0 +1,8 @@
+{
+  "failure": "Select all sets parent claims but not component claims; A6 remained 0/4 after Select all.",
+  "runtimeSource": "components/MarkBank/SessionScreen.tsx",
+  "runtimeSourceSha256": "7e6fdefb3d1b61f8de145da1e1b851c665e407b3a5f475f2f72cfa73f2e3b600",
+  "screenshotManuallyInspected": true,
+  "sharedCodeChanged": false,
+  "scope": "Reproduced on the future 2011 A6 source fixture in the real component. Static code indicates other rows with parts may be affected; no whole-subject production claim."
+}

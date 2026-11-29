@@ -1,0 +1,459 @@
+[
+  {
+    "id": "lcvp-2026-cl-a8",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-0",
+    "conceptId": "a8",
+    "level": "common",
+    "year": 2026,
+    "section": "A",
+    "questionRef": "2026 CL Section A Q8",
+    "questionText": "Describe the factors that contribute to the success of a business.",
+    "stem": "",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Describe the factors that contribute to the success of a business. 6 marks 3@2m (1+1) No repetition of expansions",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Describe the factors that contribute to the success of a business. 6 marks 3@2m (1+1) No repetition of expansions Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Managing finance / not living outside your means, applies this to her business as well / money put aside to fall back on | 2. Good quality product/service / USP / good aftersales service | 3. Interest in your project / passions | 4. Good staff relations /staff wellbeing / investing in your people/staff, changing work practices before making people redundant / staff’s ability to work as a team | 5. Customer loyalty / support from the community | 6. Resilience / Ability to adapt / innovation | 7. Open communication | 8. Marketing/sales | 9. Proper planning / having a good business plan and reviewing it regularly | 10. Winning awards / getting recognition from the industry you operate in | 11. Good management / ability to motivate employees / to diversify if needed The source also prints “Etc.”.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: Options 3, 5, 6, 7 and 8 name business-success factors or synonyms without developed descriptions. Keep all printed factors and expansions; the notice applies to these unprinted expansions."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2026 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        8
+      ],
+      "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2026 LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC462CLP031EV.mov",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC462CLP031EV.mov",
+      "secFileid": "LC462CLP031EV.mov",
+      "attribution": "State Examinations Commission — original 2026 Common Level English audiovisual recording.",
+      "presentationNote": "Watch the original sequence with its sound before answering. The paper allows three minutes to read Section A, then the complete sequence, its three parts, and the complete sequence again. Use the original source link if embedded playback is unavailable."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original audiovisual instructions",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2026-cl-b2ii",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-2",
+    "conceptId": "b2ii",
+    "level": "common",
+    "year": 2026,
+    "section": "B",
+    "questionRef": "2026 CL Section B Q2(ii)",
+    "questionText": "Outline the benefits to any stakeholder of being involved in the Slí Abhaile Action Group.",
+    "stem": "Slí Abhaile Michael worked for a multinational company in the IT sector as a manufacturing technician. The company underwent a restructuring process leading to large scale job losses in its Irish facility. Unfortunately, Michael lost his job and was made unemployed for the first time in his life. He found it difficult to get another job as his skillset was specific to the IT sector. With his redundancy and savings used up, Michael could no longer afford to pay his rent and was evicted. Michael found himself homeless and turned to Depaul Ireland for help and support. They gave him temporary accommodation in a hostel and helped him to secure a place on a training course allowing him to upskill. Thankfully, on completion of the course, he secured a job and managed to get permanent accommodation. He was able to rebuild his life. Remembering the friendship and support he received from Depaul Ireland, Michael found ways to give back to the charity whenever he could. He helped with fundraising campaigns and volunteered on the soup run one night a week. As part of a new job, Michael was relocated to Drumbridge, a medium size town, in the south west. Recently, Michael noticed that there were people sleeping rough in the town centre. The impact of the recent surge in homelessness on the local community has been seen economically and socially in the town. Michael soon realised there wasn’t any homeless charity providing supports in the town. He decided to help by starting a soup run and distributing personal care packs to any homeless people he encountered. It was just himself and his wife, Rita, to begin with which meant they could only help a small number of people. Through setting up a social media account showing the work that they are doing, Michael and Rita now have 20 volunteers helping out regularly, which means they can help a greater number of clients. This account has also helped them to secure sponsorship and donations. As demand for their services grew, Michael decided to set up a charity, Slí Abhaile. He contacted the Charity Regulator who advised him that the trustees of the charity (Michael and Rita) must apply for a Registered Charity number, as it is a legal requirement. Michael has decided to form a committee, ‘The Slí Abhaile Action Group’, as he has many plans for the charity. He hopes to expand the range of supports he is currently offering, including a hostel in the medium term and building social housing in the long term. The action group will need a variety of skills and expertise to help develop and execute these plans successfully.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Outline the benefits to any stakeholder of being involved in the Slí Abhaile Action Group. 3@ 2m (1+1) Valid expansion required/no repetition",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Outline the benefits to any stakeholder of being involved in the Slí Abhaile Action Group. 3@ 2m (1+1) Valid expansion required/no repetition Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Ability to influence decisions / have a voice | 2. Builds trust and good will | 3. Builds their reputation / tax breaks / improves CV | 4. Give them a chance to network with other stakeholders | 5. Allow for skills development | 6. Personal fulfilment/ gives purpose and meaning to personal values / align with charities mission | 7. Can see change/ impact of contribution / donation / volunteering | 8. Sense of belonging / identity / improved mental health",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: Options 1–5 name stakeholder benefits or parallel alternatives without the required developed expansions. Keep all eight options and every printed detail."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2026 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Slí Abhaile — complete case study",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          11
+        ],
+        "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2026-cl-c2b",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-0",
+    "conceptId": "c2b",
+    "level": "common",
+    "year": 2026,
+    "section": "C",
+    "questionRef": "2026 CL Section C Q2(b)",
+    "questionText": "Explain the steps you might take to improve personal enterprise skills.",
+    "stem": "Enterprise Skills.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Explain the steps you might take to improve personal enterprise skills. 4 marks 2@2m (1+1)",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "contextNote": "Choose any 2 distinct responses across the full pool. Original allocation: Explain the steps you might take to improve personal enterprise skills. 4 marks 2@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Make sure to understand clearly what personal enterprise skills are | 2. Do research on what skills are good to have and how to improve them e.g. read books/websites/videos/follow on social media | 3. Develop a personal development plan | 4. Ask for feedback from a trusted person on skills needed to improve | 5. Do a training course/workshop/webinar/online course | 6. Practice the skill whenever you can/start a small project | 7. Network/peers/clients/partners/mentors/other entrepreneurs | 8. Get experience using the skill by volunteering / work shadowing",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: Options 1 and 3 do not explain how to understand enterprise skills or use a personal development plan. Keep every printed option and all actual methods or examples."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2026 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        19
+      ],
+      "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2026-cl-c4c",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-3",
+    "conceptId": "c4c",
+    "level": "common",
+    "year": 2026,
+    "section": "C",
+    "questionRef": "2026 CL Section C Q4(c)",
+    "questionText": "Write the email you could have sent when seeking your work experience/shadowing placement.",
+    "stem": "Work experience/shadowing is a great learning experience.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 8,
+    "rows": [
+      {
+        "id": "email-1",
+        "kind": "point",
+        "verbatim": "To: email address",
+        "marks": 1,
+        "contextNote": "Required component of YOUR placement request email, 1 or 0 marks. The source prints this eight-component grid, not a model email; none is invented."
+      },
+      {
+        "id": "email-2",
+        "kind": "point",
+        "verbatim": "Subject line",
+        "marks": 1
+      },
+      {
+        "id": "email-3",
+        "kind": "point",
+        "verbatim": "Salutation",
+        "marks": 1
+      },
+      {
+        "id": "email-4",
+        "kind": "point",
+        "verbatim": "Introduction",
+        "marks": 1
+      },
+      {
+        "id": "email-5",
+        "kind": "point",
+        "verbatim": "Reason for email",
+        "marks": 1
+      },
+      {
+        "id": "email-6",
+        "kind": "point",
+        "verbatim": "Dates",
+        "marks": 1
+      },
+      {
+        "id": "email-7",
+        "kind": "point",
+        "verbatim": "CV attached",
+        "marks": 1
+      },
+      {
+        "id": "email-8",
+        "kind": "point",
+        "verbatim": "Closing",
+        "marks": 1
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: The scheme prints the required email components and their marks but no model email. Every original component row is retained; this final notice adds no marks."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2026 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        26
+      ],
+      "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2026-cl-c4d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-4",
+    "conceptId": "c4d",
+    "level": "common",
+    "year": 2026,
+    "section": "C",
+    "questionRef": "2026 CL Section C Q4(d)",
+    "questionText": "Outline the areas you would address as part of the evaluation of your work experience/ shadowing diary.",
+    "stem": "Work experience/shadowing is a great learning experience.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "contextNote": "Printed criterion: Outline the areas you would address as part of the evaluation of your work experience/shadowing diary. 9 mark 3@3m (1+1+1) Choose any 3 distinct responses across the full pool. Original allocation: Outline the areas you would address as part of the evaluation of your work experience/shadowing diary. 9 mark 3@3m (1+1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Evaluation of key accomplishments/results/skills learnt/information gained | 2. Career aspiration/future studies - Do they still want/does not want to pursue the career and why. How are they going to achieve the career/career plan/course? | 3. How what is learnt can be applied at - home? | 4. How what is learnt can be applied at - school? | 5. How what is learnt can be applied in the - community? The scheme gives marks for the response but supplies no model answer.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "unprinted": true
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2026 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        27
+      ],
+      "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  }
+]

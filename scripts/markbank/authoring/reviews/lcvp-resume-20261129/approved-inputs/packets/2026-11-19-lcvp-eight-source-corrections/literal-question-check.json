@@ -1,0 +1,134 @@
+{
+  "all15Verbatim": true,
+  "questions": [
+    {
+      "id": "lcvp-2019-cl-b3i",
+      "questionVerbatim": true,
+      "paperPages": [
+        9,
+        12
+      ],
+      "paperSha256": "187deb870b2768baa94a541da83c0d0447a167bc7f0d7ed94fe80659007cd752"
+    },
+    {
+      "id": "lcvp-2019-cl-b3i-2",
+      "questionVerbatim": true,
+      "paperPages": [
+        9,
+        12
+      ],
+      "paperSha256": "187deb870b2768baa94a541da83c0d0447a167bc7f0d7ed94fe80659007cd752"
+    },
+    {
+      "id": "lcvp-2019-cl-c1a",
+      "questionVerbatim": true,
+      "paperPages": [
+        16
+      ],
+      "paperSha256": "187deb870b2768baa94a541da83c0d0447a167bc7f0d7ed94fe80659007cd752"
+    },
+    {
+      "id": "lcvp-2019-cl-c1a-2",
+      "questionVerbatim": true,
+      "paperPages": [
+        16
+      ],
+      "paperSha256": "187deb870b2768baa94a541da83c0d0447a167bc7f0d7ed94fe80659007cd752"
+    },
+    {
+      "id": "lcvp-2019-cl-c4a",
+      "questionVerbatim": true,
+      "paperPages": [
+        25
+      ],
+      "paperSha256": "187deb870b2768baa94a541da83c0d0447a167bc7f0d7ed94fe80659007cd752"
+    },
+    {
+      "id": "lcvp-2019-cl-c4a-2",
+      "questionVerbatim": true,
+      "paperPages": [
+        25
+      ],
+      "paperSha256": "187deb870b2768baa94a541da83c0d0447a167bc7f0d7ed94fe80659007cd752"
+    },
+    {
+      "id": "lcvp-2019-cl-c5d",
+      "questionVerbatim": true,
+      "paperPages": [
+        28,
+        30
+      ],
+      "paperSha256": "187deb870b2768baa94a541da83c0d0447a167bc7f0d7ed94fe80659007cd752"
+    },
+    {
+      "id": "lcvp-2019-cl-c5d-2",
+      "questionVerbatim": true,
+      "paperPages": [
+        28,
+        30
+      ],
+      "paperSha256": "187deb870b2768baa94a541da83c0d0447a167bc7f0d7ed94fe80659007cd752"
+    },
+    {
+      "id": "lcvp-2020-cl-c4ai",
+      "questionVerbatim": true,
+      "paperPages": [
+        25
+      ],
+      "paperSha256": "2834437686d332ead96ce729989f46b8018dd2b3348914b5e55c45a9beeeef37"
+    },
+    {
+      "id": "lcvp-2020-cl-c4ai-2",
+      "questionVerbatim": true,
+      "paperPages": [
+        25
+      ],
+      "paperSha256": "2834437686d332ead96ce729989f46b8018dd2b3348914b5e55c45a9beeeef37"
+    },
+    {
+      "id": "lcvp-2021-cl-a6ii",
+      "questionVerbatim": true,
+      "paperPages": [
+        3,
+        6
+      ],
+      "paperSha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445"
+    },
+    {
+      "id": "lcvp-2022-cl-c5d",
+      "questionVerbatim": true,
+      "paperPages": [
+        30,
+        32
+      ],
+      "paperSha256": "aed2d4bfd2d92123bb891bf3d139f0e256472209385b5884811ab1e1ef729600"
+    },
+    {
+      "id": "lcvp-2022-cl-c5d-2",
+      "questionVerbatim": true,
+      "paperPages": [
+        30,
+        32
+      ],
+      "paperSha256": "aed2d4bfd2d92123bb891bf3d139f0e256472209385b5884811ab1e1ef729600"
+    },
+    {
+      "id": "lcvp-2022-cl-c7c",
+      "questionVerbatim": true,
+      "paperPages": [
+        17,
+        37
+      ],
+      "paperSha256": "aed2d4bfd2d92123bb891bf3d139f0e256472209385b5884811ab1e1ef729600"
+    },
+    {
+      "id": "lcvp-2022-cl-c7c-2",
+      "questionVerbatim": true,
+      "paperPages": [
+        17,
+        37
+      ],
+      "paperSha256": "aed2d4bfd2d92123bb891bf3d139f0e256472209385b5884811ab1e1ef729600"
+    }
+  ]
+}

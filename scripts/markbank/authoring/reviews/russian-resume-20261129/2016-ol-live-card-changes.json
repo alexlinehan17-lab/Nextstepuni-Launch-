@@ -1,0 +1,1079 @@
+{
+  "approval": "../russian-after-release-20261119/approval.json",
+  "base": "dba938a4f5c0d2f036f20802f72b73d1fe7f08c9",
+  "allExistingIdsConceptIdsAndTotalsUnchanged": true,
+  "cards": [
+    {
+      "id": "ru-2016-ol-sd",
+      "questionRef": "2016 OL Section SD",
+      "schemeCitation": "SEC Russian 2016 Ordinary Level marking scheme, pages 7, 8 — © State Examinations Commission.",
+      "schemePage": 7,
+      "before": {
+        "id": "ru-2016-ol-sd",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2016,
+        "section": "SD",
+        "topicId": "russian-3-3",
+        "conceptId": "missing-question-words-following-interviews-select",
+        "questionRef": "2016 OL Section SD",
+        "questionText": "Give the missing question words in each of the three following interviews. Select your answers from the list supplied above each interview. All the words are provided in the appropriate form.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 20,
+        "rows": [
+          {
+            "id": "gap-1",
+            "kind": "point",
+            "verbatim": "Kак",
+            "marks": null,
+            "contextNote": "Complete all three interviews. The scheme publishes 20 marks for the whole exercise and no per-gap allocations. All ten missing-word answers are retained here; numeric self-scoring is unavailable. Question 4 in the first interview is already complete in the original paper and is not an additional gap."
+          },
+          {
+            "id": "gap-2",
+            "kind": "point",
+            "verbatim": "сколько",
+            "marks": null
+          },
+          {
+            "id": "gap-3",
+            "kind": "point",
+            "verbatim": "скольки/ скольких",
+            "marks": null
+          },
+          {
+            "id": "gap-4",
+            "kind": "point",
+            "verbatim": "где",
+            "marks": null
+          },
+          {
+            "id": "gap-5",
+            "kind": "point",
+            "verbatim": "Kак",
+            "marks": null
+          },
+          {
+            "id": "gap-6",
+            "kind": "point",
+            "verbatim": "Кто",
+            "marks": null
+          },
+          {
+            "id": "gap-7",
+            "kind": "point",
+            "verbatim": "Kакие",
+            "marks": null
+          },
+          {
+            "id": "gap-8",
+            "kind": "point",
+            "verbatim": "Kогда",
+            "marks": null
+          },
+          {
+            "id": "gap-9",
+            "kind": "point",
+            "verbatim": "Чья",
+            "marks": null
+          },
+          {
+            "id": "gap-10",
+            "kind": "point",
+            "verbatim": "Сколько",
+            "marks": null
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2016 Ordinary Russian — SD",
+          "pages": [
+            9,
+            10
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 7, 8.",
+        "kind": "question",
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2016 Ordinary Level marking scheme, pages 7, 8 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 7,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      },
+      "after": {
+        "id": "ru-2016-ol-sd",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2016,
+        "section": "SD",
+        "topicId": "russian-3-3",
+        "conceptId": "missing-question-words-following-interviews-select",
+        "questionRef": "2016 OL Section SD",
+        "questionText": "Give the missing question words in each of the three following interviews. Select your answers from the list supplied above each interview. All the words are provided in the appropriate form.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 20,
+        "rows": [
+          {
+            "id": "gap-1",
+            "kind": "point",
+            "verbatim": "Kак",
+            "marks": null,
+            "contextNote": "Complete all three interviews. The scheme gives 20 marks for the whole exercise and no per-gap allocations. Assess the whole response against the printed total and all ten missing-word answers. Question 4 in the first interview is already complete in the original paper and is not an additional gap."
+          },
+          {
+            "id": "gap-2",
+            "kind": "point",
+            "verbatim": "сколько",
+            "marks": null
+          },
+          {
+            "id": "gap-3",
+            "kind": "point",
+            "verbatim": "скольки/ скольких",
+            "marks": null
+          },
+          {
+            "id": "gap-4",
+            "kind": "point",
+            "verbatim": "где",
+            "marks": null
+          },
+          {
+            "id": "gap-5",
+            "kind": "point",
+            "verbatim": "Kак",
+            "marks": null
+          },
+          {
+            "id": "gap-6",
+            "kind": "point",
+            "verbatim": "Кто",
+            "marks": null
+          },
+          {
+            "id": "gap-7",
+            "kind": "point",
+            "verbatim": "Kакие",
+            "marks": null
+          },
+          {
+            "id": "gap-8",
+            "kind": "point",
+            "verbatim": "Kогда",
+            "marks": null
+          },
+          {
+            "id": "gap-9",
+            "kind": "point",
+            "verbatim": "Чья",
+            "marks": null
+          },
+          {
+            "id": "gap-10",
+            "kind": "point",
+            "verbatim": "Сколько",
+            "marks": null
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2016 Ordinary Russian — SD",
+          "pages": [
+            9,
+            10
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 7, 8.",
+        "kind": "question",
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2016 Ordinary Level marking scheme, pages 7, 8 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 7,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      }
+    },
+    {
+      "id": "ru-2016-ol-sa",
+      "questionRef": "2016 OL Section SA",
+      "schemeCitation": "SEC Russian 2016 Ordinary Level marking scheme, pages 9 — © State Examinations Commission.",
+      "schemePage": 9,
+      "before": {
+        "id": "ru-2016-ol-sa",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2016,
+        "section": "SA",
+        "topicId": "russian-3-6",
+        "conceptId": "sentences-following-topics-russian-english-answer",
+        "questionRef": "2016 OL Section SA",
+        "questionText": "Write 3 – 5 sentences on TWO of the following topics in Russian or English. Each answer should contain three factual details. Marks are awarded for relevant content and textual coherence.\n\n1. Культура в Российской Федерации\n\n1. Culture in the Russian Federation\n\n2. Климат в Российской Федерации\n\n2. Climate in the Russian Federation\n\n3. Спорт в Российской Федерации\n\n3. Sport in the Russian Federation\n\n4. Языки в Российской Федерации\n\n4. Languages in the Russian Federation\n\n5. Жильё в Российской Федерации\n\n5. Housing in the Russian Federation",
+        "totalMarks": 30,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2016 Ordinary Russian — SA",
+          "pages": [
+            14
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 9.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "criteria": [
+            {
+              "id": "first-content",
+              "label": "First chosen topic: content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "Allocate 4 marks for each correct idea/concept up to a maximum of 12 marks + Allocate 2 marks for a partially correct idea/concept up to a maximum of 6 marks."
+              ]
+            },
+            {
+              "id": "first-coherence",
+              "label": "First chosen topic: textual coherence",
+              "maxMarks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "second-content",
+              "label": "Second chosen topic: content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "Allocate 4 marks for each correct idea/concept up to a maximum of 12 marks + Allocate 2 marks for a partially correct idea/concept up to a maximum of 6 marks."
+              ]
+            },
+            {
+              "id": "second-coherence",
+              "label": "Second chosen topic: textual coherence",
+              "maxMarks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                }
+              ]
+            }
+          ],
+          "taskRequirements": [
+            "Write 3-5 sentences on TWO of the following topics in Russian or English. Each answer should contain three factual details. Marks are awarded for relevant content and textual coherence.",
+            "The quality of the English/Russian will only be an assessment factor insofar as it impedes communication."
+          ],
+          "markingGuideNote": "Choose two topics. Each has three content details at four marks full or two marks partial, plus three marks for coherence; there is no published model essay."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2016 Ordinary Level marking scheme, pages 9 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 9,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      },
+      "after": {
+        "id": "ru-2016-ol-sa",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2016,
+        "section": "SA",
+        "topicId": "russian-3-6",
+        "conceptId": "sentences-following-topics-russian-english-answer",
+        "questionRef": "2016 OL Section SA",
+        "questionText": "Write 3 – 5 sentences on TWO of the following topics in Russian or English. Each answer should contain three factual details. Marks are awarded for relevant content and textual coherence.\n\n1. Культура в Российской Федерации\n\n1. Culture in the Russian Federation\n\n2. Климат в Российской Федерации\n\n2. Climate in the Russian Federation\n\n3. Спорт в Российской Федерации\n\n3. Sport in the Russian Federation\n\n4. Языки в Российской Федерации\n\n4. Languages in the Russian Federation\n\n5. Жильё в Российской Федерации\n\n5. Housing in the Russian Federation",
+        "totalMarks": 30,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2016 Ordinary Russian — SA",
+          "pages": [
+            14
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 9.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "criteria": [
+            {
+              "id": "first-content",
+              "label": "First chosen topic: content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "Allocate 4 marks for each correct idea/concept up to a maximum of 12 marks + Allocate 2 marks for a partially correct idea/concept up to a maximum of 6 marks."
+              ]
+            },
+            {
+              "id": "first-coherence",
+              "label": "First chosen topic: textual coherence",
+              "maxMarks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "second-content",
+              "label": "Second chosen topic: content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "Allocate 4 marks for each correct idea/concept up to a maximum of 12 marks + Allocate 2 marks for a partially correct idea/concept up to a maximum of 6 marks."
+              ]
+            },
+            {
+              "id": "second-coherence",
+              "label": "Second chosen topic: textual coherence",
+              "maxMarks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "3",
+                  "marks": [
+                    3
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "2",
+                  "marks": [
+                    2
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                }
+              ]
+            }
+          ],
+          "taskRequirements": [
+            "Write 3-5 sentences on TWO of the following topics in Russian or English. Each answer should contain three factual details. Marks are awarded for relevant content and textual coherence.",
+            "The quality of the English/Russian will only be an assessment factor insofar as it impedes communication."
+          ],
+          "markingGuideNote": "The scheme prints no answer for this part. Choose two topics. Each has three content details at four marks full or two marks partial, plus three marks for coherence; there is no published model essay."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2016 Ordinary Level marking scheme, pages 9 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 9,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      }
+    },
+    {
+      "id": "ru-2016-ol-ew",
+      "questionRef": "2016 OL Section EW",
+      "schemeCitation": "SEC Russian 2016 Ordinary Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+      "schemePage": 10,
+      "before": {
+        "id": "ru-2016-ol-ew",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2016,
+        "section": "EW",
+        "topicId": "russian-3-9",
+        "conceptId": "sentences-following-topics-russian",
+        "questionRef": "2016 OL Section EW",
+        "questionText": "Write 6 – 10 sentences on ONE of the following topics IN RUSSIAN.\n\n1. Зимние каникулы\n• Kак вы проводите время зимой?\n• С кем вы проводите время зимой?\n• Где вы любите отдыхать зимой?\n• Что вы любите делать зимой?\n\n1. Winter holidays\n• How do you spend your winter holidays?\n• With whom do you spend your winter holidays?\n• Where do you enjoy spending your winter holidays?\n• What do you enjoy doing?\n\n2. Письмо В России Вы познакомились с девушкой (молодым человеком) и хотите пригласить его (её) к себе домой, на родину. Напишите о нём (о ней) своим родителям. В письме сообщите следующее:\n• Как его (её) зовут\n• Чем он (она) интересуется\n• Кто он (она). Oн (она) учится или работает\n• Какая у него (у неё) семья\n• Какие у него (у неё) планы на лето\n\n2. Letter You made a friend when you were in Russia and you would like to invite him/her to stay with your parents. Write a letter to your parents about him/her. In your letter include the following:\n• What he/she is called\n• What interests he/she has\n• What he/she does. Whether he/she is studying or working\n• What his/her family is like\n• What plans he/she has for the summer\n\n3. Моя бабушка Напишите короткий рассказ о жизни Вашей бабушки. Где она живёт; кто входит в состав eё семьи; её образ жизни; что Вы любите в бабушке\n\n3. My grandmother Write an account of your grandmother’s life. Say where she lives; who is in her family; how she spends her time; what you like about her.",
+        "totalMarks": 30,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2016 Ordinary Russian — EW",
+          "pages": [
+            15
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 10, 11.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "criteria": [
+            {
+              "id": "content",
+              "label": "Communication + content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "2 points for content details up to maximum of 12"
+              ]
+            },
+            {
+              "id": "expression",
+              "label": "Language + expression",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "12",
+                  "marks": [
+                    12
+                  ],
+                  "guidance": [
+                    "Almost flawless in terms of accuracy. Shows sophistication in the manipulation of the structures of the language."
+                  ]
+                },
+                {
+                  "label": "10-11",
+                  "marks": [
+                    10,
+                    11
+                  ],
+                  "guidance": [
+                    "A few errors, mostly of a minor nature. Successful manipulation of the language."
+                  ]
+                },
+                {
+                  "label": "7-9",
+                  "marks": [
+                    7,
+                    8,
+                    9
+                  ],
+                  "guidance": [
+                    "A number of major grammatical errors made, without impairing communication significantly. Satisfactory to good manipulation of the language."
+                  ]
+                },
+                {
+                  "label": "4-6",
+                  "marks": [
+                    4,
+                    5,
+                    6
+                  ],
+                  "guidance": [
+                    "Communication often impaired by basic error e.g. agreements, verb forms. Limited ability to manipulate language + mainly simple 'translated' language, which impedes communication."
+                  ]
+                },
+                {
+                  "label": "1-3",
+                  "marks": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "guidance": [
+                    "Accuracy only in the simplest forms. A high incidence of basic error. Very little ability to manipulate language."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Knowledge and range so limited that no mark can be awarded"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "coherence",
+              "label": "Textual coherence",
+              "maxMarks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "6",
+                  "marks": [
+                    6
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "4-5",
+                  "marks": [
+                    4,
+                    5
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "2-3",
+                  "marks": [
+                    2,
+                    3
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "So ill-organised and lacking coherence that no credit can be given."
+                  ]
+                }
+              ]
+            }
+          ],
+          "taskRequirements": [
+            "ALL: Allocate a mark for content + expression (ex 24) as indicated below. Allocate half of the available mark for fulfilling the required function/supplying the required information (lexis) and half of available mark for manipulation of the language (accuracy/appropriacy). No marks are awarded for additional information/content.",
+            "Write 6-10 sentences on one of the following topics IN RUSSIAN."
+          ],
+          "markingGuideNote": "Use the original required information/functions for the chosen prompt. No marks for additional content and no model answer or later-year expression cap is invented."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2016 Ordinary Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 10,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      },
+      "after": {
+        "id": "ru-2016-ol-ew",
+        "subjectId": "russian",
+        "level": "ordinary",
+        "year": 2016,
+        "section": "EW",
+        "topicId": "russian-3-9",
+        "conceptId": "sentences-following-topics-russian",
+        "questionRef": "2016 OL Section EW",
+        "questionText": "Write 6 – 10 sentences on ONE of the following topics IN RUSSIAN.\n\n1. Зимние каникулы\n• Kак вы проводите время зимой?\n• С кем вы проводите время зимой?\n• Где вы любите отдыхать зимой?\n• Что вы любите делать зимой?\n\n1. Winter holidays\n• How do you spend your winter holidays?\n• With whom do you spend your winter holidays?\n• Where do you enjoy spending your winter holidays?\n• What do you enjoy doing?\n\n2. Письмо В России Вы познакомились с девушкой (молодым человеком) и хотите пригласить его (её) к себе домой, на родину. Напишите о нём (о ней) своим родителям. В письме сообщите следующее:\n• Как его (её) зовут\n• Чем он (она) интересуется\n• Кто он (она). Oн (она) учится или работает\n• Какая у него (у неё) семья\n• Какие у него (у неё) планы на лето\n\n2. Letter You made a friend when you were in Russia and you would like to invite him/her to stay with your parents. Write a letter to your parents about him/her. In your letter include the following:\n• What he/she is called\n• What interests he/she has\n• What he/she does. Whether he/she is studying or working\n• What his/her family is like\n• What plans he/she has for the summer\n\n3. Моя бабушка Напишите короткий рассказ о жизни Вашей бабушки. Где она живёт; кто входит в состав eё семьи; её образ жизни; что Вы любите в бабушке\n\n3. My grandmother Write an account of your grandmother’s life. Say where she lives; who is in her family; how she spends her time; what you like about her.",
+        "totalMarks": 30,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2016 Ordinary Russian — EW",
+          "pages": [
+            15
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        },
+        "notes": "Source reviewed against the original paper and marking scheme, pages 10, 11.",
+        "kind": "rubric",
+        "rubric": {
+          "system": "language-writing",
+          "criteria": [
+            {
+              "id": "content",
+              "label": "Communication + content",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "guidance": [
+                "2 points for content details up to maximum of 12"
+              ]
+            },
+            {
+              "id": "expression",
+              "label": "Language + expression",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "12",
+                  "marks": [
+                    12
+                  ],
+                  "guidance": [
+                    "Almost flawless in terms of accuracy. Shows sophistication in the manipulation of the structures of the language."
+                  ]
+                },
+                {
+                  "label": "10-11",
+                  "marks": [
+                    10,
+                    11
+                  ],
+                  "guidance": [
+                    "A few errors, mostly of a minor nature. Successful manipulation of the language."
+                  ]
+                },
+                {
+                  "label": "7-9",
+                  "marks": [
+                    7,
+                    8,
+                    9
+                  ],
+                  "guidance": [
+                    "A number of major grammatical errors made, without impairing communication significantly. Satisfactory to good manipulation of the language."
+                  ]
+                },
+                {
+                  "label": "4-6",
+                  "marks": [
+                    4,
+                    5,
+                    6
+                  ],
+                  "guidance": [
+                    "Communication often impaired by basic error e.g. agreements, verb forms. Limited ability to manipulate language + mainly simple 'translated' language, which impedes communication."
+                  ]
+                },
+                {
+                  "label": "1-3",
+                  "marks": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "guidance": [
+                    "Accuracy only in the simplest forms. A high incidence of basic error. Very little ability to manipulate language."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "Knowledge and range so limited that no mark can be awarded"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "coherence",
+              "label": "Textual coherence",
+              "maxMarks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "6",
+                  "marks": [
+                    6
+                  ],
+                  "guidance": [
+                    "Excellent organisation. A high degree of coherence throughout."
+                  ]
+                },
+                {
+                  "label": "4-5",
+                  "marks": [
+                    4,
+                    5
+                  ],
+                  "guidance": [
+                    "Material generally developed within a carefully planned framework. Generally well constructed but lacking coherence in places."
+                  ]
+                },
+                {
+                  "label": "2-3",
+                  "marks": [
+                    2,
+                    3
+                  ],
+                  "guidance": [
+                    "Satisfactory organisation of material. Development of ideas patchy and/or unambitious. Rambling and/or repetitive at times."
+                  ]
+                },
+                {
+                  "label": "1",
+                  "marks": [
+                    1
+                  ],
+                  "guidance": [
+                    "Limited ability to organise material and develop ideas. Structure lacks coherence."
+                  ]
+                },
+                {
+                  "label": "0",
+                  "marks": [
+                    0
+                  ],
+                  "guidance": [
+                    "So ill-organised and lacking coherence that no credit can be given."
+                  ]
+                }
+              ]
+            }
+          ],
+          "taskRequirements": [
+            "ALL: Allocate a mark for content + expression (ex 24) as indicated below. Allocate half of the available mark for fulfilling the required function/supplying the required information (lexis) and half of available mark for manipulation of the language (accuracy/appropriacy). No marks are awarded for additional information/content.",
+            "Write 6-10 sentences on one of the following topics IN RUSSIAN."
+          ],
+          "markingGuideNote": "The scheme prints no answer for this part. Use the original required information/functions for the chosen prompt. No marks for additional content and no model answer or later-year expression cap is invented."
+        },
+        "source": "sec",
+        "paperFileid": "LC099GLP000EV",
+        "specVersion": "lc-russian-syllabus",
+        "schemeCitation": "SEC Russian 2016 Ordinary Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC099GLP000EV.pdf",
+          "p": 10,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "original-pdf-review",
+            "printed-task-census",
+            "source-defined-tariff"
+          ],
+          "humanReviewedBy": "Codex source review; browser QA pending",
+          "humanReviewedAt": "2026-11-06"
+        }
+      }
+    }
+  ]
+}

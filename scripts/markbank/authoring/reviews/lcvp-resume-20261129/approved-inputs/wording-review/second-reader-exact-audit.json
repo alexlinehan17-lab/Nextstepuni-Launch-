@@ -1,0 +1,130 @@
+{
+  "at": "2026-11-20T11:55:41.349869+00:00",
+  "reviewer": "Codex second reader /root/russian_independent_review",
+  "kind": "Exact proposal audit following independent original-source readings; not a fresh blind source census.",
+  "pinnedMain": "c369eabcd0156424cf604783dd399d0c5cf64fd2",
+  "observedOriginMain": "c369eabcd0156424cf604783dd399d0c5cf64fd2",
+  "baselineAuthoredSha256": "fffce0f1e7d347efc6835510377b27cfdc11105d540e8bd416e9556b79ae460f",
+  "proposalSha256": "d72ff3f0a21f21ce08b109052ae99cee85a56727aad0e5aef8f5d429e43db73c",
+  "cardsSha256": "de25f7e021a4e1d31cd993ed76c4cdd8a80f30f9f475f86c049e2904e3e7a633",
+  "filingsSha256": "87788de34cee2d79dcccb22b58b1f53e8d596e9128d32c11021d1b664be3057d",
+  "reviewHtmlSha256": "190a9d19ab5efe81a4098b3149ec008115fd9d598f78b7e4c2cef19fc673acb3",
+  "prepareHelperSha256": "8770dacc3105b46181de030dff7e4edc20eecbbdf78dae5aa4e8771a02c920df",
+  "beforeLiveCards": 2,
+  "afterAsks": 4,
+  "marks": 17,
+  "pairProof": [
+    {
+      "liveId": "lcvp-2023-cl-c4d",
+      "beforeExactlyPinnedAndObservedMain": true,
+      "earlierApprovedAfterExact": true,
+      "sameAfterIds": true,
+      "onlyRetainedCardLabelsChanged": true,
+      "newSiblingExact": true,
+      "totalMarks": 9
+    },
+    {
+      "liveId": "lcvp-2018-cl-c2d",
+      "beforeExactlyPinnedAndObservedMain": true,
+      "earlierApprovedAfterExact": true,
+      "sameAfterIds": true,
+      "onlyRetainedCardLabelsChanged": true,
+      "newSiblingExact": true,
+      "totalMarks": 8
+    }
+  ],
+  "exactLabelChanges": [
+    {
+      "id": "lcvp-2023-cl-c4d",
+      "rowId": "profile-1",
+      "before": "Method + Explanation of Method",
+      "after": "Method"
+    },
+    {
+      "id": "lcvp-2023-cl-c4d",
+      "rowId": "profile-2",
+      "before": "Method + Explanation of Method",
+      "after": "Method"
+    },
+    {
+      "id": "lcvp-2023-cl-c4d",
+      "rowId": "profile-3",
+      "before": "Method + Explanation of Method",
+      "after": "Method"
+    },
+    {
+      "id": "lcvp-2018-cl-c2d",
+      "rowId": "evaluation",
+      "before": "Describe how your work experience/shadowing has influenced you in your choice of career.",
+      "after": "Describe how the work experience/shadowing has influenced you in your choice of career."
+    }
+  ],
+  "immutableEarlierApprovals": [
+    {
+      "cardId": "lcvp-2023-cl-c4d",
+      "approvalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/alex-approval.json",
+      "approvalSha256": "01d76f93b85fa0a87a4995020e246fff7d81b46a3911c7c55ac2b988d463db59",
+      "proposalSha256": "760df956914f0cb6a1b76e7b3d787d233b458a17940bcebe45eee434bd4017fb",
+      "cardsSha256": "10e4924fd08318d1955d720ebd00b951eb94596702cb1479e3f7a8888b5d7248"
+    },
+    {
+      "cardId": "lcvp-2018-cl-c2d",
+      "approvalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-fifteen-older-corrections/alex-approval.json",
+      "approvalSha256": "4fb09d3954e85b5cff4ed584b944085a3d6ddbcb40c740deac2c241475aad96e",
+      "proposalSha256": "111fd0329ec200f7aa63eeb9199a8f1c9599daa40a44a72093936f946d14f459",
+      "cardsSha256": "f63dec2974bfec4c1e75e863c9facaa65007d4b6dcdaf8a83574553d05e20d77"
+    }
+  ],
+  "sourceEvidenceImages": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-source-wording-amendments/evidence/2023-2023-paper-07.png",
+      "sha256": "6f87adc2e725afbc3357dceaee22ffa6851621864827ce1e35c757ea2873b18b",
+      "original": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/second-reader-evidence/2023-paper-07.png"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-source-wording-amendments/evidence/2023-2023-scheme-04.png",
+      "sha256": "9d423b2f26667fdd2cd9d06507739b4fb708d094087efa6a1ccb6d4bfc3a24e1",
+      "original": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2023-2024/second-reader-evidence/2023-scheme-04.png"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-source-wording-amendments/evidence/2018-2018-paper-04.png",
+      "sha256": "2979feb8e9402f64c276b2736d2049785c2a41b9ebbc9d429ff9c39a4b1707f9",
+      "original": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-paper-04.png"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-source-wording-amendments/evidence/2018-2018-paper-05.png",
+      "sha256": "9d6d922449a456af17f8526d8625ddc072d3e5543e337e001e8117c43c20c4d5",
+      "original": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-paper-05.png"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-source-wording-amendments/evidence/2018-2018-paper-06.png",
+      "sha256": "b7e21f50f2b3f769ecca7ff8dc51b94a5faaab858977ae4e5d18b27825826e54",
+      "original": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2017-2018/additional-second-reader-evidence/2018-paper-06.png"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-source-wording-amendments/evidence/2018-2018-scheme-04.png",
+      "sha256": "2f1ee35d484d6359a0ec8e1e3751f0597f054a75cf3a77c892ffa175246ac3e1",
+      "original": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-scheme-04.png"
+    }
+  ],
+  "sourceFindings": [
+    "2023 scheme physical16 separately prints Method and Explanation of Method; the restored parent label Method keeps both one-mark components. All eight model pools and no-repetition guidance unchanged.",
+    "2018 scheme physical13 says the work experience/shadowing, paper21 says your. Only the criterion label follows the scheme; literal paper question stays unchanged."
+  ],
+  "priorSourceAudit": {
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-approved-builder-recovery/per-card-diagnosis.json",
+    "sha256": "51b8317f70b028658f9d8a22a5a91f265c80b56a02f5e8d5d4dece9eb663c129",
+    "originalImagesActuallyReopenedInThatAudit": [
+      "2018-main/scheme-04.png physical13",
+      "2023-main/scheme-04.png physical16"
+    ],
+    "newImagesViewedThisAudit": false
+  },
+  "preservation": "From the already approved after-forms, only four parent row labels change on the two retained IDs. Both new siblings, all questions/stems, scoring controls, parts, notices, source fields, topics, filings, IDs and concept IDs stay exact. Current live-to-split changes remain exactly the previously approved split.",
+  "overlap": "Explicitly supersedes only named retained wordings in the approved2023/2024 and fifteen-older packets. Does not amend the two separate new-ID source-label drafts or any other approved/pending payload.",
+  "status": "Exact source/preservation audit passed. Approval has not been requested/extended by this audit; generator and static/application review are separate and pending.",
+  "limitations": [
+    "No generator, browser, network, new PDF rendering or lane change.",
+    "HTML source and image references checked; no new visual page-layout or runtime claim."
+  ]
+}

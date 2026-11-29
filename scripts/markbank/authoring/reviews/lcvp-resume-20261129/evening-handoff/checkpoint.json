@@ -1,0 +1,129 @@
+{
+  "updatedAt": "2026-11-29T17:04:20.750731+00:00",
+  "status": "active",
+  "russian": {
+    "pullRequest": 434,
+    "head": "518a6b6b151b748aba22089fc0c4018ee5a0b86b",
+    "isDraft": false,
+    "asksCarded": 194,
+    "asksCountedFromPapers": 194,
+    "replaysRemaining": 13,
+    "sourceRechecksRemaining": 0,
+    "next": "Coordinator Atlas review and batch release; refresh after MERGES LANDED, then thirteen sitting replays",
+    "waitingFor": "MERGES LANDED, then one main refresh and regeneration",
+    "totalSourceAsks": 1496,
+    "atlasProposal": "REVIEW/2026-11-29-russian-atlas-links",
+    "replayInputsPushed": true
+  },
+  "lcvp": {
+    "pullRequest": 386,
+    "head": "47a4959a1706c9b4869ff939d49c1987cba28b39",
+    "next": "Prepare remaining live-boundary source/filing review; refresh once after MERGES LANDED",
+    "draftCorrections": {
+      "2011-main": "47 draft cards to 45 source asks: combine B1 and C1(b) single state-and-explain instructions under the final coordinator ruling",
+      "2023-deferred": "52 source asks versus 50 draft: C4(b) three named two-mark sections; coordinator review requested"
+    },
+    "approvedInputs": {
+      "existingCards": 81,
+      "resultingAsks": 128,
+      "sameMarks": 482,
+      "pushed": true,
+      "currentPartsFailures": 16,
+      "sourceLabelDrafts": 4,
+      "applied": false
+    },
+    "corrected2011": {
+      "asks": 45,
+      "offeredMarks": 210,
+      "builderBuilt": 45,
+      "builderDropped": 0,
+      "pushed": true,
+      "applied": false
+    },
+    "filingReview": {
+      "cases": 11,
+      "pushed": true,
+      "path": "REVIEW/2026-11-29-lcvp-source-counts/filing-review/eleven-source-cases.json"
+    },
+    "june2023WorkingCount": 52,
+    "june2025WorkingCount": 52,
+    "juneCountStatus": "2023 and 2025 working counts 52 each; coordinator boundary review remains, no live split approved by these records",
+    "deferredArchiveEvidence": "deferred-listing-evidence.json: dated 9 Nov lists 2023 deferred recording and no 2024/2025 Link Modules subject",
+    "selectAllFailure": {
+      "fixture": "lcvp-2011-cl-a6",
+      "expected": 4,
+      "observed": 0,
+      "pushed": true,
+      "sharedCodeChanged": false
+    },
+    "manual2011Preview": {
+      "scenariosPassed": 64,
+      "sampledCards": 16,
+      "visuallyReviewedContacts": 13,
+      "selectAllFailureStillOpen": true,
+      "applied": false
+    },
+    "sourceMeasurement": {
+      "workingAsks": 905,
+      "juneAsks": 805,
+      "deferredAsks": 100,
+      "availableSittings": 19,
+      "unreadAvailablePapers": 0,
+      "unsettledSittings": [
+        "2023-main",
+        "2025-main",
+        "2023-deferred"
+      ],
+      "remainingLiveBoundaryCards": 11,
+      "remainingLiveBoundaryAsks": 25,
+      "remainingLiveBoundaryMarks": 67,
+      "approved": false
+    },
+    "communicationFix": {
+      "id": "lcvp-2021-cl-a6i",
+      "sourcePage": 5,
+      "exactWord": "Communication",
+      "coordinatorReviewRequired": true,
+      "applied": false
+    },
+    "eightLiveBoundaries": {
+      "existingCards": 8,
+      "proposedAsks": 17,
+      "sameMarks": 44,
+      "pushed": true,
+      "applied": false,
+      "coordinatorReviewPending": true,
+      "alexApprovalRequested": false,
+      "builderBuilt": 17,
+      "builderDropped": 0,
+      "completeGeneratorVerification": false,
+      "retry": "Stopped waiting wrapper after disk fell below 8 GiB",
+      "browser": "Prepared, not started"
+    }
+  },
+  "review": "scripts/markbank/authoring/reviews/russian-resume-20261129/",
+  "russianHead": "518a6b6b151b748aba22089fc0c4018ee5a0b86b",
+  "russianFuturePreview": {
+    "sittings": 13,
+    "sampledCards": 159,
+    "scenariosPassed": 636,
+    "visuallyReviewedContacts": 83,
+    "appliedToRuntime": false
+  },
+  "russianAtlasProjection": "0 card gaps and 0 question gaps after approved future cards and coordinator shared-model changes; current live gaps remain",
+  "lcvpHead": "47a4959a1706c9b4869ff939d49c1987cba28b39",
+  "lcvpSourceRecounts": {
+    "2013-main": 41,
+    "2012-main": 47,
+    "2011-main": 45,
+    "2010-main": 48,
+    "2022-deferred": 48,
+    "2023-deferred": 52,
+    "2026-main": 47
+  },
+  "diskHold": {
+    "freeGiB": 5.0,
+    "checkedAt": "2026-11-29T17:04:20.750731+00:00",
+    "noNewHeavyWork": true
+  }
+}

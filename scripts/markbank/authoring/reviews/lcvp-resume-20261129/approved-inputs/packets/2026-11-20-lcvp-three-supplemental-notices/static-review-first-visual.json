@@ -1,0 +1,11 @@
+{
+  "at": "2026-11-20T11:38:11.940441+00:00",
+  "viewed": [
+    "review-390.png",
+    "review-1440.png",
+    "review-whole-390.png"
+  ],
+  "findings": "Phone and desktop layout legible with no clipping. Null row values displayed as None marks in static before/after document; corrected the display label to No separate mark allocation. Exact card/proposal JSON unchanged. New captures required.",
+  "proposalSha256": "336cf5e24694b17a242b1ebd264fecd2a0cf70cdd92b0e57797078ccb0f7eae8",
+  "cardsSha256": "8b8c3b32daedad6f42f1a6a05bdc02af7fd6934277b2727a2e08f24ff5023fa4"
+}

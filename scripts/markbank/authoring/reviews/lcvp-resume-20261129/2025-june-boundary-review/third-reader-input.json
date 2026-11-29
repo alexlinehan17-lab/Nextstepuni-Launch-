@@ -1,0 +1,1537 @@
+{
+  "scope": "2025 full-source differences. Root55 and second51 asks: B1 is four SWOT entries2+2+1+1 versus one6-mark SWOT response; C2(b) is characteristics3 plus importance3 versus one6-mark response. B1 already has a pending whole-question guidance review, which must remain immutable. C2(b) also has different missing-importance scopes: root4/5, second4/5/7. Preserve existing approved C1(c), C2(a), C2(d), C4(a), C4(d) proposals and exact identities; C2(a)(i) remains its approved Career Investigation heading despite both fresh readings suggesting Work Placement. No application edit.2025 stays outside settled source ledger until boundary decisions.",
+  "cases": [
+    {
+      "existingId": "lcvp-2025-cl-a6i",
+      "existingCard": {
+        "id": "lcvp-2025-cl-a6i",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-4",
+        "conceptId": "resources-needed-presentation",
+        "level": "common",
+        "year": 2025,
+        "section": "A",
+        "questionRef": "2025 CL Section A Q6(i)",
+        "questionText": "What resources are needed for the presentation?",
+        "stem": "",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 2,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "anyN",
+            "verbatim": "2@1m",
+            "marks": 2,
+            "openList": true,
+            "group": {
+              "claimMax": 2,
+              "perOption": 1,
+              "options": [
+                "Laptop",
+                "Data projector",
+                "USB",
+                "Notes"
+              ]
+            },
+            "contextNote": "Choose any 2 distinct responses across the complete original pool. Each response receives 1 or 0 marks; no unprinted partial step is inferred. "
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            6
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "videoMaterial": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2025 LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2025 Common Level English audiovisual recording.",
+          "presentationNote": "Watch the original charity-shop sequence with its sound before answering. The paper allows three minutes to read Section A, then the complete sequence, its three parts, and the complete sequence again. Use the original source link if embedded playback is unavailable."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original audiovisual instructions",
+            "pages": [
+              3
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "rootDecisions": [
+        {
+          "ref": "A6i",
+          "marks": 2,
+          "paperPhysicalPages": [
+            6
+          ],
+          "schemePhysicalPages": [
+            5
+          ],
+          "headingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "scope": "Two presentation resources; paper does not name Ciara although scheme does",
+          "r4": "none"
+        }
+      ],
+      "secondDecisions": [
+        {
+          "sourceAddress": "A6(i)",
+          "marks": 2,
+          "headingCodes": [
+            "av"
+          ],
+          "headingReason": "Recall the presentation resources.",
+          "literalQuestionSpan": "What resources are needed for the presentation?",
+          "id": "lcvp-2025-cl-a6i",
+          "conceptId": "resources-needed-presentation",
+          "headingIds": [
+            "link-modules-common-audio-visual"
+          ],
+          "identityStatus": "existing live identity preserved",
+          "fullQuestionContext": "What resources are needed for the presentation?",
+          "precedingSourcePages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "paperPages": [
+            6
+          ],
+          "schemePages": [
+            5
+          ]
+        }
+      ],
+      "secondR4": [],
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2025-cl-a6i",
+          "root": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "second": [
+            "link-modules-common-audio-visual"
+          ]
+        }
+      ],
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "originalPaperPages": [
+        {
+          "year": 2025,
+          "kind": "exampapers",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+          "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+          "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+          "physicalPage": 6,
+          "text": "Leaving Certificate Vocational Programme 2025  \n6 \nLink Modules Examination  \nQ.6 (i) What resources are needed for the presentation?  \n             \n           (ii) Why is using ICT beneficial when doing a presentation? \n(6 marks) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n"
+        }
+      ],
+      "fullSchemePages": [
+        {
+          "year": 2025,
+          "kind": "markingschemes",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+          "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+          "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+          "physicalPage": 5,
+          "text": "4 \n \nQ.6  \n(i) What resources does Ciara need for the presentation?  \n(ii) Why is using ICT beneficial when doing a presentation?  \n \n6 marks  \n \n \n \n \n \n \n \n \n \n \n \n \n(i) \n \n \n \n \n \n \n \n \n \n \n2@1m \n  \n1.  \nLaptop \n \n2. \nData projector \n \n3.  \nUSB \n4.  \nNotes \n(ii) \n \n \n \n \n \n \n \n \n \n2@2m (1+1) \n \n1.          Keep the speaker on track/ visual cues for speaker/easier as you can read \nfrom the presentation \n             2. \nSlide show (PowerPoint) lets the audience know the main points/conveys \ninformation effectively/shows information clearly \n3. \nCreates engaging visual aids for audience/enhances audience \nengagement/understanding/grabs attention \n             4. \nConvenient as the presentation can be prepared in advance and brought in \nusing a USB  \n             5. \nHelps with doing research in preparing the presentation/ makes the \npresentation more professional \n6.  \nSustainability /cost of printing reduced/presentation can be emailed \n \n \nQ.7  \nHow can volunteer work enhance social skills and community involvement? \n     6 marks  \n                                                                                                                                               3@2m (1+1) \n1.  \nIncreased social interaction:  Interacting with the public/other volunteers/ \nallowing for increased interaction/make new friends and \nconnections/networking/improve interpersonal skills \n2. \nUnderstanding of the community: Gain an understanding of the needs of the \ncommunity/making it a better place for everyone/solve real problems in the \nlocal area \n3. \nTeamwork collaboration: Helps develop skills/conflict resolution/compromise \netc./Gain an understanding of the work that goes into a charity shop/work in \ngroups/learn to support each other \n4. \nBuilds a sense of belonging/helps people feel more connected to their \ncommunity/inspire others to get involved \n5. \nEnhances communication: working with other teaches you how to talk and \nlisten better \n6. \nPersonal and professional development: empathy and \ncompassion/confidence/ self-esteem/ Problem \nsolving/adaptability/leadership skills/sense of achievement \n \n \n \n \n \n"
+        }
+      ],
+      "rootFreezeSha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+      "secondFreezeSha256": "55c463edae2b56ba380d510fd062807e348966745d9801df69d0ed13e4268701",
+      "alreadyQueued": false,
+      "existingPendingReview": null
+    },
+    {
+      "existingId": "lcvp-2025-cl-b1",
+      "existingCard": {
+        "id": "lcvp-2025-cl-b1",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-4",
+        "conceptId": "swot-analysis-study-undertaken-strengths-weaknessess",
+        "level": "common",
+        "year": 2025,
+        "section": "B",
+        "questionRef": "2025 CL Section B Q1",
+        "questionText": "A SWOT analysis is a study undertaken to identify Strengths, Weaknessess, Opportunities and Threats of an organisation or an area. Using the case study, identify one strength, one weakness, one opportunity and one threat of the town of Glenhale.",
+        "stem": "Glenhale Glenhale, a market town, is located in the midlands of Ireland with easy access to a motorway offering connectivity to two large cities. It is steeped in architectural and historical heritage with a castle and gardens attracting tourists during the summer months. The town has a very active historical society who have identified a number of sites which, if developed, could increase the town's tourism potential. Glenhale has a business and innovation park on the outskirts of the town. There is potential for growth in the pharmaceutical and food sectors. Enterprise Ireland and the IDA are actively seeking appropriate enterprises to occupy the last remaining business units to ensure there are adequate job opportunities for local people. The local education and training centres are offering courses relevant to the pharmaceutical and food sectors, attracting students from outside the town. The town has five primary schools and one large co-educational secondary school. Three of the primary schools are located in the town centre. During school drop off and collection times there is major traffic congestion and the town is inaccessible to the local people trying to get to work or use the businesses in the town. Business owners have complained that it is affecting footfall, sales and ability to recruit staff. Fewer businesses are setting up in the town centre due to issues with traffic congestion, including major international retailers who chose alternative towns. To maintain the vibrancy and vitality of the town centre, the Glenhale Improvement Team was formed which consisted of all local major stakeholders. At its inaugural meeting many issues were identified including the areas of traffic congestion in the town. Developing tourism potential and securing suitable industry for the area were also discussed. The Glenhale Improvement Team set about undertaking a public consultation process to identify the concerns and suggestions of the local community in relation to the development of the town centre. Locals were surveyed for their thoughts. After analysing the suggestions put forward the Glenhale Improvement Team have prioritised and costed some of the suggestions made and created a number of action plans to put these projects in place. They communicate with the local townspeople about their progress via an email mailing list, a dedicated website and social media accounts. They also use these channels to appeal for volunteers to assist with certain aspects of the projects. They have appealed to local businesses to stay open while the traffic congestion solutions are being put in place. The Glenhale Improvement Team model is a collaborative approach which has promoted genuine solutions to sustain and revive the town centre.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "swot-i",
+            "kind": "point",
+            "verbatim": "Strength: location, tourism, education facilities, active committee in the town, active historical society, connectivity by motorway to two large towns, business/innovation park",
+            "marks": null,
+            "contextNote": "Numeric scoring held: the source prints 6 marks (2+2+1+1) for the whole SWOT and requires ONE strength, ONE weakness, ONE opportunity and ONE threat. It does not label the category weights or prescribe best-two scoring. This is an allocation ambiguity, not an arithmetical contradiction. All four complete category pools remain visible; compare the whole response using confidence only pending authoritative clarification."
+          },
+          {
+            "id": "swot-ii",
+            "kind": "point",
+            "verbatim": "Weakness: traffic congestion, filling the business units, declining business activity in the units/dependency on external agencies",
+            "marks": null
+          },
+          {
+            "id": "swot-iii",
+            "kind": "point",
+            "verbatim": "Opportunity: potential for growth in the pharmaceutical/food/ sector/disused railway line, age friendly town, development of historical sites, events and festivals, opportunity for IDA/EI to source appropriate enterprises for the business units/develop other educational opportunities like apprenticeships/get ideas from the public consultation",
+            "marks": null
+          },
+          {
+            "id": "swot-iv",
+            "kind": "point",
+            "verbatim": "Threat: competition from other towns, funding, aging population, effect of traffic congestion/ the town being inaccessible/decline in footfall, sales and staff recruitment/ uncertain economic conditions",
+            "marks": null
+          }
+        ],
+        "tariffModel": {
+          "kind": "questionTotal",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Glenhale — complete case study",
+          "pages": [
+            9
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              10
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "rootDecisions": [
+        {
+          "ref": "B1.1",
+          "marks": 2,
+          "paperPhysicalPages": [
+            9,
+            10
+          ],
+          "schemePhysicalPages": [
+            6
+          ],
+          "headingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "scope": "One SWOT strength of Glenhale; printed first2-mark award",
+          "r4": "none"
+        },
+        {
+          "ref": "B1.2",
+          "marks": 2,
+          "paperPhysicalPages": [
+            9,
+            10
+          ],
+          "schemePhysicalPages": [
+            6
+          ],
+          "headingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "scope": "One SWOT weakness; printed second2-mark award",
+          "r4": "none"
+        },
+        {
+          "ref": "B1.3",
+          "marks": 1,
+          "paperPhysicalPages": [
+            9,
+            10
+          ],
+          "schemePhysicalPages": [
+            6
+          ],
+          "headingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "scope": "One SWOT opportunity; printed1-mark award",
+          "r4": "none"
+        },
+        {
+          "ref": "B1.4",
+          "marks": 1,
+          "paperPhysicalPages": [
+            9,
+            10
+          ],
+          "schemePhysicalPages": [
+            6
+          ],
+          "headingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "scope": "One SWOT threat; printed1-mark award",
+          "r4": "none"
+        }
+      ],
+      "secondDecisions": [
+        {
+          "sourceAddress": "B1",
+          "marks": 6,
+          "headingCodes": [
+            "skills"
+          ],
+          "headingReason": "Apply SWOT analysis to the town.",
+          "literalQuestionSpan": "A SWOT analysis is a study undertaken to identify Strengths, Weaknessess, Opportunities and Threats of an organisation or an area. Using the case study, identify one strength, one weakness, one opportunity and one threat of the town of Glenhale.",
+          "id": "lcvp-2025-cl-b1",
+          "conceptId": "swot-analysis-study-undertaken-strengths-weaknessess",
+          "headingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "identityStatus": "existing live identity preserved",
+          "fullQuestionContext": "A SWOT analysis is a study undertaken to identify Strengths, Weaknessess, Opportunities and Threats of an organisation or an area. Using the case study, identify one strength, one weakness, one opportunity and one threat of the town of Glenhale.",
+          "precedingSourcePages": [
+            9
+          ],
+          "paperPages": [
+            10
+          ],
+          "schemePages": [
+            6
+          ]
+        }
+      ],
+      "secondR4": [],
+      "differences": [
+        {
+          "kind": "R7-boundary",
+          "rootMarks": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "secondMarks": [
+            6
+          ],
+          "root": [
+            {
+              "ref": "B1.1",
+              "marks": 2,
+              "paperPhysicalPages": [
+                9,
+                10
+              ],
+              "schemePhysicalPages": [
+                6
+              ],
+              "headingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "scope": "One SWOT strength of Glenhale; printed first2-mark award",
+              "r4": "none"
+            },
+            {
+              "ref": "B1.2",
+              "marks": 2,
+              "paperPhysicalPages": [
+                9,
+                10
+              ],
+              "schemePhysicalPages": [
+                6
+              ],
+              "headingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "scope": "One SWOT weakness; printed second2-mark award",
+              "r4": "none"
+            },
+            {
+              "ref": "B1.3",
+              "marks": 1,
+              "paperPhysicalPages": [
+                9,
+                10
+              ],
+              "schemePhysicalPages": [
+                6
+              ],
+              "headingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "scope": "One SWOT opportunity; printed1-mark award",
+              "r4": "none"
+            },
+            {
+              "ref": "B1.4",
+              "marks": 1,
+              "paperPhysicalPages": [
+                9,
+                10
+              ],
+              "schemePhysicalPages": [
+                6
+              ],
+              "headingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "scope": "One SWOT threat; printed1-mark award",
+              "r4": "none"
+            }
+          ],
+          "second": [
+            {
+              "sourceAddress": "B1",
+              "marks": 6,
+              "headingCodes": [
+                "skills"
+              ],
+              "headingReason": "Apply SWOT analysis to the town.",
+              "literalQuestionSpan": "A SWOT analysis is a study undertaken to identify Strengths, Weaknessess, Opportunities and Threats of an organisation or an area. Using the case study, identify one strength, one weakness, one opportunity and one threat of the town of Glenhale.",
+              "id": "lcvp-2025-cl-b1",
+              "conceptId": "swot-analysis-study-undertaken-strengths-weaknessess",
+              "headingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "identityStatus": "existing live identity preserved",
+              "fullQuestionContext": "A SWOT analysis is a study undertaken to identify Strengths, Weaknessess, Opportunities and Threats of an organisation or an area. Using the case study, identify one strength, one weakness, one opportunity and one threat of the town of Glenhale.",
+              "precedingSourcePages": [
+                9
+              ],
+              "paperPages": [
+                10
+              ],
+              "schemePages": [
+                6
+              ]
+            }
+          ],
+          "secondR4": [],
+          "reason": "Different source-derived boundaries; no reading or existing review is silently overwritten."
+        }
+      ],
+      "paperPhysicalPages": [
+        10
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "originalPaperPages": [
+        {
+          "year": 2025,
+          "kind": "exampapers",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+          "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+          "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+          "physicalPage": 10,
+          "text": "Leaving Certificate Vocational Programme 2025  \n10 \nLink Modules Examination  \nAnswer all three questions.  \nQ.1 A SWOT analysis is a study undertaken to identify Strengths, Weaknessess, Opportunities \nand Threats of an organisation or an area. Using the case study, identify one strength, one \nweakness, one opportunity and one threat of the town of Glenhale.  \n \n(6 marks) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n"
+        }
+      ],
+      "fullSchemePages": [
+        {
+          "year": 2025,
+          "kind": "markingschemes",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+          "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+          "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+          "physicalPage": 6,
+          "text": "5 \n \nQ.8  \nWhy is the charity shop a good example of a social enterprise? \n \n     6 marks  \n \n \n \n \n \n \n \n \n \n         \n           3@2m (1+1) \n1.  \nSocial Enterprise is a business: Generates revenue that provides essential \nservices to address issues in their community \n2. \nUse of Funding: The charity shop has funded the youth café, a wheelchair bus \nfor the nursing home and other projects over the years \n3.  \nPurpose driven: Surplus funds are reinvested into achieving social objectives \nrather than maximising profit for owners \n4.  \nCommunity support:  rely on donations/ improves the lives of people/ \nproviding resources/money/counselling  \n5. \nEmploys staff: providing employment and volunteer opportunities/ help \npeople gain work experience/ potential skill training or upskill training \n6.  \nEnvironmental benefit: promote recycling and reduces waste/ improves \nsustainability \n7. \nAffordable goods: offer affordable priced items/ selling second hand clothes \n \n \nSection B  \n \n \n   Case Study \n \n \n        30 marks \n \n \nQ.1  Identify one strength, one weakness, one opportunity and one threat of the town of \nGlenhale. \n \n               \n \n \n \n \n \n     6 marks  \n \n  \n \n \n \n \n \n \n \n \n \n  (2+2+1+1) \n \n(i) \nStrength: location, tourism, education facilities, active committee in the town, \nactive historical society, connectivity by motorway to two large towns, \nbusiness/innovation park \n \n(ii) \nWeakness: traffic congestion, filling the business units, declining business activity \nin the units/dependency on external agencies \n \n(iii) \nOpportunity: potential for growth in the pharmaceutical/food/ sector/disused \nrailway line, age friendly town, development of historical sites, events and \nfestivals, opportunity for IDA/EI to source appropriate enterprises for the \nbusiness units/develop other educational opportunities like apprenticeships/get \nideas from the public consultation \n \n(iv) \nThreat: competition from other towns, funding, aging population, effect of traffic \ncongestion/ the town being inaccessible/decline in footfall, sales and staff \nrecruitment/ uncertain economic conditions \n \n \n \n \n"
+        }
+      ],
+      "rootFreezeSha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+      "secondFreezeSha256": "55c463edae2b56ba380d510fd062807e348966745d9801df69d0ed13e4268701",
+      "alreadyQueued": false,
+      "existingPendingReview": "../2026-11-19-lcvp-whole-question/review.html"
+    },
+    {
+      "existingId": "lcvp-2025-cl-b3ii",
+      "existingCard": {
+        "id": "lcvp-2025-cl-b3ii",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-3",
+        "conceptId": "locals-put-forward-suggestions-improve-their",
+        "level": "common",
+        "year": 2025,
+        "section": "B",
+        "questionRef": "2025 CL Section B Q3(ii)",
+        "questionText": "Locals put forward suggestions to improve their town centre. Identify one specific suggestion that may have been put forward by the locals and develop an action plan for your suggestion.",
+        "stem": "Glenhale Glenhale, a market town, is located in the midlands of Ireland with easy access to a motorway offering connectivity to two large cities. It is steeped in architectural and historical heritage with a castle and gardens attracting tourists during the summer months. The town has a very active historical society who have identified a number of sites which, if developed, could increase the town's tourism potential. Glenhale has a business and innovation park on the outskirts of the town. There is potential for growth in the pharmaceutical and food sectors. Enterprise Ireland and the IDA are actively seeking appropriate enterprises to occupy the last remaining business units to ensure there are adequate job opportunities for local people. The local education and training centres are offering courses relevant to the pharmaceutical and food sectors, attracting students from outside the town. The town has five primary schools and one large co-educational secondary school. Three of the primary schools are located in the town centre. During school drop off and collection times there is major traffic congestion and the town is inaccessible to the local people trying to get to work or use the businesses in the town. Business owners have complained that it is affecting footfall, sales and ability to recruit staff. Fewer businesses are setting up in the town centre due to issues with traffic congestion, including major international retailers who chose alternative towns. To maintain the vibrancy and vitality of the town centre, the Glenhale Improvement Team was formed which consisted of all local major stakeholders. At its inaugural meeting many issues were identified including the areas of traffic congestion in the town. Developing tourism potential and securing suitable industry for the area were also discussed. The Glenhale Improvement Team set about undertaking a public consultation process to identify the concerns and suggestions of the local community in relation to the development of the town centre. Locals were surveyed for their thoughts. After analysing the suggestions put forward the Glenhale Improvement Team have prioritised and costed some of the suggestions made and created a number of action plans to put these projects in place. They communicate with the local townspeople about their progress via an email mailing list, a dedicated website and social media accounts. They also use these channels to appeal for volunteers to assist with certain aspects of the projects. They have appealed to local businesses to stay open while the traffic congestion solutions are being put in place. The Glenhale Improvement Team model is a collaborative approach which has promoted genuine solutions to sustain and revive the town centre.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "suggestion",
+            "kind": "criterion",
+            "verbatim": "Suggestion",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ],
+            "contextNote": "Choose ONE specific suggestion and develop the same suggestion in the action plan. Original models: Reduction in traffic congestion | Becoming an age friendly town | Organising events/festivals | Active Travel promotion/ pedestrian/cycle friendly/infrastructure improvements | Promotes local businesses-Introducing a town voucher scheme | Enhanced public places | Attracting businesses/residents to vacant properties | Relocate the schools outside the town | Etc."
+          },
+          {
+            "id": "action-plan-content",
+            "kind": "criterion",
+            "verbatim": "Action Plan",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "contextNote": "Five CONTENT points, 5 @ 1m; NO MARKS FOR HEADINGS. Original scaffold: Aims/Objectives | Research methods | Analysis of research | Resources/action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none is invented.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-4",
+                "verbatim": "Response 4",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-5",
+                "verbatim": "Response 5",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Glenhale — complete case study",
+          "pages": [
+            9
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              12
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "rootDecisions": [
+        {
+          "ref": "B3ii.1",
+          "marks": 1,
+          "paperPhysicalPages": [
+            9,
+            12
+          ],
+          "schemePhysicalPages": [
+            8
+          ],
+          "headingIds": [
+            "link-modules-common-2-an-enterprise-activity"
+          ],
+          "scope": "Identify specific town improvement; separate suggestion1 mark",
+          "r4": "none"
+        },
+        {
+          "ref": "B3ii.2",
+          "marks": 5,
+          "paperPhysicalPages": [
+            9,
+            12
+          ],
+          "schemePhysicalPages": [
+            8
+          ],
+          "headingIds": [
+            "link-modules-common-2-an-enterprise-activity"
+          ],
+          "scope": "Develop action plan for that suggestion; five1-mark points; no marks for headings; linked suggestion",
+          "r4": "whole"
+        }
+      ],
+      "secondDecisions": [
+        {
+          "sourceAddress": "B3(ii) / source split 1",
+          "marks": 1,
+          "headingCodes": [
+            "community"
+          ],
+          "headingReason": "Identify a local community improvement.",
+          "literalQuestionSpan": "Identify one specific suggestion that may have been put forward by the locals",
+          "id": "lcvp-2025-cl-b3ii",
+          "conceptId": "locals-put-forward-suggestions-improve-their",
+          "headingIds": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ],
+          "identityStatus": "existing live identity preserved",
+          "fullQuestionContext": "Locals put forward suggestions to improve their town centre. Identify one specific suggestion that may have been put forward by the locals and develop an action plan for your suggestion.",
+          "precedingSourcePages": [
+            9
+          ],
+          "paperPages": [
+            12
+          ],
+          "schemePages": [
+            8
+          ]
+        },
+        {
+          "sourceAddress": "B3(ii) / source split 2",
+          "marks": 5,
+          "headingCodes": [
+            "activity"
+          ],
+          "headingReason": "Develop an action plan for the selected community improvement.",
+          "literalQuestionSpan": "and develop an action plan for your suggestion.",
+          "id": "lcvp-2025-cl-b3ii-2",
+          "conceptId": "locals-put-forward-suggestions-improve-their-2",
+          "headingIds": [
+            "link-modules-common-2-an-enterprise-activity"
+          ],
+          "identityStatus": "new proposal; absent from pinned main",
+          "fullQuestionContext": "Locals put forward suggestions to improve their town centre. Identify one specific suggestion that may have been put forward by the locals and develop an action plan for your suggestion.",
+          "precedingSourcePages": [
+            9
+          ],
+          "paperPages": [
+            12
+          ],
+          "schemePages": [
+            8
+          ]
+        }
+      ],
+      "secondR4": [
+        {
+          "part": 2,
+          "scope": "whole",
+          "finding": "The seven action-plan categories are headings only, expressly earning NO MARKS FOR HEADINGS; no developed plan for any suggestion is printed. Preserve every criterion and the fixed no-answer line without inventing a plan.",
+          "askId": "lcvp-2025-cl-b3ii-2",
+          "fixedLine": "The scheme prints no answer for this part.",
+          "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+          "existingFixedNotice": false,
+          "proposedTreatment": "Printed marks and criterion/fixed line."
+        }
+      ],
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2025-cl-b3ii",
+          "root": [
+            "link-modules-common-2-an-enterprise-activity"
+          ],
+          "second": [
+            "link-modules-common-2-local-voluntarycommunity-enterprises"
+          ]
+        }
+      ],
+      "paperPhysicalPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "originalPaperPages": [
+        {
+          "year": 2025,
+          "kind": "exampapers",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+          "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+          "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+          "physicalPage": 12,
+          "text": "Leaving Certificate Vocational Programme 2025  \n12 \nLink Modules Examination  \nQ.3 (i) \nWhy is it important to consult the stakeholders of a project when developing an action \nplan?  \n(ii) \nLocals put forward suggestions to improve their town centre. Identify one specific \nsuggestion that may have been put forward by the locals and develop an action plan \nfor your suggestion. \n(iii) Why would the people of Glenhale evaluate their action plan? \n(12 marks) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n"
+        }
+      ],
+      "fullSchemePages": [
+        {
+          "year": 2025,
+          "kind": "markingschemes",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+          "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+          "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+          "physicalPage": 8,
+          "text": "7 \n \nQ.3  (i) Why is it important to consult the stakeholders of a project when developing an \naction plan?  \n \n \n \n \n \n \n \n \n     4 marks \n \n  \n \n \n \n \n \n \n \n \n           2@2m (1+1) \n \n  \n \n1. They are a valuable source of information/have an understanding of an issue  \n2. To help identify and control external risks/ensure project success as potential   \nproblems are identified early on that may have been missed \n \n3. It can form a basis for future collaboration/effective decision making \n4. To generate a greater sense of ownership/build strong relationships/reduces the \npotential for conflict/resistance to change \n5. To build trust and transparency showing the process is fair \n6. Stakeholders can monitor the progress being made and help ensure the project \nstays on track \n \n(ii) Locals put forward suggestions to improve their town centre. Identify one specific \nsuggestion that may have been put forward by the locals and develop an action \nplan for your suggestion. \n \n \n \n \n            Suggestion - 1m \n \n \n 1. Reduction in traffic congestion \n \n 2. Becoming an age friendly town \n \n 3. Organising events/festivals \n \n 4. Active Travel promotion/ pedestrian/cycle friendly/infrastructure improvements \n \n 5. Promotes local businesses-Introducing a town voucher scheme \n \n 6. Enhanced public places \n \n   7. Attracting businesses/residents to vacant properties \n \n   8. Relocate the schools outside the town \n              9. Etc.  \n \n \n \n \n   \n                  \n \n \n  \n \n \n \n \n \n \n \n \n \n      5 @ 1m \n \nNO MARKS FOR HEADINGS \n \n \nAction Plan:  \n1. Aims/Objectives \n2. Research methods \n3. Analysis of research \n4. Resources/action steps \n5. Schedule of time \n6. Costings/finance \n7. Evaluation methods \n \n \n(iii) Why would Glenhale evaluate their action plan?  \n \n2 marks 2 @ 1m \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \n1. To see if they have achieved their aims/objectives/what went well  \n \n2. To find out what did not go well and why  \n \n3. To make judgements about the action plan/what corrective action to take   \n \n4. To inform future decisions \n"
+        }
+      ],
+      "rootFreezeSha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+      "secondFreezeSha256": "55c463edae2b56ba380d510fd062807e348966745d9801df69d0ed13e4268701",
+      "alreadyQueued": false,
+      "existingPendingReview": null
+    },
+    {
+      "existingId": "lcvp-2025-cl-c2b",
+      "existingCard": {
+        "id": "lcvp-2025-cl-c2b",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-1",
+        "conceptId": "characteristics-employers-look-potential-employees-think",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q2(b)",
+        "questionText": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+        "stem": "You have been asked to complete an investigation on a career of your choice.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "List three characteristics that employers look for in potential employees. Explain why you think each is important. 6 marks 3@2m (1+1)",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: List three characteristics that employers look for in potential employees. Explain why you think each is important. 6 marks 3@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not steal from employer/loyal | 3. A good communicator/ individual need to be able to communicate with managers/ other workers and customers | 4. Adaptability | 5. Reliable/punctual | 6. Shows initiative: employers need workers who can work on their own and do not need constant direction/positive attitude | 7. Problem solving abilities/how they handle challenges | 8. A team player/major feature of a workplace/perform assigned tasks within a team/ Willing to do their share The source also prints “Etc.”.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            19
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "rootDecisions": [
+        {
+          "ref": "C2b.1",
+          "marks": 3,
+          "paperPhysicalPages": [
+            19
+          ],
+          "schemePhysicalPages": [
+            10
+          ],
+          "headingIds": [
+            "link-modules-common-1-introduction-to-working-life"
+          ],
+          "scope": "List three employer-valued characteristics; three1-mark names",
+          "r4": "none"
+        },
+        {
+          "ref": "C2b.2",
+          "marks": 3,
+          "paperPhysicalPages": [
+            19
+          ],
+          "schemePhysicalPages": [
+            10
+          ],
+          "headingIds": [
+            "link-modules-common-1-introduction-to-working-life"
+          ],
+          "scope": "Explain importance of each chosen characteristic; paired1+1 for each; retain chosen names",
+          "r4": "partial: options4 Adaptability and5 Reliable/punctual have no explanation of importance"
+        }
+      ],
+      "secondDecisions": [
+        {
+          "sourceAddress": "C2(b)",
+          "marks": 6,
+          "headingCodes": [
+            "job"
+          ],
+          "headingReason": "Characteristics sought by employers in candidates.",
+          "literalQuestionSpan": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+          "id": "lcvp-2025-cl-c2b",
+          "conceptId": "characteristics-employers-look-potential-employees-think",
+          "headingIds": [
+            "link-modules-common-1-job-seeking-skills"
+          ],
+          "identityStatus": "existing live identity preserved",
+          "fullQuestionContext": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+          "precedingSourcePages": [
+            19
+          ],
+          "paperPages": [
+            19
+          ],
+          "schemePages": [
+            10
+          ]
+        }
+      ],
+      "secondR4": [
+        {
+          "part": 1,
+          "scope": "partial",
+          "finding": "Options4 Adaptability and5 Reliable/punctual are names without explaining their importance. Option7 Problem solving abilities/how they handle challenges describes a skill but gives no importance reason. Preserve all printed text and actual reasons in1/2/3/6/8; scope the notice to the unprinted importance explanations.",
+          "askId": "lcvp-2025-cl-c2b",
+          "fixedLine": "The scheme prints no answer for this part.",
+          "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+          "existingFixedNotice": false,
+          "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+        }
+      ],
+      "differences": [
+        {
+          "kind": "R7-boundary",
+          "rootMarks": [
+            3,
+            3
+          ],
+          "secondMarks": [
+            6
+          ],
+          "root": [
+            {
+              "ref": "C2b.1",
+              "marks": 3,
+              "paperPhysicalPages": [
+                19
+              ],
+              "schemePhysicalPages": [
+                10
+              ],
+              "headingIds": [
+                "link-modules-common-1-introduction-to-working-life"
+              ],
+              "scope": "List three employer-valued characteristics; three1-mark names",
+              "r4": "none"
+            },
+            {
+              "ref": "C2b.2",
+              "marks": 3,
+              "paperPhysicalPages": [
+                19
+              ],
+              "schemePhysicalPages": [
+                10
+              ],
+              "headingIds": [
+                "link-modules-common-1-introduction-to-working-life"
+              ],
+              "scope": "Explain importance of each chosen characteristic; paired1+1 for each; retain chosen names",
+              "r4": "partial: options4 Adaptability and5 Reliable/punctual have no explanation of importance"
+            }
+          ],
+          "second": [
+            {
+              "sourceAddress": "C2(b)",
+              "marks": 6,
+              "headingCodes": [
+                "job"
+              ],
+              "headingReason": "Characteristics sought by employers in candidates.",
+              "literalQuestionSpan": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+              "id": "lcvp-2025-cl-c2b",
+              "conceptId": "characteristics-employers-look-potential-employees-think",
+              "headingIds": [
+                "link-modules-common-1-job-seeking-skills"
+              ],
+              "identityStatus": "existing live identity preserved",
+              "fullQuestionContext": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+              "precedingSourcePages": [
+                19
+              ],
+              "paperPages": [
+                19
+              ],
+              "schemePages": [
+                10
+              ]
+            }
+          ],
+          "secondR4": [
+            {
+              "part": 1,
+              "scope": "partial",
+              "finding": "Options4 Adaptability and5 Reliable/punctual are names without explaining their importance. Option7 Problem solving abilities/how they handle challenges describes a skill but gives no importance reason. Preserve all printed text and actual reasons in1/2/3/6/8; scope the notice to the unprinted importance explanations.",
+              "askId": "lcvp-2025-cl-c2b",
+              "fixedLine": "The scheme prints no answer for this part.",
+              "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+              "existingFixedNotice": false,
+              "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+            }
+          ],
+          "reason": "Different source-derived boundaries; no reading or existing review is silently overwritten."
+        }
+      ],
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "originalPaperPages": [
+        {
+          "year": 2025,
+          "kind": "exampapers",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+          "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+          "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+          "physicalPage": 19,
+          "text": "Leaving Certificate Vocational Programme 2025  \n19 \nLink Modules Examination  \nQ.2  \n25 marks \nYou have been asked to complete an investigation on a career of your choice.  \n(a) \n(i) \nName two Leaving Certificate subjects you are studying. \n(ii) \nOutline how these subjects have helped in completing your work experience. (4 marks) \n \n \n \n \n \n \n \n \n(b) \nList three characteristics that employers look for in potential employees.  \nExplain why you think each is important. \n(6 marks) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n"
+        }
+      ],
+      "fullSchemePages": [
+        {
+          "year": 2025,
+          "kind": "markingschemes",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+          "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+          "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+          "physicalPage": 10,
+          "text": "9 \n \n \nQ.2  You have been asked to complete an investigation on a career of your choice.  \n \n(a) \n(i) \nName two Leaving Certificate subjects you are studying. \n \n (ii) \nOutline how these subjects have helped in completing your work experience. \n \n  \n \n \n \n \n \n \n \n \n \n     4 marks \n \n \n(i) \nTwo subjects  \n \n \n \n \n \n      2 marks \n        2@1m  \n(ii) \nOutline \n \n \n \n \n \n \n      2 marks \n        2@1m \n          \n \n(b)  List three characteristics that employers look for in potential employees.  \nExplain why you think each is important. \n \n \n      6 marks   3@2m (1+1) \n1. A hard worker/ productive, hardworking people are better for a business \n2. Honest/trustworthy: it is essential that workers do an honest day’s work for their     \n pay. Do not steal from employer/loyal \n3. A good communicator/ individual need to be able to communicate with managers/ \n    other workers and customers     \n \n4. Adaptability \n5. Reliable/punctual \n6. Shows initiative: employers need workers who can work on their own and do not  \nneed constant direction/positive attitude \n7. Problem solving abilities/how they handle challenges \n8. A team player/major feature of a workplace/perform assigned tasks within a \nteam/ Willing to do their share \n9. Etc. \n \n \n(c)  \nDescribe how your work experience/shadowing might influence you in  \nyour choice of career.  \n \n \n \n \n \n                   6 marks \n \n  \n \n \n \n \n \n \n \n \n           3@2m (1+1) \n1. Can help make a decision regarding career choice/do or do not want to pursue the \ncareer after they leave school/plan career path \n2. Experience the type of work involved in the career/enjoyed it or not \n3. Found out about job prospects/pay/hours/working conditions \n4. Gives an insight into the behaviour/attitude expected in the particular job \n5. Realise what skills/qualities are required for this career/have or have not these \nskills/qualities \n6. Feedback from adults other than teachers can help the student be more realistic \nabout their career path/work involved \n7. You will have a referee for your CV which may help you achieve work in the career \nin the future/networking \n \n \n \n \n \n \n \n \n"
+        }
+      ],
+      "rootFreezeSha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+      "secondFreezeSha256": "55c463edae2b56ba380d510fd062807e348966745d9801df69d0ed13e4268701",
+      "alreadyQueued": false,
+      "existingPendingReview": null
+    },
+    {
+      "existingId": "lcvp-2025-cl-c4c",
+      "existingCard": {
+        "id": "lcvp-2025-cl-c4c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "steps-should-be-taken-ensure-visit",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q4(c)",
+        "questionText": "What steps should be taken to ensure that this visit is organised and run efficiently?",
+        "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "What steps should be taken to ensure that this visit is organised and run efficiently? 8 marks 4x2 (1+1)",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "contextNote": "Choose any 4 distinct responses across the full pool. Original allocation: What steps should be taken to ensure that this visit is organised and run efficiently? 8 marks 4x2 (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Contact the enterprise/arrange a date and time | 2. Get permission from principal/parents/permission slips | 3. Research the company/prepare questions to ask | 4. Ask the teacher to review/ questions prepared/plan of action for the day | 5. Arrange transport/collect money | 6. Prepare necessary materials for the visit/questionnaire/notebook & pen | 7. Decide who is doing to do what/assign roles | 8. Business makes necessary preparation, ppe,powerpoint, booklet The source also prints “Etc.”.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-4",
+                "verbatim": "Response 4",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            26
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "rootDecisions": [
+        {
+          "ref": "C4c",
+          "marks": 8,
+          "paperPhysicalPages": [
+            26
+          ],
+          "schemePhysicalPages": [
+            13
+          ],
+          "headingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "scope": "Four steps organising efficient visit",
+          "r4": "none"
+        }
+      ],
+      "secondDecisions": [
+        {
+          "sourceAddress": "C4(c)",
+          "marks": 8,
+          "headingCodes": [
+            "business"
+          ],
+          "headingReason": "Organise the local business visit.",
+          "literalQuestionSpan": "What steps should be taken to ensure that this visit is organised and run efficiently?",
+          "id": "lcvp-2025-cl-c4c",
+          "conceptId": "steps-should-be-taken-ensure-visit",
+          "headingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "identityStatus": "existing live identity preserved",
+          "fullQuestionContext": "What steps should be taken to ensure that this visit is organised and run efficiently?",
+          "precedingSourcePages": [
+            25
+          ],
+          "paperPages": [
+            26
+          ],
+          "schemePages": [
+            13
+          ]
+        }
+      ],
+      "secondR4": [],
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2025-cl-c4c",
+          "root": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "second": [
+            "link-modules-common-2-local-business-enterprises"
+          ]
+        }
+      ],
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "originalPaperPages": [
+        {
+          "year": 2025,
+          "kind": "exampapers",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+          "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+          "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+          "physicalPage": 26,
+          "text": "Leaving Certificate Vocational Programme 2025  \n26 \nLink Modules Examination  \n(c) \nWhat steps should be taken to ensure that this visit is organised and run efficiently? \n \n \n(8 marks) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n"
+        }
+      ],
+      "fullSchemePages": [
+        {
+          "year": 2025,
+          "kind": "markingschemes",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+          "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+          "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+          "physicalPage": 13,
+          "text": "12 \n \nQ.4  Your LCVP class took part in a visit out to a business enterprise. \n \n(a)  \nName a business enterprise that you visited. Identify the product/service it \n \nprovides.     \n \n \n \n \n \n \n \n \n     4 marks \n \n \nName of the business  \n \n \n \n \n \n \n     2 marks \n \nProduct/Service it provides  \n \n \n \n \n \n     2 marks \n \n \n(b) \nOutline four key areas you were informed about during this visit. \n     4 marks \n \n \n \n \n \n \n \n \n \n \n \n 4 x 1 mark \nNo marks for headings \n1. Background/history of entrepreneur \n2. Description of Product/Service \n \n \n3. Marketing \n4. Health & Safety \n5. Staffing \n6. Finance \n7. Challenges faced \n8. Future plans \n9. Environment/CSR/Sustainability \n10. Production/Manufacturing process \n11. Etc \n \n(c) \nWhat steps should be taken to ensure that this visit is organised and run \n \nefficiently? \n \n \n \n \n \n \n \n \n     8 marks \n \n \n \n \n \n \n \n \n \n \n \n   4x2 (1+1) \n1. Contact the enterprise/arrange a date and time \n2. Get permission from principal/parents/permission slips \n3. Research the company/prepare questions to ask \n4. Ask the teacher to review/ questions prepared/plan of action for the day \n5. Arrange transport/collect money \n6. Prepare necessary materials for the visit/questionnaire/notebook & pen \n7. Decide who is doing to do what/assign roles \n8. Business makes necessary preparation, ppe,powerpoint, booklet \n9. Etc \n \n \n \n \n \n \n \n \n \n \n \n \n"
+        }
+      ],
+      "rootFreezeSha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+      "secondFreezeSha256": "55c463edae2b56ba380d510fd062807e348966745d9801df69d0ed13e4268701",
+      "alreadyQueued": false,
+      "existingPendingReview": null
+    },
+    {
+      "existingId": "lcvp-2025-cl-c6a",
+      "existingCard": {
+        "id": "lcvp-2025-cl-c6a",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "information-communication-technology-ict-skills-important",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q6(a)",
+        "questionText": "Why are Information and Communication Technology (ICT) skills important in the world of business today?",
+        "stem": "Technology is keeping people connected in today’s business world.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "anyN",
+            "verbatim": "Why are Information and Communication Technology (ICT) skills important in the world of business today? 4 marks 4 @1 mark",
+            "marks": 4,
+            "openList": true,
+            "group": {
+              "claimMax": 4,
+              "perOption": 1,
+              "options": [
+                "Source raw materials",
+                "Marketing your product/service/ Social media promotion",
+                "Selling to customers online",
+                "Communication/connection",
+                "Create business documents",
+                "Manage customer information",
+                "Manage files",
+                "For budgeting/stock/financial control",
+                "Product design and manufacture",
+                "Creation of posters/brochures/marketing materials",
+                "For better employment chances/makes you better at your job",
+                "Enables remote working",
+                "To be able to use the available resources from the internet/ to improve/protect your business"
+              ]
+            },
+            "contextNote": "Choose any 4 distinct responses across the complete original pool. Each response receives 1 or 0 marks; no unprinted partial step is inferred. The source also prints “Etc.”; equivalent valid responses remain possible."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            31
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "rootDecisions": [
+        {
+          "ref": "C6a",
+          "marks": 4,
+          "paperPhysicalPages": [
+            31
+          ],
+          "schemePhysicalPages": [
+            16
+          ],
+          "headingIds": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "scope": "Four reasons ICT skills matter for business",
+          "r4": "none"
+        }
+      ],
+      "secondDecisions": [
+        {
+          "sourceAddress": "C6(a)",
+          "marks": 4,
+          "headingCodes": [
+            "business"
+          ],
+          "headingReason": "Business purposes of ICT.",
+          "literalQuestionSpan": "Why are Information and Communication Technology (ICT) skills important in the world of business today?",
+          "id": "lcvp-2025-cl-c6a",
+          "conceptId": "information-communication-technology-ict-skills-important",
+          "headingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "identityStatus": "existing live identity preserved",
+          "fullQuestionContext": "Why are Information and Communication Technology (ICT) skills important in the world of business today?",
+          "precedingSourcePages": [
+            31
+          ],
+          "paperPages": [
+            31
+          ],
+          "schemePages": [
+            16
+          ]
+        }
+      ],
+      "secondR4": [],
+      "differences": [
+        {
+          "kind": "heading",
+          "askId": "lcvp-2025-cl-c6a",
+          "root": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "second": [
+            "link-modules-common-2-local-business-enterprises"
+          ]
+        }
+      ],
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "originalPaperPages": [
+        {
+          "year": 2025,
+          "kind": "exampapers",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+          "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+          "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+          "physicalPage": 31,
+          "text": "Leaving Certificate Vocational Programme 2025  \n31 \nLink Modules Examination  \nQ.6 \n25 marks \n \nTechnology is keeping people connected in today’s business world. \n \n(a) \nWhy are Information and Communication Technology (ICT) skills important in the world of \nbusiness today?  \n(4 marks) \n \n \n \n \n \n \n \n \n \n \n(b) \nList four ways you have used ICT during LCVP. \n(4 marks) \n \n \n \n \n \n \n \n \n \n \n \n"
+        }
+      ],
+      "fullSchemePages": [
+        {
+          "year": 2025,
+          "kind": "markingschemes",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+          "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+          "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+          "physicalPage": 16,
+          "text": "15 \n \n(d) \nDescribe four key areas of information that you would include in the body of the \nreport on this activity.  \n \n                                                                                                                                             8 marks \n \n                                                                                                                                     4@2m (1+1)  \n1. Summary of activity/Introduction/Background/Purpose \n2. Finance/Projected costs/money raised/ Sponsorship/donations \n3. Allocation of roles/Committee members selected \n4. Organising the event/Resources needed \n5. Planning- Date/time /location \n6. Market research/marketing/advertising \n7. Day of event/my responsibilities on the day \n8. Etc                                                                                                            \n \n \n \nQ.6  \nTechnology is keeping people connected in today’s business world. \n \n(a) \nWhy are Information and Communication Technology (ICT) skills important in the  \nworld of business today?  \n \n \n \n \n \n                   4 marks \n \n \n \n \n \n \n \n \n \n \n             4 @1 mark \n1. Source raw materials \n \n \n \n \n2. Marketing your product/service/ Social media promotion \n3. Selling to customers online \n \n \n \n4. Communication/connection \n \n \n \n \n5. Create business documents  \n \n \n \n6. Manage customer information   \n \n \n7. Manage files \n \n \n \n \n \n8. For budgeting/stock/financial control  \n \n \n9. Product design and manufacture  \n \n  \n10. Creation of posters/brochures/marketing materials \n11. For better employment chances/makes you better at your job \n12. Enables remote working \n13. To be able to use the available resources from the internet/ to improve/protect \nyour business \n14. Etc \n \n  \n \n \n"
+        }
+      ],
+      "rootFreezeSha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+      "secondFreezeSha256": "55c463edae2b56ba380d510fd062807e348966745d9801df69d0ed13e4268701",
+      "alreadyQueued": false,
+      "existingPendingReview": null
+    },
+    {
+      "existingId": "lcvp-2025-cl-c6d",
+      "existingCard": {
+        "id": "lcvp-2025-cl-c6d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "may-business-fund-cost-upgrading-or",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q6(d)",
+        "questionText": "How may a business fund the cost of upgrading or improving ICT in their organisation?",
+        "stem": "Technology is keeping people connected in today’s business world.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "How may a business fund the cost of upgrading or improving ICT in their organisation? 9 marks 3@3m (1+1+1)",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: How may a business fund the cost of upgrading or improving ICT in their organisation? 9 marks 3@3m (1+1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Retained earnings/using the profits of the business /re-sell old ICT equipment | 2. Grants/subsidies | 3. Sell shares in the business/bring in a new investor | 4. Bank loan/financing | 5. Leasing option from a technology provider | 6. Crowd funding | 7. Sell assets of the business e.g. land | 8. Cost saving measures",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            33
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "rootDecisions": [
+        {
+          "ref": "C6d",
+          "marks": 9,
+          "paperPhysicalPages": [
+            33
+          ],
+          "schemePhysicalPages": [
+            18
+          ],
+          "headingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "scope": "Three ways to fund business ICT upgrades; preserve eight printed funding sources",
+          "r4": "none"
+        }
+      ],
+      "secondDecisions": [
+        {
+          "sourceAddress": "C6(d)",
+          "marks": 9,
+          "headingCodes": [
+            "business"
+          ],
+          "headingReason": "Finance a business ICT upgrade.",
+          "literalQuestionSpan": "How may a business fund the cost of upgrading or improving ICT in their organisation?",
+          "id": "lcvp-2025-cl-c6d",
+          "conceptId": "may-business-fund-cost-upgrading-or",
+          "headingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "identityStatus": "existing live identity preserved",
+          "fullQuestionContext": "How may a business fund the cost of upgrading or improving ICT in their organisation?",
+          "precedingSourcePages": [
+            31
+          ],
+          "paperPages": [
+            33
+          ],
+          "schemePages": [
+            18
+          ]
+        }
+      ],
+      "secondR4": [
+        {
+          "part": 1,
+          "scope": "partial",
+          "finding": "Options2 Grants/subsidies,4 Bank loan/financing,6 Crowd funding and8 Cost saving measures are labels without describing how funding is obtained or saved. Keep all eight options, including actual mechanisms in1/3/5/7; scope the notice to those unprinted developments, without inventing them.",
+          "askId": "lcvp-2025-cl-c6d",
+          "fixedLine": "The scheme prints no answer for this part.",
+          "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+          "existingFixedNotice": false,
+          "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+        }
+      ],
+      "differences": [
+        {
+          "kind": "R4-scope",
+          "askId": "lcvp-2025-cl-c6d",
+          "root": "none",
+          "second": [
+            {
+              "part": 1,
+              "scope": "partial",
+              "finding": "Options2 Grants/subsidies,4 Bank loan/financing,6 Crowd funding and8 Cost saving measures are labels without describing how funding is obtained or saved. Keep all eight options, including actual mechanisms in1/3/5/7; scope the notice to those unprinted developments, without inventing them.",
+              "askId": "lcvp-2025-cl-c6d",
+              "fixedLine": "The scheme prints no answer for this part.",
+              "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+              "existingFixedNotice": false,
+              "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+            }
+          ]
+        }
+      ],
+      "paperPhysicalPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "originalPaperPages": [
+        {
+          "year": 2025,
+          "kind": "exampapers",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+          "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+          "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+          "physicalPage": 33,
+          "text": "Leaving Certificate Vocational Programme 2025  \n33 \nLink Modules Examination  \n(d) \nHow may a business fund the cost of upgrading or improving ICT in their organisation? \n \n \n(9 marks) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n"
+        }
+      ],
+      "fullSchemePages": [
+        {
+          "year": 2025,
+          "kind": "markingschemes",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+          "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+          "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+          "physicalPage": 18,
+          "text": "17 \n \n(d) \nHow may a business fund the cost of upgrading or improving ICT in their \norganisation?  \n \n \n \n \n \n                                9 marks \n \n \n \n \n \n \n \n \n \n                   3@3m (1+1+1) \n1. Retained earnings/using the profits of the business /re-sell old ICT equipment \n2. Grants/subsidies \n3. Sell shares in the business/bring in a new investor \n4. Bank loan/financing \n5. Leasing option from a technology provider \n6. Crowd funding  \n7. Sell assets of the business e.g. land \n8. Cost saving measures  \n \n             \n \n \n \nQ.7  Trade unions play a vital role in maintaining good industrial relations. \n \n(a)    \n \n \n \n \n \n \n \n                                4 marks \n(i) \nWhat is a trade union? \n \n \n \n                     2 marks (1+1) \n \n  \nA trade union is an organisation of workers who try to improve the pay  \n  \nand/or working conditions of its workers/represent workers in disputes. \n \n(ii) \nName one trade union.  \n \n \n \n                   (2 marks (0/2)) \n1. SIPTU \n2. IMPACT \n3. ASTI \n4. TUI \n5. UNITE \n6. INTO \n7. Etc \n \n(b) \nOutline two advantages to an employee from being a member of a trade union.  \n \n \n \n \n \n \n \n \n \n                             (4 marks) \n \n \n \n \n \n \n \n \n                                     2 @2m (1+1) \n \n1. Trade union negotiate agreements on workers’ pay and conditions \n2. The trade union will represent members during major changes to the workplace \n3. They can provide members with information, advice and support on entitlements \n4. They can provide education facilities and training  \n5. They mediate with employers to resolve disputes \n6. Trade unions can lead to greater solidarity among workers/strength in numbers \n7. Consumer benefits such as discounted insurance/VHI/optical benefits \n \n \n \n"
+        }
+      ],
+      "rootFreezeSha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+      "secondFreezeSha256": "55c463edae2b56ba380d510fd062807e348966745d9801df69d0ed13e4268701",
+      "alreadyQueued": false,
+      "existingPendingReview": null
+    }
+  ]
+}

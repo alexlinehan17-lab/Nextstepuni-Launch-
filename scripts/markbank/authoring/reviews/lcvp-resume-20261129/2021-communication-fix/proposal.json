@@ -1,0 +1,199 @@
+{
+  "preparedAt": "2026-11-29T16:49:15.237879+00:00",
+  "observedMain": "510e3d1ad466bbc4ed2cc49c3321f8674efa3646",
+  "status": "Awaiting coordinator list review under Alex standing live-answer ruling; not applied",
+  "scope": "One row contextNote, adding the omitted scheme word Communication to the existing skill pool. No other text, mark, identity, question, source, filing or model changed.",
+  "before": {
+    "id": "lcvp-2021-cl-a6i",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-1",
+    "conceptId": "a6i",
+    "level": "common",
+    "year": 2021,
+    "section": "A",
+    "questionRef": "2021 CL Section A Q6(i)",
+    "questionText": "Name and explain one skill and one quality that Mark shows in his interview.",
+    "stem": "People are born with qualities but can learn skills.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "skill",
+        "kind": "criterion",
+        "verbatim": "one skill",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "ONE skill, name1 + explanation1; keep the explanation tied to Mark’s interview. Complete original skill pool: Organisation | Planning | Research | Teamwork | Problem solving | Leadership | Ability to work under pressure. | "
+      },
+      {
+        "id": "quality",
+        "kind": "criterion",
+        "verbatim": "one quality",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "ONE quality, name1 + explanation1; both skill and quality are required. Complete original quality pool: Honest | Flexible | Friendly | Hardworking | Patient | Motivated | Takes initiative | Dependable"
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2021 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        6
+      ],
+      "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2021 LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+      "secFileid": "LC462CLP031EV.mov",
+      "attribution": "State Examinations Commission — original 2021 Common Level English audiovisual recording.",
+      "presentationNote": "Watch the original interviewing-for-a-job sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original audiovisual instructions",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  "after": {
+    "id": "lcvp-2021-cl-a6i",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-1",
+    "conceptId": "a6i",
+    "level": "common",
+    "year": 2021,
+    "section": "A",
+    "questionRef": "2021 CL Section A Q6(i)",
+    "questionText": "Name and explain one skill and one quality that Mark shows in his interview.",
+    "stem": "People are born with qualities but can learn skills.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "skill",
+        "kind": "criterion",
+        "verbatim": "one skill",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "ONE skill, name1 + explanation1; keep the explanation tied to Mark’s interview. Complete original skill pool: Communication | Organisation | Planning | Research | Teamwork | Problem solving | Leadership | Ability to work under pressure. | "
+      },
+      {
+        "id": "quality",
+        "kind": "criterion",
+        "verbatim": "one quality",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "ONE quality, name1 + explanation1; both skill and quality are required. Complete original quality pool: Honest | Flexible | Friendly | Hardworking | Patient | Motivated | Takes initiative | Dependable"
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2021 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        6
+      ],
+      "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2021 LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+      "secFileid": "LC462CLP031EV.mov",
+      "attribution": "State Examinations Commission — original 2021 Common Level English audiovisual recording.",
+      "presentationNote": "Watch the original interviewing-for-a-job sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original audiovisual instructions",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  "source": {
+    "path": "paper-trail-corpus/markingschemes/2021/LC462CLP000EV.pdf",
+    "sha256": "3ac15fb1ca2dc4c37401c3f5d9472323c51d07e04e285bd16905469efe37ca98",
+    "pdfPage": 5,
+    "printedPage": 5,
+    "exactAddedText": "Communication",
+    "printedSkills": [
+      "Communication",
+      "Organisation",
+      "Planning",
+      "Research",
+      "Teamwork",
+      "Problem solving",
+      "Leadership",
+      "Ability to work under pressure."
+    ]
+  },
+  "runtimeObservation": {
+    "main": "510e3d1ad466bbc4ed2cc49c3321f8674efa3646",
+    "id": "lcvp-2021-cl-a6i",
+    "totalMarks": 4,
+    "communicationOccurrencesBefore": 0,
+    "method": "Parsed actual origin/main common.ts with Node stripTypeScriptTypes; same missing skill row."
+  },
+  "preservation": {
+    "liveIdUnchanged": true,
+    "conceptIdUnchanged": true,
+    "totalMarksUnchanged": true,
+    "rowMarksUnchanged": true,
+    "onlyChangedField": "rows[skill].contextNote"
+  },
+  "separateBoundaryWork": "The possible 2+2 split of this four-mark card remains in remaining-live-boundaries.json. This text-only fix neither applies nor approves that split.",
+  "visualEvidence": {
+    "contactSheetsInspected": [
+      "source-contacts/paper-01.jpg",
+      "source-contacts/scheme-01.jpg"
+    ],
+    "finding": "Original scheme has eight skill bullets; Communication is the first."
+  }
+}

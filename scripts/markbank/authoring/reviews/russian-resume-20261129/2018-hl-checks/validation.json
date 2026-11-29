@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-11-29T13:55:52.981607+00:00",
+  "base": "66db0ef8b8b0eb50d3a8cbf74caf4354ed4419d3",
+  "sitting": "Russian 2018 Higher",
+  "asksCarded": 39,
+  "cards": 39,
+  "newCards": 0,
+  "changedExistingCards": 2,
+  "unchangedReviewedCards": 37,
+  "allPreviousIdsAndConceptIdsPreserved": true,
+  "otherRussianCardsByteIdentical": true,
+  "selectedCardsExactlyMatchApprovedProposalExceptQaDate": true,
+  "allOtherSubjectCardFilesByteIdentical": true,
+  "selectedCardAtlasPrimaryMismatches": 0,
+  "supersededExclusionsRemoved": 0,
+  "subjectReconciliation": "ledger.json; later approved sittings still to replay",
+  "sourceFilingsProvidedThisSitting": 0,
+  "sourceFilingsProvidedInBatch": 1485,
+  "generatedModel": "Regenerated with the existing single-model generator; existing filings preserved."
+}

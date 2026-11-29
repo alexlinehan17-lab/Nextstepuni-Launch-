@@ -1,0 +1,18 @@
+[
+  {
+    "check": "typecheck-retry",
+    "exitCode": 0
+  },
+  {
+    "check": "typecheck-test-retry",
+    "exitCode": 0
+  },
+  {
+    "check": "build-retry",
+    "exitCode": 0
+  },
+  {
+    "check": "integration-lint",
+    "exitCode": 0
+  }
+]

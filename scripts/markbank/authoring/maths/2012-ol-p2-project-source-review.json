@@ -328,7 +328,7 @@
         61
       ],
       "questionText": "Find the equation of c₁.",
-      "stem": "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram."
+      "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0)."
     },
     {
       "suffix": "4-b",
@@ -345,7 +345,7 @@
         61
       ],
       "questionText": "Show that the point P(−3, 4) is on c₁.",
-      "stem": "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram."
+      "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0)."
     },
     {
       "suffix": "4-c",
@@ -363,7 +363,7 @@
         61
       ],
       "questionText": "The two circles touch at P(−3, 4). P is on the line joining the two centres. Find the equation of c₂.",
-      "stem": "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram."
+      "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0)."
     },
     {
       "suffix": "4-d",
@@ -381,7 +381,7 @@
         61
       ],
       "questionText": "Find the equation of the common tangent at P.",
-      "stem": "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram. The circles touch at P(−3, 4), which lies on the line joining their centres."
+      "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0). The two circles touch at P(−3, 4). P is on the line joining the two centres."
     },
     {
       "suffix": "5-a-i",

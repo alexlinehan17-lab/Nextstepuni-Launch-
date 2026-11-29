@@ -1,0 +1,1668 @@
+{
+  "preparedAt": "2026-11-29T15:13:05.468729+00:00",
+  "scope": "Approved full Russian deck projected after the remaining sitting replays; not an origin/main completion report",
+  "fixedLine": "The scheme prints no answer for this part.",
+  "cardsContainingNotice": 99,
+  "futureSittingReplayRequired": 49,
+  "note": "The notice can apply to only part of a card; any answers and marking guidance actually printed by the scheme remain. Each evidence file and original scheme was found and hashed. No fresh SEC request or recording download was made.",
+  "noSchemeNoticeCards": 0,
+  "noRecordingNoticeCards": 0,
+  "recordingCaveat": "A count of zero notice cards does not verify playback; browser previews deliberately block recording requests.",
+  "cards": [
+    {
+      "id": "ru-2026-hl-gw",
+      "year": 2026,
+      "level": "higher",
+      "questionRef": "2026 HL Section GW Q3",
+      "printedCardMarks": 40,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2026 Higher Level marking scheme, pages 15, 16, 17 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2026-hl.pdf",
+      "schemeSha256": "e56810faf2cb2b34e30216c07b4ff771d1cc6f99b91fb6fcf1d47d045d8265be",
+      "schemePages": [
+        15,
+        16,
+        17
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2026-hl.json",
+      "evidenceSha256": "5b1311bbf870baa96536303edc1c8a5dd5364e476d4b5402d322f31239d6e1e0"
+    },
+    {
+      "id": "ru-2026-hl-se",
+      "year": 2026,
+      "level": "higher",
+      "questionRef": "2026 HL Section SE Q2",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2026 Higher Level marking scheme, pages 13, 14 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2026-hl.pdf",
+      "schemeSha256": "e56810faf2cb2b34e30216c07b4ff771d1cc6f99b91fb6fcf1d47d045d8265be",
+      "schemePages": [
+        13,
+        14
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2026-hl.json",
+      "evidenceSha256": "5b1311bbf870baa96536303edc1c8a5dd5364e476d4b5402d322f31239d6e1e0"
+    },
+    {
+      "id": "ru-2026-ol-ew",
+      "year": 2026,
+      "level": "ordinary",
+      "questionRef": "2026 OL Section EW",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2026 Ordinary Level marking scheme, pages 14, 15 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2026-ol.pdf",
+      "schemeSha256": "7fb47439b0e1322e592da32dc160f2f164a84c8ac4810d02b18e7a17d3d89047",
+      "schemePages": [
+        14,
+        15
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2026-ol.json",
+      "evidenceSha256": "8d10e9aa1bcd6f302b6387d196d91eb3d102945e8b187cc8f31735e405d1a3d7"
+    },
+    {
+      "id": "ru-2026-ol-la2",
+      "year": 2026,
+      "level": "ordinary",
+      "questionRef": "2026 OL Section LA2",
+      "printedCardMarks": 6,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2026 Ordinary Level marking scheme, pages 7 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2026-ol.pdf",
+      "schemeSha256": "7fb47439b0e1322e592da32dc160f2f164a84c8ac4810d02b18e7a17d3d89047",
+      "schemePages": [
+        7
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2026-ol.json",
+      "evidenceSha256": "8d10e9aa1bcd6f302b6387d196d91eb3d102945e8b187cc8f31735e405d1a3d7"
+    },
+    {
+      "id": "ru-2026-ol-sa",
+      "year": 2026,
+      "level": "ordinary",
+      "questionRef": "2026 OL Section SA",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2026 Ordinary Level marking scheme, pages 13 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2026-ol.pdf",
+      "schemeSha256": "7fb47439b0e1322e592da32dc160f2f164a84c8ac4810d02b18e7a17d3d89047",
+      "schemePages": [
+        13
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2026-ol.json",
+      "evidenceSha256": "8d10e9aa1bcd6f302b6387d196d91eb3d102945e8b187cc8f31735e405d1a3d7"
+    },
+    {
+      "id": "ru-2025-hl-gw",
+      "year": 2025,
+      "level": "higher",
+      "questionRef": "2025 HL Section GW Q3",
+      "printedCardMarks": 40,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2025 Higher Level marking scheme, pages 14, 15, 16 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2025-hl.pdf",
+      "schemeSha256": "3c74de1d1d5d35a4e0e9ada2b5e7754446722444003f480a2bd876c90c27a52b",
+      "schemePages": [
+        14,
+        15,
+        16
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2025-hl.json",
+      "evidenceSha256": "729dac3f896a0af03c29d02b26918a88ae3e18f143cbf236ac3a9c34a6f4800b"
+    },
+    {
+      "id": "ru-2025-hl-se",
+      "year": 2025,
+      "level": "higher",
+      "questionRef": "2025 HL Section SE Q2",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2025 Higher Level marking scheme, pages 12, 13 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2025-hl.pdf",
+      "schemeSha256": "3c74de1d1d5d35a4e0e9ada2b5e7754446722444003f480a2bd876c90c27a52b",
+      "schemePages": [
+        12,
+        13
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2025-hl.json",
+      "evidenceSha256": "729dac3f896a0af03c29d02b26918a88ae3e18f143cbf236ac3a9c34a6f4800b"
+    },
+    {
+      "id": "ru-2025-ol-ew",
+      "year": 2025,
+      "level": "ordinary",
+      "questionRef": "2025 OL Section EW",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2025 Ordinary Level marking scheme, pages 14, 15 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2025-ol.pdf",
+      "schemeSha256": "2da580d0bece12bce51802feedb9117cc96d0a28ba5a334d61cd93055f3104d3",
+      "schemePages": [
+        14,
+        15
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2025-ol.json",
+      "evidenceSha256": "6ec0be0014b020e22ae1b8a81b0279d168f6be6c61ed2600bc6e0bff73d5b7f2"
+    },
+    {
+      "id": "ru-2025-ol-la2",
+      "year": 2025,
+      "level": "ordinary",
+      "questionRef": "2025 OL Section LA2",
+      "printedCardMarks": 6,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2025 Ordinary Level marking scheme, pages 7 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2025-ol.pdf",
+      "schemeSha256": "2da580d0bece12bce51802feedb9117cc96d0a28ba5a334d61cd93055f3104d3",
+      "schemePages": [
+        7
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2025-ol.json",
+      "evidenceSha256": "6ec0be0014b020e22ae1b8a81b0279d168f6be6c61ed2600bc6e0bff73d5b7f2"
+    },
+    {
+      "id": "ru-2025-ol-sa",
+      "year": 2025,
+      "level": "ordinary",
+      "questionRef": "2025 OL Section SA",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2025 Ordinary Level marking scheme, pages 13 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2025-ol.pdf",
+      "schemeSha256": "2da580d0bece12bce51802feedb9117cc96d0a28ba5a334d61cd93055f3104d3",
+      "schemePages": [
+        13
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2025-ol.json",
+      "evidenceSha256": "6ec0be0014b020e22ae1b8a81b0279d168f6be6c61ed2600bc6e0bff73d5b7f2"
+    },
+    {
+      "id": "ru-2024-hl-gw",
+      "year": 2024,
+      "level": "higher",
+      "questionRef": "2024 HL Section GW Q3",
+      "printedCardMarks": 40,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2024 Higher Level marking scheme, pages 15, 16, 17 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2024-hl.pdf",
+      "schemeSha256": "3fd5f06ee6dbc78e1ef53bcaa1e1e6f9a6d822c6ee898a69f16ec34cf0aac999",
+      "schemePages": [
+        15,
+        16,
+        17
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2024-hl.json",
+      "evidenceSha256": "4c975b4ec3d1d175908c92166855fdb40a187813349632a641ced18c969792cd"
+    },
+    {
+      "id": "ru-2024-hl-se",
+      "year": 2024,
+      "level": "higher",
+      "questionRef": "2024 HL Section SE Q2",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2024 Higher Level marking scheme, pages 13, 14 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2024-hl.pdf",
+      "schemeSha256": "3fd5f06ee6dbc78e1ef53bcaa1e1e6f9a6d822c6ee898a69f16ec34cf0aac999",
+      "schemePages": [
+        13,
+        14
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2024-hl.json",
+      "evidenceSha256": "4c975b4ec3d1d175908c92166855fdb40a187813349632a641ced18c969792cd"
+    },
+    {
+      "id": "ru-2024-ol-ew",
+      "year": 2024,
+      "level": "ordinary",
+      "questionRef": "2024 OL Section EW",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2024 Ordinary Level marking scheme, pages 13, 14 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2024-ol.pdf",
+      "schemeSha256": "ecba77fed2ef00afe4503bb1d4ed4b5ea0c5803a53727338592764406fbee44a",
+      "schemePages": [
+        13,
+        14
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2024-ol.json",
+      "evidenceSha256": "9f0e9b231d5f5d2537f16d02455cb0bfed487071133ecb738b09ac0cd0932335"
+    },
+    {
+      "id": "ru-2024-ol-la1",
+      "year": 2024,
+      "level": "ordinary",
+      "questionRef": "2024 OL Section LA1",
+      "printedCardMarks": 6,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2024 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2024-ol.pdf",
+      "schemeSha256": "ecba77fed2ef00afe4503bb1d4ed4b5ea0c5803a53727338592764406fbee44a",
+      "schemePages": [
+        5
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2024-ol.json",
+      "evidenceSha256": "9f0e9b231d5f5d2537f16d02455cb0bfed487071133ecb738b09ac0cd0932335"
+    },
+    {
+      "id": "ru-2024-ol-sa",
+      "year": 2024,
+      "level": "ordinary",
+      "questionRef": "2024 OL Section SA",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2024 Ordinary Level marking scheme, pages 12 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2024-ol.pdf",
+      "schemeSha256": "ecba77fed2ef00afe4503bb1d4ed4b5ea0c5803a53727338592764406fbee44a",
+      "schemePages": [
+        12
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2024-ol.json",
+      "evidenceSha256": "9f0e9b231d5f5d2537f16d02455cb0bfed487071133ecb738b09ac0cd0932335"
+    },
+    {
+      "id": "ru-2023-hl-gw",
+      "year": 2023,
+      "level": "higher",
+      "questionRef": "2023 HL Section GW Q3",
+      "printedCardMarks": 40,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2023 Higher Level marking scheme, pages 14, 15, 16 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2023-hl.pdf",
+      "schemeSha256": "63933208c9846387f93bba3f48c13ec4d8821d7f3af1597998bcc8c531d983de",
+      "schemePages": [
+        14,
+        15,
+        16
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2023-hl.json",
+      "evidenceSha256": "2750d43ab6af3a7a0d0316eaec907ab40bd40ec43ec217f6993213f2bb52a924"
+    },
+    {
+      "id": "ru-2023-hl-se",
+      "year": 2023,
+      "level": "higher",
+      "questionRef": "2023 HL Section SE Q2",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2023 Higher Level marking scheme, pages 12, 13 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2023-hl.pdf",
+      "schemeSha256": "63933208c9846387f93bba3f48c13ec4d8821d7f3af1597998bcc8c531d983de",
+      "schemePages": [
+        12,
+        13
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2023-hl.json",
+      "evidenceSha256": "2750d43ab6af3a7a0d0316eaec907ab40bd40ec43ec217f6993213f2bb52a924"
+    },
+    {
+      "id": "ru-2023-ol-ew",
+      "year": 2023,
+      "level": "ordinary",
+      "questionRef": "2023 OL Section EW",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2023 Ordinary Level marking scheme, pages 13, 14 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2023-ol.pdf",
+      "schemeSha256": "da5064b6da1f3906e010bf0ae0610add8100a8b00964149bb6d2ca97593e1b5b",
+      "schemePages": [
+        13,
+        14
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2023-ol.json",
+      "evidenceSha256": "81a7c8646e9ef4686bc1203c4b2949dbe800e16930a3397aed0e2cf92ca022ba"
+    },
+    {
+      "id": "ru-2023-ol-la2",
+      "year": 2023,
+      "level": "ordinary",
+      "questionRef": "2023 OL Section LA2",
+      "printedCardMarks": 6,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2023 Ordinary Level marking scheme, pages 6 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2023-ol.pdf",
+      "schemeSha256": "da5064b6da1f3906e010bf0ae0610add8100a8b00964149bb6d2ca97593e1b5b",
+      "schemePages": [
+        6
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2023-ol.json",
+      "evidenceSha256": "81a7c8646e9ef4686bc1203c4b2949dbe800e16930a3397aed0e2cf92ca022ba"
+    },
+    {
+      "id": "ru-2023-ol-sa",
+      "year": 2023,
+      "level": "ordinary",
+      "questionRef": "2023 OL Section SA",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2023 Ordinary Level marking scheme, pages 12 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2023-ol.pdf",
+      "schemeSha256": "da5064b6da1f3906e010bf0ae0610add8100a8b00964149bb6d2ca97593e1b5b",
+      "schemePages": [
+        12
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2023-ol.json",
+      "evidenceSha256": "81a7c8646e9ef4686bc1203c4b2949dbe800e16930a3397aed0e2cf92ca022ba"
+    },
+    {
+      "id": "ru-2022-hl-gw",
+      "year": 2022,
+      "level": "higher",
+      "questionRef": "2022 HL Section GW Q3",
+      "printedCardMarks": 40,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2022 Higher Level marking scheme, pages 14, 15, 16 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2022-hl.pdf",
+      "schemeSha256": "7f539dcb7b70c18e30b1047e463426bd2715926ddfe16a6daa0a93b995907071",
+      "schemePages": [
+        14,
+        15,
+        16
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2022-hl.json",
+      "evidenceSha256": "807039310d42bb561f077305d97a476c0c2ea90500d8b3a102fccb1474680346"
+    },
+    {
+      "id": "ru-2022-hl-se",
+      "year": 2022,
+      "level": "higher",
+      "questionRef": "2022 HL Section SE Q2",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2022 Higher Level marking scheme, pages 12, 13 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2022-hl.pdf",
+      "schemeSha256": "7f539dcb7b70c18e30b1047e463426bd2715926ddfe16a6daa0a93b995907071",
+      "schemePages": [
+        12,
+        13
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2022-hl.json",
+      "evidenceSha256": "807039310d42bb561f077305d97a476c0c2ea90500d8b3a102fccb1474680346"
+    },
+    {
+      "id": "ru-2022-ol-ew",
+      "year": 2022,
+      "level": "ordinary",
+      "questionRef": "2022 OL Section EW",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2022 Ordinary Level marking scheme, pages 13, 14 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2022-ol.pdf",
+      "schemeSha256": "184ff292e15bf7702b94bdb4e7626d7bfb538bfb948bed4c85ae4efe01df7399",
+      "schemePages": [
+        13,
+        14
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2022-ol.json",
+      "evidenceSha256": "d1fd39e00cf1845914134c428833ed84e858c72187ec1b7e5d55b3f086dd5484"
+    },
+    {
+      "id": "ru-2022-ol-la1",
+      "year": 2022,
+      "level": "ordinary",
+      "questionRef": "2022 OL Section LA1",
+      "printedCardMarks": 6,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2022 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2022-ol.pdf",
+      "schemeSha256": "184ff292e15bf7702b94bdb4e7626d7bfb538bfb948bed4c85ae4efe01df7399",
+      "schemePages": [
+        5
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2022-ol.json",
+      "evidenceSha256": "d1fd39e00cf1845914134c428833ed84e858c72187ec1b7e5d55b3f086dd5484"
+    },
+    {
+      "id": "ru-2022-ol-sa",
+      "year": 2022,
+      "level": "ordinary",
+      "questionRef": "2022 OL Section SA",
+      "printedCardMarks": 15,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2022 Ordinary Level marking scheme, pages 12 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2022-ol.pdf",
+      "schemeSha256": "184ff292e15bf7702b94bdb4e7626d7bfb538bfb948bed4c85ae4efe01df7399",
+      "schemePages": [
+        12
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2022-ol.json",
+      "evidenceSha256": "d1fd39e00cf1845914134c428833ed84e858c72187ec1b7e5d55b3f086dd5484"
+    },
+    {
+      "id": "ru-2021-hl-gw",
+      "year": 2021,
+      "level": "higher",
+      "questionRef": "2021 HL Section GW Q3",
+      "printedCardMarks": 40,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2021 Higher Level marking scheme, pages 16, 17, 18 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2021-hl.pdf",
+      "schemeSha256": "7339c36919457d79424b100fb782372daf99d8c790dbe26ca5d69900779d3b41",
+      "schemePages": [
+        16,
+        17,
+        18
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2021-hl.json",
+      "evidenceSha256": "8b906c47a2ddf8e976e7fb22f76d262995b0e322d24fd1274a46b43a0501b367"
+    },
+    {
+      "id": "ru-2021-hl-se",
+      "year": 2021,
+      "level": "higher",
+      "questionRef": "2021 HL Section SE Q2",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2021 Higher Level marking scheme, pages 13, 14, 15 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2021-hl.pdf",
+      "schemeSha256": "7339c36919457d79424b100fb782372daf99d8c790dbe26ca5d69900779d3b41",
+      "schemePages": [
+        13,
+        14,
+        15
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-2021-hl-sec-20261118/archive-recheck.json",
+      "evidenceSha256": "fbbc9e29088db0ff7cf1e9c20b556e6b693d3e173c2340147127e56fb4741288"
+    },
+    {
+      "id": "ru-2021-ol-ew",
+      "year": 2021,
+      "level": "ordinary",
+      "questionRef": "2021 OL Section EW",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2021 Ordinary Level marking scheme, pages 13, 14 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2021-ol.pdf",
+      "schemeSha256": "2a4833b1c9cda239dac9671a3a9a7a6bbdf2d93d5ab58954e928dc0c49f9bc14",
+      "schemePages": [
+        13,
+        14
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2021-ol.json",
+      "evidenceSha256": "787dc4a357cc9f8d9978ceff080cbacb4e5cc382d5ff2ae5debc6a14d3206c07"
+    },
+    {
+      "id": "ru-2021-ol-la1",
+      "year": 2021,
+      "level": "ordinary",
+      "questionRef": "2021 OL Section LA1",
+      "printedCardMarks": 6,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2021 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2021-ol.pdf",
+      "schemeSha256": "2a4833b1c9cda239dac9671a3a9a7a6bbdf2d93d5ab58954e928dc0c49f9bc14",
+      "schemePages": [
+        5
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2021-ol.json",
+      "evidenceSha256": "787dc4a357cc9f8d9978ceff080cbacb4e5cc382d5ff2ae5debc6a14d3206c07"
+    },
+    {
+      "id": "ru-2021-ol-sa",
+      "year": 2021,
+      "level": "ordinary",
+      "questionRef": "2021 OL Section SA",
+      "printedCardMarks": 15,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2021 Ordinary Level marking scheme, pages 12 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2021-ol.pdf",
+      "schemeSha256": "2a4833b1c9cda239dac9671a3a9a7a6bbdf2d93d5ab58954e928dc0c49f9bc14",
+      "schemePages": [
+        12
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-stale-exclusions-sec-20261119/2021-ol.json",
+      "evidenceSha256": "787dc4a357cc9f8d9978ceff080cbacb4e5cc382d5ff2ae5debc6a14d3206c07"
+    },
+    {
+      "id": "ru-2020-hl-gw",
+      "year": 2020,
+      "level": "higher",
+      "questionRef": "2020 HL Section GW Q3",
+      "printedCardMarks": 40,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2020 Higher Level marking scheme, pages 15, 16 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2020-hl.pdf",
+      "schemeSha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+      "schemePages": [
+        15,
+        16
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/archive-recheck.json",
+      "evidenceSha256": "822e454ee397b4b404038c4393966f467c0aaee204822d4f73952df36d3c5924"
+    },
+    {
+      "id": "ru-2020-hl-se",
+      "year": 2020,
+      "level": "higher",
+      "questionRef": "2020 HL Section SE Q2",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2020 Higher Level marking scheme, pages 12, 13, 14 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2020-hl.pdf",
+      "schemeSha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+      "schemePages": [
+        12,
+        13,
+        14
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/archive-recheck.json",
+      "evidenceSha256": "822e454ee397b4b404038c4393966f467c0aaee204822d4f73952df36d3c5924"
+    },
+    {
+      "id": "ru-2019-hl-ca1",
+      "year": 2019,
+      "level": "higher",
+      "questionRef": "2019 HL Section CA1 Q",
+      "printedCardMarks": 6,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2019 Higher Level marking scheme, pages 6 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2019-hl.pdf",
+      "schemeSha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+      "schemePages": [
+        6
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/archive-recheck.json",
+      "evidenceSha256": "00c201aba3387d5f364956977e02735ad72727b82005bf1fdbc0df753035ff2e"
+    },
+    {
+      "id": "ru-2019-hl-gw",
+      "year": 2019,
+      "level": "higher",
+      "questionRef": "2019 HL Section GW Q3",
+      "printedCardMarks": 40,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2019 Higher Level marking scheme, pages 12, 13 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2019-hl.pdf",
+      "schemeSha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+      "schemePages": [
+        12,
+        13
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/archive-recheck.json",
+      "evidenceSha256": "00c201aba3387d5f364956977e02735ad72727b82005bf1fdbc0df753035ff2e"
+    },
+    {
+      "id": "ru-2019-hl-se",
+      "year": 2019,
+      "level": "higher",
+      "questionRef": "2019 HL Section SE Q2",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2019 Higher Level marking scheme, pages 9, 10, 11 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2019-hl.pdf",
+      "schemeSha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+      "schemePages": [
+        9,
+        10,
+        11
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/archive-recheck.json",
+      "evidenceSha256": "00c201aba3387d5f364956977e02735ad72727b82005bf1fdbc0df753035ff2e"
+    },
+    {
+      "id": "ru-2019-ol-ew",
+      "year": 2019,
+      "level": "ordinary",
+      "questionRef": "2019 OL Section EW",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2019 Ordinary Level marking scheme, pages 9, 10 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2019-ol.pdf",
+      "schemeSha256": "8622b34ca8c3a357141ced0ff917e9ebeea56e3f3783e86f3f1403d5e32a3237",
+      "schemePages": [
+        9,
+        10
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2019-ol.json",
+      "evidenceSha256": "83606ee4f091f43126f2a9663afa1445863c788000d306d34e1a82370eab72f7"
+    },
+    {
+      "id": "ru-2019-ol-la1",
+      "year": 2019,
+      "level": "ordinary",
+      "questionRef": "2019 OL Section LA1",
+      "printedCardMarks": 6,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2019 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2019-ol.pdf",
+      "schemeSha256": "8622b34ca8c3a357141ced0ff917e9ebeea56e3f3783e86f3f1403d5e32a3237",
+      "schemePages": [
+        5
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2019-ol.json",
+      "evidenceSha256": "83606ee4f091f43126f2a9663afa1445863c788000d306d34e1a82370eab72f7"
+    },
+    {
+      "id": "ru-2019-ol-sa",
+      "year": 2019,
+      "level": "ordinary",
+      "questionRef": "2019 OL Section SA",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2019 Ordinary Level marking scheme, pages 9 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2019-ol.pdf",
+      "schemeSha256": "8622b34ca8c3a357141ced0ff917e9ebeea56e3f3783e86f3f1403d5e32a3237",
+      "schemePages": [
+        9
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2019-ol.json",
+      "evidenceSha256": "83606ee4f091f43126f2a9663afa1445863c788000d306d34e1a82370eab72f7"
+    },
+    {
+      "id": "ru-2018-hl-gw",
+      "year": 2018,
+      "level": "higher",
+      "questionRef": "2018 HL Section GW Q3",
+      "printedCardMarks": 40,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2018 Higher Level marking scheme, pages 12, 13, 14 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2018-hl.pdf",
+      "schemeSha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+      "schemePages": [
+        12,
+        13,
+        14
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-2018-hl-sec-20261118/archive-recheck.json",
+      "evidenceSha256": "9f26d094aafc6fabe3cc257cc6622aea5863ba8f1cc7d88eadd5e158d7e0e853"
+    },
+    {
+      "id": "ru-2018-hl-se",
+      "year": 2018,
+      "level": "higher",
+      "questionRef": "2018 HL Section SE Q2",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2018 Higher Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2018-hl.pdf",
+      "schemeSha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+      "schemePages": [
+        10,
+        11
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-2018-hl-sec-20261118/archive-recheck.json",
+      "evidenceSha256": "9f26d094aafc6fabe3cc257cc6622aea5863ba8f1cc7d88eadd5e158d7e0e853"
+    },
+    {
+      "id": "ru-2018-ol-ew",
+      "year": 2018,
+      "level": "ordinary",
+      "questionRef": "2018 OL Section EW",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2018 Ordinary Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2018-ol.pdf",
+      "schemeSha256": "fcb24b1b07dc2d5369a4c27506485b2e0670f79dfdfb68b556efc289fac62bc3",
+      "schemePages": [
+        10,
+        11
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2018-ol.json",
+      "evidenceSha256": "2a20f9a6a4105f925dc0540ca8a0ef8448158a637a4ad3c130d8f384baa06b67"
+    },
+    {
+      "id": "ru-2018-ol-la1",
+      "year": 2018,
+      "level": "ordinary",
+      "questionRef": "2018 OL Section LA1",
+      "printedCardMarks": 6,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2018 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2018-ol.pdf",
+      "schemeSha256": "fcb24b1b07dc2d5369a4c27506485b2e0670f79dfdfb68b556efc289fac62bc3",
+      "schemePages": [
+        4
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2018-ol.json",
+      "evidenceSha256": "2a20f9a6a4105f925dc0540ca8a0ef8448158a637a4ad3c130d8f384baa06b67"
+    },
+    {
+      "id": "ru-2018-ol-sa",
+      "year": 2018,
+      "level": "ordinary",
+      "questionRef": "2018 OL Section SA",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2018 Ordinary Level marking scheme, pages 9 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2018-ol.pdf",
+      "schemeSha256": "fcb24b1b07dc2d5369a4c27506485b2e0670f79dfdfb68b556efc289fac62bc3",
+      "schemePages": [
+        9
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2018-ol.json",
+      "evidenceSha256": "2a20f9a6a4105f925dc0540ca8a0ef8448158a637a4ad3c130d8f384baa06b67"
+    },
+    {
+      "id": "ru-2017-hl-gw",
+      "year": 2017,
+      "level": "higher",
+      "questionRef": "2017 HL Section GW Q3",
+      "printedCardMarks": 40,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2017 Higher Level marking scheme, pages 12, 13, 14 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2017-hl.pdf",
+      "schemeSha256": "4436cf9e87767e3d7092bedbb38ad8818b731d232565d2d0fca1976621e95abd",
+      "schemePages": [
+        12,
+        13,
+        14
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2017-hl.json",
+      "evidenceSha256": "00b23c8b834da3c14629a65cb3cbe2f8c84ad41e2c24d5d05b668de297668cc7"
+    },
+    {
+      "id": "ru-2017-hl-se",
+      "year": 2017,
+      "level": "higher",
+      "questionRef": "2017 HL Section SE Q2",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2017 Higher Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2017-hl.pdf",
+      "schemeSha256": "4436cf9e87767e3d7092bedbb38ad8818b731d232565d2d0fca1976621e95abd",
+      "schemePages": [
+        10,
+        11
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-r4-second-pass-sec-20261119/2017-hl.json",
+      "evidenceSha256": "00b23c8b834da3c14629a65cb3cbe2f8c84ad41e2c24d5d05b668de297668cc7"
+    },
+    {
+      "id": "ru-2017-ol-ew",
+      "year": 2017,
+      "level": "ordinary",
+      "questionRef": "2017 OL Section EW",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2017 Ordinary Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2017-ol.pdf",
+      "schemeSha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+      "schemePages": [
+        10,
+        11
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/archive-recheck.json",
+      "evidenceSha256": "e9ca867de4baa461545a56a7316c3442262a1fee0c3ed5681e7a335507283b55"
+    },
+    {
+      "id": "ru-2017-ol-la1",
+      "year": 2017,
+      "level": "ordinary",
+      "questionRef": "2017 OL Section LA1",
+      "printedCardMarks": 6,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2017 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2017-ol.pdf",
+      "schemeSha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+      "schemePages": [
+        4
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/archive-recheck.json",
+      "evidenceSha256": "e9ca867de4baa461545a56a7316c3442262a1fee0c3ed5681e7a335507283b55"
+    },
+    {
+      "id": "ru-2017-ol-sa",
+      "year": 2017,
+      "level": "ordinary",
+      "questionRef": "2017 OL Section SA",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2017 Ordinary Level marking scheme, pages 9 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2017-ol.pdf",
+      "schemeSha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+      "schemePages": [
+        9
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/archive-recheck.json",
+      "evidenceSha256": "e9ca867de4baa461545a56a7316c3442262a1fee0c3ed5681e7a335507283b55"
+    },
+    {
+      "id": "ru-2016-hl-gw",
+      "year": 2016,
+      "level": "higher",
+      "questionRef": "2016 HL Section GW Q3",
+      "printedCardMarks": 40,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2016 Higher Level marking scheme, pages 12, 13, 14 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2016-hl.pdf",
+      "schemeSha256": "ec7771b35c2c806b9e0f2cc8a35626cd3a8e85a9c991afc8089f4319decc19e4",
+      "schemePages": [
+        12,
+        13,
+        14
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2016-hl.json",
+      "evidenceSha256": "fb6628ba8fddc2f67d2144683f51f75372ddce4ea9fcba34c7b9e603c8463ef0"
+    },
+    {
+      "id": "ru-2016-ol-ew",
+      "year": 2016,
+      "level": "ordinary",
+      "questionRef": "2016 OL Section EW",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2016 Ordinary Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2016-ol.pdf",
+      "schemeSha256": "4242b1be879b2ff9973f75aabf3135478afe1e59b098d2c694ff581d1ce84616",
+      "schemePages": [
+        10,
+        11
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2016-ol.json",
+      "evidenceSha256": "4a5253d3828066842493647a414ea09014afc0ebefedeace17cf7c215ededf6f"
+    },
+    {
+      "id": "ru-2016-ol-sa",
+      "year": 2016,
+      "level": "ordinary",
+      "questionRef": "2016 OL Section SA",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": false,
+      "schemeCitation": "SEC Russian 2016 Ordinary Level marking scheme, pages 9 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2016-ol.pdf",
+      "schemeSha256": "4242b1be879b2ff9973f75aabf3135478afe1e59b098d2c694ff581d1ce84616",
+      "schemePages": [
+        9
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2016-ol.json",
+      "evidenceSha256": "4a5253d3828066842493647a414ea09014afc0ebefedeace17cf7c215ededf6f"
+    },
+    {
+      "id": "ru-2015-hl-gw",
+      "year": 2015,
+      "level": "higher",
+      "questionRef": "2015 HL Section GW Q3",
+      "printedCardMarks": 40,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2015 Higher Level marking scheme, pages 13, 14 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2015-hl.pdf",
+      "schemeSha256": "210b81b664cfac3107aed4c750d839c70c82777d40b92c805f7f5db60d1c730c",
+      "schemePages": [
+        13,
+        14
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2015-hl.json",
+      "evidenceSha256": "d3250dd5fc02c16148285876e9b42f4e35ed450661ccf76814a5d19291c6302a"
+    },
+    {
+      "id": "ru-2015-hl-se",
+      "year": 2015,
+      "level": "higher",
+      "questionRef": "2015 HL Section SE Q2",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2015 Higher Level marking scheme, pages 11, 12 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2015-hl.pdf",
+      "schemeSha256": "210b81b664cfac3107aed4c750d839c70c82777d40b92c805f7f5db60d1c730c",
+      "schemePages": [
+        11,
+        12
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2015-hl.json",
+      "evidenceSha256": "d3250dd5fc02c16148285876e9b42f4e35ed450661ccf76814a5d19291c6302a"
+    },
+    {
+      "id": "ru-2015-ol-ew",
+      "year": 2015,
+      "level": "ordinary",
+      "questionRef": "2015 OL Section EW",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2015 Ordinary Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2015-ol.pdf",
+      "schemeSha256": "6dab67571e6bf05778257e96590973615860ba212d718eb19742c73cfdf5ef88",
+      "schemePages": [
+        10,
+        11
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2015-ol.json",
+      "evidenceSha256": "99f202a44ee10cddcd0d361ac153a0535dc5189c41938aa308b8424b4bf8f003"
+    },
+    {
+      "id": "ru-2015-ol-la1",
+      "year": 2015,
+      "level": "ordinary",
+      "questionRef": "2015 OL Section LA1",
+      "printedCardMarks": 6,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2015 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2015-ol.pdf",
+      "schemeSha256": "6dab67571e6bf05778257e96590973615860ba212d718eb19742c73cfdf5ef88",
+      "schemePages": [
+        4
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2015-ol.json",
+      "evidenceSha256": "99f202a44ee10cddcd0d361ac153a0535dc5189c41938aa308b8424b4bf8f003"
+    },
+    {
+      "id": "ru-2015-ol-sa",
+      "year": 2015,
+      "level": "ordinary",
+      "questionRef": "2015 OL Section SA",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2015 Ordinary Level marking scheme, pages 9 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2015-ol.pdf",
+      "schemeSha256": "6dab67571e6bf05778257e96590973615860ba212d718eb19742c73cfdf5ef88",
+      "schemePages": [
+        9
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2015-ol.json",
+      "evidenceSha256": "99f202a44ee10cddcd0d361ac153a0535dc5189c41938aa308b8424b4bf8f003"
+    },
+    {
+      "id": "ru-2014-hl-ca1",
+      "year": 2014,
+      "level": "higher",
+      "questionRef": "2014 HL Section CA1 Q",
+      "printedCardMarks": 6,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2014 Higher Level marking scheme, pages 5 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2014-hl.pdf",
+      "schemeSha256": "fb5cfc36f2f64fc1a8fc068bbad392ff99eb2ff5792c37267dfcabc0d0ad1f48",
+      "schemePages": [
+        5
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2014-hl.json",
+      "evidenceSha256": "61a70ab5c2b9071392316a3933dedc2656e3c2315baf2eb917b50f80cc98c5e4"
+    },
+    {
+      "id": "ru-2014-hl-gw",
+      "year": 2014,
+      "level": "higher",
+      "questionRef": "2014 HL Section GW Q3",
+      "printedCardMarks": 40,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2014 Higher Level marking scheme, pages 12, 13, 14 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2014-hl.pdf",
+      "schemeSha256": "fb5cfc36f2f64fc1a8fc068bbad392ff99eb2ff5792c37267dfcabc0d0ad1f48",
+      "schemePages": [
+        12,
+        13,
+        14
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2014-hl.json",
+      "evidenceSha256": "f59e4994367f4f6768eb9d6724579ceafa2880b1144ba342afff202b5948c00b"
+    },
+    {
+      "id": "ru-2014-hl-se",
+      "year": 2014,
+      "level": "higher",
+      "questionRef": "2014 HL Section SE Q2",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2014 Higher Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2014-hl.pdf",
+      "schemeSha256": "fb5cfc36f2f64fc1a8fc068bbad392ff99eb2ff5792c37267dfcabc0d0ad1f48",
+      "schemePages": [
+        10,
+        11
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2014-hl.json",
+      "evidenceSha256": "f59e4994367f4f6768eb9d6724579ceafa2880b1144ba342afff202b5948c00b"
+    },
+    {
+      "id": "ru-2014-ol-ew",
+      "year": 2014,
+      "level": "ordinary",
+      "questionRef": "2014 OL Section EW",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2014 Ordinary Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2014-ol.pdf",
+      "schemeSha256": "b3186b37ad28e970e617c4c9fc3710628400da21c59a2dd18e51f444799e2d3c",
+      "schemePages": [
+        10,
+        11
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2014-ol.json",
+      "evidenceSha256": "0c9e8df62628cf220e311835b173bd7329ba5e4966b398336ba60bc11fc159a9"
+    },
+    {
+      "id": "ru-2014-ol-la1",
+      "year": 2014,
+      "level": "ordinary",
+      "questionRef": "2014 OL Section LA1",
+      "printedCardMarks": 6,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2014 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2014-ol.pdf",
+      "schemeSha256": "b3186b37ad28e970e617c4c9fc3710628400da21c59a2dd18e51f444799e2d3c",
+      "schemePages": [
+        4
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2014-ol.json",
+      "evidenceSha256": "0c9e8df62628cf220e311835b173bd7329ba5e4966b398336ba60bc11fc159a9"
+    },
+    {
+      "id": "ru-2014-ol-sa",
+      "year": 2014,
+      "level": "ordinary",
+      "questionRef": "2014 OL Section SA",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2014 Ordinary Level marking scheme, pages 9 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2014-ol.pdf",
+      "schemeSha256": "b3186b37ad28e970e617c4c9fc3710628400da21c59a2dd18e51f444799e2d3c",
+      "schemePages": [
+        9
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-older-sec-20261119/2014-ol.json",
+      "evidenceSha256": "0c9e8df62628cf220e311835b173bd7329ba5e4966b398336ba60bc11fc159a9"
+    },
+    {
+      "id": "ru-2013-hl-ca1",
+      "year": 2013,
+      "level": "higher",
+      "questionRef": "2013 HL Section CA1",
+      "printedCardMarks": 8,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2013 Higher Level marking scheme, pages 5 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2013-hl.pdf",
+      "schemeSha256": "b14c59425b38ee71743c5b59b119baad4071759692f069d143abc421b5ac4b6d",
+      "schemePages": [
+        5
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-hl.json",
+      "evidenceSha256": "8ac7ce69efe840fb2523650d8c577694ff0e77c48fab8b4e01c1afbb47b560e9"
+    },
+    {
+      "id": "ru-2013-hl-gw",
+      "year": 2013,
+      "level": "higher",
+      "questionRef": "2013 HL Section GW Q3",
+      "printedCardMarks": 40,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2013 Higher Level marking scheme, pages 12, 13 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2013-hl.pdf",
+      "schemeSha256": "b14c59425b38ee71743c5b59b119baad4071759692f069d143abc421b5ac4b6d",
+      "schemePages": [
+        12,
+        13
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-hl.json",
+      "evidenceSha256": "8ac7ce69efe840fb2523650d8c577694ff0e77c48fab8b4e01c1afbb47b560e9"
+    },
+    {
+      "id": "ru-2013-hl-se",
+      "year": 2013,
+      "level": "higher",
+      "questionRef": "2013 HL Section SE Q2",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2013 Higher Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2013-hl.pdf",
+      "schemeSha256": "b14c59425b38ee71743c5b59b119baad4071759692f069d143abc421b5ac4b6d",
+      "schemePages": [
+        10,
+        11
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-hl.json",
+      "evidenceSha256": "8ac7ce69efe840fb2523650d8c577694ff0e77c48fab8b4e01c1afbb47b560e9"
+    },
+    {
+      "id": "ru-2013-ol-ew",
+      "year": 2013,
+      "level": "ordinary",
+      "questionRef": "2013 OL Section EW",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2013 Ordinary Level marking scheme, pages 11, 12 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2013-ol.pdf",
+      "schemeSha256": "0aafd6dfe0224a50fd53f45934ebb0e32e9241b05ba51c2854e8b712a792a0be",
+      "schemePages": [
+        11,
+        12
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-ol.json",
+      "evidenceSha256": "016b60a5e33bf90ec3ff786981f2fcd4b4d21036047e9f586bb9ec815ce7b3bb"
+    },
+    {
+      "id": "ru-2013-ol-ir1-iii",
+      "year": 2013,
+      "level": "ordinary",
+      "questionRef": "2013 OL Section IR1 Q(iii)",
+      "printedCardMarks": 8,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2013 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2013-ol.pdf",
+      "schemeSha256": "0aafd6dfe0224a50fd53f45934ebb0e32e9241b05ba51c2854e8b712a792a0be",
+      "schemePages": [
+        5
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-ol.json",
+      "evidenceSha256": "016b60a5e33bf90ec3ff786981f2fcd4b4d21036047e9f586bb9ec815ce7b3bb"
+    },
+    {
+      "id": "ru-2013-ol-la1",
+      "year": 2013,
+      "level": "ordinary",
+      "questionRef": "2013 OL Section LA1",
+      "printedCardMarks": 6,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2013 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2013-ol.pdf",
+      "schemeSha256": "0aafd6dfe0224a50fd53f45934ebb0e32e9241b05ba51c2854e8b712a792a0be",
+      "schemePages": [
+        5
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-ol.json",
+      "evidenceSha256": "016b60a5e33bf90ec3ff786981f2fcd4b4d21036047e9f586bb9ec815ce7b3bb"
+    },
+    {
+      "id": "ru-2013-ol-sa",
+      "year": 2013,
+      "level": "ordinary",
+      "questionRef": "2013 OL Section SA",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2013 Ordinary Level marking scheme, pages 9, 10 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2013-ol.pdf",
+      "schemeSha256": "0aafd6dfe0224a50fd53f45934ebb0e32e9241b05ba51c2854e8b712a792a0be",
+      "schemePages": [
+        9,
+        10
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2013-ol.json",
+      "evidenceSha256": "016b60a5e33bf90ec3ff786981f2fcd4b4d21036047e9f586bb9ec815ce7b3bb"
+    },
+    {
+      "id": "ru-2012-hl-ca1",
+      "year": 2012,
+      "level": "higher",
+      "questionRef": "2012 HL Section CA1 Q",
+      "printedCardMarks": 4,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2012 Higher Level marking scheme, pages 7, 8 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2012-hl.pdf",
+      "schemeSha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe",
+      "schemePages": [
+        7,
+        8
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-hl.json",
+      "evidenceSha256": "8749885595c5cc2c6073cabec4c32b34a16f79b2c6cfb442df71c9d70aa7226a"
+    },
+    {
+      "id": "ru-2012-hl-gw",
+      "year": 2012,
+      "level": "higher",
+      "questionRef": "2012 HL Section GW Q3",
+      "printedCardMarks": 40,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2012 Higher Level marking scheme, pages 16, 17, 18, 19 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2012-hl.pdf",
+      "schemeSha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe",
+      "schemePages": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-hl.json",
+      "evidenceSha256": "8749885595c5cc2c6073cabec4c32b34a16f79b2c6cfb442df71c9d70aa7226a"
+    },
+    {
+      "id": "ru-2012-hl-la1",
+      "year": 2012,
+      "level": "higher",
+      "questionRef": "2012 HL Section LA1 Q(i)",
+      "printedCardMarks": 2,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2012 Higher Level marking scheme, pages 7 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2012-hl.pdf",
+      "schemeSha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe",
+      "schemePages": [
+        7
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-language-splits-20261119/2012-hl.json",
+      "evidenceSha256": "e544028ddd6c081f27a40d55fd6ff25cfa3f3f22f123e8037eaafb823a0ae218"
+    },
+    {
+      "id": "ru-2012-hl-la1-ii",
+      "year": 2012,
+      "level": "higher",
+      "questionRef": "2012 HL Section LA1 Q(ii)",
+      "printedCardMarks": 2,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2012 Higher Level marking scheme, pages 7 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2012-hl.pdf",
+      "schemeSha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe",
+      "schemePages": [
+        7
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-language-splits-20261119/2012-hl.json",
+      "evidenceSha256": "e544028ddd6c081f27a40d55fd6ff25cfa3f3f22f123e8037eaafb823a0ae218"
+    },
+    {
+      "id": "ru-2012-hl-la1-iii",
+      "year": 2012,
+      "level": "higher",
+      "questionRef": "2012 HL Section LA1 Q(iii)",
+      "printedCardMarks": 2,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2012 Higher Level marking scheme, pages 7 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2012-hl.pdf",
+      "schemeSha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe",
+      "schemePages": [
+        7
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-language-splits-20261119/2012-hl.json",
+      "evidenceSha256": "e544028ddd6c081f27a40d55fd6ff25cfa3f3f22f123e8037eaafb823a0ae218"
+    },
+    {
+      "id": "ru-2012-hl-la2-1",
+      "year": 2012,
+      "level": "higher",
+      "questionRef": "2012 HL Section LA2 Q1",
+      "printedCardMarks": 5,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2012 Higher Level marking scheme, pages 10 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2012-hl.pdf",
+      "schemeSha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe",
+      "schemePages": [
+        10
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-hl.json",
+      "evidenceSha256": "8749885595c5cc2c6073cabec4c32b34a16f79b2c6cfb442df71c9d70aa7226a"
+    },
+    {
+      "id": "ru-2012-hl-se",
+      "year": 2012,
+      "level": "higher",
+      "questionRef": "2012 HL Section SE Q2",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2012 Higher Level marking scheme, pages 14, 15 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2012-hl.pdf",
+      "schemeSha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe",
+      "schemePages": [
+        14,
+        15
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-hl.json",
+      "evidenceSha256": "8749885595c5cc2c6073cabec4c32b34a16f79b2c6cfb442df71c9d70aa7226a"
+    },
+    {
+      "id": "ru-2012-ol-ew",
+      "year": 2012,
+      "level": "ordinary",
+      "questionRef": "2012 OL Section EW",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2012-ol.pdf",
+      "schemeSha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071",
+      "schemePages": [
+        10,
+        11
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-ol.json",
+      "evidenceSha256": "562eafa27891ae17d60ea02683fe1b8ec58b044c79753ce5f63e352845099b79"
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-a",
+      "year": 2012,
+      "level": "ordinary",
+      "questionRef": "2012 OL Section IR1 Q(iv)(a)",
+      "printedCardMarks": 13,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2012-ol.pdf",
+      "schemeSha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071",
+      "schemePages": [
+        4
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-ol.json",
+      "evidenceSha256": "562eafa27891ae17d60ea02683fe1b8ec58b044c79753ce5f63e352845099b79"
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-b",
+      "year": 2012,
+      "level": "ordinary",
+      "questionRef": "2012 OL Section IR1 Q(iv)(b)",
+      "printedCardMarks": 8,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2012-ol.pdf",
+      "schemeSha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071",
+      "schemePages": [
+        4
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-ol.json",
+      "evidenceSha256": "562eafa27891ae17d60ea02683fe1b8ec58b044c79753ce5f63e352845099b79"
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-c",
+      "year": 2012,
+      "level": "ordinary",
+      "questionRef": "2012 OL Section IR1 Q(iv)(c)",
+      "printedCardMarks": 4,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2012-ol.pdf",
+      "schemeSha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071",
+      "schemePages": [
+        4
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-ol.json",
+      "evidenceSha256": "562eafa27891ae17d60ea02683fe1b8ec58b044c79753ce5f63e352845099b79"
+    },
+    {
+      "id": "ru-2012-ol-ir1-iv-d",
+      "year": 2012,
+      "level": "ordinary",
+      "questionRef": "2012 OL Section IR1 Q(iv)(d)",
+      "printedCardMarks": 2,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2012-ol.pdf",
+      "schemeSha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071",
+      "schemePages": [
+        4
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-ol.json",
+      "evidenceSha256": "562eafa27891ae17d60ea02683fe1b8ec58b044c79753ce5f63e352845099b79"
+    },
+    {
+      "id": "ru-2012-ol-la2",
+      "year": 2012,
+      "level": "ordinary",
+      "questionRef": "2012 OL Section LA2",
+      "printedCardMarks": 5,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2012-ol.pdf",
+      "schemeSha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071",
+      "schemePages": [
+        5
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-ol.json",
+      "evidenceSha256": "562eafa27891ae17d60ea02683fe1b8ec58b044c79753ce5f63e352845099b79"
+    },
+    {
+      "id": "ru-2012-ol-sa",
+      "year": 2012,
+      "level": "ordinary",
+      "questionRef": "2012 OL Section SA",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2012 Ordinary Level marking scheme, pages 9 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2012-ol.pdf",
+      "schemeSha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071",
+      "schemePages": [
+        9
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2012-ol.json",
+      "evidenceSha256": "562eafa27891ae17d60ea02683fe1b8ec58b044c79753ce5f63e352845099b79"
+    },
+    {
+      "id": "ru-2011-hl-se",
+      "year": 2011,
+      "level": "higher",
+      "questionRef": "2011 HL Section SE Q2",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2011 Higher Level marking scheme, pages 13, 14 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2011-hl.pdf",
+      "schemeSha256": "0e0ba4dc7e9bffee7675b899d8380ed4102c50d5c0c84ffb7decf39362e5979e",
+      "schemePages": [
+        13,
+        14
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2011-hl.json",
+      "evidenceSha256": "0bbdc9e252df242ddede076c8177adba53a2806ea96891643fac7f38c1dff7a6"
+    },
+    {
+      "id": "ru-2011-ol-ew",
+      "year": 2011,
+      "level": "ordinary",
+      "questionRef": "2011 OL Section EW",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2011 Ordinary Level marking scheme, pages 10, 11 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2011-ol.pdf",
+      "schemeSha256": "e4160e18369177d720c75bfba145a13289b352affa583db0881a37b058df1716",
+      "schemePages": [
+        10,
+        11
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2011-ol.json",
+      "evidenceSha256": "76918e1f4aacdcb36898c4ad22e76b4458ce98f04334b89630656a0bf38faaac"
+    },
+    {
+      "id": "ru-2011-ol-la2",
+      "year": 2011,
+      "level": "ordinary",
+      "questionRef": "2011 OL Section LA2",
+      "printedCardMarks": 8,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2011 Ordinary Level marking scheme, pages 5 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2011-ol.pdf",
+      "schemeSha256": "e4160e18369177d720c75bfba145a13289b352affa583db0881a37b058df1716",
+      "schemePages": [
+        5
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2011-ol.json",
+      "evidenceSha256": "76918e1f4aacdcb36898c4ad22e76b4458ce98f04334b89630656a0bf38faaac"
+    },
+    {
+      "id": "ru-2011-ol-sa",
+      "year": 2011,
+      "level": "ordinary",
+      "questionRef": "2011 OL Section SA",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2011 Ordinary Level marking scheme, pages 9 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2011-ol.pdf",
+      "schemeSha256": "e4160e18369177d720c75bfba145a13289b352affa583db0881a37b058df1716",
+      "schemePages": [
+        9
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2011-ol.json",
+      "evidenceSha256": "76918e1f4aacdcb36898c4ad22e76b4458ce98f04334b89630656a0bf38faaac"
+    },
+    {
+      "id": "ru-2010-hl-gw",
+      "year": 2010,
+      "level": "higher",
+      "questionRef": "2010 HL Section GW Q3",
+      "printedCardMarks": 40,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2010 Higher Level marking scheme, pages 13, 14, 15 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "schemePages": [
+        13,
+        14,
+        15
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2010-hl.json",
+      "evidenceSha256": "a75cec4758324d8b6f98c4eed00ae62875c73c82bc1c11fe5d7aafdb39626a02"
+    },
+    {
+      "id": "ru-2010-hl-l1-1-i",
+      "year": 2010,
+      "level": "higher",
+      "questionRef": "2010 HL Section L1 Q1(i)",
+      "printedCardMarks": 4,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2010 Higher Level marking scheme, pages 16 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "schemePages": [
+        16
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2010-hl.json",
+      "evidenceSha256": "a75cec4758324d8b6f98c4eed00ae62875c73c82bc1c11fe5d7aafdb39626a02"
+    },
+    {
+      "id": "ru-2010-hl-la1",
+      "year": 2010,
+      "level": "higher",
+      "questionRef": "2010 HL Section LA1 Q1(i)",
+      "printedCardMarks": 2,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2010 Higher Level marking scheme, pages 5, 6 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "schemePages": [
+        5,
+        6
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-language-splits-20261119/2010-hl.json",
+      "evidenceSha256": "84fb09720b72e45a822e871f871a9d513a573908fea8fb5c52b660ad7cfcdbc9"
+    },
+    {
+      "id": "ru-2010-hl-la1-1-ii",
+      "year": 2010,
+      "level": "higher",
+      "questionRef": "2010 HL Section LA1 Q1(ii)",
+      "printedCardMarks": 2,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2010 Higher Level marking scheme, pages 5, 6 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "schemePages": [
+        5,
+        6
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-language-splits-20261119/2010-hl.json",
+      "evidenceSha256": "84fb09720b72e45a822e871f871a9d513a573908fea8fb5c52b660ad7cfcdbc9"
+    },
+    {
+      "id": "ru-2010-hl-la1-2-i",
+      "year": 2010,
+      "level": "higher",
+      "questionRef": "2010 HL Section LA1 Q2(i)",
+      "printedCardMarks": 2,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2010 Higher Level marking scheme, pages 5, 6 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "schemePages": [
+        5,
+        6
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-language-splits-20261119/2010-hl.json",
+      "evidenceSha256": "84fb09720b72e45a822e871f871a9d513a573908fea8fb5c52b660ad7cfcdbc9"
+    },
+    {
+      "id": "ru-2010-hl-la1-2-ii",
+      "year": 2010,
+      "level": "higher",
+      "questionRef": "2010 HL Section LA1 Q2(ii)",
+      "printedCardMarks": 2,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2010 Higher Level marking scheme, pages 5, 6 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "schemePages": [
+        5,
+        6
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-language-splits-20261119/2010-hl.json",
+      "evidenceSha256": "84fb09720b72e45a822e871f871a9d513a573908fea8fb5c52b660ad7cfcdbc9"
+    },
+    {
+      "id": "ru-2010-hl-la1-3",
+      "year": 2010,
+      "level": "higher",
+      "questionRef": "2010 HL Section LA1 Q3",
+      "printedCardMarks": 2,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2010 Higher Level marking scheme, pages 5, 6 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "schemePages": [
+        5,
+        6
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-language-splits-20261119/2010-hl.json",
+      "evidenceSha256": "84fb09720b72e45a822e871f871a9d513a573908fea8fb5c52b660ad7cfcdbc9"
+    },
+    {
+      "id": "ru-2010-hl-la1-4",
+      "year": 2010,
+      "level": "higher",
+      "questionRef": "2010 HL Section LA1 Q4",
+      "printedCardMarks": 2,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2010 Higher Level marking scheme, pages 5, 6 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "schemePages": [
+        5,
+        6
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-language-splits-20261119/2010-hl.json",
+      "evidenceSha256": "84fb09720b72e45a822e871f871a9d513a573908fea8fb5c52b660ad7cfcdbc9"
+    },
+    {
+      "id": "ru-2010-hl-se",
+      "year": 2010,
+      "level": "higher",
+      "questionRef": "2010 HL Section SE Q2",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2010 Higher Level marking scheme, pages 11, 12 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2010-hl.pdf",
+      "schemeSha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c",
+      "schemePages": [
+        11,
+        12
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2010-hl.json",
+      "evidenceSha256": "a75cec4758324d8b6f98c4eed00ae62875c73c82bc1c11fe5d7aafdb39626a02"
+    },
+    {
+      "id": "ru-2010-ol-ew",
+      "year": 2010,
+      "level": "ordinary",
+      "questionRef": "2010 OL Section EW",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2010 Ordinary Level marking scheme, pages 10 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2010-ol.pdf",
+      "schemeSha256": "a9fa632484624a15aab956313b463260948d60ae1deaeb4f6344ef4dff2da67e",
+      "schemePages": [
+        10
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2010-ol.json",
+      "evidenceSha256": "ac9f91177ad6b57be17d26e0c24014a577fae023aad28f5534e54eba2c06715d"
+    },
+    {
+      "id": "ru-2010-ol-la1",
+      "year": 2010,
+      "level": "ordinary",
+      "questionRef": "2010 OL Section LA1",
+      "printedCardMarks": 4,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2010 Ordinary Level marking scheme, pages 4 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2010-ol.pdf",
+      "schemeSha256": "a9fa632484624a15aab956313b463260948d60ae1deaeb4f6344ef4dff2da67e",
+      "schemePages": [
+        4
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2010-ol.json",
+      "evidenceSha256": "ac9f91177ad6b57be17d26e0c24014a577fae023aad28f5534e54eba2c06715d"
+    },
+    {
+      "id": "ru-2010-ol-sa",
+      "year": 2010,
+      "level": "ordinary",
+      "questionRef": "2010 OL Section SA",
+      "printedCardMarks": 30,
+      "futureSittingReplayRequired": true,
+      "schemeCitation": "SEC Russian 2010 Ordinary Level marking scheme, pages 9 — © State Examinations Commission.",
+      "schemePath": "examiner-reports/russian/schemes/2010-ol.pdf",
+      "schemeSha256": "a9fa632484624a15aab956313b463260948d60ae1deaeb4f6344ef4dff2da67e",
+      "schemePages": [
+        9
+      ],
+      "evidenceInRepository": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r4-final-sec-20261119/2010-ol.json",
+      "evidenceSha256": "ac9f91177ad6b57be17d26e0c24014a577fae023aad28f5534e54eba2c06715d"
+    }
+  ]
+}

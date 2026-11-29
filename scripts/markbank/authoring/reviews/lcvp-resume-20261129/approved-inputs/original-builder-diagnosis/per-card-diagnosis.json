@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "lcvp-2025-cl-c2d-2",
+    "beforeId": "lcvp-2025-cl-c2d",
+    "retainsExistingLiveId": false,
+    "packet": "2026-11-19-lcvp-ten-agreed-corrections",
+    "originalApprovedCardSha256": "7c0056aa426b939077396cabea99fe78918c62102e2d09b10260fc68535b6193",
+    "marks": 3,
+    "questionRef": "2025 CL Section C Q2(d) — Reasons for choosing those sources",
+    "builderDropReason": "invalid criterion row parts",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2025,
+      "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+      "pages": 20
+    },
+    "schemePhysicalPages": [
+      11
+    ],
+    "cause": "Singleton parts arrays fail minimum length2; every other numeric/id/step condition passes subject to pure check.",
+    "criterionRows": [
+      {
+        "rowId": "profile-1",
+        "partId": "component-3",
+        "rowLabel": "Reason",
+        "partLabel": "Reason",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-2",
+        "partId": "component-3",
+        "rowLabel": "Reason",
+        "partLabel": "Reason",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-3",
+        "partId": "component-3",
+        "rowLabel": "Reason",
+        "partLabel": "Reason",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      }
+    ],
+    "remedyClass": "Shared standard decision if exact approved payload/control structure must be preserved; data flattening is a user-facing representation change requiring explicit review.",
+    "preferredRemedy": "Coordinator consider allowing one-or-more criterion parts consistently in builder and rowPartsReconcile; keep approved JSON and actual component controls unchanged.",
+    "alternative": "Remove singleton parts and keep parent row/marks/steps. For two B3(i) cards retain type/example as literal context text. This changes UI layout and claim keys and is NOT only schema normalization.",
+    "draftSha256": "a1f9c67ea7b4cef3989ff0588843a59326007f0eecf7df148f69dcb0ad5fc706"
+  },
+  {
+    "id": "lcvp-2025-cl-c4d",
+    "beforeId": "lcvp-2025-cl-c4d",
+    "retainsExistingLiveId": true,
+    "packet": "2026-11-19-lcvp-ten-agreed-corrections",
+    "originalApprovedCardSha256": "1cee208ada3e7a51a7dcaadf556258ebe0545e82af63f27c6c04b0309c27296f",
+    "marks": 3,
+    "questionRef": "2025 CL Section C Q4(d) — Describe challenges facing the visited business",
+    "builderDropReason": "invalid criterion row parts",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2025,
+      "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+      "pages": 20
+    },
+    "schemePhysicalPages": [
+      14
+    ],
+    "cause": "Singleton parts arrays fail minimum length2; every other numeric/id/step condition passes subject to pure check.",
+    "criterionRows": [
+      {
+        "rowId": "profile-1",
+        "partId": "component-1",
+        "rowLabel": "Challenge description",
+        "partLabel": "Challenge description",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-2",
+        "partId": "component-1",
+        "rowLabel": "Challenge description",
+        "partLabel": "Challenge description",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-3",
+        "partId": "component-1",
+        "rowLabel": "Challenge description",
+        "partLabel": "Challenge description",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      }
+    ],
+    "remedyClass": "Shared standard decision if exact approved payload/control structure must be preserved; data flattening is a user-facing representation change requiring explicit review.",
+    "preferredRemedy": "Coordinator consider allowing one-or-more criterion parts consistently in builder and rowPartsReconcile; keep approved JSON and actual component controls unchanged.",
+    "alternative": "Remove singleton parts and keep parent row/marks/steps. For two B3(i) cards retain type/example as literal context text. This changes UI layout and claim keys and is NOT only schema normalization.",
+    "draftSha256": "32b25bcc31e90d74eebb65ba7abffec6d47b41c2bffea4426df97b7eec8ac638"
+  },
+  {
+    "id": "lcvp-2025-cl-c4d-2",
+    "beforeId": "lcvp-2025-cl-c4d",
+    "retainsExistingLiveId": false,
+    "packet": "2026-11-19-lcvp-ten-agreed-corrections",
+    "originalApprovedCardSha256": "3e5922d91b426f57e0dc36e4b4d6dd9ce2b53ce286709a2c943c281ee41f6999",
+    "marks": 6,
+    "questionRef": "2025 CL Section C Q4(d) — Ways to overcome those challenges",
+    "builderDropReason": "invalid criterion row parts",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2025,
+      "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+      "pages": 20
+    },
+    "schemePhysicalPages": [
+      14
+    ],
+    "cause": "Singleton parts arrays fail minimum length2; every other numeric/id/step condition passes subject to pure check.",
+    "criterionRows": [
+      {
+        "rowId": "profile-1",
+        "partId": "component-2",
+        "rowLabel": "Way(s) to overcome",
+        "partLabel": "Way(s) to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-2",
+        "partId": "component-2",
+        "rowLabel": "Way(s) to overcome",
+        "partLabel": "Way(s) to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-3",
+        "partId": "component-2",
+        "rowLabel": "Way(s) to overcome",
+        "partLabel": "Way(s) to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      }
+    ],
+    "remedyClass": "Shared standard decision if exact approved payload/control structure must be preserved; data flattening is a user-facing representation change requiring explicit review.",
+    "preferredRemedy": "Coordinator consider allowing one-or-more criterion parts consistently in builder and rowPartsReconcile; keep approved JSON and actual component controls unchanged.",
+    "alternative": "Remove singleton parts and keep parent row/marks/steps. For two B3(i) cards retain type/example as literal context text. This changes UI layout and claim keys and is NOT only schema normalization.",
+    "draftSha256": "48e65ab3477c6960559d928494a9f8f7013334443d896c313ff795b9f14eabe1"
+  },
+  {
+    "id": "lcvp-2026-cl-c2c",
+    "beforeId": "lcvp-2026-cl-c2c",
+    "retainsExistingLiveId": true,
+    "packet": "2026-11-19-lcvp-ten-agreed-corrections",
+    "originalApprovedCardSha256": "19251598df79fb2bd661143c3a5ae533874ebd5e860cd046224a5cbdfc8dbd06",
+    "marks": 3,
+    "questionRef": "2026 CL Section C Q2(c) — Name three communication barriers",
+    "builderDropReason": "invalid criterion row parts",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2026,
+      "path": "paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+      "pages": 22
+    },
+    "schemePhysicalPages": [
+      11,
+      12
+    ],
+    "cause": "Singleton parts arrays fail minimum length2; every other numeric/id/step condition passes subject to pure check.",
+    "criterionRows": [
+      {
+        "rowId": "barrier-1",
+        "partId": "name",
+        "rowLabel": "Name of barrier",
+        "partLabel": "Name of barrier",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "barrier-2",
+        "partId": "name",
+        "rowLabel": "Name of barrier",
+        "partLabel": "Name of barrier",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "barrier-3",
+        "partId": "name",
+        "rowLabel": "Name of barrier",
+        "partLabel": "Name of barrier",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      }
+    ],
+    "remedyClass": "Shared standard decision if exact approved payload/control structure must be preserved; data flattening is a user-facing representation change requiring explicit review.",
+    "preferredRemedy": "Coordinator consider allowing one-or-more criterion parts consistently in builder and rowPartsReconcile; keep approved JSON and actual component controls unchanged.",
+    "alternative": "Remove singleton parts and keep parent row/marks/steps. For two B3(i) cards retain type/example as literal context text. This changes UI layout and claim keys and is NOT only schema normalization.",
+    "draftSha256": "4dc19455d154c0e49228e474146d58367b266d1b94034f596e51701f92073244"
+  },
+  {
+    "id": "lcvp-2026-cl-c2c-2",
+    "beforeId": "lcvp-2026-cl-c2c",
+    "retainsExistingLiveId": false,
+    "packet": "2026-11-19-lcvp-ten-agreed-corrections",
+    "originalApprovedCardSha256": "70cf42056dcb976c1257f9e0de5440c923afd678e19623c15ea23388c4f83013",
+    "marks": 6,
+    "questionRef": "2026 CL Section C Q2(c) — Describe how those barriers may be overcome",
+    "builderDropReason": "invalid criterion row parts",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2026,
+      "path": "paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+      "pages": 22
+    },
+    "schemePhysicalPages": [
+      11,
+      12
+    ],
+    "cause": "Singleton parts arrays fail minimum length2; every other numeric/id/step condition passes subject to pure check.",
+    "criterionRows": [
+      {
+        "rowId": "barrier-1",
+        "partId": "overcome",
+        "rowLabel": "Description of how to overcome",
+        "partLabel": "Description of how to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "barrier-2",
+        "partId": "overcome",
+        "rowLabel": "Description of how to overcome",
+        "partLabel": "Description of how to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "barrier-3",
+        "partId": "overcome",
+        "rowLabel": "Description of how to overcome",
+        "partLabel": "Description of how to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      }
+    ],
+    "remedyClass": "Shared standard decision if exact approved payload/control structure must be preserved; data flattening is a user-facing representation change requiring explicit review.",
+    "preferredRemedy": "Coordinator consider allowing one-or-more criterion parts consistently in builder and rowPartsReconcile; keep approved JSON and actual component controls unchanged.",
+    "alternative": "Remove singleton parts and keep parent row/marks/steps. For two B3(i) cards retain type/example as literal context text. This changes UI layout and claim keys and is NOT only schema normalization.",
+    "draftSha256": "2c46c04cf9c5f566018515647c9568c61ddce711ec37be1f06082fca33d95679"
+  },
+  {
+    "id": "lcvp-2023-cl-b3i",
+    "beforeId": "lcvp-2023-cl-b3i",
+    "retainsExistingLiveId": true,
+    "packet": "2026-11-19-lcvp-r7-2023-2024",
+    "originalApprovedCardSha256": "93e91bb06e73dac49895907ef9a82199c9dab1fb33a52408f0fe355598463f6b",
+    "marks": 2,
+    "questionRef": "2023 CL Section B Q3(i) — Two research types",
+    "builderDropReason": "invalid criterion row parts",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2023,
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pages": 24
+    },
+    "schemePhysicalPages": [
+      7
+    ],
+    "cause": "Singleton parts arrays fail minimum length2; every other numeric/id/step condition passes subject to pure check.",
+    "criterionRows": [
+      {
+        "rowId": "research-1",
+        "partId": "type",
+        "rowLabel": "Primary/Field",
+        "partLabel": "type",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": true
+      },
+      {
+        "rowId": "research-2",
+        "partId": "type",
+        "rowLabel": "Secondary/Desk",
+        "partLabel": "type",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": true
+      }
+    ],
+    "remedyClass": "Shared standard decision if exact approved payload/control structure must be preserved; data flattening is a user-facing representation change requiring explicit review.",
+    "preferredRemedy": "Coordinator consider allowing one-or-more criterion parts consistently in builder and rowPartsReconcile; keep approved JSON and actual component controls unchanged.",
+    "alternative": "Remove singleton parts and keep parent row/marks/steps. For two B3(i) cards retain type/example as literal context text. This changes UI layout and claim keys and is NOT only schema normalization.",
+    "draftSha256": "f48b606d6084729c4c339b0bb4477470ca7cd260665a4686400afa1ca4528d3e"
+  },
+  {
+    "id": "lcvp-2023-cl-b3i-2",
+    "beforeId": "lcvp-2023-cl-b3i",
+    "retainsExistingLiveId": false,
+    "packet": "2026-11-19-lcvp-r7-2023-2024",
+    "originalApprovedCardSha256": "7721cb7b9184226fe3a8c7b329eb0adaef17dae66ce3f343746128b5b4b318ff",
+    "marks": 2,
+    "questionRef": "2023 CL Section B Q3(i) — Example of each type",
+    "builderDropReason": "invalid criterion row parts",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2023,
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pages": 24
+    },
+    "schemePhysicalPages": [
+      7
+    ],
+    "cause": "Singleton parts arrays fail minimum length2; every other numeric/id/step condition passes subject to pure check.",
+    "criterionRows": [
+      {
+        "rowId": "research-1",
+        "partId": "example",
+        "rowLabel": "Primary/Field",
+        "partLabel": "example",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": true
+      },
+      {
+        "rowId": "research-2",
+        "partId": "example",
+        "rowLabel": "Secondary/Desk",
+        "partLabel": "example",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": true
+      }
+    ],
+    "remedyClass": "Shared standard decision if exact approved payload/control structure must be preserved; data flattening is a user-facing representation change requiring explicit review.",
+    "preferredRemedy": "Coordinator consider allowing one-or-more criterion parts consistently in builder and rowPartsReconcile; keep approved JSON and actual component controls unchanged.",
+    "alternative": "Remove singleton parts and keep parent row/marks/steps. For two B3(i) cards retain type/example as literal context text. This changes UI layout and claim keys and is NOT only schema normalization.",
+    "draftSha256": "f36acfab54b9138bb88320dc71f67aae03c81eb1c9d361e6a9aa797f40e4e81c"
+  },
+  {
+    "id": "lcvp-2023-cl-c4d",
+    "beforeId": "lcvp-2023-cl-c4d",
+    "retainsExistingLiveId": true,
+    "packet": "2026-11-19-lcvp-r7-2023-2024",
+    "originalApprovedCardSha256": "e079a558e713be16c7e278f4d7eaa2e4f372f025186105fb5b5cee2ec00ae9e8",
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q4(d) — Explain three evaluation methods",
+    "builderDropReason": "3 marking point(s) not found in the 2023 common scheme, e.g. \"Method + Explanation of Method\"",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2023,
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pages": 24
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "cause": "Authored row headline is not a literal marking-scheme claim under unchanged claimMatches.",
+    "remedyClass": "Source-backed wording amendment; do not silently extend exact approved payload authority.",
+    "proposedRowLabelEdits": [
+      {
+        "rowId": "profile-1",
+        "before": "Method + Explanation of Method",
+        "after": "Method"
+      },
+      {
+        "rowId": "profile-2",
+        "before": "Method + Explanation of Method",
+        "after": "Method"
+      },
+      {
+        "rowId": "profile-3",
+        "before": "Method + Explanation of Method",
+        "after": "Method"
+      }
+    ],
+    "retainsAllQuestionMarksRowPartsContextModelsNotices": true,
+    "draftSha256": "8d1fa4b786d45bccc0d0f711bd7b0abb2a8fc6624315d88651edc027caa9ed33"
+  },
+  {
+    "id": "lcvp-2024-cl-c2d-2",
+    "beforeId": "lcvp-2024-cl-c2d",
+    "retainsExistingLiveId": false,
+    "packet": "2026-11-19-lcvp-r7-2023-2024",
+    "originalApprovedCardSha256": "8f67f0a8956fc38dad354bcde7a1eebf74d8f1b4ec346eaaa861f1459ffa3cde",
+    "marks": 3,
+    "questionRef": "2024 CL Section C Q2(d) — Reasons for each choice",
+    "builderDropReason": "invalid criterion row parts",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2024,
+      "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "pages": 16
+    },
+    "schemePhysicalPages": [
+      8,
+      9
+    ],
+    "cause": "Singleton parts arrays fail minimum length2; every other numeric/id/step condition passes subject to pure check.",
+    "criterionRows": [
+      {
+        "rowId": "profile-1",
+        "partId": "component-3",
+        "rowLabel": "Reason method chosen",
+        "partLabel": "Reason method chosen",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-2",
+        "partId": "component-3",
+        "rowLabel": "Reason method chosen",
+        "partLabel": "Reason method chosen",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-3",
+        "partId": "component-3",
+        "rowLabel": "Reason method chosen",
+        "partLabel": "Reason method chosen",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      }
+    ],
+    "remedyClass": "Shared standard decision if exact approved payload/control structure must be preserved; data flattening is a user-facing representation change requiring explicit review.",
+    "preferredRemedy": "Coordinator consider allowing one-or-more criterion parts consistently in builder and rowPartsReconcile; keep approved JSON and actual component controls unchanged.",
+    "alternative": "Remove singleton parts and keep parent row/marks/steps. For two B3(i) cards retain type/example as literal context text. This changes UI layout and claim keys and is NOT only schema normalization.",
+    "draftSha256": "6745086717a886cf15d91798d3f9b661f2298857cb8653fc56dbc19212f2c28b"
+  },
+  {
+    "id": "lcvp-2024-cl-c3d",
+    "beforeId": "lcvp-2024-cl-c3d",
+    "retainsExistingLiveId": true,
+    "packet": "2026-11-19-lcvp-r7-2023-2024",
+    "originalApprovedCardSha256": "910d140f5f246dbf33c711cb183f65bb4c899e920c379bfb35eb44d2b322e11b",
+    "marks": 3,
+    "questionRef": "2024 CL Section C Q3(d) — Three community issues",
+    "builderDropReason": "invalid criterion row parts",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2024,
+      "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "pages": 16
+    },
+    "schemePhysicalPages": [
+      10
+    ],
+    "cause": "Singleton parts arrays fail minimum length2; every other numeric/id/step condition passes subject to pure check.",
+    "criterionRows": [
+      {
+        "rowId": "profile-1",
+        "partId": "component-1",
+        "rowLabel": "Challenge/Issue",
+        "partLabel": "Challenge/Issue",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-2",
+        "partId": "component-1",
+        "rowLabel": "Challenge/Issue",
+        "partLabel": "Challenge/Issue",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-3",
+        "partId": "component-1",
+        "rowLabel": "Challenge/Issue",
+        "partLabel": "Challenge/Issue",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      }
+    ],
+    "remedyClass": "Shared standard decision if exact approved payload/control structure must be preserved; data flattening is a user-facing representation change requiring explicit review.",
+    "preferredRemedy": "Coordinator consider allowing one-or-more criterion parts consistently in builder and rowPartsReconcile; keep approved JSON and actual component controls unchanged.",
+    "alternative": "Remove singleton parts and keep parent row/marks/steps. For two B3(i) cards retain type/example as literal context text. This changes UI layout and claim keys and is NOT only schema normalization.",
+    "draftSha256": "3eeea48222aeeb109190a5854135221bc707bbffe0f6999e250d7a48d6533075"
+  },
+  {
+    "id": "lcvp-2024-cl-c3d-2",
+    "beforeId": "lcvp-2024-cl-c3d",
+    "retainsExistingLiveId": false,
+    "packet": "2026-11-19-lcvp-r7-2023-2024",
+    "originalApprovedCardSha256": "7b3ddb3392caf5ed374b8f0db1881582d2c516eb2f4166266a64808e2293b05d",
+    "marks": 6,
+    "questionRef": "2024 CL Section C Q3(d) — Ways to overcome each issue",
+    "builderDropReason": "3 marking point(s) not found in the 2024 common scheme, e.g. \"First way to overcome + Second way to overcome\"",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2024,
+      "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "pages": 16
+    },
+    "schemePhysicalPages": [
+      10
+    ],
+    "cause": "Authored row headline is not a literal marking-scheme claim under unchanged claimMatches.",
+    "remedyClass": "Source-backed wording amendment; do not silently extend exact approved payload authority.",
+    "proposedRowLabelEdits": [
+      {
+        "rowId": "profile-1",
+        "before": "First way to overcome + Second way to overcome",
+        "after": "2 ways to overcome"
+      },
+      {
+        "rowId": "profile-2",
+        "before": "First way to overcome + Second way to overcome",
+        "after": "2 ways to overcome"
+      },
+      {
+        "rowId": "profile-3",
+        "before": "First way to overcome + Second way to overcome",
+        "after": "2 ways to overcome"
+      }
+    ],
+    "retainsAllQuestionMarksRowPartsContextModelsNotices": true,
+    "draftSha256": "2349c6e1ace7878ff2569959ad46b109a462dd236437b022507c5aff656c2d6d"
+  },
+  {
+    "id": "lcvp-2024-cl-c5c",
+    "beforeId": "lcvp-2024-cl-c5c",
+    "retainsExistingLiveId": true,
+    "packet": "2026-11-19-lcvp-r7-2023-2024",
+    "originalApprovedCardSha256": "ff05cf4a2f6057238cc1d1794408743bac4596bf1b1b21a61990f293e02c02f1",
+    "marks": 3,
+    "questionRef": "2024 CL Section C Q5(c) — Identify resources for fair",
+    "builderDropReason": "invalid criterion row parts",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2024,
+      "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "pages": 16
+    },
+    "schemePhysicalPages": [
+      13
+    ],
+    "cause": "Singleton parts arrays fail minimum length2; every other numeric/id/step condition passes subject to pure check.",
+    "criterionRows": [
+      {
+        "rowId": "profile-1",
+        "partId": "component-1",
+        "rowLabel": "Resource",
+        "partLabel": "Resource",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-2",
+        "partId": "component-1",
+        "rowLabel": "Resource",
+        "partLabel": "Resource",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-3",
+        "partId": "component-1",
+        "rowLabel": "Resource",
+        "partLabel": "Resource",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      }
+    ],
+    "remedyClass": "Shared standard decision if exact approved payload/control structure must be preserved; data flattening is a user-facing representation change requiring explicit review.",
+    "preferredRemedy": "Coordinator consider allowing one-or-more criterion parts consistently in builder and rowPartsReconcile; keep approved JSON and actual component controls unchanged.",
+    "alternative": "Remove singleton parts and keep parent row/marks/steps. For two B3(i) cards retain type/example as literal context text. This changes UI layout and claim keys and is NOT only schema normalization.",
+    "draftSha256": "b52134243e8ef505d519eb91a1fa2dc24878a0b10a7dc2943ef5c5a8c1658848"
+  },
+  {
+    "id": "lcvp-2024-cl-c5c-2",
+    "beforeId": "lcvp-2024-cl-c5c",
+    "retainsExistingLiveId": false,
+    "packet": "2026-11-19-lcvp-r7-2023-2024",
+    "originalApprovedCardSha256": "705deaa310f9268312a15772cedf83544e8114d7bc0ff5856a28f0ba487df0a3",
+    "marks": 3,
+    "questionRef": "2024 CL Section C Q5(c) — Why each is needed",
+    "builderDropReason": "invalid criterion row parts",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2024,
+      "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+      "pages": 16
+    },
+    "schemePhysicalPages": [
+      13
+    ],
+    "cause": "Singleton parts arrays fail minimum length2; every other numeric/id/step condition passes subject to pure check.",
+    "criterionRows": [
+      {
+        "rowId": "profile-1",
+        "partId": "component-2",
+        "rowLabel": "Why needed",
+        "partLabel": "Why needed",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-2",
+        "partId": "component-2",
+        "rowLabel": "Why needed",
+        "partLabel": "Why needed",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-3",
+        "partId": "component-2",
+        "rowLabel": "Why needed",
+        "partLabel": "Why needed",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      }
+    ],
+    "remedyClass": "Shared standard decision if exact approved payload/control structure must be preserved; data flattening is a user-facing representation change requiring explicit review.",
+    "preferredRemedy": "Coordinator consider allowing one-or-more criterion parts consistently in builder and rowPartsReconcile; keep approved JSON and actual component controls unchanged.",
+    "alternative": "Remove singleton parts and keep parent row/marks/steps. For two B3(i) cards retain type/example as literal context text. This changes UI layout and claim keys and is NOT only schema normalization.",
+    "draftSha256": "fac0a5680a71843d55a1d7374ebc3b8ee253b93981d6acf0e40ba1d044406389"
+  },
+  {
+    "id": "lcvp-2019-cl-c5d",
+    "beforeId": "lcvp-2019-cl-c5d",
+    "retainsExistingLiveId": true,
+    "packet": "2026-11-19-lcvp-eight-source-corrections",
+    "originalApprovedCardSha256": "98f1fecb6682e9f75148df361449ff390be0cd1376a0c015d91129abfa1503f1",
+    "marks": 3,
+    "questionRef": "2019 CL Section C Q5(d) — Three challenges",
+    "builderDropReason": "invalid criterion row parts",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2019,
+      "path": "paper-trail-corpus/markingschemes/2019/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "a342ee8e6a4394b8bb3e49e2809f165ebfb951dabe272783ee58129147037259",
+      "pages": 20,
+      "firstPageText": " \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nCoimisiún na Scrúduithe Stáit \nState Examinations Commission \n \n \n \n \n \n \n \nLeaving Certificate 2019 \n \n \n \n \n \n \n \nMarking Scheme \n \n \n \n \n \n \nLink Modules – Written Paper \n \n \n \n \n \n \n \n \nCommon Level \n \n \n \n \n \n \n \n \n \nV3 \n"
+    },
+    "schemePhysicalPages": [
+      16
+    ],
+    "cause": "Singleton parts arrays fail minimum length2; every other numeric/id/step condition passes subject to pure check.",
+    "criterionRows": [
+      {
+        "rowId": "profile-1",
+        "partId": "component-1",
+        "rowLabel": "challenge",
+        "partLabel": "challenge",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-2",
+        "partId": "component-1",
+        "rowLabel": "challenge",
+        "partLabel": "challenge",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-3",
+        "partId": "component-1",
+        "rowLabel": "challenge",
+        "partLabel": "challenge",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      }
+    ],
+    "remedyClass": "Shared standard decision if exact approved payload/control structure must be preserved; data flattening is a user-facing representation change requiring explicit review.",
+    "preferredRemedy": "Coordinator consider allowing one-or-more criterion parts consistently in builder and rowPartsReconcile; keep approved JSON and actual component controls unchanged.",
+    "alternative": "Remove singleton parts and keep parent row/marks/steps. For two B3(i) cards retain type/example as literal context text. This changes UI layout and claim keys and is NOT only schema normalization.",
+    "draftSha256": "0fc0f27ebdf0be2b9f0d92b826a49b177315412534820ecad3e1c52e1e60a6d5"
+  },
+  {
+    "id": "lcvp-2022-cl-c5d",
+    "beforeId": "lcvp-2022-cl-c5d",
+    "retainsExistingLiveId": true,
+    "packet": "2026-11-19-lcvp-eight-source-corrections",
+    "originalApprovedCardSha256": "e92642185cf7dae1b6f51f12f690e398e3125743cb1060c81de1742bdaa92bce",
+    "marks": 6,
+    "questionRef": "2022 CL Section C Q5(d) — Three challenges",
+    "builderDropReason": "invalid criterion row parts",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2022,
+      "path": "paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+      "pages": 23
+    },
+    "schemePhysicalPages": [
+      17
+    ],
+    "cause": "Singleton parts arrays fail minimum length2; every other numeric/id/step condition passes subject to pure check.",
+    "criterionRows": [
+      {
+        "rowId": "profile-1",
+        "partId": "component-1",
+        "rowLabel": "Challenge",
+        "partLabel": "Challenge",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-2",
+        "partId": "component-1",
+        "rowLabel": "Challenge",
+        "partLabel": "Challenge",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-3",
+        "partId": "component-1",
+        "rowLabel": "Challenge",
+        "partLabel": "Challenge",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      }
+    ],
+    "remedyClass": "Shared standard decision if exact approved payload/control structure must be preserved; data flattening is a user-facing representation change requiring explicit review.",
+    "preferredRemedy": "Coordinator consider allowing one-or-more criterion parts consistently in builder and rowPartsReconcile; keep approved JSON and actual component controls unchanged.",
+    "alternative": "Remove singleton parts and keep parent row/marks/steps. For two B3(i) cards retain type/example as literal context text. This changes UI layout and claim keys and is NOT only schema normalization.",
+    "draftSha256": "76c51dde049a1a740c0baa870d16b701ba73c277a013eb496aec5c022e93e78d"
+  },
+  {
+    "id": "lcvp-2022-cl-c5d-2",
+    "beforeId": "lcvp-2022-cl-c5d",
+    "retainsExistingLiveId": false,
+    "packet": "2026-11-19-lcvp-eight-source-corrections",
+    "originalApprovedCardSha256": "f90513c4dfd313851c2a6336f4f6ebf511a32f15bc12aca5cb8bcb1aca013e40",
+    "marks": 3,
+    "questionRef": "2022 CL Section C Q5(d) — Ways to overcome the same challenges",
+    "builderDropReason": "invalid criterion row parts",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2022,
+      "path": "paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+      "pages": 23
+    },
+    "schemePhysicalPages": [
+      17
+    ],
+    "cause": "Singleton parts arrays fail minimum length2; every other numeric/id/step condition passes subject to pure check.",
+    "criterionRows": [
+      {
+        "rowId": "profile-1",
+        "partId": "component-2",
+        "rowLabel": "way to overcome",
+        "partLabel": "way to overcome",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-2",
+        "partId": "component-2",
+        "rowLabel": "way to overcome",
+        "partLabel": "way to overcome",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-3",
+        "partId": "component-2",
+        "rowLabel": "way to overcome",
+        "partLabel": "way to overcome",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      }
+    ],
+    "remedyClass": "Shared standard decision if exact approved payload/control structure must be preserved; data flattening is a user-facing representation change requiring explicit review.",
+    "preferredRemedy": "Coordinator consider allowing one-or-more criterion parts consistently in builder and rowPartsReconcile; keep approved JSON and actual component controls unchanged.",
+    "alternative": "Remove singleton parts and keep parent row/marks/steps. For two B3(i) cards retain type/example as literal context text. This changes UI layout and claim keys and is NOT only schema normalization.",
+    "draftSha256": "bf7d95bc24a6a9c4c1f666ee24a73093d9c8b45e375707fd9e1b6ab20a76e369"
+  },
+  {
+    "id": "lcvp-2022-cl-c7c-2",
+    "beforeId": "lcvp-2022-cl-c7c",
+    "retainsExistingLiveId": false,
+    "packet": "2026-11-19-lcvp-eight-source-corrections",
+    "originalApprovedCardSha256": "454a2ebfd03663329867aa3fae5326535e4f6afa1c2be53dbb2a1d1af2805a28",
+    "marks": 4,
+    "questionRef": "2022 CL Section C Q7(c) — Reasons for those four preparations",
+    "builderDropReason": "1 marking point(s) not found in the 2022 common scheme, e.g. \"Four matching reasons\"",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2022,
+      "path": "paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+      "pages": 23
+    },
+    "schemePhysicalPages": [
+      20,
+      21
+    ],
+    "cause": "Authored row headline is not a literal marking-scheme claim under unchanged claimMatches.",
+    "remedyClass": "Source-backed wording amendment; do not silently extend exact approved payload authority.",
+    "proposedRowLabelEdits": [
+      {
+        "rowId": "responses",
+        "before": "Four matching reasons",
+        "after": "Four valid points"
+      }
+    ],
+    "retainsAllQuestionMarksRowPartsContextModelsNotices": true,
+    "draftSha256": "e2bfa686b9b014990183487d54c612c099dc35c3b99bd3d32f7b7ad696401c5a"
+  },
+  {
+    "id": "lcvp-2018-cl-c1c",
+    "beforeId": "lcvp-2018-cl-c1c",
+    "retainsExistingLiveId": true,
+    "packet": "2026-11-19-lcvp-fifteen-older-corrections",
+    "originalApprovedCardSha256": "09321f864bf416fd732d5abecc5ffeb1430cbe7e20621a57c69b7b6351653211",
+    "marks": 2,
+    "questionRef": "2018 CL Section C Q1(c) — Two agencies",
+    "builderDropReason": "invalid criterion row parts",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2018,
+      "path": "paper-trail-corpus/markingschemes/2018/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "90aa2988c3fb84ca6fcea3ee15a371cb77b9b97da18ee1aad7dd3838c3ad7006",
+      "pages": 20
+    },
+    "schemePhysicalPages": [
+      9,
+      10
+    ],
+    "cause": "Singleton parts arrays fail minimum length2; every other numeric/id/step condition passes subject to pure check.",
+    "criterionRows": [
+      {
+        "rowId": "profile-1",
+        "partId": "component-1",
+        "rowLabel": "Name of agency",
+        "partLabel": "Name of agency",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-2",
+        "partId": "component-1",
+        "rowLabel": "Name of agency",
+        "partLabel": "Name of agency",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      }
+    ],
+    "remedyClass": "Shared standard decision if exact approved payload/control structure must be preserved; data flattening is a user-facing representation change requiring explicit review.",
+    "preferredRemedy": "Coordinator consider allowing one-or-more criterion parts consistently in builder and rowPartsReconcile; keep approved JSON and actual component controls unchanged.",
+    "alternative": "Remove singleton parts and keep parent row/marks/steps. For two B3(i) cards retain type/example as literal context text. This changes UI layout and claim keys and is NOT only schema normalization.",
+    "draftSha256": "6c4a9659ccf1404d255ab3c2356e5acf4e22e77da50823bf19ef4daee87c9232"
+  },
+  {
+    "id": "lcvp-2018-cl-c1c-2",
+    "beforeId": "lcvp-2018-cl-c1c",
+    "retainsExistingLiveId": false,
+    "packet": "2026-11-19-lcvp-fifteen-older-corrections",
+    "originalApprovedCardSha256": "637ce58aa5357b232a29761ae06fcb2ac7d86b66049979f8b2762ac11cc2a57a",
+    "marks": 6,
+    "questionRef": "2018 CL Section C Q1(c) — Support from those agencies",
+    "builderDropReason": "invalid criterion row parts",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2018,
+      "path": "paper-trail-corpus/markingschemes/2018/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "90aa2988c3fb84ca6fcea3ee15a371cb77b9b97da18ee1aad7dd3838c3ad7006",
+      "pages": 20
+    },
+    "schemePhysicalPages": [
+      9,
+      10
+    ],
+    "cause": "Singleton parts arrays fail minimum length2; every other numeric/id/step condition passes subject to pure check.",
+    "criterionRows": [
+      {
+        "rowId": "profile-1",
+        "partId": "component-2",
+        "rowLabel": "Type of support",
+        "partLabel": "Type of support",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      },
+      {
+        "rowId": "profile-2",
+        "partId": "component-2",
+        "rowLabel": "Type of support",
+        "partLabel": "Type of support",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "solePartExactlyDuplicatesNumericControls": true,
+        "distinctChildLabel": false
+      }
+    ],
+    "remedyClass": "Shared standard decision if exact approved payload/control structure must be preserved; data flattening is a user-facing representation change requiring explicit review.",
+    "preferredRemedy": "Coordinator consider allowing one-or-more criterion parts consistently in builder and rowPartsReconcile; keep approved JSON and actual component controls unchanged.",
+    "alternative": "Remove singleton parts and keep parent row/marks/steps. For two B3(i) cards retain type/example as literal context text. This changes UI layout and claim keys and is NOT only schema normalization.",
+    "draftSha256": "60c0606de42f8629925c47dc4d0acccb3d5ff615528ebd8d34a7c5c1156a6535"
+  },
+  {
+    "id": "lcvp-2018-cl-c2d",
+    "beforeId": "lcvp-2018-cl-c2d",
+    "retainsExistingLiveId": true,
+    "packet": "2026-11-19-lcvp-fifteen-older-corrections",
+    "originalApprovedCardSha256": "19d389db94427729d9b99dd530b76bc76e8bffdb3ae3a2c156fbc7c8665b0e40",
+    "marks": 4,
+    "questionRef": "2018 CL Section C Q2(d) — Influence of work experience",
+    "builderDropReason": "1 marking point(s) not found in the 2018 common scheme, e.g. \"Describe how your work experience/shadowing has influenced y\"",
+    "schemeSource": {
+      "kind": "markingschemes",
+      "year": 2018,
+      "path": "paper-trail-corpus/markingschemes/2018/LC462CLP000EV.pdf",
+      "fileid": "LC462CLP000EV.pdf",
+      "sha256": "90aa2988c3fb84ca6fcea3ee15a371cb77b9b97da18ee1aad7dd3838c3ad7006",
+      "pages": 20
+    },
+    "schemePhysicalPages": [
+      13
+    ],
+    "cause": "Authored row headline is not a literal marking-scheme claim under unchanged claimMatches.",
+    "remedyClass": "Source-backed wording amendment; do not silently extend exact approved payload authority.",
+    "proposedRowLabelEdits": [
+      {
+        "rowId": "evaluation",
+        "before": "Describe how your work experience/shadowing has influenced you in your choice of career.",
+        "after": "Describe how the work experience/shadowing has influenced you in your choice of career."
+      }
+    ],
+    "retainsAllQuestionMarksRowPartsContextModelsNotices": true,
+    "draftSha256": "237bafbee193483585b82904d941a2062624b587a1f6d372f86780963f814839"
+  }
+]

@@ -1,0 +1,804 @@
+{
+  "at": "2026-11-19T23:26:10.801023+00:00",
+  "reader": "root",
+  "secondCensusSeen": false,
+  "earlierExposure": "All twelve source contacts were visually read during the earlier2017/2018 candidate review; all paper and scheme text reread for this source census. Earlier selected baseline cards and paired findings known. No new second-reader full census opened.",
+  "sources": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2017/LC462CLPO00EV.pdf",
+      "sha256": "9a37c1d576ef1166a0343814c53d69ba9583d0bd0ac1ffbc22b1a712e56fca71"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+      "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f"
+    }
+  ],
+  "imagesViewed": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2017-main/paper-01.png",
+      "sha256": "0eb2093e4db6640f8cde0e3e60211a17f1ba85e5a9d526440f956f96a16b93c6"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2017-main/paper-02.png",
+      "sha256": "c356eb57d69e84e64d97e149e1d84e985373bc9ad0596e1e446cd566263febe4"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2017-main/paper-03.png",
+      "sha256": "805cc3ee6b82fdb8808427238f66870c1584245e127c1ec05805a6c5f79c1449"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2017-main/paper-04.png",
+      "sha256": "df5365d87ad0bcc5f09ab41bbeec45e08de8ca5e15df9c5fcc6679e9190f5819"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2017-main/paper-05.png",
+      "sha256": "28c1ebc66f0a1b58a34f75b30a9a7ee148d44cd25c22edb95d86e7aef0cc10ff"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2017-main/paper-06.png",
+      "sha256": "7c03d4ea4fd881be087168721bf964681ae736d531d6501f601ccd88a1d08e92"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2017-main/paper-07.png",
+      "sha256": "4876f33fd15b6d5856029a9ecdb176a9f452f06f47204fd4e445e17a8f2ce197"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2017-main/paper-08.png",
+      "sha256": "05a3a1ba28e56d46dc3e5f5bd2ecc3a4d4a87aaaca1c3d73c66650f318f9088c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2017-main/scheme-01.png",
+      "sha256": "1963325119d38a4370810f83fc50aac9fcebab40067fc06a820b118a9f6263ca"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2017-main/scheme-02.png",
+      "sha256": "f732b21293f8df21b4d845e4787f36d46826b6b09a54b53948a21e8438396f91"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2017-main/scheme-03.png",
+      "sha256": "0bc00d301b5e5061555124f132152a12de62c5731d97abe68b00aeb97ad52491"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2017-main/scheme-04.png",
+      "sha256": "f6b193f3863bb17701ce03e577ff78fc165d81bb03743b01d6e1f1349b02e8b8"
+    }
+  ],
+  "paperPagesRead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "schemePagesRead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "count": 43,
+  "marksOffered": 210,
+  "examMarks": 160,
+  "sectionCounts": {
+    "A": 9,
+    "B": 6,
+    "C": 28
+  },
+  "rows": [
+    {
+      "ref": "A1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Play It business",
+      "r4": "none"
+    },
+    {
+      "ref": "A2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Emily internship",
+      "r4": "none"
+    },
+    {
+      "ref": "A3",
+      "marks": 3,
+      "paperPhysicalPages": [
+        3
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Why Emily accepts students",
+      "r4": "none"
+    },
+    {
+      "ref": "A4",
+      "marks": 4,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Cathal expected duties",
+      "r4": "none"
+    },
+    {
+      "ref": "A5.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        4,
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Realistic career path yes or no",
+      "r4": "none"
+    },
+    {
+      "ref": "A5.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        4,
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Justify same answer",
+      "r4": "none"
+    },
+    {
+      "ref": "A6",
+      "marks": 4,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Challenges according to Emily",
+      "r4": "none"
+    },
+    {
+      "ref": "A7",
+      "marks": 6,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Feedback on Cathal interview",
+      "r4": "none"
+    },
+    {
+      "ref": "A8",
+      "marks": 6,
+      "paperPhysicalPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-1-work-placement"
+      ],
+      "scope": "Placement benefits to business owner",
+      "r4": "none"
+    },
+    {
+      "ref": "B1",
+      "marks": 6,
+      "paperPhysicalPages": [
+        8,
+        9
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Three market research methods",
+      "r4": "none"
+    },
+    {
+      "ref": "B2a",
+      "marks": 2,
+      "paperPhysicalPages": [
+        8,
+        10,
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-case-study"
+      ],
+      "scope": "Evidence Amy is innovative",
+      "r4": "none"
+    },
+    {
+      "ref": "B2b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        8,
+        10,
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Start Your Own Business course areas",
+      "r4": "none"
+    },
+    {
+      "ref": "B2c",
+      "marks": 4,
+      "paperPhysicalPages": [
+        8,
+        10,
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Business plan objectives",
+      "r4": "none"
+    },
+    {
+      "ref": "B3a",
+      "marks": 2,
+      "paperPhysicalPages": [
+        8,
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises",
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Entrepreneur compared with employee",
+      "r4": "none"
+    },
+    {
+      "ref": "B3b",
+      "marks": 10,
+      "paperPhysicalPages": [
+        8,
+        11,
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Future areas for business success",
+      "r4": "none"
+    },
+    {
+      "ref": "C1a.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "Name investigated career",
+      "r4": "whole"
+    },
+    {
+      "ref": "C1a.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        14
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "Why same career chosen",
+      "r4": "whole"
+    },
+    {
+      "ref": "C1b.1",
+      "marks": 2,
+      "paperPhysicalPages": [
+        14,
+        15
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "Suitable skill explained",
+      "r4": "partial: skill names supplied but no career-specific explanations"
+    },
+    {
+      "ref": "C1b.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        14,
+        15
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "Suitable quality explained",
+      "r4": "partial: quality names supplied but no career-specific explanations"
+    },
+    {
+      "ref": "C1c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        15
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "Four sources used in investigation",
+      "r4": "partial: items2,4,6,7 name sources but do not outline how used"
+    },
+    {
+      "ref": "C1d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "Three investigation evaluation methods",
+      "r4": "partial: item5 names review of skills but no developed evaluation"
+    },
+    {
+      "ref": "C2a",
+      "marks": 2,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Importance of communication",
+      "r4": "none"
+    },
+    {
+      "ref": "C2b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Three communication methods",
+      "r4": "none"
+    },
+    {
+      "ref": "C2c",
+      "marks": 9,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Business problems from poor communication",
+      "r4": "none"
+    },
+    {
+      "ref": "C2d",
+      "marks": 8,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Presentation skills improve activity",
+      "r4": "none"
+    },
+    {
+      "ref": "C3a.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Name voluntary organisation",
+      "r4": "whole"
+    },
+    {
+      "ref": "C3a.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Work of same organisation",
+      "r4": "whole"
+    },
+    {
+      "ref": "C3b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Three questions when joining organisation",
+      "r4": "none"
+    },
+    {
+      "ref": "C3c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Four expectations of volunteer",
+      "r4": "none"
+    },
+    {
+      "ref": "C3d",
+      "marks": 8,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        11,
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Four volunteering promotion methods",
+      "r4": "none"
+    },
+    {
+      "ref": "C4a.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Name visited business",
+      "r4": "whole"
+    },
+    {
+      "ref": "C4a.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Two class visit objectives",
+      "r4": "none"
+    },
+    {
+      "ref": "C4b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Local community business benefits",
+      "r4": "none"
+    },
+    {
+      "ref": "C4c",
+      "marks": 10,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Write business visit request letter",
+      "r4": "whole"
+    },
+    {
+      "ref": "C4d",
+      "marks": 6,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        12,
+        13
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Teamwork benefits in activity",
+      "r4": "none"
+    },
+    {
+      "ref": "C5a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Good work ethic and responsibility",
+      "r4": "none"
+    },
+    {
+      "ref": "C5b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        26,
+        27
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Business gains from good work ethic",
+      "r4": "none"
+    },
+    {
+      "ref": "C5c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Six employment contract items",
+      "r4": "none"
+    },
+    {
+      "ref": "C5d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        13,
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "Three employer recruitment factors",
+      "r4": "partial: item2 Relevant work experience has no detailed description"
+    },
+    {
+      "ref": "C6a",
+      "marks": 2,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "Why hold career exhibition",
+      "r4": "none"
+    },
+    {
+      "ref": "C6b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Plan exhibition under three headings",
+      "r4": "whole"
+    },
+    {
+      "ref": "C6c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Four organisation challenges",
+      "r4": "partial: item4 Marketing the event and item6 Health and Safety issues have no outlines"
+    },
+    {
+      "ref": "C6d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Three exhibition success measures",
+      "r4": "partial: items3 feedback and5 turnout lack the two statements explicitly required"
+    }
+  ],
+  "rules": [
+    "A5 separates verdict1 and linked justification3. Root retains earlier no-R4 judgment; opposing-NO model question stays with third reader.",
+    "C1a separates career2 and reason2; C1b skill2 and quality2; C3a organisation1 and activity2; C4a business1 and objectives2.",
+    "C5a is one shared work-ethic/responsibility pool at2+2, without distinct allocations tied to the two concepts. Keep one4mark response.",
+    "B1 name/explain research methods is one shared three-response pool, not two tasks.",
+    "C2d three presentation areas score3,3,2 from one shared pool; no fixed categories to split.",
+    "C6b is one choice of three headings with two content points each; no marks for the headings themselves.",
+    "C6d method plus two statements is one practice question from shared choices, not separate unprinted tasks.",
+    "All six SectionC questions offered; candidate chooses four. Repeated index, source case, instructions, examiner grid and blank/end pages add no asks.",
+    "All printed models retained in any partial-R4 proposal; independent disagreements require third reader."
+  ]
+}

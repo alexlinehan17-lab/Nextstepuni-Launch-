@@ -1,0 +1,11 @@
+{
+  "at": "2026-11-20T11:15:47.396974+00:00",
+  "originalRun": "generator-isolation/run-20261120T111256Z-04f90576/result.json",
+  "finding": "Only the raw Russian index hash changed; HEAD, full working content and status hashes remained identical. No staged difference exists. Current index hash remains exactly the recorded after hash across no-optional-locks reads. The isolated generator was OS-sandboxed against network and writes outside its private fixture. The Python wrapper contains no lane write. The originating index writer is not identified; do not assert attribution or change the failed result.",
+  "scope": "Three source candidates built with exact data, but the first run remains a preservation failure. A single fresh run with all original preservation assertions is now authorized by root after investigation; no automatic retry or restoration.",
+  "currentRawIndexSha256": "7c324019f5be6fe7780ea1e4ceb899d120adc89821838ae2d716f98359c005a3",
+  "currentSemanticIndexSha256": "2d564848a73886091cf72c069fa2312966b297eb4f4b5bc3d6f446a8d0a77bc2",
+  "currentCachedDiffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "sameSourceFiles": true,
+  "sameUnstagedContent": true
+}

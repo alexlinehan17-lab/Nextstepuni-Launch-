@@ -1,0 +1,273 @@
+[
+  {
+    "id": "lcvp-2015-cl-c5d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "two-career-pathways",
+    "level": "common",
+    "year": 2015,
+    "section": "C",
+    "questionRef": "2015 CL Section C Q5(d)",
+    "questionText": "Describe two pathways into your chosen career, using suitable headings.",
+    "stem": "You have been asked to complete an investigation on a career of your choice. Name a career you investigated.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "pathway-1",
+        "kind": "criterion",
+        "verbatim": "Describe two pathways into your chosen career, using suitable headings.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "heading-1",
+            "verbatim": "Course Title",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-2",
+            "verbatim": "Duration",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-3",
+            "verbatim": "College name/location",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-4",
+            "verbatim": "Entry points/requirements",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-5",
+            "verbatim": "Details of course",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-6",
+            "verbatim": "End qualification/name of qualification",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ],
+        "contextNote": "Pathway 1 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced."
+      },
+      {
+        "id": "pathway-2",
+        "kind": "criterion",
+        "verbatim": "Describe two pathways into your chosen career, using suitable headings.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "heading-1",
+            "verbatim": "Course Title",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-2",
+            "verbatim": "Duration",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-3",
+            "verbatim": "College name/location",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-4",
+            "verbatim": "Entry points/requirements",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-5",
+            "verbatim": "Details of course",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "heading-6",
+            "verbatim": "End qualification/name of qualification",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ],
+        "contextNote": "Pathway 2 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced."
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "The scheme prints the headings and marking criteria but no completed career pathway. All original scoring rows remain unchanged; this final notice adds no marks."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2015 marking scheme allocation."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        27,
+        28
+      ],
+      "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c4dii",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-3",
+    "conceptId": "evaluation-prepared-part-work-experience-shadowing",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q4(d)(ii)",
+    "questionText": "Outline the evaluation you prepared as part of your work experience/shadowing diary.",
+    "stem": "Work experience/shadowing helps students to make decisions about career choices.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "career",
+        "kind": "criterion",
+        "verbatim": "Career aspiration/future studies - Do they still want/does not want to pursue the career and why. How are they going to achieve the career/career plan/course? * Compulsory point.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "COMPULSORY career aspirations/future studies response, 2 marks (1+1). Explain YOUR evaluation; no completed personal model is invented."
+      },
+      {
+        "id": "other-applications",
+        "kind": "criterion",
+        "verbatim": "How what is learnt can be applied",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "contextNote": "TWO other applications, each 2 marks (1+1). These cannot replace the compulsory career/future studies point. Full original guidance: How what is learnt can be applied at - home? | How what is learnt can be applied at - school? | How what is learnt can be applied in the - community?",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "The scheme prints career and application criteria but no completed personal evaluation. All original scoring rows remain unchanged; this final notice adds no marks."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2024 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        27
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  }
+]

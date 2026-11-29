@@ -1,0 +1,89 @@
+{
+  "at": "2026-11-20T10:39:04.212035+00:00",
+  "scope": "Seven-candidate source-generator review only, not app/Atlas/whole-deck clearance.",
+  "pin": "749f2609bfe556888c4a36bf698e5fc199e6b103",
+  "inputHashes": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-five-2026-notices-supported/proposed-cards.json": "e2d694170d4532935603c6dcdfa537843f39289453a82cf596e17c3b500e8c37",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-two-notice-amendments/proposed-cards.json": "60f8e48f343ada070377df13d792f4623ed15cbf7375f305eebafb58b135556b"
+  },
+  "inventorySha256": "ff0ce358f1feb5de8336007d52082320f50556d41bbd2ac60732f69e0f9238de",
+  "lock": {
+    "holder": 60740,
+    "ancestorChain": [
+      60740,
+      71009,
+      70682,
+      70681,
+      94271,
+      1
+    ]
+  },
+  "guards": [
+    {
+      "stage": "after-lock-before-preparation",
+      "at": "2026-11-20T10:39:03.786562+00:00",
+      "batteryText": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=7209059)\t27%; discharging; 1:02 remaining present: true\n",
+      "batteryPercent": 27,
+      "freeBytes": 17613545472
+    },
+    {
+      "stage": "before-generator",
+      "at": "2026-11-20T10:39:04.462846+00:00",
+      "batteryText": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=7209059)\t27%; discharging; 1:02 remaining present: true\n",
+      "batteryPercent": 27,
+      "freeBytes": 17619218432
+    },
+    {
+      "stage": "before-generated-output-verification",
+      "at": "2026-11-20T10:39:04.571404+00:00",
+      "batteryText": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=7209059)\t27%; discharging; 1:02 remaining present: true\n",
+      "batteryPercent": 27,
+      "freeBytes": 17619177472
+    }
+  ],
+  "laneBefore": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119": {
+      "head": "df5fbf698a833ca620636c1a2d0e4b0f9fc270e1",
+      "indexSha256": "4778cfad8745b462ab5dee1ff12ebeb2a4de0855c5631ddf027ba83eb2d98163",
+      "diffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "statusSha256": "793c56de6ca1347c6382055e05ced0a170766a430bbe75afbfaf0e7047a1c432"
+    },
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119": {
+      "head": "643c083238209e7ed2c334935584e27cf62ab2de",
+      "indexSha256": "7b85ef7f0d9c1f07d3f01f2e0218d816d893f6e50864882436386b3ab962c9b7",
+      "diffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "statusSha256": "9d997dbcaafa6e4e396a3a7518e90d1fd02ab6717c261dd40d2e1e3055963e01"
+    }
+  },
+  "executed": true,
+  "success": true,
+  "node": "v24.19.0",
+  "generatorExit": 0,
+  "built": 7,
+  "dropped": 0,
+  "marks": 51,
+  "generatedFieldsExactlyMatchCandidate": true,
+  "allPaperBindingsPresent": true,
+  "scratchWrites": [
+    "components/MarkBank/cards/lcvp/common.ts",
+    "components/MarkBank/cards/sizes.json"
+  ],
+  "generatorMetadataNote": "Generator emits its existing fixed QA metadata; this review does not grant runtime/Atlas/production clearance.",
+  "wholeDeckLedger": "Intentionally unavailable in minimal seven-card fixture. Not a reconciliation pass.",
+  "laneAfter": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119": {
+      "head": "df5fbf698a833ca620636c1a2d0e4b0f9fc270e1",
+      "indexSha256": "4778cfad8745b462ab5dee1ff12ebeb2a4de0855c5631ddf027ba83eb2d98163",
+      "diffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "statusSha256": "793c56de6ca1347c6382055e05ced0a170766a430bbe75afbfaf0e7047a1c432"
+    },
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119": {
+      "head": "643c083238209e7ed2c334935584e27cf62ab2de",
+      "indexSha256": "7b85ef7f0d9c1f07d3f01f2e0218d816d893f6e50864882436386b3ab962c9b7",
+      "diffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "statusSha256": "9d997dbcaafa6e4e396a3a7518e90d1fd02ab6717c261dd40d2e1e3055963e01"
+    }
+  },
+  "laneSnapshotsUnchanged": true,
+  "inputHashesUnchanged": true
+}
