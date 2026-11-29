@@ -1161,6 +1161,179 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
+    id: "lt-2018-hl-i-2", topicId: "lithuanian-2-0", conceptId: "smetonos-dabartine-lietuviu-kalbos-bukle",
+    section: "U1", questionRef: "2018 HL Section I Q2",
+    questionText: "Kokia, anot A. Smetonos, yra dabartinė lietuvių kalbos būklė?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Smetona vertina dabartinę lietuvių kalbos būklę dvejopai. Viena vertus, ji dar nebuvo gerenėje padėtyje per pastaruosius 500 metų, ji vartojama visose gyvenimo srityse: valdyme, kariuomenėje, politikoje, švietime, kasdieniniame bendravime. Sukurta ir teisinė bazė. Lietuvių kalba paskelbta valstybine. Kita vertus, kiekviena lazda turi du galus. Prisiminę istorinę raidą matome, kad baltų plotas traukėsi, mažėjo. Lietuvoje kaskart susikūręs elitas pradėdavo vartoti kitas kalbas, atsiverdavo pasauliui ir nutautėdavo, prarasdavo lietuviškumą. Dabar globaliame pasaulyje susidariusios palankesnės bendravimo sąlygos neturėtų sukelti kalbos išlikimo problemos.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2018 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
+    id: "lt-2018-hl-i-3", topicId: "lithuanian-2-0", conceptId: "itaka-kalbos-vartojimui-daro-naujosios-technologijos",
+    section: "U1", questionRef: "2018 HL Section I Q3",
+    questionText: "Kokią įtaką kalbos vartojimui daro naujosios technologijos?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Lietuvių kalba modernėja, ji naudojama kompiuteriuose ir telefonuose. Nors naujosios technologijos suteikia platesnes bendravimo galimybes, bet tuo pačiu metu jos skatina tendenciją supaprastinti rašybą, rašyti be lietuviškų raidžių.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2018 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
+    id: "lt-2018-hl-i-4", topicId: "lithuanian-2-0", conceptId: "pasak-smetonos-isliko-lietuviu-kalba",
+    section: "U1", questionRef: "2018 HL Section I Q4",
+    questionText: "Kodėl, pasak A. Smetonos, išliko lietuvių kalba?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Lietuvių kalba išliko paprasto valstiečio gryčiose ir pirkiose, nes elitas prarado savo lietuviškumą. Paprasti ir neturtingi žmonės sugebėjo išsaugoti gimtąją kalbą ir lietuviškumą. „Kai tik Lietuvoje susikurdavo elitas, atsirasdavo žmonės, kurie pakeldavo galvas nuo žemės ir pažvelgdavo plačiau į pasaulį, jie anksčiau ar vėliau nutautėdavo, juos tauta prarasdavo. “", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2018 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
+    id: "lt-2018-hl-i-5", topicId: "lithuanian-2-0", conceptId: "paaiskinkite-sakini-dabar-mes-kiekvienas-bajoras",
+    section: "U1", questionRef: "2018 HL Section I Q5",
+    questionText: "Remdamiesi tekstu paaiškinkite šį sakinį: „Dabar mes kiekvienas – bajoras“. Savo atsakymą argumentuokite, pateikite savo nuomonę.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Dabar mes visi jaučiamės ypatingi, privilegijuoti, kilmingi žmonės. Mes vis labiau atsiveriame pasauliui, mokomės užsienio kalbų, keliaujame, pamatome platesnį pasaulį. Dabar labai populiaru vartoti angliškus žodžius. Naturalu, kad atsivėrimas pasauliui mums pasiūlo vis įvairesnių bendravimo būdų, bei galimybių. Bet tuo pačiu, mes turime branginti ir puoselėti mums suteiktas privilegijas: mokėti archajišką lietuvių kalbą, pažinti ja perduodamas kultūrines vertybes.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2018 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
+    id: "lt-2018-hl-i-6", topicId: "lithuanian-2-0", conceptId: "kalbininko-jusu-nuomone-kalbos-mirtis-didziulis",
+    section: "U1", questionRef: "2018 HL Section I Q6",
+    questionText: "Kodėl kalbininko ir Jūsų nuomone „kalbos mirtis – didžiulis neįkainojamas praradimas žmonijai?“",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Kalba yra bendravimo priemonė, todėl nebekalbant gimtąja kalba pamažu išnyksta žodžiai, kartu su jais nyksta daiktai, skursta žodynas ir pats žmogus. Jei neperduodame savo gimtosios kalbos iš kartos į kartą, prarandame kalbą. Kalbos mirtis yra didžiulis praradimas, nes ją prarasdami, prarandame ir savo kultūros, identiteto dalį. Prarasta kalba tai - prarastos artimesnio bendravimo galimybės. Seneliai, nebegalėdami susikalbėti su anūkais lietuviškai, nesugeba išlaikyti stipraus juos siejančio ryšio. Siauresnis žodynas riboja bendravimo galimybes. Jei bendravimas apsiriboja trumpiniais, pagrindinėmis formomis, nebegalime suprasti žmogaus, jo pasaulio, nebegalime perduoti kultūrinių vertybių. „Gimtoji kalba yra įrankis, kuriuo žmogus tiksliausiai gali išreikšti savo mintis. Jokia svetima kalba neįmanoma išreikšti minčių taip, kaip gimtąja kalba.“", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2018 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
+    id: "lt-2018-hl-ii", topicId: "lithuanian-2-2", conceptId: "jusu-nuomone-klausima-savo-teiginius-argumentuokite",
+    section: "II", questionRef: "2018 HL Section II",
+    questionText: "Remdamiesi tekstu ir jūsų nuomone, atsakykite į šį klausimą. Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių). „Kaip išsaugoti lietuvių kalbą globaliame ir daugiakalbiame pasaulyje?“",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Pirmiausia reikia nebijoti atvirumo pasauliui. Užsienio kalbos ir kelionės praplečia mūsų pasaulį, suteikia daugiau bendravimo galimybių. Tačiau turime nepamiršti, kad gimtoji kalba yra mūsų kultūrinis paveldas, kurį turime puoselėti ir perduoti ateinančioms kartoms. Nereikėtų būti per daug griežtiems moralizuojant ir skatinant kalbėti taisyklingai lietuviškai, kad žmonės nesišalintų nuo kalbos. Reikėtų stengtis populiarinti kalbą, ja kuriant lietuviškas kompiuterines programas, pritraukiant jaunimą prie naujų projektų. Reikia pasirūpinti auklėjimu, kad „jauni žmonės žinotų savo vietą pasaulyje, suvoktų, kad jie yra to pasaulio dalis, nebijotų to pasaulio, bet kartu ir puoselėtų, saugotų savo būtį, tapatybę, lietuvybę.“", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
+    id: "lt-2018-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "moki-zodi-zinai-kelia",
+    section: "III", questionRef: "2018 HL Section III Q1",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "Moki žodį, žinai kelią.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",
+    id: "lt-2018-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "drabuzis-puosia-zmogu-sako-patarle-galetume",
+    section: "III", questionRef: "2018 HL Section III Q2",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "Ne drabužis puošia žmogų, – sako patarlė. Ar galėtume vertinti žmones pagal jų dėvimą drabužį? Kokioje situacijoje galėtume tai padaryti? Pateikite už ir prieš argumentus, išsakykite savo nuomonę.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2019, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2019 Higher Level — © State Examinations Commission.",
