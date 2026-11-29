@@ -1,13 +1,9 @@
 #!/bin/bash
 # Run through the plans folder's tools/heavy.sh. No SEC or recording requests.
 set -eu
-python3 - <<'CHECK'
-import shutil
-free = shutil.disk_usage('.').free
-assert free >= 10 * 1024**3, f'Need 10 GiB before browser run; have {free / 1024**3:.2f}'
-CHECK
+# Alex withdrew the disk-space stop rule on 29 November.
 HERE=scripts/markbank/authoring/reviews/lcvp-resume-20261129/eight-boundaries-browser
-OUT=tmp/lcvp-release-review/eight-boundaries-browser-manual
+OUT="${QA_OUTPUT_DIR:-tmp/lcvp-release-review/eight-boundaries-browser-manual}"
 mkdir -p "$OUT"
 export PLAYWRIGHT_CORE="${PLAYWRIGHT_CORE:-$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/index.mjs}"
 node node_modules/vite/bin/vite.js --host 127.0.0.1 --port 5743 --strictPort --config "$HERE/vite.config.mjs" > "$OUT/vite.log" 2>&1 &

@@ -3,20 +3,22 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 const { chromium } = await import(process.env.PLAYWRIGHT_CORE);
 const ROOT = process.cwd();
-const OUT = path.join(ROOT, 'tmp/lcvp-release-review/eight-boundaries-browser-manual');
+const OUT = path.resolve(ROOT, process.env.QA_OUTPUT_DIR ?? 'tmp/lcvp-release-review/eight-boundaries-browser-manual');
+if (!OUT.startsWith(path.join(ROOT, 'tmp/lcvp-release-review/') )) throw new Error('Review output must stay inside this worktree scratch folder');
 const HERE = 'scripts/markbank/authoring/reviews/lcvp-resume-20261129/eight-boundaries-browser';
 const cards = JSON.parse(await fs.readFile(`${HERE}/../eight-live-boundaries/generated-17.json`, 'utf8'));
 const current = new Map(JSON.parse(await fs.readFile(`${HERE}/../eight-live-boundaries/before-cards.json`, 'utf8')).map(c => [c.id,c]));
 const changedIds = new Set(cards.map(c => c.id));
 let selected = [...cards].sort((a,b) => a.id.localeCompare(b.id));
+if (process.env.QA_IDS) {
+  const ids = new Set(process.env.QA_IDS.split(','));
+  selected = selected.filter(c => ids.has(c.id));
+  if (selected.length !== ids.size) throw new Error('Unknown requested review card');
+}
 if (process.env.QA_LIMIT) selected = selected.slice(0, Number(process.env.QA_LIMIT));
 await fs.mkdir(OUT, { recursive: true });
 const browser = await chromium.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true });
 const results = [], errors = [], blocked = [], originals = new Map();
-const checkDisk = async () => {
-  const stat = await fs.statfs(ROOT);
-  if (stat.bavail * stat.bsize < 8 * 1024 ** 3) throw new Error('Stopped before next card: less than 8 GiB free');
-};
 const normalize = text => text.replace(/\s+/g, ' ').trim();
 try {
   for (const [width, height] of [[390, 844], [1440, 900]]) for (const theme of ['light', 'dark']) {
@@ -45,7 +47,6 @@ try {
     page.setDefaultTimeout(20000);
     page.on('pageerror', error => errors.push(error.message));
     for (const card of selected) {
-      await checkDisk();
       const prefix = `${card.id}-${width}-${theme}`;
       const result = { id: card.id, width, height, theme, originalPages: card.sourceMaterial?.pages ?? [], changedCard: changedIds.has(card.id) };
       try {

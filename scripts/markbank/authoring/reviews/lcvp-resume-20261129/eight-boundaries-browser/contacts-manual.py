@@ -2,8 +2,11 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageStat
 import json
 import math
+import argparse
 
-source = Path('tmp/lcvp-release-review/eight-boundaries-browser-manual')
+parser = argparse.ArgumentParser()
+parser.add_argument('--source', default='tmp/lcvp-release-review/eight-boundaries-browser-manual')
+source = Path(parser.parse_args().source)
 out = source / 'contacts'
 out.mkdir(exist_ok=True)
 data = json.loads((source / 'results.json').read_text())

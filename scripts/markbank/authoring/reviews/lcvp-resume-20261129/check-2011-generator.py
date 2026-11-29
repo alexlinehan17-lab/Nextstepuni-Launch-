@@ -38,7 +38,8 @@ while pid > 1:
     ancestors.append(pid)
     pid = int(subprocess.check_output(['ps', '-o', 'ppid=', '-p', str(pid)]))
 assert holder in ancestors, 'Shared heavy slot not held by this process chain'
-assert shutil.disk_usage(repo).free >= 10 * 1024**3
+# Alex withdrew the disk-space stop rule on 29 November.
+# The shared heavy-command slot and AC-power requirement still apply.
 assert 'AC Power' in subprocess.check_output(['pmset', '-g', 'batt'], text=True)
 pin = git('rev-parse', 'origin/main').decode().strip()
 run_name = out.name + datetime.now(timezone.utc).strftime('-generator-%Y%m%dT%H%M%SZ')

@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-11-29T17:01:08.594899+00:00",
+  "checkedAt": "2026-11-29T17:16:38.589373+00:00",
   "mainPin": "510e3d1ad466bbc4ed2cc49c3321f8674efa3646",
-  "fixtureSha256": "87126a0827da4b2fe500e12c5160bd485c203473637dcf2e5482d29e3f61c4bf",
+  "fixtureSha256": "e8233bfdb74bef2641acbdd95ba58cb4b62dcad049eb01008a90f5418e405b12",
   "inputs": {
     "components/MarkBank/cards/sizes.json": {
       "sha256": "706d6c65f397e3a2d3618a439e4e47d00a5787b7624ba90033f209c1bf81d49d",
@@ -136,14 +136,33 @@
       "source": "510e3d1ad466bbc4ed2cc49c3321f8674efa3646:examiner-reports/lcvp/schemes/2025-cl.md"
     },
     "candidate.json": {
-      "sha256": "87126a0827da4b2fe500e12c5160bd485c203473637dcf2e5482d29e3f61c4bf",
+      "sha256": "e8233bfdb74bef2641acbdd95ba58cb4b62dcad049eb01008a90f5418e405b12",
       "source": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/scripts/markbank/authoring/reviews/lcvp-resume-20261129/eight-live-boundaries/proposed-cards.json"
     }
   },
-  "success": false,
+  "success": true,
   "scope": "Actual current-main builder on 17 selected asks from eight-live-boundaries; no full deck, filings, Atlas, browser, approval or release claim.",
   "generatorExit": 0,
-  "failure": "AssertionError()",
-  "traceback": "Traceback (most recent call last):\n  File \"/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/scripts/markbank/authoring/reviews/lcvp-resume-20261129/check-2011-generator.py\", line 113, in <module>\n    assert runtime['paperFileid'] == 'LC462CLP000EV' and runtime['schemeCitation']\nAssertionError\n",
-  "scratch": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/tmp/lcvp-release-review/eight-live-boundaries-generator-20261129T170108Z"
+  "built": 17,
+  "dropped": 0,
+  "offeredMarks": 44,
+  "authoredFieldsPreserved": true,
+  "emptyOptionalOmissions": [
+    {
+      "id": "lcvp-2017-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2017-cl-a5-2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    }
+  ],
+  "scratchWrites": [
+    "components/MarkBank/cards/sizes.json",
+    "components/MarkBank/cards/lcvp/common.ts"
+  ],
+  "applicationWritesPreventedBySandbox": true,
+  "scratch": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/tmp/lcvp-release-review/eight-live-boundaries-generator-20261129T171638Z"
 }

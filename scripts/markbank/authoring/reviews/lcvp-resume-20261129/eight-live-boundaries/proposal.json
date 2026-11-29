@@ -1,5 +1,5 @@
 {
-  "preparedAt": "2026-11-29T16:57:51.444806+00:00",
+  "preparedAt": "2026-11-29T17:16:12.396783+00:00",
   "observedMain": "510e3d1ad466bbc4ed2cc49c3321f8674efa3646",
   "mainAuthoredSha256": "fffce0f1e7d347efc6835510377b27cfdc11105d540e8bd416e9556b79ae460f",
   "status": "Coordinator source/filing review; no approval requested by this file",
@@ -80,7 +80,7 @@
               "kind": "criterion",
               "verbatim": "The scheme prints no answer for this part.",
               "marks": 2,
-              "contextNote": "Practice scope: Activity name. Original criterion: Name. Practice scope: Activity name. Name 2m has no internal 1-mark split.",
+              "contextNote": "Practice scope: Activity name. Original criterion: Name. Name 2m has no internal 1-mark split.",
               "unprinted": true,
               "permittedMarks": [
                 0,
@@ -128,7 +128,7 @@
                 1,
                 2
               ],
-              "contextNote": "Practice scope: Activity outline. Original criterion: Outline of activity. Practice scope: Activity outline. Original Outline of activity 2m (1+1). Use the same named activity; no personal example is invented.",
+              "contextNote": "Practice scope: Activity outline. Original criterion: Outline of activity. Original Outline of activity 2m (1+1). Use the same named activity; no personal example is invented.",
               "unprinted": true
             }
           ],
@@ -1564,7 +1564,7 @@
               "kind": "criterion",
               "verbatim": "The scheme prints no answer for this part.",
               "marks": 1,
-              "contextNote": "Practice scope: Business name. Original criterion: Name. Practice scope: Business name. ",
+              "contextNote": "Practice scope: Business name. Original criterion: Name. ",
               "unprinted": true,
               "permittedMarks": [
                 0,
@@ -3052,7 +3052,7 @@
                 4,
                 5
               ],
-              "contextNote": "Practice scope: Action Plan. Original criterion: Action Plan. Practice scope: Action Plan. Five CONTENT points, 5 @ 1m; NO MARKS FOR HEADINGS. Original scaffold: Aims/Objectives | Research methods | Analysis of research | Resources/action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none is invented.",
+              "contextNote": "Practice scope: Action Plan. Original criterion: Action Plan. Five CONTENT points, 5 @ 1m; NO MARKS FOR HEADINGS. Original scaffold: Aims/Objectives | Research methods | Analysis of research | Resources/action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none is invented.",
               "parts": [
                 {
                   "id": "response-1",

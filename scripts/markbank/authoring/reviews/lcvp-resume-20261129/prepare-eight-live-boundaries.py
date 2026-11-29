@@ -33,10 +33,14 @@ def notice(scope):
 
 def unprinted(row, scope, permitted):
     old = row['verbatim']
+    note = row.get('contextNote', '')
+    prefix = 'Practice scope: ' + scope + '. '
+    if note.startswith(prefix):
+        note = note[len(prefix):]
     row.update(id='unprinted-answer', kind='criterion', verbatim=fixed,
                unprinted=True, permittedMarks=permitted)
     row['contextNote'] = ('Practice scope: ' + scope + '. Original criterion: ' + old + '. '
-                          + row.get('contextNote', ''))
+                          + note)
     return row
 
 def scoped(card, ask, row, scope):
