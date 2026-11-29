@@ -36,6 +36,7 @@ import { applyMathematicsReview, validateMathematicsReviewSources, assertReviewe
 import { reviewedPhysicsSource } from './physicsSources.mjs';
 import { reviewedHomeEconomicsSource } from './homeEconomicsSources.mjs';
 import { reviewedLcvpSource, readLcvpDeferredScheme } from './lcvpSources.mjs';
+import { deferredCard } from './deferredIds.mjs';
 import { audioMaterialFault, audioQuestionPaperFileid } from './audioMaterial.mjs';
 import { videoMaterialFault } from './videoMaterial.mjs';
 import { withLiveConceptId } from './liveConceptIds.mjs';
@@ -964,31 +965,8 @@ const ladderOf = (g) => {
 const LEVEL_TOKEN = { higher: 'hl', ordinary: 'ol', common: 'cl', foundation: 'fl' };
 const LEVEL_WORD = { higher: 'Higher', ordinary: 'Ordinary', common: 'Common', foundation: 'Foundation' };
 
-/* A card from the SEC's DEFERRED sitting ("econ-2022-hl-deferred-sa-q1-a",
- * "eng-2022-hl-deferred-q1-a", "dcg-2022-hl-deferred-a2a",
- * "hist-2023-hl-deferred-lm-s1-q1a", cited "... — Deferred sitting"): its own
- * paper, scheme and index entry. Physics, Home Economics and Maths mark theirs
- * the same way on codex/home-economics-continuation-20261101. No other
- * subject's id matches, so every other deck builds exactly as before. */
-const DEFERRED_ID = {
-  economics: /^econ-\d{4}-(?:hl|ol)-deferred-/,
-  engineering: /^eng-\d{4}-(?:hl|ol)-deferred-/,
-  history: /^hist-\d{4}-(?:hl|ol)-deferred-/,
-  spanish: /^es-\d{4}-(?:hl|ol)-deferred-/,
-  dcg: /^dcg-\d{4}-(?:hl|ol)-deferred-/,
-  german: /^de-\d{4}-(?:hl|ol)-deferred-/,
-  biology: /^bio-\d{4}-(?:hl|ol)-deferred-/,
-  physics: /^phys-\d{4}-(?:hl|ol)-deferred-/,
-  'home-economics': /^he-\d{4}-(?:hl|ol)-deferred-/,
-  maths: /^maths-\d{4}-(?:hl|ol|fl)-deferred-/,
-  chemistry: /^chem-\d{4}-(?:hl|ol)-deferred-/,
-  art: /^art-\d{4}-(?:hl|ol)-deferred-/,
-  music: /^mus-\d{4}-(?:hl|ol)-deferred-/,
-  'agricultural-science': /^agsci-\d{4}-(?:hl|ol)-deferred-/,
-  'construction-studies': /^cons-\d{4}-(?:hl|ol)-deferred-/,
-};
-const deferredCard = (subjectId, card) =>
-  Boolean(DEFERRED_ID[subjectId]?.test(String(card?.id ?? '')));
+/* Whether a card is from the SEC's DEFERRED sitting is read one way, from its
+ * id: DEFERRED_ID in deferredIds.mjs, one pattern per subject. */
 /* A deferred Spanish card's documents are its sitting's own: the index's
  * deferred entry labels them "Deferred · Exam Paper", "Deferred · Aural Paper"
  * and "Deferred · Section B" (the loose sheet), and a card names the June

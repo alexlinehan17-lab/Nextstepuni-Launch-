@@ -16,7 +16,7 @@
   },
   "agricultural-science": {
     "cards": 2549,
-    "contentHash": "66a41fdf30ffe221",
+    "contentHash": "e66c6c9f2f9275d1",
     "coveragePct": 100.0,
     "covered": 2927,
     "excluded": 0,
@@ -184,7 +184,7 @@
   },
   "construction-studies": {
     "cards": 1310,
-    "contentHash": "6fa9158d5820fad3",
+    "contentHash": "c95a458ba7823962",
     "coveragePct": 100.0,
     "covered": 874,
     "excluded": 0,
@@ -574,7 +574,7 @@
   },
   "maths": {
     "cards": 5188,
-    "contentHash": "78caa4001fdce205",
+    "contentHash": "ec48a83e371de256",
     "coveragePct": 99.4,
     "covered": 5601,
     "excluded": 0,

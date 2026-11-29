@@ -485,7 +485,8 @@
         }
       ],
       "rows": [
-        "Low Partial Credit — Any work of merit such as identification of a relevant formula."
+        "Low Partial Credit — Any work of merit such as identification of a relevant formula.",
+        "High Partial Credit — An almost correct response e.g. mishandles r²."
       ],
       "inspectedQuestionSha256": "0d32dbc5ca3cfb68b0373a67321d3d04666265465dc832b31533040e2d54dbf3",
       "inspectedSolutionSha256": "2e184965024549b0ae32b943ee0e0a5da6b06e1f24e3a8d112099dc03ca9a8e3"
@@ -583,7 +584,8 @@
       ],
       "rows": [
         "Low Partial Credit — Any work of merit e.g. use of translation indicated.",
-        "High Partial Credit — Almost correct response such as correct centre and radius indicated."
+        "High Partial Credit — Almost correct response such as correct centre and radius indicated.",
+        "High Partial Credit — Correct answer without work shown."
       ],
       "inspectedQuestionSha256": "089bacf7b0490185d010cba392c0842a535c243b934a588999b5d65fa293c2e1",
       "inspectedSolutionSha256": "9d2e6c7254cbfdcd6a0afe8a39afe4f9ce1b4af5132be291b2293ac143135ddb"
@@ -638,7 +640,9 @@
         }
       ],
       "rows": [
-        "High Partial Credit — An almost correct response such as slope of tangent found correctly but fails to finish."
+        "Low Partial Credit — Any work of merit such as identification of a relevant formula.",
+        "High Partial Credit — An almost correct response such as slope of tangent found correctly but fails to finish.",
+        "High Partial Credit — Correct answer without work shown."
       ],
       "inspectedQuestionSha256": "381869189cfc549315981bd5a2a09f679eaf66a6554f477f69e1163721c0bb37",
       "inspectedSolutionSha256": "cc040429582efb803a4669d9fad01b72085336eed63f3a053a99aa65100098af"
