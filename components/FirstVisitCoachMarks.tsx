@@ -14,6 +14,8 @@ import React, { useCallback, useEffect, useState } from 'react';
 import { useMobileAppDesign } from '../hooks/useMobileAppDesign';
 import { useReducedMotion } from './Motion';
 import { useModal } from '../hooks/useModal';
+import { readSafeArea } from './ui/Frame';
+import { COLORS } from '../design/tokens';
 
 const STEPS: { target: string; title: string; body: string }[] = [
   {
@@ -49,7 +51,7 @@ const markSeen = (uid?: string) => {
 };
 
 const INK = 'var(--ink-primary, #1a1a1a)';
-const ACCENT = '#F26B1F';
+const ACCENT = COLORS.accent;
 
 interface Props {
   uid?: string;
@@ -144,7 +146,8 @@ const FirstVisitCoachMarks: React.FC<Props> = ({ uid, onFinish, onOpenGuide }) =
 
   // Caption placement: under the target when there's room, else above it.
   const below = rect ? rect.bottom + 12 : 0;
-  const captionTop = rect ? (below + 170 < window.innerHeight ? below : Math.max(12, rect.top - 182)) : 0;
+  const safe = readSafeArea();
+  const captionTop = rect ? (below + 170 < window.innerHeight - safe.bottom ? below : Math.max(12 + safe.top, rect.top - 182)) : 0;
   const captionLeft = rect ? Math.min(Math.max(12, rect.left), Math.max(12, window.innerWidth - 332)) : 0;
 
   return (
@@ -192,7 +195,7 @@ const FirstVisitCoachMarks: React.FC<Props> = ({ uid, onFinish, onOpenGuide }) =
               <button
                 onClick={() => { markSeen(uid); onOpenGuide(); }}
                 className={`${mobileAppDesign ? 'min-h-11 ' : ''}rounded-full px-3.5 py-1.5 text-[12.5px] font-semibold border-2 transition-transform active:translate-y-0.5`}
-                style={{ borderColor: 'rgba(242,107,31,0.35)', color: ACCENT }}
+                style={{ borderColor: 'rgba(var(--nsu-orange-rgb), 0.35)', color: ACCENT }}
               >
                 Take the full tour
               </button>
@@ -200,7 +203,7 @@ const FirstVisitCoachMarks: React.FC<Props> = ({ uid, onFinish, onOpenGuide }) =
             <button
               onClick={() => (last ? finish() : setStep(v => v + 1))}
               className={`${mobileAppDesign ? 'min-h-11 ' : ''}rounded-full px-4 py-1.5 text-[12.5px] font-semibold text-white transition-transform active:translate-y-0.5`}
-              style={{ backgroundColor: ACCENT, boxShadow: '0 2px 0 #B54D14' }}
+              style={{ backgroundColor: ACCENT, boxShadow: '0 2px 0 var(--accent-dark-hex)' }}
             >
               {last ? 'Done' : 'Next →'}
             </button>
