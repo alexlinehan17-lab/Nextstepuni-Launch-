@@ -53,7 +53,7 @@ const account = (uid: string) => server.docs.get(`settings/${uid}`) as { saved?:
 
 const UID = 'student-aoife';
 const DECK = 'biology-higher';
-const PAPER: Omit<PaperRef, 'at'> = { key: 'biology|2019|higher|en|LC020ALP000EV', subjectId: 'biology', year: 2019, level: 'higher', lang: 'en', fileid: 'LC020ALP000EV', label: 'Paper One', kind: 'paper' };
+const PAPER: Omit<PaperRef, 'at'> = { key: 'biology|2019|higher|ev|LC020ALP000EV', subjectId: 'biology', year: 2019, level: 'higher', lang: 'ev', fileid: 'LC020ALP000EV', label: 'Paper One', kind: 'paper' };
 
 beforeEach(() => {
   server.docs.clear(); server.failWrites = false; server.failReads = false;
@@ -168,7 +168,7 @@ describe('saved papers follow the account', () => {
     togglePin(UID, PAPER, 1_000);
     await settled();
     expect(mocks.setDoc).toHaveBeenCalledWith('settings/student-aoife', { saved: { papers: { all: { [PAPER.key]: {
-      on: true, at: 1_000, subjectId: 'biology', year: 2019, level: 'higher', lang: 'en', fileid: 'LC020ALP000EV', label: 'Paper One',
+      on: true, at: 1_000, subjectId: 'biology', year: 2019, level: 'higher', lang: 'ev', fileid: 'LC020ALP000EV', label: 'Paper One',
     } } } } }, { merge: true });
     switchDevice('laptop');
     expect(listPins(UID)).toEqual([]);
@@ -182,8 +182,8 @@ describe('saved papers follow the account', () => {
 
   it('joins the device\'s saved papers with the account\'s on first load', async () => {
     localStorage.setItem(`nsu-pt-pins:${UID}`, JSON.stringify([{ ...PAPER, at: 100 }]));
-    const other = { ...PAPER, key: 'biology|2018|higher|en|LC020ALP000EV', year: 2018 };
-    server.docs.set(`settings/${UID}`, { saved: { papers: { all: { [other.key]: { on: true, at: 200, subjectId: 'biology', year: 2018, level: 'higher', lang: 'en', fileid: other.fileid, label: 'Paper One' } } } } });
+    const other = { ...PAPER, key: 'biology|2018|higher|ev|LC020ALP000EV', year: 2018 };
+    server.docs.set(`settings/${UID}`, { saved: { papers: { all: { [other.key]: { on: true, at: 200, subjectId: 'biology', year: 2018, level: 'higher', lang: 'ev', fileid: other.fileid, label: 'Paper One' } } } } });
     expect((await syncPins(UID))?.map(r => r.key)).toEqual([other.key, PAPER.key]);
     expect(Object.keys((account(UID)?.saved as { papers: { all: Data } }).papers.all).sort()).toEqual([other.key, PAPER.key].sort());
   });
