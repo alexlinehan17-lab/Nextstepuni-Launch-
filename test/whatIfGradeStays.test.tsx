@@ -11,7 +11,7 @@ import React from 'react';
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, test, vi } from 'vitest';
 import CAOPointsSimulator from '@/components/CAOPointsSimulator';
-import type { StudentSubjectProfile } from '@/components/subjectData';
+import type { Grade, StudentSubjectProfile } from '@/components/subjectData';
 import { computeBestSixBreakdown } from '@/components/pointsScenarioStore';
 import { DEMO_STUDENT_UID } from '@/data/devStudent';
 
@@ -39,7 +39,7 @@ const makeProfile = (biology: 'H5' | 'H4' = 'H5'): StudentSubjectProfile => ({
   examStartDate: '2027-06-09', restDays: [], createdAt: '2026-08-23T00:00:00.000Z', updatedAt: '2026-08-23T00:00:00.000Z',
 } as StudentSubjectProfile);
 
-const totalWith = (profile: StudentSubjectProfile, biology: string) => computeBestSixBreakdown(profile.subjects.map(s => ({
+const totalWith = (profile: StudentSubjectProfile, biology: Grade) => computeBestSixBreakdown(profile.subjects.map(s => ({
   subjectName: s.subjectName, grade: s.subjectName === 'Biology' ? biology : s.currentGrade!, level: s.level,
 }))).total;
 const pinned = () => document.querySelector('.pp7-wi .pp7-total')?.textContent;
