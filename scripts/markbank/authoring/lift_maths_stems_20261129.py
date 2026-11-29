@@ -1047,7 +1047,7 @@ def write_record(P, verdicts):
                      'paper': {'higher': 'Higher', 'ordinary': 'Ordinary', 'foundation': 'Foundation'}[r['level']]
                      + ' ' + re.search(r'-(p\d(?:-project)?)-q', r['id']).group(1).replace('p', 'Paper ', 1)
                      .replace('-project', ' (Project Maths edition)'),
-                     'questionRef': 'Q' + ', '.join(r['printedParts']),
+                     'questionRef': ', '.join(r['printedParts']),
                      'paperFile': f"exampapers/{r['year']}/{r['paper']}",
                      'paperPages': p['pages'] or r['sourcePages'],
                      'stemBefore': p['old'], 'stemAfter': p['new'],
