@@ -1,0 +1,1 @@
+The first isolated generator run copied the older 2010–2013 transcript inventory only. It lacked transcripts for the 2015–2025 candidate years and built four missing-answer cards while dropping thirteen source-text cards. No application was changed. The next run must add the exact required transcripts from its pinned main commit; no matcher is changed.

@@ -1,0 +1,1137 @@
+[
+  {
+    "id": "lcvp-2022-cl-c2b",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "c2b",
+    "level": "common",
+    "year": 2022,
+    "section": "C",
+    "questionRef": "2022 CL Section C Q2(b)",
+    "questionText": "Describe an out-of-school learning experience you could undertake to help you choose your future career.",
+    "stem": "A career investigation is useful when making a choice about your future career.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "experience",
+        "kind": "point",
+        "verbatim": "name the experience",
+        "marks": 1,
+        "contextNote": "Name ONE out-of-school learning experience, 1 mark. Full original options: Work experience/job | Work shadowing | Relevant taster course | Careers exhibition | Interview a person in your chosen career | College open days"
+      },
+      {
+        "id": "description",
+        "kind": "criterion",
+        "verbatim": "description",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "contextNote": "THREE valid description points about that SAME experience, 1 mark each. The source gives six possible experiences, not a completed personal description; none is invented.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: The six printed learning-experience names have no descriptions. Keep every name; the notice applies only to the missing descriptions."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2022 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        21
+      ],
+      "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2023-cl-c2b",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-0",
+    "conceptId": "skills-good-secretary-explaining-these-skills",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q2(b)",
+    "questionText": "Identify the skills of a good secretary, explaining why these skills are important.",
+    "stem": "Your LCVP class has been asked to organise a careers exhibition for the senior students in your school.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Identify the skills of a good secretary, explaining why these skills are important. 6 marks 3 x 2 (1+1)",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Identify the skills of a good secretary, explaining why these skills are important. 6 marks 3 x 2 (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Organisational skills – organises the venue/equipment etc., send notice and agenda | 2. IT skills – emails etc. | 3. Planning skills – planning for AGM etc. | 4. Communication skills – liaise with chairperson re organizing meeting | 5. Listening skills for writing up accurate minutes | 6. Writing skills – writing up minutes/composing emails | 7. Time Management skills – ensure meeting organised on time and minutes completed for next meeting | 8. Interpersonal skills | 9. Confidentiality – Tact/discretion/diplomacy Etc.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: Options 8 (Interpersonal skills) and 9 (Confidentiality – Tact/discretion/diplomacy) name skills or qualities but give no explanation of why they are important. All nine printed options remain."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2023 allocation; historical universal award retained for A6"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        19
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2023-cl-c2c",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-0",
+    "conceptId": "benefits-working-team-when-organising-exhibition",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q2(c)",
+    "questionText": "Discuss three benefits of working as a team when organising the exhibition.",
+    "stem": "Your LCVP class has been asked to organise a careers exhibition for the senior students in your school.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Discuss three benefits of working as a team when organising the exhibition. 6 marks Three benefits explained 3 x 2 marks (1+1)",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Discuss three benefits of working as a team when organising the exhibition. 6 marks Three benefits explained 3 x 2 marks (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Work is shared/job gets done quicker/better quality work | 2. You have students with different skills which make the exhibition more successful | 3. Variety of ideas/ easier to solve problems quicker/better decisions made | 4. The Exhibition is run well when students are happier and working well together with students who have a common interest/makes new friendships | 5. In case of absenteeism of another student it is easier to take over as you have been working closely together | 6. No one person has too much responsibility/is under too much pressure/everyone takes ownership of the parts of the task they are responsible for/no duplication of roles | 7. Skills learned",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: Option 7 (Skills learned) has no explanation of the benefit. All seven printed options remain, including the explanations supplied for the other options."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2023 allocation; historical universal award retained for A6"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        20
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2023-cl-c6b",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "skills-learned-improved-result-planning-visit",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q6(b)",
+    "questionText": "Explain three skills you learned/improved as a result of planning your visit out/visit in.",
+    "stem": "The visit out and visit in activities in Link Modules can provide many learning opportunities.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Explain three skills you learned/improved as a result of planning your visit out/visit in. 6 marks 3 x 2 marks (1 + 1) 1m for skill, 1m for expansion",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Explain three skills you learned/improved as a result of planning your visit out/visit in. 6 marks 3 x 2 marks (1 + 1) 1m for skill, 1m for expansion Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Communication | 2. Organisation | 3. Planning | 4. Teamwork | 5. Interpersonal | 6. Financial skills | 7. Research skills List is not exhaustive",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: The seven printed skill names have no expansions. All seven names and the original marking instructions remain."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2023 allocation; historical universal award retained for A6"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        31
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-a6",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-2",
+    "conceptId": "benefits-teamwork-volunteers-pax",
+    "level": "common",
+    "year": 2024,
+    "section": "A",
+    "questionRef": "2024 CL Section A Q6",
+    "questionText": "Outline the benefits of teamwork to the volunteers at Pax.",
+    "stem": "",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "anyN",
+        "verbatim": "Outline the benefits of teamwork to the volunteers at Pax. 6 marks 3 @ 2m (0/2) expansion needed",
+        "marks": 6,
+        "openList": true,
+        "group": {
+          "claimMax": 3,
+          "perOption": 2,
+          "options": [
+            "Sharing the workload, not doing all the work yourself, work is completed quicker, reduces stress, less responsibility, no one person is under too much pressure",
+            "Working together to achieve a common goal, more motivated",
+            "Builds friendships, meet new people, sense of belonging",
+            "Encourages communication, collaboration, creativity, builds empathy (any one of these points with an expansion)",
+            "Helps volunteers to feel good by doing good, sense of wellbeing",
+            "Decisions can be made, problems solved more quickly",
+            "Team members will have a variety of skills, strengths, more ideas, experience"
+          ]
+        },
+        "contextNote": "Choose any 3 distinct responses across the complete original pool. Each response receives 2 or 0 marks; no unprinted partial step is inferred.  Original allocation is 3 @ 2m (0/2), expansion needed. Each complete expanded response receives 2 or 0; there is no 1-mark step."
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: Option 4 lists communication, collaboration, creativity and empathy and explicitly requires an expansion, but prints none for those four alternatives. All seven printed options remain."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2024 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        6
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2024 LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC462CLP031EV.mov",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC462CLP031EV.mov",
+      "secFileid": "LC462CLP031EV.mov",
+      "attribution": "State Examinations Commission — original 2024 Common Level English audiovisual recording.",
+      "presentationNote": "Watch the original Recruitment of Volunteers sequence with its sound before answering. Follow the original printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original audiovisual instructions",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2024-cl-b1",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-0",
+    "conceptId": "enterprising-characteristics-skills-shown-sandra",
+    "level": "common",
+    "year": 2024,
+    "section": "B",
+    "questionRef": "2024 CL Section B Q1",
+    "questionText": "Explain three enterprising characteristics/skills shown by Sandra.",
+    "stem": "So Soft by Sandra Sandra always had an interest in fashion and graduated from college with a degree in Business. Having worked as a fashion buyer for several years, she was promoted to team leader. She enjoyed her job and gained experience in contract negotiation, budgetary control, logistics, predicting future trends and people management. A few years later, Sandra had a baby born with sensitive skin. She found it very difficult to source baby clothes in Ireland that did not irritate his skin. She realised there was a gap in the market for sustainable organic clothing for children and babies. Following her return to work after maternity leave, Sandra was made redundant. Her employer left the Irish market due to a downturn in the global economy. Remembering her organic clothing idea, Sandra arranged a meeting with her Local Enterprise Office (LEO). They explained the importance of preparing a business plan and advised her how to secure funding for her new venture. She was also informed that she may be eligible for social welfare supports. With this knowledge, Sandra decided to take the risk to start up So Soft by Sandra. Using her own savings, a small loan from her local bank, and a grant from LEO, Sandra launched her online business. She became a member of a local co‐operative, buying recycled organic clothing from local suppliers and using the services of dressmakers to make her clothes. It was important to Sandra to stay true to her core values and to reduce waste while promoting a circular economy. After two years of trading, Sandra felt that there was no more capacity to expand in the organic baby clothes market. She had already added organic baby accessories and personalised gifts to her product range. Sticking to her theme of a circular economy and having completed online surveys and focus groups with clients, Sandra now offers an online marketplace, called Babyboo, where pre‐loved baby clothes can be bought and sold. Sandra’s business model takes 15% of each sale made on the Babyboo platform. By reselling baby clothes, Sandra is keeping these clothes in use for longer. Despite the hard work involved in running a small business, Sandra does not regret moving from being an employee to being a business owner. She has won several industry awards for her innovative product design and sustainable business practices. Sandra has been offered the opportunity to sell her clothing range and accessories in a large Dublin department store. It will mean that she will reach a wider audience and grow her business but it will require further financial investment. At the same time, the online fashion retailer, Zebra, has offered her €1 million for her Babyboo platform. She is presently examining the various options available to her.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Explain three enterprising characteristics/skills shown by Sandra. 6 marks 3@2m (1 + 1)",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Explain three enterprising characteristics/skills shown by Sandra. 6 marks 3@2m (1 + 1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Proactive | 2. Creative/Innovative | 3. Risk Taker | 4. Flexible/Adaptable | 5. Independent | 6. Future focussed/long term focus | 7. Decisive | 8. Self-aware | 9. Persistent | 10. Hardworking List is not exhaustive, but answer must be relevant to Sandra",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: The ten printed characteristics have no explanations linked to Sandra. All ten names and the requirement to relate explanations to Sandra remain."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2024 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "So Soft by Sandra — complete case study",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          10
+        ],
+        "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2024-cl-c1d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "reasons-business-might-fail",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q1(d)",
+    "questionText": "Explain three reasons why a business might fail.",
+    "stem": "Marketing is an essential part of business.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Explain three reasons why a business might fail. 9 marks 3@3m (1 + 1 + 1) Reason and 2 valid expansions No repetition of expansions",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Explain three reasons why a business might fail. 9 marks 3@3m (1 + 1 + 1) Reason and 2 valid expansions No repetition of expansions Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Lack of planning | 2. Lack of finance | 3. Poor market research | 4. Lack of availability of skilled work force/badly trained workers | 5. Lack of management skills | 6. Poor location | 7. Slowdown in the economy/ economic factors/recession/high unemployment/government policy e.g. minimum wage | 8. Poor quality product/service/lack of customers | 9. Industrial relations issues | 10. Competition | 11. Poor customer service | 12. Continuity of the business – death of the owner | 13. Not having the correct price point/price too high/too low Each profile is a reason plus TWO valid expansions; no repetition of expansions.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: The scheme requires two valid expansions for each chosen reason, but does not supply all of those expansions. Keep all thirteen reasons and every printed example or clarification; the notice applies only where a required expansion is absent."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2024 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        18
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c3b",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-4",
+    "conceptId": "design-suitable-questions-be-used-questionnaire",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q3(b)",
+    "questionText": "Design three suitable questions to be used in a questionnaire investigating an aspect mentioned in (a) above.",
+    "stem": "My Own Place encourages change for the future. List four key aspects of your local area.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "questions",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "contextNote": "Printed criterion: Three questions Three suitable questions about ONE aspect chosen in C3(a), 2 or 0 each. No repetition; each question must be specific to that same aspect. Original guidance: Three questions relevant to the aspect mentioned in part (a). No repetition of questions/need to be specific to the one aspect only.. The source supplies a grid, not completed model questions; no models are invented. The scheme gives marks for the response but supplies no model answer.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ],
+        "unprinted": true
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2024 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        22
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c4dii",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-3",
+    "conceptId": "evaluation-prepared-part-work-experience-shadowing",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q4(d)(ii)",
+    "questionText": "Outline the evaluation you prepared as part of your work experience/shadowing diary.",
+    "stem": "Work experience/shadowing helps students to make decisions about career choices.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "career",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Printed criterion: Career aspiration/future studies - Do they still want/does not want to pursue the career and why. How are they going to achieve the career/career plan/course? * Compulsory point. COMPULSORY career aspirations/future studies response, 2 marks (1+1). Explain YOUR evaluation; no completed personal model is invented. The scheme gives marks for the response but supplies no model answer.",
+        "unprinted": true
+      },
+      {
+        "id": "other-applications",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "contextNote": "Printed criterion: How what is learnt can be applied TWO other applications, each 2 marks (1+1). These cannot replace the compulsory career/future studies point. Full original guidance: How what is learnt can be applied at - home? | How what is learnt can be applied at - school? | How what is learnt can be applied in the - community? The scheme gives marks for the response but supplies no model answer.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "unprinted": true
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2024 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        27
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2025-cl-b2ii",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "ways-could-ask-people-glenhale-their",
+    "level": "common",
+    "year": 2025,
+    "section": "B",
+    "questionRef": "2025 CL Section B Q2(ii)",
+    "questionText": "Describe three ways you could ask the people of Glenhale for their opinion as part of the public consultation process.",
+    "stem": "Glenhale Glenhale, a market town, is located in the midlands of Ireland with easy access to a motorway offering connectivity to two large cities. It is steeped in architectural and historical heritage with a castle and gardens attracting tourists during the summer months. The town has a very active historical society who have identified a number of sites which, if developed, could increase the town's tourism potential. Glenhale has a business and innovation park on the outskirts of the town. There is potential for growth in the pharmaceutical and food sectors. Enterprise Ireland and the IDA are actively seeking appropriate enterprises to occupy the last remaining business units to ensure there are adequate job opportunities for local people. The local education and training centres are offering courses relevant to the pharmaceutical and food sectors, attracting students from outside the town. The town has five primary schools and one large co-educational secondary school. Three of the primary schools are located in the town centre. During school drop off and collection times there is major traffic congestion and the town is inaccessible to the local people trying to get to work or use the businesses in the town. Business owners have complained that it is affecting footfall, sales and ability to recruit staff. Fewer businesses are setting up in the town centre due to issues with traffic congestion, including major international retailers who chose alternative towns. To maintain the vibrancy and vitality of the town centre, the Glenhale Improvement Team was formed which consisted of all local major stakeholders. At its inaugural meeting many issues were identified including the areas of traffic congestion in the town. Developing tourism potential and securing suitable industry for the area were also discussed. The Glenhale Improvement Team set about undertaking a public consultation process to identify the concerns and suggestions of the local community in relation to the development of the town centre. Locals were surveyed for their thoughts. After analysing the suggestions put forward the Glenhale Improvement Team have prioritised and costed some of the suggestions made and created a number of action plans to put these projects in place. They communicate with the local townspeople about their progress via an email mailing list, a dedicated website and social media accounts. They also use these channels to appeal for volunteers to assist with certain aspects of the projects. They have appealed to local businesses to stay open while the traffic congestion solutions are being put in place. The Glenhale Improvement Team model is a collaborative approach which has promoted genuine solutions to sustain and revive the town centre.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Describe three ways you could ask the people of Glenhale for their opinion as part of the public consultation process. 3@ 2m (1+1) Valid expansion required/no repetition",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Describe three ways you could ask the people of Glenhale for their opinion as part of the public consultation process. 3@ 2m (1+1) Valid expansion required/no repetition Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Survey/Questionnaire | 2. Interview/direct questioning | 3. Focus group/discussion | 4. Social media platforms | 5. Public meetings | 6. Suggestion Box",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: All six consultation methods are names or equivalent names, without the required valid expansions. All six printed methods remain."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2025 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Glenhale — complete case study",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          11
+        ],
+        "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2025-cl-c1b",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-4",
+    "conceptId": "benefits-recreational-facilities-organised-activities-teenagers",
+    "level": "common",
+    "year": 2025,
+    "section": "C",
+    "questionRef": "2025 CL Section C Q1(b)",
+    "questionText": "Outline the benefits of recreational facilities and organised activities for teenagers in local areas.",
+    "stem": "Consider your local area.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Outline the benefits of recreational facilities and organised activities for teenagers in local areas. 4 marks 2@2 (1+1) + valid expansion",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "contextNote": "Choose any 2 distinct responses across the full pool. Original allocation: Outline the benefits of recreational facilities and organised activities for teenagers in local areas. 4 marks 2@2 (1+1) + valid expansion Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Reduces anti-social behaviour eg vandalism/loitering etc. | 2. Helps physical wellbeing/improves fitness and cardiovascular health/improved sleep | 3. Helps mental wellbeing/reducing stress/gives them something to do | 4. Helps develop social skills/shared experiences/improved relationships/builds confidence/self-esteem/sense of belonging | 5. Develops team building skills which will helps them in the future | 6. Personal skills/qualities developed or learned The source also prints “Etc.”.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: Option 6 (Personal skills/qualities developed or learned) has no specific skill example or expansion. Keep every printed option and all explanations supplied elsewhere."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2025 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        16
+      ],
+      "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2025-cl-c4b",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "key-areas-informed-about-during-visit",
+    "level": "common",
+    "year": 2025,
+    "section": "C",
+    "questionRef": "2025 CL Section C Q4(b)",
+    "questionText": "Outline four key areas you were informed about during this visit.",
+    "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "visit-content",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "contextNote": "Printed criterion: Outline four key areas Four CONTENT points from YOUR visit, 4 x 1 mark. The source explicitly states No marks for headings. These are the complete original scaffold areas, not paid label selections: Background/history of entrepreneur | Description of Product/Service | Marketing | Health & Safety | Staffing | Finance | Challenges faced | Future plans | Environment/CSR/Sustainability | Production/Manufacturing process | Etc The scheme gives marks for the response but supplies no model answer.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-4",
+            "verbatim": "Response 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ],
+        "unprinted": true
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2025 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        25
+      ],
+      "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2025-cl-c5d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "key-areas-information-include-body-report",
+    "level": "common",
+    "year": 2025,
+    "section": "C",
+    "questionRef": "2025 CL Section C Q5(d)",
+    "questionText": "Describe four key areas of information that you would include in the body of the report on this activity.",
+    "stem": "Your Link Modules class has been asked to fundraise for a charity of your choice.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 8,
+    "rows": [
+      {
+        "id": "responses",
+        "kind": "criterion",
+        "verbatim": "Describe four key areas of information that you would include in the body of the report on this activity. 8 marks 4@2m (1+1)",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "contextNote": "Choose any 4 distinct responses across the full pool. Original allocation: Describe four key areas of information that you would include in the body of the report on this activity. 8 marks 4@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Summary of activity/Introduction/Background/Purpose | 2. Finance/Projected costs/money raised/ Sponsorship/donations | 3. Allocation of roles/Committee members selected | 4. Organising the event/Resources needed | 5. Planning- Date/time /location | 6. Market research/marketing/advertising | 7. Day of event/my responsibilities on the day The source also prints “Etc.”.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Response 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-4",
+            "verbatim": "Response 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: The scheme names seven report areas and their components but gives no developed description of the actual fundraising activity. All areas, components, examples and marking instructions remain."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2025 allocation; complete source guidance retained"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        30
+      ],
+      "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  }
+]

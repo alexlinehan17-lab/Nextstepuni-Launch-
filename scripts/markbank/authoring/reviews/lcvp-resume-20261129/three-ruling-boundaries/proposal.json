@@ -1,0 +1,1507 @@
+{
+  "preparedAt": "2026-11-29T17:12:10.161256+00:00",
+  "observedMain": "510e3d1ad466bbc4ed2cc49c3321f8674efa3646",
+  "existingCards": 3,
+  "proposedAsks": 8,
+  "totalMarksUnchanged": 23,
+  "pairs": [
+    {
+      "existingId": "lcvp-2023-cl-c4c",
+      "before": {
+        "id": "lcvp-2023-cl-c4c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "apply-marketing-mix-product-price-promotion",
+        "level": "common",
+        "year": 2023,
+        "section": "C",
+        "questionRef": "2023 CL Section C Q4(c)",
+        "questionText": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+        "stem": "A business requires many elements to be successful.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "marketing-p-1",
+            "kind": "criterion",
+            "verbatim": "Product/service",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Product/service Name of product USP Description Packaging Quality Good design",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "marketing-p-2",
+            "kind": "criterion",
+            "verbatim": "Price",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Price Pricing/price strategy/Premium penetration/skimming/high price strategy/low price You will be able to sell at a price which customers are willing to pay You can cover your costs (raw materials/staff) as well as make a profit Be in line with competitors",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "marketing-p-3",
+            "kind": "criterion",
+            "verbatim": "Place",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Place Where to sell your product Channels of distribution – how the product gets to market/ wholesalers/retailer/internet/telesales Logistics/transportation of product",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "marketing-p-4",
+            "kind": "criterion",
+            "verbatim": "Promotion",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Promotion Advertise the product/target market Sales promotion Personal selling Public Relations – sponsorship/celebrity endorsement/influencer/giving back to local community",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2023 allocation; historical universal award retained for A6"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            26
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "proposedAfter": [
+        {
+          "id": "lcvp-2023-cl-c4c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "apply-marketing-mix-product-price-promotion",
+          "level": "common",
+          "year": 2023,
+          "section": "C",
+          "questionRef": "2023 CL Section C Q4(c) — Product/service",
+          "questionText": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+          "stem": "A business requires many elements to be successful.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "marketing-p-1",
+              "kind": "criterion",
+              "verbatim": "Product/service",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: Product/service. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Product/service Name of product USP Description Packaging Quality Good design",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: The scheme gives generic Product/service guidance but no specific application to the chosen business. All printed guidance above remains."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original scheme allocation; practice scope: Product/service."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              26
+            ],
+            "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2023-cl-c4c-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-2",
+          "level": "common",
+          "year": 2023,
+          "section": "C",
+          "questionRef": "2023 CL Section C Q4(c) — Price",
+          "questionText": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+          "stem": "A business requires many elements to be successful.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "marketing-p-2",
+              "kind": "criterion",
+              "verbatim": "Price",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: Price. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Price Pricing/price strategy/Premium penetration/skimming/high price strategy/low price You will be able to sell at a price which customers are willing to pay You can cover your costs (raw materials/staff) as well as make a profit Be in line with competitors",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original scheme allocation; practice scope: Price."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              26
+            ],
+            "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2023-cl-c4c-3",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-3",
+          "level": "common",
+          "year": 2023,
+          "section": "C",
+          "questionRef": "2023 CL Section C Q4(c) — Promotion",
+          "questionText": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+          "stem": "A business requires many elements to be successful.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "marketing-p-4",
+              "kind": "criterion",
+              "verbatim": "Promotion",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: Promotion. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Promotion Advertise the product/target market Sales promotion Personal selling Public Relations – sponsorship/celebrity endorsement/influencer/giving back to local community",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original scheme allocation; practice scope: Promotion."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              26
+            ],
+            "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2023-cl-c4c-4",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-4",
+          "level": "common",
+          "year": 2023,
+          "section": "C",
+          "questionRef": "2023 CL Section C Q4(c) — Place",
+          "questionText": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+          "stem": "A business requires many elements to be successful.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "marketing-p-3",
+              "kind": "criterion",
+              "verbatim": "Place",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: Place. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Place Where to sell your product Channels of distribution – how the product gets to market/ wholesalers/retailer/internet/telesales Logistics/transportation of product",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original scheme allocation; practice scope: Place."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              26
+            ],
+            "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "ruleApplication": "The paper names four fixed Ps and the scheme gives two marks to each. This is the final named-item rule, not a printed choice.",
+      "earlierFirstReaderRows": [
+        {
+          "ref": "C4c",
+          "marks": 8,
+          "paperPhysicalPages": [
+            26
+          ],
+          "schemePhysicalPages": [
+            15,
+            16
+          ],
+          "headingIds": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "scope": "Apply four marketing-mix Ps; no marks for headings, two applications each, one linked business answer",
+          "r4": "none"
+        }
+      ],
+      "earlierSecondReaderFile": "2023-june-boundary-review/census-second-reader.json",
+      "earlierSecondReaderRows": [
+        {
+          "printedLeaf": "C4(c)",
+          "literalQuestion": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+          "paperPhysicalPages": [
+            26
+          ],
+          "schemePhysicalPages": [
+            15,
+            16
+          ],
+          "schemePrintedPages": [
+            14,
+            15
+          ],
+          "allocationQuotes": [
+            "Four P’s named and applied",
+            "4 x 2 marks (1+1)",
+            "No marks for headings",
+            "2 valid applications for",
+            "each of the 4 Ps"
+          ],
+          "asks": [
+            {
+              "sourceAddress": "C4(c) / source split 1",
+              "marks": 2,
+              "headingCodes": [
+                "business"
+              ],
+              "headingReason": "Apply Product in the marketing mix.",
+              "literalQuestionSpan": [
+                "Apply the marketing mix (",
+                "Product",
+                ") to a business enterprise that you are familiar with."
+              ],
+              "id": "lcvp-2023-cl-c4c",
+              "conceptId": "apply-marketing-mix-product-price-promotion",
+              "headingIds": [
+                "link-modules-common-2-local-business-enterprises"
+              ],
+              "identityStatus": "existing live identity preserved",
+              "fullQuestionContext": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+              "precedingSourcePages": [
+                25
+              ],
+              "paperPages": [
+                26
+              ],
+              "schemePages": [
+                15,
+                16
+              ]
+            },
+            {
+              "sourceAddress": "C4(c) / source split 2",
+              "marks": 2,
+              "headingCodes": [
+                "business"
+              ],
+              "headingReason": "Apply Price in the marketing mix.",
+              "literalQuestionSpan": [
+                "Apply the marketing mix (",
+                "Price",
+                ") to a business enterprise that you are familiar with."
+              ],
+              "id": "lcvp-2023-cl-c4c-2",
+              "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-2",
+              "headingIds": [
+                "link-modules-common-2-local-business-enterprises"
+              ],
+              "identityStatus": "new proposal; absent from pinned main",
+              "fullQuestionContext": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+              "precedingSourcePages": [
+                25
+              ],
+              "paperPages": [
+                26
+              ],
+              "schemePages": [
+                15,
+                16
+              ]
+            },
+            {
+              "sourceAddress": "C4(c) / source split 3",
+              "marks": 2,
+              "headingCodes": [
+                "business"
+              ],
+              "headingReason": "Apply Promotion in the marketing mix.",
+              "literalQuestionSpan": [
+                "Apply the marketing mix (",
+                "Promotion",
+                ") to a business enterprise that you are familiar with."
+              ],
+              "id": "lcvp-2023-cl-c4c-3",
+              "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-3",
+              "headingIds": [
+                "link-modules-common-2-local-business-enterprises"
+              ],
+              "identityStatus": "new proposal; absent from pinned main",
+              "fullQuestionContext": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+              "precedingSourcePages": [
+                25
+              ],
+              "paperPages": [
+                26
+              ],
+              "schemePages": [
+                15,
+                16
+              ]
+            },
+            {
+              "sourceAddress": "C4(c) / source split 4",
+              "marks": 2,
+              "headingCodes": [
+                "business"
+              ],
+              "headingReason": "Apply Place in the marketing mix.",
+              "literalQuestionSpan": [
+                "Apply the marketing mix (",
+                "Place",
+                ") to a business enterprise that you are familiar with."
+              ],
+              "id": "lcvp-2023-cl-c4c-4",
+              "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-4",
+              "headingIds": [
+                "link-modules-common-2-local-business-enterprises"
+              ],
+              "identityStatus": "new proposal; absent from pinned main",
+              "fullQuestionContext": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+              "precedingSourcePages": [
+                25
+              ],
+              "paperPages": [
+                26
+              ],
+              "schemePages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "marks": 8,
+          "decision": "split",
+          "choiceContextAndR7Reason": "Four specifically named mandatory categories, explicitly two marks for each, support four2-mark applications. Keep the paper’s Product/Price/Promotion/Place order and same chosen business on all four; no marks for headings and two applications per category. This is not an any-N choice or an artefact with inseparable components.",
+          "r4": [
+            {
+              "part": 1,
+              "scope": "partial",
+              "finding": "Product/service gives generic Name of product/USP/Description/Packaging/Quality/Good design guidance, but no specific selected-business product application. Retain all guidance and scope the fixed notice only to that unprinted application; the other categories do print indicative strategies/channels/actions, so do not erase those answers.",
+              "askId": "lcvp-2023-cl-c4c",
+              "fixedLine": "The scheme prints no answer for this part.",
+              "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+              "existingFixedNotice": false,
+              "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+            }
+          ],
+          "existingId": "lcvp-2023-cl-c4c",
+          "existingConceptId": "apply-marketing-mix-product-price-promotion",
+          "existingInternalTopicId": "lcvp-link-modules-1-1",
+          "matchedQuestionText": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+          "allBaselineFieldsEqualPinnedMain": true,
+          "immutableHintsReadAfterSourceFreeze": {
+            "physicalGroup": "15",
+            "priorAtlasHeadings": [
+              "link-modules-common-2-local-business-enterprises"
+            ],
+            "curriculumTags": [
+              {
+                "n": "15",
+                "primary": "lcvp-link-modules-1-1"
+              }
+            ]
+          },
+          "fullSchemePages": [
+            {
+              "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+              "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+              "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+              "year": 2023,
+              "kind": "markingschemes",
+              "physicalPage": 15,
+              "text": "14 \n \n \n \n \n \n \nQ.4  A business requires many elements to be successful. \n \n \n(a)  Why is it important for a business to plan for the future? \n \n                                                                                                                               4 marks \nTwo valid reasons  \n \n \n \n \n \n \n \n     2 x 2 marks (1 + 1) \n1. To foresee and anticipate future trends/changes in consumer tastes/problems \n2. It allows you set realistic aims/ objectives/goals/targets which are achievable \n3. You can review existing position and see if any changes are needed/make decisions \n4. You are aware of financial requirements and a plan is needed if applying for a loan or grant/ \nattract investors \n5. You can draw up budgets and limit spending/finance resources in the future \n6. To keep ahead of the competition.  \n7. Carry out a SWOT analysis to help the business to identify their Strength, Weaknesses, \nOpportunity and Threats \n8. Plan for resources needed e.g. staff \n \n(b)  Consider the location of a business in your local area. Outline two reasons why it is \n \nlocated there.  \n \n  \n \n \n \n \n \n \n \n \n \n4 marks \nTwo valid reasons  \n \n \n \n \n \n \n \n \n2 x 2 marks (1+1) \n1. Close to markets/availability of raw materials/customers/accessible. \n2. Premises was available, tradition, there a long time/industrial estate/ cost of premises \n3. Availability of suitable workforce \n4. Legal/Environmental issues \n5. Economic reasons/grant for being in a Business Centre/rural area. \n6. Infrastructure/close to good roads/parking/transport links/ Wi-Fi speeds \n \n \n(c) \nApply the marketing mix (Product, Price, Promotion, and Place) to a business enterprise \nthat you are familiar with.   \n \n \n \n \n \n \n \n 8 marks \nFour P’s named and applied      \n \n \n \n \n \n4 x 2 marks (1+1) \n4 P’s Marketing Mix   \n \n \n \n \n \n \nNo marks for headings \n1. Product/service description \n \n \n \n \n \n2 valid applications for  \n2. Price \n \n \n \n \n \n \n \n \neach of the 4 Ps \n3. Place \n4. Promotion  \n \n1. Product/service \nName of product \nUSP \nDescription \nPackaging \nQuality \n"
+            },
+            {
+              "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+              "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+              "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+              "year": 2023,
+              "kind": "markingschemes",
+              "physicalPage": 16,
+              "text": "15 \n \nGood design \n \n \n \n2. Price \nPricing/price strategy/Premium penetration/skimming/high price strategy/low price \nYou will be able to sell at a price which customers are willing to pay \nYou can cover your costs (raw materials/staff) as well as make a profit \nBe in line with competitors \n \n3. Place \nWhere to sell your product \nChannels of distribution – how the product gets to market/ \nwholesalers/retailer/internet/telesales \nLogistics/transportation of product  \n \n \n4. Promotion \nAdvertise the product/target market \nSales promotion  \nPersonal selling \nPublic Relations – sponsorship/celebrity endorsement/influencer/giving back to local community \n \n \n(d) \nExplain three methods a business may use to evaluate its success.  Give reasons why the \nbusiness may have chosen these methods.   \n \n  \n \n \n \n \n \n \n9 marks \nThree methods explained  \n \n \n \n \n3 x 3 marks (1+1+1) \nNo repetition of reasons \n \n \n \n             1 for Method \n \n  \n \n \n \n \n \n \n1 for Explanation of Method \n \n  \n \n \n \n \n \n \n1 for reason of choosing Method \n \n1. Profits/turnover/sales - increased from previous years. Meeting targeted profits/Improved \nshare     price \n2. Comparisons with competitors/market share/being the dominant business in a particular \n     industry or for a particular product \n3. Winning awards/recognition from the industry/ISO awards \n4. Good staff relations/no strikes/low staff turnover/committed hardworking staff \n5. Customer loyalty/customers stay with the business, keep coming back/customer feedback \n6. Size of the business/expansion/gaining new markets/new products/diversification \n7. Continuity/length of time in business \n8. Evaluate the success by comparing your business plan to your progress/achieving aims \n \n \n \n \n \n \n \n \n \n \n"
+            }
+          ],
+          "originalPaperPages": [
+            {
+              "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+              "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+              "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+              "year": 2023,
+              "kind": "exampapers",
+              "physicalPage": 26,
+              "text": "Leaving Certificate Vocational Programme 2023  \n26 \nLink Modules Examination  \n(c) \nApply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you \nare familiar with.  \n \n              \n \n \n \n \n \n \n \n                                                                                                                                         (8 marks) \n \n \n \n \n"
+            }
+          ],
+          "fullPrecedingPaperContext": [
+            {
+              "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+              "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+              "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+              "year": 2023,
+              "kind": "exampapers",
+              "physicalPage": 25,
+              "text": "Leaving Certificate Vocational Programme 2023  \n25 \nLink Modules Examination  \nQ.4 \n25 marks \n \nA business requires many elements to be successful.   \n                                                    \n(a) \nWhy is it important for a business to plan for the future? \n \n \n \n \n \n \n \n \n \n \n \n \n(4 marks) \n \n \n \n(b) \nConsider the location of a business in your local area. Outline two reasons why it is located \nthere. \n \n \n \n \n \n \n \n \n \n             (4 marks) \n \n \n"
+            }
+          ]
+        }
+      ],
+      "filingStatus": "Original reader differences preserved; section 9 final filings remain required before integration",
+      "liveMarkApproval": "Required from Alex under the 29 November instruction; not requested by this file or inferred from the source ruling",
+      "applied": false
+    },
+    {
+      "existingId": "lcvp-2023-cl-c5d",
+      "before": {
+        "id": "lcvp-2023-cl-c5d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-1",
+        "conceptId": "many-employers-having-problems-recruiting-employees",
+        "level": "common",
+        "year": 2023,
+        "section": "C",
+        "questionRef": "2023 CL Section C Q5(d)",
+        "questionText": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+        "stem": "The workplace and its environment are constantly changing and evolving.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers. 9 marks 3 answers 3 x 3 marks (1+1+1) Statement & 2 expansions",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers. 9 marks 3 answers 3 x 3 marks (1+1+1) Statement & 2 expansions Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. Flexible working hours/4 day working week | 5. Holidays | 6. Training / upskilling of existing staff to fill in house positions | 7. Promotion Prospects | 8. Opportunities to travel | 9. Advertise the positions available | 10. recruit from abroad | 11. Head hunt | 12. Offer incentivised work experience/funded courses to 3rd level students | 13. Wellbeing, gym, subsidised canteen, therapists, free food, Yoga sessions | 14. Allow people to work from home | 15. Having a diverse/ inclusive work force",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2023 allocation; historical universal award retained for A6"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            30
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "proposedAfter": [
+        {
+          "id": "lcvp-2023-cl-c5d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-1",
+          "conceptId": "many-employers-having-problems-recruiting-employees",
+          "level": "common",
+          "year": 2023,
+          "section": "C",
+          "questionRef": "2023 CL Section C Q5(d) — Statements",
+          "questionText": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+          "stem": "The workplace and its environment are constantly changing and evolving.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Statement",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Practice scope: Statements. The scheme gives marks for three statements, one each. Printed full allocation: 3 answers; 3 x 3 marks (1+1+1); Statement & 2 expansions. Use the same three choices in both asks. Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. Flexible working hours/4 day working week | 5. Holidays | 6. Training / upskilling of existing staff to fill in house positions | 7. Promotion Prospects | 8. Opportunities to travel | 9. Advertise the positions available | 10. recruit from abroad | 11. Head hunt | 12. Offer incentivised work experience/funded courses to 3rd level students | 13. Wellbeing, gym, subsidised canteen, therapists, free food, Yoga sessions | 14. Allow people to work from home | 15. Having a diverse/ inclusive work force",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original scheme allocation; practice scope: Statements."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              30
+            ],
+            "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2023-cl-c5d-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-1",
+          "conceptId": "many-employers-having-problems-recruiting-employees-r7-part-2",
+          "level": "common",
+          "year": 2023,
+          "section": "C",
+          "questionRef": "2023 CL Section C Q5(d) — Expansions",
+          "questionText": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+          "stem": "The workplace and its environment are constantly changing and evolving.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "2 expansions",
+              "marks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "contextNote": "Practice scope: Expansions. The scheme gives marks for two expansions for each of the same three statements, one mark per expansion. Printed full allocation: 3 answers; 3 x 3 marks (1+1+1); Statement & 2 expansions. The statements are assessed in the companion ask. Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. Flexible working hours/4 day working week | 5. Holidays | 6. Training / upskilling of existing staff to fill in house positions | 7. Promotion Prospects | 8. Opportunities to travel | 9. Advertise the positions available | 10. recruit from abroad | 11. Head hunt | 12. Offer incentivised work experience/funded courses to 3rd level students | 13. Wellbeing, gym, subsidised canteen, therapists, free food, Yoga sessions | 14. Allow people to work from home | 15. Having a diverse/ inclusive work force",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: Unprinted explanations of how the selected actions attract employees. All fifteen action options remain; option 6 prints the purpose “to fill in house positions”, which is retained and is not two developed expansions."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original scheme allocation; practice scope: Expansions."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              30
+            ],
+            "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "ruleApplication": "The paper prints a question about employer actions and a separate Explain your answers instruction; the scheme explicitly names Statement & 2 expansions.",
+      "earlierFirstReaderRows": [
+        {
+          "ref": "C5d",
+          "marks": 9,
+          "paperPhysicalPages": [
+            30
+          ],
+          "schemePhysicalPages": [
+            18
+          ],
+          "headingIds": [
+            "link-modules-common-1-introduction-to-working-life"
+          ],
+          "scope": "Ways to attract employees with elaboration; one remedy task, preserve fifteen printed remedies, no separately allocated reason task",
+          "r4": "none"
+        }
+      ],
+      "earlierSecondReaderFile": "2023-june-boundary-review/census-second-reader.json",
+      "earlierSecondReaderRows": [
+        {
+          "printedLeaf": "C5(d)",
+          "literalQuestion": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+          "paperPhysicalPages": [
+            30
+          ],
+          "schemePhysicalPages": [
+            18
+          ],
+          "schemePrintedPages": [
+            17
+          ],
+          "allocationQuotes": [
+            "3 answers",
+            "3 x 3 marks (1+1+1)",
+            "Statement & 2 expansions"
+          ],
+          "asks": [
+            {
+              "sourceAddress": "C5(d) / source split 1",
+              "marks": 3,
+              "headingCodes": [
+                "job"
+              ],
+              "headingReason": "Actions an employer can take to attract applicants.",
+              "literalQuestionSpan": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation?",
+              "id": "lcvp-2023-cl-c5d",
+              "conceptId": "many-employers-having-problems-recruiting-employees",
+              "headingIds": [
+                "link-modules-common-1-job-seeking-skills"
+              ],
+              "identityStatus": "existing live identity preserved",
+              "fullQuestionContext": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+              "precedingSourcePages": [
+                28
+              ],
+              "paperPages": [
+                30
+              ],
+              "schemePages": [
+                18
+              ]
+            },
+            {
+              "sourceAddress": "C5(d) / source split 2",
+              "marks": 6,
+              "headingCodes": [
+                "job"
+              ],
+              "headingReason": "Explain how the selected recruitment actions attract applicants.",
+              "literalQuestionSpan": "Explain your answers.",
+              "id": "lcvp-2023-cl-c5d-2",
+              "conceptId": "many-employers-having-problems-recruiting-employees-r7-part-2",
+              "headingIds": [
+                "link-modules-common-1-job-seeking-skills"
+              ],
+              "identityStatus": "new proposal; absent from pinned main",
+              "fullQuestionContext": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+              "precedingSourcePages": [
+                28
+              ],
+              "paperPages": [
+                30
+              ],
+              "schemePages": [
+                18
+              ]
+            }
+          ],
+          "marks": 9,
+          "decision": "split",
+          "choiceContextAndR7Reason": "The paper separately asks what the employer can do and then Explain; Statement&2expansions with3×3 explicitly distinguishes1+2 for each of three selected actions, supporting3+6. Preserve full action context and all fifteen printed models.",
+          "r4": [
+            {
+              "part": 2,
+              "scope": "partial",
+              "finding": "All fifteen action options must remain. Option6 gives Training/upskilling…to fill in house positions, a printed purpose but not two developed expansions. The remaining fourteen options give actions, examples or synonyms without the two required explanations of attraction. Add a scoped final fixed notice for unprinted expansions only; do not replace the printed purpose/examples.",
+              "askId": "lcvp-2023-cl-c5d-2",
+              "fixedLine": "The scheme prints no answer for this part.",
+              "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+              "existingFixedNotice": false,
+              "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+            }
+          ],
+          "existingId": "lcvp-2023-cl-c5d",
+          "existingConceptId": "many-employers-having-problems-recruiting-employees",
+          "existingInternalTopicId": "lcvp-link-modules-0-1",
+          "matchedQuestionText": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+          "allBaselineFieldsEqualPinnedMain": true,
+          "immutableHintsReadAfterSourceFreeze": {
+            "physicalGroup": "16",
+            "priorAtlasHeadings": [
+              "link-modules-common-1-introduction-to-working-life"
+            ],
+            "curriculumTags": [
+              {
+                "n": "16",
+                "primary": "lcvp-link-modules-0-0",
+                "secondary": "lcvp-link-modules-0-1"
+              }
+            ]
+          },
+          "fullSchemePages": [
+            {
+              "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+              "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+              "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+              "year": 2023,
+              "kind": "markingschemes",
+              "physicalPage": 18,
+              "text": "17 \n \n \n(c) \n \n(i)  \nDescribe what a contract of employment is.  \n \n \n3 marks (1 + 1 + 1) \nA legally binding agreement (a written statement) (1) between the employer and the employee (1) \ndetailing the terms and conditions of the employment (1) \n(ii)  \nList the key areas included in a contract of employment   \n3 marks \n3 x 1 marks  \n1. Employer and Employee Name and address \n2. Title of job/description of work \n3. Start date/duration of contract \n4. Remuneration including pay, overtime, bonus, commission \n5. Hours of work including start and finish times \n6. Probationary period \n7. Holiday entitlements \n8. Sick pay/sick leave entitlements \n9. Notice to be given of termination of employment \n10. Dismissal procedures \n11. Pension details \n12. Employer/Employee signature \n13. Statutory leave e.g. Maternity/paternity leave \n \n(d) Many employers are having problems recruiting employees.  What can an employer do \nto attract potential employees to their organisation?  Explain your answers. \n \n  \n \n \n \n \n \n \n9 marks \n3 answers \n \n \n \n \n \n \n3 x 3 marks (1+1+1) \n \n  \n \n \n \n \n \n \nStatement & 2 expansions \n1. Attractive remuneration/pay \n \n \n2. Rewards/Good bonuses/share options/health insurance/accommodation/company \ncar/fuel card                                            \n3. Good working conditions/healthy work environment                                                       \n4. Flexible working hours/4 day working week                                                              \n5. Holidays                                                                                        \n6. Training / upskilling of existing staff to fill in house positions \n7. Promotion Prospects  \n8. Opportunities to travel \n9. Advertise the positions available \n10. recruit from abroad \n11. Head hunt \n12. Offer incentivised work experience/funded courses to 3rd level students \n13. Wellbeing, gym, subsidised canteen, therapists, free food, Yoga sessions \n14. Allow people to work from home \n15. Having a diverse/ inclusive work force \n \n"
+            }
+          ],
+          "originalPaperPages": [
+            {
+              "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+              "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+              "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+              "year": 2023,
+              "kind": "exampapers",
+              "physicalPage": 30,
+              "text": "Leaving Certificate Vocational Programme 2023  \n30 \nLink Modules Examination  \n(d) \nMany employers are having problems recruiting employees. What can an employer do to \nattract potential employees to their organisation? Explain your answers.                  (9 marks)\n   \n \n"
+            }
+          ],
+          "fullPrecedingPaperContext": [
+            {
+              "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+              "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+              "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+              "year": 2023,
+              "kind": "exampapers",
+              "physicalPage": 28,
+              "text": "Leaving Certificate Vocational Programme 2023  \n28 \nLink Modules Examination  \n \nQ.5   \n25 marks \n \nThe workplace and its environment are constantly changing and evolving. \n \n(a) \n  Identify two differences between work and school.    \n    \n \n             (4 marks) \n \n \n \n(b) \nWhat can unemployed people do to help themselves to return to the workplace?                \n   \n \n \n \n \n \n \n                                                      (6 marks)  \n \n \n"
+            }
+          ]
+        }
+      ],
+      "filingStatus": "Original reader differences preserved; section 9 final filings remain required before integration",
+      "liveMarkApproval": "Required from Alex under the 29 November instruction; not requested by this file or inferred from the source ruling",
+      "applied": false
+    },
+    {
+      "existingId": "lcvp-2025-cl-c2b",
+      "before": {
+        "id": "lcvp-2025-cl-c2b",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-1",
+        "conceptId": "characteristics-employers-look-potential-employees-think",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q2(b)",
+        "questionText": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+        "stem": "You have been asked to complete an investigation on a career of your choice.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "List three characteristics that employers look for in potential employees. Explain why you think each is important. 6 marks 3@2m (1+1)",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: List three characteristics that employers look for in potential employees. Explain why you think each is important. 6 marks 3@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not steal from employer/loyal | 3. A good communicator/ individual need to be able to communicate with managers/ other workers and customers | 4. Adaptability | 5. Reliable/punctual | 6. Shows initiative: employers need workers who can work on their own and do not need constant direction/positive attitude | 7. Problem solving abilities/how they handle challenges | 8. A team player/major feature of a workplace/perform assigned tasks within a team/ Willing to do their share The source also prints “Etc.”.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            19
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "proposedAfter": [
+        {
+          "id": "lcvp-2025-cl-c2b",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-1",
+          "conceptId": "characteristics-employers-look-potential-employees-think",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q2(b) — Characteristics",
+          "questionText": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+          "stem": "You have been asked to complete an investigation on a career of your choice.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "List three characteristics that employers look for in potential employees.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Practice scope: Characteristics. The scheme gives marks for three characteristic/explanation pairs at 3@2m (1+1). This ask scores the three named characteristics, one each. Keep the same choices for the explanation ask. Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not steal from employer/loyal | 3. A good communicator/ individual need to be able to communicate with managers/ other workers and customers | 4. Adaptability | 5. Reliable/punctual | 6. Shows initiative: employers need workers who can work on their own and do not need constant direction/positive attitude | 7. Problem solving abilities/how they handle challenges | 8. A team player/major feature of a workplace/perform assigned tasks within a team/ Willing to do their share The source also prints “Etc.”.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original scheme allocation; practice scope: Characteristics."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              19
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2025-cl-c2b-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-1",
+          "conceptId": "characteristics-employers-look-potential-employees-think-r7-part-2",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q2(b) — Importance",
+          "questionText": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+          "stem": "You have been asked to complete an investigation on a career of your choice.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Explain why you think each is important.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Practice scope: Importance. The scheme gives marks for three characteristic/explanation pairs at 3@2m (1+1). This ask scores the importance explanations for the same three choices, one each. All printed names and explanations remain as context. Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not steal from employer/loyal | 3. A good communicator/ individual need to be able to communicate with managers/ other workers and customers | 4. Adaptability | 5. Reliable/punctual | 6. Shows initiative: employers need workers who can work on their own and do not need constant direction/positive attitude | 7. Problem solving abilities/how they handle challenges | 8. A team player/major feature of a workplace/perform assigned tasks within a team/ Willing to do their share The source also prints “Etc.”.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: No importance explanation is printed for Adaptability or Reliable/punctual; Problem solving abilities/how they handle challenges describes the skill without an importance reason. The printed explanations for the other choices remain."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original scheme allocation; practice scope: Importance."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              19
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "ruleApplication": "Separate List and Explain sentences with paired (1+1) models: apply the final 2022 deferred C6(c) precedent, which expressly split the analogous State and Outline sentences despite unlabelled component figures.",
+      "earlierFirstReaderRows": [
+        {
+          "ref": "C2b.1",
+          "marks": 3,
+          "paperPhysicalPages": [
+            19
+          ],
+          "schemePhysicalPages": [
+            10
+          ],
+          "headingIds": [
+            "link-modules-common-1-introduction-to-working-life"
+          ],
+          "scope": "List three employer-valued characteristics; three1-mark names",
+          "r4": "none"
+        },
+        {
+          "ref": "C2b.2",
+          "marks": 3,
+          "paperPhysicalPages": [
+            19
+          ],
+          "schemePhysicalPages": [
+            10
+          ],
+          "headingIds": [
+            "link-modules-common-1-introduction-to-working-life"
+          ],
+          "scope": "Explain importance of each chosen characteristic; paired1+1 for each; retain chosen names",
+          "r4": "partial: options4 Adaptability and5 Reliable/punctual have no explanation of importance"
+        }
+      ],
+      "earlierSecondReaderFile": "2025-june-boundary-review/census-second-reader.json",
+      "earlierSecondReaderRows": [
+        {
+          "printedLeaf": "C2(b)",
+          "literalQuestion": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+          "paperPhysicalPages": [
+            19
+          ],
+          "schemePhysicalPages": [
+            10
+          ],
+          "schemePrintedPages": [
+            9
+          ],
+          "allocationQuotes": [
+            "6 marks 3@2m (1+1)"
+          ],
+          "asks": [
+            {
+              "sourceAddress": "C2(b)",
+              "marks": 6,
+              "headingCodes": [
+                "job"
+              ],
+              "headingReason": "Characteristics sought by employers in candidates.",
+              "literalQuestionSpan": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+              "id": "lcvp-2025-cl-c2b",
+              "conceptId": "characteristics-employers-look-potential-employees-think",
+              "headingIds": [
+                "link-modules-common-1-job-seeking-skills"
+              ],
+              "identityStatus": "existing live identity preserved",
+              "fullQuestionContext": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+              "precedingSourcePages": [
+                19
+              ],
+              "paperPages": [
+                19
+              ],
+              "schemePages": [
+                10
+              ]
+            }
+          ],
+          "marks": 6,
+          "decision": "retain-whole",
+          "choiceContextAndR7Reason": "Retain whole6: two verbs but generic1+1 has no named separate allocation to listing versus explanation. Preserve three chosen characteristic/explanation pairs and eight models plus Etc.; do not manufacture a labelled3+3 allocation.",
+          "r4": [
+            {
+              "part": 1,
+              "scope": "partial",
+              "finding": "Options4 Adaptability and5 Reliable/punctual are names without explaining their importance. Option7 Problem solving abilities/how they handle challenges describes a skill but gives no importance reason. Preserve all printed text and actual reasons in1/2/3/6/8; scope the notice to the unprinted importance explanations.",
+              "askId": "lcvp-2025-cl-c2b",
+              "fixedLine": "The scheme prints no answer for this part.",
+              "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+              "existingFixedNotice": false,
+              "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+            }
+          ],
+          "existingId": "lcvp-2025-cl-c2b",
+          "existingConceptId": "characteristics-employers-look-potential-employees-think",
+          "existingInternalTopicId": "lcvp-link-modules-0-1",
+          "matchedQuestionText": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+          "allBaselineFieldsEqualPinnedMain": true,
+          "immutableHintsReadAfterSourceFreeze": {
+            "physicalGroup": "13",
+            "priorAtlasHeadings": [
+              "link-modules-common-1-career-investigation"
+            ],
+            "curriculumTags": [
+              {
+                "n": "13",
+                "primary": "lcvp-link-modules-0-1",
+                "secondary": "lcvp-link-modules-0-2"
+              }
+            ]
+          },
+          "fullSchemePages": [
+            {
+              "year": 2025,
+              "kind": "markingschemes",
+              "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+              "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+              "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+              "physicalPage": 10,
+              "text": "9 \n \n \nQ.2  You have been asked to complete an investigation on a career of your choice.  \n \n(a) \n(i) \nName two Leaving Certificate subjects you are studying. \n \n (ii) \nOutline how these subjects have helped in completing your work experience. \n \n  \n \n \n \n \n \n \n \n \n \n     4 marks \n \n \n(i) \nTwo subjects  \n \n \n \n \n \n      2 marks \n        2@1m  \n(ii) \nOutline \n \n \n \n \n \n \n      2 marks \n        2@1m \n          \n \n(b)  List three characteristics that employers look for in potential employees.  \nExplain why you think each is important. \n \n \n      6 marks   3@2m (1+1) \n1. A hard worker/ productive, hardworking people are better for a business \n2. Honest/trustworthy: it is essential that workers do an honest day’s work for their     \n pay. Do not steal from employer/loyal \n3. A good communicator/ individual need to be able to communicate with managers/ \n    other workers and customers     \n \n4. Adaptability \n5. Reliable/punctual \n6. Shows initiative: employers need workers who can work on their own and do not  \nneed constant direction/positive attitude \n7. Problem solving abilities/how they handle challenges \n8. A team player/major feature of a workplace/perform assigned tasks within a \nteam/ Willing to do their share \n9. Etc. \n \n \n(c)  \nDescribe how your work experience/shadowing might influence you in  \nyour choice of career.  \n \n \n \n \n \n                   6 marks \n \n  \n \n \n \n \n \n \n \n \n           3@2m (1+1) \n1. Can help make a decision regarding career choice/do or do not want to pursue the \ncareer after they leave school/plan career path \n2. Experience the type of work involved in the career/enjoyed it or not \n3. Found out about job prospects/pay/hours/working conditions \n4. Gives an insight into the behaviour/attitude expected in the particular job \n5. Realise what skills/qualities are required for this career/have or have not these \nskills/qualities \n6. Feedback from adults other than teachers can help the student be more realistic \nabout their career path/work involved \n7. You will have a referee for your CV which may help you achieve work in the career \nin the future/networking \n \n \n \n \n \n \n \n \n"
+            }
+          ],
+          "originalPaperPages": [
+            {
+              "year": 2025,
+              "kind": "exampapers",
+              "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+              "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+              "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+              "physicalPage": 19,
+              "text": "Leaving Certificate Vocational Programme 2025  \n19 \nLink Modules Examination  \nQ.2  \n25 marks \nYou have been asked to complete an investigation on a career of your choice.  \n(a) \n(i) \nName two Leaving Certificate subjects you are studying. \n(ii) \nOutline how these subjects have helped in completing your work experience. (4 marks) \n \n \n \n \n \n \n \n \n(b) \nList three characteristics that employers look for in potential employees.  \nExplain why you think each is important. \n(6 marks) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n"
+            }
+          ],
+          "fullPrecedingPaperContext": [
+            {
+              "year": 2025,
+              "kind": "exampapers",
+              "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+              "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+              "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+              "physicalPage": 19,
+              "text": "Leaving Certificate Vocational Programme 2025  \n19 \nLink Modules Examination  \nQ.2  \n25 marks \nYou have been asked to complete an investigation on a career of your choice.  \n(a) \n(i) \nName two Leaving Certificate subjects you are studying. \n(ii) \nOutline how these subjects have helped in completing your work experience. (4 marks) \n \n \n \n \n \n \n \n \n(b) \nList three characteristics that employers look for in potential employees.  \nExplain why you think each is important. \n(6 marks) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n"
+            }
+          ]
+        }
+      ],
+      "filingStatus": "Original reader differences preserved; section 9 final filings remain required before integration",
+      "liveMarkApproval": "Required from Alex under the 29 November instruction; not requested by this file or inferred from the source ruling",
+      "applied": false
+    }
+  ],
+  "precedent": {
+    "file": "REVIEW/2026-11-19-lcvp-2022-deferred-independent/third-reader-decision.json",
+    "sha256": "ec8fae088bedbc0e7db2d6036ea790cc17ea89ac9975c62a85279bff580ccbf0",
+    "exactC6cDecision": {
+      "id": "C6(c)",
+      "decision": {
+        "cards": 2,
+        "cardMarks": [
+          4,
+          4
+        ],
+        "perCardSubject": [
+          "state four sources of information",
+          "outline how each source was relevant"
+        ],
+        "perCardHeadingIds": [
+          [
+            "link-modules-common-1-career-investigation"
+          ],
+          [
+            "link-modules-common-1-career-investigation"
+          ]
+        ]
+      },
+      "reason": "Paper p34 Q6(c) prints two separate instructions, 'State four sources of information used...' and 'Outline how each source was relevant', and scheme p16-17 pays 4 x 2 marks (1+1) with each model printed as source then relevance, so each printed ask has its own 4 marks (R7, the CARD-STANDARD 'prints two asks' case); the two models without a relevance line need the scoped no-answer notice on the relevance card.",
+      "agreesWith": "B"
+    }
+  },
+  "finalSubjectRulingsSha256": "fd17baac513eab4ec8e9e911a4f2fd93be002e683c57a5035a1a6a1679e2ed02",
+  "applied": false,
+  "limits": [
+    "Application of an existing final ruling, not a new independent or third-reader source reading.",
+    "Existing source counts and historical reader differences are not rewritten.",
+    "Live-mark approval and final section 9 filings remain separate requirements."
+  ]
+}

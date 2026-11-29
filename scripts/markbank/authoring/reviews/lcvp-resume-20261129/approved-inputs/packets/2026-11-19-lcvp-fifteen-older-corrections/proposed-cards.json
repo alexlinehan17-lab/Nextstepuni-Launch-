@@ -1,0 +1,1911 @@
+[
+  {
+    "id": "lcvp-2015-cl-a3",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "wedding-band-niche-market",
+    "level": "common",
+    "year": 2015,
+    "section": "A",
+    "questionRef": "2015 CL Section A Q3 — Niche market",
+    "questionText": "State the niche market identified by Sylvia as a result of her feasibility study.",
+    "stem": "",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 1,
+    "rows": [
+      {
+        "id": "market",
+        "kind": "point",
+        "verbatim": "To record professional wedding bands playing live at a wedding.",
+        "marks": 1,
+        "contextNote": "Practice scope: Niche market. One mark for the printed wedding-band recording answer. "
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "1m | 2m (0/2)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        3
+      ],
+      "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2015 LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+      "secFileid": "LC462CLPO31EV.mp4",
+      "attribution": "State Examinations Commission — original 2015 Common Level English audiovisual recording.",
+      "presentationNote": "Watch the original enterprise sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original audiovisual instructions",
+        "pages": [
+          2
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2015-cl-a3-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "wedding-band-niche-market-r7-part-2",
+    "level": "common",
+    "year": 2015,
+    "section": "A",
+    "questionRef": "2015 CL Section A Q3 — Why it could succeed",
+    "questionText": "Outline why this market might be successful for Sylvia.",
+    "stem": "\n\nState the niche market identified by Sylvia as a result of her feasibility study. Outline why this market might be successful for Sylvia.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "reason",
+        "kind": "anyN",
+        "verbatim": "State the niche market identified by Sylvia as a result of her feasibility study. Outline why this market might be successful for Sylvia.",
+        "marks": 2,
+        "openList": true,
+        "group": {
+          "claimMax": 1,
+          "perOption": 2,
+          "options": [
+            "There are not many bands which have a good professional recording of themselves playing at a wedding.",
+            "Sylvia and her friend already have the equipment to record the wedding bands.",
+            "Bands would be willing to pay for a good professional recording of themselves.",
+            "It saves time and money to record bands at a wedding and remaster the recording in the studio later."
+          ]
+        },
+        "contextNote": "Practice scope: Why it could succeed. One explanation at two or zero marks. One reason for the same niche market,2marks(0/2). All four printed models remain; no1mark step."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "1m | 2m (0/2)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        3
+      ],
+      "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2015 LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+      "secFileid": "LC462CLPO31EV.mp4",
+      "attribution": "State Examinations Commission — original 2015 Common Level English audiovisual recording.",
+      "presentationNote": "Watch the original enterprise sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original audiovisual instructions",
+        "pages": [
+          2
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2015-cl-a7",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "business-plan-importance-improvements",
+    "level": "common",
+    "year": 2015,
+    "section": "A",
+    "questionRef": "2015 CL Section A Q7 — Business plan importance",
+    "questionText": "Explain the importance of a business plan.",
+    "stem": "",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "importance",
+        "kind": "anyN",
+        "verbatim": "Explain the importance of a business plan.",
+        "marks": 2,
+        "openList": true,
+        "group": {
+          "claimMax": 1,
+          "perOption": 2,
+          "options": [
+            "A business plan is important to show the viability of the business/highlights problems/weaknesses.",
+            "It is an important document to encourage investors.",
+            "It is a good guide to managing a business/staffing/resources.",
+            "Setting aims/objectives/can be used to check progress."
+          ]
+        },
+        "contextNote": "Practice scope: Business plan importance. One explanation at two or zero marks. Original importance 1@2m (0/2); retain all four models."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "1 @ 2m (0/2) | 2 @ 2m (0/2)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        6
+      ],
+      "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2015 LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+      "secFileid": "LC462CLPO31EV.mp4",
+      "attribution": "State Examinations Commission — original 2015 Common Level English audiovisual recording.",
+      "presentationNote": "Watch the original enterprise sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original audiovisual instructions",
+        "pages": [
+          2
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2015-cl-a7-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "business-plan-importance-improvements-r7-part-2",
+    "level": "common",
+    "year": 2015,
+    "section": "A",
+    "questionRef": "2015 CL Section A Q7 — Sylvia improvements",
+    "questionText": "Suggest how Sylvia could improve her business plan for the next meeting with Seán.",
+    "stem": "\n\nSeán was critical of some aspects of Sylvia’s business plan. Explain the importance of a business plan. Suggest how Sylvia could improve her business plan for the next meeting with Seán.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "improvements",
+        "kind": "anyN",
+        "verbatim": "Suggest how Sylvia could improve her business plan for the next meeting with Seán.",
+        "marks": 4,
+        "openList": true,
+        "group": {
+          "claimMax": 2,
+          "perOption": 2,
+          "options": [
+            "Sylvia needs to demonstrate that there is a demand for professional live performance and that there is repeat business/write down the names of actual bands/how much they are willing to pay.",
+            "She needs to show how income will be earned/their website could sell advertisement space to other wedding services/there is a click per view option on YouTube.",
+            "They need to emphasis their profile on Facebook and Twitter.",
+            "The product, finance and marketing sections of the plan require more development.",
+            "Record the band before the next meeting to show a sample of their work."
+          ]
+        },
+        "contextNote": "Practice scope: Sylvia improvements. Two improvements at two or zero marks each. Two improvements,2marks(0/2)each. Retain all five printed models."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "1 @ 2m (0/2) | 2 @ 2m (0/2)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        6
+      ],
+      "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2015 LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+      "secFileid": "LC462CLPO31EV.mp4",
+      "attribution": "State Examinations Commission — original 2015 Common Level English audiovisual recording.",
+      "presentationNote": "Watch the original enterprise sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original audiovisual instructions",
+        "pages": [
+          2
+        ],
+        "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2015-cl-c5c",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "career-subjects-relevance",
+    "level": "common",
+    "year": 2015,
+    "section": "C",
+    "questionRef": "2015 CL Section C Q5(c) — Two subjects",
+    "questionText": "State two Leaving Certificate subjects required for this career.",
+    "stem": "You have been asked to complete an investigation on a career of your choice. Name a career you investigated.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Practice scope: Two subjects. Two subject names at one mark each. Printed criterion: State the two subjects2@1m. Use the same two subjects for the same chosen career across both asks.",
+        "parts": [
+          {
+            "id": "subject-1",
+            "verbatim": "Subject 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "subject-2",
+            "verbatim": "Subject 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "State the two subjects 2 @ 1m | Explain the relevance of the subjects 2 @ 2m (1 + 1)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        27
+      ],
+      "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2015-cl-c5c-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "career-subjects-relevance-r7-part-2",
+    "level": "common",
+    "year": 2015,
+    "section": "C",
+    "questionRef": "2015 CL Section C Q5(c) — Relevance to the career",
+    "questionText": "Explain the relevance of these subjects to your career choice.",
+    "stem": "You have been asked to complete an investigation on a career of your choice. Name a career you investigated.\n\nState two Leaving Certificate subjects required for this career. Explain the relevance of these subjects to your career choice.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "unprinted": true,
+        "contextNote": "Practice scope: Relevance to the career. Two relevance explanations at two marks each, 1+1. Printed criterion: Explain the relevance of the subjects2@2m(1+1). Use the same two subjects for the same chosen career across both asks.",
+        "parts": [
+          {
+            "id": "subject-1",
+            "verbatim": "Relevance of subject 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "subject-2",
+            "verbatim": "Relevance of subject 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "State the two subjects 2 @ 1m | Explain the relevance of the subjects 2 @ 2m (1 + 1)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        27
+      ],
+      "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2016-cl-b3b",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "other-community-project-evaluation",
+    "level": "common",
+    "year": 2016,
+    "section": "B",
+    "questionRef": "2016 CL Section B Q3(b) — Another project",
+    "questionText": "Identify one other possible project that could be developed.",
+    "stem": "GLENOR COMMUNITY PROJECT Glenor is a small picturesque town of approximately two thousand inhabitants. It is located 80km from a large city and approximately 30km from three larger towns. Glenor’s Development Committee is a very active and progressive organisation and has been involved in community development for many years. All stakeholders work tirelessly on issues that matter to them. More recently, due to increased optimism in the local economy, the committee has tried to focus on more innovative ways to increase the town’s prosperity. Ratlow Forest Park is nearby, set in the scenic foot hills of Glenor and covers approximately 1,200 hectares. In recent years Glenor’s Development Committee has been busy developing this wonderful park which now includes 20km of looped walking trails of varying degrees of difficulty. A modern children’s playground and a picnic area are in close proximity to the park. The Cuan River stretches the full length of the park and is used for angling and offers the possibility of being used for water sports. The committee believes Glenor’s natural resources can be used to the area’s advantage. Glenor’s Development Committee has successfully completed a town improvement project including replacing old inefficient street lighting with new ornate poles incorporating high efficiency light bulbs. Also, new hanging baskets and large richly planted flower pots have been added to enhance the ambiance of the town. This improvement work has helped to transform the town in many ways resulting in it being a recent winner of a National Tidy Towns Award. The upsurge of general goodwill in recent years has resulted in considerable financial gains as is evident from the increased income generated from tourism. However, there is still scope to improve this further. Presently, members of the committee are developing a website and a smart phone app for the town. Both the website and app will contain all the information that a visitor may require about Glenor. These developments will be of huge benefit to visitors and residents alike. Glenor’s Development Committee plans to maximise the use of the area’s vast natural resources. Recently, a meeting of all interested stakeholders was held and from the discussions both a short and long-term project were identified. The ‘Glenor Active Challenge 2016’ was decided on as an achievable short-term project. This will be open to walkers and runners alike and will involve tracks ranging from easy to highly challenging, thus allowing for the full use of Rathlow Park. The committee can apply for grant aid which will provide funding to purchase necessary safety equipment and undertake marketing and promotional campaigns. Negotiations are still underway as to whether mobile catering should be allowed in the park during this event. Effective forward planning and consultation, with communities who have overseen similar projects, is fundamental. It is hoped that large numbers of people will be attracted to the town and, if successful, it is envisaged that it could become an annual event. Having spoken to groups in other regions experienced in community development, local residents and businesses, the committee realises that the future success of the area lies in the appropriate development of local amenities and natural resources. Consequently, after much enthusiastic debate a “Tree Top Adventure Walk” was agreed as a potential long-term project. This will involve doing a SWOT analysis, a feasibility study and long-term planning. All stakeholders will be involved in the planning and delivery of this new initiative. Both visitors and residents are looking forward to experiencing the rural environment in this new and innovative manner. The Development Committee realise that the future prosperity of the town is contingent on its ability to attract and manage investment while continuing to develop the town as a competitive tourist and recreational destination.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 1,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "unprinted": true,
+        "contextNote": "Practice scope: Another project. One mark for identifying the project; no model project is printed. Printed directions: Identify the project (1m) | 5 @ 1m. Original criterion: Identify the project. "
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Identify the project (1m) | 5 @ 1m"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Glenor Community Project — complete case study",
+      "pages": [
+        8
+      ],
+      "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          11,
+          12
+        ],
+        "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2016-cl-b3b-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "other-community-project-evaluation-r7-part-2",
+    "level": "common",
+    "year": 2016,
+    "section": "B",
+    "questionRef": "2016 CL Section B Q3(b) — Short and long term evaluation",
+    "questionText": "How would you evaluate its short and long term success?",
+    "stem": "GLENOR COMMUNITY PROJECT Glenor is a small picturesque town of approximately two thousand inhabitants. It is located 80km from a large city and approximately 30km from three larger towns. Glenor’s Development Committee is a very active and progressive organisation and has been involved in community development for many years. All stakeholders work tirelessly on issues that matter to them. More recently, due to increased optimism in the local economy, the committee has tried to focus on more innovative ways to increase the town’s prosperity. Ratlow Forest Park is nearby, set in the scenic foot hills of Glenor and covers approximately 1,200 hectares. In recent years Glenor’s Development Committee has been busy developing this wonderful park which now includes 20km of looped walking trails of varying degrees of difficulty. A modern children’s playground and a picnic area are in close proximity to the park. The Cuan River stretches the full length of the park and is used for angling and offers the possibility of being used for water sports. The committee believes Glenor’s natural resources can be used to the area’s advantage. Glenor’s Development Committee has successfully completed a town improvement project including replacing old inefficient street lighting with new ornate poles incorporating high efficiency light bulbs. Also, new hanging baskets and large richly planted flower pots have been added to enhance the ambiance of the town. This improvement work has helped to transform the town in many ways resulting in it being a recent winner of a National Tidy Towns Award. The upsurge of general goodwill in recent years has resulted in considerable financial gains as is evident from the increased income generated from tourism. However, there is still scope to improve this further. Presently, members of the committee are developing a website and a smart phone app for the town. Both the website and app will contain all the information that a visitor may require about Glenor. These developments will be of huge benefit to visitors and residents alike. Glenor’s Development Committee plans to maximise the use of the area’s vast natural resources. Recently, a meeting of all interested stakeholders was held and from the discussions both a short and long-term project were identified. The ‘Glenor Active Challenge 2016’ was decided on as an achievable short-term project. This will be open to walkers and runners alike and will involve tracks ranging from easy to highly challenging, thus allowing for the full use of Rathlow Park. The committee can apply for grant aid which will provide funding to purchase necessary safety equipment and undertake marketing and promotional campaigns. Negotiations are still underway as to whether mobile catering should be allowed in the park during this event. Effective forward planning and consultation, with communities who have overseen similar projects, is fundamental. It is hoped that large numbers of people will be attracted to the town and, if successful, it is envisaged that it could become an annual event. Having spoken to groups in other regions experienced in community development, local residents and businesses, the committee realises that the future success of the area lies in the appropriate development of local amenities and natural resources. Consequently, after much enthusiastic debate a “Tree Top Adventure Walk” was agreed as a potential long-term project. This will involve doing a SWOT analysis, a feasibility study and long-term planning. All stakeholders will be involved in the planning and delivery of this new initiative. Both visitors and residents are looking forward to experiencing the rural environment in this new and innovative manner. The Development Committee realise that the future prosperity of the town is contingent on its ability to attract and manage investment while continuing to develop the town as a competitive tourist and recreational destination.\n\nIdentify one other possible project that could be developed. How would you evaluate its short and long term success?",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 5,
+    "rows": [
+      {
+        "id": "evaluation",
+        "kind": "anyN",
+        "verbatim": "Identify one other possible project that could be developed. How would you evaluate its short and long term success?",
+        "marks": 5,
+        "openList": true,
+        "group": {
+          "claimMax": 5,
+          "perOption": 1,
+          "options": [
+            "Employment created.",
+            "Financial viability.",
+            "Improvements to the area’s facilities.",
+            "Was there an increase in PR/profile for area.",
+            "Did the project attract other industry/create spin off business.",
+            "Was there a positive Environmental impact.",
+            "Is the Project sustainable into the future/still popular.",
+            "Ease of operation.",
+            "Wins awards.",
+            "Feedback from customers.",
+            "Did we achieve the aims and objectives."
+          ]
+        },
+        "contextNote": "Practice scope: Short and long term evaluation. Five evaluation points at one mark each. Identify one OTHER project (1m) and evaluate its short and long term success (5@1m). Retain both time horizons without an invented fixed split; all eleven original models remain."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Identify the project (1m) | 5 @ 1m"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Glenor Community Project — complete case study",
+      "pages": [
+        8
+      ],
+      "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          11,
+          12
+        ],
+        "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2016-cl-c4d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-1",
+    "conceptId": "interview-preparation-periods",
+    "level": "common",
+    "year": 2016,
+    "section": "C",
+    "questionRef": "2016 CL Section C Q4(d) — Before interview",
+    "questionText": "Discuss how the shortlisted applicants can prepare themselves before the interview, on the day of the interview and be prepared for the interview itself.",
+    "stem": "Choco Ltd needs to recruit an Accounts Manager. The following is a job advertisement for the position. ACCOUNTS MANAGER REQUIRED For a full-time position. The successful applicant should have three years post qualification experience in a similar position. They should be proficient in computers, be hardworking and have good interpersonal skills. Interested candidates should send their CV, covering letter and any references to the Personnel Manager before 06 June, 2016 Choco Ltd, Unit 2, Freeways Business Centre, Dublin 4. Tel: 01-082 1716 Email: chocopersonnel@eircom.net Choco Ltd is an equal opportunities employer.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "period-1",
+        "kind": "anyN",
+        "verbatim": "Before",
+        "marks": 3,
+        "openList": true,
+        "group": {
+          "claimMax": 2,
+          "perOption": 2,
+          "options": [
+            "Do your research on the company",
+            "Prepare a question you can ask at the end of the interview",
+            "Practise a mock interview/practise your answers/know your CV",
+            "Find out the exact location of the interview/transport",
+            "Prepare clothing/grooming",
+            "Review your CV/Application form"
+          ],
+          "perOptionSteps": [
+            2,
+            1
+          ]
+        },
+        "contextNote": "Practice scope: Before interview. Two distinct points from the Before pool: printed 2+1, total three. Two distinct points for this time period,3marks total through2then1response slots. Retain every original model; no fixed individual allocation to a named example."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Before: (B) | On the day: (D) | During the interview: (I) | 3 @ 3m (2+1) | 2 points from each"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Choco Ltd — complete original advertisement",
+      "pages": [
+        23
+      ],
+      "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context. The four underlined terms are interpersonal skills, covering letter, references and Personnel Manager."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          25
+        ],
+        "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2016-cl-c4d-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-1",
+    "conceptId": "interview-preparation-periods-r7-part-2",
+    "level": "common",
+    "year": 2016,
+    "section": "C",
+    "questionRef": "2016 CL Section C Q4(d) — On the day",
+    "questionText": "Discuss how the shortlisted applicants can prepare themselves before the interview, on the day of the interview and be prepared for the interview itself.",
+    "stem": "Choco Ltd needs to recruit an Accounts Manager. The following is a job advertisement for the position. ACCOUNTS MANAGER REQUIRED For a full-time position. The successful applicant should have three years post qualification experience in a similar position. They should be proficient in computers, be hardworking and have good interpersonal skills. Interested candidates should send their CV, covering letter and any references to the Personnel Manager before 06 June, 2016 Choco Ltd, Unit 2, Freeways Business Centre, Dublin 4. Tel: 01-082 1716 Email: chocopersonnel@eircom.net Choco Ltd is an equal opportunities employer.\n\nDiscuss how the shortlisted applicants can prepare themselves before the interview, on the day of the interview and be prepared for the interview itself.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "period-2",
+        "kind": "anyN",
+        "verbatim": "On the day",
+        "marks": 3,
+        "openList": true,
+        "group": {
+          "claimMax": 2,
+          "perOption": 2,
+          "options": [
+            "Stay calm/eat",
+            "Dress appropriately",
+            "Be punctual/arrive early",
+            "Review your CV/prepare answers"
+          ],
+          "perOptionSteps": [
+            2,
+            1
+          ]
+        },
+        "contextNote": "Practice scope: On the day. Two distinct points from the On the day pool: printed 2+1, total three. Two distinct points for this time period,3marks total through2then1response slots. Retain every original model; no fixed individual allocation to a named example."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Before: (B) | On the day: (D) | During the interview: (I) | 3 @ 3m (2+1) | 2 points from each"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Choco Ltd — complete original advertisement",
+      "pages": [
+        23
+      ],
+      "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context. The four underlined terms are interpersonal skills, covering letter, references and Personnel Manager."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          25
+        ],
+        "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2016-cl-c4d-3",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-1",
+    "conceptId": "interview-preparation-periods-r7-part-3",
+    "level": "common",
+    "year": 2016,
+    "section": "C",
+    "questionRef": "2016 CL Section C Q4(d) — During interview",
+    "questionText": "Discuss how the shortlisted applicants can prepare themselves before the interview, on the day of the interview and be prepared for the interview itself.",
+    "stem": "Choco Ltd needs to recruit an Accounts Manager. The following is a job advertisement for the position. ACCOUNTS MANAGER REQUIRED For a full-time position. The successful applicant should have three years post qualification experience in a similar position. They should be proficient in computers, be hardworking and have good interpersonal skills. Interested candidates should send their CV, covering letter and any references to the Personnel Manager before 06 June, 2016 Choco Ltd, Unit 2, Freeways Business Centre, Dublin 4. Tel: 01-082 1716 Email: chocopersonnel@eircom.net Choco Ltd is an equal opportunities employer.\n\nDiscuss how the shortlisted applicants can prepare themselves before the interview, on the day of the interview and be prepared for the interview itself.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "period-3",
+        "kind": "anyN",
+        "verbatim": "During the interview",
+        "marks": 3,
+        "openList": true,
+        "group": {
+          "claimMax": 2,
+          "perOption": 2,
+          "options": [
+            "Be honest",
+            "Answer questions asked as best you can/ simple short responses/Speak clearly and confidently",
+            "Be personable/courteous/pleasant to all you meet",
+            "Sit appropriately/shake hands/body language",
+            "If unsure of a question asked, ask for it to be repeated",
+            "Ask a question(s) at the end of the interview"
+          ],
+          "perOptionSteps": [
+            2,
+            1
+          ]
+        },
+        "contextNote": "Practice scope: During interview. Two distinct points from the During the interview pool: printed 2+1, total three. Two distinct points for this time period,3marks total through2then1response slots. Retain every original model; no fixed individual allocation to a named example."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Before: (B) | On the day: (D) | During the interview: (I) | 3 @ 3m (2+1) | 2 points from each"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Choco Ltd — complete original advertisement",
+      "pages": [
+        23
+      ],
+      "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context. The four underlined terms are interpersonal skills, covering letter, references and Personnel Manager."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          25
+        ],
+        "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2016-cl-c6a",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "local-business-product-service",
+    "level": "common",
+    "year": 2016,
+    "section": "C",
+    "questionRef": "2016 CL Section C Q6(a) — Business name",
+    "questionText": "Name a business enterprise in your local area and give a brief outline of the product/service they provide.",
+    "stem": "Consider a local business enterprise in your area.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 1,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "unprinted": true,
+        "contextNote": "Practice scope: Business name. Name: one mark. Printed directions: Name: 1m | Outline: 2m + 1m. Original criterion: Name:. "
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Name: 1m | Outline: 2m + 1m"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        29
+      ],
+      "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2016-cl-c6a-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "local-business-product-service-r7-part-2",
+    "level": "common",
+    "year": 2016,
+    "section": "C",
+    "questionRef": "2016 CL Section C Q6(a) — Product or service",
+    "questionText": "Name a business enterprise in your local area and give a brief outline of the product/service they provide.",
+    "stem": "Consider a local business enterprise in your area.\n\nName a business enterprise in your local area and give a brief outline of the product/service they provide.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "unprinted": true,
+        "contextNote": "Practice scope: Product or service. Outline: printed 2m + 1m, total three. Printed directions: Name: 1m | Outline: 2m + 1m. Original criterion: Outline:. Response 1 of 1. Name 1m, Outline 2m + 1m. Retain the same named local business and its product/service; no model enterprise or 1-of-2 component award is invented. Complete original guidance: Outline: 2m + 1m",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "2m",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "1m",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Name: 1m | Outline: 2m + 1m"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        29
+      ],
+      "attribution": "SEC LCVP Link Modules 2016 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2017-cl-c1a",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "career-choice-reason",
+    "level": "common",
+    "year": 2017,
+    "section": "C",
+    "questionRef": "2017 CL Section C Q1(a) — Career name",
+    "questionText": "Name a career you have investigated and outline one reason why you chose to investigate this career.",
+    "stem": "The Career Investigation is a core LCVP activity.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Practice scope: Career name. Name the career, two marks. Printed directions: Name the career 2 marks | Outline of reason career was chosen 2 marks. Original criterion: Name the career. Name 2 marks and reason 2 marks. The source supplies criteria for the personal response; no model career or unprinted internal 1-mark split is invented."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Name the career 2 marks | Outline of reason career was chosen 2 marks"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        14
+      ],
+      "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2017-cl-c1a-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "career-choice-reason-r7-part-2",
+    "level": "common",
+    "year": 2017,
+    "section": "C",
+    "questionRef": "2017 CL Section C Q1(a) — Reason for investigating it",
+    "questionText": "Name a career you have investigated and outline one reason why you chose to investigate this career.",
+    "stem": "The Career Investigation is a core LCVP activity.\n\nName a career you have investigated and outline one reason why you chose to investigate this career.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Practice scope: Reason for investigating it. One outlined reason, two marks. Printed directions: Name the career 2 marks | Outline of reason career was chosen 2 marks. Original criterion: Outline of reason career was chosen. Name 2 marks and reason 2 marks. The source supplies criteria for the personal response; no model career or unprinted internal 1-mark split is invented."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Name the career 2 marks | Outline of reason career was chosen 2 marks"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        14
+      ],
+      "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2017-cl-c1b",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "career-skill-quality",
+    "level": "common",
+    "year": 2017,
+    "section": "C",
+    "questionRef": "2017 CL Section C Q1(b) — Skill explained",
+    "questionText": "Explain one skill and one quality you have that make you suitable for this career.",
+    "stem": "The Career Investigation is a core LCVP activity. Name a career you have investigated and outline one reason why you chose to investigate this career.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "skill",
+        "kind": "criterion",
+        "verbatim": "Skill",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Skill explained. One skill with explanation, two marks, 1+1. ONE skill and ONE quality are required, each 2m(1+1), linked to the same career. Preserve the complete original example pool and its open ellipsis. Keep each response distinct and credit it only once. Complete original guidance: Communication skills, interpersonal skills, a technical skill, leadership,...."
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: The skill pool names Communication skills, interpersonal skills, a technical skill and leadership, but supplies no explanation of how any makes the student suitable for the chosen career. Retain every name and open ellipsis; scope the fixed notice to the missing personal/career explanation. The existing printed criteria carry the marks; this notice adds no marks."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Skill | Communication skills, interpersonal skills, a technical skill, leadership,.... | 2m(1+1) | Quality | Patience, caring, committment, perseverance,...."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        14,
+        15
+      ],
+      "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2017-cl-c1b-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "career-skill-quality-r7-part-2",
+    "level": "common",
+    "year": 2017,
+    "section": "C",
+    "questionRef": "2017 CL Section C Q1(b) — Quality explained",
+    "questionText": "Explain one skill and one quality you have that make you suitable for this career.",
+    "stem": "The Career Investigation is a core LCVP activity. Name a career you have investigated and outline one reason why you chose to investigate this career.\n\nExplain one skill and one quality you have that make you suitable for this career.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "quality",
+        "kind": "criterion",
+        "verbatim": "Quality",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Quality explained. One quality with explanation, two marks, 1+1. ONE skill and ONE quality are required, each 2m(1+1), linked to the same career. Preserve the complete original example pool and its open ellipsis. Keep each response distinct and credit it only once. Complete original guidance: Patience, caring, committment, perseverance,...."
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: The quality pool names Patience, caring, committment and perseverance, but supplies no explanation linking a quality to the chosen career. Retain every name and open ellipsis; scope the fixed notice to the missing explanation. The existing printed criteria carry the marks; this notice adds no marks."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Skill | Communication skills, interpersonal skills, a technical skill, leadership,.... | 2m(1+1) | Quality | Patience, caring, committment, perseverance,...."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        14,
+        15
+      ],
+      "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2017-cl-c3a",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-2",
+    "conceptId": "local-voluntary-organisation",
+    "level": "common",
+    "year": 2017,
+    "section": "C",
+    "questionRef": "2017 CL Section C Q3(a) — Organisation name",
+    "questionText": "Name a voluntary organisation in your local area and outline the type of work they carry out.",
+    "stem": "Volunteers play a key role in the delivery of services both locally and nationally.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 1,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "unprinted": true,
+        "contextNote": "Practice scope: Organisation name. Name of organisation at one mark. Printed directions: Name of organisation 1m | Activity of organisation 2m(0/2). Original criterion: Name of organisation. "
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Name of organisation 1m | Activity of organisation 2m(0/2)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        20
+      ],
+      "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2017-cl-c3a-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-2",
+    "conceptId": "local-voluntary-organisation-r7-part-2",
+    "level": "common",
+    "year": 2017,
+    "section": "C",
+    "questionRef": "2017 CL Section C Q3(a) — Work it carries out",
+    "questionText": "Name a voluntary organisation in your local area and outline the type of work they carry out.",
+    "stem": "Volunteers play a key role in the delivery of services both locally and nationally.\n\nName a voluntary organisation in your local area and outline the type of work they carry out.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Practice scope: Work it carries out. Activity of organisation, two or zero marks. Printed directions: Name of organisation 1m | Activity of organisation 2m(0/2). Original criterion: Activity of organisation. Original activity 2m(0/2); no 1-mark step. Use the same named local organisation; no personal model is invented."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Name of organisation 1m | Activity of organisation 2m(0/2)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        20
+      ],
+      "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2018-cl-a8",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "evidence-there-evan-aware-positive-impact",
+    "level": "common",
+    "year": 2018,
+    "section": "A",
+    "questionRef": "2018 CL Section A Q8 — Evidence about IT",
+    "questionText": "What evidence is there that Evan is aware of the positive impact of IT on a business.",
+    "stem": "",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "question-1",
+        "kind": "anyN",
+        "verbatim": "Question 1",
+        "marks": 2,
+        "openList": true,
+        "group": {
+          "claimMax": 2,
+          "perOption": 1,
+          "options": [
+            "Aware of the importance of a website.",
+            "Must have effective social media presence of their product."
+          ]
+        },
+        "contextNote": "Practice scope: Evidence about IT. Two answers at one mark each. Both original questions are required. First question: two answers at 1 mark each."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Question 1 | (2@1) | Question 2 | 2@2(1+1))"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        8
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2018 LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/exampapers/2018/LC462CLP031EV.mp4",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2018/LC462CLP031EV.mp4",
+      "secFileid": "LC462CLP031EV.mp4",
+      "attribution": "State Examinations Commission — original 2018 Common Level English audiovisual recording.",
+      "presentationNote": "Watch the original Business Location sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original audiovisual instructions",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2018-cl-a8-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "evidence-there-evan-aware-positive-impact-r7-part-2",
+    "level": "common",
+    "year": 2018,
+    "section": "A",
+    "questionRef": "2018 CL Section A Q8 — Future IT actions",
+    "questionText": "How can he ensure that IT development continues to be beneficial?",
+    "stem": "\n\nWhat evidence is there that Evan is aware of the positive impact of IT on a business. How can he ensure that IT development continues to be beneficial?",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "question-2",
+        "kind": "criterion",
+        "verbatim": "Question 2",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "contextNote": "Practice scope: Future IT actions. Two responses at two marks each, 1+1. Second question: two responses at 2 marks (1+1); retain the separate first-question allocation. Keep each response distinct and credit it only once. Complete original guidance: Continue to up-date their website, online sales, photographs. | Advertise the business on various platforms- use social media – blog/instagram/twitter to market the product. | Agree with other businesses to promote each other’s business by creating hyperlinks. | Keep up-to-date with changing IT developments. Complete a course on the use of IT in business to make sure he is making the most of the IT available to him.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Question 1 | (2@1) | Question 2 | 2@2(1+1))"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        8
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2018 LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/exampapers/2018/LC462CLP031EV.mp4",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2018/LC462CLP031EV.mp4",
+      "secFileid": "LC462CLP031EV.mp4",
+      "attribution": "State Examinations Commission — original 2018 Common Level English audiovisual recording.",
+      "presentationNote": "Watch the original Business Location sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original audiovisual instructions",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2018-cl-b2i",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-2",
+    "conceptId": "might-have-influenced-tommy-when-choosing",
+    "level": "common",
+    "year": 2018,
+    "section": "B",
+    "questionRef": "2018 CL Section B Q2(i) — Influences on volunteering",
+    "questionText": "What might have influenced Tommy when choosing where to volunteer?",
+    "stem": "VOLUNTEERING Many communities rely on volunteers to help deliver services and programmes that enhance the life of the people living in the area. Local Volunteer Centres were set up to help match those who needed volunteer workers with individuals offering their services. The Volunteer Centres offer advice, placement and support services to individuals and organisations who are interested in volunteering in Ireland. Opportunities also exist for those who wish to have the experience of volunteering abroad. Tailored volunteer projects are offered by many agencies. People volunteer for a variety of reasons. In Tommy’s case, having spent most of his working life in the construction industry, he found himself unemployed for a long period of time after his employer went out of business. He was becoming increasingly concerned about the challenges of gaining new employment. During a visit to his local Intreo Office he learned that he could volunteer and his jobseekers allowance would not be affected. Tommy decided to contact his local Volunteer Centre to explore some volunteering opportunities. This would give him the opportunity to develop new skills and gain valuable experience for his CV. Sarah is a Placement Officer in the Volunteer Centre; she matches organisations that need help with people who wish to volunteer. Tommy had a face‐to‐face meeting with Sarah during which she pointed out a number of things Tommy should consider if he wishes to volunteer while searching for a job. Volunteering is a great way to improve his chances of finding work but it is important not to let it interfere with his job search. Tommy discovered there are a number of aspects he should consider before committing to volunteering if his experience of being a volunteer is to be a positive one. Having registered with the Volunteer Centre, Tommy applied for work and secured a placement volunteering at a local care home for the elderly. His decision to accept this placement is due to his personal engagement with care homes. His elderly father has been living in a state‐of‐the‐art facility for the last 6 months. Through his experience in the care home Tommy realised that this type of work really suited him. He researched the qualifications that are required for this career and he applied to do a course in Care Skills at a Further Education College. Many organisations depend greatly on the positive impact of volunteering. Companies give back to society through their Corporate Social Responsibility strategy. Given the differences between commercial and volunteer organisations, it is important to ensure effective structures exist. Larger companies appoint Volunteer Co‐ordinators who play a vital and varied role for both the individual and the organisation. Experience has shown that involving all parties in decision‐making is vital to the success of volunteer agencies in Ireland.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "influences",
+        "kind": "anyN",
+        "verbatim": "Influences on where to volunteer.",
+        "marks": 4,
+        "openList": true,
+        "group": {
+          "claimMax": 4,
+          "perOption": 1,
+          "options": [
+            "Personal interest/father is a client of the care home/hobbies and interests",
+            "Opportunities to gain particular skills.",
+            "Potential for future employment – Career they are interested in, that they want to get experience in.",
+            "Convenience of location.",
+            "Times may suit him. Whether the volunteer has the time available that the voluntary organisation needs.",
+            "Volunteer somewhere where they can make a difference and contribute to the community or society/provide better amenities and services for a group of people/placement officer."
+          ]
+        },
+        "contextNote": "Practice scope: Influences on volunteering. Four influences at one mark each. FOUR influences, 1 mark each, and FOUR gains, 1 mark each. Both components are required; retain the whole Tommy/Sarah case."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Influences on where to volunteer. | 4 @ 1m each | What might Tommy gain from volunteering. | 4@1m each"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Volunteering — complete case study",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          11
+        ],
+        "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2018-cl-b2i-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-2",
+    "conceptId": "might-have-influenced-tommy-when-choosing-r7-part-2",
+    "level": "common",
+    "year": 2018,
+    "section": "B",
+    "questionRef": "2018 CL Section B Q2(i) — Gains from volunteering",
+    "questionText": "What might Tommy gain from volunteering?",
+    "stem": "VOLUNTEERING Many communities rely on volunteers to help deliver services and programmes that enhance the life of the people living in the area. Local Volunteer Centres were set up to help match those who needed volunteer workers with individuals offering their services. The Volunteer Centres offer advice, placement and support services to individuals and organisations who are interested in volunteering in Ireland. Opportunities also exist for those who wish to have the experience of volunteering abroad. Tailored volunteer projects are offered by many agencies. People volunteer for a variety of reasons. In Tommy’s case, having spent most of his working life in the construction industry, he found himself unemployed for a long period of time after his employer went out of business. He was becoming increasingly concerned about the challenges of gaining new employment. During a visit to his local Intreo Office he learned that he could volunteer and his jobseekers allowance would not be affected. Tommy decided to contact his local Volunteer Centre to explore some volunteering opportunities. This would give him the opportunity to develop new skills and gain valuable experience for his CV. Sarah is a Placement Officer in the Volunteer Centre; she matches organisations that need help with people who wish to volunteer. Tommy had a face‐to‐face meeting with Sarah during which she pointed out a number of things Tommy should consider if he wishes to volunteer while searching for a job. Volunteering is a great way to improve his chances of finding work but it is important not to let it interfere with his job search. Tommy discovered there are a number of aspects he should consider before committing to volunteering if his experience of being a volunteer is to be a positive one. Having registered with the Volunteer Centre, Tommy applied for work and secured a placement volunteering at a local care home for the elderly. His decision to accept this placement is due to his personal engagement with care homes. His elderly father has been living in a state‐of‐the‐art facility for the last 6 months. Through his experience in the care home Tommy realised that this type of work really suited him. He researched the qualifications that are required for this career and he applied to do a course in Care Skills at a Further Education College. Many organisations depend greatly on the positive impact of volunteering. Companies give back to society through their Corporate Social Responsibility strategy. Given the differences between commercial and volunteer organisations, it is important to ensure effective structures exist. Larger companies appoint Volunteer Co‐ordinators who play a vital and varied role for both the individual and the organisation. Experience has shown that involving all parties in decision‐making is vital to the success of volunteer agencies in Ireland.\n\nWhat might have influenced Tommy when choosing where to volunteer? What might Tommy gain from volunteering?",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "gains",
+        "kind": "anyN",
+        "verbatim": "What might Tommy gain from volunteering.",
+        "marks": 4,
+        "openList": true,
+        "group": {
+          "claimMax": 4,
+          "perOption": 1,
+          "options": [
+            "Social contact with new people. Meeting new people/something to do in their spare time/unemployed/similar interests.",
+            "He can develop new skills/improve existing skills.",
+            "Improves his CV – Reference/work experience.",
+            "Self esteem improved by giving back/confidence/active citizenship/feeling of connection to the community.",
+            "Training and experience may lead to paid employment/improve his chances of finding work/build networks/contact/help with job search.",
+            "Find out more about work you would consider as a future career/lets you know what the career involves."
+          ]
+        },
+        "contextNote": "Practice scope: Gains from volunteering. Four gains at one mark each. FOUR distinct gains, 1 mark each; keep the separately required influences above."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Influences on where to volunteer. | 4 @ 1m each | What might Tommy gain from volunteering. | 4@1m each"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Volunteering — complete case study",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          11
+        ],
+        "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2018-cl-c1c",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "c1c",
+    "level": "common",
+    "year": 2018,
+    "section": "C",
+    "questionRef": "2018 CL Section C Q1(c) — Two agencies",
+    "questionText": "Identify two agencies which provide support for business start‐ups.",
+    "stem": "Enterprise is essential for growth in the economy.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Name of agency",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Two agencies. Two agency names at one mark each. Keep the same two chosen agencies and their matching support across both asks. All twelve original agency profiles, including names without support models: Local Enterprise Office/LEO/CEB Mentoring services Gives advice Start your own business course/training Grants for feasibility studies Capital grants for equipment | Enterprise Ireland Offers grants Gives advice on export markets Networking Mentoring services | Local Area Partnerships companies/APC’s Grants Advice for new business in certain urban/rural/certain types of business Provide premises Workshops/training | ETB’s/SOLAS/FAS Provide training in certain areas Work with local colleges providing courses Employers can advertise jobs in their offices | Leader Plus | Teagasc | Udaras Na Gaeltacha | Failte Ireland | IDA Ireland | Intertrade Ireland | Bord Bia | Glas",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Name of agency",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Name of agency",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Two agencies. Two agency names at one mark each. Keep the same two chosen agencies and their matching support across both asks. ",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "Name of agency",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Name of agency 2@1m | Type of support 2@3m(1+1+1)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        17
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2018-cl-c1c-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "c1c-r7-part-2",
+    "level": "common",
+    "year": 2018,
+    "section": "C",
+    "questionRef": "2018 CL Section C Q1(c) — Support from those agencies",
+    "questionText": "Outline the type of support offered by each of these agencies.",
+    "stem": "Enterprise is essential for growth in the economy.\n\nIdentify two agencies which provide support for business start‐ups. Outline the type of support offered by each of these agencies.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Type of support",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "contextNote": "Practice scope: Support from those agencies. Two support accounts at three marks each, 1+1+1. Keep the same two chosen agencies and their matching support across both asks. All twelve original agency profiles, including names without support models: Local Enterprise Office/LEO/CEB Mentoring services Gives advice Start your own business course/training Grants for feasibility studies Capital grants for equipment | Enterprise Ireland Offers grants Gives advice on export markets Networking Mentoring services | Local Area Partnerships companies/APC’s Grants Advice for new business in certain urban/rural/certain types of business Provide premises Workshops/training | ETB’s/SOLAS/FAS Provide training in certain areas Work with local colleges providing courses Employers can advertise jobs in their offices | Leader Plus | Teagasc | Udaras Na Gaeltacha | Failte Ireland | IDA Ireland | Intertrade Ireland | Bord Bia | Glas",
+        "parts": [
+          {
+            "id": "component-2",
+            "verbatim": "Type of support",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Type of support",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "contextNote": "Practice scope: Support from those agencies. Two support accounts at three marks each, 1+1+1. Keep the same two chosen agencies and their matching support across both asks. ",
+        "parts": [
+          {
+            "id": "component-2",
+            "verbatim": "Type of support",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: The scheme lists Leader Plus, Teagasc, Udaras Na Gaeltacha, Failte Ireland, IDA Ireland, Intertrade Ireland, Bord Bia and Glas (agencies5–12) but supplies no support models for them. Scope the fixed notice to their support while retaining all models for agencies1–4. The existing printed criteria carry the marks; this notice adds no marks."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Name of agency 2@1m | Type of support 2@3m(1+1+1)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        17
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2018-cl-c2a",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "c2a",
+    "level": "common",
+    "year": 2018,
+    "section": "C",
+    "questionRef": "2018 CL Section C Q2(a) — Career name",
+    "questionText": "Name one career you might be interested in and identify two skills/qualities required to pursue it.",
+    "stem": "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 1,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "unprinted": true,
+        "contextNote": "Practice scope: Career name. Name of career, one mark. Printed directions: Name of career 1 marks | Skills/qualities appropriate to the career 2@1 mark each. Original criterion: Name of career. "
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Name of career 1 marks | Skills/qualities appropriate to the career 2@1 mark each"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        19
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2018-cl-c2a-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "c2a-r7-part-2",
+    "level": "common",
+    "year": 2018,
+    "section": "C",
+    "questionRef": "2018 CL Section C Q2(a) — Two relevant skills or qualities",
+    "questionText": "Name one career you might be interested in and identify two skills/qualities required to pursue it.",
+    "stem": "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.\n\nName one career you might be interested in and identify two skills/qualities required to pursue it.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "unprinted": true,
+        "contextNote": "Practice scope: Two relevant skills or qualities. Two appropriate skills or qualities at one mark each. Printed directions: Name of career 1 marks | Skills/qualities appropriate to the career 2@1 mark each. Original criterion: Skills/qualities appropriate to the career. TWO skills/qualities appropriate to the SAME named career, 1 each. The original scheme supplies criteria, not a personal model; none is invented.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Name of career 1 marks | Skills/qualities appropriate to the career 2@1 mark each"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        19
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2018-cl-c2d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "c2d",
+    "level": "common",
+    "year": 2018,
+    "section": "C",
+    "questionRef": "2018 CL Section C Q2(d) — Influence of work experience",
+    "questionText": "Describe how your work experience/shadowing has influenced you in your choice of career.",
+    "stem": "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "evaluation",
+        "kind": "criterion",
+        "verbatim": "Describe how your work experience/shadowing has influenced you in your choice of career.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "contextNote": "Practice scope: Influence of work experience. Two influence responses at two marks each, 1+1. Both the original paper page21 and scheme give8marks for the complete question. This ask carries the separate4marks for influence on career choice, two responses at2 (1+1). Complete original guidance: Helped to make a decision regarding their career choice/does or does not want to pursue it after they leave school. | Experienced the type of work involved in the career/enjoyed it or did not enjoy what was involved in this particular job. | Realised what skills are required for this career/have or do not have these skills. | Motivated the student to work harder in school to get the necessary points/entry requirements to study a course in college. | Found out about the job prospects/good/poor/salary.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "2@ 2m (1+1) | Two Career Paths-2 routes to same profession | 2@2m (1+1)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        21
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2018-cl-c2d-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "c2d-r7-part-2",
+    "level": "common",
+    "year": 2018,
+    "section": "C",
+    "questionRef": "2018 CL Section C Q2(d) — Two career paths evaluated",
+    "questionText": "Refer to two possible career paths evaluating each.",
+    "stem": "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.\n\nDescribe how your work experience/shadowing has influenced you in your choice of career. Refer to two possible career paths evaluating each.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "unprinted": true,
+        "contextNote": "Practice scope: Two career paths evaluated. Two career paths at two marks each, 1+1. Printed directions: 2@ 2m (1+1) | Two Career Paths-2 routes to same profession | 2@2m (1+1). Original criterion: Two Career Paths-2 routes to same profession. The separately printed two career-path responses receive 2 (1+1) each. Preserve the source allowance for two routes to the SAME profession; do not require two different professions.",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Response 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Response 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "2@ 2m (1+1) | Two Career Paths-2 routes to same profession | 2@2m (1+1)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        21
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2018-cl-c4c",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-0",
+    "conceptId": "benefits-business-good-industrial-relations-climate",
+    "level": "common",
+    "year": 2018,
+    "section": "C",
+    "questionRef": "2018 CL Section C Q4(c) — Good relations benefits",
+    "questionText": "Explain the benefits to a business of a good industrial relations climate.",
+    "stem": "A positive workplace atmosphere is of benefit to all.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "benefits",
+        "kind": "anyN",
+        "verbatim": "Benefits:",
+        "marks": 3,
+        "openList": true,
+        "group": {
+          "claimMax": 3,
+          "perOption": 1,
+          "options": [
+            "Good quality work is done.",
+            "Employees are flexible/willing to help out when needed.",
+            "Low staff turnover, so less training of new staff needed",
+            "Greater productivity/Profits should be up as sales will increase, avoids closure/loss of revenue due to strikes.",
+            "Public image won’t be affected. Public will continue to support the company in the future/affects share price/ sales/Good customer service",
+            "Good place to work - Lower absenteeism/better morale/better communication/motivation"
+          ]
+        },
+        "contextNote": "Practice scope: Good relations benefits. Three benefits at one mark each. Both questions are required: three benefits of good relations, 1 each, and three effects of poor relations, 1 each."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Benefits: | Affect of poor Industrial relations. | 3@1m"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        26
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2018-cl-c4c-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-0",
+    "conceptId": "benefits-business-good-industrial-relations-climate-r7-part-2",
+    "level": "common",
+    "year": 2018,
+    "section": "C",
+    "questionRef": "2018 CL Section C Q4(c) — Poor relations effects",
+    "questionText": "How might poor industrial relations affect the business?",
+    "stem": "A positive workplace atmosphere is of benefit to all.\n\nExplain the benefits to a business of a good industrial relations climate. How might poor industrial relations affect the business?",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "poor-effects",
+        "kind": "anyN",
+        "verbatim": "Affect of poor Industrial relations.",
+        "marks": 3,
+        "openList": true,
+        "group": {
+          "claimMax": 3,
+          "perOption": 1,
+          "options": [
+            "Loss of customers who may never return.",
+            "High staff turnover – employees are unhappy. Leave the company to work elsewhere/must hire and train new staff/losing experienced staff. Not able to recruit workers.",
+            "Quality of work – employee morale will be low/employees lack enthusiasm/high absenteeism/",
+            "Loss of sales/reduction in profits.",
+            "Damages public image/relations.",
+            "Decreased innovation – people don’t feel motivated to help the business.",
+            "Causes disputes."
+          ]
+        },
+        "contextNote": "Practice scope: Poor relations effects. Three effects at one mark each. THREE distinct effects of poor relations, 1 each, beside the separately required benefits."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Benefits: | Affect of poor Industrial relations. | 3@1m"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        26
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  }
+]

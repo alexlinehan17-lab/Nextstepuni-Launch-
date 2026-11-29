@@ -1,0 +1,11 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119
+
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ Test Files  16 passed (16)
+      Tests  4380 passed (4380)
+   Start at  18:05:50
+   Duration  81.42s (transform 19.25s, setup 385ms, import 18.33s, tests 58.17s, environment 3.78s)
+

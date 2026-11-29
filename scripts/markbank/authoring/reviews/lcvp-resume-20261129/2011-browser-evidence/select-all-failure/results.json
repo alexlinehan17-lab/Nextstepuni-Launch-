@@ -1,0 +1,104 @@
+{
+  "selected": [
+    "lcvp-2011-cl-a1",
+    "lcvp-2011-cl-a6",
+    "lcvp-2011-cl-b1",
+    "lcvp-2011-cl-b2i",
+    "lcvp-2011-cl-b2ii",
+    "lcvp-2011-cl-b3i",
+    "lcvp-2011-cl-b3ii",
+    "lcvp-2011-cl-b3iii",
+    "lcvp-2011-cl-c1a",
+    "lcvp-2011-cl-c1b",
+    "lcvp-2011-cl-c2b",
+    "lcvp-2011-cl-c3a",
+    "lcvp-2011-cl-c3d",
+    "lcvp-2011-cl-c4d",
+    "lcvp-2011-cl-c5c",
+    "lcvp-2011-cl-c6a"
+  ],
+  "results": [
+    {
+      "id": "lcvp-2011-cl-a1",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        3
+      ],
+      "changedCard": false,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "horizontalOverflow": false,
+      "expectedClaimed": 1,
+      "grade": {
+        "cardId": "lcvp-2011-cl-a1",
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 1
+      },
+      "printedMarks": 1,
+      "expectedNumericMarks": 1,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2011-cl-a6",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "originalPages": [
+        5
+      ],
+      "changedCard": false,
+      "questionPaintReady": true,
+      "actualWidth": 390,
+      "questionExact": true,
+      "atlasLink": null,
+      "atlasModelIsCurrentPublishedData": true,
+      "newCard": true,
+      "sourceMaterialsRendered": [
+        0,
+        1
+      ],
+      "originalPageRendered": true,
+      "answerFocusText": "Why does ‘HELP IRELAND’ encourage young people to act as volunteers in their organisations? 0m of 4m Complete printed support notes and allocation: 1. Young people are energetic/enthusiastic. Clients find them uplifting and optimistic. 2. They have many areas/practical aspects in which they can work e.g. helping in the hostels/the coffee shop/soup runs/generally interacting with clients. 2 @ 2m (1 + 1) Response 1 0 1 2 Response 2 0 1 2",
+      "horizontalOverflow": false,
+      "expectedClaimed": 4,
+      "grade": {
+        "cardId": "lcvp-2011-cl-a6",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 4
+      },
+      "printedMarks": 4,
+      "expectedNumericMarks": 4,
+      "ok": false,
+      "error": "Error: Grade identity, total or component score differs\n    at file:///Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/scripts/markbank/authoring/reviews/lcvp-resume-20261129/2011-browser/check.mjs:137:162"
+    }
+  ],
+  "errors": [],
+  "originals": {
+    "paper-trail-corpus/exampapers/2011/LC462CLP000EV.pdf": "29ae5c3837408a0de0881d46a6871d1e0f1dae7c4915049becba3a43537570e4"
+  },
+  "blocked": [
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2011/LC462CLP031EV.mp4",
+      "reason": "SEC access and recording downloads disabled for this check"
+    },
+    {
+      "url": "https://www.examinations.ie/archive/exampapers/2011/LC462CLP031EV.mp4",
+      "reason": "SEC access and recording downloads disabled for this check"
+    }
+  ],
+  "recordingPlaybackChecked": false,
+  "physicalDeviceChecked": false
+}

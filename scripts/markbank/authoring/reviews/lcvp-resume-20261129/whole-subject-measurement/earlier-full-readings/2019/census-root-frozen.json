@@ -1,0 +1,899 @@
+{
+  "at": "2026-11-19T23:49:47.415345+00:00",
+  "reader": "root",
+  "secondCensusSeen": false,
+  "earlierExposure": "Earlier selected 2019 candidate reading and approvals known. Full paper/source pass frozen before opening second full census; seven prior root candidate decisions retained.",
+  "sources": [
+    {
+      "kind": "exampapers",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2019/LC462CLP000EV.pdf",
+      "sha256": "187deb870b2768baa94a541da83c0d0447a167bc7f0d7ed94fe80659007cd752"
+    },
+    {
+      "kind": "markingschemes",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2019/LC462CLP000EV.pdf",
+      "sha256": "a342ee8e6a4394b8bb3e49e2809f165ebfb951dabe272783ee58129147037259"
+    }
+  ],
+  "imagesViewed": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2019-main/paper-01.png",
+      "sha256": "05ea9c063a2ecfcc1e07263d3cd66c872b2aa9093caf78adc567a0268f4de080"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2019-main/paper-02.png",
+      "sha256": "09ac45edbd4169eb5fcf66961138a6428f9084ddc06ec1803ce0b68128d1818b"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2019-main/paper-03.png",
+      "sha256": "074cd2958bbb2c9252fc024cc96194bdc97c1afe37ca5a5851db66f892897134"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2019-main/paper-04.png",
+      "sha256": "56c5effcef6c0022520ec69ed524ae891246cd0f0f52d348e8ed5bcc393c7f36"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2019-main/paper-05.png",
+      "sha256": "13c2708882e4dd4ea4946fe791d4b00a4b6f1c4d7c9d91a8afb11d963bb62c54"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2019-main/paper-06.png",
+      "sha256": "de70503b0e40c5edf0717dc5a325347fff719bb54cd41a79124cfce39836e0a8"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2019-main/paper-07.png",
+      "sha256": "839efade95329c67a7482951a7f7ea9ce4dd9b0770f325d395bd20bddc5e7e06"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2019-main/paper-08.png",
+      "sha256": "346c07bc1520e4893254a8623ae39d94270b472638c3fcddd9a1df8b40e86f31"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2019-main/paper-09.png",
+      "sha256": "819a30730699211271a3b71495000ae7a6c09e7b2c2d63a28a00471bfe885d26"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2019-main/scheme-01.png",
+      "sha256": "3e675c6dcd9d5ef830cb1ad3540d9a0e789cbec6d050526daf464300cbe42981"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2019-main/scheme-02.png",
+      "sha256": "61ecf3e85a461d59778a4120cd1849af4e156af93fc36bc9dd50cf47c57df294"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2019-main/scheme-03.png",
+      "sha256": "08c59442799891a96a75dc44fc9abf8861c1429594cc5b835b57e2c08fd80609"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2019-main/scheme-04.png",
+      "sha256": "9ff256654df603a2669d1126682c6e98a78e74cea2b2b1e736c37b5920db20aa"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2019-main/scheme-05.png",
+      "sha256": "ef215b3de4652f97d2296b882e6e451dfe7633e4c6b3b43fa7ebdb6a7191fa70"
+    }
+  ],
+  "paperPagesRead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "schemePagesRead": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "count": 49,
+  "printedLeaves": 45,
+  "marksOffered": 210,
+  "examMarks": 160,
+  "sectionCounts": {
+    "A": 9,
+    "B": 7,
+    "C": 33
+  },
+  "rows": [
+    {
+      "ref": "A1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Recall who told Padraig about information evening",
+      "r4": "none"
+    },
+    {
+      "ref": "A2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Recall why Anna thinks aircraft mechanics suits Padraig",
+      "r4": "none"
+    },
+    {
+      "ref": "A3",
+      "marks": 3,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Recall participants at information evening",
+      "r4": "none"
+    },
+    {
+      "ref": "A4",
+      "marks": 4,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Recall Anna reasons for choosing apprenticeship",
+      "r4": "none"
+    },
+    {
+      "ref": "A5i",
+      "marks": 2,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Recall duration of courses",
+      "r4": "none"
+    },
+    {
+      "ref": "A5ii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "headingIds": [
+        "link-modules-common-audio-visual"
+      ],
+      "scope": "Recall Anna qualification",
+      "r4": "none"
+    },
+    {
+      "ref": "A6",
+      "marks": 4,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "General apprenticeship benefits to apprentice",
+      "r4": "none"
+    },
+    {
+      "ref": "A7",
+      "marks": 6,
+      "paperPhysicalPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-1-career-investigation"
+      ],
+      "scope": "General appeal of apprenticeship route",
+      "r4": "none"
+    },
+    {
+      "ref": "A8",
+      "marks": 6,
+      "paperPhysicalPages": [
+        8
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Employer benefits of apprenticeship programme",
+      "r4": "none"
+    },
+    {
+      "ref": "B1",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9,
+        10
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-case-study"
+      ],
+      "scope": "Recall advantages of the Ballytiernan area",
+      "r4": "none"
+    },
+    {
+      "ref": "B2i",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9,
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Community benefits of development group; applied content",
+      "r4": "none"
+    },
+    {
+      "ref": "B2ii",
+      "marks": 3,
+      "paperPhysicalPages": [
+        9,
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "State-agency support for the co-op enterprises",
+      "r4": "none"
+    },
+    {
+      "ref": "B2iii",
+      "marks": 3,
+      "paperPhysicalPages": [
+        9,
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Reasons the co-op needs those supports; retain part ii",
+      "r4": "none"
+    },
+    {
+      "ref": "B3i.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "scope": "Name school-based enterprise for the land",
+      "r4": "none"
+    },
+    {
+      "ref": "B3i.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "scope": "Explain suitability of the same school enterprise",
+      "r4": "whole"
+    },
+    {
+      "ref": "B3ii",
+      "marks": 9,
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "scope": "Outline enterprise proposal under three headings",
+      "r4": "whole"
+    },
+    {
+      "ref": "C1a.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "CV use",
+      "r4": "none"
+    },
+    {
+      "ref": "C1a.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "Three CV headings",
+      "r4": "none"
+    },
+    {
+      "ref": "C1b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "Three employability qualities explained",
+      "r4": "none"
+    },
+    {
+      "ref": "C1c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Employer legal responsibilities for under-18s",
+      "r4": "none"
+    },
+    {
+      "ref": "C1di",
+      "marks": 3,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Upskilling definition",
+      "r4": "none"
+    },
+    {
+      "ref": "C1dii",
+      "marks": 6,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Benefits of upskilling to participant",
+      "r4": "none"
+    },
+    {
+      "ref": "C2a",
+      "marks": 3,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "scope": "Idea generation for class enterprise",
+      "r4": "none"
+    },
+    {
+      "ref": "C2bi",
+      "marks": 2,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "scope": "Market research definition",
+      "r4": "none"
+    },
+    {
+      "ref": "C2bii",
+      "marks": 3,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "scope": "Why research is necessary for this enterprise",
+      "r4": "none"
+    },
+    {
+      "ref": "C2c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "scope": "Whole market questionnaire; layout and questions within one artefact",
+      "r4": "none"
+    },
+    {
+      "ref": "C2di",
+      "marks": 3,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "scope": "Why evaluate the class enterprise",
+      "r4": "none"
+    },
+    {
+      "ref": "C2dii",
+      "marks": 6,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "headingIds": [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "scope": "Three enterprise evaluation methods explained",
+      "r4": "none"
+    },
+    {
+      "ref": "C3ai",
+      "marks": 1,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Name LCVP team activity",
+      "r4": "whole"
+    },
+    {
+      "ref": "C3aii",
+      "marks": 3,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Describe own role in same team activity",
+      "r4": "whole"
+    },
+    {
+      "ref": "C3b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Whole first-meeting agenda; heading and five items within one artefact",
+      "r4": "none"
+    },
+    {
+      "ref": "C3c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Three team-member characteristics outlined",
+      "r4": "partial: options 1 A good listener/communicator and 9 Leadership ability name characteristics without an outline; keep every printed option"
+    },
+    {
+      "ref": "C3di",
+      "marks": 3,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Three teamwork challenges",
+      "r4": "none"
+    },
+    {
+      "ref": "C3dii",
+      "marks": 6,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Ways to overcome the same challenges",
+      "r4": "none"
+    },
+    {
+      "ref": "C4a.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Name business visited",
+      "r4": "whole"
+    },
+    {
+      "ref": "C4a.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Two reasons for choosing the business",
+      "r4": "whole"
+    },
+    {
+      "ref": "C4b",
+      "marks": 8,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Preparation steps for business visit",
+      "r4": "none"
+    },
+    {
+      "ref": "C4c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Information from visit described",
+      "r4": "partial: all ten areas are named without the requested descriptions of information learned; retain every printed area"
+    },
+    {
+      "ref": "C4d",
+      "marks": 6,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "Transferable skills for modern work; opinion has no separate mark",
+      "r4": "partial: models 5–12 name skills without workplace-use reasons, while first four give explicit workplace uses. Same interpretation as earlier selected review."
+    },
+    {
+      "ref": "C5ai",
+      "marks": 2,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Purpose of voluntary organisations",
+      "r4": "none"
+    },
+    {
+      "ref": "C5aii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Two local voluntary organisations",
+      "r4": "none"
+    },
+    {
+      "ref": "C5b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "headingIds": [
+        "link-modules-common-1-job-seeking-skills"
+      ],
+      "scope": "Prepare for job interview with voluntary organisation",
+      "r4": "none"
+    },
+    {
+      "ref": "C5c",
+      "marks": 9,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Benefits of voluntary organisations to local community",
+      "r4": "none"
+    },
+    {
+      "ref": "C5d.1",
+      "marks": 3,
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Three voluntary-organisation challenges",
+      "r4": "none"
+    },
+    {
+      "ref": "C5d.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "scope": "Ways to overcome those same challenges; retain full challenge pool as context",
+      "r4": "whole"
+    },
+    {
+      "ref": "C6a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "headingIds": [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "scope": "ICT skills used across LCVP",
+      "r4": "none"
+    },
+    {
+      "ref": "C6b",
+      "marks": 4,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "headingIds": [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "scope": "Employee uses of IT; retain printed Two relevant answers and 4 x 1 conflict without changing total",
+      "r4": "none"
+    },
+    {
+      "ref": "C6c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        32
+      ],
+      "schemePhysicalPages": [
+        17,
+        18
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "Business uses of ICT",
+      "r4": "partial: option 14 Powerpoint keynote presentations is named without the requested description of effective business use; all other printed models retained"
+    },
+    {
+      "ref": "C6d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "headingIds": [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "scope": "ICT challenges for organisations and businesses",
+      "r4": "partial: options 2 Ongoing maintenance and IT support, 3 Availability of broadband, 6 GDPR implications/data protection and 12 Negative/bad reviews name challenges without developed discussion; preserve full source wording"
+    }
+  ],
+  "rules": [
+    "Count from original papers before matching existing cards.",
+    "Duplicate Section C index pages14–15 and blank work pages are not extra asks.",
+    "One complete questionnaire/agenda remains one ask; their internal rubric rows are not independent tasks.",
+    "Generic 1+1 alone does not split identify-and-explain questions.",
+    "All R4 findings require a fresh SEC archive check, currently blocked.",
+    "The scheme heading says Section C 30 marks; six 25-mark questions offer 150 and candidates answer four for 100. Preserve this source discrepancy.",
+    "Earlier approved or pending packets are not changed by this full-source review."
+  ]
+}

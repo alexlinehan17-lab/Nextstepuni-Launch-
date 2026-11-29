@@ -1,0 +1,18 @@
+  const claimAll = useCallback(() => {
+    if (!assessmentCard || !isPointCard(assessmentCard)) return;
+    studyReview?.onCue('tap');
+    setSchemeInteracted(true);
+    const all: Record<string, RowClaim> = {};
+    const allPicks: Record<string, number[]> = {};
+    assessmentCard.rows.forEach((r, i) => {
+      const id = rowId(r, i);
+      all[id] = 'yes';
+      if (r.kind === 'anyN' && r.group) {
+        allPicks[id] = Array.from({ length: r.group.claimMax }, (_, k) => k);
+      }
+    });
+    if (assessmentCard.questionBonus) all[assessmentCard.questionBonus.id] = 'yes';
+    setClaims(prev => ({ ...prev, ...all }));
+    setPicks(prev => ({ ...prev, ...allPicks }));
+  }, [assessmentCard, studyReview]);
+
