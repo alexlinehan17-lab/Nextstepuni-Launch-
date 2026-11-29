@@ -2,15 +2,8 @@
   "status": "active",
   "branch": "codex/russian-batch8-20261129",
   "base": "a7ff7d6b1eb90b0247e5a1313cfbcce2dae5dcf8",
-  "currentSitting": "2011 hl next",
+  "currentSitting": "2010 ol next",
   "remainingSittings": [
-    {
-      "year": 2011,
-      "level": "hl",
-      "asksCountedFromPapers": 39,
-      "candidateCards": 39,
-      "note": ""
-    },
     {
       "year": 2010,
       "level": "ol",
@@ -107,9 +100,18 @@
       "changedCards": 4,
       "newCards": 0,
       "checksPassed": 4443
+    },
+    {
+      "year": 2011,
+      "level": "hl",
+      "asksCarded": 39,
+      "asksCountedFromPapers": 39,
+      "changedCards": 2,
+      "newCards": 3,
+      "checksPassed": 4444
     }
   ],
-  "updatedAt": "2026-11-29T23:04:44.650892+00:00",
+  "updatedAt": "2026-11-29T23:08:03.046846+00:00",
   "pullRequest": {
     "number": null,
     "status": "Batch eight: open after four sitting commits."
