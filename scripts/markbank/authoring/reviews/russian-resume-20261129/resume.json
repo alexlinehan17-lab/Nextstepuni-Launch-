@@ -169,12 +169,11 @@
       "checksPassed": 4441
     }
   ],
-  "updatedAt": "2026-11-29T21:39:40.135440+00:00",
+  "updatedAt": "2026-11-29T22:44:14.348673+00:00",
   "pullRequest": {
-    "number": 434,
-    "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/434",
-    "status": "batch verified; ready for coordinator after MERGES LANDED refresh",
-    "verifiedAppHead": "4f8b92ac97ce319b2c0157c37d279220e4f2523e"
+    "number": 446,
+    "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/446",
+    "status": "Refreshed on evening main; local verification complete, commit/push next."
   },
   "verification": "batch-5-checks/summary.json",
   "nextSourceOnlyRecounts": {
@@ -191,5 +190,13 @@
     "atlasProjection": "atlas-proposal/candidate-validation.json",
     "noAnswerRegister": "no-answer-register.json",
     "appliedToRuntime": false
+  },
+  "eveningMainRefresh": {
+    "main": "08a85f916420d1e4b6c7c9588e29c1e9cc0623de",
+    "preMergeHead": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+    "checksPassed": 4854,
+    "testFiles": 54,
+    "verifiedAt": "2026-11-29T22:43:46.132468+00:00",
+    "reviewPath": "scripts/markbank/authoring/reviews/russian-evening-refresh-batch6-20261129"
   }
 }
