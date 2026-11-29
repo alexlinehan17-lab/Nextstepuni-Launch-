@@ -19607,7 +19607,7 @@
         "kind": "point",
         "verbatim": "d. で",
         "marks": 2,
-        "contextNote": "(v)    学校 a. へ b. で c. が 勉強します。 — Source discrepancy: scheme labels で as d, but the paper labels it b and has no d option. Preserve the answer text で and both literal labels.",
+        "contextNote": "(v)    学校 a. へ b. で c. が 勉強します。 — The scheme prints this answer as d. で; on the paper で is option b, and there is no option d.",
         "id": "r-5"
       }
     ],
