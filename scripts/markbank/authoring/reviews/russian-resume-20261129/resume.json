@@ -2,15 +2,8 @@
   "status": "active",
   "branch": "codex/russian-batch6-20261129",
   "base": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7",
-  "currentSitting": "2015 hl next",
+  "currentSitting": "2014 ol next",
   "remainingSittings": [
-    {
-      "year": 2015,
-      "level": "hl",
-      "asksCountedFromPapers": 44,
-      "candidateCards": 43,
-      "note": "Two printed listening asks share one unsplit 8-mark award; retain the source evidence."
-    },
     {
       "year": 2014,
       "level": "ol",
@@ -163,9 +156,18 @@
       "changedCards": 3,
       "newCards": 0,
       "checksPassed": 4440
+    },
+    {
+      "year": 2015,
+      "level": "hl",
+      "asksCarded": 44,
+      "asksCountedFromPapers": 44,
+      "changedCards": 2,
+      "newCards": 0,
+      "checksPassed": 4444
     }
   ],
-  "updatedAt": "2026-11-29T21:33:09.077081+00:00",
+  "updatedAt": "2026-11-29T21:37:03.491888+00:00",
   "pullRequest": {
     "number": 434,
     "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/434",

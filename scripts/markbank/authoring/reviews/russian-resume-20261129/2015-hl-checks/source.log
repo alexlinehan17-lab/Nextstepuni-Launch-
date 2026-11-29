@@ -1,0 +1,11 @@
+test_authored_sitting_equals_original_derived_cards (test_ru_2015_hl_sources.Original2015Sources) ... ok
+test_conditional_rule_must_use_its_own_original_page (test_ru_2015_hl_sources.Original2015Sources) ... ok
+test_invented_conditional_rule_fails (test_ru_2015_hl_sources.Original2015Sources) ... ok
+test_originals_and_44_leaf_census_for_43_priced_tasks (test_ru_2015_hl_sources.Original2015Sources) ... ok
+test_overlapping_descriptor_grid_stays_literal (test_ru_2015_hl_sources.Original2015Sources) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.676s
+
+OK
+43 Russian cards: 436 answer/guidance slices verified against their original scheme pages and explicitly accepted paper bindings.
