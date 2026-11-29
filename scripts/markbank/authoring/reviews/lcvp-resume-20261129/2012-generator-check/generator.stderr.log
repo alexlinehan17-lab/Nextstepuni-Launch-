@@ -1,0 +1,8 @@
+Link Modules: built 42 cards, dropped 5
+LEDGER unavailable (python3 missing?) — run reconcile.py by hand
+  DROPPED lcvp-2012-cl-b2iii-2: superseded for 2012 CL Section B Q2(iii) by a card carrying its figure
+  DROPPED lcvp-2012-cl-c4b-2: superseded for 2012 CL Section C Q4(b) by a card carrying its figure
+  DROPPED lcvp-2012-cl-c4c-2: superseded for 2012 CL Section C Q4(c) by a card carrying its figure
+  DROPPED lcvp-2012-cl-c5a-2: superseded for 2012 CL Section C Q5(a) by a card carrying its figure
+  DROPPED lcvp-2012-cl-c5b-2: superseded for 2012 CL Section C Q5(b) by a card carrying its figure
+  common: 42 cards -> components/MarkBank/cards/lcvp/common.ts

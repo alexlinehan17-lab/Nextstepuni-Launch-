@@ -1,0 +1,50 @@
+{
+  "at": "2026-11-29T18:39:22.953032+00:00",
+  "beforeSha256": "c3790d702477748be6a877a01f0e7bdb788671274aa762f208ee7ba8da2a69b9",
+  "afterSha256": "a7e84b8a020702628d81ed7aca05d341b7ebdeab0c3a830066ef664af08d9d1d",
+  "changes": [
+    {
+      "id": "lcvp-2012-cl-b2iii-2",
+      "before": "2012 CL Section B Q2(iii)",
+      "after": "2012 CL Section B Q2(iii) — implications for the committee",
+      "scopeLiftedFromPrintedQuestion": "implications for the committee",
+      "paperPage": 10
+    },
+    {
+      "id": "lcvp-2012-cl-c4b-2",
+      "before": "2012 CL Section C Q4(b)",
+      "after": "2012 CL Section C Q4(b) — usefulness of each research method",
+      "scopeLiftedFromPrintedQuestion": "usefulness of each research method",
+      "paperPage": 23
+    },
+    {
+      "id": "lcvp-2012-cl-c4c-2",
+      "before": "2012 CL Section C Q4(c)",
+      "after": "2012 CL Section C Q4(c) — reason for each subject choice",
+      "scopeLiftedFromPrintedQuestion": "reason for each subject choice",
+      "paperPage": 24
+    },
+    {
+      "id": "lcvp-2012-cl-c5a-2",
+      "before": "2012 CL Section C Q5(a)",
+      "after": "2012 CL Section C Q5(a) — product/service",
+      "scopeLiftedFromPrintedQuestion": "product/service",
+      "paperPage": 26
+    },
+    {
+      "id": "lcvp-2012-cl-c5b-2",
+      "before": "2012 CL Section C Q5(b)",
+      "after": "2012 CL Section C Q5(b) — type of support",
+      "scopeLiftedFromPrintedQuestion": "type of support",
+      "paperPage": 26
+    }
+  ],
+  "unchangedOtherCards": 42,
+  "allIdsConceptsQuestionsStemsAnswersMarksUnchanged": true,
+  "allChangedIdsAbsentFromMain": true,
+  "asks": 47,
+  "offeredMarks": 210,
+  "sharedCodeChanged": false,
+  "applicationChanged": false,
+  "reason": "Actual builder uses exact questionRef as duplicate identity. Five separately assessed second asks had the same unqualified reference as their first ask. The emitted figure message is generic; all ten draft figureKey values are empty."
+}

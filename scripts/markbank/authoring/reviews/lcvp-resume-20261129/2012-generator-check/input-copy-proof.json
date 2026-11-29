@@ -1,0 +1,17 @@
+{
+  "copiedAt": "2026-11-29T18:25:03.370666+00:00",
+  "fromPRHead": "bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+  "files": [
+    {
+      "file": "candidate-47.json",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/2012-replay-inputs/candidate-47.json",
+      "sha256": "c3790d702477748be6a877a01f0e7bdb788671274aa762f208ee7ba8da2a69b9"
+    },
+    {
+      "file": "expected-paper-bindings.json",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/2012-replay-inputs/expected-paper-bindings.json",
+      "sha256": "ecb6710ea3a63ae190a1af29e3e05cc4a629780a112081f157b61739606044af"
+    }
+  ],
+  "submittedPRUnchanged": true
+}
