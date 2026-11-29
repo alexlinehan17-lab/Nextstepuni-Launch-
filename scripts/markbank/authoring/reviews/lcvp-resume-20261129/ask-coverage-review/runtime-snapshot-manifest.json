@@ -1,0 +1,14 @@
+[
+  {
+    "label": "observed-main",
+    "commit": "eb6f666d1060544fd74cb9206c82350fc74def1a",
+    "generatedPath": "components/MarkBank/cards/lcvp/common.ts",
+    "sha256": "ddbace4e97e0b7560bb02e7e11c0db75daff5c1325e28b3b4b853e8d896fedba"
+  },
+  {
+    "label": "submitted-386",
+    "commit": "bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+    "generatedPath": "components/MarkBank/cards/lcvp/common.ts",
+    "sha256": "ab71baa3ff028729d99420b4e859a6083fde98b1da21d4315577d2c7e27ca460"
+  }
+]

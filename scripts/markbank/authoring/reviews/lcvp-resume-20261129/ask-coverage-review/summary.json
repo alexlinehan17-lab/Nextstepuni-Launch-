@@ -1,0 +1,44 @@
+{
+  "at": "2026-11-29T19:45:52.111294+00:00",
+  "prepared": {
+    "sourceAsks": 905,
+    "observedCards": 905,
+    "coveredAsks": 905,
+    "openAsks": 0,
+    "excluded": 0,
+    "orphans": 0,
+    "duplicateIdentities": 0,
+    "unreadSourceRecords": 0,
+    "passed": true
+  },
+  "actualGeneratedSnapshots": {
+    "observed-main": {
+      "sourceAsks": 905,
+      "observedCards": 518,
+      "coveredAsks": 461,
+      "openAsks": 444,
+      "excluded": 0,
+      "orphans": 0,
+      "duplicateIdentities": 0,
+      "unreadSourceRecords": 0,
+      "passed": false
+    },
+    "submitted-386": {
+      "sourceAsks": 905,
+      "observedCards": 563,
+      "coveredAsks": 506,
+      "openAsks": 399,
+      "excluded": 0,
+      "orphans": 0,
+      "duplicateIdentities": 0,
+      "unreadSourceRecords": 0,
+      "passed": false
+    }
+  },
+  "deletedRealMultiAskCards": 183,
+  "additionalNegativeChecks": 7,
+  "allNegativesCaught": true,
+  "sharedCodeChanged": false,
+  "applicationChanged": false,
+  "notAWholeSubjectCompletion": true
+}
