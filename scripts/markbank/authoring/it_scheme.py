@@ -83,7 +83,9 @@ def schemes_dir(subject=SUBJECT):
 UNIT_L = re.compile(r'^LISTENING\s+COMPREHENSION\s+TEST\b', re.I)
 # The reading comprehension. Higher sets one and prices it on this line;
 # Ordinary sets two and prices them on "Question 1 …" heads beneath it.
-UNIT_A = re.compile(r'^SECTION\s+A\s+READING\s+COMPREHENSION\b', re.I)
+# 2010-2011 Higher: "Section A-Reading Comprehension" over "Journalistic passage (60 marks)";
+# 2010 Ordinary misprints it "Section A Reading Comprenhension (80 marks)".
+UNIT_A = re.compile(r'^SECTION\s+A\s*(?:[-–]\s*)?READING\s+COMPREN?HENSION\b', re.I)
 # Higher's Section B is one of three routes a candidate chooses between, and
 # the scheme heads each: the unseen passage, the prescribed novel (itself A or
 # B) and the essay. Ordinary's is five publicity pieces.
@@ -99,11 +101,13 @@ UNIT_B_HL = re.compile(r'^SECTION\s+B\s+Unseen\s+Literary\s+Passage\b'
                        # 2015-2017: "SECTION B (60 marks)" over "Unseen Literary
                        # Passage", or "Unseen Literary Passage <title>"
                        r'|^Unseen\s+Literary\s+Passage\b', re.I)
-UNIT_B2_HL = re.compile(r'^(?:B\s*2\.?|2\.)\s*Literary\s+passage\s+from\s+[Pp]rescribed\s+novel\b'
+# 2010: "2 Literary passage from prescribed novel", no stop after the 2.
+UNIT_B2_HL = re.compile(r'^(?:B\s*2\.?|2\.?)\s*Literary\s+passage\s+from\s+[Pp]rescribed\s+novel\b'
                         r'|^B\s*2\.?\s*Prescribed\s+novel\b', re.I)
 UNIT_B3_HL = re.compile(r'^B\s*3\.?\s*Essay\s+on\s+prescribed\s+text\b', re.I)
 UNIT_B_OL = re.compile(r'^SECTION\s+B\s*:?\s*PUBLICITY\b', re.I)
-UNIT_C = re.compile(r'^Section\s+C\s+WRITING\b', re.I)
+# 2010-2011 Higher: "Section C –Writing (100 Marks)".
+UNIT_C = re.compile(r'^Section\s+C\s*(?:[-–]\s*)?WRITING\b', re.I)
 # Everything from here is the band grid, the modified scheme and the CD script
 # — the transcript of the recording, printed in the ANSWER document.
 APPENDIX = re.compile(r'^APPENDIX\b|^Script\s+for\s+Listening', re.I)
@@ -120,7 +124,7 @@ CAPS_TITLE = r"([A-Z0-9][A-Z0-9 .,'’&!?:/-]*[A-Z0-9.!?])\s+(\d{1,3})\s*marks?"
 QUESTION_HEAD_CAPS = re.compile(rf'^(\d)\.\s+{CAPS_TITLE}\s*$')
 QUESTION_NUMBER_ALONE = re.compile(r'^(\d)\.\s*$')
 TITLE_CAPS = re.compile(rf'^{CAPS_TITLE}\s*$')
-LETTERS_WITHOUT_NUMBER = {(2012, 'ol')}
+LETTERS_WITHOUT_NUMBER = {(2010, 'ol'), (2011, 'ol'), (2012, 'ol')}
 # The Higher prescribed-novel routes: "A." and "B." on a line of their own,
 # each naming its novel. 2021 heads them "A. Marcovaldo (Italo Calvino)".
 NOVEL_ROUTE = re.compile(r'^([AB])\s*[.)]\s*(\S.*)$')

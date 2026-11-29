@@ -49,9 +49,38 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 
-from fr_paper import _rows                                     # noqa: E402
+from fr_paper import _rows as _fr_rows                         # noqa: E402
+from fr_pdf_words import fragmented_words                       # noqa: E402
 
 SUBJECT = 'italian'
+
+# Pages whose text layer paints some glyphs twice at the same position (the
+# page is set in overlapping clipping tiles, and each tile repeats the glyph
+# on its edge): 2011 Higher page 4 reads "Q Quali elemen nti indicano che
+# Sonia è è straniera? ?" for the printed "Quali elementi indicano che Sonia è
+# straniera?". A scan of every Italian paper 2010-2026 for a glyph repeated at
+# its own position finds these pages and no others. They are read with
+# fr_pdf_words.fragmented_words, which drops only an identical character at
+# the same position; every other page is read exactly as before.
+TILED_PAGES = {(2011, 'hl'): {4, 14}, (2011, 'ol'): {2, 4, 6, 8, 10, 12, 14, 16}}
+
+
+def _tiled(path):
+    m = re.search(r'(\d{4})-(hl|ol)-000-paper\.pdf$', path)
+    return {p - 1 for p in TILED_PAGES.get((int(m.group(1)), m.group(2)), ())} if m else set()
+
+
+def _rows(path, page_from=0, page_to=None, **kw):
+    """fr_paper._rows, reading a tiled page (TILED_PAGES) without its repeated glyphs."""
+    tiled = _tiled(path)
+    if tiled:
+        kw['deduplicate_pages'] = tiled
+    return _fr_rows(path, page_from, page_to, **kw)
+
+
+def page_words(path, pno, page):
+    """page.get_text('words'), or the tiled page's words without repeated glyphs."""
+    return fragmented_words(page) if pno in _tiled(path) else page.get_text('words')
 
 
 def papers_dir(subject=SUBJECT):
@@ -713,7 +742,7 @@ class ItPaper:
     def _essay_english_column(self, page):
         with pymupdf.open(self.path) as doc:
             pg = doc[page - 1]
-            words, width = pg.get_text('words'), pg.rect.width
+            words, width = page_words(self.path, page - 1, pg), pg.rect.width
         # The English column's own markers, and its edge just left of the
         # leftmost of them (2012 sets them at x 313-316).
         marks = [w for w in words if re.fullmatch(r'[12]\.', w[4]) and w[0] > width / 3]

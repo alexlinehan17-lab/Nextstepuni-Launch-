@@ -840,7 +840,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     const inline = /\(\s*\d+\s*m?\s*\)|\[\s*\d+\s*\]/g;
     expect(rows.filter(({ row }) => row.kind !== 'anyN' && (row.verbatim.match(inline) ?? []).length >= 2).map(({ card }) => card.id)).toEqual([]);
     const pieces = rows.filter(({ row }) => /^r-\d+-\d+$/.test(row.id));
-    expect([pieces.length, new Set(pieces.map(({ card }) => card.id)).size]).toEqual([396, 141]);
+    expect([pieces.length, new Set(pieces.map(({ card }) => card.id)).size]).toEqual([398, 142]);
     for (const { card, row } of pieces) {
       expect(row.kind, `${card.id}/${row.id}`).toBe('point');
       expect(/[\p{L}\p{N}]/u.test(row.verbatim), `${card.id}/${row.id}: "${row.verbatim}"`).toBe(true);
@@ -862,7 +862,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     // unpriced criteria the student judges against the printed total; it has
     // no printed steps to check.
     const stepped = rows.filter(({ card, row }) => row.kind === 'criterion' && card.tariffModel.kind !== 'questionTotal');
-    expect(stepped).toHaveLength(115);
+    expect(stepped).toHaveLength(122);
     for (const { card, row } of stepped) {
       const where = `${card.id}/${row.id}`;
       expect(row.permittedMarks![0], where).toBe(0);

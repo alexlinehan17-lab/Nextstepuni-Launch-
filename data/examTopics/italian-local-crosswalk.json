@@ -17,15 +17,15 @@
     "sourceBlockedAssociations": 23,
     "matchedLocalCardLinks": 478,
     "localPaperVariants": 98,
-    "localPhysicalMappings": 1037,
-    "distinctStudentFacingQuestions": 758,
+    "localPhysicalMappings": 1041,
+    "distinctStudentFacingQuestions": 760,
     "referenceMappedLocalQuestions": 388,
-    "retainedLocalQuestions": 649,
+    "retainedLocalQuestions": 653,
     "hostedPaperAnchorMaps": 98,
     "preservedBaselineVariants": 32,
     "preservedBaselineCards": 456,
     "newlyAddedPaperVariants": 66,
-    "newlyAddedPhysicalMappings": 581,
+    "newlyAddedPhysicalMappings": 585,
     "emptyReferenceTopics": [
       "italian-higher-essay-writing-il-treno-dei-bambini",
       "italian-higher-essay-writing-le-otto-montagne",
@@ -16635,6 +16635,30 @@
     },
     {
       "level": "higher",
+      "lang": "ev",
+      "year": 2011,
+      "fileid": "LC013ALP000EV.pdf",
+      "paperKey": "single",
+      "n": "22",
+      "topicIds": [
+        "italian-higher-reading-comprehension-literary-unseen"
+      ],
+      "provenance": "retained-local"
+    },
+    {
+      "level": "higher",
+      "lang": "ev",
+      "year": 2011,
+      "fileid": "LC013ALP000EV.pdf",
+      "paperKey": "single",
+      "n": "23",
+      "topicIds": [
+        "italian-higher-reading-comprehension-literary-unseen"
+      ],
+      "provenance": "retained-local"
+    },
+    {
+      "level": "higher",
       "lang": "iv",
       "year": 2011,
       "fileid": "LC013ALPA00IV.pdf",
@@ -16908,6 +16932,30 @@
         "italian-higher-written-composition-formal",
         "italian-higher-written-composition-guided",
         "italian-higher-written-composition-opinion-piece"
+      ],
+      "provenance": "retained-local"
+    },
+    {
+      "level": "higher",
+      "lang": "iv",
+      "year": 2011,
+      "fileid": "LC013ALP000IV.pdf",
+      "paperKey": "single",
+      "n": "22",
+      "topicIds": [
+        "italian-higher-reading-comprehension-literary-unseen"
+      ],
+      "provenance": "retained-local"
+    },
+    {
+      "level": "higher",
+      "lang": "iv",
+      "year": 2011,
+      "fileid": "LC013ALP000IV.pdf",
+      "paperKey": "single",
+      "n": "23",
+      "topicIds": [
+        "italian-higher-reading-comprehension-literary-unseen"
       ],
       "provenance": "retained-local"
     },

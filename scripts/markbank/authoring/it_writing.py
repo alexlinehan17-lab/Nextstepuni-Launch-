@@ -23,7 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 sys.path.insert(0, HERE)
 
-from fr_paper import _rows                                       # noqa: E402
+from it_paper import _rows      # fr_paper._rows, tiled pages without repeated glyphs  # noqa: E402
 import it_paper as IP                                            # noqa: E402
 from it_scheme import schemes_dir                                # noqa: E402
 from it_topics import ITALIAN_WORDS, ENGLISH_IRISH_WORDS         # noqa: E402
@@ -80,7 +80,7 @@ class Scheme:
             assert flat(s) in self.flat, f'{self.path}: {s!r} is not in the scheme'
 
 
-def bands_from(lines, pick=0):
+def bands_from(lines, pick=0, single=False):
     """[(lo, hi, [descriptor lines])] from "7 - 10 Idiomatic Italian, …" lines.
 
     A descriptor that wraps continues on the next line; a range line opens a
@@ -95,10 +95,17 @@ def bands_from(lines, pick=0):
             lo, hi = (two.group(1), two.group(2)) if pick == 0 else (two.group(3), two.group(4))
             out.append([int(lo), int(hi), [], raw])
             continue
+        one = re.match(r'^(\d{1,2})\s+([A-Z].*)$', l) if single else None
+        if one:
+            out.append([int(one.group(1)), int(one.group(1)), [one.group(2)], one.group(1)])
+            continue
         m = RANGE.match(l)
         if m:
             raw = re.match(r'^\d{1,2}\s*[-–]\s*\d{1,2}', l).group(0)
-            out.append([int(m.group(1)), int(m.group(2)), [m.group(3)], raw])
+            # 2010-2011 print the ranges top first, "10 -7", "15 – 11": the
+            # band is the same, its label as printed.
+            lo, hi = sorted((int(m.group(1)), int(m.group(2))))
+            out.append([lo, hi, [m.group(3)], raw])
             continue
         if out and not re.match(r'^(Essays|N\.B\.|Language|_{3,})', l):
             out[-1][2].append(l)
@@ -245,6 +252,9 @@ def join_lines(lines):
     return out
 
 
+ENGLISH_MID = {(2010, 'ol'): 0.49}
+
+
 def english_column(year, level, item, line_pages=False):
     """The English column of a bilingual writing page, read WORD by word.
 
@@ -261,9 +271,12 @@ def english_column(year, level, item, line_pages=False):
     with IP.pymupdf.open(P.path) as doc:
         for pno in range(marked[0] - 1, doc.page_count) if marked else []:
             page = doc[pno]
-            mid = page.rect.width * 0.47
+            # 2010 Ordinary sets its Irish column up to x 282 on a 595-point
+            # page ("... a dhéanamh in" beside the English "2. You intend"):
+            # its English column starts past 0.49 of the width.
+            mid = page.rect.width * ENGLISH_MID.get((year, level), 0.47)
             rows = {}
-            for x0, y0, x1, y1, w, *_ in page.get_text('words'):
+            for x0, y0, x1, y1, w, *_ in IP.page_words(P.path, pno, page):
                 if x0 < mid:
                     continue
                 key = round((y0 + y1) / 2 / 3)
@@ -316,9 +329,14 @@ def english_sentences(year, level, item):
     """
     lines, page = english_column(year, level, item)
     P = IP.ItPaper(year, level)
-    with IP.pymupdf.open(P.path) as doc:
-        text = ' '.join(doc[p - 1].get_text() for p in range(page, min(page + 2, doc.page_count + 1)))
-    text = flat(IP._clean(text))
+    if page is not None and {page - 1, page} & IP._tiled(P.path):
+        # A tiled page's text layer repeats glyphs (it_paper.TILED_PAGES, 2011
+        # Ordinary): the English column, read word by word without them.
+        text = flat(IP._clean(' '.join(lines)))
+    else:
+        with IP.pymupdf.open(P.path) as doc:
+            text = ' '.join(doc[p - 1].get_text() for p in range(page, min(page + 2, doc.page_count + 1)))
+        text = flat(IP._clean(text))
     m = re.search(rf'(?:^|\s){item}\s*\.\s', text)
     stop = re.search(rf'\s{item + 1}\s*\.\s', text[m.end():]) if m else None
     body = text[m.start():m.end() + (stop.start() if stop else len(text))] if m else text
@@ -387,9 +405,13 @@ def rubric_card(year, level, item, letter, ref_letters, crit, reqs, text, page, 
 def higher(year):
     S = Scheme(year, 'hl')
     # 2012 sets the head with non-breaking spaces ("SECTION\xa0C\xa0WRITING").
-    c0 = S.at(r'^Section\s+C\s+WRITING')
-    rule5 = flat(' '.join(S.span(r'^In C1 and C2 where', r'^In C3 where', c0)))
-    rule7 = flat(' '.join(S.span(r'^In C3 where', r'^1\.\s*Composition', c0)))
+    # 2010-2011 print "Section C –Writing (100 Marks)" (Appendix 2 repeats
+    # "SECTION C WRITING" over its grid, after the questions).
+    c0 = S.at(r'^Section\s+C\s*(?:[-–]\s*)?WRITING')
+    # 2010-2011 bullet both rules ("• In C1 and C2 where ..."): the rule is
+    # quoted without its bullet.
+    rule5 = re.sub(r'^•\s*', '', flat(' '.join(S.span(r'^(?:•\s*)?In C1 and C2 where', r'^(?:•\s*)?In C3 where', c0))))
+    rule7 = re.sub(r'^•\s*', '', flat(' '.join(S.span(r'^(?:•\s*)?In C3 where', r'^1\.\s*Composition', c0))))
     S.check(rule5, rule7)
     a2 = S.at(r'^APP?ENDIX 2')
     a2_end = S.at(r'^APPENDIX 3|^Italian Leaving', a2)
@@ -403,18 +425,26 @@ def higher(year):
                            include_start=False)
     c_essay = bands_from(content_lines, 0)
     c_letter = bands_from(content_lines, 1)
+    if any(re.match(r'^GRADE\s+A\s+\d', l) for l in content_lines):
+        # 2010-2016 print the content grid as "GRADE A 13 – 15 21 - 25", and
+        # 2010-2011 set the later grades' ranges on lines of their own: the
+        # content criterion carries no bands there (2012-2016 read none), its
+        # guidance points to Appendix 2 and the card opens that page.
+        c_essay = c_letter = []
     out = []
     # C1: one card for the printed choice of prompts
     i1 = S.at(r'^1\.\s*Composition linked', c0)
     try:
         # 2010-2012 print "Content and communication (C) 15 marks Language (L) 10
         # marks" on one line, as 2014 does without the letters.
-        g1 = S.span(r'^Content and communication (?:\(C\) )?15 marks', r'^Language 10 marks', i1)
+        g1 = S.span(r'^Content and communication:? (?:\(C\) )?15 marks', r'^Language 10 marks', i1)
     except AssertionError:
         # 2014 prints "Content and communication 15 marks Language 10 marks" on
         # one line and no "Language 10 marks" line after it: the guidance is the
         # C1 block, up to C2's head.
-        g1 = S.span(r'^Content and communication (?:\(C\) )?15 marks', r'^2\.\s*Guided composition', i1)
+        # 2010-2011 print "Content and communication: (C) 15 marks" over
+        # "Language: (L) 10 marks": the same, to C2's head.
+        g1 = S.span(r'^Content and communication:? (?:\(C\) )?15 marks', r'^2\.\s*Guided composition', i1)
     t1, p1 = paper_task(year, 'hl', 1)
     letters = [l for item, l, _t, _p in IP.ItPaper(year, 'hl').writing_asks() if item == 1 and l]
     out.append(rubric_card(year, 'hl', 1, 'a', letters, [
@@ -424,7 +454,8 @@ def higher(year):
         [S.lines[i1], rule5], '\n'.join(join_lines(t1)), p1, 25, pages=cpages))
     # C2
     i2 = S.at(r'^2\.\s*Guided composition', c0)
-    g2 = S.span(r'^Candidates must not', r'^3\.\s*Formal', i2)
+    # 2010 heads the formal letter "Formal writing 50 marks", with no number.
+    g2 = S.span(r'^Candidates must not', r'^(?:3\.\s*)?Formal', i2)
     t2, p2 = paper_task(year, 'hl', 2)
     out.append(rubric_card(year, 'hl', 2, None, [], [
         criterion('content', 'Content and communication', 15, g2, c_essay),
@@ -432,9 +463,29 @@ def higher(year):
                   lower_scale(5, rule5, 7))],
         [S.lines[i2], rule5], '\n'.join(join_lines(t2)), p2, 25, pages=cpages))
     # C3 (a) and (b)
-    i3 = S.at(r'^3\.\s*Formal Writing', c0)
+    i3 = S.at(r'^(?:3\.\s*)?Formal Writing', c0)
     i3_end = S.at(r'^APPENDIX 1', i3)
-    if not any(re.match(r'^(?:Format 10 marks|Date 1 mark)', l) for l in S.lines[i3:i3_end]):
+    if any(re.match(r'^Letter \(a\)$', l) for l in S.lines[i3:i3_end]):
+        # 2010-2011 price the format on one line, "Register and appropriate
+        # greeting and ending (F) 10 marks" (2011 also prints "(Date 1 Address
+        # 2 Opening greeting 2 Closing 5 3+2) Total 10 marks" above it), then
+        # "Content and communication: (C) 25 marks" and "Language: (L) 15
+        # marks"; each letter's points follow under "Letter (a)" / "Letter (b)".
+        fmt = [l for l in S.lines[i3:i3_end] if re.match(r'^\(Date 1 Address|^Register and appropriate greeting', l)]
+        assert fmt, f'{year} HL C3: no format line'
+        general = S.span(r'Correct register', r'^\(Date 1 Address|^Register and appropriate greeting', i3)
+        t3, p3 = paper_task(year, 'hl', 3)
+        for letter, nxt in (('a', r'^Letter \(b\)$'), ('b', r'^Use the descriptors in Appendix 2|^APPENDIX 1')):
+            pts = S.span(rf'^Letter \({letter}\)$', nxt, i3)
+            task = (split_choice(t3) or {}).get(letter)
+            assert task, f'{year} HL C3: the task does not print "(a)" and "(b)" on lines of their own'
+            out.append(rubric_card(year, 'hl', 3, letter, [letter], [
+                criterion('format', 'Format', 10, fmt),
+                criterion('content', 'Content and communication', 25, general + pts, c_letter),
+                criterion('language', 'Language', 15, ['Use the descriptors in Appendix 2'], lang15,
+                          lower_scale(7, rule7, 12))],
+                [S.lines[i3], rule7], '\n'.join(join_lines(task)), p3, 50, pages=cpages))
+    elif not any(re.match(r'^(?:Format 10 marks|Date 1 mark)', l) for l in S.lines[i3:i3_end]):
         # 2017 prints no format line at all (see c3_unpriced).
         out += c3_unpriced(S, year, i3, i3_end, rule7, cpages)
     else:
@@ -469,16 +520,20 @@ def higher(year):
     a1_end = S.at(r'^APP?ENDIX 2', a1)
     # The essay grid's bands start at 6 ("6 - 23 marks"), so they cannot be the
     # 0-60 placement scale; they are shown, verbatim, as its guidance.
-    guide = [l for l in S.lines[S.at(r'^\(\d+\s*-\s*\d+\s*marks\)', a1):a1_end]
+    # 2010-2011 print the top band on one line, "GRADE A - TOP (51 - 60 marks)".
+    guide = [l for l in S.lines[S.at(r'^(?:GRADE\s+A\b[^()]*)?\(\d+\s*-\s*\d+\s*marks\)', a1):a1_end]
              if not re.fullmatch(r'_+', l)]
     P = IP.ItPaper(year, 'hl')
     b3 = S.at(r'^B\s*3\.?\s*Essay on prescribed text')
+    # "Use the descriptors in Appendix 1"; 2010-2011 print "Mark according to
+    # the descriptors in Appendix 1, bearing in mind:".
+    use1 = S.lines[S.at(r'^(?:Use|Mark according to) the descriptors in Appendix 1', b3)]
     for route, item, text, page in P.essay_asks():
         card = rubric_card(year, 'hl', item, None, [],
                            [criterion('essay', 'Essay', 60, guide)],
-                           [S.lines[b3], 'Use the descriptors in Appendix 1'], text, page, 60,
+                           [S.lines[b3], use1], text, page, 60,
                            topic=ESSAY_TOPIC, section=f'B3{route}',
-                           note='Use the descriptors in Appendix 1', pages=S.pages(a1, a1_end - 1))
+                           note=use1, pages=S.pages(a1, a1_end - 1))
         card['id'] = f'it-{year}-hl-b3{route.lower()}-{item}'
         card['section'] = 'B'
         out.append(card)
@@ -541,6 +596,12 @@ ORDER_MISMATCH = {
 }
 
 
+# Years whose form task carries the examiner's closing line (see ordinary()).
+FORM_NOTE_YEARS = {2010, 2011}
+# Years whose form prints a field's name over two lines (see ordinary()).
+FORM_WRAPPED_FIELD = {2010}
+
+
 # ------------------------------------------------------------- Ordinary ---
 def ordinary(year):
     S = Scheme(year, 'ol')
@@ -570,13 +631,19 @@ def ordinary(year):
     task_page = option_pages(year, 'ol', 1, p1)
     # The question's own head: "Question 1 30 marks", or "1. INFORMAL WRITING
     # 30 marks" (2012).
-    q1_head = S.lines[S.at(r'^(?:Question 1|1\.\s*INFORMAL WRITING) 30 marks', c0)]
+    # 2011: "Question 1 INFORMAL WRITING 30 marks"; 2010: "INFORMAL WRITING (30
+    # marks)" under "Question 1".
+    q1_head = S.lines[S.at(r'^(?:Question 1(?:\s+INFORMAL WRITING)?|1\.\s*INFORMAL WRITING) 30 marks'
+                           r'|^INFORMAL WRITING \(30 marks\)', c0)]
     # 2012 heads the dialogue only by its format line, "Dialogue format,
     # beginning, ending 5 marks (2+2+1)", after "OR"; and prices the format
     # 5 marks (2+2+1) and content 18 where later years print 7 (2+2+2+1) and 16.
     fmt_line = r'(?:7 marks \(2\+2\+2\+1\)|5 marks \(2\+2\+1\))'
-    for letter, head, stop in (('a', r'^\(a\)\s*E-mail/Letter', r'^OR$'),
-                               ('b', r'^\(b\)\s*Dialogue|^Dialogue format,', r'^(?:Question 2 FORM|2\.\s*QUESTIONARIO)')):
+    # 2011 heads the letter "(a) Informal Letter" and the form "Question 2
+    # QUESTIONARIO 22 marks".
+    for letter, head, stop in (('a', r'^\(a\)\s*(?:E-mail/Letter|Informal Letter)', r'^OR$'),
+                               ('b', r'^\(b\)\s*Dialogue|^Dialogue format,',
+                                r'^(?:Question 2 (?:FORM|QUESTIONARIO)|2\.\s*QUESTIONARIO)')):
         i = S.at(head, c0)
         block = S.span(head, stop, c0)
         fmt_end = next(k for k, l in enumerate(block) if re.search(fmt_line, l))
@@ -596,7 +663,9 @@ def ordinary(year):
         else:
             rule = flat(' '.join(lang[rule_at:rule_at + 2]))
         S.check(rule)
-        bands = bands_from(lang[:rule_at])
+        # 2011 prints its top language band as one mark, "5 Few mistakes, good
+        # accuracy.", over "3 - 4 ..." and "0 - 2 ...".
+        bands = bands_from(lang[:rule_at], single=any(re.match(r'^\d{1,2}\s+[A-Z]', l) for l in lang[:rule_at]))
         task = choice.get(letter)
         assert task, f'{year} OL C1: no "({letter})" on a line of its own'
         # Each criterion's maximum as the scheme prints it on its own line.
@@ -608,7 +677,9 @@ def ordinary(year):
             criterion('format', fmt[0] if len(fmt) == 1 else 'Format', fmt_max, fmt),
             criterion('content', 'Content and communication', content_max, content),
             criterion('language', re.sub(r'\s+7 marks$', '', block[li].split(':')[0].replace(' 7 marks (2+2+2+1)', '')),
-                      lang_max, [block[li]], bands, lower_scale(0, rule, 7))],
+                      lang_max, [block[li]], bands,
+                      # the rule's own figure: "7 or less" (2012-2026), "8 or less" (2011)
+                      lower_scale(0, rule, int(re.search(r'\b(\d+) or less', rule).group(1))))],
             [q1_head, block[0], rule], '\n'.join(join_lines(task)),
             task_page[letter], 30,
             note=q1_head, pages=opages))
@@ -631,7 +702,12 @@ def ordinary(year):
     if w:
         head2 = re.sub(r'^2\s*\.\s*', '', flat(' '.join(col2[:w])))
         if head2 and head2 not in flat(' '.join(t2)):
-            t2 = [head2] + t2
+            # only the sentences the running text lost (2010: "You intend to do
+            # a language course in Siena during the summer." before a second
+            # sentence the running text kept)
+            have = flat(' '.join(t2))
+            lost = [x for x in re.split(r'(?<=[.?!])\s+', head2) if x and x not in have]
+            t2 = [' '.join(lost)] + t2 if lost else t2
     if ia is not None:
         ib = next(k for k, l in enumerate(q2) if l.startswith('Box B'))
         out.append(rubric_card(year, 'ol', 2, None, [], [
@@ -642,8 +718,18 @@ def ordinary(year):
         # 2019 and earlier price each field of the form on its own line
         # ("Nazionalità 2 marks", "Qualità 4 marks (2+2)"): one criterion per
         # printed field, labelled with the field's name as printed.
-        crit, first = [], None
+        crit, first, held = [], None, None
         for k, l in enumerate(q2[1:], 1):
+            if (year in FORM_WRAPPED_FIELD and held is None and crit and not l.startswith('(')
+                    and not re.search(r'\d+\s+marks?\b', l) and k + 1 < len(q2)
+                    and re.match(r'^(.+?)\s+(\d+)\s+marks?\b', q2[k + 1])):
+                # a field's name printed over two lines (2010 "Che tipi di
+                # attività ti piacerebbe fare" over "nel tempo libero dopo le
+                # lezioni 6 marks (3+3)"): one field, its name as printed
+                held = l
+                continue
+            if held is not None:
+                l, held = f'{held} {l}', None
             if l.startswith('(') and crit:
                 # A bracketed line under a field is that field's note:
                 # 2013 "Cittadinanza 2 marks" over "(If given as a noun 1 mark)".
@@ -656,7 +742,17 @@ def ordinary(year):
             cid = 'field-' + re.sub(r'[^a-z0-9]+', '-', m.group(1).lower()).strip('-')
             crit.append(criterion(cid, m.group(1), int(m.group(2)), [l]))
         assert crit and len({c['id'] for c in crit}) == len(crit), f'{year} OL C2: fields'
-        out.append(rubric_card(year, 'ol', 2, None, [], crit, q2[:first],
+        reqs = q2[:first]
+        # The examiner's line printed under the last field, for the whole form
+        # ("Candidates will be penalised for incorrect verbs, incorrect
+        # agreements and spelling mistakes", 2010-2014): quoted with the
+        # task's own lines, never read as a field.
+        last = max(k for k, l in enumerate(q2) if re.match(r'^(.+?)\s+(\d+)\s+marks?\b', l))
+        trailing = flat(' '.join(l for l in q2[last + 1:] if not l.startswith('(')))
+        if trailing and year in FORM_NOTE_YEARS:
+            S.check(trailing)
+            reqs = reqs + [trailing]
+        out.append(rubric_card(year, 'ol', 2, None, [], crit, reqs,
                                '\n'.join(join_lines(t2)), p2, 22, note=q2[0], pages=opages))
     # C3 the sequence: eight lines in the printed order, one mark each
     # Its head is "3. Francesca has a very busy weekend ahead (8x1 mark)"
@@ -676,7 +772,10 @@ def ordinary(year):
         # 2012 prints its conditions under the eight lines: "Number 3 must be
         # the final sentence in sequence", "Marks will be awarded if 7 and 5
         # are in sequence": quoted on the card, never part of a line.
-        if rows and re.match(r'^(?:Number \d+ must be|Marks will be awarded if)\b', l):
+        # 2010 prints "Order of instructions 2, 3, 4 and 5 are interchangeable"
+        # and "6, 7 and 8 must be in sequence".
+        if rows and re.match(r'^(?:Number \d+ must be|Marks will be awarded if|Order of instructions\b'
+                             r'|\d+(?:, \d+)* and \d+ must be in sequence)', l):
             conds.append(l)
             continue
         # 2016 prints its first line "1 Mi alzo …" with no stop after the 1.
@@ -715,7 +814,8 @@ def ordinary(year):
     col = [re.sub(r'\s*\(8 marks\)\s*', ' ', re.sub(r'^3\s*\.\s*', '', l)).strip() for l in col]
     col = [l for l in col if l]
     t3 = ([col[0]] + join_lines(col[1:])) if title else join_lines(col)
-    order = next((k for k, l in enumerate(t3) if re.search(r'in the correct order\.\s*$', l)), None)
+    # 2010: "Write them in the correct order. (In Italian)".
+    order = next((k for k, l in enumerate(t3) if re.search(r'in the correct order\.(?:\s*\(In Italian\))?\s*$', l)), None)
     assert order is not None, f'{year} OL C3: no "in the correct order." line'
     t3 = t3[:order + 1]
     out.append({
