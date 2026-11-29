@@ -471,10 +471,10 @@ const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSet
             )}
 
             {!showMockForm ? (
-              <Button kind="main" size="lg" block onClick={initMockForm}><span className="pp7-inline"><Plus size={20} aria-hidden="true" />Record mock results</span></Button>
+              <Button kind="main" size="lg" block onClick={initMockForm}><span className="pp7-inline"><Plus size={20} aria-hidden="true" />Record exam results</span></Button>
             ) : (
               <MotionDiv initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} className="pp7-form">
-                <h3 className="t-heading">Record mock results</h3>
+                <h3 className="t-heading">Record exam results</h3>
                 <div className="pp7-section">
                   <p className="t-label pp7-label">Exam name</p>
                   <div className="pp7-presets" role="group" aria-label="Exam name">

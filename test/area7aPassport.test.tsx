@@ -51,7 +51,7 @@ describe('Points Passport', () => {
     const menu = screen.getByRole('button', { name: /Points Passport sections/ });
     expect(menu).toHaveTextContent('My subjects');
     expect(menu).toHaveTextContent('1 of 5');
-    for (const [part, shows] of [['Scenarios', 'Scenario runway'], ['Mock Tracker', 'Record mock results'], ['Best Moves', 'Best points bargains'], ['What if?', 'Tap a grade to try it'], ['My subjects', 'Your subject contributions']] as const) {
+    for (const [part, shows] of [['Scenarios', 'Scenario runway'], ['Mock Tracker', 'Record exam results'], ['Best Moves', 'Best points bargains'], ['What if?', 'Tap a grade to try it'], ['My subjects', 'Your subject contributions']] as const) {
       fireEvent.click(screen.getByRole('button', { name: /Points Passport sections/ }));
       fireEvent.click(await screen.findByRole('menuitemradio', { name: part }));
       expect(await screen.findByText(shows)).toBeInTheDocument();
