@@ -1,0 +1,20 @@
+{
+  "sitting": "2010-hl",
+  "builtCards": 43,
+  "expectedCards": 43,
+  "savedNoticeNormalization": [
+    "ru-2010-hl-la1",
+    "ru-2010-hl-la1-1-ii",
+    "ru-2010-hl-la1-2-i",
+    "ru-2010-hl-la1-2-ii",
+    "ru-2010-hl-la1-3",
+    "ru-2010-hl-la1-4",
+    "ru-2010-hl-se",
+    "ru-2010-hl-gw",
+    "ru-2010-hl-l1-1-i"
+  ],
+  "differencesFromReviewedAuthoredCards": [],
+  "missingCards": [],
+  "sourceModuleSha256": "5ee7a0bbb4dd435125804ba1abb3aae29fdf0f20473b4e8045b8b8f7050bf78f",
+  "ok": true
+}

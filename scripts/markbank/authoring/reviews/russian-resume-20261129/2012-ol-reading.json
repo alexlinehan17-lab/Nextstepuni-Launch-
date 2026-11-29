@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-29",
+  "reader": "Codex",
+  "paperPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "auralPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schemePagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "writtenAsks": 23,
+  "listeningAsks": 19,
+  "totalAsks": 42,
+  "countsBySection": {
+    "IR1": 7,
+    "IR2": 3,
+    "LA2": 1,
+    "MM": 1,
+    "SD": 1,
+    "CD": 8,
+    "SA": 1,
+    "EW": 1,
+    "L1": 5,
+    "L2": 4,
+    "L3": 5,
+    "L4": 5
+  },
+  "changesToReplay": [
+    "ru-2012-ol-ir1-iv-a",
+    "ru-2012-ol-ir1-iv-b",
+    "ru-2012-ol-ir1-iv-c",
+    "ru-2012-ol-ir1-iv-d",
+    "ru-2012-ol-la2",
+    "ru-2012-ol-sa",
+    "ru-2012-ol-ew"
+  ],
+  "approval": "scripts/markbank/authoring/reviews/russian-after-release-20261119/approval.json",
+  "findings": [
+    "Menu task: scheme PDF page 4 gives handwriting 5+5+3, ingredients 4+4, whole bill 4, vegetarian choice 2, without completed answers. Preserve those four distinct printed asks and approved missing-answer notices; no model meal or bill is invented.",
+    "Language awareness scheme PDF page 5 repeats five blank response lines and gives one mark per correct answer. Retain five marks with the approved fixed notice.",
+    "Short answers scheme PDF page 9 and extended writing pages 10–11 print rubrics but no model answers; add the approved notices.",
+    "Mix and Match scheme PDF page 6 supplies two accepted headings for the London-building row and half-credit history for the exhibition row. Retain both cases.",
+    "Structuring discourse scheme PDF page 7 prints two marks for each correct missing word and explicit one-mark alternative words for rows 1, 4 and 9. Preserve those allocations.",
+    "Listening scheme PDF pages 12–15 gives five marks per point and three marks for the partial answer music in Section IV Q3. Section II Q3 asks for two details; nineteen printed asks account for twenty scoring points."
+  ],
+  "sources": {
+    "paper": {
+      "pages": 16,
+      "sha256": "b6aba8df1ea656cf4efa1f1189ebfe6fb204c30969bc0a8d0645ddc3aadc9d61"
+    },
+    "aural": {
+      "pages": 8,
+      "sha256": "45db827722fbc93fcea8970edde10c6e30cd8011d343a33ffc2caedaf25d4fa6"
+    },
+    "scheme": {
+      "pages": 20,
+      "sha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071"
+    }
+  }
+}

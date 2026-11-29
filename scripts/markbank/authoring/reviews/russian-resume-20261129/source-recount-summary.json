@@ -1,0 +1,301 @@
+{
+  "date": "2026-11-29",
+  "sourceOnlySittings": 13,
+  "sourceOnlyAsks": 560,
+  "authoredBatchSittings": 4,
+  "authoredBatchAsks": 194,
+  "allSeventeenRecountedAsks": 754,
+  "previouslyReplayedSixteenAsks": 742,
+  "totalOriginalSourceAsks": 1496,
+  "previousMainAsks": 1489,
+  "difference": 7,
+  "explanation": [
+    {
+      "sitting": "2012-hl",
+      "old": 40,
+      "counted": 42,
+      "reason": "Three separately printed language-awareness questions were counted as one."
+    },
+    {
+      "sitting": "2010-hl",
+      "old": 38,
+      "counted": 43,
+      "reason": "Six separately printed language-awareness questions were counted as one."
+    }
+  ],
+  "sourceOnlyNotYetAuthored": [
+    {
+      "sitting": "2010-hl",
+      "asks": 43,
+      "written": 25,
+      "listening": 18,
+      "readingRecord": "2010-hl-reading.json",
+      "sourceHashes": {
+        "paper": {
+          "pages": 16,
+          "sha256": "b31909e020b82ba2a6748f8b2ff59aa6bc5b0fc2c9351e7290d54c7e2215b475"
+        },
+        "aural": {
+          "pages": 8,
+          "sha256": "98d9cd466281c69324f32e244a4734d9075c880d3d3850859dcc301120be03db"
+        },
+        "scheme": {
+          "pages": 20,
+          "sha256": "15607f22c24d4502dee8d28cd319711c880d27d06eac33b1da96fa6554a0672c"
+        }
+      }
+    },
+    {
+      "sitting": "2010-ol",
+      "asks": 42,
+      "written": 24,
+      "listening": 18,
+      "readingRecord": "2010-ol-reading.json",
+      "sourceHashes": {
+        "paper": {
+          "pages": 16,
+          "sha256": "8a4c29e76ab591c9d406b8cb3fcd57f57cbf7f4b178e32ea6c26614f1ac5502d"
+        },
+        "aural": {
+          "pages": 8,
+          "sha256": "0fb3329b722ebca3bcd74cd30fac7df55ed2b5ba7ab4d267d19a2af60f021844"
+        },
+        "scheme": {
+          "pages": 16,
+          "sha256": "a9fa632484624a15aab956313b463260948d60ae1deaeb4f6344ef4dff2da67e"
+        }
+      }
+    },
+    {
+      "sitting": "2011-hl",
+      "asks": 39,
+      "written": 19,
+      "listening": 20,
+      "readingRecord": "2011-hl-reading.json",
+      "sourceHashes": {
+        "paper": {
+          "pages": 16,
+          "sha256": "282f90bd9437359bb15917f4254fbd1e2c79b07912d7211abc7272c0be0429d9"
+        },
+        "aural": {
+          "pages": 8,
+          "sha256": "d914563a421a1aeb5dcadcd0a70e5d0e0c4c2c538075452df12be1445645ee1d"
+        },
+        "scheme": {
+          "pages": 24,
+          "sha256": "0e0ba4dc7e9bffee7675b899d8380ed4102c50d5c0c84ffb7decf39362e5979e"
+        }
+      }
+    },
+    {
+      "sitting": "2011-ol",
+      "asks": 42,
+      "written": 26,
+      "listening": 16,
+      "readingRecord": "2011-ol-reading.json",
+      "sourceHashes": {
+        "paper": {
+          "pages": 20,
+          "sha256": "66f722cae32f9fe493d4b0c6fc5c3ace6127e75d0ea70e588f14bd3af9c338b7"
+        },
+        "aural": {
+          "pages": 8,
+          "sha256": "714fb158cd3dbeeb8c556fb529881376db8154a1c6615ad8a3c8a4f4da8bb8ed"
+        },
+        "scheme": {
+          "pages": 16,
+          "sha256": "e4160e18369177d720c75bfba145a13289b352affa583db0881a37b058df1716"
+        }
+      }
+    },
+    {
+      "sitting": "2012-hl",
+      "asks": 42,
+      "written": 22,
+      "listening": 20,
+      "readingRecord": "2012-hl-reading.json",
+      "sourceHashes": {
+        "paper": {
+          "pages": 16,
+          "sha256": "b7757711e6c73bd6f4d7648501364cb252d771bce02177a4c52893137c6ff04a"
+        },
+        "aural": {
+          "pages": 8,
+          "sha256": "6391789ba2e09bca4df17e74473f2355d32c0fa11516b9e824bebb82aad8efad"
+        },
+        "scheme": {
+          "pages": 28,
+          "sha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe"
+        }
+      }
+    },
+    {
+      "sitting": "2012-ol",
+      "asks": 42,
+      "written": 23,
+      "listening": 19,
+      "readingRecord": "2012-ol-reading.json",
+      "sourceHashes": {
+        "paper": {
+          "pages": 16,
+          "sha256": "b6aba8df1ea656cf4efa1f1189ebfe6fb204c30969bc0a8d0645ddc3aadc9d61"
+        },
+        "aural": {
+          "pages": 8,
+          "sha256": "45db827722fbc93fcea8970edde10c6e30cd8011d343a33ffc2caedaf25d4fa6"
+        },
+        "scheme": {
+          "pages": 20,
+          "sha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071"
+        }
+      }
+    },
+    {
+      "sitting": "2013-hl",
+      "asks": 40,
+      "written": 21,
+      "listening": 19,
+      "readingRecord": "2013-hl-reading.json",
+      "sourceHashes": {
+        "paper": {
+          "pages": 16,
+          "sha256": "36835056dd0dbc40697f132b2a00484df1118ece3f364a8263992dc1a3c4dbc0"
+        },
+        "aural": {
+          "pages": 8,
+          "sha256": "849f2d530c3a5d5cfc2667bff1f4b38be719483beab856f06d826b51b1640f02"
+        },
+        "scheme": {
+          "pages": 20,
+          "sha256": "b14c59425b38ee71743c5b59b119baad4071759692f069d143abc421b5ac4b6d"
+        }
+      }
+    },
+    {
+      "sitting": "2013-ol",
+      "asks": 42,
+      "written": 24,
+      "listening": 18,
+      "readingRecord": "2013-ol-reading.json",
+      "sourceHashes": {
+        "paper": {
+          "pages": 20,
+          "sha256": "48a29fa96259ea535913e07fde760949d91f854dacb10ae8a90cdb0eb9b18a07"
+        },
+        "aural": {
+          "pages": 8,
+          "sha256": "3aa28cebff239c2f82bdbf2d82e085112eaf1b8d514d0931e1d1bd37b8d79de2"
+        },
+        "scheme": {
+          "pages": 16,
+          "sha256": "0aafd6dfe0224a50fd53f45934ebb0e32e9241b05ba51c2854e8b712a792a0be"
+        }
+      }
+    },
+    {
+      "sitting": "2014-hl",
+      "asks": 40,
+      "written": 20,
+      "listening": 20,
+      "readingRecord": "2014-hl-reading.json",
+      "sourceHashes": {
+        "paper": {
+          "pages": 16,
+          "sha256": "2260a53d30344848d06148108aac814aa7b99616d68dddec815ce79604877b91"
+        },
+        "aural": {
+          "pages": 8,
+          "sha256": "3cf21d1f34576eda4ce0b6bc126152ea7f8b289c105cd5e7e711774bf10f1f66"
+        },
+        "scheme": {
+          "pages": 20,
+          "sha256": "fb5cfc36f2f64fc1a8fc068bbad392ff99eb2ff5792c37267dfcabc0d0ad1f48"
+        }
+      }
+    },
+    {
+      "sitting": "2014-ol",
+      "asks": 50,
+      "written": 30,
+      "listening": 20,
+      "readingRecord": "2014-ol-reading.json",
+      "sourceHashes": {
+        "paper": {
+          "pages": 20,
+          "sha256": "fa8c43f85b8c65aa24a0989c22213a548c729106057965052908d8a887107eef"
+        },
+        "aural": {
+          "pages": 8,
+          "sha256": "1e2b3340b53b7ecd8f8e2deeb9ff5ed3b96914f41f3c77aafe21e13f37468720"
+        },
+        "scheme": {
+          "pages": 16,
+          "sha256": "b3186b37ad28e970e617c4c9fc3710628400da21c59a2dd18e51f444799e2d3c"
+        }
+      }
+    },
+    {
+      "sitting": "2015-hl",
+      "asks": 44,
+      "written": 24,
+      "listening": 20,
+      "readingRecord": "2015-hl-reading.json",
+      "sourceHashes": {
+        "paper": {
+          "pages": 16,
+          "sha256": "119308b8b944f4a21dab09cf461ebb94c84cb4289458b38925634cc74ed45e66"
+        },
+        "aural": {
+          "pages": 8,
+          "sha256": "ffc5916d6a67988ce34ebc982b8d10c62e420e01593ae9c953008e0035439dbd"
+        },
+        "scheme": {
+          "pages": 20,
+          "sha256": "210b81b664cfac3107aed4c750d839c70c82777d40b92c805f7f5db60d1c730c"
+        }
+      }
+    },
+    {
+      "sitting": "2015-ol",
+      "asks": 54,
+      "written": 35,
+      "listening": 19,
+      "readingRecord": "2015-ol-reading.json",
+      "sourceHashes": {
+        "paper": {
+          "pages": 20,
+          "sha256": "6ac6846e912d21fb2bb26784c390da98e538e0ca6ec40aabfd43acf23025cd1f"
+        },
+        "aural": {
+          "pages": 8,
+          "sha256": "aef9d92ffb824252084ce34575e43d03ebe224d7840c9c5f27ca3f7732e24064"
+        },
+        "scheme": {
+          "pages": 16,
+          "sha256": "6dab67571e6bf05778257e96590973615860ba212d718eb19742c73cfdf5ef88"
+        }
+      }
+    },
+    {
+      "sitting": "2016-hl",
+      "asks": 40,
+      "written": 20,
+      "listening": 20,
+      "readingRecord": "2016-hl-reading.json",
+      "sourceHashes": {
+        "paper": {
+          "pages": 16,
+          "sha256": "37d0b278496335fe827bea49c8f89ccc1c77baa706815493557379e4466012d4"
+        },
+        "aural": {
+          "pages": 8,
+          "sha256": "34402a6c1c8c769f9383e5c93d1c71b5b3e2fac9703ca8045ccb4c89491a623b"
+        },
+        "scheme": {
+          "pages": 20,
+          "sha256": "ec7771b35c2c806b9e0f2cc8a35626cd3a8e85a9c991afc8089f4319decc19e4"
+        }
+      }
+    }
+  ]
+}

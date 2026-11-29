@@ -1,0 +1,363 @@
+{
+  "reviewedAt": "2026-11-29T15:26:17.562121+00:00",
+  "status": "Preview verified; future sitting replays and Atlas implementation are not applied",
+  "sampledCards": 159,
+  "approvedFutureCards": 559,
+  "asksCoveredByFutureCards": 560,
+  "sittings": 13,
+  "scenariosPassed": 636,
+  "javascriptErrors": 0,
+  "sourceViewerScenarios": 432,
+  "sourcePdfs": 13,
+  "visuallyReviewedContactSheets": 83,
+  "contactSheets": [
+    {
+      "file": "contacts/desktop-changes-dark-01.jpg",
+      "sha256": "d249333527b10f5eea08580be219e64373b312fb5965d158334545134778eeac"
+    },
+    {
+      "file": "contacts/desktop-changes-dark-02.jpg",
+      "sha256": "0476f89e47504c821d7a1b5b6e3fb0a18367f8f50f977a9c4f43f98ad4299f63"
+    },
+    {
+      "file": "contacts/desktop-changes-dark-03.jpg",
+      "sha256": "c4684006cfd3a6c488d5eabc5c06da20885d3e0ea9eb074c5d6056af77a31ab1"
+    },
+    {
+      "file": "contacts/desktop-changes-dark-04.jpg",
+      "sha256": "fb1f51f251b5e5952817539f33c604c1e77da7db1e6d9ad4cc5ffe65865b978c"
+    },
+    {
+      "file": "contacts/desktop-changes-dark-05.jpg",
+      "sha256": "c1cc8bc0c3dd61dda15540de042448ef23e71459a8b34fc2f5210a56fd2e1ad9"
+    },
+    {
+      "file": "contacts/desktop-changes-dark-06.jpg",
+      "sha256": "bb6ec559b9bc7a29978c648fd6e2c24f2795b1a48553cdef0aed1fb7d69d2d2c"
+    },
+    {
+      "file": "contacts/desktop-changes-dark-07.jpg",
+      "sha256": "8563edf2e0ad35d2bcecae5feb1c25fd4a35e5bb0d982268b500cbaf7f94e373"
+    },
+    {
+      "file": "contacts/desktop-changes-dark-08.jpg",
+      "sha256": "d3e72e49150c1e521e36adb5d5c476e23d8e2829ed2c6c3c3954556f3517600c"
+    },
+    {
+      "file": "contacts/desktop-changes-dark-09.jpg",
+      "sha256": "15cc0e1383dc6a2e61ca259dde1e36ba60cf94bd2c8bca568f6f66d4ed3e3210"
+    },
+    {
+      "file": "contacts/desktop-changes-dark-10.jpg",
+      "sha256": "e4f9ea99d76b6e9d4ac79af0e58f423b86da80197bee9662d48959c517c0900c"
+    },
+    {
+      "file": "contacts/desktop-changes-dark-11.jpg",
+      "sha256": "f7af84c409019e0ed22771d9ba21f781ebd40af411aa70b2ef3a6355fbf66d25"
+    },
+    {
+      "file": "contacts/desktop-changes-dark-12.jpg",
+      "sha256": "b326f13a9207c69857970380a5dabd6da3f21ddda45a86b5a0555957c9908e9c"
+    },
+    {
+      "file": "contacts/desktop-changes-dark-13.jpg",
+      "sha256": "141e3986c9529ffa90e6ce263ac6517634a047dd49cb1c7a7cfd4cf3d70050f0"
+    },
+    {
+      "file": "contacts/desktop-changes-dark-14.jpg",
+      "sha256": "e6f43554482c34301c81d3a5b53465972b38f162e7e13bf8e3df47d0ed6bdfc6"
+    },
+    {
+      "file": "contacts/desktop-changes-light-01.jpg",
+      "sha256": "8ed404f3515c0e6e9bf486163bb4be28cb4224ca6640b842727ad5eb94f89293"
+    },
+    {
+      "file": "contacts/desktop-changes-light-02.jpg",
+      "sha256": "375a7ca0024dbd200110e2a144de6022dc1efebdb87aef9f888425b8d9c3a2a2"
+    },
+    {
+      "file": "contacts/desktop-changes-light-03.jpg",
+      "sha256": "a9c5ce8e7c2cf0e875953eb5d55f8a6314b4842501452ea6d9ac88295213cf06"
+    },
+    {
+      "file": "contacts/desktop-changes-light-04.jpg",
+      "sha256": "224c493bbb10fb9a62226ec23766b0452d4bcbacdb3b2f0809b13babecf06324"
+    },
+    {
+      "file": "contacts/desktop-changes-light-05.jpg",
+      "sha256": "e291e6d759b56f08275744503fe6f9dd6cbb916e1d5cafce368a314e3a2590da"
+    },
+    {
+      "file": "contacts/desktop-changes-light-06.jpg",
+      "sha256": "e9d2bcad60533a872bf1417db804ce10c51f37e4e4cb547b2736540a2afcd5d6"
+    },
+    {
+      "file": "contacts/desktop-changes-light-07.jpg",
+      "sha256": "a1438c7ddfc9a8552658172cad79a3d68c883910d91fc189e1fe1a5905f00cae"
+    },
+    {
+      "file": "contacts/desktop-changes-light-08.jpg",
+      "sha256": "18eab760fa08133a5c56ad088128590a86468b1b0fc82985fc4b52aca613b79b"
+    },
+    {
+      "file": "contacts/desktop-changes-light-09.jpg",
+      "sha256": "617ab56a840f0ee0dffba5a66a0e1d7c7eac939a5af90b0d9f8daaf0b23146a2"
+    },
+    {
+      "file": "contacts/desktop-changes-light-10.jpg",
+      "sha256": "a4d7b5903e19d266c6771bc4a31a35d0d604c55221e6fa3526770f2606db4f4f"
+    },
+    {
+      "file": "contacts/desktop-changes-light-11.jpg",
+      "sha256": "86036f1603503f07ce025073624d243b7e0ae55dd7d3fde888f9e0aba3f67ef0"
+    },
+    {
+      "file": "contacts/desktop-changes-light-12.jpg",
+      "sha256": "b5833ff6d37746a87536869e120984a69754501937854dcde955626b07df048a"
+    },
+    {
+      "file": "contacts/desktop-changes-light-13.jpg",
+      "sha256": "be6dd12efec782eaa1de887c0c03b0b487487be3c032ece376ca3b91eaf4fe7d"
+    },
+    {
+      "file": "contacts/desktop-changes-light-14.jpg",
+      "sha256": "9439017126463411aa74fa89dc2907208f31c1ba1c9ca0d266f94b2e19683dba"
+    },
+    {
+      "file": "contacts/phone-dark-01.jpg",
+      "sha256": "2d62c658d49f0937b31c33348b184388e60fc9312078b769ffa61383fd815401"
+    },
+    {
+      "file": "contacts/phone-dark-02.jpg",
+      "sha256": "72d9fdf3125cd24f9b9dc06127c4f46d0b6e76e3c87aced0211ad0d2b0e275f3"
+    },
+    {
+      "file": "contacts/phone-dark-03.jpg",
+      "sha256": "7491567a344dda7984da5a609c136ca37490ff2384d3fc499c6a20a08eee7f0f"
+    },
+    {
+      "file": "contacts/phone-dark-04.jpg",
+      "sha256": "0cbc77e16f615d26768f25c7596d7fd8aaa0e502a799ed3630cfaec3f1ef762c"
+    },
+    {
+      "file": "contacts/phone-dark-05.jpg",
+      "sha256": "e872baa0a7f783c71a3ab7aa85c50fad7b229a523ae389ab6b3269691370a4cc"
+    },
+    {
+      "file": "contacts/phone-dark-06.jpg",
+      "sha256": "1a0ee28759976dacc3a75ddf7a25c76a14ef67d65b50c5709ac7ce465f1e45d2"
+    },
+    {
+      "file": "contacts/phone-dark-07.jpg",
+      "sha256": "99d33427dc75c59c21e8ba3924b168b93fcb4c02bdf004c906ef9157019200d0"
+    },
+    {
+      "file": "contacts/phone-dark-08.jpg",
+      "sha256": "b7b5b61544eae7876b3e10fdfbc3ad79382a48a075abce55157868d7ee8ee97c"
+    },
+    {
+      "file": "contacts/phone-dark-09.jpg",
+      "sha256": "c41180034a8ded70f1720930452ab1431c75ec7c44cbc22334c1119039761d5d"
+    },
+    {
+      "file": "contacts/phone-dark-10.jpg",
+      "sha256": "a295a7da9ba9e9654a775efaa5122fcab5a6a70ebc59721174d3dfb427b32847"
+    },
+    {
+      "file": "contacts/phone-dark-11.jpg",
+      "sha256": "bbd9cc643e8a26fc754f80b1d87e3cc717e448956c102c600c8ba4c7a957cb03"
+    },
+    {
+      "file": "contacts/phone-dark-12.jpg",
+      "sha256": "95258d1e650598ab0a1ad1b18398c1293f10acfa544e1946c07093bd4f8bd22a"
+    },
+    {
+      "file": "contacts/phone-dark-13.jpg",
+      "sha256": "4a0135f69ba41fd00ca0fbdee19f13a45bcb7d978c49001c1981f87330857e39"
+    },
+    {
+      "file": "contacts/phone-dark-14.jpg",
+      "sha256": "a45f3967b2a76dd8e93f1aaa1084f8e9b1cdac7a0543ff160fb2f50a31683808"
+    },
+    {
+      "file": "contacts/phone-dark-15.jpg",
+      "sha256": "54afab237cc483f51f2b3bd401f67bbe1163764309bb57c229116d97da26aff9"
+    },
+    {
+      "file": "contacts/phone-dark-16.jpg",
+      "sha256": "24c0a4b0e24134d96b0e1113da46806b139279d8493a05776caed710c7c4cf86"
+    },
+    {
+      "file": "contacts/phone-dark-17.jpg",
+      "sha256": "3435a8486dd4eb645905a4db7a0217a9a336ed53579fec87001472908988a231"
+    },
+    {
+      "file": "contacts/phone-dark-18.jpg",
+      "sha256": "3bef33ca8992513ad9e540a73b318460ae7f9a59f400c2b3ec6a018e3f9e57a6"
+    },
+    {
+      "file": "contacts/phone-dark-19.jpg",
+      "sha256": "e879406d4b1353348f17be54f48bd19a3c1711cf51c811384bfa247320ecd817"
+    },
+    {
+      "file": "contacts/phone-dark-20.jpg",
+      "sha256": "a4ee8b537ed6debd46a1a0cc1a935efa8f0c32ee340258844894e1e05f0ef404"
+    },
+    {
+      "file": "contacts/phone-light-01.jpg",
+      "sha256": "87cb7834af7cd9e065b7ff2d485063cd57468ebfce12fa13115ce08376332ce2"
+    },
+    {
+      "file": "contacts/phone-light-02.jpg",
+      "sha256": "c6fcc4450e20e154840b8c179b72b74ab21756566d970c3d4f04d3ecf0a822ef"
+    },
+    {
+      "file": "contacts/phone-light-03.jpg",
+      "sha256": "0e11ee8badf29ef05735604b2f5be4d5c4f8b6066295b6e641abf8424972605d"
+    },
+    {
+      "file": "contacts/phone-light-04.jpg",
+      "sha256": "e54b163ccebb86b5fabc85223e320c28c571ff92a28d7c22d383c19a59dc3fdb"
+    },
+    {
+      "file": "contacts/phone-light-05.jpg",
+      "sha256": "082478f128f678114fde5dd52c01e9b2feee9e6b6336b62247f58f76a32ccdd7"
+    },
+    {
+      "file": "contacts/phone-light-06.jpg",
+      "sha256": "8dcb4c8a9d1c83c4cad302d7aab44545bd228012885ec4220fadb18d4927a69a"
+    },
+    {
+      "file": "contacts/phone-light-07.jpg",
+      "sha256": "f7aadf65156d10ea3d382fa42e39cd9f2075ed8447e348c5eabe79e751adecd6"
+    },
+    {
+      "file": "contacts/phone-light-08.jpg",
+      "sha256": "ba3ea655c3828de941aa5f47f45e91b9bb2005042e8c1ac20fee8a9ef724564f"
+    },
+    {
+      "file": "contacts/phone-light-09.jpg",
+      "sha256": "4bde9230cd32f8b3661dc9e5752829566748c0a4e577916435f46e7c5b27152c"
+    },
+    {
+      "file": "contacts/phone-light-10.jpg",
+      "sha256": "c8d4ce0da2a419599464b80aec8a7c09a4c19b0198ad0cbb1514353ede1aff7b"
+    },
+    {
+      "file": "contacts/phone-light-11.jpg",
+      "sha256": "170bbc059f80a04f2855fab0a94a19873b066c6cf3c0412cd7be3f00afbc3baf"
+    },
+    {
+      "file": "contacts/phone-light-12.jpg",
+      "sha256": "0b1082fa2b1ccd6d8dc3991f03b272919deb99042c08d715d82a61a079c41331"
+    },
+    {
+      "file": "contacts/phone-light-13.jpg",
+      "sha256": "a3a28d94c8e8bf30d9f6d233c62b14626deb5cf510ddd8758e772bda17d3f292"
+    },
+    {
+      "file": "contacts/phone-light-14.jpg",
+      "sha256": "864c4fa6711797fc3ef3f4cfe7cafb1f938765351a1c562883e33a03ed3ad766"
+    },
+    {
+      "file": "contacts/phone-light-15.jpg",
+      "sha256": "b2c5dadc43b50b5bbfdf8e2638a240a8a1838b2942a58243df9fed0d8a82e2c1"
+    },
+    {
+      "file": "contacts/phone-light-16.jpg",
+      "sha256": "d8c08f7d1807fdd351651f2b4e28042b0e4ed4f86b2e3753ba36a0162721e601"
+    },
+    {
+      "file": "contacts/phone-light-17.jpg",
+      "sha256": "a8335104884b5e418437a33403f265d248adc13b91bcd29249e9cd1def4c6ba3"
+    },
+    {
+      "file": "contacts/phone-light-18.jpg",
+      "sha256": "e15a7c35669a789e4f45015d2713cb94f652e06d43b37646f2cd9025bda52b5e"
+    },
+    {
+      "file": "contacts/phone-light-19.jpg",
+      "sha256": "d93875fdfa762a1d79569e2abc35158a649abef5ad9b9e32ebd79e2764e0fe52"
+    },
+    {
+      "file": "contacts/phone-light-20.jpg",
+      "sha256": "c6c5c0e6d5a1ce6d66f2fe62103d8f607b2bd5b97f65b7050031b027ee1f25f2"
+    },
+    {
+      "file": "contacts/questions-1440-dark-01.jpg",
+      "sha256": "fbe691e1fbd322404cddfe4bba43c8033bc02a04c08ac8ad237bde3946c7c574"
+    },
+    {
+      "file": "contacts/questions-1440-dark-02.jpg",
+      "sha256": "25f6dc2a6cf17fcdc4d2352c9950972e69bfc019081df59fe2fea1531a98f2db"
+    },
+    {
+      "file": "contacts/questions-1440-dark-03.jpg",
+      "sha256": "0ca83ee66d809791baa7b193b2ad25c693a6ff91009c8ca85af37ad6c873cf44"
+    },
+    {
+      "file": "contacts/questions-1440-dark-04.jpg",
+      "sha256": "24050eca28cf07086ce8f8a7219c89747ea23e20a10e9ba545adbcc2dbc03a17"
+    },
+    {
+      "file": "contacts/questions-1440-light-01.jpg",
+      "sha256": "ffdadef2537ecd3351ee2e82dcf5f06d1424dcf06cb5628f1dce38f0316697e4"
+    },
+    {
+      "file": "contacts/questions-1440-light-02.jpg",
+      "sha256": "5dc267f6afb4ea04b03112671b0d3c765d6333c9ca4c229175aabbbbd3e40b48"
+    },
+    {
+      "file": "contacts/questions-1440-light-03.jpg",
+      "sha256": "7d3f63fa66d669ffacd77cc316851d35f89c9402a1a8b8cf2557c3c54ac4616b"
+    },
+    {
+      "file": "contacts/questions-1440-light-04.jpg",
+      "sha256": "7d508d9b12697eeb2323d3b1185f6ca58825995be3f285e22c808f6a913913d0"
+    },
+    {
+      "file": "contacts/questions-390-dark-01.jpg",
+      "sha256": "6f15bc8f43f386c09b96cf5206a6781b9fa12d50a406e49bb7c6e6d5245edb81"
+    },
+    {
+      "file": "contacts/questions-390-dark-02.jpg",
+      "sha256": "5595ab5c7ef5fae6363b2dc8ac7a6acc41f06ba1d7bac5983ecf3f11ed1b2ff4"
+    },
+    {
+      "file": "contacts/questions-390-light-01.jpg",
+      "sha256": "dc3c8c413fa899ded5193e3a22ad613458ad69afcb2a67c1e913c0e15a2ad38c"
+    },
+    {
+      "file": "contacts/questions-390-light-02.jpg",
+      "sha256": "85415b973ce0cea490e7c7b8b9ab8bc0175b38b951c4b6146de84f54df92d410"
+    },
+    {
+      "file": "contacts/source-pages-01.jpg",
+      "sha256": "9ae5b84953db5e4c30991101251b7f2435390ab42ef8b83cf1f3967a24477e3a"
+    },
+    {
+      "file": "contacts/source-pages-02.jpg",
+      "sha256": "82f35fddf24fa59b34cb6c03347d6624f03f42f14e60bcff060cdfccb8284d45"
+    },
+    {
+      "file": "contacts/source-pages-03.jpg",
+      "sha256": "ffbe457f1e53fbdd95d130bcc5dffe4d2efc2a30ba158472b9388b47a16c6573"
+    }
+  ],
+  "observations": [
+    "Question text, Cyrillic characters, notices and marking controls render in phone and desktop light/dark captures without horizontal overflow.",
+    "The 2010 automatic two-mark award and separately printed 2010/2012 language questions retain the approved treatment.",
+    "The 2013 Higher cultural-awareness discrepancy and 2011 Higher summary discrepancy remain recorded in the approved card bodies. Captures show only the visible portions of long guidance.",
+    "The shared review component scrolls the whole content area; a short question can be above the viewport when a long answer criterion is in view. Separate question captures are retained.",
+    "Existing answer groups keep their child marking controls disabled until selected; these faint controls are not a newly introduced style. No shared UI changes were made."
+  ],
+  "limitations": [
+    "Headless Chrome at 390x844 and 1440x900; no physical-phone check.",
+    "Original-paper viewer used hash-recorded local originals; no live PDF-hosting verification.",
+    "SEC requests and media downloads were blocked; recording playback, login and full-site navigation were not tested.",
+    "The current Atlas model was retained: ten new future cards and the retained 2011 summary card have expected missing links until their sitting/model changes land. This preview does not claim zero live Atlas gaps.",
+    "Answer captures focus on the first criterion and do not prove every scroll position.",
+    "636 automated scenarios and 83 visually inspected contact sheets represent a sample of 159 cards, including all 55 reading-record changes; not every future card."
+  ],
+  "captureTimingCorrection": "Initial screenshot timing exposed a transparent entrance-animation frame. The rerun finishes finite animations and waits for fully opaque question ancestors before captures. All 636 rerun scenarios passed; 1272 question/answer images also passed the empty-frame check."
+}

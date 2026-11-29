@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-11-29T14:24:44.418121+00:00",
+  "base": "ca12634f41ab551ec4774f85835c252c8a854428",
+  "cardDataHead": "b3a731afd5cb2c764df8c749b8bfac11bc152839",
+  "asksCarded": 194,
+  "asksCountedFromPapers": 194,
+  "changedCardIds": [
+    "ru-2018-ol-la1",
+    "ru-2018-ol-sd",
+    "ru-2018-ol-sa",
+    "ru-2018-ol-ew",
+    "ru-2017-hl-se",
+    "ru-2017-hl-gw",
+    "ru-2016-ol-sd",
+    "ru-2016-ol-sa",
+    "ru-2016-ol-ew",
+    "ru-2018-hl-gw",
+    "ru-2018-hl-se"
+  ],
+  "liveIdsConceptsTotalMarksUnchanged": true,
+  "otherSittingsAndSubjectCardsUnchanged": true,
+  "tests": {
+    "files": 54,
+    "tests": 4843,
+    "allPassedAfterTargetedReruns": true,
+    "initial": {
+      "passed": 4838,
+      "failed": 5
+    },
+    "reason": "Five stale assertions in two test files described superseded confidence-only behavior. Updated to the 19 November approved source treatment; only affected files rerun. A duplicate missing-answer label required getAllByText; final 59-test file passed."
+  },
+  "typecheck": "passed with normal package command",
+  "typecheckTest": "passed with normal package command",
+  "build": "passed with normal package command; dist removed",
+  "firstAttempt": "A custom 6144 MB Node heap caused out-of-memory failures in type checks/build. Retried the repository normal package commands successfully through heavy.sh. Initial and retry logs retained.",
+  "browser": {
+    "selectedCards": 50,
+    "scenarios": 200,
+    "widths": [
+      390,
+      1440
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "allPassed": true,
+    "allChangedCardsIncluded": true,
+    "visualContactSheetsReviewed": 21,
+    "limitations": [
+      "Headless Chrome at phone and desktop widths; no physical-phone test.",
+      "Source PDFs served from the matching local originals with SHA256 evidence; this does not test live source hosting.",
+      "All SEC and media requests blocked. No recording download or playback test.",
+      "Isolated real SessionScreen and Atlas model; no full-site login or production navigation test."
+    ]
+  },
+  "nextSourceOnlyRecounts": {
+    "sittings": 5,
+    "asksCounted": 228,
+    "notYetReplayed": true
+  },
+  "distRemoved": true
+}
