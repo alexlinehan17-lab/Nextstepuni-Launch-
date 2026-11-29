@@ -16,6 +16,7 @@ import { examTopicDefinition } from '../../data/examTopics/registry';
 import { CURRICULUM } from '../../curriculum';
 import type { PaperLang, PaperLevel } from '../../types/paperTrail';
 import type { SecCard } from '../../types/markBank';
+import { englishBooklet } from '../../components/PaperTrail/atlasModel';
 import { addressContext, atlasAddress } from './cardAtlasAddress';
 import { atlasSubjectFor } from './checks';
 
@@ -45,6 +46,10 @@ export interface AskTopicFile {
   questions: Array<[string, number, string, string, string, Array<[string, number[]]>]>;
   /** Asks whose printed question the Atlas does not list yet: [card id, [topic index…]]. */
   unplaced: Array<[string, number[]]>;
+  /** Question aliases: older or duplicate Atlas rows that list a printed question again, each with the cards filed on
+   *  the question(s) it stands for: [Atlas subject, year, level, booklet, printed number, [card id…]]. Card ids only:
+   *  each card's headings stay in `questions`, stored once (M3). Absent for a subject with none. */
+  aliases?: Array<[string, number, string, string, string, string[]]>;
 }
 
 const FILINGS = import.meta.glob('./filings/*.json', { eager: true, import: 'default' }) as Record<string, SubjectFiling>;
@@ -91,6 +96,8 @@ export async function deriveAskTopics(subjectId: string): Promise<AskDerivation>
   const ctx = addressContext(cards);
   const byQuestion = new Map<string, AskTopicFile['questions'][number]>();
   const unplaced: AskTopicFile['unplaced'] = [];
+  // Alias rows a placed card names (cardAtlasAddress.ts `aliases`), kept until every card's own question is known.
+  const aliasClaims: Array<{ cardId: string; atlas: string; year: number; level: string; fileid: string; listed: Set<string>; rows: string[] }> = [];
   for (const card of [...cards].sort((a, b) => a.id.localeCompare(b.id))) {
     const filed = filing.asks[card.id];
     if (!filed || !filed[0].length) { problems.push(`${card.id}: not filed`); continue; }
@@ -126,20 +133,42 @@ export async function deriveAskTopics(subjectId: string): Promise<AskDerivation>
         const entry = byQuestion.get(key) ?? [atlas, card.year, card.level, paper.fileid, n, []];
         entry[5].push([card.id, at]);
         byQuestion.set(key, entry);
+        if (a.aliases?.length) {
+          aliasClaims.push({ cardId: card.id, atlas, year: card.year, level: card.level, fileid: paper.fileid, listed: new Set(paper.q.map(x => x.n)), rows: a.aliases });
+        }
         placed = true;
         break;
       }
     }
     if (!placed) unplaced.push([card.id, at]);
   }
-  const questions = [...byQuestion.values()].sort((a, b) => a[0].localeCompare(b[0]) || b[1] - a[1] || a[2].localeCompare(b[2])
-    || a[3].localeCompare(b[3]) || a[4].localeCompare(b[4], undefined, { numeric: true }));
+  const byPrinted = (a: { 0: string; 1: number; 2: string; 3: string; 4: string }, b: typeof a) => a[0].localeCompare(b[0])
+    || b[1] - a[1] || a[2].localeCompare(b[2]) || a[3].localeCompare(b[3]) || a[4].localeCompare(b[4], undefined, { numeric: true });
+  const questions = [...byQuestion.values()].sort(byPrinted);
+  // A question alias is a row of the card's own booklet (so the same subject, year, level and booklet) that the Atlas
+  // lists and that has no card of its own: a row with its own cards is a question, and its cards win. The app reads
+  // an Irish-language edition's question as its English one's (atlasModel.ts), so that is checked as well.
+  const ownQuestion = new Set([...byQuestion.values()].map(q => `${q[0]}|${q[1]}|${q[2]}|${englishBooklet(q[3])}|${q[4]}`));
+  const aliasRows = new Map<string, NonNullable<AskTopicFile['aliases']>[number]>();
+  for (const claim of aliasClaims) {
+    for (const n of claim.rows) {
+      if (!claim.listed.has(n)) continue; // the booklet lists no such row (an Irish parent chain names every level)
+      if (ownQuestion.has(`${claim.atlas}|${claim.year}|${claim.level}|${englishBooklet(claim.fileid)}|${n}`)) continue;
+      const key = `${claim.atlas}|${claim.year}|${claim.level}|${claim.fileid}|${n}`;
+      const entry = aliasRows.get(key) ?? [claim.atlas, claim.year, claim.level, claim.fileid, n, []];
+      if (!entry[5].includes(claim.cardId)) entry[5].push(claim.cardId);
+      aliasRows.set(key, entry);
+    }
+  }
+  const aliases = [...aliasRows.values()].sort(byPrinted);
   return {
     problems,
     file: {
       v: 2, subjectId, headingSource: filing.headingSource,
       groups: filing.groups.map(g => ({ id: g.id, level: g.level, label: g.label, topics: g.topics.map(id => index.get(id)!) })),
       topics, questions, unplaced,
+      // Only a subject with aliases carries the field, so every other subject's record stays byte-identical.
+      ...(aliases.length ? { aliases } : {}),
     },
   };
 }
