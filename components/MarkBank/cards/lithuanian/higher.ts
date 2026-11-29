@@ -1521,6 +1521,154 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2021 Higher Level — © State Examinations Commission.",
+    id: "lt-2021-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kas-akvilinai-australijoje-patinka",
+    section: "U1", questionRef: "2021 HL Section I Q2",
+    questionText: "Kas Akvilinai Australijoje patinka ?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "1 gamta ‐ krūmokšniai ir raudono smėlio plynės, kengūros. 2 dramatiški sezonai ‐ saulėlydžiai, negailestingos/stiprios sausros, stiprios liūtys. 3 australų humoro jausmas ‐ vyrai apsivilkę marškinėlius su užrašu Grumpy Old Bastard vairuoja visureigius 4 gyvūnai ‐ mėgstu ilgai vaikščioti ir stebėti paukščius, mėgstu sėdėti ant vandenyno kranto ir laukti, kol horizonte pasirodys migruojantys banginiai.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2021 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2021 Higher Level — © State Examinations Commission.",
+    id: "lt-2021-hl-i-3", topicId: "lithuanian-2-0", conceptId: "akvilinos-cicenaites-charles-zmones-grizta-lietuva",
+    section: "U1", questionRef: "2021 HL Section I Q3",
+    questionText: "Anot Akvilinos Cicėnaitės-Charles, žmonės grįžta į Lietuvą dėl kelių skirtingų priežasčių? Išvardinkite penkias priežastis.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Skyrybos / Meilė / Vaikų mokslas, išsilavinimas / Artimieji / Bankrotas / Praturtėjimas / Pandemija / noras gyventi vienoje šalyje", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2021 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2021 Higher Level — © State Examinations Commission.",
+    id: "lt-2021-hl-i-4", topicId: "lithuanian-2-0", conceptId: "akvilina-sako-man-atiteko-vientiso-gyvenimo",
+    section: "U1", questionRef: "2021 HL Section I Q4",
+    questionText: "Akvilina sako: „Man atiteko ne vientiso gyvenimo, bet dvejopo buvimo, išvykusiųjų laimė.“ Ką šio straipsnio kontekste Akvilina nori pasakyti?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "• Ji atrado kitokį būdą kurti • Ji suprato, kad pasaulis daug sudėtingesnis, įdomesnis, labiau daugialypis • Ji atrado pasaulio ir savo releatyvumą, tai, kad pasaulyje yra daugiau tiesų, nei viena • Ji gali grožėtis kitokia Australijos gamta • Ji gali garsinti Lietuvą pasaulyje", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2021 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2021 Higher Level — © State Examinations Commission.",
+    id: "lt-2021-hl-i-5", topicId: "lithuanian-2-0", conceptId: "savanoriska-emigracija-sudetinga-tiek-kulturine-tiek",
+    section: "U1", questionRef: "2021 HL Section I Q5",
+    questionText: "‘Savanoriška emigracija yra sudėtinga tiek kultūrine, tiek socialine, tiek paprasčiausiai žmogiškąja prasme.’ Remdamiesi tekstu ir asmenine nuomone, pasvarstykite ką tai reiškia.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Negalima sakyti, kad žmonės emigruoja vien tam, kad jiems pasisektų finansiškai. Žmonės emigruoja dėl daugelio priežaščių, todėl emigracijos negalima vertinti kaip sėkmės arba nesėkmės. Emigracija nereiškia, kad žmogus nebegali grįžti, ar kad niekada nebegrįš.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2021 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2021 Higher Level — © State Examinations Commission.",
+    id: "lt-2021-hl-i-6", topicId: "lithuanian-2-0", conceptId: "aptarkite-akvilina-neteko-atrado-gyvendama-australijoje",
+    section: "U1", questionRef: "2021 HL Section I Q6",
+    questionText: "Aptarkite, ko Akvilina neteko ir ką atrado gyvendama Australijoje.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Ji neteko komforto zonos, galėjimo gyventi vienoje kalboje, neteko statuso, namų, bet atrado kitų šalių grožį ir kitokias savo asmenybės ir kūrybos dalis.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2021 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2021 Higher Level — © State Examinations Commission.",
+    id: "lt-2021-hl-ii-1", topicId: "lithuanian-2-3", conceptId: "isivaizduokite-kad-esate-lietuviu-rasytojas-gyvenantis",
+    section: "II", questionRef: "2021 HL Section II Q1",
+    stem: "Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (ne mažiau kaip 300 žodžių).",
+    questionText: "Įsivaizduokite, kad esate lietuvių rašytojas, gyvenantis ir kuriantis Airijoje. Ką verta papasakoti apie gyvenimą, kai esi ir airė(is), ir lietuvė(is) ? Parašykite tą istoriją.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 40, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40], unprinted: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2021, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2021 Higher Level — © State Examinations Commission.",
+    id: "lt-2021-hl-ii-2", topicId: "lithuanian-2-3", conceptId: "negali-isgalvoti-faktu-tik-todel-kad",
+    section: "II", questionRef: "2021 HL Section II Q2",
+    stem: "Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (ne mažiau kaip 300 žodžių).",
+    questionText: "“Negali išgalvoti faktų tik todėl, kad tau nepatinka, ką girdi.” (Greta Thunberg)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 40, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40], unprinted: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2022, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2022 Higher Level — © State Examinations Commission.",
