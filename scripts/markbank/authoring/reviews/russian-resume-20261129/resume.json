@@ -1,16 +1,9 @@
 {
   "status": "active",
-  "branch": "codex/russian-completion-20261129",
-  "base": "ca12634f41ab551ec4774f85835c252c8a854428",
-  "currentSitting": "All seventeen source recounts complete; four sitting replays in PR #434. Thirteen replays remain.",
+  "branch": "codex/russian-batch6-20261129",
+  "base": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7",
+  "currentSitting": "2015 ol next",
   "remainingSittings": [
-    {
-      "year": 2016,
-      "level": "hl",
-      "asksCountedFromPapers": 40,
-      "candidateCards": 40,
-      "note": ""
-    },
     {
       "year": 2015,
       "level": "ol",
@@ -115,7 +108,7 @@
       "sourceReview": 43
     }
   ],
-  "next": "Coordinator review of shared Atlas proposal; after MERGES LANDED refresh Russian and #386 once and regenerate. Continue the next four sitting replays after the coordinator releases the batch boundary.",
+  "next": "2015 Ordinary, 2015 Higher, 2014 Ordinary; commit and push each sitting. Open batch 6 PR after these four. The five queued branches remain unchanged.",
   "otherActiveWork": "#386 refreshed and pushed at 66244332255d9e2906510dedeaea9d4af3845ad9; 45 approved filings; final main refresh after MERGES LANDED.",
   "constraints": [
     "No main merge or deploy",
@@ -159,9 +152,18 @@
       "changedCards": 3,
       "newCards": 0,
       "checksPassed": 4433
+    },
+    {
+      "year": 2016,
+      "level": "hl",
+      "asksCarded": 40,
+      "asksCountedFromPapers": 40,
+      "changedCards": 1,
+      "newCards": 0,
+      "checksPassed": 4444
     }
   ],
-  "updatedAt": "2026-11-29T15:26:17.574530+00:00",
+  "updatedAt": "2026-11-29T21:24:04.683917+00:00",
   "pullRequest": {
     "number": 434,
     "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/434",
