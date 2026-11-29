@@ -409,7 +409,7 @@
   },
   "home-economics": {
     "cards": 1953,
-    "contentHash": "20400c88d00a24b1",
+    "contentHash": "5568efefaf99e3e7",
     "coveragePct": 100.0,
     "covered": 1908,
     "excluded": 0,
@@ -454,7 +454,7 @@
   },
   "italian": {
     "cards": 1319,
-    "contentHash": "e3c1f36fe721d06f",
+    "contentHash": "99147f59e9b73c62",
     "coveragePct": 61.5,
     "covered": 1397,
     "excluded": 0,
@@ -679,7 +679,7 @@
   },
   "portuguese": {
     "cards": 744,
-    "contentHash": "ce36bcf5b5fb45e5",
+    "contentHash": "38934dd63d9156af",
     "coveragePct": 100.0,
     "covered": 744,
     "excluded": 0,
