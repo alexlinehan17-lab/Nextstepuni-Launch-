@@ -12,8 +12,10 @@ is recorded beside it, as `CLAUDE.md` ("Module accreditation & evidence dossier"
 
 | Date | Where | Change | Logged in `data/cutContent.ts` |
 |---|---|---|---|
-| 2026-11-29 | 02 Engineering, "Semiconductors & Your Project": the doping simulator's label under the centre atom | **Corrected a display fault, no word changed.** The label was written as `Group {group} · {valence}e⁻` in the diagram's markup, where a JavaScript escape is not read, so students saw the six characters `·` instead of a middle dot: "Group IV · 4e⁻", "Group V · 5e⁻", "Group III · 3e⁻". The `·` is now the middle dot itself: "Group IV · 4e⁻". Nothing else in the module changed. | `applied-sciences-protocol-001` (action: corrected) |
+| 2026-11-29 | 02 Engineering, "Semiconductor Doping": the doping simulator's label under the centre atom | **Corrected a display fault, no word changed.** The label was written in the diagram's markup as `Group {group} \u00b7 {valence}e\u207b`, where a code like `\u00b7` is not turned into its character, so students saw the six characters `\u00b7` where a middle dot (U+00B7) belongs: "Group IV \u00b7 4e\u207b", "Group V \u00b7 5e\u207b", "Group III \u00b7 3e\u207b". Those six characters are now the middle dot itself, so the label reads "Group IV", a middle dot, "4e\u207b". Nothing else in the module changed. | `applied-sciences-protocol-001` (action: corrected) |
 
-Left as it is, for the owner: the same label also shows `⁻` (the code for a superscript minus, "e⁻")
-as six characters after the valence number. It was not part of this correction (the instruction named the
-`·` codes only) and is listed for a decision.
+Left as it is, for the owner: `\u207b` (the code for a superscript minus, U+207B, as in "e" with a raised
+minus for an electron) is shown the same way, as six characters, in two places of the same simulator: after
+the valence number in this label ("4e\u207b"), and inside the free electron's circle in N-Type ("e\u207b").
+It was not part of this correction (the instruction named the `\u00b7` codes only) and is listed for a
+decision.
