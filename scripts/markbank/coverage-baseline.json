@@ -723,19 +723,19 @@
     "refsHash": "9fce2f7819b2c061"
   },
   "russian": {
-    "cards": 1485,
-    "contentHash": "6ae32e47066b11f9",
+    "cards": 1490,
+    "contentHash": "9249afe9347e3068",
     "coveragePct": 100.0,
-    "covered": 1489,
+    "covered": 1494,
     "excluded": 0,
-    "leaves": 1489,
+    "leaves": 1494,
     "open": 0,
     "orphans": 0,
     "papers": {
       "count": 66,
       "hash": "ff06e1bdb6b5283e"
     },
-    "refsHash": "922dcd4bb5770390"
+    "refsHash": "b74914dec265f338"
   },
   "slovakian": {
     "cards": 206,
