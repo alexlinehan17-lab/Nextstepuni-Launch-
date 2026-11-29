@@ -840,7 +840,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     const inline = /\(\s*\d+\s*m?\s*\)|\[\s*\d+\s*\]/g;
     expect(rows.filter(({ row }) => row.kind !== 'anyN' && (row.verbatim.match(inline) ?? []).length >= 2).map(({ card }) => card.id)).toEqual([]);
     const pieces = rows.filter(({ row }) => /^r-\d+-\d+$/.test(row.id));
-    expect([pieces.length, new Set(pieces.map(({ card }) => card.id)).size]).toEqual([400, 143]);
+    expect([pieces.length, new Set(pieces.map(({ card }) => card.id)).size]).toEqual([406, 146]);
     for (const { card, row } of pieces) {
       expect(row.kind, `${card.id}/${row.id}`).toBe('point');
       expect(/[\p{L}\p{N}]/u.test(row.verbatim), `${card.id}/${row.id}: "${row.verbatim}"`).toBe(true);

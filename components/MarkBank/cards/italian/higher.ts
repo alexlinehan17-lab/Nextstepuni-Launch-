@@ -36400,4 +36400,1971 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The task as the examination paper prints it."
     },
   } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-a-1-a", topicId: "italian-5-0", conceptId: "usando-riassumete-opinione-professor-galimberti-sui",
+    section: "A", questionRef: "2010 HL Section A Q1(a)",
+    questionText: "Usando le vostre parole, riassumete l’opinione del professor Galimberti sui giovani di oggi.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "I giovani non stanno bene", marks: 2, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “I giovani non stanno bene (2+2+2+2) 8 marks” over “e non sanno la ragione.”, “Non riconoscono i loro sentimenti” and “e gli mancano i valori.”. It also prints: “(Breve riassunto della teoria di Galimberti 8 marks)”." },
+    { id: "r-2", kind: "point", verbatim: "e non sanno la ragione.", marks: 2 },
+    { id: "r-3", kind: "point", verbatim: "Non riconoscono i loro sentimenti", marks: 2 },
+    { id: "r-4", kind: "point", verbatim: "e gli mancano i valori.", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-a-2", topicId: "italian-5-0", conceptId: "usando-menzionate-due-obiezioni-vengono-fatte",
+    section: "A", questionRef: "2010 HL Section A Q2",
+    questionText: "Usando le vostre parole, menzionate due obiezioni che vengono fatte al professor Galimberti\nnella seconda sezione.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", group: {"claimMax":2,"perOption":4,"options":["Non conosce molti giovani","Non dovrebbe generalizzare","Perché ci sono ancora ragazzi che hanno valori","Sanno esprimere i loro sentimenti","I giovani hanno tanti valori e farebbero di tutto per proteggere questi valori"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-a-3-a", topicId: "italian-5-0", conceptId: "usando-menzionate-tre-fattori-causa-disagio",
+    section: "A", questionRef: "2010 HL Section A Q3(a)",
+    questionText: "Usando le vostre parole, menzionate tre fattori che sono la causa del disagio di molti giovani.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", group: {"claimMax":3,"perOption":2,"options":["Hanno troppi sentimenti","Sono in una fase fra l’infanzia e l’età adulta","La loro identità non è ancora definita","Gli adulti non sono in grado di dargli l’esempio/non hanno modelli da seguire"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-a-3-b", topicId: "italian-5-0", conceptId: "terza-trovate-espressione-significa-feel-lost",
+    section: "A", questionRef: "2010 HL Section A Q3(b)",
+    questionText: "Nella terza sezione trovate l’espressione che significa ‘They feel lost/mothaíonn siad caillte’.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "si sentono spaesati", marks: 2, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-a-4-a", topicId: "italian-5-0", conceptId: "dice-francesca-persone-generalizzano-troppo-sui",
+    section: "A", questionRef: "2010 HL Section A Q4(a)",
+    questionText: "Cosa dice Francesca delle persone che generalizzano troppo sui giovani?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Che sono ignoranti", marks: 2, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “Che sono ignoranti (2+2) 4 marks” over “e dovrebbero verificare quello che dicono”." },
+    { id: "r-2", kind: "point", verbatim: "e dovrebbero verificare quello che dicono", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-a-4-b", topicId: "italian-5-0", conceptId: "pensa-elena-valori-tempo",
+    section: "A", questionRef: "2010 HL Section A Q4(b)",
+    questionText: "Cosa pensa Elena dei valori di un tempo?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Sono rari gli ideali di un tempo/non esistono più gli ideali di un tempo.", marks: 2, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “Sono rari gli ideali di un tempo/non esistono più gli ideali di un tempo. 4 marks” over “Forse è un bene che non esistono più (2+2)”." },
+    { id: "r-2", kind: "point", verbatim: "Forse è un bene che non esistono più", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-a-4-c", topicId: "italian-5-0", conceptId: "generale-colpevoli-molti-genitori-secondo-alessandro",
+    section: "A", questionRef: "2010 HL Section A Q4(c)",
+    questionText: "In generale di cosa sono colpevoli molti genitori secondo Alessandro?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", group: {"claimMax":2,"perOption":2,"options":["Non li seguono perché non hanno temp","Sono occupati dai loro interessi/sono troppo impegnati con la loro vita"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-a-5", topicId: "italian-5-0", conceptId: "answer-following-question-english-according-article",
+    section: "A", questionRef: "2010 HL Section A Q5",
+    questionText: "Answer the following question in English.\nAccording to the article as a whole, outline\nthe main points against the generalisation that\nyoung people have no values. Mention four\npoints.\n(50 words approx.)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also prints: “(If all points are in favour of the generalisation and are based on the text 2 marks are awarded for each point)”. The scheme prints “Four of the following”.", group: {"claimMax":4,"perOption":5,"options":["There are young people who believe in family, love and friendship.","A lot of young people strive to safeguard these values.","From a Facebook survey 41% of teenagers said that the family was very important.","There is no proof that the generalization is valid.","Young people are generally very good at expressing their feelings.","Young people live life to the full.","Despite the passing of time, people/values don’t really change."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b1-1-a", topicId: "italian-5-1", conceptId: "com-reazione-due-ragazzi-arrivando-lesvos",
+    section: "B", questionRef: "2010 HL Section B1 Q1(a)",
+    questionText: "Com’è la reazione dei due ragazzi arrivando a Lesvos e perché?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Sono delusi/sono poco contenti", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “(a) Sono delusi/sono poco contenti (3 +3) 6 marks” over “pensano di aver scelto il posto sbagliato/” and “perché la città è grande, caotica e brutta, piena di traffico e rumorosa.”." },
+    { id: "r-2", kind: "point", verbatim: "pensano di aver scelto il posto sbagliato/ perché la città è grande, caotica e brutta, piena di traffico e rumorosa.", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b1-1-b", topicId: "italian-5-1", conceptId: "vediamo-guido-persona-orgogliosa-indipendente",
+    section: "B", questionRef: "2010 HL Section B1 Q1(b)",
+    questionText: "Da cosa vediamo che Guido è una persona orgogliosa e indipendente?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Non vuole chiedere informazioni/comprare una cartina dell’isola", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “(b) Non vuole chiedere informazioni/comprare una cartina dell’isola 6 marks” over “Preferisce andare a caso (3 +3)”." },
+    { id: "r-2", kind: "point", verbatim: "Preferisce andare a caso", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b1-2-a", topicId: "italian-5-1", conceptId: "due-giovani-trovano-luogo-isolato",
+    section: "B", questionRef: "2010 HL Section B1 Q2(a)",
+    stem: "Trovate le parole ed espressioni nella seconda sezione che indicano che",
+    questionText: "i due giovani si trovano in un luogo isolato",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "lontani da qualunque abitato/ deserto/ privo di vita/campagna brulla", marks: 2, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “2. One of (a), (b) and (c) (2+1+1) 4 marks” over the answers to (a), (b) and (c), one line each." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b1-2-b", topicId: "italian-5-1", conceptId: "estate",
+    section: "B", questionRef: "2010 HL Section B1 Q2(b)",
+    stem: "Trovate le parole ed espressioni nella seconda sezione che indicano che",
+    questionText: "è estate",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "campagna brulla/ battuta dal sole", marks: 1, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “2. One of (a), (b) and (c) (2+1+1) 4 marks” over the answers to (a), (b) and (c), one line each." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b1-2-c", topicId: "italian-5-1", conceptId: "trovano-luogo-mare",
+    section: "B", questionRef: "2010 HL Section B1 Q2(c)",
+    stem: "Trovate le parole ed espressioni nella seconda sezione che indicano che",
+    questionText: "si trovano in un luogo di mare",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "in vista del mare/ golfo/ porticciolo/ barche da pesca", marks: 1, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “2. One of (a), (b) and (c) (2+1+1) 4 marks” over the answers to (a), (b) and (c), one line each." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b1-3-a", topicId: "italian-5-1", conceptId: "tipo-vacanza-fanno-giovani-terza",
+    section: "B", questionRef: "2010 HL Section B1 Q3(a)",
+    questionText: "Che tipo di vacanza fanno i giovani nella terza sezione?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "In campeggio", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b1-3-b", topicId: "italian-5-1", conceptId: "spiegate-diverso-rapporto-due-ragazzi-hanno",
+    section: "B", questionRef: "2010 HL Section B1 Q3(b)",
+    questionText: "Spiegate con parole vostre il diverso rapporto che i due ragazzi hanno con l’acqua.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Il narratore fa un lungo bagno perché ama il mare", marks: 5, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian." },
+    { id: "r-2", kind: "point", verbatim: "Guido si bagna poco perché ha un po’paura dell’acqua", marks: 5 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b1-5", topicId: "italian-5-1", conceptId: "considering-passage-whole-describe-friends-first",
+    section: "B", questionRef: "2010 HL Section B1 Q5",
+    questionText: "Considering the passage as a whole, describe how\nthe two friends’ first impressions change in the\ncourse of their holiday. Give four points.\n(50 words approx.)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme also prints: “(In their answers candidates must show an understanding of the change in the first impressions of the two friends/their first impressions of the place must be mentioned.)”.", group: {"claimMax":4,"perOption":5,"options":["They are disappointed when they arrive because the town is bigger and greyer than they expected.","There’s a lot of traffic and it seems that the interesting people have gone elsewhere.","They travel (on their motorbike) through the harsh landscape which then becomes more beautiful.","Following the coast, they get to a charming seaside town and they start to think it’s not so bad after all. “Forse non è così male”.","They find a nice place to camp where they see other young people.","They enjoy their time swimming.","They enjoy walking through the streets of the town.","There is a great atmosphere in the town and lots of interesting people in the restaurants.","They find a restaurant where they enjoy food, wine and see some familiar faces."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b2a-1", topicId: "italian-5-2", conceptId: "usando-tracciate-profilo-antonio-natale",
+    section: "B", questionRef: "2010 HL Section B2A Q1",
+    questionText: "Usando le vostre parole, tracciate un profilo di Antonio Natale.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", group: {"claimMax":4,"perOption":3,"options":["Viene chiamato Il Teschio","È il più grande del gruppo","Ha 12 anni","Gli piace comandare","Devono obbedirgli","Non è molto intelligente","Può essere cattivo","È grande, forte e coraggioso/robusto"],"perOptionSteps":[3,3,2,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b2a-2", topicId: "italian-5-2", conceptId: "pensare-dell-avvocato-scardaccione-quello-dicono",
+    section: "B", questionRef: "2010 HL Section B2A Q2",
+    questionText: "Cosa ci fa pensare dell’avvocato Scardaccione quello che dicono di lui?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1-1", kind: "point", verbatim: "Che ha potere", marks: 4, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian." },
+    { id: "r-1-2", kind: "point", verbatim: "che è molto ricco.", marks: 4 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b2a-3-a", topicId: "italian-5-2", conceptId: "frase-non-potevo-dargliela-vinta-cos",
+    section: "B", questionRef: "2010 HL Section B2A Q3(a)",
+    questionText: "La frase “non potevo dargliela vinta così” esprime…\nMettete un cerchio intorno al numero giusto\n(i) esitazione\n(ii) ignoranza\n(iii) decisione",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Decisione", marks: 4, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “3. (a). Decisione 4 marks”: option (iii), decisione." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b2a-3-b", topicId: "italian-5-2", conceptId: "sentimenti-michele-quando-deve-fermarsi-aiutare",
+    section: "B", questionRef: "2010 HL Section B2A Q3(b)",
+    questionText: "Quali sono i sentimenti di Michele quando deve fermarsi per aiutare sua sorella?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "È seccato/arrabbiato", marks: 2, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “(b) È seccato/arrabbiato (2+2+2) 6 marks” over “perché ha paura di rimanere indietro/di arrivare ultimo/di perdere la gara” and “Vuole aiutare la sorella.”." },
+    { id: "r-2", kind: "point", verbatim: "perché ha paura di rimanere indietro/di arrivare ultimo/di perdere la gara", marks: 2 },
+    { id: "r-3", kind: "point", verbatim: "Vuole aiutare la sorella.", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b2a-4-a", topicId: "italian-5-2", conceptId: "reagisce-madre-michele-ogni-volta-maria",
+    section: "B", questionRef: "2010 HL Section B2A Q4(a)",
+    questionText: "Come reagisce la madre di Michele ogni volta che Maria rompe gli occhiali?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Si arrabbia", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “4 (a) Si arrabbia (3+3) 6 marks” over “dà la colpa a Michele.”." },
+    { id: "r-2", kind: "point", verbatim: "dà la colpa a Michele.", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b2a-4-b", topicId: "italian-5-2", conceptId: "usando-spiegate-perch-michele-vede-male",
+    section: "B", questionRef: "2010 HL Section B2A Q4(b)",
+    questionText: "Usando le vostre parole, spiegate perché Michele vede male il ritorno a casa.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", group: {"claimMax":3,"perOption":2,"options":["Perché la mamma sarà arrabbiata","Era tardi","Erano andati troppo lontano","L’ora di pranzo era passata","Gli occhiali erano rotti"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b2a-5", topicId: "italian-5-2", conceptId: "this-passage-introduced-antonio-natale-teschio",
+    section: "B", questionRef: "2010 HL Section B2A Q5",
+    questionText: "In this passage we are introduced to Antonio\nNatale (il Teschio) and Salvatore Scardaccione.\nLooking at one of them, say how Michele\nviews him in this passage and whether this\nview is justified in the rest of the novel.\nGive three points.\n(50 words approx.)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “Antonio (Il Teschio) (7+7+6) 20 marks” and, for each of Antonio and Salvatore, “Points from the passage” and “Points from the novel” (the last point of each). It also prints: “Marks should be given taking into consideration ‘in this passage’ and ‘in the rest of the novel’.”; “(At least one example from the novel is required.)”.", group: {"claimMax":3,"perOption":7,"perOptionSteps":[7,7,6],"options":["Antonio (Il Teschio) — He is the oldest of the group","Antonio (Il Teschio) — He is the leader of the group","Antonio (Il Teschio) — He is very agile","Antonio (Il Teschio) — He is big and strong, with a temper","Antonio (Il Teschio) — He demands obedience and gets angry when the others don’t agree to what he says.","Antonio (Il Teschio) — He is not very intelligent","Antonio (Il Teschio) — He is ruthless and cruel (example to be given)","Salvatore — He is Michele’s best friend.","Salvatore — He is a loner who often stays away from the “gang”.","Salvatore — He is quite clever but has no ambition of being the leader.","Salvatore — His father is powerful and wealthy","Salvatore — He betrays Michele by revealing his secret in spite of being his best friend (example to be given)"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b2b-1-b", topicId: "italian-5-2", conceptId: "qual-paura-bambina",
+    section: "B", questionRef: "2010 HL Section B2B Q1(b)",
+    questionText: "Qual è la paura della bambina?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Ha paura che le suore le buttino fuori", marks: 6, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b2b-2", topicId: "italian-5-2", conceptId: "qual-relazione-tra-madre-figlia-questo",
+    section: "B", questionRef: "2010 HL Section B2B Q2",
+    questionText: "Qual è la relazione tra madre e figlia in questo momento della loro vita?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Sono nemiche/ si odiono/ non vanno d’accordo/hanno un rapporto difficile", marks: 6, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b2b-3-a", topicId: "italian-5-2", conceptId: "descrivi-sente-bambina-quando-esce-padre",
+    section: "B", questionRef: "2010 HL Section B2B Q3(a)",
+    questionText: "Descrivi come si sente la bambina quando esce con il padre.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian.", group: {"claimMax":3,"perOption":2,"options":["È molto contenta perché è uscita dal convento","È in un bel ristorante /mangia cose buone","È in mezzo alla gente"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b2b-3-b", topicId: "italian-5-2", conceptId: "perch-padre-porta-fuori-figlia",
+    section: "B", questionRef: "2010 HL Section B2B Q3(b)",
+    questionText: "Perché il padre porta fuori la figlia?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Per parlare della religione", marks: 4, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “(b) Per parlare della religione ( 4+4) 8 marks” over “Per farle cambiare idea”." },
+    { id: "r-2", kind: "point", verbatim: "Per farle cambiare idea", marks: 4 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b2b-3-c", topicId: "italian-5-2", conceptId: "frase-sto-annegando-nello-stupore-esprime",
+    section: "B", questionRef: "2010 HL Section B2B Q3(c)",
+    questionText: "La frase “sto annegando nello stupore”esprime…\nMettete un cerchio intorno al numero giusto\n(i) tristezza\n(ii) pericolo\n(iii) sorpresa",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(iii) sorpresa", marks: 4, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b2b-4", topicId: "italian-5-2", conceptId: "stato-animo-trova-bambina-fine-brano",
+    section: "B", questionRef: "2010 HL Section B2B Q4",
+    questionText: "In che stato d’animo si trova la bambina alla fine del brano?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "È confusa/non sa cosa fare", marks: 3, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “4. È confusa/non sa cosa fare (3+3) 6 marks” over “Vuole restare sola/ si sente isolata”." },
+    { id: "r-2", kind: "point", verbatim: "Vuole restare sola/ si sente isolata", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b2b-5", topicId: "italian-5-2", conceptId: "learn-about-relationship-between-girl-her",
+    section: "B", questionRef: "2010 HL Section B2B Q5",
+    questionText: "What do we learn about the relationship\nbetween the girl and her father from this\npassage and from the novel as a whole?\nGive three points. (50 words approx.)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Irish and in English and directs that it be answered in one of those, not in Italian. The scheme prints “5. (7+7+6) 20 marks” over these points. It also prints: “Marks should be given taking into consideration ‘in this passage’ and ‘in the rest of the novel’.”; “(At least one example from the novel is required)”.", group: {"claimMax":3,"perOption":7,"perOptionSteps":[7,7,6],"options":["Points from the passage — The girl relates better to her father than her mother.","Points from the passage — This is seen in the way the girl is relaxed with him when they are in the restaurant.","Points from the passage — He is able to influence her.","Points from the passage — At times he seems to be a distant figure and she is a little in awe of him.","Points from the novel — The father appears somewhat weak in the eyes of the girl.","Points from the novel — She used to like when he took her to school.","Points from the novel — He falls short of the girl’s expectations as he does not have a strong character (unlike her mother)."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b2b-1-a", topicId: "italian-5-2", conceptId: "vuole-dire-bambina-frase-mia-madre",
+    section: "B", questionRef: "2010 HL Section B2B Q1(a)",
+    questionText: "Cosa vuole dire la bambina con la frase “mia madre non è mia madre” quando la descrive?\nMettete un cerchio intorno al numero giusto.\n(i) Vuole cambiare madre\n(ii) Non la riconosce\n(iii) È la madre adottiva",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “1 (a) (ii) 4 marks”: option (ii).", group: {"claimMax":1,"perOption":4,"options":["(ii)"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-a-1-b", topicId: "italian-5-0", conceptId: "prima-trovate-due-preposizioni-articolate",
+    section: "A", questionRef: "2010 HL Section A Q1(b)",
+    questionText: "Nella prima sezione trovate due preposizioni articolate.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “Two of: (2 +2) 4 marks” over “dalla sul alla nella all’ sulla dei nell’ nel”.", group: {"claimMax":2,"perOption":2,"options":["dalla","sul","alla","nella","all’","sulla","dei","nell’","nel"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-b1-4", topicId: "italian-5-1", conceptId: "usando-descrivete-serata-due-ragazzi",
+    section: "B", questionRef: "2010 HL Section B1 Q4",
+    questionText: "Usando le vostre parole, descrivete la serata dei due ragazzi.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The examination paper prints this question in Italian and heads its page \"Rispondete in italiano alle domande 1, 2, 3, 4\" — it must be answered in Italian. The scheme prints “4 Three of” over these four answers, “(3+3+3) 9 marks” beside the first.", group: {"claimMax":3,"perOption":3,"options":["Girano per il paese","apprezzano l’atmosfera","si siedono in un ristorante","ordinano del vino e specialità locali/ordinano quello che hanno ordinato gli altri"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-la-1", topicId: "italian-3-1", conceptId: "airitalia-offer-valid-travel",
+    section: "L", questionRef: "2010 HL Section LA Q1",
+    stem: "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+    questionText: "The AirItalia offer is valid for travel on\n(a) Weekdays during September and October\n(b) Weekends during September and October\n(c) Any day during September and October\n(d) Any day before June 28th",
+    questionChoices: ["Weekdays during September and October","Weekends during September and October","Any day during September and October","Any day before June 28th"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "1. (c)", marks: 2, contextNote: "The scheme accepts option (c) only." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Section A — Question 1",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-la-2", topicId: "italian-3-1", conceptId: "bus-conductor-being-reintroduced",
+    section: "L", questionRef: "2010 HL Section LA Q2",
+    stem: "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+    questionText: "The bus conductor is being reintroduced on\n(a) Bus routes with security problems\n(b) Bus route number 50 only\n(c) Bus routes where the most fare evasion occurs\n(d) A few bus routes only",
+    questionChoices: ["Bus routes with security problems","Bus route number 50 only","Bus routes where the most fare evasion occurs","A few bus routes only"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "2. (d)", marks: 2, contextNote: "The scheme prints “2. (d) (a) and (c) also accepted”: options (d), (a) and (c) are each accepted." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Section A — Question 2",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-la-3", topicId: "italian-3-1", conceptId: "third-most-popular-summer-sport-italians",
+    section: "L", questionRef: "2010 HL Section LA Q3",
+    stem: "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+    questionText: "The third most popular summer sport for Italians is\n(a) Snorkelling\n(b) Jogging\n(c) Trekking\n(d) Climbing",
+    questionChoices: ["Snorkelling","Jogging","Trekking","Climbing"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "3. (a)", marks: 2, contextNote: "The scheme accepts option (a) only." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Section A — Question 3",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-la-4", topicId: "italian-3-1", conceptId: "leone-oro-hostel-all-rooms-with",
+    section: "L", questionRef: "2010 HL Section LA Q4",
+    stem: "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+    questionText: "In the Leone d’Oro hostel all rooms come with\n(a) Bathroom\n(b) TV\n(c) TV and broadband\n(d) Bathroom, TV and broadband",
+    questionChoices: ["Bathroom","TV","TV and broadband","Bathroom, TV and broadband"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "4. (d)", marks: 2, contextNote: "The scheme accepts option (d) only." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Section A — Question 4",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-la-5", topicId: "italian-3-1", conceptId: "survey-showed-that-facebook-users",
+    section: "L", questionRef: "2010 HL Section LA Q5",
+    stem: "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+    questionText: "The survey showed that Facebook users\n(a) Read less\n(b) Go to the cinema more\n(c) Prefer to shop on-line\n(d) No longer listen to the radio",
+    questionChoices: ["Read less","Go to the cinema more","Prefer to shop on-line","No longer listen to the radio"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "5. (a)", marks: 2, contextNote: "The scheme accepts option (a) only." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Section A — Question 5",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-la-6", topicId: "italian-3-1", conceptId: "event-will-take-place",
+    section: "L", questionRef: "2010 HL Section LA Q6",
+    stem: "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+    questionText: "What event will take place at 4 p.m.?\n(a) A farmers’ market\n(b) A cookery demonstration using local produce\n(c) A sale of local organic produce\n(d) A chance to taste some local organic foods",
+    questionChoices: ["A farmers’ market","A cookery demonstration using local produce","A sale of local organic produce","A chance to taste some local organic foods"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "6. (b)", marks: 2, contextNote: "The scheme accepts option (b) only." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Section A — Question 6",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-la-7", topicId: "italian-3-1", conceptId: "tourists-were-stranded-ferry-ports-due",
+    section: "L", questionRef: "2010 HL Section LA Q7",
+    stem: "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+    questionText: "Tourists were stranded at ferry ports due to\n(a) Risk of a volcanic eruption\n(b) Poor visibility due to fog\n(c) High winds and rough seas\n(d) A strike at the ferry company",
+    questionChoices: ["Risk of a volcanic eruption","Poor visibility due to fog","High winds and rough seas","A strike at the ferry company"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "7. (c)", marks: 2, contextNote: "The scheme accepts option (c) only." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Section A — Question 7",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-la-8", topicId: "italian-3-1", conceptId: "report-about",
+    section: "L", questionRef: "2010 HL Section LA Q8",
+    stem: "In this section you will hear eight statements or news items in Italian. Each of these will be heard twice. After the first hearing there will be a short pause.",
+    questionText: "The report is about the\n(a) Annual cost of operating traffic lights\n(b) Amount of time spent in traffic each year by commuters\n(c) Daily cost of parking in the city\n(d) Weekly cost of travelling to and from work",
+    questionChoices: ["Annual cost of operating traffic lights","Amount of time spent in traffic each year by commuters","Daily cost of parking in the city","Weekly cost of travelling to and from work"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "8. (b)", marks: 2, contextNote: "The scheme accepts option (b) only." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Section A — Question 8",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-lb1-1", topicId: "italian-3-0", conceptId: "sara-group-its-purpose",
+    section: "L", questionRef: "2010 HL Section LB1 Q1",
+    stem: "Dialogue 1. Conversation between Sara and Ernesto. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+    questionText: "(i) What is the name of Sara’s group? (ii) What is its purpose?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(i) Giovani Antismog/Young people against smog", marks: 1, contextNote: "Answer in English or Irish." },
+    { id: "r-2-1", kind: "point", verbatim: "(ii) To do something about the pollution problem", marks: 2 },
+    { id: "r-2-2", kind: "point", verbatim: "in Milan", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 1 — Question 1",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 1 · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-lb1-2", topicId: "italian-3-0", conceptId: "particular-event-led-setting-group-full",
+    section: "L", questionRef: "2010 HL Section LB1 Q2",
+    stem: "Dialogue 1. Conversation between Sara and Ernesto. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+    questionText: "What particular event led to the setting up of the group? (Give full details.)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "The mayor advised people", marks: 1, contextNote: "Answer in English or Irish." },
+    { id: "r-2", kind: "point", verbatim: "Not to go out/ to stay home", marks: 1 },
+    { id: "r-3", kind: "point", verbatim: "With the windows shut", marks: 1 },
+    { id: "r-4", kind: "point", verbatim: "Because the air is polluted /people couldn’t breathe", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 1 — Question 2",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 1 · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-lb1-3", topicId: "italian-3-0", conceptId: "things-that-ernesto-remembers-about-winter",
+    section: "L", questionRef: "2010 HL Section LB1 Q3",
+    stem: "Dialogue 1. Conversation between Sara and Ernesto. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+    questionText: "Mention two things that Ernesto remembers about the winter of 2004. (i) (ii)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "People were wearing masks", marks: 2, contextNote: "Answer in English or Irish." },
+    { id: "r-2", kind: "point", verbatim: "People were protesting on the street (about pollution)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 1 — Question 3",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 1 · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-lb1-4", topicId: "italian-3-0", conceptId: "group-planning-friday-evening-full",
+    section: "L", questionRef: "2010 HL Section LB1 Q4",
+    stem: "Dialogue 1. Conversation between Sara and Ernesto. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+    questionText: "What is the group planning to do on Friday evening? (Give full details.)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Meet the mayor to remind/tell him that the pollution problem still exists", marks: 2, contextNote: "Answer in English or Irish." },
+    { id: "r-2", kind: "point", verbatim: "Hand out material/talk to passers by", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 1 — Question 4",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 1 · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-lb2-1", topicId: "italian-3-0", conceptId: "when-where-did-anna-roberta-last",
+    section: "L", questionRef: "2010 HL Section LB2 Q1",
+    stem: "Dialogue 2. Conversation between Anna and Roberta. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+    questionText: "When and where did Anna and Roberta last see each other? When: Where:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(i) Before Easter", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(Easter 1 mark)”; “(Wedding 1 mark)”. Answer in English or Irish." },
+    { id: "r-2", kind: "point", verbatim: "(ii) At Mario’s wedding", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 2 — Question 1",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 2 · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-lb2-2", topicId: "italian-3-0", conceptId: "about-colonia-felina-torre-argentina",
+    section: "L", questionRef: "2010 HL Section LB2 Q2",
+    stem: "Dialogue 2. Conversation between Anna and Roberta. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+    questionText: "Give two details about the Colonia Felina di Torre Argentina. (i) (ii)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The scheme prints “Two of 2+2marks” over these three answers. Answer in English or Irish.", group: {"claimMax":2,"perOption":2,"options":["It is a refuge for (stray) cats","It is the best known refuge","Lots of tourists go there/ take a lot of photos there"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 2 — Question 2",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 2 · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-lb2-3", topicId: "italian-3-0", conceptId: "jobs-anna-did-colonia-felina-torre",
+    section: "L", questionRef: "2010 HL Section LB2 Q3",
+    stem: "Dialogue 2. Conversation between Anna and Roberta. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+    questionText: "Mention two jobs Anna did in the Colonia Felina di Torre Argentina. (i) (ii)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The scheme prints “Two of” over these three answers, “2+2 marks” beside the first. Answer in English or Irish.", group: {"claimMax":2,"perOption":2,"options":["She brought materials to the centre","Fed the cats","Worked in the office/worked on publicity material"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 2 — Question 3",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 2 · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-lb2-4", topicId: "italian-3-0", conceptId: "has-anna-learned-about-rome-from",
+    section: "L", questionRef: "2010 HL Section LB2 Q4",
+    stem: "Dialogue 2. Conversation between Anna and Roberta. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+    questionText: "What has Anna learned about Rome from her visit there? (Give full details.)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "It is a beautiful city", marks: 1, contextNote: "Answer in English or Irish." },
+    { id: "r-2", kind: "point", verbatim: "With negative aspects/difficulties", marks: 2 },
+    { id: "r-3", kind: "point", verbatim: "It is necessary to do something about it.", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 2 — Question 4",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 2 · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-lb3-1", topicId: "italian-3-0", conceptId: "know-that-alessio-film-has-been",
+    section: "L", questionRef: "2010 HL Section LB3 Q1",
+    stem: "Dialogue 3. Interview with Alessio Santini. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+    questionText: "(i) How do we know that Alessio’s film has been successful? (ii) What does Alessio have in common with the film’s main character?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(i) It won 3 prizes/awards", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(It won prizes/awards 1 mark)”. Answer in English or Irish." },
+    { id: "r-2", kind: "point", verbatim: "(ii) He is also a great dreamer", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 3 — Question 1",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 3 · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-lb3-2", topicId: "italian-3-0", conceptId: "does-alessio-say-about-naples",
+    section: "L", questionRef: "2010 HL Section LB3 Q2",
+    stem: "Dialogue 3. Interview with Alessio Santini. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+    questionText: "What does Alessio say about Naples?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "It is a city that has had a lot of bad press/negative publicity", marks: 3, contextNote: "The scheme also prints, for shorter answers: “(Naples has a lot of problems 1 mark))”. Answer in English or Irish." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 3 — Question 2",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 3 · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-lb3-3", topicId: "italian-3-0", conceptId: "did-alessio-choose-set-his-film",
+    section: "L", questionRef: "2010 HL Section LB3 Q3",
+    stem: "Dialogue 3. Interview with Alessio Santini. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+    questionText: "Why did Alessio choose to set his film in Naples? (Give full details.)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(To show that despite its problems) it is a city like all the others", marks: 3, contextNote: "Answer in English or Irish." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 3 — Question 3",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 3 · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-lb3-4", topicId: "italian-3-0", conceptId: "alessio-latest-film-about-full",
+    section: "L", questionRef: "2010 HL Section LB3 Q4",
+    stem: "Dialogue 3. Interview with Alessio Santini. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+    questionText: "What is Alessio’s latest film about? (Give full details.)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "A young man", marks: 1, contextNote: "Answer in English or Irish." },
+    { id: "r-2", kind: "point", verbatim: "Unemployed", marks: 2 },
+    { id: "r-3", kind: "point", verbatim: "Without money", marks: 2 },
+    { id: "r-4", kind: "point", verbatim: "Who wants to improve his life/ discover a different world", marks: 1 },
+    { id: "r-5", kind: "point", verbatim: "The only thing he brings with him is his guitar", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 3 — Question 4",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 3 · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-lb3-5", topicId: "italian-3-0", conceptId: "kind-characters-does-alessio-like-have",
+    section: "L", questionRef: "2010 HL Section LB3 Q5",
+    stem: "Dialogue 3. Interview with Alessio Santini. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+    questionText: "(i) What kind of characters does Alessio like to have in his films? (ii) What does he say about the music in his films?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1-1", kind: "point", verbatim: "(i) Ordinary people (with dreams)", marks: 2, contextNote: "Answer in English or Irish." },
+    { id: "r-1-2", kind: "point", verbatim: "People who play an instrument", marks: 2 },
+    { id: "r-2", kind: "point", verbatim: "(ii) Very important - it’s like another character in his films", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 3 — Question 5",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 3 · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-lb3-6", topicId: "italian-3-0", conceptId: "does-alessio-not-like-talk-about",
+    section: "L", questionRef: "2010 HL Section LB3 Q6",
+    stem: "Dialogue 3. Interview with Alessio Santini. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+    questionText: "Why does Alessio not like to talk about himself? (i) (ii)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(i) Because he is a very private person", marks: 1, contextNote: "Answer in English or Irish." },
+    { id: "r-2", kind: "point", verbatim: "(ii) He talks about himself in his films.", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 3 — Question 6",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 3 · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-lb3-7", topicId: "italian-3-0", conceptId: "does-alessio-say-about-art-full",
+    section: "L", questionRef: "2010 HL Section LB3 Q7",
+    stem: "Dialogue 3. Interview with Alessio Santini. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+    questionText: "What does Alessio say about art? (Give full details.)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "He likes every kind of art", marks: 2, contextNote: "The scheme also prints, for shorter answers: “(It’s his greatest passion/he likes contemporary/art 1 mark)”. Answer in English or Irish." },
+    { id: "r-2", kind: "point", verbatim: "(In particular) the French Impressionists", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 3 — Question 7",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 3 · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Italian 2010 Higher Level — © State Examinations Commission.",
+    id: "it-2010-hl-lb3-8", topicId: "italian-3-0", conceptId: "reasons-alessio-going-morocco-iii",
+    section: "L", questionRef: "2010 HL Section LB3 Q8",
+    stem: "Dialogue 3. Interview with Alessio Santini. In this section there are three conversations. You will hear each conversation three times: first right through, then in segments with short internal pauses and finally right through again. The answers should be written in English in the spaces provided.",
+    questionText: "Give three reasons why Alessio is going to Morocco. (i) (ii) (iii)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Answer in English or Irish.", group: {"claimMax":3,"perOption":1,"options":["It’s a beautiful place","To rest","To research his next film/it is the location for his next film","To find new ideas for his cookery"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION TEST",
+          "title": "Dialogue 3 — Question 8",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Italian 2010 Higher Level Listening Comprehension Test — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "sourceFileid": "LC013ALPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Dialogue 3 · listening",
+          "title": "2010 Italian · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "secFileid": "LC013ZLP017EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC013ZLP017EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Section A and Dialogues 1–3, Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2010 Higher Level, pp.20-25 — © State Examinations Commission.",
+    id: "it-2010-hl-c-1-a", topicId: "italian-6-0", conceptId: "1-written-composition-linked-to-reading-comprehe",
+    section: "C", questionRef: "2010 HL Section C Q1",
+    questionText: "1. Written composition linked to reading comprehension (journalistic passage). (25 marks)\nSecondo voi è vero che i giovani di oggi non hanno valori? Rispondete secondo la vostra esperienza, indicando anche in che ordine mettereste i valori indicati nel sondaggio (amicizia, amore, carriera e famiglia) e perché.",
+    totalMarks: 25,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "1. Composition linked to journalistic passage 25 marks",
+                "In C1 and C2 where the marks awarded for content and communication are 7 or less, language will be marked out of 5."
+          ],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Content and communication: (C) 15 marks",
+                            "Language: (L) 10 marks",
+                            "• Introduction and conclusion are required",
+                            "• At least two points to be developed from the following",
+                            "Family, friendship, love, career",
+                            "Use the descriptors in Appendix 2"
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Use the descriptors in Appendix 2"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "3 - 0",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Very limited range of vocabulary, most verbs incorrect and many spelling mistakes"
+                                  ]
+                            },
+                            {
+                                  "label": "6 - 4",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "Adequate vocabulary, some incorrect verbs and agreements, and many spelling mistakes."
+                                  ]
+                            },
+                            {
+                                  "label": "10 -7",
+                                  "marks": [7,8,9,10],
+                                  "guidance": [
+                                        "Idiomatic Italian, good vocabulary, good grammatical accuracy and few spelling",
+                                        "mistakes."
+                                  ]
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Lower",
+                            "maxMarks": 5,
+                            "permittedMarks": [0,1,2,3,4,5],
+                            "bands": [],
+                            "contentCriteria": [
+                                  "content"
+                            ],
+                            "contentAtMost": 7,
+                            "rule": "In C1 and C2 where the marks awarded for content and communication are 7 or less, language will be marked out of 5."
+                      }
+                }
+          ],
+          "markingGuideNote": "Use the descriptors in Appendix 2"
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION C",
+          "title": "Writing",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Italian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task as the examination paper prints it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2010 Higher Level, pp.20-25 — © State Examinations Commission.",
+    id: "it-2010-hl-c-2", topicId: "italian-6-1", conceptId: "2-guided-composition-25-marks-using-the-ideas-li",
+    section: "C", questionRef: "2010 HL Section C Q2",
+    questionText: "2. Guided Composition\n(25 marks)\nUsing the ideas listed below describe, in Italian, how you and your friends helped your teacher.\nNormale giornata a scuola - tutti presenti in classe - l’insegnante si sente male all’improvviso - agire senza perdere tempo - chiamare ambulanza - corsa all’ospedale - tutto bene - complimenti e ringraziamenti.",
+    totalMarks: 25,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "2. Guided composition 25 marks",
+                "In C1 and C2 where the marks awarded for content and communication are 7 or less, language will be marked out of 5."
+          ],
+          "criteria": [
+                {
+                      "id": "content",
+                      "label": "Content and communication",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Candidates must not produce something learnt by heart and off the point. They do not need to",
+                            "use all the words or phrases given.",
+                            "Six points to be made 6 x 2 Marks",
+                            "3 marks for overall coherence",
+                            "Use the Descriptors in Appendix 2"
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Use the descriptors in Appendix 2"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "3 - 0",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Very limited range of vocabulary, most verbs incorrect and many spelling mistakes"
+                                  ]
+                            },
+                            {
+                                  "label": "6 - 4",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "Adequate vocabulary, some incorrect verbs and agreements, and many spelling mistakes."
+                                  ]
+                            },
+                            {
+                                  "label": "10 -7",
+                                  "marks": [7,8,9,10],
+                                  "guidance": [
+                                        "Idiomatic Italian, good vocabulary, good grammatical accuracy and few spelling",
+                                        "mistakes."
+                                  ]
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Lower",
+                            "maxMarks": 5,
+                            "permittedMarks": [0,1,2,3,4,5],
+                            "bands": [],
+                            "contentCriteria": [
+                                  "content"
+                            ],
+                            "contentAtMost": 7,
+                            "rule": "In C1 and C2 where the marks awarded for content and communication are 7 or less, language will be marked out of 5."
+                      }
+                }
+          ],
+          "markingGuideNote": "Use the descriptors in Appendix 2"
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION C",
+          "title": "Writing",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Italian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task as the examination paper prints it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2010 Higher Level, pp.20-25 — © State Examinations Commission.",
+    id: "it-2010-hl-c-3-a", topicId: "italian-6-2", conceptId: "3-formal-writing-choose-either-a-or-b-50-marks-a",
+    section: "C", questionRef: "2010 HL Section C Q3(a)",
+    questionText: "3. Formal Writing.\nChoose either (a) or (b).\n(50 marks)\n(a)\nDurante l’estate volete fare un po’ di volontariato in Italia e avete trovato questo annuncio su un giornale italiano. Scrivete a Volontaribologna dando la vostra disponibilità. Fate riferimento ai requisiti richiesti ed indicate il tipo di attività che preferite tra quelle menzionate nei “Percorsi per i volontari”.\nVolontariato per ragazzi dai 15 ai 18 anni Possibilità di partecipare alle attività di un’associazione di volontariato di Bologna per un periodo da una a quattro settimane dal 19 luglio al 13 settembre 2010.\nRequisiti indispensabili: intraprendenza e voglia di rendersi utili.\nI percorsi per i volontari: i giovani aspiranti volontari potranno scegliere tra diversi percorsi: educazione, assistenza, ecologia e tutela dei diritti.\nChi è dotato di uno spirito organizzativo potrà occuparsi della preparazione degli eventi e feste multiculturali in paese e città.\nChi invece ama gli animali, potrà dedicarsi alla cura di cani e gatti abbandonati - che in estate sono sempre più numerosi.\nScrivete a VOLONTARIBOLOGNA (Via Scipione Dal Piombo, 4 – 40139 Bologna).\nwww.volontaribologna.it OR/NÓ",
+    totalMarks: 50,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "Formal writing 50 marks",
+                "In C3 where the marks awarded for content and communication are 12 or less, language will be marked out of 7"
+          ],
+          "criteria": [
+                {
+                      "id": "format",
+                      "label": "Format",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Register and appropriate greeting and ending (F) 10 marks"
+                      ]
+                },
+                {
+                      "id": "content",
+                      "label": "Content and communication",
+                      "maxMarks": 25,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25],
+                      "guidance": [
+                            "• Correct register and appropriate greeting and ending are required for full marks. (Date",
+                            "and address are required for letter.)",
+                            "• Candidates are expected to make relevant points.",
+                            "• Each point should be expanded and developed. For full marks, candidates should",
+                            "write at least two or three sentences for each point.",
+                            "(Some possible examples for letter/e-mail)",
+                            "Greeting /Ending: Egregio Direttore, Spettabile Direzione, Gentile Signora etc.",
+                            "In attesa di una Sua/Vostra risposta , invio distinti saluti",
+                            "Letter (a)",
+                            "The following points to be covered",
+                            "• Introduction",
+                            "• Brief personal profile",
+                            "• Availability",
+                            "• Preferred area of work",
+                            "• Experience/reasons for being a suitable for the job"
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Use the descriptors in Appendix 2"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "5 - 0",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Inappropriate/irrelevant vocabulary, most verbs incorrect, many spelling mistakes."
+                                  ]
+                            },
+                            {
+                                  "label": "10 - 6",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate vocabulary, some incorrect verbs and agreements, and some spelling mistakes."
+                                  ]
+                            },
+                            {
+                                  "label": "15 – 11",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Correct topic related vocabulary, most verbs correct and few spelling mistakes."
+                                  ]
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Lower",
+                            "maxMarks": 7,
+                            "permittedMarks": [0,1,2,3,4,5,6,7],
+                            "bands": [],
+                            "contentCriteria": [
+                                  "content"
+                            ],
+                            "contentAtMost": 12,
+                            "rule": "In C3 where the marks awarded for content and communication are 12 or less, language will be marked out of 7"
+                      }
+                }
+          ],
+          "markingGuideNote": "Use the descriptors in Appendix 2"
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION C",
+          "title": "Writing",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Italian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task as the examination paper prints it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2010 Higher Level, pp.20-25 — © State Examinations Commission.",
+    id: "it-2010-hl-c-3-b", topicId: "italian-6-2", conceptId: "3-formal-writing-choose-either-a-or-b-50-marks-b",
+    section: "C", questionRef: "2010 HL Section C Q3(b)",
+    questionText: "3. Formal Writing.\nChoose either (a) or (b).\n(50 marks)\n(b)\nUn vostro vicino di casa è tornato dopo una settimana di vacanza a Camogli. Il vicino non è rimasto soddisfatto dell’accoglienza nell’albergo e vi chiede di scrivere una lettera di reclamo da parte sua all’albergo Il Molo, Via Mazzini 12, 16032 Camogli (Genova); e-mail: direzione@ilmolo.it. Scrivete al direttore spiegando i motivi per cui il vostro vicino non è rimasto soddisfatto e chiedendo quali sono le intenzioni dell’albergo in proposito.",
+    totalMarks: 50,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "Formal writing 50 marks",
+                "In C3 where the marks awarded for content and communication are 12 or less, language will be marked out of 7"
+          ],
+          "criteria": [
+                {
+                      "id": "format",
+                      "label": "Format",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Register and appropriate greeting and ending (F) 10 marks"
+                      ]
+                },
+                {
+                      "id": "content",
+                      "label": "Content and communication",
+                      "maxMarks": 25,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25],
+                      "guidance": [
+                            "• Correct register and appropriate greeting and ending are required for full marks. (Date",
+                            "and address are required for letter.)",
+                            "• Candidates are expected to make relevant points.",
+                            "• Each point should be expanded and developed. For full marks, candidates should",
+                            "write at least two or three sentences for each point.",
+                            "(Some possible examples for letter/e-mail)",
+                            "Greeting /Ending: Egregio Direttore, Spettabile Direzione, Gentile Signora etc.",
+                            "In attesa di una Sua/Vostra risposta , invio distinti saluti",
+                            "Letter (b)",
+                            "The following points to be covered",
+                            "• Introduction",
+                            "• Reason for writing",
+                            "(Possible points to be mentioned)",
+                            "• Accommodation",
+                            "• Food",
+                            "• Service",
+                            "• Cleanliness",
+                            "• Noise",
+                            "• Price",
+                            "• Lack of facilities etc."
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Use the descriptors in Appendix 2"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "5 - 0",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "Inappropriate/irrelevant vocabulary, most verbs incorrect, many spelling mistakes."
+                                  ]
+                            },
+                            {
+                                  "label": "10 - 6",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Adequate vocabulary, some incorrect verbs and agreements, and some spelling mistakes."
+                                  ]
+                            },
+                            {
+                                  "label": "15 – 11",
+                                  "marks": [11,12,13,14,15],
+                                  "guidance": [
+                                        "Correct topic related vocabulary, most verbs correct and few spelling mistakes."
+                                  ]
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Lower",
+                            "maxMarks": 7,
+                            "permittedMarks": [0,1,2,3,4,5,6,7],
+                            "bands": [],
+                            "contentCriteria": [
+                                  "content"
+                            ],
+                            "contentAtMost": 12,
+                            "rule": "In C3 where the marks awarded for content and communication are 12 or less, language will be marked out of 7"
+                      }
+                }
+          ],
+          "markingGuideNote": "Use the descriptors in Appendix 2"
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION C",
+          "title": "Writing",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Italian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task as the examination paper prints it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2010 Higher Level, p.23 — © State Examinations Commission.",
+    id: "it-2010-hl-b3a-1", topicId: "italian-5-2", conceptId: "discuss-how-michele-amitrano-fits-into-his-circl",
+    section: "B", questionRef: "2010 HL Section B3A Q1",
+    questionText: "Discuss how Michele Amitrano fits into his circle of friends and how he differs from them at the same time. Accurate references to the novel are expected in support of the points you make.",
+    totalMarks: 60,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "B 3 Essay on prescribed text",
+                "Mark according to the descriptors in Appendix 1, bearing in mind:"
+          ],
+          "criteria": [
+                {
+                      "id": "essay",
+                      "label": "Essay",
+                      "maxMarks": 60,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
+                      "guidance": [
+                            "GRADE A - TOP (51 - 60 marks)",
+                            "Answers the question fully",
+                            "Demonstrates very good knowledge of text as a whole",
+                            "Makes accurate references to text in support of all points made",
+                            "Little or no irrelevant material",
+                            "GRADE B (42 - 50 marks)",
+                            "Answers the question reasonably well/most points covered",
+                            "Demonstrates good knowledge of text as a whole",
+                            "Makes a few references to the text",
+                            "Some irrelevant material",
+                            "GRADE C - MIDDLE (33 - 41 marks)",
+                            "Answer not always very clear",
+                            "Demonstrates some knowledge of text as a whole",
+                            "Makes some references to the text, but they may be vague or inaccurate",
+                            "Some irrelevant material",
+                            "GRADE D (24 – 32 marks)",
+                            "Argumentation unclear",
+                            "Some knowledge of text",
+                            "Shows little or no knowledge of the text as a whole",
+                            "Does not really answer the question",
+                            "Makes little reference to the text",
+                            "A lot of irrelevant material",
+                            "Much repetition",
+                            "GRADE E/F - BOTTOM (6 - 23 marks)",
+                            "Shows almost no knowledge of text",
+                            "Does not answer the question at all",
+                            "No reference to the text",
+                            "All irrelevant material"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Mark according to the descriptors in Appendix 1, bearing in mind:"
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION C",
+          "title": "Writing",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Italian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task as the examination paper prints it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2010 Higher Level, p.23 — © State Examinations Commission.",
+    id: "it-2010-hl-b3a-2", topicId: "italian-5-2", conceptId: "what-kind-of-society-does-ammaniti-portray-in-io",
+    section: "B", questionRef: "2010 HL Section B3A Q2",
+    questionText: "What kind of society does Ammaniti portray in Io non ho paura? Accurate references to the novel are expected in support of the points you make.",
+    totalMarks: 60,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "B 3 Essay on prescribed text",
+                "Mark according to the descriptors in Appendix 1, bearing in mind:"
+          ],
+          "criteria": [
+                {
+                      "id": "essay",
+                      "label": "Essay",
+                      "maxMarks": 60,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
+                      "guidance": [
+                            "GRADE A - TOP (51 - 60 marks)",
+                            "Answers the question fully",
+                            "Demonstrates very good knowledge of text as a whole",
+                            "Makes accurate references to text in support of all points made",
+                            "Little or no irrelevant material",
+                            "GRADE B (42 - 50 marks)",
+                            "Answers the question reasonably well/most points covered",
+                            "Demonstrates good knowledge of text as a whole",
+                            "Makes a few references to the text",
+                            "Some irrelevant material",
+                            "GRADE C - MIDDLE (33 - 41 marks)",
+                            "Answer not always very clear",
+                            "Demonstrates some knowledge of text as a whole",
+                            "Makes some references to the text, but they may be vague or inaccurate",
+                            "Some irrelevant material",
+                            "GRADE D (24 – 32 marks)",
+                            "Argumentation unclear",
+                            "Some knowledge of text",
+                            "Shows little or no knowledge of the text as a whole",
+                            "Does not really answer the question",
+                            "Makes little reference to the text",
+                            "A lot of irrelevant material",
+                            "Much repetition",
+                            "GRADE E/F - BOTTOM (6 - 23 marks)",
+                            "Shows almost no knowledge of text",
+                            "Does not answer the question at all",
+                            "No reference to the text",
+                            "All irrelevant material"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Mark according to the descriptors in Appendix 1, bearing in mind:"
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION C",
+          "title": "Writing",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Italian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task as the examination paper prints it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2010 Higher Level, p.23 — © State Examinations Commission.",
+    id: "it-2010-hl-b3b-1", topicId: "italian-5-2", conceptId: "discuss-the-view-that-una-bambina-e-basta-is-abo",
+    section: "B", questionRef: "2010 HL Section B3B Q1",
+    questionText: "Discuss the view that Una bambina e basta is about a mother’s efforts to protect her daughter’s life and identity. Accurate references to the novel are expected in support of the points you make.",
+    totalMarks: 60,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "B 3 Essay on prescribed text",
+                "Mark according to the descriptors in Appendix 1, bearing in mind:"
+          ],
+          "criteria": [
+                {
+                      "id": "essay",
+                      "label": "Essay",
+                      "maxMarks": 60,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
+                      "guidance": [
+                            "GRADE A - TOP (51 - 60 marks)",
+                            "Answers the question fully",
+                            "Demonstrates very good knowledge of text as a whole",
+                            "Makes accurate references to text in support of all points made",
+                            "Little or no irrelevant material",
+                            "GRADE B (42 - 50 marks)",
+                            "Answers the question reasonably well/most points covered",
+                            "Demonstrates good knowledge of text as a whole",
+                            "Makes a few references to the text",
+                            "Some irrelevant material",
+                            "GRADE C - MIDDLE (33 - 41 marks)",
+                            "Answer not always very clear",
+                            "Demonstrates some knowledge of text as a whole",
+                            "Makes some references to the text, but they may be vague or inaccurate",
+                            "Some irrelevant material",
+                            "GRADE D (24 – 32 marks)",
+                            "Argumentation unclear",
+                            "Some knowledge of text",
+                            "Shows little or no knowledge of the text as a whole",
+                            "Does not really answer the question",
+                            "Makes little reference to the text",
+                            "A lot of irrelevant material",
+                            "Much repetition",
+                            "GRADE E/F - BOTTOM (6 - 23 marks)",
+                            "Shows almost no knowledge of text",
+                            "Does not answer the question at all",
+                            "No reference to the text",
+                            "All irrelevant material"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Mark according to the descriptors in Appendix 1, bearing in mind:"
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION C",
+          "title": "Writing",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Italian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task as the examination paper prints it."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2010, level: "higher",
+    paperFileid: "LC013ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Italian 2010 Higher Level, p.23 — © State Examinations Commission.",
+    id: "it-2010-hl-b3b-2", topicId: "italian-5-2", conceptId: "in-una-bambina-e-basta-how-significant-is-the-ti",
+    section: "B", questionRef: "2010 HL Section B3B Q2",
+    questionText: "In Una bambina e basta how significant is the title in relation to the development of the story? Accurate references to the novel are expected in support of the points you make.",
+    totalMarks: 60,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "B 3 Essay on prescribed text",
+                "Mark according to the descriptors in Appendix 1, bearing in mind:"
+          ],
+          "criteria": [
+                {
+                      "id": "essay",
+                      "label": "Essay",
+                      "maxMarks": 60,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60],
+                      "guidance": [
+                            "GRADE A - TOP (51 - 60 marks)",
+                            "Answers the question fully",
+                            "Demonstrates very good knowledge of text as a whole",
+                            "Makes accurate references to text in support of all points made",
+                            "Little or no irrelevant material",
+                            "GRADE B (42 - 50 marks)",
+                            "Answers the question reasonably well/most points covered",
+                            "Demonstrates good knowledge of text as a whole",
+                            "Makes a few references to the text",
+                            "Some irrelevant material",
+                            "GRADE C - MIDDLE (33 - 41 marks)",
+                            "Answer not always very clear",
+                            "Demonstrates some knowledge of text as a whole",
+                            "Makes some references to the text, but they may be vague or inaccurate",
+                            "Some irrelevant material",
+                            "GRADE D (24 – 32 marks)",
+                            "Argumentation unclear",
+                            "Some knowledge of text",
+                            "Shows little or no knowledge of the text as a whole",
+                            "Does not really answer the question",
+                            "Makes little reference to the text",
+                            "A lot of irrelevant material",
+                            "Much repetition",
+                            "GRADE E/F - BOTTOM (6 - 23 marks)",
+                            "Shows almost no knowledge of text",
+                            "Does not answer the question at all",
+                            "No reference to the text",
+                            "All irrelevant material"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Mark according to the descriptors in Appendix 1, bearing in mind:"
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "SECTION C",
+          "title": "Writing",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Italian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task as the examination paper prints it."
+    },
+  } as SecCard,
 ];
