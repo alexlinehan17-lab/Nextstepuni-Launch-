@@ -1,0 +1,61 @@
+{
+  "at": "2026-11-29T23:51:38.860532+00:00",
+  "sittings": 33,
+  "sourceAsks": 1496,
+  "sourcePdfHashesVerified": 99,
+  "recordedWholePaperPageRangesVerified": 99,
+  "taskFields": [
+    "id",
+    "subjectId",
+    "year",
+    "level",
+    "conceptId",
+    "questionRef",
+    "questionText",
+    "totalMarks",
+    "paperFileid"
+  ],
+  "results": {
+    "base-main": {
+      "countedAsks": 1496,
+      "coveredAsks": 1482,
+      "openAsks": 14,
+      "gapCards": 14
+    },
+    "batch6": {
+      "countedAsks": 1496,
+      "coveredAsks": 1482,
+      "openAsks": 14,
+      "gapCards": 14
+    },
+    "batch7": {
+      "countedAsks": 1496,
+      "coveredAsks": 1482,
+      "openAsks": 14,
+      "gapCards": 14
+    },
+    "batch8": {
+      "countedAsks": 1496,
+      "coveredAsks": 1489,
+      "openAsks": 7,
+      "gapCards": 7
+    },
+    "batch9": {
+      "countedAsks": 1496,
+      "coveredAsks": 1489,
+      "openAsks": 7,
+      "gapCards": 7
+    },
+    "prospective-union": {
+      "countedAsks": 1496,
+      "coveredAsks": 1496,
+      "openAsks": 0,
+      "gapCards": 0
+    }
+  },
+  "additionalNegativeProbesCaught": 17,
+  "newReadingClaimed": false,
+  "applicationChanged": false,
+  "wholeSubjectCompletion": false,
+  "extraGapVersusPrevious13TaskReport": "This full-scope index also requires the separately source-verified 2010 Higher guided-writing font correction. Earlier split-only comparisons used the original text for branches without that correction."
+}

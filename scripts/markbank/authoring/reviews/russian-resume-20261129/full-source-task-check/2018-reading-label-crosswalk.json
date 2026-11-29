@@ -1,0 +1,266 @@
+[
+  {
+    "id": "ru-2018-hl-c1-1-i",
+    "cardSection": "C1",
+    "readingLabel": "RC",
+    "sourceQuote": "What happy event marks the beginning of this story? Give one detail. (Section 1)",
+    "questionPages": [
+      3
+    ],
+    "matchedPages": [
+      3
+    ]
+  },
+  {
+    "id": "ru-2018-hl-c1-1-ii",
+    "cardSection": "C1",
+    "readingLabel": "RC",
+    "sourceQuote": "What decision did Victor take at a very young age? Give one detail. (Section 1)",
+    "questionPages": [
+      3
+    ],
+    "matchedPages": [
+      3
+    ]
+  },
+  {
+    "id": "ru-2018-hl-c1-1-iii",
+    "cardSection": "C1",
+    "readingLabel": "RC",
+    "sourceQuote": "Who and what influenced Victor’s decision? Give three details. (Section 1)",
+    "questionPages": [
+      3
+    ],
+    "matchedPages": [
+      3
+    ]
+  },
+  {
+    "id": "ru-2018-hl-c1-2-i",
+    "cardSection": "C1",
+    "readingLabel": "RC",
+    "sourceQuote": "Give three details about Victor’s time at school. (Section 2)",
+    "questionPages": [
+      3
+    ],
+    "matchedPages": [
+      3
+    ]
+  },
+  {
+    "id": "ru-2018-hl-c1-2-ii",
+    "cardSection": "C1",
+    "readingLabel": "RC",
+    "sourceQuote": "Give two details about Victor’s military service. (Section 2)",
+    "questionPages": [
+      4
+    ],
+    "matchedPages": [
+      4
+    ]
+  },
+  {
+    "id": "ru-2018-hl-c1-3-i",
+    "cardSection": "C1",
+    "readingLabel": "RC",
+    "sourceQuote": "Give two details about Victor’s last day in the army. (Section 3)",
+    "questionPages": [
+      4
+    ],
+    "matchedPages": [
+      4
+    ]
+  },
+  {
+    "id": "ru-2018-hl-c1-3-ii",
+    "cardSection": "C1",
+    "readingLabel": "RC",
+    "sourceQuote": "Give three details about the day of his return home. (Section 3)",
+    "questionPages": [
+      4
+    ],
+    "matchedPages": [
+      4
+    ]
+  },
+  {
+    "id": "ru-2018-hl-c1-4-i",
+    "cardSection": "C1",
+    "readingLabel": "RC",
+    "sourceQuote": "Give four details about what Anna believes military service gives young men. (Section 4)",
+    "questionPages": [
+      4
+    ],
+    "matchedPages": [
+      4
+    ]
+  },
+  {
+    "id": "ru-2018-hl-c1-4-ii",
+    "cardSection": "C1",
+    "readingLabel": "RC",
+    "sourceQuote": "What change did Anna notice in her brother on his return? Give one detail. (Section 4)",
+    "questionPages": [
+      4
+    ],
+    "matchedPages": [
+      4
+    ]
+  },
+  {
+    "id": "ru-2018-hl-c2-1",
+    "cardSection": "C2",
+    "readingLabel": "SUMMARY",
+    "sourceQuote": "Give four details about how Ilya’s career began.",
+    "questionPages": [
+      6
+    ],
+    "matchedPages": [
+      6
+    ]
+  },
+  {
+    "id": "ru-2018-hl-c2-2",
+    "cardSection": "C2",
+    "readingLabel": "SUMMARY",
+    "sourceQuote": "Give four details about how Ilya describes his music and the importance of music in his life.",
+    "questionPages": [
+      7
+    ],
+    "matchedPages": [
+      7
+    ]
+  },
+  {
+    "id": "ru-2018-hl-c2-3",
+    "cardSection": "C2",
+    "readingLabel": "SUMMARY",
+    "sourceQuote": "Give four details about Ilya’s musical career.",
+    "questionPages": [
+      8
+    ],
+    "matchedPages": [
+      8
+    ]
+  },
+  {
+    "id": "ru-2018-hl-c2-4",
+    "cardSection": "C2",
+    "readingLabel": "SUMMARY",
+    "sourceQuote": "Give four details about what Ilya is working on at present and what his fans can look forward to in the future?",
+    "questionPages": [
+      9
+    ],
+    "matchedPages": [
+      9
+    ]
+  },
+  {
+    "id": "ru-2018-ol-cd-1-i",
+    "cardSection": "CD",
+    "readingLabel": "RC",
+    "sourceQuote": "Where is the school located? Give one detail.",
+    "questionPages": [
+      12
+    ],
+    "matchedPages": [
+      12
+    ]
+  },
+  {
+    "id": "ru-2018-ol-cd-1-ii",
+    "cardSection": "CD",
+    "readingLabel": "RC",
+    "sourceQuote": "What facilities are available in the school? Give three details.",
+    "questionPages": [
+      12
+    ],
+    "matchedPages": [
+      12
+    ]
+  },
+  {
+    "id": "ru-2018-ol-cd-1-iii",
+    "cardSection": "CD",
+    "readingLabel": "RC",
+    "sourceQuote": "What afternoon activities are available? Give one detail.",
+    "questionPages": [
+      12
+    ],
+    "matchedPages": [
+      12
+    ]
+  },
+  {
+    "id": "ru-2018-ol-cd-1-iv",
+    "cardSection": "CD",
+    "readingLabel": "RC",
+    "sourceQuote": "When does Katya attend classes? Give one detail.",
+    "questionPages": [
+      12
+    ],
+    "matchedPages": [
+      12
+    ]
+  },
+  {
+    "id": "ru-2018-ol-cd-2-i",
+    "cardSection": "CD",
+    "readingLabel": "RC",
+    "sourceQuote": "Give two details about the house in which Katya is living?",
+    "questionPages": [
+      12
+    ],
+    "matchedPages": [
+      12
+    ]
+  },
+  {
+    "id": "ru-2018-ol-cd-2-ii",
+    "cardSection": "CD",
+    "readingLabel": "RC",
+    "sourceQuote": "Give three details about the benefits of living in a family?",
+    "questionPages": [
+      13
+    ],
+    "matchedPages": [
+      13
+    ]
+  },
+  {
+    "id": "ru-2018-ol-cd-3",
+    "cardSection": "CD",
+    "readingLabel": "RC",
+    "sourceQuote": "Give five details about Katya’s host family.",
+    "questionPages": [
+      13
+    ],
+    "matchedPages": [
+      13
+    ]
+  },
+  {
+    "id": "ru-2018-ol-cd-4-i",
+    "cardSection": "CD",
+    "readingLabel": "RC",
+    "sourceQuote": "Give two details about Katya’s room.",
+    "questionPages": [
+      13
+    ],
+    "matchedPages": [
+      13
+    ]
+  },
+  {
+    "id": "ru-2018-ol-cd-4-ii",
+    "cardSection": "CD",
+    "readingLabel": "RC",
+    "sourceQuote": "Katya had a lovely surprise while she was staying in Ireland. Give two details.",
+    "questionPages": [
+      13
+    ],
+    "matchedPages": [
+      13
+    ]
+  }
+]

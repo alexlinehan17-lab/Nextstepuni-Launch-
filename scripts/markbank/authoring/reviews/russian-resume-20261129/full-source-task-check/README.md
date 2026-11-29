@@ -1,0 +1,11 @@
+The full Russian task index accounts for 1,496 asks across all 33 documented English/bilingual sittings. Its expected task forms come from the frozen 19 November reviewed candidate, with the single separately source-verified guided-writing font amendment. Paper-reading counts are separate inputs: seventeen November 29 records and sixteen earlier records, with complete recorded page ranges and all 99 saved PDF hashes verified. Twenty-two 2018 task quotes also verify the explicit reading-label crosswalk; no live ID, concept or heading is renamed.
+
+The check covers exact identity, year, level, concept, question reference, question text, total marks and paper-file route. The real app exports are captured at fixed commits in the sibling source-task-check/submitted-final-batches packet, including all dependency hashes. Main at a7ff7d6b1 matches 1,482 of 1,496 expected task forms. Fourteen differ: ten missing separate cards, three retained combined forms, and one guided-writing font correction. The earlier thirteen-gap report deliberately compared split forms without requiring that last correction.
+
+The read-only combined projection of #446, #447, #451 and #452 matches all 1,496 asks across 1,495 cards, with zero open task forms, duplicates or orphans. The 2015 Higher shared listening award explains the one-card/two-ask difference. This projection is not a merged export or a live completion result.
+
+All seventeen additional negative probes are caught: one removed task in each earlier sitting, plus undoing the exact font correction. The original 559 deletion and eleven field/duplicate/orphan probes remain in the sibling source-task-check packet.
+
+This does not establish answer accuracy, working numeric scoring, heading correctness, visible navigation, hosted recordings or production release. Those checks remain separate. The current shared confidence-only treatment and missing canonical same-heading question-to-card link remain open with the coordinator.
+
+Re-run run.py through the plans folder tools/heavy.sh, optionally passing an app checkout as its first argument. Keep this packet beside earlier-reading-evidence and source-task-check; the app checkout must have the saved original PDFs and the source reading records. Frozen inputs are included here.

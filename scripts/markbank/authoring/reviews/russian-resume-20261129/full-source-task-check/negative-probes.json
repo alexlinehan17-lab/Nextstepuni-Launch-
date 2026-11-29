@@ -1,0 +1,87 @@
+[
+  {
+    "kind": "remove-earlier-sitting-task",
+    "id": "ru-2017-ol-ir1-i",
+    "caught": true
+  },
+  {
+    "kind": "remove-earlier-sitting-task",
+    "id": "ru-2019-hl-c1-1",
+    "caught": true
+  },
+  {
+    "kind": "remove-earlier-sitting-task",
+    "id": "ru-2019-ol-ir1-1",
+    "caught": true
+  },
+  {
+    "kind": "remove-earlier-sitting-task",
+    "id": "ru-2020-hl-c1-1-i",
+    "caught": true
+  },
+  {
+    "kind": "remove-earlier-sitting-task",
+    "id": "ru-2021-hl-c1-1-i",
+    "caught": true
+  },
+  {
+    "kind": "remove-earlier-sitting-task",
+    "id": "ru-2021-ol-ir1-i",
+    "caught": true
+  },
+  {
+    "kind": "remove-earlier-sitting-task",
+    "id": "ru-2022-hl-c1-1-i",
+    "caught": true
+  },
+  {
+    "kind": "remove-earlier-sitting-task",
+    "id": "ru-2022-ol-ir1-1",
+    "caught": true
+  },
+  {
+    "kind": "remove-earlier-sitting-task",
+    "id": "ru-2023-hl-c1-1-i",
+    "caught": true
+  },
+  {
+    "kind": "remove-earlier-sitting-task",
+    "id": "ru-2023-ol-ir1-1",
+    "caught": true
+  },
+  {
+    "kind": "remove-earlier-sitting-task",
+    "id": "ru-2024-hl-c1-1-i",
+    "caught": true
+  },
+  {
+    "kind": "remove-earlier-sitting-task",
+    "id": "ru-2024-ol-ir1-1-i",
+    "caught": true
+  },
+  {
+    "kind": "remove-earlier-sitting-task",
+    "id": "ru-2025-hl-c1-1-i",
+    "caught": true
+  },
+  {
+    "kind": "remove-earlier-sitting-task",
+    "id": "ru-2025-ol-ir1-1-i",
+    "caught": true
+  },
+  {
+    "kind": "remove-earlier-sitting-task",
+    "id": "ru-2026-hl-c1-1-i",
+    "caught": true
+  },
+  {
+    "kind": "remove-earlier-sitting-task",
+    "id": "ru-2026-ol-ir1-1-i",
+    "caught": true
+  },
+  {
+    "kind": "undo-reviewed-font-correction",
+    "id": "ru-2010-hl-gw",
+    "caught": true
+  }
+]
