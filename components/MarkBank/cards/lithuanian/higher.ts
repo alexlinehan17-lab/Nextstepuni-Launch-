@@ -153,6 +153,182 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2010 Higher Level — © State Examinations Commission.",
+    id: "lt-2010-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kokias-grupes-suskilusi-visuomene-kokias-idejas",
+    section: "U1", questionRef: "2010 HL Section I Q2",
+    questionText: "Į kokias grupes suskilusi visuomenė? Kokias idėjas jos gina?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Visuomenė suskilusi į dvi dalis: vieni mano, kad „Krantinės arka“ yra „negraži, bjauroja miestą, yra paprasčiausias vamzdis, kainavo per daug“, o kiti „pamėgo vamzdį ir ėmė jį ginti“.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2010 Higher Level — © State Examinations Commission.",
+    id: "lt-2010-hl-i-3", topicId: "lithuanian-2-0", conceptId: "vamzdis-duoda-musu-paima-kaip-autoriaus",
+    section: "U1", questionRef: "2010 HL Section I Q3",
+    questionText: "„Vamzdis duoda ir iš mūsų paima“. Kaip, autoriaus nuomone, jis tai atlieka?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "„Vamzdis duoda (tiekia dujas, vandenį, šilumą) ir iš mūsų paima tai, ko nebenorime (išmatas, atliekas, organines ir neorganines). Paprastai jis visa tai daro slapta, lygiai kaip ir mus valdantys mechanizmai – duodantys ir imantys – jie yra paslėpti.“", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2010 Higher Level — © State Examinations Commission.",
+    id: "lt-2010-hl-i-4", topicId: "lithuanian-2-0", conceptId: "autorius-mano-kad-vamzdis-provokacija",
+    section: "U1", questionRef: "2010 HL Section I Q4",
+    questionText: "Kodėl autorius mano, kad vamzdis yra provokacija?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Nes jis suskaldė visuomenę, sukėlė diskusijas, ginčus, išprovokavo neigiamus jausmus ir reakcijas, vamzdis nėra tradicinis menas, jis yra kitoks.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2010 Higher Level — © State Examinations Commission.",
+    id: "lt-2010-hl-i-5", topicId: "lithuanian-2-0", conceptId: "pagal-autoriu-reikia-issaugoti-vlado-urbanaviciaus",
+    section: "U1", questionRef: "2010 HL Section I Q5",
+    questionText: "Kodėl pagal autorių reikia išsaugoti Vlado Urbanavičiaus „Krantinės arką“? Kokie yra 3 argumentai, kuriuos jūs labiausiai palaikote? Paaiškinkite kodėl?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Nes, jo nuomone, „Krantinės arka“ yra meno kūrinys, net jei jis yra netradicinis, nesuprantamas, negražus ir baisus kai kuriems žmonėms, ir padarytas iš surūdijusių vamzdžių. „Krantinės arka“ yra „meno kūrinys, sujungiantis tai, kas negražu, tarsi neegzistuoja ir gąsdina, su tuo, kas šventa ir gražu, ir taip sutrikdantis įsitikinimų banalybes ir įprastą mąstymą (ar nemąstymą) apie meną, visuomenę, miestą, peizažą, vertybes ir daugelį kitų dalykų“.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "„Tai yra daugiasluoksnė metafora. Vamzdis duoda (tiekia dujas, vandenį, šilumą) ir iš mūsų paima tai, ko nebenorime (išmatas, atliekas, organines ir neorganines). Paprastai jis visa tai daro slapta, lygiai kaip ir mus valdantys mechanizmai – duodantys ir imantys – jie yra paslėpti. Pats nesusireikšmindamas, išnykdamas, vamzdis, kaip ir upė, prie kurios stovi, yra jungtis – tik jungtis – tarp duodančio ir imančio, geidžiamo ir nereikalingo, tavęs ir manęs, dangaus ir pragaro, gyvenimo ir mirties.“", marks: null },
+    { id: "r-3", kind: "point", verbatim: "„Šis vamzdis primena ir tai, dėl ko nesutariama visame pasaulyje – žemei (ne)gresiančią ekologinę katastrofą, kuriai sudarome sąlygas plėtotis, saugiai paslėpdami vamzdžius ir jais nutekančius kenksmingus savo veiklos produktus, išstumdami juos iš savo sąmonės, nes jie negražūs, nes mes norime matyti tik tai, kas gražu ir naudinga.“", marks: null },
+    { id: "r-4", kind: "point", verbatim: "„Tas vamzdis – tai arka. Tai svarbu, nes arka yra mitinis statinys – čia pakaks prisiminti Triumfo ir Nojaus arkas. Be to, tai yra struktūra, panaikinanti ir paskirstanti tempimo jėgas, sukurianti priešybių pusiausvyrą ir taip leidžianti aprėpti erdvę.“", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2010 Higher Level — © State Examinations Commission.",
+    id: "lt-2010-hl-i-6", topicId: "lithuanian-2-0", conceptId: "meno-teikiama-nauda-priklauso-nuo-pastangos",
+    section: "U1", questionRef: "2010 HL Section I Q6",
+    questionText: "„Meno teikiama nauda priklauso nuo pastangos jį suprasti dydžio“. Paaiškinkite ir pakomentuokite šį sakinį savais žodžiais.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Ši citata galbūt reiškia, kad mes labiau įvertinsime meną ir jis turės daugiau reikšmės, jei pabandysime jį suprasti, įdėsime daugiau pastangų.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2010 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2010 Higher Level — © State Examinations Commission.",
+    id: "lt-2010-hl-ii", topicId: "lithuanian-2-2", conceptId: "pakomentuokite-sia-istrauka-savo-teiginius-argumentuokite",
+    section: "II", questionRef: "2010 HL Section II",
+    questionText: "Pakomentuokite šią ištrauką. Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių) „Menas turi būti transgresyvus, nes gyvenimas nėra tik malonumas“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Menas turi būti šokiruojantis, netradicinis, atspindėti gyvenimo realybę „Pasipiktinimas ar pasišlykštėjimas žiūrint į tam tikrus meno kūrinius yra svarbus jų suvokimo elementas“. Transgresyvus, kuris pažeidžia normą, teisę, komandą, kuris peržengia nustatytas ribas (teisės, tvarkos ir kt.)", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama i šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbine raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiauda-mas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2010 Higher Level — © State Examinations Commission.",
+    id: "lt-2010-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "mes-norime-matyti-tik-tai-kas",
+    section: "III", questionRef: "2010 HL Section III Q1",
+    stem: "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių).",
+    questionText: "„Mes norime matyti tik tai, kas gražu ir naudinga“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama i šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbine raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiauda-mas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2010 Higher Level — © State Examinations Commission.",
+    id: "lt-2010-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "vienas-zmogus-nera-sala-jis",
+    section: "III", questionRef: "2010 HL Section III Q2",
+    stem: "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių).",
+    questionText: "Nė vienas žmogus nėra sala, jis – dalis…",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antros ir trečios dalies atsakymus bus atsižvelgiama i šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbine raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiauda-mas perteikti savo mintis ir nuomone. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2011, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2011 Higher Level — © State Examinations Commission.",
