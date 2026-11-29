@@ -132,19 +132,22 @@
 .ss-timer-content .ss-prompt-countdown { background: var(--outline-soft); }
 .ss-room-coaching .ss-timer-main { padding-bottom: var(--space-6); }
 
-/* a laptop: the phone room with more room; it still fills the window */
+/* a laptop: the phone room with more room; it still fills the window. The subject, clock, Pause and the
+   notify line (with the Put it into practice card when it is up) are one group, centred in the height
+   between the bar and the Rule: "This timer should be centred" (owner, 28 Nov 2026). */
 @media (min-width: 768px) {
   .ss-timer-content:is(.ss-room-ink, .ss-room-layers) { padding: 0 28px 28px; }
   .ss-room-barwrap { margin: 0; }
   .ss-room-bar .ui-bar-row { height: 64px; }
-  .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-timer-main { flex: 0 0 auto; justify-content: flex-start; padding: 18px 0 0; }
+  .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-timer-main { flex: 0 0 auto; justify-content: flex-start; margin: auto 0; padding: 18px 0 0; }
+  .ss-timer-content.ss-room-coaching .ss-timer-main { margin-bottom: 0; }
   .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-timer-subject { font-size: 28px; line-height: 32px; }
   .ss-timer-content:is(.ss-room-ink, .ss-room-layers, .ss-room-coaching) .ss-timer-digits { margin: 12px 0 8px; font-size: 128px; line-height: 128px; }
   .ss-timer-content .ss-timer-actions { margin-top: 18px; }
   .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-notify { max-width: 640px; margin-top: 20px; }
   .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-notify-actions { flex-wrap: nowrap; }
-  .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-coaching { margin: 18px auto 0; box-shadow: none; }
-  .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-timer-footer { max-width: 640px; margin: auto auto 0; padding-top: 18px; }
+  .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-coaching { margin: 18px auto auto; box-shadow: none; }
+  .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-timer-footer { max-width: 640px; margin: 0 auto; padding-top: 18px; }
 }
 
 /* ── Pause: the block centred between the bar and Back to study ── */
