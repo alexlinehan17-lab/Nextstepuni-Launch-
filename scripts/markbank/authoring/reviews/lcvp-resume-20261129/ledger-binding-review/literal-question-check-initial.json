@@ -1,0 +1,114 @@
+{
+  "candidateSha256": "f5c9b696d28c79df2176dbe317c771df5a0f929a82eb769d5374d2053e27e1c9",
+  "checked": 183,
+  "matching": 170,
+  "needsInspection": [
+    {
+      "id": "lcvp-2010-cl-c3a",
+      "sitting": "2010-main",
+      "pages": [
+        20
+      ],
+      "question": "Explain the three underlined words.\n\nCV"
+    },
+    {
+      "id": "lcvp-2010-cl-c6c-2",
+      "sitting": "2010-main",
+      "pages": [
+        30
+      ],
+      "question": "Write a brief evaluation of your work placement/shadowing experience."
+    },
+    {
+      "id": "lcvp-2018-cl-b2i-2",
+      "sitting": "2018-main",
+      "pages": [
+        11
+      ],
+      "question": "What might Tommy gain from volunteering?"
+    },
+    {
+      "id": "lcvp-2018-cl-c1c-2",
+      "sitting": "2018-main",
+      "pages": [
+        17
+      ],
+      "question": "Outline the type of support offered by each of these agencies."
+    },
+    {
+      "id": "lcvp-2018-cl-c1d",
+      "sitting": "2018-main",
+      "pages": [
+        18
+      ],
+      "question": "Planning, good managerial skills and product development are among the essential factors to ensuring continued success for any enterprise. Outline the importance of each."
+    },
+    {
+      "id": "lcvp-2018-cl-c1d-2",
+      "sitting": "2018-main",
+      "pages": [
+        18
+      ],
+      "question": "Planning, good managerial skills and product development are among the essential factors to ensuring continued success for any enterprise. Outline the importance of each."
+    },
+    {
+      "id": "lcvp-2018-cl-c1d-3",
+      "sitting": "2018-main",
+      "pages": [
+        18
+      ],
+      "question": "Planning, good managerial skills and product development are among the essential factors to ensuring continued success for any enterprise. Outline the importance of each."
+    },
+    {
+      "id": "lcvp-2018-cl-c2d",
+      "sitting": "2018-main",
+      "pages": [
+        21
+      ],
+      "question": "Describe how your work experience/shadowing has influenced you in your choice of career."
+    },
+    {
+      "id": "lcvp-2018-cl-c4c-2",
+      "sitting": "2018-main",
+      "pages": [
+        26
+      ],
+      "question": "How might poor industrial relations affect the business?"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3i",
+      "sitting": "2022-deferred",
+      "pages": [
+        13,
+        14
+      ],
+      "question": "Describe one positive effect for an enterprise moving to selling online."
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3i-2",
+      "sitting": "2022-deferred",
+      "pages": [
+        13,
+        14
+      ],
+      "question": "Describe one negative effect for an enterprise moving to selling online."
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6b",
+      "sitting": "2023-deferred",
+      "pages": [
+        31
+      ],
+      "question": "Outline two skills of an entrepreneur that you are familiar with."
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6b-2",
+      "sitting": "2023-deferred",
+      "pages": [
+        31
+      ],
+      "question": "Outline two qualities of an entrepreneur that you are familiar with."
+    }
+  ],
+  "normalization": "NFKC, soft hyphen removal, whitespace collapse and common quotation/hyphen glyphs only; failure is a review flag, not a finding."
+}

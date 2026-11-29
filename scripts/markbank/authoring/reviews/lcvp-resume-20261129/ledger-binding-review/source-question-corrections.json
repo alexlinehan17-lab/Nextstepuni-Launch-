@@ -1,0 +1,70 @@
+{
+  "reviewedAt": "2026-11-29T19:18:33.249769+00:00",
+  "originalCandidateSha256": "f5c9b696d28c79df2176dbe317c771df5a0f929a82eb769d5374d2053e27e1c9",
+  "correctedCandidateSha256": "1154115f6324206924aa17f4e3b98ec0ca806ddbee5eb818a36806d4c692590f",
+  "changedCards": 4,
+  "otherCardsUnchanged": 901,
+  "onlyChangedField": "questionText",
+  "allFourIdsAbsentFromMainPin": "98fe2418c11aea96a560b38b4ea35c7d0a258b35",
+  "identitiesMarksAnswersAndReferencesUnchanged": true,
+  "applicationChanged": false,
+  "sourceImagesViewedNow": true,
+  "corrections": [
+    {
+      "id": "lcvp-2022-cl-deferred-b3i",
+      "beforeQuestionText": "Describe one positive effect for an enterprise moving to selling online.",
+      "afterQuestionText": "Describe one positive and one negative effect for an enterprise moving to selling online.",
+      "sourcePdf": "paper-trail-corpus/deferredexams/2022/LC462CLP000EV.pdf",
+      "sourcePdfSha256": "e345113703ad6ab2ed12634e6f6cba9b71795cc89cb20437fe61529443096835",
+      "physicalPage": 13,
+      "originalImageViewed": "2022-deferred-original-question-contact.jpg",
+      "originalImageSha256": "8e30d63260b742a4e233156a3bd8800d32064832c3401bd591282b05e40df7d2",
+      "questionRefPreserved": "2022 CL Section B Q3(i) — positive effect — Deferred sitting",
+      "sameMarks": 2,
+      "onlyChangedField": "questionText"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3i-2",
+      "beforeQuestionText": "Describe one negative effect for an enterprise moving to selling online.",
+      "afterQuestionText": "Describe one positive and one negative effect for an enterprise moving to selling online.",
+      "sourcePdf": "paper-trail-corpus/deferredexams/2022/LC462CLP000EV.pdf",
+      "sourcePdfSha256": "e345113703ad6ab2ed12634e6f6cba9b71795cc89cb20437fe61529443096835",
+      "physicalPage": 13,
+      "originalImageViewed": "2022-deferred-original-question-contact.jpg",
+      "originalImageSha256": "8e30d63260b742a4e233156a3bd8800d32064832c3401bd591282b05e40df7d2",
+      "questionRefPreserved": "2022 CL Section B Q3(i) — negative effect — Deferred sitting",
+      "sameMarks": 2,
+      "onlyChangedField": "questionText"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6b",
+      "beforeQuestionText": "Outline two skills of an entrepreneur that you are familiar with.",
+      "afterQuestionText": "Outline two skills and two qualities of an entrepreneur that you are familiar with.",
+      "sourcePdf": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sourcePdfSha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "physicalPage": 31,
+      "originalImageViewed": "2023-deferred-original-question-contact.jpg",
+      "originalImageSha256": "066ebf3e2232da6d031ed5af7430e754dd4b8d46a0c020850c60806ad95b80dd",
+      "questionRefPreserved": "2023 CL Section C Q6(b) — skills — Deferred sitting",
+      "sameMarks": 2,
+      "onlyChangedField": "questionText"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6b-2",
+      "beforeQuestionText": "Outline two qualities of an entrepreneur that you are familiar with.",
+      "afterQuestionText": "Outline two skills and two qualities of an entrepreneur that you are familiar with.",
+      "sourcePdf": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sourcePdfSha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "physicalPage": 31,
+      "originalImageViewed": "2023-deferred-original-question-contact.jpg",
+      "originalImageSha256": "066ebf3e2232da6d031ed5af7430e754dd4b8d46a0c020850c60806ad95b80dd",
+      "questionRefPreserved": "2023 CL Section C Q6(b) — qualities — Deferred sitting",
+      "sameMarks": 2,
+      "onlyChangedField": "questionText"
+    }
+  ],
+  "limits": [
+    "Prepared source correction only; frozen submitted heads untouched.",
+    "Actual builder and browser acceptance of this changed draft remain required after shared fixes land."
+  ]
+}

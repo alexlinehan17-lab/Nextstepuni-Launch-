@@ -1,0 +1,16 @@
+[
+  {
+    "original": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/2013-main-contacts/paper-04.jpg",
+    "copy": "2013-original-bullet-layout.jpg",
+    "sha256": "5b7a7f89468c597ff32bbc61444d731519538cc5f107cfd5da3d026243a75417",
+    "viewedNow": true,
+    "finding": "The printed list uses ordinary bullet points; the PDF text layer encodes them as U+F0B7."
+  },
+  {
+    "original": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2015-2016/original-2015-contacts/paper-03.png",
+    "copy": "2015-original-bullet-layout.png",
+    "sha256": "78e31b674bcc8ffa40f088258aea1f846a96544f09f06fc5138c74b038d728ef",
+    "viewedNow": true,
+    "finding": "The printed list uses ordinary bullet points; the PDF text layer encodes them as U+F0B7."
+  }
+]

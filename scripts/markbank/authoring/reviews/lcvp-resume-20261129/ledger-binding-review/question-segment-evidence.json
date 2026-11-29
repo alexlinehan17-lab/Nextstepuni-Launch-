@@ -1,0 +1,27 @@
+{
+  "lcvp-2010-cl-c3a": {
+    "segments": ["Explain the three underlined words.", "CV"],
+    "reason": "The common instruction and the underlined term in the advertisement are displayed together; both are printed on page 20.",
+    "evidence": "../2010-replay-inputs/question-restoration.json"
+  },
+  "lcvp-2016-cl-b2aii": {
+    "segments": ["Consider one of the stakeholders mentioned in Q1.", "(ii) Give two benefits to this stakeholder of becoming involved with the committee."],
+    "reason": "The exact common instruction precedes part (i); this split card repeats it with the exact part (ii). No intervening part (i) text is required on the part (ii) card.",
+    "evidence": "2016-main-paper-10-native.txt"
+  },
+  "lcvp-2020-cl-b1": {
+    "segments": ["Explain three of the following terms.", "(i) mentor (iii) sole trader (ii) bookkeeping (iv) upskill"],
+    "reason": "The prompt and four terms are separated by the printed six-mark total. The two-column term list is retained in its row order with every printed item label.",
+    "evidence": "2020-main-paper-10-native.txt"
+  },
+  "lcvp-2022-cl-deferred-a5": {
+    "segments": ["Give examples of CSR in action in one of the four areas named below.", "Community ☐ Workplace ☐ Environment ☐ Marketplace ☐"],
+    "reason": "The printed four-mark total separates the instruction from the four checkbox choices. Every choice remains.",
+    "evidence": "2022-deferred-paper-05-native.txt"
+  },
+  "lcvp-2022-cl-a6": {
+    "segments": ["In your opinion which of the four areas of CSR is more important? Give reasons for your answer.", "Community ☐ Workplace ☐ Environment ☐ Marketplace ☐"],
+    "reason": "The printed six-mark total separates the instruction from the four checkbox choices. Every choice remains.",
+    "evidence": "2022-main-paper-06-native.txt"
+  }
+}
