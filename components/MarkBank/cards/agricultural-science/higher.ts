@@ -9579,7 +9579,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify both cattle breeds in A and B.",
     tariffModel: {"kind":"fixed","notation":"5+1"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "A: Aberdeen Angus", marks: 5, contextNote: "Two bulls photographed side by side. A is solid black, deep-bodied and hornless, in a rope halter. B is dark red with a white face, white underline, white flank patches and white lower legs." },
+    { id: "r-1", kind: "point", verbatim: "A: Aberdeen Angus", marks: 5 },
     { id: "r-2", kind: "point", verbatim: "B: Hereford", marks: 1 },
     ],
     sourceMaterial: {
