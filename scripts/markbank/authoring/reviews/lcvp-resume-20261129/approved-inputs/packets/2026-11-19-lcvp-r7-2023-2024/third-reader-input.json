@@ -1,0 +1,1481 @@
+{
+  "at": "2026-11-19T22:13:51.402683+00:00",
+  "status": "Coordinator third reading requested; no live edits",
+  "main": "dbe3664e06128076a08624fdd89a00f66cb1a6b6",
+  "rootSha256": "03dbe4ec7fd81a49906394d1dfdc25eb6bfc4da877b2fa8522b232096dabbcaf",
+  "secondSha256": "d94bad4edbc84a76930cada19fefccdff0ca78dd89e1536d0df69c7ef5faf0d1",
+  "caseCount": 7,
+  "instruction": "Use existing coordinator third reader. Decide from original source pages before applying earlier broad headings. Return exact heading IDs, R7 allocation and R4 scope as relevant; never invent missing content. These are source decisions, not Alex live-card approval.",
+  "cases": [
+    {
+      "id": "lcvp-2023-cl-a6",
+      "questions": [
+        "Settle each ask heading from its own question and answer, applying coordinator ruling3 for audiovisual recall."
+      ],
+      "liveCard": {
+        "id": "lcvp-2023-cl-a6",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-3",
+        "conceptId": "will-odhran-ensure-molly-s-work",
+        "level": "common",
+        "year": 2023,
+        "section": "A",
+        "questionRef": "2023 CL Section A Q6",
+        "questionText": "How will Odhran ensure that Molly’s work placement is meaningful? Give reasons for your answers.",
+        "stem": "",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "historical-award",
+            "kind": "point",
+            "verbatim": "Award 6 marks to all candidates due to the incorrect positioning of this question under the heading for Part 2 rather than for Part 3. 6 marks Three valid reasons 2 x 3 marks (0/3)",
+            "marks": null,
+            "contextNote": "The final scheme awarded SIX marks to ALL candidates for a misplaced question. This historical award is not an answer-dependent practice tariff. The same block also prints Three valid reasons beside 2 x 3 marks (0/3); neither is silently repaired. Compare the complete practice answer using confidence only. Automatic historical-award support is a separate follow-up; no default zero is called unassessed."
+          },
+          {
+            "id": "model-1",
+            "kind": "point",
+            "verbatim": "Sending on Job spec/ Job description/what the work involves",
+            "marks": null
+          },
+          {
+            "id": "model-2",
+            "kind": "point",
+            "verbatim": "Schedule for the week",
+            "marks": null
+          },
+          {
+            "id": "model-3",
+            "kind": "point",
+            "verbatim": "Training given in a variety of tasks",
+            "marks": null
+          },
+          {
+            "id": "model-4",
+            "kind": "point",
+            "verbatim": "Health and safety/PPE",
+            "marks": null
+          },
+          {
+            "id": "model-5",
+            "kind": "point",
+            "verbatim": "Respecting employment legislation/no discrimination/treat the student as a full-time employee",
+            "marks": null
+          },
+          {
+            "id": "model-6",
+            "kind": "point",
+            "verbatim": "Appoints a mentor to answer any questions she has/ provides feedback",
+            "marks": null
+          },
+          {
+            "id": "model-7",
+            "kind": "point",
+            "verbatim": "Time to interview people in the job/gather information on career path",
+            "marks": null
+          },
+          {
+            "id": "model-8",
+            "kind": "point",
+            "verbatim": "Provide a variety of tasks to broaden the experience",
+            "marks": null
+          }
+        ],
+        "tariffModel": {
+          "kind": "questionTotal",
+          "notation": "Original 2023 allocation; historical universal award retained for A6"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            6
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "videoMaterial": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English audiovisual recording.",
+          "presentationNote": "Watch the original Career Investigation sequence with its sound before answering. Follow the original printed viewing instructions. Use the original source link if embedded playback is unavailable."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original audiovisual instructions",
+            "pages": [
+              3
+            ],
+            "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "firstReader": {
+        "id": "lcvp-2023-cl-a6",
+        "split": false,
+        "resultingCards": 1,
+        "marks": [
+          6
+        ],
+        "scope": [
+          "Complete question with historical universal award"
+        ],
+        "headings": [
+          "Work Placement"
+        ],
+        "paperPages": [
+          6
+        ],
+        "schemePages": [
+          5
+        ],
+        "reason": "Keep complete pending shared historical-award treatment. The printed final award is six to every candidate; the contradictory fallback count must remain visible. Accepted answers concern provision of a meaningful placement, not facts dependent on the named person; content heading under coordinator ruling3.",
+        "r4": "Eight practice models printed. No R4 notice; shared automatic award is already with coordinator.",
+        "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+      },
+      "secondReader": {
+        "liveId": "lcvp-2023-cl-a6",
+        "liveConceptId": "will-odhran-ensure-molly-s-work",
+        "liveInternalTopicId": "lcvp-link-modules-0-3",
+        "printedAddress": "2023 CL Section A Q6",
+        "literalPaperQuestion": "How will Odhran ensure that Molly’s work placement is meaningful? Give reasons for your answers.",
+        "precedingContext": "",
+        "existingTotalMarks": 6,
+        "paperPrintedMarksNote": "Part allocation corroborated against original paper and scheme; see complete source pages.",
+        "decision": "retain-pending-shared-treatment",
+        "reason": "One printed audiovisual ask. The final scheme awards six marks to everyone for a misplaced question; its subordinate figures cannot replace that unconditional award. Leave the already-pending shared treatment intact.",
+        "printedAllocationQuotes": [
+          "Award 6 marks to all candidates due to the incorrect positioning of this question under the heading for Part 2 rather than for Part 3.",
+          "Three valid reasons",
+          "2 x 3 marks (0/3)"
+        ],
+        "asks": [
+          {
+            "id": "lcvp-2023-cl-a6",
+            "conceptId": "will-odhran-ensure-molly-s-work",
+            "identityStatus": "existing live identity preserved",
+            "sourceQuestionSpan": "How will Odhran ensure that Molly’s work placement is meaningful? Give reasons for your answers.",
+            "marks": 6,
+            "headingIds": [
+              "link-modules-common-audio-visual"
+            ],
+            "headingReason": "Recalls Odhran’s actions in the audiovisual sequence.",
+            "assessment": "Unconditional six-mark historical award; no new scoring implementation proposed.",
+            "fullQuestionContextRequired": "How will Odhran ensure that Molly’s work placement is meaningful? Give reasons for your answers.",
+            "precedingContextRequired": ""
+          }
+        ],
+        "choiceAndLinkageControls": [
+          "Retain all eight printed models and both conflicting subordinate figures, Three valid reasons and 2 x 3 marks (0/3).",
+          "Paper page 6 places A6 after Part 2 on page 5; Part 3 starts page 7. Preserve the scheme correction.",
+          "Existing card binds LC462CLP031EV.mov; prior LIVE-TREATMENTS-HANDOFF.md records pending shared scoring and source work. This review neither re-fetches nor independently verifies a replacement recording."
+        ],
+        "r4": [],
+        "paperPhysicalPages": [
+          3,
+          5,
+          6,
+          7
+        ],
+        "schemePhysicalPages": [
+          5
+        ],
+        "schemePrintedPages": [
+          4
+        ],
+        "paperEvidence": [
+          {
+            "year": 2023,
+            "kind": "exampapers",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+            "physicalPage": 3,
+            "text": "Leaving Certificate Vocational Programme 2023  \n3 \nLink Modules Examination  \n \n \n \n \n \nYou will have three minutes to read the questions in Section A. \n \nYou will be shown a DVD with a Career Investigation as the theme. \n \nYou will see the DVD three times. \no The first showing will include the whole sequence. \no It will then be shown in three parts.  After each part is shown, you will be given time to \nwrite your answers in the appropriate section of the answer book. \no You will then see the entire DVD sequence again. \n \nAnswer all eight questions on the pages that follow.  This page may be used for notes.  \n \n \n \n \n  Section A                                         Audio Visual                                        30 marks \n"
+          },
+          {
+            "year": 2023,
+            "kind": "exampapers",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+            "physicalPage": 6,
+            "text": "Leaving Certificate Vocational Programme 2023  \n6 \nLink Modules Examination  \n \nQ.6  How will Odhran ensure that Molly’s work placement is meaningful? \nGive reasons for your answers.              \n \n \n \n \n \n(6 marks) \n \n \n \n \n"
+          },
+          {
+            "year": 2023,
+            "kind": "exampapers",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+            "physicalPage": 5,
+            "text": "Leaving Certificate Vocational Programme 2023  \n5 \nLink Modules Examination  \nPart 2   \n \nQ.4  Why did Odhran think that Molly’s email was well written? \n(2 marks) \n \n \n \nQ.5  Why does Odhran believe Molly is a suitable candidate for work experience at Meitheal Ltd?                       \n                                                                                                                                                   (4 marks) \n \n \n"
+          },
+          {
+            "year": 2023,
+            "kind": "exampapers",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+            "physicalPage": 7,
+            "text": "Leaving Certificate Vocational Programme 2023  \n7 \nLink Modules Examination  \nPart 3 \n \nQ.7 Explain two reasons why interpersonal skills are so important in the workplace.       (6 marks) \n \n \n \n"
+          }
+        ],
+        "completeSchemePageEvidence": [
+          {
+            "year": 2023,
+            "kind": "markingschemes",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+            "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+            "physicalPage": 5,
+            "text": "4 \n \n \nQ.6  \nHow will Odhran ensure that Molly’s work placement is meaningful? \nGive reasons for your answers.  \n \nAward 6 marks to all candidates due to the incorrect positioning of this question under the heading \nfor Part 2 rather than for Part 3.         \n \n  \n \n \n \n \n \n \n \n \n6 marks  \n \nThree valid reasons   \n \n \n \n \n \n \n2 x 3 marks (0/3) \n \n1. Sending on Job spec/ Job description/what the work involves \n2. Schedule for the week \n3. Training given in a variety of tasks \n4. Health and safety/PPE \n5. Respecting employment legislation/no discrimination/treat the student as a full-time employee \n6. Appoints a mentor to answer any questions she has/ provides feedback \n7. Time to interview people in the job/gather information on career path \n8.  Provide a variety of tasks to broaden the experience \n \n \nQ.7 \nExplain two reasons why interpersonal skills are so important in the workplace. \n \n  \n \n \n \n \n \n \n \n \n6 marks \n \n  \n \n \n \n \n \n \n \n \n2 x 3 marks (1 +1 + 1) \nTwo valid reasons \n1.  Clients - Core part of the job when meeting clients so they will listen to your feedback \nBeing able to negotiate and offer alternatives if something is not in budget is a big part of the job \n2.  Co Workers – as part of a team clear communication is essential so everyone is on the same \npage/problems can be aired and resolved quickly \n \n \nAny relevant stakeholder in the work place \n \nQ.8  \nHow does Meitheal Ltd benefit from a diverse workforce? \n \n \n \n \n \n    \n \n \n \n \n \n \n \n \n \n6 marks  \nThree valid answers/no repetition of expansions \n \n \n \n \n \n \n \n  \n \n \n \n \n \n \n \n \n \n3 x 2 marks (1+1) \n \n  \n \n \n \n \n \n \n \n \n \nState + benefit \n \n1. Attract good workers who will stay with the company/reduces cost of training staff/less \nemployee turnover \n2. People from different backgrounds will have a different outlook and viewpoint/aids decision \nmaking \n3. Employees share/learn from each other/ new up-to-date techniques and approaches/learn new \nskills/mentoring/languages /company providing the best possible service to its customers \n4. Reputation could improve and benefit a business/Competitive advantage/better public image \n5. Happier employees/more creative/more productive \n6. Greater understanding of customers/improved customer satisfaction/customers will \nrecommend the business to other potential customers \n7. Different work attitudes will have a positive effect on others/ attract new customers \n"
+          }
+        ],
+        "hintEvidence": {
+          "id": "lcvp-2023-cl-a6",
+          "physicalLegacyGroup": "6",
+          "cardTopicHint": "lcvp-link-modules-0-3",
+          "priorAtlasHeadings": [
+            "link-modules-common-audio-visual"
+          ],
+          "legacyCurriculumTags": [
+            {
+              "n": "6",
+              "primary": "lcvp-link-modules-0-3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lcvp-2023-cl-c2a",
+      "questions": [
+        "Settle each ask heading from its own question and answer, applying coordinator ruling3 for audiovisual recall."
+      ],
+      "liveCard": {
+        "id": "lcvp-2023-cl-c2a",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-0",
+        "conceptId": "committe-has-been-set-up-organise",
+        "level": "common",
+        "year": 2023,
+        "section": "C",
+        "questionRef": "2023 CL Section C Q2(a)",
+        "questionText": "A committe has been set up to organise the exhibition. Explain two duties of the secretary of a committee.",
+        "stem": "Your LCVP class has been asked to organise a careers exhibition for the senior students in your school.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "A committee has been set up to organise the exhibition. Explain two duties of the secretary of a committee. 4 marks Two valid duties 2 x 2 (1 + 1) marks",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "contextNote": "Choose any 2 distinct responses across the full pool. Original allocation: A committee has been set up to organise the exhibition. Explain two duties of the secretary of a committee. 4 marks Two valid duties 2 x 2 (1 + 1) marks Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Draws up and sends out the notice and agenda for a meeting with the chairperson | 2. Organises the venue, resources (laptop), refreshments | 3. Takes notes at the meeting and writes up the minutes/record attendees | 4. Reads out the minutes at the start of the meeting | 5. Deals with all correspondence | 6. Keeps a file of all past and present meetings and reports | 7. Keeps a record of all the members",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2023 allocation; historical universal award retained for A6"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            19
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "firstReader": {
+        "id": "lcvp-2023-cl-c2a",
+        "split": false,
+        "resultingCards": 1,
+        "marks": [
+          4
+        ],
+        "scope": [
+          "Two secretary duties"
+        ],
+        "headings": [
+          "Enterprise Activity"
+        ],
+        "paperPages": [
+          19
+        ],
+        "schemePages": [
+          11
+        ],
+        "reason": "Committee context then one task, two duties at two marks each.",
+        "r4": "Seven actual duties; no whole R4 notice.",
+        "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+      },
+      "secondReader": {
+        "liveId": "lcvp-2023-cl-c2a",
+        "liveConceptId": "committe-has-been-set-up-organise",
+        "liveInternalTopicId": "lcvp-link-modules-1-0",
+        "printedAddress": "2023 CL Section C Q2(a)",
+        "literalPaperQuestion": "A committe has been set up to organise the exhibition. Explain two duties of the secretary of a committee.",
+        "precedingContext": "Your LCVP class has been asked to organise a careers exhibition for the senior students in your school.",
+        "existingTotalMarks": 4,
+        "paperPrintedMarksNote": "Part allocation corroborated against original paper and scheme; see complete source pages.",
+        "decision": "retain-whole",
+        "reason": "The committee sentence supplies context; the sole answered task is explaining two secretary duties. No separate award for the setup.",
+        "printedAllocationQuotes": [
+          "Two valid duties",
+          "2 x 2 (1 + 1)"
+        ],
+        "asks": [
+          {
+            "id": "lcvp-2023-cl-c2a",
+            "conceptId": "committe-has-been-set-up-organise",
+            "identityStatus": "existing live identity preserved",
+            "sourceQuestionSpan": "A committe has been set up to organise the exhibition. Explain two duties of the secretary of a committee.",
+            "marks": 4,
+            "headingIds": [
+              "link-modules-common-2-enterprise-skills"
+            ],
+            "headingReason": "Tests the committee secretary’s duties.",
+            "assessment": "Two duties at 2 marks each, 1+1.",
+            "fullQuestionContextRequired": "A committe has been set up to organise the exhibition. Explain two duties of the secretary of a committee.",
+            "precedingContextRequired": "Your LCVP class has been asked to organise a careers exhibition for the senior students in your school."
+          }
+        ],
+        "choiceAndLinkageControls": [
+          "Preserve all seven printed duty models and the careers-exhibition stem.",
+          "Retain the paper’s committe spelling; the scheme spells committee."
+        ],
+        "r4": [],
+        "paperPhysicalPages": [
+          19
+        ],
+        "schemePhysicalPages": [
+          11
+        ],
+        "schemePrintedPages": [
+          10
+        ],
+        "paperEvidence": [
+          {
+            "year": 2023,
+            "kind": "exampapers",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+            "physicalPage": 19,
+            "text": "Leaving Certificate Vocational Programme 2023  \n19 \nLink Modules Examination  \nQ.2   \n25 marks \n \nYour LCVP class has been asked to organise a careers exhibition for the senior students in your \nschool. \n \n(a) \nA committe has been set up to organise the exhibition. Explain two duties of the secretary \nof a committee.                                                                          \n \n                           (4 marks) \n \n \n \n(b) \nIdentify the skills of a good secretary, explaining why these skills are important. \n \n   \n \n \n \n \n \n \n \n \n                           (6 marks) \n \n \n \n"
+          }
+        ],
+        "completeSchemePageEvidence": [
+          {
+            "year": 2023,
+            "kind": "markingschemes",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+            "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+            "physicalPage": 11,
+            "text": "10 \n \n \n \n \n \n \nQ.2  Your LCVP class has been asked to organise a careers exhibition for the senior \nstudents in your school. \n       \n         \n(a) \nA committee has been set up to organise the exhibition. Explain two duties of the \nsecretary of a committee.    \n \n \n \n \n \n \n \n4 marks \n \nTwo valid duties  \n \n \n \n \n \n \n \n \n2 x 2 (1 + 1) \nmarks  \n1. Draws up and sends out the notice and agenda for a meeting with the chairperson \n2. Organises the venue, resources (laptop), refreshments \n3. Takes notes at the meeting and writes up the minutes/record attendees \n4. Reads out the minutes at the start of the meeting \n5. Deals with all correspondence \n6. Keeps a file of all past and present meetings and reports \n7. Keeps a record of all the members \n \n (b) Identify the skills of a good secretary, explaining why these skills are important.    \n  \n \n \n \n \n \n \n \n \n \n6 marks \n \n  \n \n \n \n \n \n \n \n \n \n3 x 2 (1+1) \n1. Organisational skills – organises the venue/equipment etc., send notice and agenda   \n \n2. IT skills –  emails etc. \n \n \n \n \n \n \n \n \n \n3. Planning skills – planning for AGM etc. \n4. Communication skills – liaise with chairperson re organizing meeting \n5. Listening skills for writing up accurate minutes \n6. Writing skills – writing up minutes/composing emails \n7. Time Management skills – ensure meeting organised on time and minutes completed for next \nmeeting    \n8. Interpersonal skills     \n9. Confidentiality – Tact/discretion/diplomacy           \nEtc.                                                            \n \n \n \n \n \n  \n \n \n \n \n \n \n \n \n \n \n (c)  Discuss three benefits of working as a team when organising the exhibition.   \n                                      \n \n \n \n \n \n \n \n \n \n \n \n6 marks \nThree benefits explained  \n \n \n \n \n \n \n \n3 x 2 marks (1+1) \n \n1. Work is shared/job gets done quicker/better quality work \n2. You have students with different skills which make the exhibition more successful \n3. Variety of ideas/ easier to solve problems quicker/better decisions made \n4. The Exhibition is run well when students are happier and working well together with students \nwho have a common interest/makes new friendships \n5. In case of absenteeism of another student it is easier to take over as you have been working \nclosely together  \n6. No one person has too much responsibility/is under too much pressure/everyone takes \nownership of the parts of the task they are responsible for/no duplication of roles \n7. Skills learned \n"
+          }
+        ],
+        "hintEvidence": {
+          "id": "lcvp-2023-cl-c2a",
+          "physicalLegacyGroup": "13",
+          "cardTopicHint": "lcvp-link-modules-1-0",
+          "priorAtlasHeadings": [
+            "link-modules-common-2-an-enterprise-activity"
+          ],
+          "legacyCurriculumTags": [
+            {
+              "n": "13",
+              "primary": "lcvp-link-modules-1-0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lcvp-2023-cl-c3c",
+      "questions": [
+        "Settle each ask heading from its own question and answer, applying coordinator ruling3 for audiovisual recall."
+      ],
+      "liveCard": {
+        "id": "lcvp-2023-cl-c3c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "benefits-business-having-social-media-presence",
+        "level": "common",
+        "year": 2023,
+        "section": "C",
+        "questionRef": "2023 CL Section C Q3(c)",
+        "questionText": "Identify and explain the benefits to a business of having a social media presence.",
+        "stem": "Technology has enabled the online market to flourish.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Identify and explain the benefits to a business of having a social media presence. 6 marks Three valid points 3 X 2 marks (1+1)",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Identify and explain the benefits to a business of having a social media presence. 6 marks Three valid points 3 X 2 marks (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Faster, easier communication with customers/customers can contact customer service faster and easier/can respond to customer’s complaints/queries in real time | 2. Increased sales and profit /attract new customers | 3. Using an influencer who has a lot of followers can increase awareness of your business/affiliated links etc. | 4. Social media platforms connect potential customers to the businesses website where they can book/purchase/read customer reviews | 5. A business can show off their brand/building brand awareness/ humanising their brand | 6. Social media helps you keep an eye on your competitors: prices/services/products | 7. Networking and partnerships can lead to business opportunities/attract investors | 8. Keeps a business relevant/up to date in the modern business world No repetition of expansions No repetition of expansions.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2023 allocation; historical universal award retained for A6"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            23
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "firstReader": {
+        "id": "lcvp-2023-cl-c3c",
+        "split": false,
+        "resultingCards": 1,
+        "marks": [
+          6
+        ],
+        "scope": [
+          "Social-media benefits"
+        ],
+        "headings": [
+          "Enterprise Skills"
+        ],
+        "paperPages": [
+          22,
+          23
+        ],
+        "schemePages": [
+          14
+        ],
+        "reason": "One Identify and explain task. Source re-view confirms 3 x 2 marks (1+1), not 3 x 3; no source conflict. No separately labelled naming allocation.",
+        "r4": "Eight actual benefits; no R4 notice.",
+        "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+      },
+      "secondReader": {
+        "liveId": "lcvp-2023-cl-c3c",
+        "liveConceptId": "benefits-business-having-social-media-presence",
+        "liveInternalTopicId": "lcvp-link-modules-1-1",
+        "printedAddress": "2023 CL Section C Q3(c)",
+        "literalPaperQuestion": "Identify and explain the benefits to a business of having a social media presence.",
+        "precedingContext": "Technology has enabled the online market to flourish.",
+        "existingTotalMarks": 6,
+        "paperPrintedMarksNote": "Part allocation corroborated against original paper and scheme; see complete source pages.",
+        "decision": "retain-whole",
+        "reason": "Identify and explain describes each chosen benefit, but the scheme does not allocate the two marks separately to those semantic tasks. Preserve the three-response card.",
+        "printedAllocationQuotes": [
+          "Three valid points",
+          "3 X 2 marks (1+1)",
+          "No repetition of expansions"
+        ],
+        "asks": [
+          {
+            "id": "lcvp-2023-cl-c3c",
+            "conceptId": "benefits-business-having-social-media-presence",
+            "identityStatus": "existing live identity preserved",
+            "sourceQuestionSpan": "Identify and explain the benefits to a business of having a social media presence.",
+            "marks": 6,
+            "headingIds": [
+              "link-modules-common-2-local-business-enterprises"
+            ],
+            "headingReason": "Tests business benefits of social media.",
+            "assessment": "Three benefits at 2 marks each, 1+1.",
+            "fullQuestionContextRequired": "Identify and explain the benefits to a business of having a social media presence.",
+            "precedingContextRequired": "Technology has enabled the online market to flourish."
+          }
+        ],
+        "choiceAndLinkageControls": [
+          "Keep all eight models; no repetition of expansions."
+        ],
+        "r4": [],
+        "paperPhysicalPages": [
+          22,
+          23
+        ],
+        "schemePhysicalPages": [
+          14
+        ],
+        "schemePrintedPages": [
+          13
+        ],
+        "paperEvidence": [
+          {
+            "year": 2023,
+            "kind": "exampapers",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+            "physicalPage": 22,
+            "text": "Leaving Certificate Vocational Programme 2023  \n22 \nLink Modules Examination  \nQ.3 \n25 marks \n \nTechnology has enabled the online market to flourish. \n \n(a) \n  State four areas where Information and Communication Technology (ICT) is used by a  \n \n  business. \n \n \n \n   \n  \n \n \n \n \n \n \n   \n \n \n \n \n \n \n \n \n \n \n(4 marks) \n \n   \n \n \n \n \n(b) \nOutline three challenges a business may face when moving into online sales.                  \n                          \n   \n \n \n \n \n \n \n \n \n \n           (6 marks)\n   \n \n"
+          },
+          {
+            "year": 2023,
+            "kind": "exampapers",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+            "physicalPage": 23,
+            "text": "Leaving Certificate Vocational Programme 2023  \n23 \nLink Modules Examination  \n(c) \nIdentify and explain the benefits to a business of having a social media presence.    \n \n \n   \n \n \n \n \n \n \n \n \n \n \n(6 marks) \n \n \n"
+          }
+        ],
+        "completeSchemePageEvidence": [
+          {
+            "year": 2023,
+            "kind": "markingschemes",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+            "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+            "physicalPage": 14,
+            "text": "13 \n \n \n \n \n \n(c) \nIdentify and explain the benefits to a business of having a social media presence.  \n \n  \n \n \n \n \n \n \n \n \n6 marks \nThree valid points                      \n \n \n \n \n \n3 X 2 marks (1+1)  \n1. Faster, easier communication with customers/customers can contact customer service faster \nand easier/can respond to customer’s complaints/queries in real time \n2. Increased sales and profit /attract new customers  \n3. Using an influencer who has a lot of followers can increase awareness of your \nbusiness/affiliated links etc. \n4. Social media platforms connect potential customers to the businesses website where they can \nbook/purchase/read customer reviews \n5. A business can show off their brand/building brand awareness/ humanising their brand \n6. Social media helps you keep an eye on your competitors: prices/services/products \n7. Networking and partnerships can lead to business opportunities/attract investors \n8. Keeps a business relevant/up to date in the modern business world \n \n \nNo repetition of expansions \n \n \n \n \n(d)  A business has received negative reviews online. What can the business do to improve its \nonline reputation?   \n \n \n \n \n \n \n 9 marks \n \n  \n \n \n \n \n \n \n \n \n 3 x 3 marks (1 + 1 + 1) \n \n \n1. Employ a dedicated person to deal with the business’s online platforms \n2. Have good customer service/after sales service/listen to the issue and fix problem promptly/ \nListen to customers and make genuine improvements to a customer’s experience \n3. Variety of services offered/be adaptable/convenient opening hours/deliveries on time \n4. Market research/plan ahead/anticipate changes in demand/have stock available/customer \ntastes  \n5. Price the product or service competitively/keep an eye on competitors  \n6. Use social media/influencers/advertising campaign/ tag your business/ Blog regularly/live \nshows \n7. Check current reviews to understand what people are saying about your business/builds \nawareness of your product/service/have an online review strategy to respond promptly and \nopenly to all reviews/encourage satisfied customers to leave a review \n8. Give back to charity by donating some of the profit from your sales \n \n \n \n \n \n \n"
+          }
+        ],
+        "hintEvidence": {
+          "id": "lcvp-2023-cl-c3c",
+          "physicalLegacyGroup": "14",
+          "cardTopicHint": "lcvp-link-modules-1-1",
+          "priorAtlasHeadings": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "legacyCurriculumTags": [
+            {
+              "n": "14",
+              "primary": "lcvp-link-modules-1-1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lcvp-2023-cl-c3d",
+      "questions": [
+        "Settle each ask heading from its own question and answer, applying coordinator ruling3 for audiovisual recall."
+      ],
+      "liveCard": {
+        "id": "lcvp-2023-cl-c3d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "business-has-received-negative-reviews-online",
+        "level": "common",
+        "year": 2023,
+        "section": "C",
+        "questionRef": "2023 CL Section C Q3(d)",
+        "questionText": "A business has received negative reviews online. What can the business do to improve its online reputation?",
+        "stem": "Technology has enabled the online market to flourish.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "A business has received negative reviews online. What can the business do to improve its online reputation? 9 marks 3 x 3 marks (1 + 1 + 1)",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: A business has received negative reviews online. What can the business do to improve its online reputation? 9 marks 3 x 3 marks (1 + 1 + 1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Employ a dedicated person to deal with the business’s online platforms | 2. Have good customer service/after sales service/listen to the issue and fix problem promptly/ Listen to customers and make genuine improvements to a customer’s experience | 3. Variety of services offered/be adaptable/convenient opening hours/deliveries on time | 4. Market research/plan ahead/anticipate changes in demand/have stock available/customer tastes | 5. Price the product or service competitively/keep an eye on competitors | 6. Use social media/influencers/advertising campaign/ tag your business/ Blog regularly/live shows | 7. Check current reviews to understand what people are saying about your business/builds awareness of your product/service/have an online review strategy to respond promptly and openly to all reviews/encourage satisfied customers to leave a review | 8. Give back to charity by donating some of the profit from your sales",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2023 allocation; historical universal award retained for A6"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            24
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "firstReader": {
+        "id": "lcvp-2023-cl-c3d",
+        "split": false,
+        "resultingCards": 1,
+        "marks": [
+          9
+        ],
+        "scope": [
+          "Ways to improve online reputation"
+        ],
+        "headings": [
+          "Enterprise Skills"
+        ],
+        "paperPages": [
+          22,
+          24
+        ],
+        "schemePages": [
+          14
+        ],
+        "reason": "Negative reviews are context. One task for remedies, 3x3 generic components.",
+        "r4": "Eight actual remedies; retain without invented expansions.",
+        "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+      },
+      "secondReader": {
+        "liveId": "lcvp-2023-cl-c3d",
+        "liveConceptId": "business-has-received-negative-reviews-online",
+        "liveInternalTopicId": "lcvp-link-modules-1-1",
+        "printedAddress": "2023 CL Section C Q3(d)",
+        "literalPaperQuestion": "A business has received negative reviews online. What can the business do to improve its online reputation?",
+        "precedingContext": "Technology has enabled the online market to flourish.",
+        "existingTotalMarks": 9,
+        "paperPrintedMarksNote": "Part allocation corroborated against original paper and scheme; see complete source pages.",
+        "decision": "retain-whole",
+        "reason": "Negative reviews are context, followed by one question about improving online reputation. The scheme gives marks to three responses.",
+        "printedAllocationQuotes": [
+          "3 x 3 marks (1 + 1 + 1)"
+        ],
+        "asks": [
+          {
+            "id": "lcvp-2023-cl-c3d",
+            "conceptId": "business-has-received-negative-reviews-online",
+            "identityStatus": "existing live identity preserved",
+            "sourceQuestionSpan": "A business has received negative reviews online. What can the business do to improve its online reputation?",
+            "marks": 9,
+            "headingIds": [
+              "link-modules-common-2-local-business-enterprises"
+            ],
+            "headingReason": "Tests improving a business’s online reputation.",
+            "assessment": "Three responses at 3 marks each, 1+1+1.",
+            "fullQuestionContextRequired": "A business has received negative reviews online. What can the business do to improve its online reputation?",
+            "precedingContextRequired": "Technology has enabled the online market to flourish."
+          }
+        ],
+        "choiceAndLinkageControls": [
+          "Keep all eight printed action models. Their brevity alone is not absence of an answer."
+        ],
+        "r4": [],
+        "paperPhysicalPages": [
+          22,
+          24
+        ],
+        "schemePhysicalPages": [
+          14
+        ],
+        "schemePrintedPages": [
+          13
+        ],
+        "paperEvidence": [
+          {
+            "year": 2023,
+            "kind": "exampapers",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+            "physicalPage": 22,
+            "text": "Leaving Certificate Vocational Programme 2023  \n22 \nLink Modules Examination  \nQ.3 \n25 marks \n \nTechnology has enabled the online market to flourish. \n \n(a) \n  State four areas where Information and Communication Technology (ICT) is used by a  \n \n  business. \n \n \n \n   \n  \n \n \n \n \n \n \n   \n \n \n \n \n \n \n \n \n \n \n(4 marks) \n \n   \n \n \n \n \n(b) \nOutline three challenges a business may face when moving into online sales.                  \n                          \n   \n \n \n \n \n \n \n \n \n \n           (6 marks)\n   \n \n"
+          },
+          {
+            "year": 2023,
+            "kind": "exampapers",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+            "physicalPage": 24,
+            "text": "Leaving Certificate Vocational Programme 2023  \n24 \nLink Modules Examination  \n(d) \nA business has received negative reviews online.  \nWhat can the business do to improve its online reputation?                  \n \n(9 marks) \n \n"
+          }
+        ],
+        "completeSchemePageEvidence": [
+          {
+            "year": 2023,
+            "kind": "markingschemes",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+            "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+            "physicalPage": 14,
+            "text": "13 \n \n \n \n \n \n(c) \nIdentify and explain the benefits to a business of having a social media presence.  \n \n  \n \n \n \n \n \n \n \n \n6 marks \nThree valid points                      \n \n \n \n \n \n3 X 2 marks (1+1)  \n1. Faster, easier communication with customers/customers can contact customer service faster \nand easier/can respond to customer’s complaints/queries in real time \n2. Increased sales and profit /attract new customers  \n3. Using an influencer who has a lot of followers can increase awareness of your \nbusiness/affiliated links etc. \n4. Social media platforms connect potential customers to the businesses website where they can \nbook/purchase/read customer reviews \n5. A business can show off their brand/building brand awareness/ humanising their brand \n6. Social media helps you keep an eye on your competitors: prices/services/products \n7. Networking and partnerships can lead to business opportunities/attract investors \n8. Keeps a business relevant/up to date in the modern business world \n \n \nNo repetition of expansions \n \n \n \n \n(d)  A business has received negative reviews online. What can the business do to improve its \nonline reputation?   \n \n \n \n \n \n \n 9 marks \n \n  \n \n \n \n \n \n \n \n \n 3 x 3 marks (1 + 1 + 1) \n \n \n1. Employ a dedicated person to deal with the business’s online platforms \n2. Have good customer service/after sales service/listen to the issue and fix problem promptly/ \nListen to customers and make genuine improvements to a customer’s experience \n3. Variety of services offered/be adaptable/convenient opening hours/deliveries on time \n4. Market research/plan ahead/anticipate changes in demand/have stock available/customer \ntastes  \n5. Price the product or service competitively/keep an eye on competitors  \n6. Use social media/influencers/advertising campaign/ tag your business/ Blog regularly/live \nshows \n7. Check current reviews to understand what people are saying about your business/builds \nawareness of your product/service/have an online review strategy to respond promptly and \nopenly to all reviews/encourage satisfied customers to leave a review \n8. Give back to charity by donating some of the profit from your sales \n \n \n \n \n \n \n"
+          }
+        ],
+        "hintEvidence": {
+          "id": "lcvp-2023-cl-c3d",
+          "physicalLegacyGroup": "14",
+          "cardTopicHint": "lcvp-link-modules-1-1",
+          "priorAtlasHeadings": [
+            "link-modules-common-2-enterprise-skills"
+          ],
+          "legacyCurriculumTags": [
+            {
+              "n": "14",
+              "primary": "lcvp-link-modules-1-1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lcvp-2023-cl-c4b",
+      "questions": [
+        "Does the source option Legal/Environmental issues itself provide an indicative location reason, or does it need a scoped missing-explanation notice? Preserve all original wording either way."
+      ],
+      "liveCard": {
+        "id": "lcvp-2023-cl-c4b",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "consider-location-business-local-area-reasons",
+        "level": "common",
+        "year": 2023,
+        "section": "C",
+        "questionRef": "2023 CL Section C Q4(b)",
+        "questionText": "Consider the location of a business in your local area. Outline two reasons why it is located there.",
+        "stem": "A business requires many elements to be successful.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Consider the location of a business in your local area. Outline two reasons why it is located there. 4 marks Two valid reasons 2 x 2 marks (1+1)",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "contextNote": "Choose any 2 distinct responses across the full pool. Original allocation: Consider the location of a business in your local area. Outline two reasons why it is located there. 4 marks Two valid reasons 2 x 2 marks (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Close to markets/availability of raw materials/customers/accessible. | 2. Premises was available, tradition, there a long time/industrial estate/ cost of premises | 3. Availability of suitable workforce | 4. Legal/Environmental issues | 5. Economic reasons/grant for being in a Business Centre/rural area. | 6. Infrastructure/close to good roads/parking/transport links/ Wi-Fi speeds",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2023 allocation; historical universal award retained for A6"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            25
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "firstReader": {
+        "id": "lcvp-2023-cl-c4b",
+        "split": false,
+        "resultingCards": 1,
+        "marks": [
+          4
+        ],
+        "scope": [
+          "Two location reasons"
+        ],
+        "headings": [
+          "Local Business Enterprises"
+        ],
+        "paperPages": [
+          25
+        ],
+        "schemePages": [
+          15
+        ],
+        "reason": "Consider location supplies context, not a separately marked answer. Two reasons at two marks.",
+        "r4": "Six actual reasons; no R4 notice.",
+        "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+      },
+      "secondReader": {
+        "liveId": "lcvp-2023-cl-c4b",
+        "liveConceptId": "consider-location-business-local-area-reasons",
+        "liveInternalTopicId": "lcvp-link-modules-1-1",
+        "printedAddress": "2023 CL Section C Q4(b)",
+        "literalPaperQuestion": "Consider the location of a business in your local area. Outline two reasons why it is located there.",
+        "precedingContext": "A business requires many elements to be successful.",
+        "existingTotalMarks": 4,
+        "paperPrintedMarksNote": "Part allocation corroborated against original paper and scheme; see complete source pages.",
+        "decision": "retain-whole",
+        "reason": "Consider the location supplies the selected-business context, with no separate naming mark. The answered task is outlining two reasons.",
+        "printedAllocationQuotes": [
+          "Two valid reasons",
+          "2 x 2 marks (1+1)"
+        ],
+        "asks": [
+          {
+            "id": "lcvp-2023-cl-c4b",
+            "conceptId": "consider-location-business-local-area-reasons",
+            "identityStatus": "existing live identity preserved",
+            "sourceQuestionSpan": "Consider the location of a business in your local area. Outline two reasons why it is located there.",
+            "marks": 4,
+            "headingIds": [
+              "link-modules-common-2-local-business-enterprises"
+            ],
+            "headingReason": "Tests reasons for a local business’s location.",
+            "assessment": "Two reasons at 2 marks each, 1+1.",
+            "fullQuestionContextRequired": "Consider the location of a business in your local area. Outline two reasons why it is located there.",
+            "precedingContextRequired": "A business requires many elements to be successful."
+          }
+        ],
+        "choiceAndLinkageControls": [
+          "Retain the chosen local business and all six source models."
+        ],
+        "r4": [
+          {
+            "askId": "lcvp-2023-cl-c4b",
+            "scope": "partial",
+            "finding": "Option 4 Legal/Environmental issues is only a category; no particular reason linking it to the chosen location is printed. Retain all other printed reasons, including terse but actual reasons such as Availability of suitable workforce.",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "treatment": "retain all printed models; scoped fixed-line last notice with zero additional marks",
+            "archiveRecheck": "Not performed: SEC archive remains blocked; cached-source evidence only."
+          }
+        ],
+        "paperPhysicalPages": [
+          25
+        ],
+        "schemePhysicalPages": [
+          15
+        ],
+        "schemePrintedPages": [
+          14
+        ],
+        "paperEvidence": [
+          {
+            "year": 2023,
+            "kind": "exampapers",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+            "physicalPage": 25,
+            "text": "Leaving Certificate Vocational Programme 2023  \n25 \nLink Modules Examination  \nQ.4 \n25 marks \n \nA business requires many elements to be successful.   \n                                                    \n(a) \nWhy is it important for a business to plan for the future? \n \n \n \n \n \n \n \n \n \n \n \n \n(4 marks) \n \n \n \n(b) \nConsider the location of a business in your local area. Outline two reasons why it is located \nthere. \n \n \n \n \n \n \n \n \n \n             (4 marks) \n \n \n"
+          }
+        ],
+        "completeSchemePageEvidence": [
+          {
+            "year": 2023,
+            "kind": "markingschemes",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+            "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+            "physicalPage": 15,
+            "text": "14 \n \n \n \n \n \n \nQ.4  A business requires many elements to be successful. \n \n \n(a)  Why is it important for a business to plan for the future? \n \n                                                                                                                               4 marks \nTwo valid reasons  \n \n \n \n \n \n \n \n     2 x 2 marks (1 + 1) \n1. To foresee and anticipate future trends/changes in consumer tastes/problems \n2. It allows you set realistic aims/ objectives/goals/targets which are achievable \n3. You can review existing position and see if any changes are needed/make decisions \n4. You are aware of financial requirements and a plan is needed if applying for a loan or grant/ \nattract investors \n5. You can draw up budgets and limit spending/finance resources in the future \n6. To keep ahead of the competition.  \n7. Carry out a SWOT analysis to help the business to identify their Strength, Weaknesses, \nOpportunity and Threats \n8. Plan for resources needed e.g. staff \n \n(b)  Consider the location of a business in your local area. Outline two reasons why it is \n \nlocated there.  \n \n  \n \n \n \n \n \n \n \n \n \n4 marks \nTwo valid reasons  \n \n \n \n \n \n \n \n \n2 x 2 marks (1+1) \n1. Close to markets/availability of raw materials/customers/accessible. \n2. Premises was available, tradition, there a long time/industrial estate/ cost of premises \n3. Availability of suitable workforce \n4. Legal/Environmental issues \n5. Economic reasons/grant for being in a Business Centre/rural area. \n6. Infrastructure/close to good roads/parking/transport links/ Wi-Fi speeds \n \n \n(c) \nApply the marketing mix (Product, Price, Promotion, and Place) to a business enterprise \nthat you are familiar with.   \n \n \n \n \n \n \n \n 8 marks \nFour P’s named and applied      \n \n \n \n \n \n4 x 2 marks (1+1) \n4 P’s Marketing Mix   \n \n \n \n \n \n \nNo marks for headings \n1. Product/service description \n \n \n \n \n \n2 valid applications for  \n2. Price \n \n \n \n \n \n \n \n \neach of the 4 Ps \n3. Place \n4. Promotion  \n \n1. Product/service \nName of product \nUSP \nDescription \nPackaging \nQuality \n"
+          }
+        ],
+        "hintEvidence": {
+          "id": "lcvp-2023-cl-c4b",
+          "physicalLegacyGroup": "15",
+          "cardTopicHint": "lcvp-link-modules-1-1",
+          "priorAtlasHeadings": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "legacyCurriculumTags": [
+            {
+              "n": "15",
+              "primary": "lcvp-link-modules-1-1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lcvp-2023-cl-c5d",
+      "questions": [
+        "Does Statement and two expansions for this What can an employer do ... Explain your answers task justify a 3+6 split, or remain one explained-action task?",
+        "Settle each ask heading from its own question and answer, applying coordinator ruling3 for audiovisual recall."
+      ],
+      "liveCard": {
+        "id": "lcvp-2023-cl-c5d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-1",
+        "conceptId": "many-employers-having-problems-recruiting-employees",
+        "level": "common",
+        "year": 2023,
+        "section": "C",
+        "questionRef": "2023 CL Section C Q5(d)",
+        "questionText": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+        "stem": "The workplace and its environment are constantly changing and evolving.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers. 9 marks 3 answers 3 x 3 marks (1+1+1) Statement & 2 expansions",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers. 9 marks 3 answers 3 x 3 marks (1+1+1) Statement & 2 expansions Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. Flexible working hours/4 day working week | 5. Holidays | 6. Training / upskilling of existing staff to fill in house positions | 7. Promotion Prospects | 8. Opportunities to travel | 9. Advertise the positions available | 10. recruit from abroad | 11. Head hunt | 12. Offer incentivised work experience/funded courses to 3rd level students | 13. Wellbeing, gym, subsidised canteen, therapists, free food, Yoga sessions | 14. Allow people to work from home | 15. Having a diverse/ inclusive work force",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2023 allocation; historical universal award retained for A6"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            30
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "firstReader": {
+        "id": "lcvp-2023-cl-c5d",
+        "split": false,
+        "resultingCards": 1,
+        "marks": [
+          9
+        ],
+        "scope": [
+          "Explain ways employers attract employees"
+        ],
+        "headings": [
+          "Introduction to Working Life"
+        ],
+        "paperPages": [
+          28,
+          30
+        ],
+        "schemePages": [
+          18
+        ],
+        "reason": "Explain your answers elaborates one remedy task. Printed Statement and two expansions does not supply independent reasons/justifications task. Keep 3x3.",
+        "r4": "Fifteen actual remedies; preserve models and criteria without supplying expansions.",
+        "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+      },
+      "secondReader": {
+        "liveId": "lcvp-2023-cl-c5d",
+        "liveConceptId": "many-employers-having-problems-recruiting-employees",
+        "liveInternalTopicId": "lcvp-link-modules-0-1",
+        "printedAddress": "2023 CL Section C Q5(d)",
+        "literalPaperQuestion": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+        "precedingContext": "The workplace and its environment are constantly changing and evolving.",
+        "existingTotalMarks": 9,
+        "paperPrintedMarksNote": "Part allocation corroborated against original paper and scheme; see complete source pages.",
+        "decision": "split",
+        "reason": "The paper asks what employers can do, then separately asks Explain your answers. The scheme expressly labels one statement and two expansions within each three-mark response, supporting 3+6.",
+        "printedAllocationQuotes": [
+          "3 answers",
+          "3 x 3 marks (1+1+1)",
+          "Statement & 2 expansions"
+        ],
+        "asks": [
+          {
+            "id": "lcvp-2023-cl-c5d",
+            "conceptId": "many-employers-having-problems-recruiting-employees",
+            "identityStatus": "existing live identity preserved",
+            "sourceQuestionSpan": "What can an employer do to attract potential employees to their organisation?",
+            "marks": 3,
+            "headingIds": [
+              "link-modules-common-1-introduction-to-working-life"
+            ],
+            "headingReason": "Tests employment offers that attract workers.",
+            "assessment": "Three action statements at one mark each.",
+            "fullQuestionContextRequired": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+            "precedingContextRequired": "The workplace and its environment are constantly changing and evolving."
+          },
+          {
+            "id": "lcvp-2023-cl-c5d-2",
+            "conceptId": "many-employers-having-problems-recruiting-employees-r7-part-2",
+            "identityStatus": "proposed new identity, collision checked at pinned main",
+            "sourceQuestionSpan": "Explain your answers.",
+            "marks": 6,
+            "headingIds": [
+              "link-modules-common-1-introduction-to-working-life"
+            ],
+            "headingReason": "Explains employment offers that attract workers.",
+            "assessment": "Two one-mark expansions for each of the same three statements.",
+            "fullQuestionContextRequired": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+            "precedingContextRequired": "The workplace and its environment are constantly changing and evolving."
+          }
+        ],
+        "choiceAndLinkageControls": [
+          "Keep the recruitment-shortage sentence and workplace stem with both parts.",
+          "Preserve all fifteen action models, with their printed examples and clarifications.",
+          "Link explanation to the same three actions; no invented cross-card scoring rule."
+        ],
+        "r4": [
+          {
+            "askId": "lcvp-2023-cl-c5d-2",
+            "scope": "partial",
+            "finding": "The scheme requires two expansions for each statement but supplies bare actions for options 1, 3, 5, 7, 8, 9, 10, 11, 14 and 15, and does not give two expansions for every other option either. Retain all examples/clarifications it does print; scope the notice to missing expansions, not the action pool.",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "treatment": "retain all printed models; scoped fixed-line last notice with zero additional marks",
+            "archiveRecheck": "Not performed: SEC archive remains blocked; cached-source evidence only."
+          }
+        ],
+        "paperPhysicalPages": [
+          28,
+          30
+        ],
+        "schemePhysicalPages": [
+          18
+        ],
+        "schemePrintedPages": [
+          17
+        ],
+        "paperEvidence": [
+          {
+            "year": 2023,
+            "kind": "exampapers",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+            "physicalPage": 28,
+            "text": "Leaving Certificate Vocational Programme 2023  \n28 \nLink Modules Examination  \n \nQ.5   \n25 marks \n \nThe workplace and its environment are constantly changing and evolving. \n \n(a) \n  Identify two differences between work and school.    \n    \n \n             (4 marks) \n \n \n \n(b) \nWhat can unemployed people do to help themselves to return to the workplace?                \n   \n \n \n \n \n \n \n                                                      (6 marks)  \n \n \n"
+          },
+          {
+            "year": 2023,
+            "kind": "exampapers",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+            "physicalPage": 30,
+            "text": "Leaving Certificate Vocational Programme 2023  \n30 \nLink Modules Examination  \n(d) \nMany employers are having problems recruiting employees. What can an employer do to \nattract potential employees to their organisation? Explain your answers.                  (9 marks)\n   \n \n"
+          }
+        ],
+        "completeSchemePageEvidence": [
+          {
+            "year": 2023,
+            "kind": "markingschemes",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+            "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+            "physicalPage": 18,
+            "text": "17 \n \n \n(c) \n \n(i)  \nDescribe what a contract of employment is.  \n \n \n3 marks (1 + 1 + 1) \nA legally binding agreement (a written statement) (1) between the employer and the employee (1) \ndetailing the terms and conditions of the employment (1) \n(ii)  \nList the key areas included in a contract of employment   \n3 marks \n3 x 1 marks  \n1. Employer and Employee Name and address \n2. Title of job/description of work \n3. Start date/duration of contract \n4. Remuneration including pay, overtime, bonus, commission \n5. Hours of work including start and finish times \n6. Probationary period \n7. Holiday entitlements \n8. Sick pay/sick leave entitlements \n9. Notice to be given of termination of employment \n10. Dismissal procedures \n11. Pension details \n12. Employer/Employee signature \n13. Statutory leave e.g. Maternity/paternity leave \n \n(d) Many employers are having problems recruiting employees.  What can an employer do \nto attract potential employees to their organisation?  Explain your answers. \n \n  \n \n \n \n \n \n \n9 marks \n3 answers \n \n \n \n \n \n \n3 x 3 marks (1+1+1) \n \n  \n \n \n \n \n \n \nStatement & 2 expansions \n1. Attractive remuneration/pay \n \n \n2. Rewards/Good bonuses/share options/health insurance/accommodation/company \ncar/fuel card                                            \n3. Good working conditions/healthy work environment                                                       \n4. Flexible working hours/4 day working week                                                              \n5. Holidays                                                                                        \n6. Training / upskilling of existing staff to fill in house positions \n7. Promotion Prospects  \n8. Opportunities to travel \n9. Advertise the positions available \n10. recruit from abroad \n11. Head hunt \n12. Offer incentivised work experience/funded courses to 3rd level students \n13. Wellbeing, gym, subsidised canteen, therapists, free food, Yoga sessions \n14. Allow people to work from home \n15. Having a diverse/ inclusive work force \n \n"
+          }
+        ],
+        "hintEvidence": {
+          "id": "lcvp-2023-cl-c5d",
+          "physicalLegacyGroup": "16",
+          "cardTopicHint": "lcvp-link-modules-0-1",
+          "priorAtlasHeadings": [
+            "link-modules-common-1-introduction-to-working-life"
+          ],
+          "legacyCurriculumTags": [
+            {
+              "n": "16",
+              "primary": "lcvp-link-modules-0-0",
+              "secondary": "lcvp-link-modules-0-1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lcvp-2023-cl-c6d",
+      "questions": [
+        "Do Skills learned/improved, Recommendations for improvement/what would you do better, and How they worked as a team themselves supply indicative reasons to evaluate a visit, or need scoped missing-explanation notices? Preserve all six original suggestions."
+      ],
+      "liveCard": {
+        "id": "lcvp-2023-cl-c6d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "reasons-class-should-evaluate-visit-out",
+        "level": "common",
+        "year": 2023,
+        "section": "C",
+        "questionRef": "2023 CL Section C Q6(d)",
+        "questionText": "State and explain reasons why your class should evaluate the visit out/visit in.",
+        "stem": "The visit out and visit in activities in Link Modules can provide many learning opportunities.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "State and explain reasons why your class should evaluate the visit out/visit in. 9 marks 3 x 3 marks (1 + 1+ 1)",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: State and explain reasons why your class should evaluate the visit out/visit in. 9 marks 3 x 3 marks (1 + 1+ 1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Was the visit a success/were the aims met/did everything go according to plan | 2. Skills learned/improved | 3. Recommendations for improvement/what would you do better | 4. How they worked as a team | 5. To be able to write a good quality summary report | 6. See if you would recommend it to future groups",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2023 allocation; historical universal award retained for A6"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            33
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "firstReader": {
+        "id": "lcvp-2023-cl-c6d",
+        "split": false,
+        "resultingCards": 1,
+        "marks": [
+          9
+        ],
+        "scope": [
+          "Reasons to evaluate the visit out"
+        ],
+        "headings": [
+          "Enterprise Skills"
+        ],
+        "paperPages": [
+          31,
+          33
+        ],
+        "schemePages": [
+          19
+        ],
+        "reason": "State and explain reasons is one instruction, three reasons at three marks; no separate category award.",
+        "r4": "Six actual reasons; no whole R4 notice.",
+        "liveIdentity": "Retain existing ID and conceptId on first ask; use new suffixed IDs only for additional asks."
+      },
+      "secondReader": {
+        "liveId": "lcvp-2023-cl-c6d",
+        "liveConceptId": "reasons-class-should-evaluate-visit-out",
+        "liveInternalTopicId": "lcvp-link-modules-1-1",
+        "printedAddress": "2023 CL Section C Q6(d)",
+        "literalPaperQuestion": "State and explain reasons why your class should evaluate the visit out/visit in.",
+        "precedingContext": "The visit out and visit in activities in Link Modules can provide many learning opportunities.",
+        "existingTotalMarks": 9,
+        "paperPrintedMarksNote": "Part allocation corroborated against original paper and scheme; see complete source pages.",
+        "decision": "retain-whole",
+        "reason": "State and explain is not assigned separate semantic marks by the scheme. Keep one response set at the printed 3×3 allocation.",
+        "printedAllocationQuotes": [
+          "3 x 3 marks (1 + 1+ 1)"
+        ],
+        "asks": [
+          {
+            "id": "lcvp-2023-cl-c6d",
+            "conceptId": "reasons-class-should-evaluate-visit-out",
+            "identityStatus": "existing live identity preserved",
+            "sourceQuestionSpan": "State and explain reasons why your class should evaluate the visit out/visit in.",
+            "marks": 9,
+            "headingIds": [
+              "link-modules-common-2-enterprise-skills"
+            ],
+            "headingReason": "Tests why an organised learning activity should be evaluated.",
+            "assessment": "Three reasons at 3 marks each, 1+1+1.",
+            "fullQuestionContextRequired": "State and explain reasons why your class should evaluate the visit out/visit in.",
+            "precedingContextRequired": "The visit out and visit in activities in Link Modules can provide many learning opportunities."
+          }
+        ],
+        "choiceAndLinkageControls": [
+          "Preserve all six printed evaluation suggestions and the visit context.",
+          "The whole-question business hint does not replace the part’s evaluation skill."
+        ],
+        "r4": [
+          {
+            "askId": "lcvp-2023-cl-c6d",
+            "scope": "partial",
+            "finding": "Suggestions 2 Skills learned/improved, 3 Recommendations for improvement/what would you do better and 4 How they worked as a team state areas for evaluation but do not explain the reason for evaluating them. Retain all six suggestions and scope the notice to missing explanations.",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "treatment": "retain all printed models; scoped fixed-line last notice with zero additional marks",
+            "archiveRecheck": "Not performed: SEC archive remains blocked; cached-source evidence only."
+          }
+        ],
+        "paperPhysicalPages": [
+          31,
+          33
+        ],
+        "schemePhysicalPages": [
+          19
+        ],
+        "schemePrintedPages": [
+          18
+        ],
+        "paperEvidence": [
+          {
+            "year": 2023,
+            "kind": "exampapers",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+            "physicalPage": 31,
+            "text": "Leaving Certificate Vocational Programme 2023  \n31 \nLink Modules Examination  \nQ.6  \n \n \n \n \n \n \n \n \n \n \n              25 marks \n \nThe visit out and visit in activities in Link Modules can provide many learning opportunities. \n \n \n(a) \nName two Leaving Certificate subjects you are studying and outline how both would be \nuseful in helping you to understand the operation of a business. \n \n \n (4 marks) \n \n(b)   Explain three skills you learned/improved as a result of planning your visit out/visit in. \n   \n               \n \n \n \n \n \n \n \n             (6 marks) \n \n \n"
+          },
+          {
+            "year": 2023,
+            "kind": "exampapers",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+            "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+            "physicalPage": 33,
+            "text": "Leaving Certificate Vocational Programme 2023  \n33 \nLink Modules Examination  \n(d) \nState and explain reasons why your class should evaluate the visit out/visit in. \n \n                                       \n \n \n \n \n \n \n \n \n(9 marks) \n \n \n"
+          }
+        ],
+        "completeSchemePageEvidence": [
+          {
+            "year": 2023,
+            "kind": "markingschemes",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+            "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+            "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+            "physicalPage": 19,
+            "text": "18 \n \n \n \nQ.6  The visit out and visit in activities in Link Modules provide many learning opportunities. \n \n (a)  Name two Leaving Certificate subjects you are studying and outline how both would be \nuseful in helping you to understand the operation of a business.   \n \n \n  \n \n \n \n \n \n \n \n \n \n4 marks \n  \n \n \n \n \n \n \n \n \n 2 x 2 marks (1 + 1) \n \n  \n \n \n \n \n \n1m for subject, 1m for operation of business \n \n \nTwo subjects named (1 +1) \n \nHow the subject was useful in understanding the operation of the business (1+1) \n \n \n(b) \n Explain three skills you learned/improved as a result of planning your visit out/visit in.                              \n  \n \n \n \n \n \n \n \n6 marks  \n \n  \n \n \n \n \n \n \n \n3 x 2 marks (1 + 1) \n \n  \n \n \n \n \n \n \n \n1m for skill, 1m for expansion \n \n  \n \n \n \n \n \n \n \n \n1. Communication \n2. Organisation \n3. Planning  \n4. Teamwork \n5. Interpersonal \n6. Financial skills \n7. Research skills \nList is not exhaustive \n \n(c) \nWhy do organisations/businesses encourage visits out/visits in from schools? \n \n \n  \n \n \n \n \n \n \n \n6 marks  \n \n  \n \n \n \n \n \n \n \n3 x 2 marks (1 + 1)  \n \n  \n \n \n \n \n \n \n \nStatement and Expansion \n1. Inform the community about their organisation \n2. To improve their image/enhance reputation  \n3. Give back to the community/part of their CSR strategy \n4. Identify future employees \n5. Attract customers/increase sales \n \n \n(d) \nState and explain reasons why your class should evaluate the visit out/visit in.  \n \n \n \n \n \n \n \n \n \n \n \n9 marks  \n \n \n \n \n \n \n \n \n \n \n \n3 x 3 marks (1 + 1+ 1)  \n \n1. Was the visit a success/were the aims met/did everything go according to plan \n \n \n2. Skills learned/improved \n3. Recommendations for improvement/what would you do better \n4. How they worked as a team \n5. To be able to write a good quality summary report \n6. See if you would recommend it to future groups \n \n"
+          }
+        ],
+        "hintEvidence": {
+          "id": "lcvp-2023-cl-c6d",
+          "physicalLegacyGroup": "17",
+          "cardTopicHint": "lcvp-link-modules-1-1",
+          "priorAtlasHeadings": [
+            "link-modules-common-2-local-business-enterprises"
+          ],
+          "legacyCurriculumTags": [
+            {
+              "n": "17",
+              "primary": "lcvp-link-modules-1-1"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

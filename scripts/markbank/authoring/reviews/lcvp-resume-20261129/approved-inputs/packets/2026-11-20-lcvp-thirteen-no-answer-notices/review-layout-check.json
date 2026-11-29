@@ -1,0 +1,18 @@
+{
+  "at": "2026-11-20T00:56:25.074Z",
+  "scope": "Static approval document only; no production application claim",
+  "cases": [
+    {
+      "width": 390,
+      "articles": 26,
+      "corrections": 13,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "articles": 26,
+      "corrections": 13,
+      "overflow": false
+    }
+  ]
+}

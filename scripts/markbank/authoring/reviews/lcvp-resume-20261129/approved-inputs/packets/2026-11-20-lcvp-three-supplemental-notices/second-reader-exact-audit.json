@@ -1,0 +1,409 @@
+{
+  "reader": "/root/russian_independent_review",
+  "at": "2026-11-20T10:41:52.611394+00:00",
+  "method": "Exact-proposal audit after earlier independent full-source readings; both readers results may now be consulted. This is not a fresh independent census, approval, generator run, application test or release clearance.",
+  "proposalSha256": "336cf5e24694b17a242b1ebd264fecd2a0cf70cdd92b0e57797078ccb0f7eae8",
+  "cardsSha256": "8b8c3b32daedad6f42f1a6a05bdc02af7fd6934277b2727a2e08f24ff5023fa4",
+  "filingsSha256": "f154b1b7701ed0aa88659a3b6513c9d4fbf117c9e7ceab0c3ea2d8d8abd3837d",
+  "reviewHtmlSha256": "ca844dd187178f5465fa5f6063c575c8b9be3abac8f82fe6a65cc4f301054140",
+  "main": "2d06c74594a1e80115e697333908f8d33e8c9a84",
+  "authoredBlobSha256": "fffce0f1e7d347efc6835510377b27cfdc11105d540e8bd416e9556b79ae460f",
+  "runtimeBlobSha256": "ddbace4e97e0b7560bb02e7e11c0db75daff5c1325e28b3b4b853e8d896fedba",
+  "cards": 3,
+  "marks": 19,
+  "status": "Pass exact source, preservation, settled-heading and literal-predicate checks; no full generator/application/release clearance.",
+  "findings": [
+    {
+      "cardId": "lcvp-2016-cl-c3d",
+      "marks": 9,
+      "beforeEqualsPinnedMain": true,
+      "preservation": "Exact complete pending-guidance proposed card with one final null-mark criterion appended; all five original guidance rows unchanged.",
+      "questionIdentityConceptInternalTopicTotalAndSourceMaterialsUnchanged": true,
+      "literalBuilderPredicates": {
+        "questionTotal": true,
+        "unprinted": [
+          {
+            "rowId": "unprinted-answer",
+            "marks": null,
+            "lastAfterPrintedRows": true,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "source": {
+        "paperPhysicalPages": [
+          22
+        ],
+        "schemePhysicalPages": [
+          12
+        ],
+        "schemePrintedPages": [
+          10
+        ],
+        "sourcePages": [
+          {
+            "role": "fullSchemePages",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2016/LC462CLP000EV.pdf",
+            "sha256": "c4d3e8b7ad6a6b16b7a19a3d3412ee001347045d7c97e02e44939f16a9d13838",
+            "physicalPage": 12,
+            "text": "10 \n \n(d) \nWrite out the evaluation you completed for your work experience/work shadowing placement.\n \n9 marks \nEvaluation in light of: \n1. Career Aspirations \n2. Future Studies \n3. What has been learned can be applied to work in the:  Home \n4. School \n5. Community \n \n4 @ 2m (0/2) \n1 @ 1m                         \nQ.4                                                                                              \n Choco Ltd needs to recruit an Accounts Manager. The following is a job advertisement for the         \nposition. \n \n(a) \nState four ways Choco Ltd. could advertise this position. \n4  marks \n1. Newspapers \n2. Job centre/Solas Training Centers \n3. Recruitment agency \n4. On-line/Internet/Website \n5. Radio \n6. TV-Aertel \n7. Employment magazines \n8. Internal notice board/word of mouth \n9. Job Fairs \n10. Social media e.g. twitter/instagram/facebook \n \n 4 items @ 1m each \n \n \n(b) \nExplain two of the underlined words in the advertisement. \n \n \n6 marks \n \nInterpersonal skills: skills we use to communicate and interact with each other. \n \nCovering letter: a letter that accompanies a CV/explains why you should be given an interview. \n \nReferences: a letter/email/phonecall that sets out your suitability/skills/qualities/employment history/from \nprevious employer/personal contact/educational establishment/can be added to a CV \n \nPersonnel Manager: the person who is in charge of the department that deals with \nemployment/training/support etc.   \n2 @ 3m \n \n(2 + 1) \n",
+            "freshLocalPdfTextMatchesFrozenSource": true
+          },
+          {
+            "role": "originalPaperPages",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+            "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+            "physicalPage": 22,
+            "text": "Page 22 of 32 \n(d) \nWrite out the evaluation you completed for your work experience/work shadowing \nplacement.  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n  \n \n  \n \n9 marks \n \n \n",
+            "freshLocalPdfTextMatchesFrozenSource": true
+          },
+          {
+            "role": "fullPrecedingPaperContext",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2016/LC462CLPO00EV.pdf",
+            "sha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+            "physicalPage": 20,
+            "text": "Page 20 of 32 \nSection C \nGeneral Questions \n100 marks \nOffice Use \nOnly \nQ.3 Participation in LCVP work experience/work shadowing gives you an invaluable \ninsight into the world of work.       \n1 \n2 \n(a)   Outline two ways work experience/work shadowing differs from school work. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n                                                                                                                                           \n4 marks \n \n \n(b) \nIdentify three outcomes for you from participating in work experience/work \nshadowing placement. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n6 marks  \n \n \n",
+            "freshLocalPdfTextMatchesFrozenSource": true
+          }
+        ],
+        "previouslyViewedOriginalImages": [
+          {
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/paper-06.png",
+            "sha256": "2482e0d0111f8210fb4233a76b8026de74575de67b2d4858f8ec777373cf0df3",
+            "kind": "paper",
+            "physicalPages": [
+              21,
+              22,
+              23,
+              24
+            ],
+            "actuallyViewed": true,
+            "readingStage": "earlier source-review image reused with full source text"
+          },
+          {
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/scheme-03.png",
+            "sha256": "a5a7e3c749f80420477d3693f5ff896f1c60ad0ccf3613f11c632fce66a8cd55",
+            "kind": "scheme",
+            "physicalPages": [
+              9,
+              10,
+              11,
+              12
+            ],
+            "actuallyViewed": true,
+            "readingStage": "full-census original-page reading"
+          }
+        ],
+        "visualLimitation": "Images were actually seen in the cited earlier full-source census. This exact-proposal audit reread cached original PDF text and verified image hashes; no new render or visual-sweep claim."
+      },
+      "reviewImageCopies": [
+        {
+          "reviewPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/evidence/2016-paper-06.png",
+          "sha256": "2482e0d0111f8210fb4233a76b8026de74575de67b2d4858f8ec777373cf0df3",
+          "originalPath": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/paper-06.png",
+          "exactCopy": true
+        },
+        {
+          "reviewPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/evidence/2016-scheme-03.png",
+          "sha256": "a5a7e3c749f80420477d3693f5ff896f1c60ad0ccf3613f11c632fce66a8cd55",
+          "originalPath": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2016-main/scheme-03.png",
+          "exactCopy": true
+        }
+      ],
+      "sourceBinding": {
+        "main": "2d06c74594a1e80115e697333908f8d33e8c9a84",
+        "runtimePath": "components/MarkBank/cards/lcvp/common.ts",
+        "paperFileid": "LC462CLPO00EV",
+        "paperOriginalSha256": "fa035b6dea179a129bfc8654becd56f4f46e007c9b34826e1fc7987f92199903",
+        "runtimeHeader": "...base, kind: \"question\",\n    year: 2016, level: \"common\",\n    paperFileid: \"LC462CLPO00EV\",\n    schemeCitation: \"Marking points quoted from the SEC marking scheme, Link Modules 2016 Common Level — © State Examinations Commission.\",",
+        "limitation": "Existing live source metadata and page bindings remain exact; no browser/source-opening check in this audit."
+      },
+      "filing": [
+        [
+          "link-modules-common-1-work-placement"
+        ],
+        "r2"
+      ],
+      "knownOverlap": [
+        {
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-whole-question/proposed-cards.json",
+          "sha256": "26657e4ea93f72554303f92425e92b5dbc66fcdf9e36be4f17b6d86ba2b4cc6c",
+          "hasFixedLine": false
+        }
+      ],
+      "overlapDisposition": "Explicit supersession of these two cards only in immutable pending8"
+    },
+    {
+      "cardId": "lcvp-2018-cl-c6c",
+      "marks": 8,
+      "beforeEqualsPinnedMain": true,
+      "preservation": "Exact complete pending-guidance proposed card with one final null-mark criterion appended; all five original guidance rows unchanged.",
+      "questionIdentityConceptInternalTopicTotalAndSourceMaterialsUnchanged": true,
+      "literalBuilderPredicates": {
+        "questionTotal": true,
+        "unprinted": [
+          {
+            "rowId": "unprinted-answer",
+            "marks": null,
+            "lastAfterPrintedRows": true,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "source": {
+        "paperPhysicalPages": [
+          32
+        ],
+        "schemePhysicalPages": [
+          18
+        ],
+        "schemePrintedPages": [
+          16
+        ],
+        "sourcePages": [
+          {
+            "role": "fullSchemePages",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2018/LC462CLP000EV.pdf",
+            "sha256": "90aa2988c3fb84ca6fcea3ee15a371cb77b9b97da18ee1aad7dd3838c3ad7006",
+            "physicalPage": 18,
+            "text": "16 \n \n    \n \n \n \n  \n (d) What recommendations would you give to students planning their first LCVP class activity.                                \n \n \n9 Marks \n             \n1. \nSet realistic goals/have clear aims/so everyone is clear on what needs to be done. \n2. \nPick suitable research methods/carry out research/ get advice before making plans.  No \npoint planning for something which will not work. \n3. \nSet out a time plan in advance, make a list of all that has to be considered and completed.  \nThis means you can ask for help in good time. \n4. \nAction steps/delegate roles/make sure the correct people are in charge of the correct jobs, \nthis leads to efficient completion of tasks. \n5. \nPlan finances/resourses required for the activity. \n6. \nBe aware that it is a team event and involves everyone, this means that everyone will pull \ntogether, help those who need it to complete their task. \n7. \nHave regular meetings and stick to the time plan, this will relieve stress. \n \n                                                                                                                                      3@3m(1+1+1) \n \n \nQ.6 Your LCVP class has been involved in carrying out an enterprise activity. \n \n              \n \n(a) List three methods of generating an idea for a class project. \n \n \n3 marks \n \n1. \nBrainstorming/suggestion box/mind map/class discussion/placemats. \n2. \nAsking other students/ask teacher /family/friends.  \n3. \nResearching projects online. \n4. \nReviewing needs in school/locality/ Study hobbies/interests/look at what is on sale in the \nshops. \n5. \nAdapt competitiors ideas/Ideas from abroad. \n6. \nFinding solutions to problems. \n7. \nDo market research/survey/questionnaire \n8. \nCopy idea from a previous business. \n \n \n \n \n \n \n \n \n \n \n \n \n3@1m \n(b)    Explain what is meant by the term “marketing mix”. \n6 marks \n \nA combination of /  Product, Price, Place and Promotion / to achieve goals, sell a product/service  \n \n1m \n         /  \n4@1m  \n \n            /     \n1m \n \n \n \n(c) Draft the marketing section you would have included in your report on this activity. \n \n \n8 marks \n1. \nMarket research/target market \n2. \nProduct/Packaging/USP/design \n3. \nPrice \n4. \nPlace \n5. \nPromotion \n \n \n \n \n \n \n \n \n \n2 points under each heading \n \n \n \n \n \n \n \n \n \nNo marks for headings \n \n \n \n \n \n \n \n \n \n4@2(1+1) \n  \n \n \n",
+            "freshLocalPdfTextMatchesFrozenSource": true
+          },
+          {
+            "role": "originalPaperPages",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2018/LC462CLP000EV.pdf",
+            "sha256": "3e7b2a2c14343b958d854641b637afca191a22ba6ae674e7d0fcfc81cd9c1276",
+            "physicalPage": 32,
+            "text": "Leaving Certificate Vocational Programme \n32 \n \nLink Modules Examination 2018 \n(c) \nDraft the marketing section you would have included in your report on this activity. \n \n(8 marks)  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nExaminer \nonly \n",
+            "freshLocalPdfTextMatchesFrozenSource": true
+          },
+          {
+            "role": "fullPrecedingPaperContext",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2018/LC462CLP000EV.pdf",
+            "sha256": "3e7b2a2c14343b958d854641b637afca191a22ba6ae674e7d0fcfc81cd9c1276",
+            "physicalPage": 31,
+            "text": "Leaving Certificate Vocational Programme \n31 \n \nLink Modules Examination 2018 \nQ.6   \n(25 marks)  \nYour LCVP class has been involved in carrying out an enterprise activity. \n(a) \nList three methods of generating an idea for a class project. \n(3 marks) \n \n \n \n \n \n \n \n(b) \nExplain what is meant by the term ‘marketing mix’. \n(6 marks) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nExaminer \nonly \npage \nrunning \n",
+            "freshLocalPdfTextMatchesFrozenSource": true
+          }
+        ],
+        "previouslyViewedOriginalImages": [
+          {
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2018-main/paper-08.png",
+            "sha256": "e28f811064d61db48a3ab4cbe07f5369cdc68f893a64bebd326da72ac9d39583",
+            "kind": "paper",
+            "physicalPages": [
+              29,
+              30,
+              31,
+              32
+            ],
+            "actuallyViewed": true,
+            "readingStage": "Reopened in this full census. Paper08/09 and scheme05 successfully reopened after an earlier batched-image result was truncated."
+          },
+          {
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2018-main/scheme-05.png",
+            "sha256": "3e550862417fa58a4c6ff85132e00f23fc29c2bd2aced34173b88fb22681a757",
+            "kind": "scheme",
+            "physicalPages": [
+              17,
+              18,
+              19,
+              20
+            ],
+            "actuallyViewed": true,
+            "readingStage": "Reopened in this full census. Paper08/09 and scheme05 successfully reopened after an earlier batched-image result was truncated."
+          }
+        ],
+        "visualLimitation": "Images were actually seen in the cited earlier full-source census. This exact-proposal audit reread cached original PDF text and verified image hashes; no new render or visual-sweep claim."
+      },
+      "reviewImageCopies": [
+        {
+          "reviewPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/evidence/2018-paper-08.png",
+          "sha256": "e28f811064d61db48a3ab4cbe07f5369cdc68f893a64bebd326da72ac9d39583",
+          "originalPath": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2018-main/paper-08.png",
+          "exactCopy": true
+        },
+        {
+          "reviewPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/evidence/2018-scheme-05.png",
+          "sha256": "3e550862417fa58a4c6ff85132e00f23fc29c2bd2aced34173b88fb22681a757",
+          "originalPath": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2018-main/scheme-05.png",
+          "exactCopy": true
+        }
+      ],
+      "sourceBinding": {
+        "main": "2d06c74594a1e80115e697333908f8d33e8c9a84",
+        "runtimePath": "components/MarkBank/cards/lcvp/common.ts",
+        "paperFileid": "LC462CLP000EV",
+        "paperOriginalSha256": "3e7b2a2c14343b958d854641b637afca191a22ba6ae674e7d0fcfc81cd9c1276",
+        "runtimeHeader": "...base, kind: \"question\",\n    year: 2018, level: \"common\",\n    paperFileid: \"LC462CLP000EV\",\n    schemeCitation: \"Marking points quoted from the SEC marking scheme, Link Modules 2018 Common Level — © State Examinations Commission.\",",
+        "limitation": "Existing live source metadata and page bindings remain exact; no browser/source-opening check in this audit."
+      },
+      "filing": [
+        [
+          "link-modules-common-2-an-enterprise-activity"
+        ],
+        "r2"
+      ],
+      "knownOverlap": [
+        {
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-whole-question/proposed-cards.json",
+          "sha256": "26657e4ea93f72554303f92425e92b5dbc66fcdf9e36be4f17b6d86ba2b4cc6c",
+          "hasFixedLine": false
+        }
+      ],
+      "overlapDisposition": "Explicit supersession of these two cards only in immutable pending8"
+    },
+    {
+      "cardId": "lcvp-2026-cl-b3iii",
+      "marks": 2,
+      "beforeEqualsPinnedMain": true,
+      "preservation": "Exact audited action-plan draft; original2@1 controls/parts and full case preserved.",
+      "questionIdentityConceptInternalTopicTotalAndSourceMaterialsUnchanged": true,
+      "literalBuilderPredicates": {
+        "questionTotal": true,
+        "unprinted": [
+          {
+            "rowId": "action-plan-content",
+            "marks": 2,
+            "lastAfterPrintedRows": false,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "source": {
+        "paperPhysicalPages": [
+          12
+        ],
+        "schemePhysicalPages": [
+          8
+        ],
+        "schemePrintedPages": [
+          7
+        ],
+        "sourcePages": [
+          {
+            "role": "fullSchemePages",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+            "sha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+            "physicalPage": 8,
+            "text": "7 \n \n(iii)    Construct an action plan for Slí Abhaile to set up the hostel, using relevant \nheadings.  \n \n \n \n \n \n \n               2@1m \n \n \nNO MARKS FOR HEADINGS \n \nAction Plan:  \n1. Aims/Objectives \n2. Research methods \n3. Analysis of research \n4. Resources  \n5. Action steps  \n6. Schedule of time \n7. Costings/finance \n8. Evaluation methods \n \n \n",
+            "freshLocalPdfTextMatchesFrozenSource": true
+          },
+          {
+            "role": "originalPaperPages",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+            "sha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+            "physicalPage": 12,
+            "text": "Leaving Certificate Vocational Programme 2026  \n12 \nLink Modules Examination  \nQ.3  (i) \nIdentify three methods of promoting the charity Slí Abhaile. \n(ii) \nOutline the factors that Slí Abhaile may consider when deciding the location for their \nhostel. \n(iii)  Construct an action plan for Slí Abhaile to set up the hostel, using relevant headings.\n \n(12 marks) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+            "freshLocalPdfTextMatchesFrozenSource": true
+          },
+          {
+            "role": "fullPrecedingPaperContext",
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+            "sha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+            "physicalPage": 9,
+            "text": "Leaving Certificate Vocational Programme 2026  \n9 \nLink Modules Examination  \n \n \n \nSlí Abhaile \n \nMichael worked for a multinational company in the IT sector as a manufacturing technician. The \ncompany underwent a restructuring process leading to large scale job losses in its Irish facility. \nUnfortunately, Michael lost his job and was made unemployed for the first time in his life. He \nfound it difficult to get another job as his skillset was specific to the IT sector. With his redundancy \nand savings used up, Michael could no longer afford to pay his rent and was evicted. \n \nMichael found himself homeless and turned to Depaul Ireland for help and support. They gave him \ntemporary accommodation in a hostel and helped him to secure a place on a training course \nallowing him to upskill.  Thankfully, on completion of the course, he secured a job and managed to \nget permanent accommodation. He was able to rebuild his life.  \n \nRemembering the friendship and support he received from Depaul Ireland, Michael found ways to \ngive back to the charity whenever he could. He helped with fundraising campaigns and \nvolunteered on the soup run one night a week.  \n \nAs part of a new job, Michael was relocated to Drumbridge, a medium size town, in the south \nwest.  Recently, Michael noticed that there were people sleeping rough in the town centre. The \nimpact of the recent surge in homelessness on the local community has been seen economically \nand socially in the town.   \n \nMichael soon realised there wasn’t any homeless charity providing supports in the town. He \ndecided to help by starting a soup run and distributing personal care packs to any homeless people \nhe encountered. It was just himself and his wife, Rita, to begin with which meant they could only \nhelp a small number of people. Through setting up a social media account showing the work that \nthey are doing, Michael and Rita now have 20 volunteers helping out regularly, which means they \ncan help a greater number of clients. This account has also helped them to secure sponsorship and \ndonations.     \n \nAs demand for their services grew, Michael decided to set up a charity, Slí Abhaile.  He contacted \nthe Charity Regulator who advised him that the trustees of the charity (Michael and Rita) must \napply for a Registered Charity number, as it is a legal requirement.  \n \nMichael has decided to form a committee, ‘The Slí Abhaile Action Group’, as he has many plans for \nthe charity.  He hopes to expand the range of supports he is currently offering, including a hostel \nin the medium term and building social housing in the long term. The action group will need a \nvariety of skills and expertise to help develop and execute these plans successfully.  \n \n \nSection B \nCase Study \n30 marks \n",
+            "freshLocalPdfTextMatchesFrozenSource": true
+          }
+        ],
+        "previouslyViewedOriginalImages": [
+          {
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-03.png",
+            "sha256": "85523c4162c74f80ac7c259d319fe1d9dc80abe237d4da20ff8131235ea5865d",
+            "kind": "paper",
+            "physicalPages": [
+              9,
+              10,
+              11,
+              12
+            ],
+            "actuallyViewed": true,
+            "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+          },
+          {
+            "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/scheme-02.png",
+            "sha256": "81c2de5ceb7020adfc7b379d9706c45c736aff9934716e072a6bae05037d81c0",
+            "kind": "scheme",
+            "physicalPages": [
+              5,
+              6,
+              7,
+              8
+            ],
+            "actuallyViewed": true,
+            "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+          }
+        ],
+        "visualLimitation": "Images were actually seen in the cited earlier full-source census. This exact-proposal audit reread cached original PDF text and verified image hashes; no new render or visual-sweep claim."
+      },
+      "reviewImageCopies": [
+        {
+          "reviewPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/evidence/2026-paper-03.png",
+          "sha256": "85523c4162c74f80ac7c259d319fe1d9dc80abe237d4da20ff8131235ea5865d",
+          "originalPath": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-03.png",
+          "exactCopy": true
+        },
+        {
+          "reviewPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-three-supplemental-notices/evidence/2026-scheme-02.png",
+          "sha256": "81c2de5ceb7020adfc7b379d9706c45c736aff9934716e072a6bae05037d81c0",
+          "originalPath": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/scheme-02.png",
+          "exactCopy": true
+        }
+      ],
+      "sourceBinding": {
+        "main": "2d06c74594a1e80115e697333908f8d33e8c9a84",
+        "runtimePath": "components/MarkBank/cards/lcvp/common.ts",
+        "paperFileid": "LC462CLP000EV",
+        "paperOriginalSha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+        "runtimeHeader": "...base, kind: \"question\",\n    year: 2026, level: \"common\",\n    paperFileid: \"LC462CLP000EV\",\n    schemeCitation: \"Marking points quoted from the SEC marking scheme, Link Modules 2026 Common Level — © State Examinations Commission.\",",
+        "limitation": "Existing live source metadata and page bindings remain exact; no browser/source-opening check in this audit."
+      },
+      "filing": [
+        [
+          "link-modules-common-2-an-enterprise-activity"
+        ],
+        "r3"
+      ],
+      "knownOverlap": [
+        {
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-20-lcvp-action-plan-notice/draft.json",
+          "sha256": "c88cd9da4cf00603f4d855eb5db089200c6e5ef472adee4281aa1b69d8e262cd",
+          "hasFixedLine": true
+        }
+      ],
+      "overlapDisposition": "Promotion of exact unsubmitted draft; no earlier request overlap"
+    }
+  ],
+  "predicates": {
+    "main": "2d06c74594a1e80115e697333908f8d33e8c9a84",
+    "path": "scripts/markbank/build-deck.mjs",
+    "sha256": "b7cdf40b63bdec99ef25d83b7d928497dc879bfac6ee3c8790db46ad1526db78",
+    "questionTotal": {
+      "lines": [
+        1480,
+        1482
+      ],
+      "exact": "if (t.kind === 'orderedSplit' || t.kind === 'questionTotal') {\n    return c.rows.every(r => r.marks === null || r.marks === undefined)\n      ? null : `a ${t.kind} tariff cannot give rows their own marks`;\n  }"
+    },
+    "unprinted": {
+      "lines": [
+        2077,
+        2081
+      ],
+      "exact": "const last = c.rows.length > 1 && c.rows[c.rows.length - 1] === r\n        && c.rows.slice(0, -1).every(x => !x.unprinted && !x.ask);\n      if (r.verbatim !== UNPRINTED_ANSWER || r.kind !== 'criterion' || (c.rows.length !== 1 && !last)\n        || c.answerVariants?.length || !c.rows.includes(r)) {"
+    },
+    "evaluation": "The exact two source predicates are checked on JSON copies below. No full generator or UI was run."
+  },
+  "section3Interpretation": "CARD-STANDARD section3 expressly permits a sole criterion or a last notice after fewer printed answers. These two cards contain printed assessment headings but no completed model. Their final null-mark criterion passes the literal builder. Coordinator should record that section3 permits this narrow final-notice application after all printed assessment guidance. No shared-code change or invented heading allocation is proposed.",
+  "pending": [
+    "Alex approval for this exact19-mark payload; no silent extension of earlier requests.",
+    "Coordinator section3 interpretation for final notice after printed assessment guidance.",
+    "Fresh SEC archive recheck.",
+    "Generator and application checks."
+  ],
+  "noProductionWrites": true,
+  "originalEightRequestAndAllEarlierPayloadsPreserved": true
+}

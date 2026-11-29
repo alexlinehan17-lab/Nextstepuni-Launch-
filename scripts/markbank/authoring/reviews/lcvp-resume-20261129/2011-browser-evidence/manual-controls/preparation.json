@@ -1,0 +1,38 @@
+{
+  "branchHeadBeforeReview": "e17006049c7f8e77351065c13cc3d92dbd221524",
+  "observedMain": "39f8afdc8609af03eb819a35dffbccf805a24834",
+  "fixtureSha256": "1a64b6bb8383b494911966afa9a43162424b2b7237d0a852df0c33b67dddf927",
+  "criticalRuntimeSources": {
+    "components/MarkBank/SessionScreen.tsx": {
+      "worktreeSha256": "7e6fdefb3d1b61f8de145da1e1b851c665e407b3a5f475f2f72cfa73f2e3b600",
+      "observedMainSha256": "7e6fdefb3d1b61f8de145da1e1b851c665e407b3a5f475f2f72cfa73f2e3b600",
+      "sameAsObservedMain": true
+    },
+    "types/markBank.ts": {
+      "worktreeSha256": "14270a4a7ac3f2d28c89e7b33eca565f6d033ba8e3d6a7f98fcbee694cee94db",
+      "observedMainSha256": "14270a4a7ac3f2d28c89e7b33eca565f6d033ba8e3d6a7f98fcbee694cee94db",
+      "sameAsObservedMain": true
+    },
+    "components/PaperTrail/atlasModel.ts": {
+      "worktreeSha256": "9122f58fc2a8f7fa59f7ce7c944a463c8888699baf545a0fc86ce856e9817bf9",
+      "observedMainSha256": "9122f58fc2a8f7fa59f7ce7c944a463c8888699baf545a0fc86ce856e9817bf9",
+      "sameAsObservedMain": true
+    },
+    "index.css": {
+      "worktreeSha256": "bf968f4d185da50c90b953e09b09aeb82fd54781f4cc4f3bbc448f16dcf6cf96",
+      "observedMainSha256": "bf968f4d185da50c90b953e09b09aeb82fd54781f4cc4f3bbc448f16dcf6cf96",
+      "sameAsObservedMain": true
+    }
+  },
+  "scope": "Real SessionScreen preview of the 2011 corrected future input. Source PDF requests served from hash-verified local originals. The canonical deck/filings are not installed. No claim of live-hosted source availability, native video playback or full integration.",
+  "browserSampleRule": "Every fifth text card by id; both corrected questions; every Section B case/table card; C5(c) questionnaire. Phone 390x844 and desktop 1440x900, light/dark. Select-all full-credit for all samples; in dark mode zero one one-mark component of each corrected card and expect five of six.",
+  "checkedAt": "2026-11-29T16:30:16.210539+00:00",
+  "branchHeadBeforeCheck": "aab33ed6ae3e705cb8838c81a6bed98f872e7ae8",
+  "mode": "Manual component controls; bulk-control failure remains separate",
+  "scenarios": 64,
+  "sampledCards": 16,
+  "visuallyReviewedContactSheets": 13,
+  "independentComponentZeroedCases": 4,
+  "freeDiskGiB": 16.79,
+  "harnessSha256": "3c15eb0b3c053d65988964e9059f2f8dcaa1a745b318260494bdfd850f3f094d"
+}

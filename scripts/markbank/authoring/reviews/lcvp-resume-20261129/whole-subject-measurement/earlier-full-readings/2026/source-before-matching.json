@@ -1,0 +1,1922 @@
+{
+  "frozenAt": "2026-11-20T00:50:50.357912+00:00",
+  "stage": "Original-source units/marks/headings/R4 frozen before opening baseline cards.",
+  "mainPin": "749f2609bfe556888c4a36bf698e5fc199e6b103",
+  "exposure": "Earlier selected2025/2026 and linked roman reviews known, including pending A2/C5(d) whole-question treatment. Not pristine blindness to previous cards. No root2026 results, baseline or own earlier decision files opened before this source freeze.",
+  "sources": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+      "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+      "sha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+      "kind": "exampapers"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Mathematics-Completion-20261007/paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "resolvedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "sha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+      "kind": "markingschemes"
+    }
+  ],
+  "viewedImages": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-01.png",
+      "sha256": "137bb9f67ec4339f3d173576e0b5eabb3c6935174b64b64384e29b3e84e478c3",
+      "kind": "paper",
+      "physicalPages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-02.png",
+      "sha256": "a5a3f276ba00e581cdd7e4985ec0cc8792337976563fa324a31eb46dc4075ef6",
+      "kind": "paper",
+      "physicalPages": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-03.png",
+      "sha256": "85523c4162c74f80ac7c259d319fe1d9dc80abe237d4da20ff8131235ea5865d",
+      "kind": "paper",
+      "physicalPages": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-04.png",
+      "sha256": "6439d31da0094d835a4bce93e412fb05516e0415271d142bada16959dbbace2a",
+      "kind": "paper",
+      "physicalPages": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-05.png",
+      "sha256": "caf773f3d1d5f8d4ebaa279b662c5ec99b211f9f215e5d9303ede0e335720ded",
+      "kind": "paper",
+      "physicalPages": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-06.png",
+      "sha256": "fdb67b406e7483fd418e523d6425c1f6de687129d24746ddb5465337421b2f53",
+      "kind": "paper",
+      "physicalPages": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-07.png",
+      "sha256": "9e1426734470425f074124426d385abea2a29ef59d1ab77848f7262dde2be04a",
+      "kind": "paper",
+      "physicalPages": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-08.png",
+      "sha256": "41291f6773afdd640aa186585b46bad9848789285d6b790cc5a016baa1902a68",
+      "kind": "paper",
+      "physicalPages": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-09.png",
+      "sha256": "ffd938c7aa32991a369b8252a5c69d00f962b0d3cf12aefa83624a03612e988b",
+      "kind": "paper",
+      "physicalPages": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-10.png",
+      "sha256": "eb7d4845b6138394be82c12fd34e49626a68abed36e97c2b266688afad2d9c75",
+      "kind": "paper",
+      "physicalPages": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/scheme-01.png",
+      "sha256": "0a8c32bc1cc1588d12a2d2cfdc2d1d5ba18bcaa761ceffa98a0bbe8e4e7a0cc3",
+      "kind": "scheme",
+      "physicalPages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/scheme-02.png",
+      "sha256": "81c2de5ceb7020adfc7b379d9706c45c736aff9934716e072a6bae05037d81c0",
+      "kind": "scheme",
+      "physicalPages": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/scheme-03.png",
+      "sha256": "fc25c33d7426d2c755a5bf722dc1eb91636abb2425084e56830da5f11b4a9b0c",
+      "kind": "scheme",
+      "physicalPages": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/scheme-04.png",
+      "sha256": "7b6005ddf39d32e252ec7de8feb59ed878ec3159f52bc1ff8c039263ebfceee3",
+      "kind": "scheme",
+      "physicalPages": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/scheme-05.png",
+      "sha256": "dcadb4f818039471ee7e59afc71528fbd1795003a854a1324b6cc7f602961f1d",
+      "kind": "scheme",
+      "physicalPages": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/scheme-06.png",
+      "sha256": "de15f7cb445445876a8db0624d51f26f2550a385195d872f24c8adf0cd905110",
+      "kind": "scheme",
+      "physicalPages": [
+        21,
+        22
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Reopened in this complete2026 census; every full original PDF text page also read. Some contact edges clip letters; original text and repeated SectionC index supplement. Additional paper33 detail reopened."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/paper-33-detail.png",
+      "sha256": "b12cecad007e54754e7d97642b01f1649b4fd6e354922d8d69f5d61de342659e",
+      "kind": "paper",
+      "physicalPages": [
+        33
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Existing source detail crop reopened after full original contact, no rendering."
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/scheme-17-heading.png",
+      "sha256": "11c996e99eec51d3d888d4421ade1658774562bc3db21d1f804914348d149ce7",
+      "kind": "scheme",
+      "physicalPages": [
+        17
+      ],
+      "actuallyViewed": true,
+      "readingStage": "Existing source detail crop reopened after full original contact, no rendering."
+    }
+  ],
+  "paperPagesRead": 40,
+  "schemePagesRead": 22,
+  "countingRules": "45 printed leaves plus two unlettered separately allocated tasks C2(c) and C5(c), yielding47 asks. Separate roman parts counted before baseline mapping. C1(d) generic increments do not label semantic tasks; C5(d) conflicting numbers not inferred; C7(d) retains a cross-category printed choice.",
+  "nonAsks": [
+    {
+      "paperPages": [
+        1,
+        2,
+        3
+      ],
+      "reason": "Cover, instructions and video notes."
+    },
+    {
+      "paperPages": [
+        9
+      ],
+      "reason": "Complete seven-paragraph Slí Abhaile case, not an extra ask."
+    },
+    {
+      "paperPages": [
+        13,
+        37,
+        38,
+        39,
+        40
+      ],
+      "reason": "Continuation/extra work/back cover."
+    },
+    {
+      "paperPages": [
+        14,
+        15
+      ],
+      "reason": "Repeated SectionC index and advert, not extra asks."
+    },
+    {
+      "schemePages": [
+        1,
+        2,
+        3,
+        22
+      ],
+      "reason": "Cover, published-scheme guidance, examiner symbols, back cover."
+    }
+  ],
+  "context": {
+    "A": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "B": [
+      9
+    ],
+    "C1": [
+      16
+    ],
+    "C2": [
+      19
+    ],
+    "C3": [
+      22
+    ],
+    "C4": [
+      25
+    ],
+    "C5": [
+      28
+    ],
+    "C6": [
+      31
+    ],
+    "C7": [
+      34
+    ]
+  },
+  "sourceLayoutProof": {
+    "casePhysicalPage": 9,
+    "caseTitle": "Slí Abhaile",
+    "caseParagraphCount": 7,
+    "jobAdvertisementPhysicalPages": [
+      14,
+      16
+    ],
+    "jobAdvertisement": "Beauty by Lola; Content Creator; responsibilities video production/content creation/video editing/storytelling/social media; technical, creative and communication skills; send CV and examples to careers@beautybylola.ie.",
+    "schemePhysicalPage9And10": "All ten interview models retained across page break.",
+    "schemePhysicalPage11And12": "All eight barriers and matching solutions retained across page break.",
+    "schemePhysicalPage17": "Training total8, type2@2(1+1), two benefits2@1 visibly printed; exact heading detail reopened.",
+    "schemePhysicalPage20": "Original definition underlines gathering, analysing and decisions; all remain in full model.",
+    "schemePhysicalPage21": "One group, one personal, one either explicitly printed; all nine methods retained."
+  },
+  "sourceConflicts": [
+    {
+      "address": "A2",
+      "finding": "Paper includes other local designers; scheme omits other. Two marks total only, no split printed."
+    },
+    {
+      "address": "C5(d)",
+      "finding": "Printed8 total conflicts with type2@2=4 plus2benefits2@1=2 on ordinary reading. Keep total8 and quote both lines; no semantic split or inferred repeat of benefits."
+    }
+  ],
+  "rows": [
+    {
+      "printedLeaf": "A1",
+      "literalQuestion": "What is the name of the business?",
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "schemePrintedPages": [
+        3
+      ],
+      "allocationQuotes": [
+        "1 mark"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "A1",
+          "marks": 1,
+          "headingCodes": [
+            "av"
+          ],
+          "headingReason": "Recall the filmed business name.",
+          "literalQuestionSpan": "What is the name of the business?"
+        }
+      ],
+      "marks": 1,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Aisling’s Designs, one fact.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "A2",
+      "literalQuestion": "Why does Aisling sell products made by other local designers?",
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "schemePrintedPages": [
+        3
+      ],
+      "allocationQuotes": [
+        "2 marks"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "A2",
+          "marks": 2,
+          "headingCodes": [
+            "av"
+          ],
+          "headingReason": "Recall Aisling’s stated reasons.",
+          "literalQuestionSpan": "Why does Aisling sell products made by other local designers?"
+        }
+      ],
+      "marks": 2,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Whole2: the scheme prints three reason models but no per-reason allocation. Do not invent2@1 or0/2. Preserve existing pending whole-question treatment and the paper word other omitted in the scheme.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "A3",
+      "literalQuestion": "Why did Aisling want to set up her own business?",
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "schemePrintedPages": [
+        3
+      ],
+      "allocationQuotes": [
+        "3@1m"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "A3",
+          "marks": 3,
+          "headingCodes": [
+            "av"
+          ],
+          "headingReason": "Recall Aisling’s motivation to start her business.",
+          "literalQuestionSpan": "Why did Aisling want to set up her own business?"
+        }
+      ],
+      "marks": 3,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Three of five models, all original alternatives retained.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "A4",
+      "literalQuestion": "What challenges has the business faced over the past number of years?",
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "schemePrintedPages": [
+        3
+      ],
+      "allocationQuotes": [
+        "2@1m"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "A4",
+          "marks": 2,
+          "headingCodes": [
+            "av"
+          ],
+          "headingReason": "Recall challenges faced by this business.",
+          "literalQuestionSpan": "What challenges has the business faced over the past number of years?"
+        }
+      ],
+      "marks": 2,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Two from four source models; preserve the2010 recession reference.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "A5",
+      "literalQuestion": "Outline what Aisling has done to help her business overcome the challenges it has faced in recent years.",
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "schemePrintedPages": [
+        3
+      ],
+      "allocationQuotes": [
+        "4 marks",
+        "2@2m"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "A5",
+          "marks": 4,
+          "headingCodes": [
+            "av"
+          ],
+          "headingReason": "Recall Aisling’s actions against actual challenges.",
+          "literalQuestionSpan": "Outline what Aisling has done to help her business overcome the challenges it has faced in recent years."
+        }
+      ],
+      "marks": 4,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Two from six models; scheme prints2@2 without1+1 labels, so do not invent semantic suballocations.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "A6",
+      "literalQuestion": "Why does Aisling consult with staff?",
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "schemePrintedPages": [
+        4
+      ],
+      "allocationQuotes": [
+        "6 marks",
+        "3@2m"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "A6",
+          "marks": 6,
+          "headingCodes": [
+            "av"
+          ],
+          "headingReason": "Recall why Aisling consults her staff.",
+          "literalQuestionSpan": "Why does Aisling consult with staff?"
+        }
+      ],
+      "marks": 6,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Three from five models; retain her business and staff context, no separate questions inside the repeated responses.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "A7",
+      "literalQuestion": "Why does Aisling prefer not to make staff redundant?",
+      "paperPhysicalPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "schemePrintedPages": [
+        4
+      ],
+      "allocationQuotes": [
+        "3@2m (1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "A7",
+          "marks": 6,
+          "headingCodes": [
+            "av"
+          ],
+          "headingReason": "Recall Aisling’s reasons for retaining staff.",
+          "literalQuestionSpan": "Why does Aisling prefer not to make staff redundant?"
+        }
+      ],
+      "marks": 6,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Three of four full reasons, including her long-serving staff; one film-based ask.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "A8",
+      "literalQuestion": "Describe the factors that contribute to the success of a business.",
+      "paperPhysicalPages": [
+        8
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "schemePrintedPages": [
+        4
+      ],
+      "allocationQuotes": [
+        "3@2m (1+1)",
+        "No repetition of expansions"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "A8",
+          "marks": 6,
+          "headingCodes": [
+            "business"
+          ],
+          "headingReason": "Apply business-success factors beyond film recall.",
+          "literalQuestionSpan": "Describe the factors that contribute to the success of a business."
+        }
+      ],
+      "marks": 6,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Three factors,11 models plus Etc., no repeated expansions. The prompt is general business success rather than what Aisling said.",
+      "r4": [
+        {
+          "part": 1,
+          "scope": "partial",
+          "finding": "Options3 Interest in your project/passions,5 Customer loyalty/support from the community,6 Resilience/Ability to adapt/innovation,7 Open communication and8 Marketing/sales name factors without a developed description. Preserve all names and actual developed models elsewhere; scope the notice to the missing expansions required by the printed no-repetition-of-expansions instruction."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "B1",
+      "literalQuestion": "Explain three sources of finance that could be used to start a charity.",
+      "paperPhysicalPages": [
+        10
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "schemePrintedPages": [
+        5
+      ],
+      "allocationQuotes": [
+        "6 marks",
+        "3m @ 2 (1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "B1",
+          "marks": 6,
+          "headingCodes": [
+            "community"
+          ],
+          "headingReason": "Finance for a new charity.",
+          "literalQuestionSpan": "Explain three sources of finance that could be used to start a charity."
+        }
+      ],
+      "marks": 6,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Three sources from seven models, full seven-paragraph Slí Abhaile case retained; one Explain task.",
+      "r4": [
+        {
+          "part": 1,
+          "scope": "partial",
+          "finding": "Options1 Government funding/grants,5 Personal funds,6 Crowdfunding/Go fund me and7 Loans name sources without explaining their operation. Retain all seven models, including actual donor-source and sponsorship/fundraising detail in2–4; scope the final notice to missing explanations."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "B2(i)",
+      "literalQuestion": "List two stakeholders that should be involved in the Slí Abhaile Action Group.",
+      "paperPhysicalPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "schemePrintedPages": [
+        5
+      ],
+      "allocationQuotes": [
+        "2 @ 1m"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "B2(i)",
+          "marks": 2,
+          "headingCodes": [
+            "community"
+          ],
+          "headingReason": "Stakeholders in the local charity action group.",
+          "literalQuestionSpan": "List two stakeholders that should be involved in the Slí Abhaile Action Group."
+        }
+      ],
+      "marks": 2,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Two from ten stakeholder models; keep complete case.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "B2(ii)",
+      "literalQuestion": "Outline the benefits to any stakeholder of being involved in the Slí Abhaile Action Group.",
+      "paperPhysicalPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "schemePrintedPages": [
+        5
+      ],
+      "allocationQuotes": [
+        "3@ 2m (1+1)",
+        "Valid expansion required/no repetition"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "B2(ii)",
+          "marks": 6,
+          "headingCodes": [
+            "community"
+          ],
+          "headingReason": "Benefits of participation in a community charity.",
+          "literalQuestionSpan": "Outline the benefits to any stakeholder of being involved in the Slí Abhaile Action Group."
+        }
+      ],
+      "marks": 6,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Three benefits for any selected stakeholder; no extra restriction to one of the two in(i) is printed. Preserve stakeholder perspective, full case and all eight models.",
+      "r4": [
+        {
+          "part": 1,
+          "scope": "partial",
+          "finding": "Options1–5 supply short benefit labels or parallel alternatives (influence decisions/have a voice; trust and goodwill; reputation/tax breaks/CV; networking; skills development) but no developed expansion for the selected stakeholder. The scheme explicitly requires valid expansion. Keep all printed text and fuller detail in6–8; scope the notice to missing expansions in1–5."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "B2(iii)",
+      "literalQuestion": "How can the Slí Abhaile Action Group ensure that meetings are effective?",
+      "paperPhysicalPages": [
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "schemePrintedPages": [
+        6
+      ],
+      "allocationQuotes": [
+        "4@1m"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "B2(iii)",
+          "marks": 4,
+          "headingCodes": [
+            "skills"
+          ],
+          "headingReason": "Effective meeting skills.",
+          "literalQuestionSpan": "How can the Slí Abhaile Action Group ensure that meetings are effective?"
+        }
+      ],
+      "marks": 4,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Four of nine methods plus Etc.; preserve case and committee context.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "B3(i)",
+      "literalQuestion": "Identify three methods of promoting the charity Slí Abhaile.",
+      "paperPhysicalPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "schemePrintedPages": [
+        6
+      ],
+      "allocationQuotes": [
+        "6 marks",
+        "3@2m"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "B3(i)",
+          "marks": 6,
+          "headingCodes": [
+            "community"
+          ],
+          "headingReason": "Promotion of the local charity.",
+          "literalQuestionSpan": "Identify three methods of promoting the charity Slí Abhaile."
+        }
+      ],
+      "marks": 6,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Three chosen methods from15 models, each2; no new Explain requirement or1+1 split invented.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "B3(ii)",
+      "literalQuestion": "Outline the factors that Slí Abhaile may consider when deciding the location for their hostel.",
+      "paperPhysicalPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "schemePrintedPages": [
+        6
+      ],
+      "allocationQuotes": [
+        "4 marks",
+        "2@2m (1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "B3(ii)",
+          "marks": 4,
+          "headingCodes": [
+            "community"
+          ],
+          "headingReason": "Locate a hostel serving the local charity’s clients.",
+          "literalQuestionSpan": "Outline the factors that Slí Abhaile may consider when deciding the location for their hostel."
+        }
+      ],
+      "marks": 4,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Two from seven factors plus Etc.; case explains the hostel and clients.",
+      "r4": [
+        {
+          "part": 1,
+          "scope": "partial",
+          "finding": "Option4 Legal/Environmental issues supplies two category names without any particular issue or outline. Keep it and all other model detail; scope the notice to the absent outline for this option only."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "B3(iii)",
+      "literalQuestion": "Construct an action plan for Slí Abhaile to set up the hostel, using relevant headings.",
+      "paperPhysicalPages": [
+        12
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "schemePrintedPages": [
+        7
+      ],
+      "allocationQuotes": [
+        "2@1m",
+        "NO MARKS FOR HEADINGS"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "B3(iii)",
+          "marks": 2,
+          "headingCodes": [
+            "activity"
+          ],
+          "headingReason": "Construct a project action plan for the hostel.",
+          "literalQuestionSpan": "Construct an action plan for Slí Abhaile to set up the hostel, using relevant headings."
+        }
+      ],
+      "marks": 2,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "One plan, two content points from eight listed criteria; headings themselves earn no marks. Full Slí Abhaile case retained.",
+      "r4": [
+        {
+          "part": 1,
+          "scope": "whole",
+          "finding": "Only eight plan headings are printed, with NO MARKS FOR HEADINGS. No hostel-specific plan content is supplied. Preserve all criteria,2@1 and fixed no-answer line."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C1(a)",
+      "literalQuestion": "Identify two skills necessary for this job.",
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "schemePrintedPages": [
+        8
+      ],
+      "allocationQuotes": [
+        "2@2m (0/2)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C1(a)",
+          "marks": 4,
+          "headingCodes": [
+            "job"
+          ],
+          "headingReason": "Identify skills required in a job advertisement.",
+          "literalQuestionSpan": "Identify two skills necessary for this job."
+        }
+      ],
+      "marks": 4,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Two from technical/IT, creative, communication plus Etc.; fixed0/2. Keep complete Beauty by Lola content-creator advert including responsibilities, required skills, CV/work examples and email address.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C1(b)",
+      "literalQuestion": "Why have the applicants been asked to submit examples of their work when applying for this position?",
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "schemePrintedPages": [
+        8
+      ],
+      "allocationQuotes": [
+        "2@2m (1+1)",
+        "+ valid expansion (no repetition)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C1(b)",
+          "marks": 4,
+          "headingCodes": [
+            "job"
+          ],
+          "headingReason": "Reasons for work samples in recruitment.",
+          "literalQuestionSpan": "Why have the applicants been asked to submit examples of their work when applying for this position?"
+        }
+      ],
+      "marks": 4,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Two of six models with expansion, no repetition; keep full advert and content-creator context.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C1(c)",
+      "literalQuestion": "Describe four ways you would prepare for a job interview.",
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        9,
+        10
+      ],
+      "schemePrintedPages": [
+        8,
+        9
+      ],
+      "allocationQuotes": [
+        "4@2m (1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C1(c)",
+          "marks": 8,
+          "headingCodes": [
+            "job"
+          ],
+          "headingReason": "Prepare for a job interview.",
+          "literalQuestionSpan": "Describe four ways you would prepare for a job interview."
+        }
+      ],
+      "marks": 8,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Four from ten complete models across two scheme pages; do not stop after the first six on page9. Preserve full advert as preceding context.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C1(d)",
+      "literalQuestion": "Identify and explain three obligations an employer has regarding the health, safety and welfare of their employees at work.",
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "schemePrintedPages": [
+        9
+      ],
+      "allocationQuotes": [
+        "3@3m (1+1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C1(d)",
+          "marks": 9,
+          "headingCodes": [
+            "intro"
+          ],
+          "headingReason": "Employer health, safety and welfare obligations.",
+          "literalQuestionSpan": "Identify and explain three obligations an employer has regarding the health, safety and welfare of their employees at work."
+        }
+      ],
+      "marks": 9,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Retain whole9: the two verbs have no separately labelled semantic allocations. Three obligations with explanations stay together, all seven models retained. Do not infer identification3 plus explanation6 from generic increments.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C2(a)",
+      "literalQuestion": "What are the characteristics of a good leader?",
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "schemePrintedPages": [
+        10
+      ],
+      "allocationQuotes": [
+        "2@2m (0/2)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C2(a)",
+          "marks": 4,
+          "headingCodes": [
+            "skills"
+          ],
+          "headingReason": "Leadership characteristics.",
+          "literalQuestionSpan": "What are the characteristics of a good leader?"
+        }
+      ],
+      "marks": 4,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Two from14 models plus Etc., fixed0/2. No additional expansion requirement invented for short but accepted labels such as time management.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C2(b)",
+      "literalQuestion": "Explain the steps you might take to improve personal enterprise skills.",
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "schemePrintedPages": [
+        10
+      ],
+      "allocationQuotes": [
+        "2@2m (1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C2(b)",
+          "marks": 4,
+          "headingCodes": [
+            "skills"
+          ],
+          "headingReason": "Develop personal enterprise skills.",
+          "literalQuestionSpan": "Explain the steps you might take to improve personal enterprise skills."
+        }
+      ],
+      "marks": 4,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Two from eight steps, one explanation task.",
+      "r4": [
+        {
+          "part": 1,
+          "scope": "partial",
+          "finding": "Option1 says to understand personal enterprise skills but does not explain how to do so; option3 names a personal development plan without explaining its contents or use. Keep both and all actual methods/examples in the other options; scoped notice for those missing explanations."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C2(c)",
+      "literalQuestion": "Name three barriers to good communication and describe how they might be overcome.",
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        11,
+        12
+      ],
+      "schemePrintedPages": [
+        10,
+        11
+      ],
+      "allocationQuotes": [
+        "Name of barrier: 1m",
+        "Description of how to overcome: 1+1",
+        "No repetition of descriptions"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C2(c) / source split 1",
+          "marks": 3,
+          "headingCodes": [
+            "skills"
+          ],
+          "headingReason": "Identify communication barriers.",
+          "literalQuestionSpan": "Name three barriers to good communication"
+        },
+        {
+          "sourceAddress": "C2(c) / source split 2",
+          "marks": 6,
+          "headingCodes": [
+            "skills"
+          ],
+          "headingReason": "Describe solutions to the selected communication barriers.",
+          "literalQuestionSpan": "and describe how they might be overcome."
+        }
+      ],
+      "marks": 9,
+      "decision": "split",
+      "choiceContextAndR7Reason": "Two explicit tasks allocated1 and2 per barrier, hence3+6. Preserve the same three chosen barriers, all eight named barrier/remedy profiles across two pages, and no repetition of descriptions. Descriptions of each barrier remain guidance, without extra invented marks.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C2(d)",
+      "literalQuestion": "Outline the benefits of teamwork to an individual team member.",
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "schemePrintedPages": [
+        11
+      ],
+      "allocationQuotes": [
+        "4@2m (1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C2(d)",
+          "marks": 8,
+          "headingCodes": [
+            "skills"
+          ],
+          "headingReason": "Benefits of teamwork to an individual.",
+          "literalQuestionSpan": "Outline the benefits of teamwork to an individual team member."
+        }
+      ],
+      "marks": 8,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Four from eight full models; one task.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C3(a)",
+      "literalQuestion": "Describe two ways your class would decide on which business/organisation to invite in.",
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "schemePrintedPages": [
+        12
+      ],
+      "allocationQuotes": [
+        "2@2m (0/2)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C3(a)",
+          "marks": 4,
+          "headingCodes": [
+            "skills"
+          ],
+          "headingReason": "Group decision methods for choosing a visiting organisation.",
+          "literalQuestionSpan": "Describe two ways your class would decide on which business/organisation to invite in."
+        }
+      ],
+      "marks": 4,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Two from nine methods plus Etc.; fixed0/2. Keep full visiting-business/community-organisation stem; no extra one-mark step inferred.",
+      "r4": [
+        {
+          "part": 1,
+          "scope": "partial",
+          "finding": "Options1 Class discussion,2 Take a vote,3 Brainstorming activity and9 Survey/questionnaire on Google/Teams give names or tools without describing the class decision process. Preserve all names and fuller models in4–8; scope the fixed notice to absent descriptions, keeping printed0/2 controls."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C3(b)",
+      "literalQuestion": "Explain what is meant by an ‘inclusive workplace’.",
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "schemePrintedPages": [
+        12
+      ],
+      "allocationQuotes": [
+        "4@1m",
+        "Mix of people (1m) + 3 expansions (3@1m)",
+        "Not discriminated (1m) + 3 expansions (3@1m)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C3(b)",
+          "marks": 4,
+          "headingCodes": [
+            "intro"
+          ],
+          "headingReason": "Meaning of an inclusive workplace.",
+          "literalQuestionSpan": "Explain what is meant by an ‘inclusive workplace’."
+        }
+      ],
+      "marks": 4,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "One definition with two explicitly alternative starting criteria; keep full paragraph, equality categories and further expansions. Choose Mix of people OR Not discriminated1, then three expansions, without double-counting the alternate starting route.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C3(c)",
+      "literalQuestion": "Describe three ways participation in the organisation and running of this activity would benefit you in preparing for your Leaving Certificate.",
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "schemePrintedPages": [
+        13
+      ],
+      "allocationQuotes": [
+        "3@3m (1 + 1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C3(c)",
+          "marks": 9,
+          "headingCodes": [
+            "skills"
+          ],
+          "headingReason": "Transfer organisational and enterprise skills to Leaving Certificate preparation.",
+          "literalQuestionSpan": "Describe three ways participation in the organisation and running of this activity would benefit you in preparing for your Leaving Certificate."
+        }
+      ],
+      "marks": 9,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Three from11 benefits, preserve full classroom-visit context and all portfolio/career/learning examples.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C3(d)",
+      "literalQuestion": "Discuss how tariffs imposed by other countries affect businesses in Ireland.",
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "schemePrintedPages": [
+        13
+      ],
+      "allocationQuotes": [
+        "4@2m (1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C3(d)",
+          "marks": 8,
+          "headingCodes": [
+            "business"
+          ],
+          "headingReason": "Effects of import duties on Irish businesses.",
+          "literalQuestionSpan": "Discuss how tariffs imposed by other countries affect businesses in Ireland."
+        }
+      ],
+      "marks": 8,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Four from nine effects; use original question terminology and complete models without treating this as a request for current trade-law advice.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C4(a)",
+      "literalQuestion": "State two personal goals you may have had in relation to your work experience/shadowing.",
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "schemePrintedPages": [
+        14
+      ],
+      "allocationQuotes": [
+        "2@2m (0/2)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C4(a)",
+          "marks": 4,
+          "headingCodes": [
+            "work"
+          ],
+          "headingReason": "Set personal work-experience goals.",
+          "literalQuestionSpan": "State two personal goals you may have had in relation to your work experience/shadowing."
+        }
+      ],
+      "marks": 4,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Two from seven goals plus Etc., fixed0/2; full work-experience stem.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C4(b)",
+      "literalQuestion": "Interpersonal skills are very important in the workplace. Describe two different situations where interpersonal skills could be demonstrated during work placement.",
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "schemePrintedPages": [
+        14
+      ],
+      "allocationQuotes": [
+        "2@2m (1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C4(b)",
+          "marks": 4,
+          "headingCodes": [
+            "work"
+          ],
+          "headingReason": "Apply interpersonal skills during work placement.",
+          "literalQuestionSpan": "Interpersonal skills are very important in the workplace. Describe two different situations where interpersonal skills could be demonstrated during work placement."
+        }
+      ],
+      "marks": 4,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Two different situations from six models plus Etc., keep whole introductory sentence.",
+      "r4": [
+        {
+          "part": 1,
+          "scope": "partial",
+          "finding": "Option5 Feedback/review names an occasion but does not describe a situation or interpersonal interaction. Retain it and every actual situation in the other options, with a scoped final notice for its missing description."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C4(c)",
+      "literalQuestion": "Write the email you could have sent when seeking your work experience/shadowing placement.",
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "schemePrintedPages": [
+        14
+      ],
+      "allocationQuotes": [
+        "8 marks",
+        "To: email address 1m",
+        "Subject line 1m",
+        "Salutation 1m",
+        "Introduction 1m",
+        "Reason for email 1m",
+        "Dates 1m",
+        "CV attached 1m",
+        "Closing 1m"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C4(c)",
+          "marks": 8,
+          "headingCodes": [
+            "work"
+          ],
+          "headingReason": "Write an email requesting work placement.",
+          "literalQuestionSpan": "Write the email you could have sent when seeking your work experience/shadowing placement."
+        }
+      ],
+      "marks": 8,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "One email, eight one-mark criteria, full placement context. No separate card per email field.",
+      "r4": [
+        {
+          "part": 1,
+          "scope": "whole",
+          "finding": "Only the eight criterion labels and marks are printed, not a model email, addresses, salutation, dates or closing. Preserve every criterion and fixed no-answer line."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C4(d)",
+      "literalQuestion": "Outline the areas you would address as part of the evaluation of your work experience/ shadowing diary.",
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "schemePrintedPages": [
+        15
+      ],
+      "allocationQuotes": [
+        "9 mark",
+        "3@3m (1+1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C4(d)",
+          "marks": 9,
+          "headingCodes": [
+            "work"
+          ],
+          "headingReason": "Evaluate a work-experience diary.",
+          "literalQuestionSpan": "Outline the areas you would address as part of the evaluation of your work experience/ shadowing diary."
+        }
+      ],
+      "marks": 9,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "One evaluation, three of five areas. No special compulsory career-aspiration rule is printed here; do not import another year’s rule.",
+      "r4": [
+        {
+          "part": 1,
+          "scope": "whole",
+          "finding": "The five entries are evaluation criteria and prompts, not a completed personal evaluation. No accomplishments, chosen career decision or home/school/community applications are supplied. Preserve all criteria, three responses and fixed no-answer line."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C5(a)(i)",
+      "literalQuestion": "What job would you like to do when you leave school?",
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "schemePrintedPages": [
+        15
+      ],
+      "allocationQuotes": [
+        "Any career mentioned",
+        "(0/2m)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C5(a)(i)",
+          "marks": 2,
+          "headingCodes": [
+            "career"
+          ],
+          "headingReason": "Select a personal career.",
+          "literalQuestionSpan": "What job would you like to do when you leave school?"
+        }
+      ],
+      "marks": 2,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Separate roman task, fixed0/2; Career Investigation stem.",
+      "r4": [
+        {
+          "part": 1,
+          "scope": "whole",
+          "finding": "Any career mentioned is the only criterion; no career example printed. Keep fixed no-answer line."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C5(a)(ii)",
+      "literalQuestion": "What qualification would help you to achieve this career?",
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "schemePrintedPages": [
+        15
+      ],
+      "allocationQuotes": [
+        "One valid qualification/training",
+        "(0/2m)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C5(a)(ii)",
+          "marks": 2,
+          "headingCodes": [
+            "career"
+          ],
+          "headingReason": "Identify a qualification for the selected career.",
+          "literalQuestionSpan": "What qualification would help you to achieve this career?"
+        }
+      ],
+      "marks": 2,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Separate roman task, fixed0/2; keep the chosen job visible.",
+      "r4": [
+        {
+          "part": 1,
+          "scope": "whole",
+          "finding": "One valid qualification/training is the only criterion; no named qualification or career example. Keep chosen career and fixed no-answer line."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C5(b)",
+      "literalQuestion": "What are the benefits of carrying out a career investigation?",
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "schemePrintedPages": [
+        15
+      ],
+      "allocationQuotes": [
+        "2@2m (1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C5(b)",
+          "marks": 4,
+          "headingCodes": [
+            "career"
+          ],
+          "headingReason": "Benefits of investigating a career.",
+          "literalQuestionSpan": "What are the benefits of carrying out a career investigation?"
+        }
+      ],
+      "marks": 4,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Two from eight actual benefit models; preserve full pool.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C5(c)",
+      "literalQuestion": "Explain an out of school activity you engaged in to investigate this career. Give two pieces of information that you learned from this activity.",
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "schemePrintedPages": [
+        16
+      ],
+      "allocationQuotes": [
+        "1m – name the experience",
+        "1m + 1m – Explain the experience",
+        "2 pieces of information = 6 marks – 2@3m(1+1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C5(c) / source split 1",
+          "marks": 3,
+          "headingCodes": [
+            "career"
+          ],
+          "headingReason": "Explain the career-investigation experience.",
+          "literalQuestionSpan": "Explain an out of school activity you engaged in to investigate this career."
+        },
+        {
+          "sourceAddress": "C5(c) / source split 2",
+          "marks": 6,
+          "headingCodes": [
+            "career"
+          ],
+          "headingReason": "Report information learned from that experience.",
+          "literalQuestionSpan": "Give two pieces of information that you learned from this activity."
+        }
+      ],
+      "marks": 9,
+      "decision": "split",
+      "choiceContextAndR7Reason": "Two printed tasks: experience name1 plus explanation2 stays in first ask3; two pieces of information3 each stay together in second ask6. Preserve chosen career, same experience and all seven experience names.",
+      "r4": [
+        {
+          "part": 1,
+          "scope": "partial",
+          "finding": "Seven experience names are printed but none is explained. Keep those actual names, name1 and explanation2, with scoped fixed notice for the absent experience explanation."
+        },
+        {
+          "part": 2,
+          "scope": "whole",
+          "finding": "No pieces of information learned from any experience are printed. Preserve the two3-mark criteria, chosen experience and fixed no-answer line."
+        }
+      ]
+    },
+    {
+      "printedLeaf": "C5(d)",
+      "literalQuestion": "Explain two types of training in the workplace and how each can benefit an employee.",
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "schemePrintedPages": [
+        16
+      ],
+      "allocationQuotes": [
+        "8 marks",
+        "Type of Training 2@2m (1+1)",
+        "2 Benefits 2@1m"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C5(d)",
+          "marks": 8,
+          "headingCodes": [
+            "intro"
+          ],
+          "headingReason": "Types and benefits of workplace training.",
+          "literalQuestionSpan": "Explain two types of training in the workplace and how each can benefit an employee."
+        }
+      ],
+      "marks": 8,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Retain whole8 with source conflict quoted: Type of Training2@2 gives4 and2 Benefits2@1 gives2, which totals6 rather than the printed8. The source does not state whether benefits repeat per training type. Do not invent4+4,4+2 or additional benefit counts. Keep all six detailed type/benefit models and earlier pending whole-question treatment; no independent numeric split without settled evidence.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C6(a)",
+      "literalQuestion": "Explain the term Corporate Social Responsibility (CSR).",
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "schemePrintedPages": [
+        17
+      ],
+      "allocationQuotes": [
+        "2@2m (0/2)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C6(a)",
+          "marks": 4,
+          "headingCodes": [
+            "business"
+          ],
+          "headingReason": "Meaning of corporate social responsibility.",
+          "literalQuestionSpan": "Explain the term Corporate Social Responsibility (CSR)."
+        }
+      ],
+      "marks": 4,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "One definition, two0/2 statements from four printed models; full positive/negative-stakeholder stem retained.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C6(b)",
+      "literalQuestion": "When developing a CSR policy, suggest four items a company can include to support the environment.",
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "schemePrintedPages": [
+        17
+      ],
+      "allocationQuotes": [
+        "4 @1 mark"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C6(b)",
+          "marks": 4,
+          "headingCodes": [
+            "business"
+          ],
+          "headingReason": "Environmental actions in a business CSR policy.",
+          "literalQuestionSpan": "When developing a CSR policy, suggest four items a company can include to support the environment."
+        }
+      ],
+      "marks": 4,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Four from16 models plus Etc.; one suggestion task.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C6(c)",
+      "literalQuestion": "Discuss the benefits that businesses bring to their local area.",
+      "paperPhysicalPages": [
+        32
+      ],
+      "schemePhysicalPages": [
+        18,
+        19
+      ],
+      "schemePrintedPages": [
+        17,
+        18
+      ],
+      "allocationQuotes": [
+        "4 @2m (1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C6(c)",
+          "marks": 8,
+          "headingCodes": [
+            "business"
+          ],
+          "headingReason": "Benefits of businesses to the local area.",
+          "literalQuestionSpan": "Discuss the benefits that businesses bring to their local area."
+        }
+      ],
+      "marks": 8,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Four from eight models spanning two scheme pages; all eight retained including student opportunities and new services.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C6(d)",
+      "literalQuestion": "Explain the value of CSR to a business.",
+      "paperPhysicalPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        19
+      ],
+      "schemePrintedPages": [
+        18
+      ],
+      "allocationQuotes": [
+        "3@3m (1+1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C6(d)",
+          "marks": 9,
+          "headingCodes": [
+            "business"
+          ],
+          "headingReason": "Benefits of corporate social responsibility to a business.",
+          "literalQuestionSpan": "Explain the value of CSR to a business."
+        }
+      ],
+      "marks": 9,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Three from eight full model benefits; exact paper33 prompt reopened in existing detail image because contact left edge is clipped.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C7(a)",
+      "literalQuestion": "List four methods of idea generation for a class enterprise activity.",
+      "paperPhysicalPages": [
+        34
+      ],
+      "schemePhysicalPages": [
+        20
+      ],
+      "schemePrintedPages": [
+        19
+      ],
+      "allocationQuotes": [
+        "4@1m"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C7(a)",
+          "marks": 4,
+          "headingCodes": [
+            "skills"
+          ],
+          "headingReason": "Methods of generating enterprise ideas.",
+          "literalQuestionSpan": "List four methods of idea generation for a class enterprise activity."
+        }
+      ],
+      "marks": 4,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Four methods from eight model rows plus Etc.; preserve all row alternatives and class-activity stem.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C7(b)(i)",
+      "literalQuestion": "Explain what is meant by the term ‘market research’.",
+      "paperPhysicalPages": [
+        34
+      ],
+      "schemePhysicalPages": [
+        20
+      ],
+      "schemePrintedPages": [
+        19
+      ],
+      "allocationQuotes": [
+        "2 marks",
+        "2@1m"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C7(b)(i)",
+          "marks": 2,
+          "headingCodes": [
+            "skills"
+          ],
+          "headingReason": "Meaning of market research.",
+          "literalQuestionSpan": "Explain what is meant by the term ‘market research’."
+        }
+      ],
+      "marks": 2,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Separate roman definition, two one-mark components. Preserve complete paragraph and original underlining on gathering, analysing and decisions; do not silently discard the decision-making alternative.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C7(b)(ii)",
+      "literalQuestion": "Why is market research necessary for this activity?",
+      "paperPhysicalPages": [
+        34
+      ],
+      "schemePhysicalPages": [
+        20
+      ],
+      "schemePrintedPages": [
+        19
+      ],
+      "allocationQuotes": [
+        "4 marks",
+        "2@2m (1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C7(b)(ii)",
+          "marks": 4,
+          "headingCodes": [
+            "activity"
+          ],
+          "headingReason": "Reasons to research the class enterprise activity.",
+          "literalQuestionSpan": "Why is market research necessary for this activity?"
+        }
+      ],
+      "marks": 4,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Separate roman task, two from six full reasons, original chosen activity context retained.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C7(c)",
+      "literalQuestion": "Outline three ways your participation in this enterprise activity will benefit you in future employment.",
+      "paperPhysicalPages": [
+        35
+      ],
+      "schemePhysicalPages": [
+        21
+      ],
+      "schemePrintedPages": [
+        20
+      ],
+      "allocationQuotes": [
+        "3@2m (1+1)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C7(c)",
+          "marks": 6,
+          "headingCodes": [
+            "activity"
+          ],
+          "headingReason": "Evaluate employment benefits of the class enterprise experience.",
+          "literalQuestionSpan": "Outline three ways your participation in this enterprise activity will benefit you in future employment."
+        }
+      ],
+      "marks": 6,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Three from five models plus Etc.; retain all skill/quality examples, knowledge and networking information. One activity-evaluation task, not a separate future job application.",
+      "r4": []
+    },
+    {
+      "printedLeaf": "C7(d)",
+      "literalQuestion": "Explain the methods you would use to review your personal and group performance when evaluating an activity.",
+      "paperPhysicalPages": [
+        36
+      ],
+      "schemePhysicalPages": [
+        21
+      ],
+      "schemePrintedPages": [
+        20
+      ],
+      "allocationQuotes": [
+        "3@3m (1+1+1)",
+        "1 Group",
+        "1 Personal",
+        "1 Other (Group/Personal)"
+      ],
+      "asks": [
+        {
+          "sourceAddress": "C7(d)",
+          "marks": 9,
+          "headingCodes": [
+            "activity"
+          ],
+          "headingReason": "Evaluate personal and group performance in an enterprise activity.",
+          "literalQuestionSpan": "Explain the methods you would use to review your personal and group performance when evaluating an activity."
+        }
+      ],
+      "marks": 9,
+      "decision": "retain-whole",
+      "choiceContextAndR7Reason": "Keep one9-mark task with required1Group,1Personal and1Other(Group/Personal). The third response is a printed cross-category choice, so no fixed personal/group3+6 split. Preserve all nine methods, original activity context and each three-component response.",
+      "r4": []
+    }
+  ],
+  "counts": {
+    "printedLeaves": 45,
+    "asks": 47,
+    "splitLeaves": 2,
+    "AAsks": 8,
+    "BAsks": 7,
+    "CAsks": 32,
+    "offeredMarks": 235,
+    "studentExamMarks": 160,
+    "sectionOfferedMarks": {
+      "A": 30,
+      "B": 30,
+      "C": 175
+    },
+    "CQuestionMarks": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "choiceRule": "A30 andB30 compulsory; any four of seven25-mark C questions100.",
+    "wholeR4Scopes": 6,
+    "partialR4Scopes": 8
+  },
+  "limitations": [
+    "All62 original pages read through16 cached contacts and2 additional detail crops; all complete PDF text read. Some contact edges clipped, not new renders.",
+    "No recording playback or SEC archive recheck.",
+    "Review only; no application edits, rendering, heavy command or application checks.",
+    "Earlier packets immutable; no other-reader conclusions opened."
+  ]
+}

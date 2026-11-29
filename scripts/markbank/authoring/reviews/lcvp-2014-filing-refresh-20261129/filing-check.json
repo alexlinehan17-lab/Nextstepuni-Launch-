@@ -1,0 +1,311 @@
+{
+  "base": "ca12634f41ab551ec4774f85835c252c8a854428",
+  "previousHead": "643c083238209e7ed2c334935584e27cf62ab2de",
+  "asksCountedFromPaper": 45,
+  "asksFiled": 45,
+  "existingFilingsUnchanged": 518,
+  "filings": {
+    "lcvp-2014-cl-a1": [
+      [
+        "link-modules-common-audio-visual"
+      ],
+      "r2"
+    ],
+    "lcvp-2014-cl-a2": [
+      [
+        "link-modules-common-audio-visual"
+      ],
+      "r2"
+    ],
+    "lcvp-2014-cl-a3": [
+      [
+        "link-modules-common-audio-visual"
+      ],
+      "r3"
+    ],
+    "lcvp-2014-cl-a4": [
+      [
+        "link-modules-common-audio-visual"
+      ],
+      "r3"
+    ],
+    "lcvp-2014-cl-a5": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r3"
+    ],
+    "lcvp-2014-cl-a6": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r3"
+    ],
+    "lcvp-2014-cl-a7": [
+      [
+        "link-modules-common-audio-visual"
+      ],
+      "r2"
+    ],
+    "lcvp-2014-cl-a8": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r3"
+    ],
+    "lcvp-2014-cl-b1": [
+      [
+        "link-modules-common-case-study"
+      ],
+      "r2"
+    ],
+    "lcvp-2014-cl-b2i": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r3"
+    ],
+    "lcvp-2014-cl-b2ii": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r3"
+    ],
+    "lcvp-2014-cl-b3i": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r3"
+    ],
+    "lcvp-2014-cl-b3ii": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r3"
+    ],
+    "lcvp-2014-cl-c1a": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c1b": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c1c": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2014-cl-c1c-2": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2014-cl-c1d": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c2a": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2014-cl-c2a-2": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2014-cl-c2b": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c2c": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2014-cl-c2c-2": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2014-cl-c2d": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c3a": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c3b": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c3c": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c3d": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c4a": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c4b": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c4c": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ],
+    "lcvp-2014-cl-c4c-2": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ],
+    "lcvp-2014-cl-c4d": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r3"
+    ],
+    "lcvp-2014-cl-c4d-2": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ],
+    "lcvp-2014-cl-c5a": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2014-cl-c5a-2": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2014-cl-c5b": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c5ci": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c5cii": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c5di": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c5dii": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c6a": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c6b": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c6c": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r1"
+    ],
+    "lcvp-2014-cl-c6d": [
+      [
+        "link-modules-common-2-enterprise-skills"
+      ],
+      "r1"
+    ]
+  },
+  "evidenceSha256": {
+    "REVIEW/2026-11-19-third-reader-decisions.md": "fd17baac513eab4ec8e9e911a4f2fd93be002e683c57a5035a1a6a1679e2ed02",
+    "REVIEW/2026-11-19-lcvp-release/third-reader-decision.json": "ea60e4912e50f3a36222a1e5ff3f843188f59b74847e38c96fb6e098c448964a",
+    "REVIEW/2026-11-19-lcvp-release/45-new-ask-filing-handoff.json": "acf404ed5a873c9b7934d8fa8d8b99d7731e2f42da9dab5791647246e0ac24bc",
+    "REVIEW/2026-11-19-lcvp-release/filing-method-evidence/r1-evidence.json": "9c3c8afd3ecc8f5587a7672f2b2477b24cc2afdcf606c72fd571935108ae96cc"
+  },
+  "studyClixDifferenceRuling": "Coordinator rulings 19 Nov: A/B content asks are filed by content; market research under An Enterprise Activity. The existing STUDYCLIX_MODEL_REFILED=link-modules rewrite was used. Five 2014 section-level reference headings now differ: A5, A6, A8, B2 (Atlas Q10), B3 (Atlas Q11). No other subject changes.",
+  "validation": {
+    "automaticCheckFiles": 15,
+    "automaticChecksPassed": 472,
+    "applicationTypecheck": "passed",
+    "testTypecheck": "passed",
+    "build": "passed",
+    "existingCardsAndOtherSubjectData": "unchanged",
+    "cardLint": "clean (563 cards)",
+    "sittingReconciliation": {
+      "printedLeaves": 39,
+      "covered": 39,
+      "independentlyCountedAsks": 45,
+      "open": 0,
+      "excluded": 0,
+      "orphans": 0
+    },
+    "subjectReconciliation": {
+      "coveredPrintedLeaves": 570,
+      "printedLeaves": 730,
+      "open": 160,
+      "excluded": 0,
+      "orphans": 0,
+      "note": "Independent split counts and deferred sittings still need the remaining work; this is not subject completion."
+    }
+  }
+}

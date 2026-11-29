@@ -1,0 +1,118 @@
+{
+  "date": "2026-11-29",
+  "reader": "Codex",
+  "paperPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "auralPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schemePagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "writtenAsks": 22,
+  "listeningAsks": 20,
+  "totalAsks": 42,
+  "previousMeasuredAsks": 40,
+  "difference": 2,
+  "countsBySection": {
+    "C1": 8,
+    "LA1": 3,
+    "CA1": 1,
+    "C2": 4,
+    "LA2": 1,
+    "LA3": 1,
+    "SD": 1,
+    "GR": 1,
+    "SE": 1,
+    "GW": 1,
+    "L1": 5,
+    "L2": 4,
+    "L3": 6,
+    "L4": 5
+  },
+  "changesToReplay": [
+    "ru-2012-hl-la1",
+    "ru-2012-hl-ca1",
+    "ru-2012-hl-la2-1",
+    "ru-2012-hl-se",
+    "ru-2012-hl-gw",
+    "ru-2012-hl-c1-2-ii",
+    "ru-2012-hl-la1-ii",
+    "ru-2012-hl-la1-iii"
+  ],
+  "approval": "scripts/markbank/authoring/reviews/russian-after-release-20261119/approval.json",
+  "findings": [
+    "Count correction: paper page 4 separately numbers the accusative, prepositional and instrumental noun asks i–iii. Count three asks, not one; this accounts for the difference from the old forty-ask census. Scheme PDF page 7 gives two marks per correct answer and a one-mark example одним for part iii.",
+    "Comprehension paper page 3 has distinct Q2(ii) feelings and Q2(iii) reassurance asks. Scheme PDF page 6 gives the feelings question six marks with the mother’s unhappiness compulsory, and reassurance four. Preserve the approved identities and source conditions.",
+    "LA1 and cultural awareness scheme PDF pages 7–8 repeat questions with no full answers (only the instrumental one-mark example). LA2 travel vocabulary scheme PDF page 10 likewise gives criteria without words. Apply the already-approved fixed notices and retain the explicit partial-credit example.",
+    "LA2 paper page 8 prints ten marks whereas the scheme PDF page 10 prints five and one mark per correct answer. Preserve the approved live total and explicit source-discrepancy wording, not an inferred allocation.",
+    "Summary scheme PDF page 9 allows five details at two marks each as an alternative because the general rubric was omitted from the paper; it explicitly says not to penalise Russian answers. Keep both methods and the source conditions.",
+    "Structuring discourse scheme PDF pages 11–12 accepts repeated numbers and several full-credit alternatives (4/6/9) for selected rows. Keep every printed alternative.",
+    "Short essay pages 14–15 and guided writing pages 16–19 give rubrics without model answer content; retain rubrics and approved notices.",
+    "Listening pages 20–26 give two marks per point. Section II Q4 has venue/time/price categories of two marks each, allowing three in another category if one earns one; preserve that printed condition."
+  ],
+  "sources": {
+    "paper": {
+      "pages": 16,
+      "sha256": "b7757711e6c73bd6f4d7648501364cb252d771bce02177a4c52893137c6ff04a"
+    },
+    "aural": {
+      "pages": 8,
+      "sha256": "6391789ba2e09bca4df17e74473f2355d32c0fa11516b9e824bebb82aad8efad"
+    },
+    "scheme": {
+      "pages": 28,
+      "sha256": "eb369d55edcd65c40ace69eac2206c44ba545ddd0118658364537e5f9ac2e4fe"
+    }
+  }
+}

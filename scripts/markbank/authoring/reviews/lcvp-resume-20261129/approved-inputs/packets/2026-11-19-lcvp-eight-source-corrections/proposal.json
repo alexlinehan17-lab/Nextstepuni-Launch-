@@ -1,0 +1,1831 @@
+{
+  "preparedAt": "2026-11-19T22:48:59.211470+00:00",
+  "status": "Prepared and unapplied; awaiting Alex live-card approval",
+  "main": "dbe3664e06128076a08624fdd89a00f66cb1a6b6",
+  "pairs": [
+    {
+      "before": {
+        "id": "lcvp-2019-cl-b3i",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-3",
+        "conceptId": "suitable-enterprise-site",
+        "level": "common",
+        "year": 2019,
+        "section": "B",
+        "questionRef": "2019 CL Section B Q3(i)",
+        "questionText": "Name a suitable enterprise for the site. Explain why.",
+        "stem": "Ballytiernan Community Co-operative Ballytiernan is a picturesque village situated on the banks of a river. It is located twenty kilometres from the nearest city and has an adequate bus service. Agriculture is the main economic activity while tourism is also important to the local economy. The village is popular with anglers and has hosted many angling competitions in the past. It has two primary schools and a co‐educational community college which offers Post Leaving Certificate (PLC) courses. An active local development group is in existence. The Local Development Group has been working on concerns raised by anglers about illegal dumping at a number of locations along the banks of the river and in the river. The group is afraid this could ruin the reputation of the town as a clean and beautiful area. A farm set on fifty acres of land at the edge of the town was bequeathed to the community of Ballytiernan by a local farmer. His express wish was that the farm should be used for the benefit of the community and in particular to teach young people the art of horticulture, gardening and sustainable animal husbandry. He had always been an advocate for sustainable and ethical business practices. The farm has been given to the Local Development Group to manage. The Local Development Group in Ballytiernan formed the Ballytiernan Community Co‐operative (Co‐op) to manage the 50 acre farm. Its aim is to establish community based enterprises operating from the farm site. It has received assistance from the County Council, The Irish Co‐ operative Organisation Society, and Teagasc. The Co‐op runs the farm itself, using organic and sustainable farming practices. It has established a farm shop which sells farm produce and local crafts and a café which uses locally sourced produce. Space is available for other appropriate local enterprises. The farm is also being used by Leaving Certificate students and college students, particularly those doing courses in agriculture and horticulture for work experience and to complete the practical components of their courses. Allotments have been created which the local community can use for a small fee. A large tract of land has been designated for use by local clubs, schools and organisations. The local Foróige club and the Men’s Shed group have already been using the farm buildings. Schools in the area have been invited to submit proposals / plans for how they would use the designated land. The Co‐Op is aware of the huge potential of the site both for the local and the extended community and it has drawn up a plan to manage current projects. The Co‐op is also assessing the economic viability of a number of projects, including glamping in luxury yurts, a weekend music festival and an open farm. One of the local schools is interested in using the land.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "enterprise",
+            "kind": "point",
+            "verbatim": "Name",
+            "marks": 1,
+            "contextNote": "MUST be a SCHOOL BASED ACTIVITY/ENTERPRISE. Complete original pool: Primary school garden/plant native flowers/grow vegetables/allotment | TY horticulture module/grow vegetables and herbs/sell as part of mini company/bee hives collect honey and sell at local farmers market | LC Agricultural Science project/soil, crops, animals | Competitions/Awards: ECO UNESCO Young Environmentalist Awards/Young Scientist/Green Schools | Education and awareness of agriculture and horticulture and animal husbandry | Sporting facilities | Etc."
+          },
+          {
+            "id": "reason",
+            "kind": "criterion",
+            "verbatim": "1 valid reason",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "ONE reason for the SAME named school-based enterprise, 1+1. Original name 1 and reason 2 are separately printed; preserve the whole response."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2019 allocation; C6(b) conflicting count held"
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Ballytiernan Community Co-operative — complete case study",
+          "pages": [
+            9
+          ],
+          "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              12
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2019-cl-b3i",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-3",
+          "conceptId": "suitable-enterprise-site",
+          "level": "common",
+          "year": 2019,
+          "section": "B",
+          "questionRef": "2019 CL Section B Q3(i) — School enterprise",
+          "questionText": "Name a suitable enterprise for the site.",
+          "stem": "Ballytiernan Community Co-operative Ballytiernan is a picturesque village situated on the banks of a river. It is located twenty kilometres from the nearest city and has an adequate bus service. Agriculture is the main economic activity while tourism is also important to the local economy. The village is popular with anglers and has hosted many angling competitions in the past. It has two primary schools and a co‐educational community college which offers Post Leaving Certificate (PLC) courses. An active local development group is in existence. The Local Development Group has been working on concerns raised by anglers about illegal dumping at a number of locations along the banks of the river and in the river. The group is afraid this could ruin the reputation of the town as a clean and beautiful area. A farm set on fifty acres of land at the edge of the town was bequeathed to the community of Ballytiernan by a local farmer. His express wish was that the farm should be used for the benefit of the community and in particular to teach young people the art of horticulture, gardening and sustainable animal husbandry. He had always been an advocate for sustainable and ethical business practices. The farm has been given to the Local Development Group to manage. The Local Development Group in Ballytiernan formed the Ballytiernan Community Co‐operative (Co‐op) to manage the 50 acre farm. Its aim is to establish community based enterprises operating from the farm site. It has received assistance from the County Council, The Irish Co‐ operative Organisation Society, and Teagasc. The Co‐op runs the farm itself, using organic and sustainable farming practices. It has established a farm shop which sells farm produce and local crafts and a café which uses locally sourced produce. Space is available for other appropriate local enterprises. The farm is also being used by Leaving Certificate students and college students, particularly those doing courses in agriculture and horticulture for work experience and to complete the practical components of their courses. Allotments have been created which the local community can use for a small fee. A large tract of land has been designated for use by local clubs, schools and organisations. The local Foróige club and the Men’s Shed group have already been using the farm buildings. Schools in the area have been invited to submit proposals / plans for how they would use the designated land. The Co‐Op is aware of the huge potential of the site both for the local and the extended community and it has drawn up a plan to manage current projects. The Co‐op is also assessing the economic viability of a number of projects, including glamping in luxury yurts, a weekend music festival and an open farm. One of the local schools is interested in using the land.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "enterprise",
+              "kind": "point",
+              "verbatim": "Name",
+              "marks": 1,
+              "contextNote": "Practice scope: School enterprise. One school-based activity or enterprise at one mark. MUST be a SCHOOL BASED ACTIVITY/ENTERPRISE. Complete original pool: Primary school garden/plant native flowers/grow vegetables/allotment | TY horticulture module/grow vegetables and herbs/sell as part of mini company/bee hives collect honey and sell at local farmers market | LC Agricultural Science project/soil, crops, animals | Competitions/Awards: ECO UNESCO Young Environmentalist Awards/Young Scientist/Green Schools | Education and awareness of agriculture and horticulture and animal husbandry | Sporting facilities | Etc."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "MUST BE A SCHOOL BASED ACTIVITY/ENTERPRISE | Name 1 mark | 1 valid reason 2 marks (1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Ballytiernan Community Co-operative — complete case study",
+            "pages": [
+              9
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                12
+              ],
+              "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        },
+        {
+          "id": "lcvp-2019-cl-b3i-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-3",
+          "conceptId": "suitable-enterprise-site-r7-part-2",
+          "level": "common",
+          "year": 2019,
+          "section": "B",
+          "questionRef": "2019 CL Section B Q3(i) — Reason for that enterprise",
+          "questionText": "Explain why.",
+          "stem": "Ballytiernan Community Co-operative Ballytiernan is a picturesque village situated on the banks of a river. It is located twenty kilometres from the nearest city and has an adequate bus service. Agriculture is the main economic activity while tourism is also important to the local economy. The village is popular with anglers and has hosted many angling competitions in the past. It has two primary schools and a co‐educational community college which offers Post Leaving Certificate (PLC) courses. An active local development group is in existence. The Local Development Group has been working on concerns raised by anglers about illegal dumping at a number of locations along the banks of the river and in the river. The group is afraid this could ruin the reputation of the town as a clean and beautiful area. A farm set on fifty acres of land at the edge of the town was bequeathed to the community of Ballytiernan by a local farmer. His express wish was that the farm should be used for the benefit of the community and in particular to teach young people the art of horticulture, gardening and sustainable animal husbandry. He had always been an advocate for sustainable and ethical business practices. The farm has been given to the Local Development Group to manage. The Local Development Group in Ballytiernan formed the Ballytiernan Community Co‐operative (Co‐op) to manage the 50 acre farm. Its aim is to establish community based enterprises operating from the farm site. It has received assistance from the County Council, The Irish Co‐ operative Organisation Society, and Teagasc. The Co‐op runs the farm itself, using organic and sustainable farming practices. It has established a farm shop which sells farm produce and local crafts and a café which uses locally sourced produce. Space is available for other appropriate local enterprises. The farm is also being used by Leaving Certificate students and college students, particularly those doing courses in agriculture and horticulture for work experience and to complete the practical components of their courses. Allotments have been created which the local community can use for a small fee. A large tract of land has been designated for use by local clubs, schools and organisations. The local Foróige club and the Men’s Shed group have already been using the farm buildings. Schools in the area have been invited to submit proposals / plans for how they would use the designated land. The Co‐Op is aware of the huge potential of the site both for the local and the extended community and it has drawn up a plan to manage current projects. The Co‐op is also assessing the economic viability of a number of projects, including glamping in luxury yurts, a weekend music festival and an open farm. One of the local schools is interested in using the land.\n\nName a suitable enterprise for the site. Explain why.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Reason for that enterprise. One valid reason at two marks, printed 1+1. Printed directions: MUST BE A SCHOOL BASED ACTIVITY/ENTERPRISE | Name 1 mark | 1 valid reason 2 marks (1+1). Original guidance: ONE reason for the SAME named school-based enterprise, 1+1. Original name 1 and reason 2 are separately printed; preserve the whole response. Named enterprise context, not a model reason: MUST be a SCHOOL BASED ACTIVITY/ENTERPRISE. Complete original pool: Primary school garden/plant native flowers/grow vegetables/allotment | TY horticulture module/grow vegetables and herbs/sell as part of mini company/bee hives collect honey and sell at local farmers market | LC Agricultural Science project/soil, crops, animals | Competitions/Awards: ECO UNESCO Young Environmentalist Awards/Young Scientist/Green Schools | Education and awareness of agriculture and horticulture and animal husbandry | Sporting facilities | Etc."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "MUST BE A SCHOOL BASED ACTIVITY/ENTERPRISE | Name 1 mark | 1 valid reason 2 marks (1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Ballytiernan Community Co-operative — complete case study",
+            "pages": [
+              9
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                12
+              ],
+              "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "The paper asks for an enterprise name and then why it is suitable. The scheme explicitly gives one mark for Name and two for one valid reason: split 1+2.",
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "schemePrintedPages": [
+        7
+      ],
+      "fullSchemeBlock": "Scheme physical page 7\n7 \n \n(iii) Why does the Co-op need this assistance? \n \nThree valid reasons \nMust link to answers in part (ii) \n3 x 1 mark \n \n1.   To get advice / they lack the expertise/skills/identifying ways of doing things \n2.   Mentoring assistance offers knowledge/skills from individuals to help the Co-op make \nimportant decisions \n3.   Financial support - to have the funding necessary both to set up the facilities/businesses \nand to maintain them \n4.   To get training in specific areas \n5.   To enable the projects to be successful/to test the feasibility of projects \n6.   To supplement income generated by the co-op itself \n7.   To have employees to complete the task/projects \n8.   Etc. \n \n \n \nQ.3 One of the local schools is interested in using the land \n \n(i) \nName a suitable enterprise for the site. Explain why. \n \nMUST BE A SCHOOL BASED ACTIVITY/ENTERPRISE \n \nName \n1 mark \n \n1 valid reason \n2 marks (1+1) \n \n1.   Primary school garden/plant native flowers/grow vegetables/allotment \n2.   TY horticulture module/grow vegetables and herbs/sell as part of mini company/bee hives \ncollect honey and sell at local farmers market \n3.   LC Agricultural Science project/soil, crops, animals \n4.   Competitions/Awards: ECO UNESCO Young Environmentalist Awards/Young Scientist/Green \nSchools \n5.   Education and awareness of agriculture and horticulture and animal husbandry \n6.   Sporting facilities \n7.   Etc. \n \n \n \n \n(ii) \nOutline the proposal or plan they would submit to the co-op. Set it out under three \nheadings. \n3x 3 (1+1+1) marks \n \n \n➢  Product / service \n➢  Financial details \n➢  Management/People \n➢  Marketing \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-paper-03.png",
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-scheme-02.png"
+      ],
+      "readerExposure": "Existing card question text, stems, identities and internal topic hints were visible. Earlier related source/card review and the pending C5(a)(ii) R4 treatment were known. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after reading the original pages. Independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2019-2020/agreed-proposal.json"
+    },
+    {
+      "before": {
+        "id": "lcvp-2019-cl-c1a",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-4",
+        "conceptId": "curriculum-vitae-cv-used-headings-should",
+        "level": "common",
+        "year": 2019,
+        "section": "C",
+        "questionRef": "2019 CL Section C Q1(a)",
+        "questionText": "What is a Curriculum Vitae (CV) used for? List three headings which should be included on a CV.",
+        "stem": "The world of work is dynamic and diverse.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "use",
+            "kind": "point",
+            "verbatim": "A CV is used when applying for a job/work experience/voluntary work/show skills/show experience",
+            "marks": 1
+          },
+          {
+            "id": "responses",
+            "kind": "anyN",
+            "verbatim": "Valid headings which should appear on a CV",
+            "marks": 3,
+            "openList": true,
+            "group": {
+              "claimMax": 3,
+              "perOption": 1,
+              "options": [
+                "Personal details",
+                "Skills/qualities",
+                "Education/qualifications",
+                "Work experience",
+                "Hobbies/interests",
+                "Achievements",
+                "Referees"
+              ]
+            },
+            "contextNote": "THREE distinct headings,1 each, from ALL SEVEN original choices in the two printed columns. The purpose of the CV receives its separate1 mark."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2019 allocation; C6(b) conflicting count held"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            16
+          ],
+          "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2019-cl-c1a",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-4",
+          "conceptId": "curriculum-vitae-cv-used-headings-should",
+          "level": "common",
+          "year": 2019,
+          "section": "C",
+          "questionRef": "2019 CL Section C Q1(a) — CV purpose",
+          "questionText": "What is a Curriculum Vitae (CV) used for?",
+          "stem": "The world of work is dynamic and diverse.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "use",
+              "kind": "point",
+              "verbatim": "A CV is used when applying for a job/work experience/voluntary work/show skills/show experience",
+              "marks": 1,
+              "contextNote": "Practice scope: CV purpose. One purpose at one mark. "
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "A CV is used when applying for a job/work experience/voluntary work/show skills/show experience | 1 mark | Valid headings which should appear on a CV: | 3 x 1 mark"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              16
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2019-cl-c1a-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-4",
+          "conceptId": "curriculum-vitae-cv-used-headings-should-r7-part-2",
+          "level": "common",
+          "year": 2019,
+          "section": "C",
+          "questionRef": "2019 CL Section C Q1(a) — Three CV headings",
+          "questionText": "List three headings which should be included on a CV.",
+          "stem": "The world of work is dynamic and diverse.\n\nWhat is a Curriculum Vitae (CV) used for? List three headings which should be included on a CV.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "anyN",
+              "verbatim": "Valid headings which should appear on a CV",
+              "marks": 3,
+              "openList": true,
+              "group": {
+                "claimMax": 3,
+                "perOption": 1,
+                "options": [
+                  "Personal details",
+                  "Skills/qualities",
+                  "Education/qualifications",
+                  "Work experience",
+                  "Hobbies/interests",
+                  "Achievements",
+                  "Referees"
+                ]
+              },
+              "contextNote": "Practice scope: Three CV headings. Three headings at one mark each. THREE distinct headings,1 each, from ALL SEVEN original choices in the two printed columns. The purpose of the CV receives its separate1 mark."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "A CV is used when applying for a job/work experience/voluntary work/show skills/show experience | 1 mark | Valid headings which should appear on a CV: | 3 x 1 mark"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              16
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The two printed questions ask for the purpose and three headings. Separate one-mark and three-mark allocations support 1+3.",
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "schemePrintedPages": [
+        8
+      ],
+      "fullSchemeBlock": "Scheme physical page 8\n8 \n \nSection C \nGeneral Questions \n30 marks \n \n \n \nQ.1 The world of work is dynamic and diverse. \n \n(a) \nWhat is a Curriculum Vitae (CV) used for? List three headings which should be included on a \nCV. \nA CV is used when applying for a job/work experience/voluntary work/show skills/show \nexperience \n1 mark \n \nValid headings which should appear on a CV: \n3 x 1 mark \n \n1.   Personal details \n2.   Skills/qualities \n3.   Education/qualifications \n4.   Work experience \n \n5.   Hobbies/interests \n6.   Achievements \n7.   Referees \n \n \n \n(b) \nState and explain three personal skills/qualities that help to make a job applicant more \nemployable. \n \nThree valid answers \n3 x 2 marks (1+1) \n \n1.   Hard working: productive, hardworking people are better for a business \n2.   Good communicator: individuals need to be able to communicate with managers, other workers \nand customers \n3.   Punctual: it is essential that all workers are on time for work \n4.   Team player: teamwork is a major feature of any work place, workers need to get on with other \nteam member and also perform their assigned tasks \n5.   Shows initiative: employers need workers who can work on their own and do not need constant \ndirection/positive attitude \n6.   Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not \nsteal from employer/loyal \n7.   Any other relevant personal skill/quality with valid explanations \n \n \n \n(c) \nOutline three legal responsibilities that employers have when employing workers under \n18 years of age. \n \nThree valid legal responsibilities \n3 x 2 marks (1+1) \n \n1.   Employer must keep a copy of their birth cert/passport \n2.   Detailed records must be kept of name/DOB/start time/end time/pay rate \n3.   Must comply with the law in relation to hours worked - early morning start times/late evening \nfinishing/21 days of holiday during term time \n4.   Breaks - young workers are entitled to more breaks \n5.   Written permission is required for u-16/consent from parent or guardian \n6.   Poster detailing the rights of young people in the workplace must be displayed \n7.   Provide the minimum wage for u-18s €6.86 per hour \n8.   Must provide employees with a copy of official summary of the Protection of Young Person’s \n(Employment Act) along with details of their employment/contract \n9.   Etc. \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-paper-04.png",
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-scheme-02.png"
+      ],
+      "readerExposure": "Existing card question text, stems, identities and internal topic hints were visible. Earlier related source/card review and the pending C5(a)(ii) R4 treatment were known. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after reading the original pages. Independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2019-2020/agreed-proposal.json"
+    },
+    {
+      "before": {
+        "id": "lcvp-2019-cl-c4a",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "c4a",
+        "level": "common",
+        "year": 2019,
+        "section": "C",
+        "questionRef": "2019 CL Section C Q4(a)",
+        "questionText": "Name the business enterprise your class visited and describe two reasons why you chose this particular business enterprise.",
+        "stem": "A visit to a local business enterprise.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "business",
+            "kind": "point",
+            "verbatim": "Name of the business",
+            "marks": 1
+          },
+          {
+            "id": "reasons",
+            "kind": "criterion",
+            "verbatim": "Two reasons",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "TWO reasons for choosing the SAME named local business, 1 each; business name 1 separately. No personal model answer printed or invented.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2019 allocation; C6(b) conflicting count held"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            25
+          ],
+          "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2019-cl-c4a",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "c4a",
+          "level": "common",
+          "year": 2019,
+          "section": "C",
+          "questionRef": "2019 CL Section C Q4(a) — Business name",
+          "questionText": "Name the business enterprise your class visited and describe two reasons why you chose this particular business enterprise.",
+          "stem": "A visit to a local business enterprise.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Business name. One named business at one mark. Printed directions: Name of the business 1 mark | Two reasons 2 marks (1+1). Original guidance: Name of the business"
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Name of the business 1 mark | Two reasons 2 marks (1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              25
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2019-cl-c4a-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "c4a-r7-part-2",
+          "level": "common",
+          "year": 2019,
+          "section": "C",
+          "questionRef": "2019 CL Section C Q4(a) — Two reasons for choosing it",
+          "questionText": "Name the business enterprise your class visited and describe two reasons why you chose this particular business enterprise.",
+          "stem": "A visit to a local business enterprise.\n\nName the business enterprise your class visited and describe two reasons why you chose this particular business enterprise.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Two reasons for choosing it. Two reasons at one mark each. Printed directions: Name of the business 1 mark | Two reasons 2 marks (1+1). Original guidance: TWO reasons for choosing the SAME named local business, 1 each; business name 1 separately. No personal model answer printed or invented.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Name of the business 1 mark | Two reasons 2 marks (1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              25
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The business name and reasons for choosing it are separate printed tasks with explicit 1+2 allocations.",
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "schemePrintedPages": [
+        14
+      ],
+      "fullSchemeBlock": "Scheme physical page 14\n14 \n \nQ.4 A visit to a local business enterprise. \n(a) \nName the business enterprise your class visited and describe two reasons why you chose \nthis particular business entreprise. \nName of the business \n1 mark \n \nTwo reasons \n2 marks (1+1) \n(b) \nOutline four steps that should be taken in preparation for this visit. \nFour valid steps \n4 x 2 marks \n \n1.   Contact the enterprise to arrange date and time \n2.   Get permission from the principal/parents \n3.   Research the company/prepare questions to ask \n4.   Ask teacher to review the questions that were prepared \n5.   Arrange transport/collect money \n6.   Prepare necessary materials for the visit/questionnaire/notebook and pen \n7.   Decide who is doing what on the visit/assign roles to different people \n8.   Etc. \n \n \n(c) \nDescribe four key areas of information you were informed about during this visit. \nFour valid explanations \n4 x 2 marks (1+1) \n1.   Background/history of Entrepreneur/description of business \n2.   Product/Service provided \n3.   Marketing \n4.   Health & Safety \n5.   Staffing \n6.   Finance \n7.   Challenges faced \n8.   Future Plans \n9.   Environment/CSR/sustainability \n10. Production/manufacturing process \n \n \n(d) \nDoes the LCVP prepare students with the skills they need to succeed in the modern world \nof work? Give three reasons for your answer. \n \nThree valid reasons YES or NO \n3 x 2 marks (1+1) \n \n1.   Helps students to develop communication skills which will enable students to communicate \nwith employers/fellow employees/ customers in the future \n2.   Develop IT skills/typing which will enable them to engage effectively with IT in the future \n3.   Helps develop teamwork skills which will enable them to work as part of a team in their future \nworkplace \n4.   Helps them develop presentation skills which will help them when making presentations \nwithin their workplace in the future \n5.   Develop research skills… \n6.   May have developed leadership skills… \n7.   Report writing skills \n8.   Planning skills \n9.   Organisation skills \n10. Problem solving \n11. Time management \n12. Motivation \n13. Etc. \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-paper-07.png",
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-scheme-04.png"
+      ],
+      "readerExposure": "Existing card question text, stems, identities and internal topic hints were visible. Earlier related source/card review and the pending C5(a)(ii) R4 treatment were known. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after reading the original pages. Independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2019-2020/agreed-proposal.json"
+    },
+    {
+      "before": {
+        "id": "lcvp-2019-cl-c5d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-2",
+        "conceptId": "c5d",
+        "level": "common",
+        "year": 2019,
+        "section": "C",
+        "questionRef": "2019 CL Section C Q5(d)",
+        "questionText": "Name three challenges facing voluntary organisations. Describe how these challenges can be overcome.",
+        "stem": "Voluntary organisations play a valuable role in our society.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "profile-1",
+            "kind": "criterion",
+            "verbatim": "challenge",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "THREE distinct challenges 1 each plus THREE matching descriptions of how they can be overcome 1 each. Keep each solution linked to its challenge. Full original 10-model challenge pool: Funding/sponsorship/donations - to enable the organisation to set up/offer a service/cover running costs | Lack of volunteers/staff/having suitable volunteers at the times you want. Hiring qualified skilled/ hardworking committed staff/properly qualified | Retaining volunteers/volunteers with lack of time/aging volunteers | Lack of Confidentiality/GDPR issues/volunteers with access to sensitive material | Bad publicity/controversy over salaries and payments/attitude of locals/getting the backing of the community so that they do not object to the organisations/attitudes of people to corruption in voluntary organisations | Legal issues – Garda vetting/ health and safety/start-up of the organisations/planning/ownership/obtaining suitable permits/compliance with regulations. | Assigning roles - who is responsible for the setup/roles, define who does what/deciding what people need to do. Lack of skills/expertise needed to manage or run the organisation | Marketing their service/product – finding clients, volunteers, creating awareness of the organisation | Dealing with competitors – dealing with competing voluntary organisations | Finding a suitable location. The scheme prints no completed solution examples; none is invented.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "challenge",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "description relevant to the challenge",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-2",
+            "kind": "criterion",
+            "verbatim": "challenge",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "challenge",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "description relevant to the challenge",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-3",
+            "kind": "criterion",
+            "verbatim": "challenge",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "challenge",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "description relevant to the challenge",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2019 allocation; C6(b) conflicting count held"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            30
+          ],
+          "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2019-cl-c5d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-2",
+          "conceptId": "c5d",
+          "level": "common",
+          "year": 2019,
+          "section": "C",
+          "questionRef": "2019 CL Section C Q5(d) — Three challenges",
+          "questionText": "Name three challenges facing voluntary organisations.",
+          "stem": "Voluntary organisations play a valuable role in our society.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "challenge",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: three distinct challenges, one mark each. Keep the same chosen challenges for the following solutions ask. THREE distinct challenges 1 each plus THREE matching descriptions of how they can be overcome 1 each. Keep each solution linked to its challenge. Full original 10-model challenge pool: Funding/sponsorship/donations - to enable the organisation to set up/offer a service/cover running costs | Lack of volunteers/staff/having suitable volunteers at the times you want. Hiring qualified skilled/ hardworking committed staff/properly qualified | Retaining volunteers/volunteers with lack of time/aging volunteers | Lack of Confidentiality/GDPR issues/volunteers with access to sensitive material | Bad publicity/controversy over salaries and payments/attitude of locals/getting the backing of the community so that they do not object to the organisations/attitudes of people to corruption in voluntary organisations | Legal issues – Garda vetting/ health and safety/start-up of the organisations/planning/ownership/obtaining suitable permits/compliance with regulations. | Assigning roles - who is responsible for the setup/roles, define who does what/deciding what people need to do. Lack of skills/expertise needed to manage or run the organisation | Marketing their service/product – finding clients, volunteers, creating awareness of the organisation | Dealing with competitors – dealing with competing voluntary organisations | Finding a suitable location. The scheme prints no completed solution examples; none is invented.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "challenge",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "challenge",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: three distinct challenges, one mark each. Keep the same chosen challenges for the following solutions ask. Use a different challenge.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "challenge",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-3",
+              "kind": "criterion",
+              "verbatim": "challenge",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: three distinct challenges, one mark each. Keep the same chosen challenges for the following solutions ask. Use a different challenge.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "challenge",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Three valid challenges | 3 x 1 mark | Three valid descriptions relevant to the challenges identified"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              30
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2019-cl-c5d-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-2",
+          "conceptId": "c5d-r7-part-2",
+          "level": "common",
+          "year": 2019,
+          "section": "C",
+          "questionRef": "2019 CL Section C Q5(d) — Ways to overcome them",
+          "questionText": "Describe how these challenges can be overcome.",
+          "stem": "Voluntary organisations play a valuable role in our society.\n\nName three challenges facing voluntary organisations. Describe how these challenges can be overcome.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Ways to overcome them. Three relevant ways at one mark each, linked to chosen challenges. Printed directions: Three valid challenges | 3 x 1 mark | Three valid descriptions relevant to the challenges identified. Original guidance: THREE distinct challenges 1 each plus THREE matching descriptions of how they can be overcome 1 each. Keep each solution linked to its challenge. Full original 10-model challenge pool: Funding/sponsorship/donations - to enable the organisation to set up/offer a service/cover running costs | Lack of volunteers/staff/having suitable volunteers at the times you want. Hiring qualified skilled/ hardworking committed staff/properly qualified | Retaining volunteers/volunteers with lack of time/aging volunteers | Lack of Confidentiality/GDPR issues/volunteers with access to sensitive material | Bad publicity/controversy over salaries and payments/attitude of locals/getting the backing of the community so that they do not object to the organisations/attitudes of people to corruption in voluntary organisations | Legal issues – Garda vetting/ health and safety/start-up of the organisations/planning/ownership/obtaining suitable permits/compliance with regulations. | Assigning roles - who is responsible for the setup/roles, define who does what/deciding what people need to do. Lack of skills/expertise needed to manage or run the organisation | Marketing their service/product – finding clients, volunteers, creating awareness of the organisation | Dealing with competitors – dealing with competing voluntary organisations | Finding a suitable location. The scheme prints no completed solution examples; none is invented.",
+              "parts": [
+                {
+                  "id": "reason-1",
+                  "verbatim": "Way relevant to challenge 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "reason-2",
+                  "verbatim": "Way relevant to challenge 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "reason-3",
+                  "verbatim": "Way relevant to challenge 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Three valid challenges | 3 x 1 mark | Three valid descriptions relevant to the challenges identified"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              30
+            ],
+            "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The scheme gives three one-mark challenges, then three one-mark descriptions of how to overcome them. The two printed instructions split 3+3.",
+      "paperPhysicalPages": [
+        28,
+        30
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "schemePrintedPages": [
+        16
+      ],
+      "fullSchemeBlock": "Scheme physical page 16\n16 \n \n(d) Name three challenges facing voluntary organisations. \n \nThree valid challenges \n3 x 1 mark \n \n1.   Funding/sponsorship/donations - to enable the organisation to set up/offer a service/cover \nrunning costs \n2.   Lack of volunteers/staff/having suitable volunteers at the times you want. Hiring qualified \nskilled/ hardworking committed staff/properly qualified \n3.   Retaining volunteers/volunteers with lack of time/aging volunteers \n4.   Lack of Confidentiality/GDPR issues/volunteers with access to sensitive material \n5.   Bad publicity/controversy over salaries and payments/attitude of locals/getting the backing of \nthe community so that they do not object to the organisations/attitudes of people to \ncorruption in voluntary organisations \n6.   Legal issues – Garda vetting/ health and safety/start-up of the \norganisations/planning/ownership/obtaining suitable permits/compliance with regulations. \n7.   Assigning roles - who is responsible for the setup/roles, define who does what/deciding what \npeople need to do. Lack of skills/expertise needed to manage or run the organisation \n8.   Marketing their service/product – finding clients, volunteers, creating awareness of the organisation \n9.   Dealing with competitors – dealing with competing voluntary organisations \n10. Finding a suitable location \n \nDescribe how these challenges can be overcome \n \nThree valid descriptions relevant to the challenges identified \n3 x 1 mark \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-paper-07.png",
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-paper-08.png",
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2019-scheme-04.png"
+      ],
+      "readerExposure": "Existing card question text, stems, identities and internal topic hints were visible. Earlier related source/card review and the pending C5(a)(ii) R4 treatment were known. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after reading the original pages. Independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2019-2020/agreed-proposal.json"
+    },
+    {
+      "before": {
+        "id": "lcvp-2020-cl-c4ai",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "career-chose-benefit-undertaking-investigation",
+        "level": "common",
+        "year": 2020,
+        "section": "C",
+        "questionRef": "2020 CL Section C Q4(a)(i)",
+        "questionText": "Name the career you chose and outline one benefit to you from undertaking this investigation.",
+        "stem": "You have been asked to complete an investigation on a career of your choice.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 2,
+        "rows": [
+          {
+            "id": "career",
+            "kind": "point",
+            "verbatim": "One valid career",
+            "marks": 1,
+            "contextNote": "Name the career investigated; the source prints no named career example and none is invented."
+          },
+          {
+            "id": "benefit",
+            "kind": "point",
+            "verbatim": "One valid benefit",
+            "marks": 1,
+            "contextNote": "ONE benefit of investigating that SAME career. Full source pool: Get information on the work involved/duties of the career. | Find entry routes into the career/pathways. | Skills/Qualities necessary for the career. | Find out if you are suitable/if you would still like to pursue this career."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2020 allocation; conflicting quotas explicitly held"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            25
+          ],
+          "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2020-cl-c4ai",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "career-chose-benefit-undertaking-investigation",
+          "level": "common",
+          "year": 2020,
+          "section": "C",
+          "questionRef": "2020 CL Section C Q4(a)(i) — Career name",
+          "questionText": "Name the career you chose and outline one benefit to you from undertaking this investigation.",
+          "stem": "You have been asked to complete an investigation on a career of your choice.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Career name. One valid career at one mark. Printed directions: One valid career 1 mark | One valid benefit 1 mark. Original guidance: Name the career investigated; the source prints no named career example and none is invented."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "One valid career 1 mark | One valid benefit 1 mark"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              25
+            ],
+            "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2020-cl-c4ai-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "career-chose-benefit-undertaking-investigation-r7-part-2",
+          "level": "common",
+          "year": 2020,
+          "section": "C",
+          "questionRef": "2020 CL Section C Q4(a)(i) — Benefit of investigating it",
+          "questionText": "Name the career you chose and outline one benefit to you from undertaking this investigation.",
+          "stem": "You have been asked to complete an investigation on a career of your choice.\n\nName the career you chose and outline one benefit to you from undertaking this investigation.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "benefit",
+              "kind": "point",
+              "verbatim": "One valid benefit",
+              "marks": 1,
+              "contextNote": "Practice scope: Benefit of investigating it. One valid benefit at one mark. ONE benefit of investigating that SAME career. Full source pool: Get information on the work involved/duties of the career. | Find entry routes into the career/pathways. | Skills/Qualities necessary for the career. | Find out if you are suitable/if you would still like to pursue this career."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "One valid career 1 mark | One valid benefit 1 mark"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              25
+            ],
+            "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Naming the career and outlining one benefit are separate printed instructions with explicit one-mark allocations: 1+1.",
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "schemePrintedPages": [
+        15
+      ],
+      "fullSchemeBlock": "Scheme physical page 15\n15 \nQ.4  You have been asked to complete an investigation on a career of your choice.\n(a)\n(i) Name the career you investigated and outline one benefit to you from undertaking this\n    Investigation. \nOne valid career         \n1 mark \nOne valid benefit         \n1 mark \n1. Get information on the work involved/duties of the career.\n2. Find entry routes into the career/pathways.\n3. Skills/Qualities necessary for the career.\n4. Find out if you are suitable/if you would still like to pursue this career.\n(ii) Name two methods of research you used to investigate your career.\nTwo valid methods \n            2 x 1 mark\n1. Career Guidance Teacher: book an appointment to review DAT’s results/suitability for career/\ncourse options.\n2. Research: use careers library/websites e.g. Careers Portal, Qualifax, CAO, college websites.\n3. Open Day/careers exhibition in the school/college open day/get to see facilities/speak to\nstudents and lecturers/careers exhibition e.g. Higher Options variety of third level institutions\nin one place.\n4. Work Experience: get to experience the day-to-day duties involved in the career.\n \n5. Interview: talking to someone doing this job allows you to ask questions e.g. salary, advantages\nand disadvantages of the job.\n6. Self-assessment/DATS tests.\n7. Review books/trade journals/college prospectus.\n(b)\nDescribe three reasons why you would choose one entry pathway into a career over another.\nThree valid reasons \n3 x 2 marks (1+1) \n1.\nCosts: HEAR: financial considerations. May not be able to afford to go into full time education.\n2.\nPoints/entry requirements: less points required/easier entry requirements.\n3.\nApprenticeship/Traineeships - work experience, like the idea of combining work with\nstudy/get paid/practical experience.\n4.\nCourse content more appealing.\n5.\nDARE: disability to be taken into consideration.\n6.\nFurther Education (FETAC) – unsure what you want to do, not prepared to make the\ncommitment to college.\n7.\nDidn’t get to complete the leaving certificate.\n8.\nLength of course/number of years to complete a course.\n9.\nInternship/opportunity to study abroad – gain experience in advance of commiting to\nstudying for a number of years.\n10. End qualification: preferred/more suitable.\n11. Location: course is closer to home/can stay at home during the college year/friend going to\nthis college.\n12. History of family members attending the college/doing a course/college reputation.\n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2020-paper-07.png",
+        "../2026-11-19-lcvp-r7-2019-2020/second-reader-evidence/2020-scheme-04.png"
+      ],
+      "readerExposure": "Existing card question text, stems, identities and internal topic hints were visible. Earlier related source/card review and the pending C5(a)(ii) R4 treatment were known. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after reading the original pages. Independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2019-2020/agreed-proposal.json"
+    },
+    {
+      "before": {
+        "id": "lcvp-2021-cl-a6ii",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-1",
+        "conceptId": "a6ii",
+        "level": "common",
+        "year": 2021,
+        "section": "A",
+        "questionRef": "2021 CL Section A Q6(ii)",
+        "questionText": "Which of these might be more important to Kate for this particular job? Give one reason for your answer.",
+        "stem": "People are born with qualities but can learn skills. Name and explain one skill and one quality that Mark shows in his interview.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 2,
+        "rows": [
+          {
+            "id": "linked-reason",
+            "kind": "criterion",
+            "verbatim": "One valid reason linked to the skill or quality discussed in part (i)",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "ONE linked reason,1+1. It must concern the SAME skill or quality selected in part(i); the source supplies no completed personal explanation and none is invented."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2021 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            6
+          ],
+          "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "videoMaterial": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2021 LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2021 Common Level English audiovisual recording.",
+          "presentationNote": "Watch the original interviewing-for-a-job sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original audiovisual instructions",
+            "pages": [
+              3
+            ],
+            "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2021-cl-a6ii",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-1",
+          "conceptId": "a6ii",
+          "level": "common",
+          "year": 2021,
+          "section": "A",
+          "questionRef": "2021 CL Section A Q6(ii)",
+          "questionText": "Which of these might be more important to Kate for this particular job? Give one reason for your answer.",
+          "stem": "People are born with qualities but can learn skills. Name and explain one skill and one quality that Mark shows in his interview.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Printed criterion: One valid reason linked to the skill or quality discussed in part (i). Printed allocation: 2 marks (1+1). Keep the same chosen skill or quality; no additional mark for selecting it. ONE linked reason,1+1. It must concern the SAME skill or quality selected in part(i); the source supplies no completed personal explanation and none is invented."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "One valid reason linked to the skill or quality discussed in part (i) | 2 marks (1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              6
+            ],
+            "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "videoMaterial": {
+            "kind": "source-video",
+            "label": "OFFICIAL VIDEO",
+            "title": "2021 LCVP audiovisual examination",
+            "playbackUrl": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+            "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov",
+            "secFileid": "LC462CLP031EV.mov",
+            "attribution": "State Examinations Commission — original 2021 Common Level English audiovisual recording.",
+            "presentationNote": "Watch the original interviewing-for-a-job sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original audiovisual instructions",
+              "pages": [
+                3
+              ],
+              "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "The scheme gives two marks for one linked reason, without separately allocating a mark to selecting the skill or quality. Keep the two-mark response whole.",
+      "paperPhysicalPages": [
+        3,
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "schemePrintedPages": [
+        5
+      ],
+      "fullSchemeBlock": "Scheme physical page 5\n5 \nQ.5 Describe how Mark’s research benefited him in the interview.\nTwo valid reasons\n             2 x 2 marks (0/2) \n1. He showed his extensive knowledge of the hotel/job.\n2. By preparing for the interview he showed his interest in the job.\n3. He had confidence in answering the questions asked.\n4. He knew who the General Manager was and how she got promoted into that position.\n5. He impressed the interviewer because he was able to give good examples when needed.\nQ.6 People are born with qualities but can learn skills.\n(i) Name and explain one skill and one quality that Mark shows in his interview.\n     (1 + 1) + (1 + 1) marks \nEXAMPLES OF SKILLS \n•\nCommunication\n•\nOrganisation\n•\nPlanning\n•\nResearch\n•\nTeamwork\n•\nProblem solving\n•\nLeadership\n•\nAbility to work under pressure.\nEXAMPLES OF QUALITIES \n• Honest\n• Flexible\n• Friendly\n• Hardworking\n• Patient\n• Motivated\n• Takes initiative\n• Dependable\nWhich of these might be more important to Kate for this particular job? Give one reason for \nyour answer. \nOne valid reason linked to the skill or quality discussed in part (i) \n      2 marks (1+1)\nQ.7 Why is it important for a hotel employee to be able to handle a conflict situation?\nThree valid answers \n3 x 2 marks (1+1) \n1. Complaints and conflicts can result in negative online reviews/these can frighten prospective \nguests away.\n2. The hotel could develop a bad reputation and consequently will lose clients/money.\n3. Hotel staff work to keep their customers happy on site, solving any issue they have so they \nhave the best possible stay/repeat business/positive feedback\n4. Catering events and occasions with groups of people can be very stressful e.g. weddings, \nfunerals, parties, staff need to be mindful of this.\n5. Travelling can lead to tired and stressed guests and hotels can be intimidating and difficult to \nnegotiate.\n6. If a member of senior management is not available to staff members when a situation occurs, \nthey should have a procedure or know how to deal with the customer’s request.\n7. In order to prevent disruption to other guests in the hotel. \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2021-2022/second-reader-evidence/2021-paper-01.png",
+        "../2026-11-19-lcvp-r7-2021-2022/second-reader-evidence/2021-paper-02.png",
+        "../2026-11-19-lcvp-r7-2021-2022/second-reader-evidence/2021-scheme-02.png"
+      ],
+      "readerExposure": "Both root and second source/category decisions frozen before comparison.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2021-2022/agreed-proposal.json"
+    },
+    {
+      "before": {
+        "id": "lcvp-2022-cl-c5d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-4",
+        "conceptId": "challenges-might-local-area-face-over",
+        "level": "common",
+        "year": 2022,
+        "section": "C",
+        "questionRef": "2022 CL Section C Q5(d)",
+        "questionText": "What challenges might your local area face over the next five years? How might these be overcome?",
+        "stem": "Learning about your local area.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "profile-1",
+            "kind": "criterion",
+            "verbatim": "Challenge",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "THREE coherent challenge/solution profiles. Each challenge is worth TWO content marks (1+1); its matching way to overcome is worth ONE. Do not reverse these allocations. Full original paired examples and open local alternative: Lack of affordable housing/homelessness - discussion with council/politicians to plan for this. | Availability of jobs - attract in new employers so that jobs can be created. Work with local colleges or SOLAS to provide training so that locals have the skills for new jobs or due to high employment rates it may be hard to fill certain positions in workplaces. Allow asylum seekers the opportunity to work. | Transport/infrastructure - locals can go to council to raise concerns and lobby for improved road network. | School places - locals should plan in advance so that there are schools for the primary & second level population. Approach department for new schools or extensions to existing schools. | Environmental issues – Pollution/area specific solutions/voluntary groups/available funding/ car charging points. | Lack of facilities – Garda station/post office/childcare/youth clubs/playground – politicians/ local authorities/available funding/premises/land. | Vandalism/drug addiction/alcoholism - community groups/surveillance cameras/available funding. | Any local point relevant to their local area.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Challenge",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "way to overcome",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-2",
+            "kind": "criterion",
+            "verbatim": "Challenge",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Challenge",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "way to overcome",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-3",
+            "kind": "criterion",
+            "verbatim": "Challenge",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Challenge",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "way to overcome",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2022 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            32
+          ],
+          "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2022-cl-c5d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-4",
+          "conceptId": "challenges-might-local-area-face-over",
+          "level": "common",
+          "year": 2022,
+          "section": "C",
+          "questionRef": "2022 CL Section C Q5(d) — Three challenges",
+          "questionText": "What challenges might your local area face over the next five years?",
+          "stem": "Learning about your local area.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "Challenge",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: Three challenges. Three challenges at two marks each, printed 1+1. Use the same three chosen challenges across both asks. Full original paired examples and open local alternative: Lack of affordable housing/homelessness - discussion with council/politicians to plan for this. | Availability of jobs - attract in new employers so that jobs can be created. Work with local colleges or SOLAS to provide training so that locals have the skills for new jobs or due to high employment rates it may be hard to fill certain positions in workplaces. Allow asylum seekers the opportunity to work. | Transport/infrastructure - locals can go to council to raise concerns and lobby for improved road network. | School places - locals should plan in advance so that there are schools for the primary & second level population. Approach department for new schools or extensions to existing schools. | Environmental issues – Pollution/area specific solutions/voluntary groups/available funding/ car charging points. | Lack of facilities – Garda station/post office/childcare/youth clubs/playground – politicians/ local authorities/available funding/premises/land. | Vandalism/drug addiction/alcoholism - community groups/surveillance cameras/available funding. | Any local point relevant to their local area.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Challenge",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "Challenge",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: Three challenges. Three challenges at two marks each, printed 1+1. Use the same three chosen challenges across both asks. ",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Challenge",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-3",
+              "kind": "criterion",
+              "verbatim": "Challenge",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: Three challenges. Three challenges at two marks each, printed 1+1. Use the same three chosen challenges across both asks. ",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Challenge",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "3 x 3 marks (1+1+1) | Challenge (1+1) way to overcome (1m)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              32
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2022-cl-c5d-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-4",
+          "conceptId": "challenges-might-local-area-face-over-r7-part-2",
+          "level": "common",
+          "year": 2022,
+          "section": "C",
+          "questionRef": "2022 CL Section C Q5(d) — Ways to overcome the same challenges",
+          "questionText": "How might these be overcome?",
+          "stem": "Learning about your local area.\n\nWhat challenges might your local area face over the next five years?",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "way to overcome",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: Ways to overcome the same challenges. One way for each of the same three challenges, one mark each. Use the same three chosen challenges across both asks. Full original paired examples and open local alternative: Lack of affordable housing/homelessness - discussion with council/politicians to plan for this. | Availability of jobs - attract in new employers so that jobs can be created. Work with local colleges or SOLAS to provide training so that locals have the skills for new jobs or due to high employment rates it may be hard to fill certain positions in workplaces. Allow asylum seekers the opportunity to work. | Transport/infrastructure - locals can go to council to raise concerns and lobby for improved road network. | School places - locals should plan in advance so that there are schools for the primary & second level population. Approach department for new schools or extensions to existing schools. | Environmental issues – Pollution/area specific solutions/voluntary groups/available funding/ car charging points. | Lack of facilities – Garda station/post office/childcare/youth clubs/playground – politicians/ local authorities/available funding/premises/land. | Vandalism/drug addiction/alcoholism - community groups/surveillance cameras/available funding. | Any local point relevant to their local area.",
+              "parts": [
+                {
+                  "id": "component-2",
+                  "verbatim": "way to overcome",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "way to overcome",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: Ways to overcome the same challenges. One way for each of the same three challenges, one mark each. Use the same three chosen challenges across both asks. ",
+              "parts": [
+                {
+                  "id": "component-2",
+                  "verbatim": "way to overcome",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-3",
+              "kind": "criterion",
+              "verbatim": "way to overcome",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: Ways to overcome the same challenges. One way for each of the same three challenges, one mark each. Use the same three chosen challenges across both asks. ",
+              "parts": [
+                {
+                  "id": "component-2",
+                  "verbatim": "way to overcome",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "3 x 3 marks (1+1+1) | Challenge (1+1) way to overcome (1m)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              32
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The paper asks which challenges and then how to overcome them. The scheme explicitly labels two marks for each challenge and one for its way to overcome, supporting 6+3.",
+      "paperPhysicalPages": [
+        30,
+        32
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "schemePrintedPages": [
+        17
+      ],
+      "fullSchemeBlock": "Scheme physical page 17\n17 \n(d) What challenges might your local area face over the next five years? How might these be\novercome?\n3 x 3 marks (1+1+1) \n                Challenge (1+1) way to overcome (1m) \n1. Lack of affordable housing/homelessness - discussion with council/politicians to plan for this.\n2. Availability of jobs - attract in new employers so that jobs can be created. Work with local \ncolleges or SOLAS to provide training so that locals have the skills for new jobs or due to high \nemployment rates it may be hard to fill certain positions in workplaces. Allow asylum seekers \nthe opportunity to work.\n3. Transport/infrastructure - locals can go to council to raise concerns and lobby for improved \nroad network.\n4. School places - locals should plan in advance so that there are schools for the primary & \nsecond level population.  Approach department for new schools or extensions to existing \nschools.\n5. Environmental issues – Pollution/area specific solutions/voluntary groups/available funding/\ncar charging points.\n6. Lack of facilities – Garda station/post office/childcare/youth clubs/playground – politicians/\nlocal authorities/available funding/premises/land.\n7. Vandalism/drug addiction/alcoholism - community groups/surveillance cameras/available \nfunding.\n8. Any local point relevant to their local area. \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2021-2022/second-reader-evidence/2022-paper-08.png",
+        "../2026-11-19-lcvp-r7-2021-2022/second-reader-evidence/2022-scheme-05.png"
+      ],
+      "readerExposure": "Both root and second source/category decisions frozen before comparison.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2021-2022/agreed-proposal.json"
+    },
+    {
+      "before": {
+        "id": "lcvp-2022-cl-c7c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-1",
+        "conceptId": "ways-prepare-job-interview-stating-each",
+        "level": "common",
+        "year": 2022,
+        "section": "C",
+        "questionRef": "2022 CL Section C Q7(c)",
+        "questionText": "Describe four ways you would prepare for a job interview, stating why in each case.",
+        "stem": "A rigorous recruitment process is essential to select the right candidate for the job.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Describe four ways you would prepare for a job interview, stating why in each case. Four valid points 4 x 2 marks (1m (way) + 1m (why))",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "contextNote": "Choose any 4 distinct responses across the full pool. Original allocation: Describe four ways you would prepare for a job interview, stating why in each case. Four valid points 4 x 2 marks (1m (way) + 1m (why)) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Carefully examine the job description, the more you can align yourself to these details, there is more chance of you getting this job. | 2. Research the company, their products or services online/in the newspapers/trade magazines. This shows you are interested in the business, you will have questions to ask the interviewer and you will know the answers to their questions. | 3. Do an interview preparation course/practice questions/do a mock interview with a friend or family member. This will help to improve your confidence, give you a chance to practice your interview. | 4. Interview etiquette - proper handshake/maintaining eye contact/sitting up straight/gestures/ diction, so you come across well in the interview. | 5. Pick appropriate clothes to wear for the interview/make sure your clothes are clean and appropriate for the interview/you should also be well groomed. This will make a good first impression. | 6. Plan your transport to the interview/do a dry run the day before to make sure you know where to go and how long it will take to get there. This will ensure you will arrive on time for the interview/be early. | 7. Reread your application form or CV, to refresh your memory and prepare for potential questions on them. | 8. Prepare in advance additional documents you may have been asked to bring to the interview/ safe pass/certification, so as to not be looking for these minutes before your interview. | 9. Prepare questions you would like to ask at the end of you interview, shows you have given some thought to the job/contract/duties etc. | 10. Mentally prepare, good night’s sleep, eat well before the interview so you’re not tired, hungry - there is less stress on you and you are ready for the interview. Each response must pair the preparation WAY with its matching WHY, 1+1.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-4",
+                "verbatim": "Response 4",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2022 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            37
+          ],
+          "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2022-cl-c7c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-1",
+          "conceptId": "ways-prepare-job-interview-stating-each",
+          "level": "common",
+          "year": 2022,
+          "section": "C",
+          "questionRef": "2022 CL Section C Q7(c) — Four interview preparations",
+          "questionText": "Describe four ways you would prepare for a job interview, stating why in each case.",
+          "stem": "A rigorous recruitment process is essential to select the right candidate for the job.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Four ways",
+              "marks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "contextNote": "Practice scope: Four interview preparations. Four ways at one mark each. Select the same four preparations across both asks. The scheme gives 1m (way) + 1m (why) for each pair. Complete original guidance: 1. Carefully examine the job description, the more you can align yourself to these details, there is more chance of you getting this job. | 2. Research the company, their products or services online/in the newspapers/trade magazines. This shows you are interested in the business, you will have questions to ask the interviewer and you will know the answers to their questions. | 3. Do an interview preparation course/practice questions/do a mock interview with a friend or family member. This will help to improve your confidence, give you a chance to practice your interview. | 4. Interview etiquette - proper handshake/maintaining eye contact/sitting up straight/gestures/ diction, so you come across well in the interview. | 5. Pick appropriate clothes to wear for the interview/make sure your clothes are clean and appropriate for the interview/you should also be well groomed. This will make a good first impression. | 6. Plan your transport to the interview/do a dry run the day before to make sure you know where to go and how long it will take to get there. This will ensure you will arrive on time for the interview/be early. | 7. Reread your application form or CV, to refresh your memory and prepare for potential questions on them. | 8. Prepare in advance additional documents you may have been asked to bring to the interview/ safe pass/certification, so as to not be looking for these minutes before your interview. | 9. Prepare questions you would like to ask at the end of you interview, shows you have given some thought to the job/contract/duties etc. | 10. Mentally prepare, good night’s sleep, eat well before the interview so you’re not tired, hungry - there is less stress on you and you are ready for the interview. Each response must pair the preparation WAY with its matching WHY, 1+1.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Way 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Way 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Way 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-4",
+                  "verbatim": "Way 4",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Four valid points | 4 x 2 marks (1m (way) + 1m (why))"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              37
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2022-cl-c7c-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-1",
+          "conceptId": "ways-prepare-job-interview-stating-each-r7-part-2",
+          "level": "common",
+          "year": 2022,
+          "section": "C",
+          "questionRef": "2022 CL Section C Q7(c) — Reasons for those four preparations",
+          "questionText": "Describe four ways you would prepare for a job interview, stating why in each case.",
+          "stem": "A rigorous recruitment process is essential to select the right candidate for the job.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Four matching reasons",
+              "marks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "contextNote": "Practice scope: Reasons for those four preparations. One matched reason per same way, one mark each. Select the same four preparations across both asks. The scheme gives 1m (way) + 1m (why) for each pair. Complete original guidance: 1. Carefully examine the job description, the more you can align yourself to these details, there is more chance of you getting this job. | 2. Research the company, their products or services online/in the newspapers/trade magazines. This shows you are interested in the business, you will have questions to ask the interviewer and you will know the answers to their questions. | 3. Do an interview preparation course/practice questions/do a mock interview with a friend or family member. This will help to improve your confidence, give you a chance to practice your interview. | 4. Interview etiquette - proper handshake/maintaining eye contact/sitting up straight/gestures/ diction, so you come across well in the interview. | 5. Pick appropriate clothes to wear for the interview/make sure your clothes are clean and appropriate for the interview/you should also be well groomed. This will make a good first impression. | 6. Plan your transport to the interview/do a dry run the day before to make sure you know where to go and how long it will take to get there. This will ensure you will arrive on time for the interview/be early. | 7. Reread your application form or CV, to refresh your memory and prepare for potential questions on them. | 8. Prepare in advance additional documents you may have been asked to bring to the interview/ safe pass/certification, so as to not be looking for these minutes before your interview. | 9. Prepare questions you would like to ask at the end of you interview, shows you have given some thought to the job/contract/duties etc. | 10. Mentally prepare, good night’s sleep, eat well before the interview so you’re not tired, hungry - there is less stress on you and you are ready for the interview. Each response must pair the preparation WAY with its matching WHY, 1+1.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Reason 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Reason 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Reason 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-4",
+                  "verbatim": "Reason 4",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Four valid points | 4 x 2 marks (1m (way) + 1m (why))"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              37
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The printed question asks for preparation ways and why in each case. The scheme explicitly labels 1m (way) + 1m (why), four times. Split into two linked four-mark asks; this is not inferred from generic increments.",
+      "paperPhysicalPages": [
+        17,
+        37
+      ],
+      "schemePhysicalPages": [
+        20,
+        21
+      ],
+      "schemePrintedPages": [
+        20,
+        21
+      ],
+      "fullSchemeBlock": "Scheme physical page 20\n20 \nQ.7  A rigorous recruitment process is essential to select the right candidate for the job.\n(a)\nWhy are job applicants asked to submit references or name referees on their CV?\nFour valid points \n4\n \nx\n \n1m\n \n1. References are used to check the reliability of the potential employee/background check.\n2. References are used to check the quality of their work.\n3. Their suitability for the job.\n4. Referees provide vital information for a potential employer.\n5. Referees verify that details/information given are correct. \n(b)\nList four pieces of advice you would give to a friend when filling out a job application form.\nFour valid points \n4 x 1 mark \n1. Follow instructions carefully/use black ink/block capitals/include photo/documents if\nrequested. \n2. Take a photocopy of the blank form and practice filling it in.\n3. Print details/ensure it is legible/complete on computer if option is available/watch spelling/\nask someone to proofread it.\n4. Answer all parts/be honest/make sure you sign it. \n5. Keep a copy of the completed form for interview preparation.\n6. Submit in good time so you are not disqualified for being late/note the closing date.\n7. Don’t rush filling in the form/do not leave it to the last minute/take your time. \n8. Advice relating to content.\n(c)\nDescribe four ways you would prepare for a job interview, stating why in each case.\nFour valid points \n        4 x 2 marks (1m (way) + 1m (why)) \n1. Carefully examine the job description, the more you can align yourself to these details, there\nis more chance of you getting this job.\n2. Research the company, their products or services online/in the newspapers/trade magazines.\nThis shows you are interested in the business, you will have questions to ask the interviewer\nand you will know the answers to their questions.\n3. Do an interview preparation course/practice questions/do a mock interview with a friend or\nfamily member. This will help to improve your confidence, give you a chance to practice your\ninterview.\n4. Interview etiquette - proper handshake/maintaining eye contact/sitting up straight/gestures/\ndiction, so you come across well in the interview.\n\n\nScheme physical page 21\n21 \n5. Pick appropriate clothes to wear for the interview/make sure your clothes are clean and \nappropriate for the interview/you should also be well groomed. This will make a good first \nimpression.\n6. Plan your transport to the interview/do a dry run the day before to make sure you know where \nto go and how long it will take to get there. This will ensure you will arrive on time for the \ninterview/be early.\n7. Reread your application form or CV, to refresh your memory and prepare for potential \nquestions on them.\n8. Prepare in advance additional documents you may have been asked to bring to the interview/\nsafe pass/certification, so as to not be looking for these minutes before your interview.\n9. Prepare questions you would like to ask at the end of you interview, shows you have given \nsome thought to the job/contract/duties etc.\n10. Mentally prepare, good night’s sleep, eat well before the interview so you’re not tired, hungry - \nthere is less stress on you and you are ready for the interview.  \n(d)\n(i) What preparation should an interviewer do prior to an interview?\n3 marks (3 x 1m) \n1.\nPrepare interview questions that will allow them get to know the candidate.\n2.\nMake sure that all questions are fair, no bias etc.\n3.\nEnsure that interview arrangements - room, waiting room, signage are to standard, glass of\nwater.\n4.\nCheck all technology is working - for an online interview/recording the interview.\n5.\nReview candidates CV or application form so that they can ask relevant questions.\n6.\nLiaise with other interviewers to set questions, discuss the job description.\n7.\nPlan a time schedule so as to ask all candidates all questions.\n8.\nPrepare a scoring sheet.\n(ii) Why is it necessary for an interviewer to have good interviewing skills?\n3 x 2m (1+1) \n1. They will ask the right questions. They know to keep the questions relevant.\n2. Have the ability to put interviewees at ease, they will allow candidates to sell themselves.\n3. They know not to ask any discriminatory questions thus avoiding an appeal.\n4. They know how to ascertain if a candidate is appropriate for the job, meets criteria needed.\n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2021-2022/second-reader-evidence/2022-paper-05.png",
+        "../2026-11-19-lcvp-r7-2021-2022/additional-second-reader-evidence/2022-paper-10.png",
+        "../2026-11-19-lcvp-r7-2021-2022/second-reader-evidence/2022-scheme-05.png",
+        "../2026-11-19-lcvp-r7-2021-2022/additional-second-reader-evidence/2022-scheme-06.png"
+      ],
+      "readerExposure": "The supplied input included the existing full card and the parent’s note about the explicit way/why allocation. I independently checked both original scheme pages and paper, but this discovery/allocation cue was informed, not blind. No root decision file was opened.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2021-2022/agreed-proposal.json"
+    }
+  ],
+  "totals": {
+    "beforeCards": 8,
+    "afterAsks": 15,
+    "beforeMarks": 37,
+    "afterMarks": 37,
+    "newCards": 7,
+    "unchangedOtherCards": 510
+  }
+}

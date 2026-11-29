@@ -1,0 +1,2727 @@
+{
+  "preparedAt": "2026-11-19T22:10:25.797429+00:00",
+  "status": "Prepared and unapplied; awaiting Alex live-card approval",
+  "main": "dbe3664e06128076a08624fdd89a00f66cb1a6b6",
+  "pairs": [
+    {
+      "before": {
+        "id": "lcvp-2021-cl-b3i",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "challenges-exist-other-than-competition-businesses",
+        "level": "common",
+        "year": 2021,
+        "section": "B",
+        "questionRef": "2021 CL Section B Q3(i)",
+        "questionText": "What challenges exist, other than competition, for businesses? How might these challenges be overcome?",
+        "stem": "Grosvenor Hotel The Grosvenor Hotel is a small family run business situated in a historic town on the Wild Atlantic Way. The hotel has 45 bedrooms, a function room that can hold up to 200 people, a small dining room and a bar which hosts live music. The hotel employs 40 people, many of the staff are local to the town itself and have worked at the hotel for many years. The hotel supports the local community and economy. During the summer tourist season extra part-time staff are employed in the bar, kitchen and housekeeping sections of the hotel. Up until recently the Grosvenor Hotel was the only hotel in the town. However, an international chain of hotels has received planning permission to build a state of the art hotel on the outskirts of the town. This hotel will be open for the coming tourist season. It will have 150 bedrooms, a ballroom which can hold up to 300 people, a restaurant and a bar. It will also have a swimming pool, leisure centre and a spa. The owners of the Grosvenor Hotel are very concerned about the new hotel and the impact it will have on their business. They decided to commission a report from a business consultant who specialises in the travel and tourism sector. He conducted extensive market research to identify their target market and to establish ideas for diversification. Once the data from the market research was analysed the business consultant met with the owners to discuss the report. He reminded them that while they are a small hotel they can use this as their unique selling point. He outlined some of the positives, for example, the character and history of the hotel, the personal attention the guests receive and the location of the hotel. A number of negative factors were also highlighted; the dated décor in some of the rooms and accessibility for guests with disabilities. The owners reflected on the report, prioritised a number of the recommendations and drew up a business plan. They realised they needed to invest money in the hotel to bring all the bedrooms up to the same standard. As the hotel is an old Georgian building they have arranged for a visit from the National Disability Authority to advise them on the changes they need to undertake to make it more accessible for people with disabilities. Rebranding the hotel and creating a new logo was another area that required both attention and investment. The owners decided to update their website and establish a presence on social media. They contacted Fáilte Ireland for advice and assistance with marketing and promoting the hotel. Creating mutually beneficial partnerships with the local community and local businesses was another recommendation from the business consultant. The owners reached out to the local golf club and water sports centre as they realise activity holidays are very popular with tourists. The owners invested their personal savings along with securing a business loan from their local bank to finance the project. With a limited budget and time frame the owners set about safeguarding the future of their hotel.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "profile-1",
+            "kind": "criterion",
+            "verbatim": "challenges",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "TWO challenge/solution pairs: challenge1 + matching way to overcome1. Complete original14 challenge models: Securing finance/lack of finance/limited budget | Availability of trained and experienced staff/retention of staff | Management workload/time management | Availability of raw materials/problems in the supply chain/JIT | Availability of suitable premises for expansion/parking/broadband | Location: accessible for customers/near staff/transport links/infrastructure | Unforeseen business closure: Covid-19/flood/storm damage | Brexit | Quality of product/service/décor outdated/rooms outdated/accessibility for guests with disabilities | Consumer tastes | Promotion | Legalities/public support/comply with building regulations (accessibility) | High Wages/Increasing costs. | Recession The source prints no separate model solutions; none is invented.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "challenges",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "ways to overcome",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-2",
+            "kind": "criterion",
+            "verbatim": "challenges",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "challenges",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "ways to overcome",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2021 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Grosvenor Hotel — complete case study",
+          "pages": [
+            10
+          ],
+          "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              13
+            ],
+            "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2021-cl-b3i",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "challenges-exist-other-than-competition-businesses",
+          "level": "common",
+          "year": 2021,
+          "section": "B",
+          "questionRef": "2021 CL Section B Q3(i) — Challenges",
+          "questionText": "What challenges exist, other than competition, for businesses?",
+          "stem": "Grosvenor Hotel The Grosvenor Hotel is a small family run business situated in a historic town on the Wild Atlantic Way. The hotel has 45 bedrooms, a function room that can hold up to 200 people, a small dining room and a bar which hosts live music. The hotel employs 40 people, many of the staff are local to the town itself and have worked at the hotel for many years. The hotel supports the local community and economy. During the summer tourist season extra part-time staff are employed in the bar, kitchen and housekeeping sections of the hotel. Up until recently the Grosvenor Hotel was the only hotel in the town. However, an international chain of hotels has received planning permission to build a state of the art hotel on the outskirts of the town. This hotel will be open for the coming tourist season. It will have 150 bedrooms, a ballroom which can hold up to 300 people, a restaurant and a bar. It will also have a swimming pool, leisure centre and a spa. The owners of the Grosvenor Hotel are very concerned about the new hotel and the impact it will have on their business. They decided to commission a report from a business consultant who specialises in the travel and tourism sector. He conducted extensive market research to identify their target market and to establish ideas for diversification. Once the data from the market research was analysed the business consultant met with the owners to discuss the report. He reminded them that while they are a small hotel they can use this as their unique selling point. He outlined some of the positives, for example, the character and history of the hotel, the personal attention the guests receive and the location of the hotel. A number of negative factors were also highlighted; the dated décor in some of the rooms and accessibility for guests with disabilities. The owners reflected on the report, prioritised a number of the recommendations and drew up a business plan. They realised they needed to invest money in the hotel to bring all the bedrooms up to the same standard. As the hotel is an old Georgian building they have arranged for a visit from the National Disability Authority to advise them on the changes they need to undertake to make it more accessible for people with disabilities. Rebranding the hotel and creating a new logo was another area that required both attention and investment. The owners decided to update their website and establish a presence on social media. They contacted Fáilte Ireland for advice and assistance with marketing and promoting the hotel. Creating mutually beneficial partnerships with the local community and local businesses was another recommendation from the business consultant. The owners reached out to the local golf club and water sports centre as they realise activity holidays are very popular with tourists. The owners invested their personal savings along with securing a business loan from their local bank to finance the project. With a limited budget and time frame the owners set about safeguarding the future of their hotel.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "challenges",
+              "kind": "anyN",
+              "verbatim": "Two valid challenges",
+              "marks": 2,
+              "openList": true,
+              "group": {
+                "claimMax": 2,
+                "perOption": 1,
+                "options": [
+                  "Securing finance/lack of finance/limited budget",
+                  "Availability of trained and experienced staff/retention of staff",
+                  "Management workload/time management",
+                  "Availability of raw materials/problems in the supply chain/JIT",
+                  "Availability of suitable premises for expansion/parking/broadband",
+                  "Location: accessible for customers/near staff/transport links/infrastructure",
+                  "Unforeseen business closure: Covid-19/flood/storm damage",
+                  "Brexit",
+                  "Quality of product/service/décor outdated/rooms outdated/accessibility for guests with disabilities",
+                  "Consumer tastes",
+                  "Promotion",
+                  "Legalities/public support/comply with building regulations (accessibility)",
+                  "High Wages/Increasing costs.",
+                  "Recession"
+                ]
+              },
+              "contextNote": "Printed allocation: Two valid challenges — 2 x 1 mark. This card covers the challenges; the separate ways-to-overcome task has its own two marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Two valid challenges — 2 x 1 mark"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Grosvenor Hotel — complete case study",
+            "pages": [
+              10
+            ],
+            "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                13
+              ],
+              "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        },
+        {
+          "id": "lcvp-2021-cl-b3i-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "challenges-exist-other-than-competition-businesses-2",
+          "level": "common",
+          "year": 2021,
+          "section": "B",
+          "questionRef": "2021 CL Section B Q3(i) — Ways to overcome",
+          "questionText": "How might these challenges be overcome?",
+          "stem": "Grosvenor Hotel The Grosvenor Hotel is a small family run business situated in a historic town on the Wild Atlantic Way. The hotel has 45 bedrooms, a function room that can hold up to 200 people, a small dining room and a bar which hosts live music. The hotel employs 40 people, many of the staff are local to the town itself and have worked at the hotel for many years. The hotel supports the local community and economy. During the summer tourist season extra part-time staff are employed in the bar, kitchen and housekeeping sections of the hotel. Up until recently the Grosvenor Hotel was the only hotel in the town. However, an international chain of hotels has received planning permission to build a state of the art hotel on the outskirts of the town. This hotel will be open for the coming tourist season. It will have 150 bedrooms, a ballroom which can hold up to 300 people, a restaurant and a bar. It will also have a swimming pool, leisure centre and a spa. The owners of the Grosvenor Hotel are very concerned about the new hotel and the impact it will have on their business. They decided to commission a report from a business consultant who specialises in the travel and tourism sector. He conducted extensive market research to identify their target market and to establish ideas for diversification. Once the data from the market research was analysed the business consultant met with the owners to discuss the report. He reminded them that while they are a small hotel they can use this as their unique selling point. He outlined some of the positives, for example, the character and history of the hotel, the personal attention the guests receive and the location of the hotel. A number of negative factors were also highlighted; the dated décor in some of the rooms and accessibility for guests with disabilities. The owners reflected on the report, prioritised a number of the recommendations and drew up a business plan. They realised they needed to invest money in the hotel to bring all the bedrooms up to the same standard. As the hotel is an old Georgian building they have arranged for a visit from the National Disability Authority to advise them on the changes they need to undertake to make it more accessible for people with disabilities. Rebranding the hotel and creating a new logo was another area that required both attention and investment. The owners decided to update their website and establish a presence on social media. They contacted Fáilte Ireland for advice and assistance with marketing and promoting the hotel. Creating mutually beneficial partnerships with the local community and local businesses was another recommendation from the business consultant. The owners reached out to the local golf club and water sports centre as they realise activity holidays are very popular with tourists. The owners invested their personal savings along with securing a business loan from their local bank to finance the project. With a limited budget and time frame the owners set about safeguarding the future of their hotel.\n\nWhat challenges exist, other than competition, for businesses?",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Printed criterion: Two ways to overcome. Printed allocation: 2 x 1 mark. Give ways to overcome the same two challenges; the first printed prompt is retained as context. The scheme prints challenge examples but no solution examples.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Two ways to overcome — 2 x 1 mark"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Grosvenor Hotel — complete case study",
+            "pages": [
+              10
+            ],
+            "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                13
+              ],
+              "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "Two separate printed questions request challenges and ways to overcome them. The scheme separately gives two valid challenges 2 × 1 mark and two ways to overcome 2 × 1 mark. Keep each two-response category together; do not keep challenge/solution profiles as two combined cards.",
+      "labels": [
+        "Challenges",
+        "Ways to overcome"
+      ],
+      "paperPhysicalPages": [
+        10,
+        13
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2021-main-paper-03.png",
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2021-main-paper-04.png",
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2021-main-scheme-03.png"
+      ],
+      "printedSchemeAllocations": [
+        "Two valid challenges — 2 x 1 mark",
+        "Two ways to overcome — 2 x 1 mark"
+      ],
+      "fullSchemeBlock": "Q.3  (i) What challenges exist, other than competition, for businesses? How might these\nchallenges be overcome? \nTwo valid challenges  \n 2 x 1 mark \nTwo ways to overcome \n     2 x 1 mark\n1. Securing finance/lack of finance/limited budget\n2. Availability of trained and experienced staff/retention of staff\n3. Management workload/time management\n4. Availability of raw materials/problems in the supply chain/JIT\n5. Availability of suitable premises for expansion/parking/broadband\n6. Location: accessible for customers/near staff/transport links/infrastructure\n7. Unforeseen business closure: Covid-19/flood/storm damage\n8. Brexit\n9. Quality of product/service/décor outdated/rooms outdated/accessibility for guests with \ndisabilities\n10. Consumer tastes\n11. Promotion\n12. Legalities/public support/comply with building regulations (accessibility)\n13. High Wages/Increasing costs.\n14. Recession",
+      "schemePhysicalPages": [
+        10
+      ],
+      "schemePrintedPages": [
+        10
+      ],
+      "sourceReview": "../2026-11-19-lcvp-unlettered-asks/proposal.json"
+    },
+    {
+      "before": {
+        "id": "lcvp-2021-cl-c3b",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-4",
+        "conceptId": "advantages-disadvantages-using-questionnaire-method-gathering",
+        "level": "common",
+        "year": 2021,
+        "section": "C",
+        "questionRef": "2021 CL Section C Q3(b)",
+        "questionText": "Outline two advantages and two disadvantages of using a questionnaire as a method of gathering information.",
+        "stem": "My Own Place develops an understanding of the area you live in.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "advantages",
+            "kind": "anyN",
+            "verbatim": "Advantages",
+            "marks": 2,
+            "openList": true,
+            "group": {
+              "claimMax": 2,
+              "perOption": 1,
+              "options": [
+                "Inexpensive: cost-efficient way to quickly collect large amounts of information",
+                "Quick and easy way to collect results with online versions e.g. survey monkey",
+                "Gather information from a large audience: send people a link to the survey, they can be anywhere in the world",
+                "Data can be used to compare and contrast with other research and can be used to measure change",
+                "Results can be shown on charts and graphs",
+                "Anonymity puts people at ease and encourages them to answer truthfully"
+              ]
+            },
+            "contextNote": "TWO from this category,1each. The other category is separately required."
+          },
+          {
+            "id": "disadvantages",
+            "kind": "anyN",
+            "verbatim": "Disadvantages",
+            "marks": 2,
+            "openList": true,
+            "group": {
+              "claimMax": 2,
+              "perOption": 1,
+              "options": [
+                "Respondents may not answer the questions honestly/biased questions/biased answers/leading questions/closed questions",
+                "If a question is omitted it may not be possible to ask the respondent again especially if there is anonymity",
+                "Respondents can ignore certain questions: they may not be willing to answer a question as they do not want to reveal information about themselves",
+                "Respondents may misinterpret questions due to poor design and ambiguous language therefore skewing the results",
+                "It can be difficult to get an adequate response to a postal questionnaire or one that requires the respondent to return it",
+                "Questionnaire fatigue: if it is too long or complex",
+                "Not suitable for the visually impaired",
+                "Can be expensive to administer/print/distribute",
+                "Can be difficult to get an appropriate sample to complete the questionnaire/not representative of everyone as only sent to certain people in the population."
+              ]
+            },
+            "contextNote": "TWO from this category,1each. The other category is separately required."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2021 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            24
+          ],
+          "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2021-cl-c3b",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-4",
+          "conceptId": "advantages-disadvantages-using-questionnaire-method-gathering",
+          "level": "common",
+          "year": 2021,
+          "section": "C",
+          "questionRef": "2021 CL Section C Q3(b) — Advantages",
+          "questionText": "Outline two advantages and two disadvantages of using a questionnaire as a method of gathering information.",
+          "stem": "My Own Place develops an understanding of the area you live in.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "advantages",
+              "kind": "anyN",
+              "verbatim": "Advantages",
+              "marks": 2,
+              "openList": true,
+              "group": {
+                "claimMax": 2,
+                "perOption": 1,
+                "options": [
+                  "Inexpensive: cost-efficient way to quickly collect large amounts of information",
+                  "Quick and easy way to collect results with online versions e.g. survey monkey",
+                  "Gather information from a large audience: send people a link to the survey, they can be anywhere in the world",
+                  "Data can be used to compare and contrast with other research and can be used to measure change",
+                  "Results can be shown on charts and graphs",
+                  "Anonymity puts people at ease and encourages them to answer truthfully"
+                ]
+              },
+              "contextNote": "Practice scope: Advantages. The complete joint question is shown verbatim. This card gives the printed two marks for this category only: 2 x 1 mark. The other category has its own card."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Two Advantages — 2 x 1 mark"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              24
+            ],
+            "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2021-cl-c3b-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-4",
+          "conceptId": "advantages-disadvantages-using-questionnaire-method-gathering-2",
+          "level": "common",
+          "year": 2021,
+          "section": "C",
+          "questionRef": "2021 CL Section C Q3(b) — Disadvantages",
+          "questionText": "Outline two advantages and two disadvantages of using a questionnaire as a method of gathering information.",
+          "stem": "My Own Place develops an understanding of the area you live in.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "disadvantages",
+              "kind": "anyN",
+              "verbatim": "Disadvantages",
+              "marks": 2,
+              "openList": true,
+              "group": {
+                "claimMax": 2,
+                "perOption": 1,
+                "options": [
+                  "Respondents may not answer the questions honestly/biased questions/biased answers/leading questions/closed questions",
+                  "If a question is omitted it may not be possible to ask the respondent again especially if there is anonymity",
+                  "Respondents can ignore certain questions: they may not be willing to answer a question as they do not want to reveal information about themselves",
+                  "Respondents may misinterpret questions due to poor design and ambiguous language therefore skewing the results",
+                  "It can be difficult to get an adequate response to a postal questionnaire or one that requires the respondent to return it",
+                  "Questionnaire fatigue: if it is too long or complex",
+                  "Not suitable for the visually impaired",
+                  "Can be expensive to administer/print/distribute",
+                  "Can be difficult to get an appropriate sample to complete the questionnaire/not representative of everyone as only sent to certain people in the population."
+                ]
+              },
+              "contextNote": "Practice scope: Disadvantages. The complete joint question is shown verbatim. This card gives the printed two marks for this category only: 2 x 1 mark. The other category has its own card."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Two Disadvantages — 2 x 1 mark"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              24
+            ],
+            "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The paper requires two advantages AND two disadvantages. These are mandatory distinct response categories, and the scheme explicitly gives each its own 2 × 1 mark allocation and model pool. Split by category, not into four single-point cards.",
+      "labels": [
+        "Advantages",
+        "Disadvantages"
+      ],
+      "paperPhysicalPages": [
+        24
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2021-main-paper-06.png",
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2021-main-scheme-15-full.png"
+      ],
+      "printedSchemeAllocations": [
+        "Two Advantages — 2 x 1 mark",
+        "Two Disadvantages — 2 x 1 mark"
+      ],
+      "fullSchemeBlock": "(b)\nOutline two advantages and two disadvantages of using a questionnaire as a method of\ngathering information.\nTwo Advantages \n          2 x 1 mark \n1. Inexpensive: cost-efficient way to quickly collect large amounts of information\n2. Quick and easy way to collect results with online versions e.g. survey monkey\n3. Gather information from a large audience: send people a link to the survey, they can be\nanywhere in the world\n4. Data can be used to compare and contrast with other research and can be used to\nmeasure change\n5. Results can be shown on charts and graphs\n6. Anonymity puts people at ease and encourages them to answer truthfully\nTwo Disadvantages \n            2 x 1 mark \n1. Respondents may not answer the questions honestly/biased questions/biased\nanswers/leading questions/closed questions\n2. If a question is omitted it may not be possible to ask the respondent again especially if\nthere is anonymity\n3. Respondents can ignore certain questions: they may not be willing to answer a question\nas they do not want to reveal information about themselves\n4. Respondents may misinterpret questions due to poor design and ambiguous language\ntherefore skewing the results\n5. It can be difficult to get an adequate response to a postal questionnaire or one that\nrequires the respondent to return it\n6. Questionnaire fatigue: if it is too long or complex\n7. Not suitable for the visually impaired\n8. Can be expensive to administer/print/distribute\n9. Can be difficult to get an appropriate sample to complete the questionnaire/not\nrepresentative of everyone as only sent to certain people in the population.",
+      "schemePhysicalPages": [
+        15
+      ],
+      "schemePrintedPages": [
+        15
+      ],
+      "sourceReview": "../2026-11-19-lcvp-unlettered-asks/proposal.json"
+    },
+    {
+      "before": {
+        "id": "lcvp-2022-cl-b2i",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "b2i",
+        "level": "common",
+        "year": 2022,
+        "section": "B",
+        "questionRef": "2022 CL Section B Q2(i)",
+        "questionText": "Describe one reward and one risk associated with diversification.",
+        "stem": "Alex and Rami both worked in the retail sector for many years. In 2015, having identified a gap in the market for young fashion, they set up their own shop selling a number of popular clothing fashion brands. They rented a premises on the main street of a busy large town which meant they had plenty of passing trade. As with many businesses such as theirs, overheads, including rent and wages for four full-time staff were quite high. However, after five years of hard work, the business was doing so well they were thinking of expanding - setting up a second shop diversifying into accessories and footwear. Then the COVID-19 pandemic happened. During the first lockdown in March 2020 everything closed down. At that point, Alex and Rami found themselves with a lot of stock and more on the way from suppliers. These clothes were already paid for but now there were no customers to sell them to. As the shop had only a very basic online presence, their loyal customers had no option but to shop elsewhere online if they wanted to buy clothes. Having reviewed their current situation, the partners decided to research what their competitors were doing. They discovered that in order for their business to survive they needed to establish an online presence. Alex and Rami sought help from their Local Enterprise Office (LEO) with a view to creating an online shop promoting their clothes to potential customers in the virtual world. Through the Government’s National Digital Strategy, they were eligible for the Trading Online Voucher Scheme. They used their voucher to pay for the design and development of their website and social media accounts. They invested in photography and video equipment in order to take professional quality photographs and videos. They also set up a secure payment system and adopted a transparent and fair returns policy. On their online platforms, Alex and Rami wrote clear product descriptions, issued daily updates and carried out weekly fashion shows. They made themselves available by email, chat and phone in order to answer queries from customers and to offer personal style advice. They contacted a couple of well-known personalities to become influencers for their online shop promoting their clothes and generating sales. Soon their dedication and innovation paid off and the orders started to come in. Six months post-lockdown online sales have overtaken shop sales. They are now looking to hire new staff in the areas of website development and maintenance, product promotion, digital marketing and cyber security. Other local businesses having seen their success have asked Alex to mentor them, whilst Rami looks after the day to day running of the business. Given the success of the diversification of the business into online sales they have updated their business objectives to include business consultancy. Alex and Rami are seriously considering not renewing their lease on the shop premises in 6 months’ time in order to concentrate on the online business.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 2,
+        "rows": [
+          {
+            "id": "reward",
+            "kind": "point",
+            "verbatim": "Opportunity to make the business bigger by expanding into more profitable areas Minimises the risk of loss as you spread the risk so less chance of failure Increased sales and revenue help achieve higher profits",
+            "marks": 1,
+            "contextNote": "ONE reward, 1 mark; keep all three source examples. A risk cannot replace the required reward."
+          },
+          {
+            "id": "risk",
+            "kind": "point",
+            "verbatim": "Costs associated with expansion. May lose money if the product line fails Might reduce productivity/quality of work if there is a strain put on staff/operation of the existing business Can confuse customers when they specialise in a specific brand",
+            "marks": 1,
+            "contextNote": "ONE risk, 1 mark; all four source examples retained. Both categories are required."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2022 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Alex and Rami — complete case study",
+          "pages": [
+            10
+          ],
+          "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              12
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2022-cl-b2i",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "b2i",
+          "level": "common",
+          "year": 2022,
+          "section": "B",
+          "questionRef": "2022 CL Section B Q2(i) — Reward",
+          "questionText": "Describe one reward and one risk associated with diversification.",
+          "stem": "Alex and Rami both worked in the retail sector for many years. In 2015, having identified a gap in the market for young fashion, they set up their own shop selling a number of popular clothing fashion brands. They rented a premises on the main street of a busy large town which meant they had plenty of passing trade. As with many businesses such as theirs, overheads, including rent and wages for four full-time staff were quite high. However, after five years of hard work, the business was doing so well they were thinking of expanding - setting up a second shop diversifying into accessories and footwear. Then the COVID-19 pandemic happened. During the first lockdown in March 2020 everything closed down. At that point, Alex and Rami found themselves with a lot of stock and more on the way from suppliers. These clothes were already paid for but now there were no customers to sell them to. As the shop had only a very basic online presence, their loyal customers had no option but to shop elsewhere online if they wanted to buy clothes. Having reviewed their current situation, the partners decided to research what their competitors were doing. They discovered that in order for their business to survive they needed to establish an online presence. Alex and Rami sought help from their Local Enterprise Office (LEO) with a view to creating an online shop promoting their clothes to potential customers in the virtual world. Through the Government’s National Digital Strategy, they were eligible for the Trading Online Voucher Scheme. They used their voucher to pay for the design and development of their website and social media accounts. They invested in photography and video equipment in order to take professional quality photographs and videos. They also set up a secure payment system and adopted a transparent and fair returns policy. On their online platforms, Alex and Rami wrote clear product descriptions, issued daily updates and carried out weekly fashion shows. They made themselves available by email, chat and phone in order to answer queries from customers and to offer personal style advice. They contacted a couple of well-known personalities to become influencers for their online shop promoting their clothes and generating sales. Soon their dedication and innovation paid off and the orders started to come in. Six months post-lockdown online sales have overtaken shop sales. They are now looking to hire new staff in the areas of website development and maintenance, product promotion, digital marketing and cyber security. Other local businesses having seen their success have asked Alex to mentor them, whilst Rami looks after the day to day running of the business. Given the success of the diversification of the business into online sales they have updated their business objectives to include business consultancy. Alex and Rami are seriously considering not renewing their lease on the shop premises in 6 months’ time in order to concentrate on the online business.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "reward",
+              "kind": "point",
+              "verbatim": "Opportunity to make the business bigger by expanding into more profitable areas Minimises the risk of loss as you spread the risk so less chance of failure Increased sales and revenue help achieve higher profits",
+              "marks": 1,
+              "contextNote": "Practice scope: Reward. The complete joint question is shown verbatim. This card gives the printed one mark for this category only. All three reward examples remain; the other category has its own card."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Reward - 1m"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Alex and Rami — complete case study",
+            "pages": [
+              10
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                12
+              ],
+              "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        },
+        {
+          "id": "lcvp-2022-cl-b2i-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "b2i-2",
+          "level": "common",
+          "year": 2022,
+          "section": "B",
+          "questionRef": "2022 CL Section B Q2(i) — Risk",
+          "questionText": "Describe one reward and one risk associated with diversification.",
+          "stem": "Alex and Rami both worked in the retail sector for many years. In 2015, having identified a gap in the market for young fashion, they set up their own shop selling a number of popular clothing fashion brands. They rented a premises on the main street of a busy large town which meant they had plenty of passing trade. As with many businesses such as theirs, overheads, including rent and wages for four full-time staff were quite high. However, after five years of hard work, the business was doing so well they were thinking of expanding - setting up a second shop diversifying into accessories and footwear. Then the COVID-19 pandemic happened. During the first lockdown in March 2020 everything closed down. At that point, Alex and Rami found themselves with a lot of stock and more on the way from suppliers. These clothes were already paid for but now there were no customers to sell them to. As the shop had only a very basic online presence, their loyal customers had no option but to shop elsewhere online if they wanted to buy clothes. Having reviewed their current situation, the partners decided to research what their competitors were doing. They discovered that in order for their business to survive they needed to establish an online presence. Alex and Rami sought help from their Local Enterprise Office (LEO) with a view to creating an online shop promoting their clothes to potential customers in the virtual world. Through the Government’s National Digital Strategy, they were eligible for the Trading Online Voucher Scheme. They used their voucher to pay for the design and development of their website and social media accounts. They invested in photography and video equipment in order to take professional quality photographs and videos. They also set up a secure payment system and adopted a transparent and fair returns policy. On their online platforms, Alex and Rami wrote clear product descriptions, issued daily updates and carried out weekly fashion shows. They made themselves available by email, chat and phone in order to answer queries from customers and to offer personal style advice. They contacted a couple of well-known personalities to become influencers for their online shop promoting their clothes and generating sales. Soon their dedication and innovation paid off and the orders started to come in. Six months post-lockdown online sales have overtaken shop sales. They are now looking to hire new staff in the areas of website development and maintenance, product promotion, digital marketing and cyber security. Other local businesses having seen their success have asked Alex to mentor them, whilst Rami looks after the day to day running of the business. Given the success of the diversification of the business into online sales they have updated their business objectives to include business consultancy. Alex and Rami are seriously considering not renewing their lease on the shop premises in 6 months’ time in order to concentrate on the online business.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "risk",
+              "kind": "point",
+              "verbatim": "Costs associated with expansion. May lose money if the product line fails Might reduce productivity/quality of work if there is a strain put on staff/operation of the existing business Can confuse customers when they specialise in a specific brand",
+              "marks": 1,
+              "contextNote": "Practice scope: Risk. The complete joint question is shown verbatim. This card gives the printed one mark for this category only. All four risk examples remain; the other category has its own card."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Risk - 1m"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Alex and Rami — complete case study",
+            "pages": [
+              10
+            ],
+            "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                12
+              ],
+              "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "One reward and one risk are both required. Beyond its overall 2 (1+1), the scheme explicitly labels Reward - 1m and Risk - 1m with separate pools. These are separately answered categories, so split one plus one.",
+      "labels": [
+        "Reward",
+        "Risk"
+      ],
+      "paperPhysicalPages": [
+        10,
+        12
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2022-main-paper-03.png",
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2022-main-scheme-02.png"
+      ],
+      "printedSchemeAllocations": [
+        "Reward - 1m",
+        "Risk - 1m"
+      ],
+      "fullSchemeBlock": "Q.2  (i) Describe one reward and one risk associated with diversification.\n2 marks (1+1) \nReward - 1m \nOpportunity to make the business bigger by expanding into more profitable areas \nMinimises the risk of loss as you spread the risk so less chance of failure \nIncreased sales and revenue help achieve higher profits \nRisk - 1m \nCosts associated with expansion. \nMay lose money if the product line fails  \nMight reduce productivity/quality of work if there is a strain put on staff/operation of the \nexisting business \nCan confuse customers when they specialise in a specific brand",
+      "schemePhysicalPages": [
+        6
+      ],
+      "schemePrintedPages": [
+        6
+      ],
+      "sourceReview": "../2026-11-19-lcvp-unlettered-asks/proposal.json"
+    },
+    {
+      "before": {
+        "id": "lcvp-2025-cl-c1c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-4",
+        "conceptId": "group-local-area-wants-improve-facilities",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q1(c)",
+        "questionText": "A group in your local area wants to improve facilities for young people. Design a questionnaire, with five questions, this group would use to carry out the research.",
+        "stem": "Consider your local area.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "layout-1",
+            "kind": "point",
+            "verbatim": "Heading",
+            "marks": 1,
+            "contextNote": "Required questionnaire layout component, 1 or 0. The source prints a grid, not a model questionnaire; no model is invented."
+          },
+          {
+            "id": "layout-2",
+            "kind": "point",
+            "verbatim": "variety of question styles",
+            "marks": 1
+          },
+          {
+            "id": "layout-3",
+            "kind": "point",
+            "verbatim": "instructions",
+            "marks": 1
+          },
+          {
+            "id": "questions",
+            "kind": "criterion",
+            "verbatim": "5 questions required",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "contextNote": "Five questions for the SAME local youth-facilities questionnaire, 1 mark each, in addition to all three layout components.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-4",
+                "verbatim": "Response 4",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-5",
+                "verbatim": "Response 5",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            17
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2025-cl-c1c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-4",
+          "conceptId": "group-local-area-wants-improve-facilities",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q1(c)",
+          "questionText": "A group in your local area wants to improve facilities for young people. Design a questionnaire, with five questions, this group would use to carry out the research.",
+          "stem": "Consider your local area.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 8,
+          "rows": [
+            {
+              "id": "questionnaire",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 8,
+              "unprinted": true,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "contextNote": "Printed criteria: Layout — Heading / variety of question styles / instructions, 3 @ 1 mark. Questions — 5 questions required, 5 @ 1 mark. The scheme supplies no model questionnaire. Keep this as one complete eight-mark response for the same local youth-facilities investigation.",
+              "parts": [
+                {
+                  "id": "layout-1",
+                  "verbatim": "Heading",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "layout-2",
+                  "verbatim": "variety of question styles",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "layout-3",
+                  "verbatim": "instructions",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "question-1",
+                  "verbatim": "Question 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "question-2",
+                  "verbatim": "Question 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "question-3",
+                  "verbatim": "Question 3",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "question-4",
+                  "verbatim": "Question 4",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "question-5",
+                  "verbatim": "Question 5",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2025 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              17
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "One imperative asks the student to design one questionnaire containing five questions. Layout and questions are elements of that single document, not independently printed asks. Keep one eight-mark card with its three layout and five question criteria.",
+      "labels": [
+        "design the complete questionnaire"
+      ],
+      "paperPhysicalPages": [
+        16,
+        17
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "schemePrintedPages": [
+        8
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-paper-04.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-paper-05.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-scheme-03.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2026-main-paper-04.png"
+      ],
+      "fullSchemeBlock": "(c) \nA group in your local area wants to improve facilities for young people.  \nDesign a questionnaire, with five questions, this group would use to carry out  \nthe research. \n \n \n \n \n \n \n \n \n    (8 marks) \n \nLayout:   \nHeading / variety of question styles / instructions \n \n3 @ 1 mark \n \nQuestions: \n5 questions required  \n \n \n \n5 @ 1 mark",
+      "sourceReview": "../2026-11-19-lcvp-r7-2025-2026/agreed-proposal.json"
+    },
+    {
+      "before": {
+        "id": "lcvp-2025-cl-c2d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "sources-information-used-when-investigating-chosen",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q2(d)",
+        "questionText": "Describe three sources of information you used when investigating your chosen career. Give a reason for choosing each source.",
+        "stem": "You have been asked to complete an investigation on a career of your choice.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "profile-1",
+            "kind": "criterion",
+            "verbatim": "Source",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "THREE complete source + description + reason profiles. Original allocation: 3@3m (1+1+1). Keep the description and reason matched to the SAME source. Full original guidance: Career Guidance Teacher: this is where the student will book an appointment to review test results/suitability for career/course options | Internet/websites e.g. Careers Portal/Qualifax/CAO/college websites | Open Day/Career fairs: organised day to talk to lecturers/students/ attend lectures/get to see facilities/speak to students/lecturers/careers exhibition e.g. His /her options variety of third level institutions in one place | Work Experience/shadowing: this is where a student will get to experience the day to day duties involved in the career | Interview: talking to someone doing this job allows you to ask questions e.g. salary, advantages and disadvantages of the job | College prospectus/brochures/newspaper articles/pamphlets/library | Self-assessment/aptitude tests: These are tests students can take to show their abilities/aptitude towards a particular career/highlights personal attributes",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Source",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Description",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-3",
+                "verbatim": "Reason",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-2",
+            "kind": "criterion",
+            "verbatim": "Source",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Source",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Description",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-3",
+                "verbatim": "Reason",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-3",
+            "kind": "criterion",
+            "verbatim": "Source",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Source",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Description",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-3",
+                "verbatim": "Reason",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            21
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2025-cl-c2d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "sources-information-used-when-investigating-chosen",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q2(d) — Describe three career-information sources",
+          "questionText": "Describe three sources of information you used when investigating your chosen career.",
+          "stem": "You have been asked to complete an investigation on a career of your choice.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "Source + Description",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: describe three career-information sources. Three sources, each name plus description. Both remain inside this first ask. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists. Complete original scheme guidance, including the matching other task for context: (d) Describe three sources of information you used when investigating your chosen career. Give a reason for choosing each source. 9 marks Source + Description + Reason 3@3m (1+1+1) 1. Career Guidance Teacher: this is where the student will book an appointment to review test results/suitability for career/course options 2. Internet/websites e.g. Careers Portal/Qualifax/CAO/college websites 3. Open Day/Career fairs: organised day to talk to lecturers/students/ attend lectures/get to see facilities/speak to students/lecturers/careers exhibition e.g. His /her options variety of third level institutions in one place 4. Work Experience/shadowing: this is where a student will get to experience the day to day duties involved in the career 5. Interview: talking to someone doing this job allows you to ask questions e.g. salary, advantages and disadvantages of the job 6. College prospectus/brochures/newspaper articles/pamphlets/library 7. Self-assessment/aptitude tests: These are tests students can take to show their abilities/aptitude towards a particular career/highlights personal attributes",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Source",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "Description",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "Source + Description",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: describe three career-information sources. Three sources, each name plus description. Both remain inside this first ask. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Source",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "Description",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-3",
+              "kind": "criterion",
+              "verbatim": "Source + Description",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: describe three career-information sources. Three sources, each name plus description. Both remain inside this first ask. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Source",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "verbatim": "Description",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: Descriptions for source options 2 and 6. Internet/websites with site examples, and prospectus/brochures/newspaper/pamphlets/library, are supplied as names only; no description of using those sources is printed. This notice adds no marks; the original printed criteria remain."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Source + Description within 3@3m (1+1+1): 3 × (1+1) = 6"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              21
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2025-cl-c2d-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "sources-information-used-when-investigating-chosen-2",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q2(d) — Reasons for choosing those sources",
+          "questionText": "Give a reason for choosing each source.",
+          "stem": "You have been asked to complete an investigation on a career of your choice.\n\nDescribe three sources of information you used when investigating your chosen career.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "Reason",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: reasons for choosing those sources. One reason for each of the same three sources; no extra invented models. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists. Complete original scheme guidance, including the matching other task for context: (d) Describe three sources of information you used when investigating your chosen career. Give a reason for choosing each source. 9 marks Source + Description + Reason 3@3m (1+1+1) 1. Career Guidance Teacher: this is where the student will book an appointment to review test results/suitability for career/course options 2. Internet/websites e.g. Careers Portal/Qualifax/CAO/college websites 3. Open Day/Career fairs: organised day to talk to lecturers/students/ attend lectures/get to see facilities/speak to students/lecturers/careers exhibition e.g. His /her options variety of third level institutions in one place 4. Work Experience/shadowing: this is where a student will get to experience the day to day duties involved in the career 5. Interview: talking to someone doing this job allows you to ask questions e.g. salary, advantages and disadvantages of the job 6. College prospectus/brochures/newspaper articles/pamphlets/library 7. Self-assessment/aptitude tests: These are tests students can take to show their abilities/aptitude towards a particular career/highlights personal attributes",
+              "parts": [
+                {
+                  "id": "component-3",
+                  "verbatim": "Reason",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "Reason",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: reasons for choosing those sources. One reason for each of the same three sources; no extra invented models. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists.",
+              "parts": [
+                {
+                  "id": "component-3",
+                  "verbatim": "Reason",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-3",
+              "kind": "criterion",
+              "verbatim": "Reason",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: reasons for choosing those sources. One reason for each of the same three sources; no extra invented models. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists.",
+              "parts": [
+                {
+                  "id": "component-3",
+                  "verbatim": "Reason",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: Reasons for choosing source options 2 and 6. These two entries supply only source names. Retain the functional information printed for the other five entries, which can support a reason (for example direct experience of day-to-day duties); do not invent extra reasons. This notice adds no marks; the original printed criteria remain."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Reason within 3@3m (1+1+1): 3 × 1 = 3"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              21
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Two printed sentences ask for descriptions of three sources and reasons for choosing each. The scheme explicitly names Source + Description + Reason against 3@3m (1+1+1). Keep source and description together under the first printed request (6); put the three reasons under the second (3). Do not invent an additional naming ask.",
+      "labels": [
+        "describe three career-information sources",
+        "reasons for choosing those sources"
+      ],
+      "paperPhysicalPages": [
+        19,
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "schemePrintedPages": [
+        10
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-paper-05.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-scheme-03.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-paper-06.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2026-main-paper-05.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2026-main-scheme-03.png"
+      ],
+      "fullSchemeBlock": "(d) \nDescribe three sources of information you used when investigating your chosen \ncareer. Give a reason for choosing each source. \n           \n \n     9 marks          \n \n Source + Description + Reason  \n \n \n \n \n      3@3m (1+1+1) \n \n1. Career Guidance Teacher: this is where the student will \nbook an appointment to review test results/suitability for career/course options \n2. Internet/websites e.g. Careers Portal/Qualifax/CAO/college websites \n3. Open Day/Career fairs: organised day to talk to lecturers/students/ attend \nlectures/get to see facilities/speak to students/lecturers/careers exhibition e.g. His\n/her options variety of third level institutions in one place \n4. Work Experience/shadowing: this is where a student will \nget to experience the day to day duties involved in the career \n5. Interview: talking to someone doing this job allows you to ask questions e.g.  \nsalary, advantages and disadvantages of the job \n6. College prospectus/brochures/newspaper articles/pamphlets/library \n7. Self-assessment/aptitude tests: These are tests students can take to show their \nabilities/aptitude towards a particular career/highlights personal attributes",
+      "sourceReview": "../2026-11-19-lcvp-r7-2025-2026/agreed-proposal.json"
+    },
+    {
+      "before": {
+        "id": "lcvp-2025-cl-c4a",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "business-enterprise-visited-product-service-provides",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q4(a)",
+        "questionText": "Name a business enterprise that you visited. Identify the product/service it provides.",
+        "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "business",
+            "kind": "criterion",
+            "verbatim": "Name of the business",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "contextNote": "Name the business YOU visited, 2 or 0. The next required component must match this same business; no model business is invented."
+          },
+          {
+            "id": "product-service",
+            "kind": "criterion",
+            "verbatim": "Product/Service it provides",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ],
+            "contextNote": "Required product or service of that SAME business, 2 or 0. No internal 1-mark step is printed."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            25
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2025-cl-c4a",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "business-enterprise-visited-product-service-provides",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q4(a) — Name of the business",
+          "questionText": "Name a business enterprise that you visited.",
+          "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Printed criterion: Name of the business. Printed allocation: 2 marks. Name the visited business. The scheme supplies no personal model and no internal one-mark step."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Name of the business — 2 marks"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              25
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2025-cl-c4a-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "business-enterprise-visited-product-service-provides-2",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q4(a) — Product/Service it provides",
+          "questionText": "Identify the product/service it provides.",
+          "stem": "Your Link Modules class took part in a visit out to a local business enterprise.\n\nName a business enterprise that you visited.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Printed criterion: Product/Service it provides. Printed allocation: 2 marks. Identify the product/service of the same visited business; the preceding printed prompt is retained as context. The scheme supplies no personal model and no internal one-mark step."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Product/Service it provides — 2 marks"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              25
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Two distinct printed imperatives name the visited enterprise and identify its product/service. The scheme gives Name of the business 2 marks and Product/Service it provides 2 marks separately. Split two plus two.",
+      "labels": [
+        "Name of the business",
+        "Product/Service it provides"
+      ],
+      "paperPhysicalPages": [
+        25
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2025-main-paper-07.png",
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2025-main-scheme-04.png"
+      ],
+      "printedSchemeAllocations": [
+        "Name of the business — 2 marks",
+        "Product/Service it provides — 2 marks"
+      ],
+      "fullSchemeBlock": "Q.4  Your LCVP class took part in a visit out to a business enterprise. \n \n(a)  \nName a business enterprise that you visited. Identify the product/service it \n \nprovides.     \n \n \n \n \n \n \n \n \n     4 marks \n \n \nName of the business  \n \n \n \n \n \n \n     2 marks \n \nProduct/Service it provides  \n \n \n \n \n \n     2 marks",
+      "schemePhysicalPages": [
+        13
+      ],
+      "schemePrintedPages": [
+        12
+      ],
+      "sourceReview": "../2026-11-19-lcvp-unlettered-asks/proposal.json"
+    },
+    {
+      "before": {
+        "id": "lcvp-2025-cl-c4d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "c4d",
+        "level": "common",
+        "year": 2025,
+        "section": "C",
+        "questionRef": "2025 CL Section C Q4(d)",
+        "questionText": "Describe the challenges facing this business enterprise and how they can be overcome.",
+        "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "profile-1",
+            "kind": "criterion",
+            "verbatim": "Challenge description",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "THREE different complete challenge/solution profiles. Original allocation: Challenge description 1m; Way(s) to overcome 2m (1+1). Solutions must match the SAME challenge. Full original table, each cell kept intact: 1. Funding cashflow/securing funding/managing debt Proper budgeting/monitor expenses/look at all alternative funding sources/options/develop a repayment schedule/strategy How to over come keeping costs as low as possible/ negotiate with suppliers/negotiate with landlords on rent/negotiate with banks on interest rates/restructure repayments /make workers redundant | 2. Staffing retaining staff/finding new staff/filling skills gap in a business How to over come Offer good wages/bonus options/good work environment/partner with universities/colleges/invest in employee training/consider temporary hire of individuals with necessary skills | 3. Location May be a located in an area with no parking/poor transport links/poor broadband/too remote How to over come Enhance its online presence, offer delivery, facilities for parking or transport solutions. Flexible work options and low- band width tech can address poor broadband or transport links. Clear communication about access and services option | 4. Competition Staying competitive/adapting to a new market How to over come Do market research and analysis/ have a unique product/service/flexible and responsive to customers’ needs Introduce new product lines/diversify/expand into other countries | 5. Brexit/ U.S. Tariffs Disrupts trade flow, increasing costs and creating regulatory uncertainty How to over come Diversify into other export markets/source locally where possible | 6. Increasing Business Costs It has become more expensive to run a business due to increased cost of raw materials, labour costs, rent electricity costs etc. How to over come Shop around to get cheaper prices Reduce waste in the business by turning off electrical appliances/negotiate with banks to get the best rates/train staff to be more efficient | 7. Customer relations Poor communication with customers/slow response times, poor service/ negative feedback or reviews online/complaints How to over come Flexible responsive to customer needs/ know what the customer wants/give clear information about a product/service/address customer inquiries/complaint/ provide good customer service | 8. Technology staying current/adopting new technologies How to over come Purchase/upgrade/ invest in new technology equipment/ train staff on new technologies/stay informed",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Challenge description",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Way(s) to overcome",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-2",
+            "kind": "criterion",
+            "verbatim": "Challenge description",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Challenge description",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Way(s) to overcome",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-3",
+            "kind": "criterion",
+            "verbatim": "Challenge description",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Challenge description",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Way(s) to overcome",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2025 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            27
+          ],
+          "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2025-cl-c4d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "c4d",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q4(d) — Describe challenges facing the visited business",
+          "questionText": "Describe the challenges facing this business enterprise and how they can be overcome.",
+          "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "Challenge description",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: describe challenges facing the visited business. Three challenge descriptions at one each; number derived explicitly from 9/(1+2). The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed. Complete original scheme guidance, including the matching other task for context: (d) Describe the challenges facing this organisation and how they can be overcome. (9 mark) Challenge description 1m Way(s) to overcome 2m (1+1) 1. Funding cashflow/securing funding/managing debt Proper budgeting/monitor expenses/look at all alternative funding sources/options/develop a repayment schedule/strategy How to over come keeping costs as low as possible/ negotiate with suppliers/negotiate with landlords on rent/negotiate with banks on interest rates/restructure repayments /make workers redundant 2. Staffing retaining staff/finding new staff/filling skills gap in a business How to over come Offer good wages/bonus options/good work environment/partner with universities/colleges/invest in employee training/consider temporary hire of individuals with necessary skills 3. Location May be a located in an area with no parking/poor transport links/poor broadband/too remote How to over come Enhance its online presence, offer delivery, facilities for parking or transport solutions. Flexible work options and low- band width tech can address poor broadband or transport links. Clear communication about access and services option 4. Competition Staying competitive/adapting to a new market How to over come Do market research and analysis/ have a unique product/service/flexible and responsive to customers’ needs Introduce new product lines/diversify/expand into other countries 5. Brexit/ U.S. Tariffs Disrupts trade flow, increasing costs and creating regulatory uncertainty How to over come Diversify into other export markets/source locally where possible 6. Increasing Business Costs It has become more expensive to run a business due to increased cost of raw materials, labour costs, rent electricity costs etc. How to over come Shop around to get cheaper prices Reduce waste in the business by turning off electrical appliances/negotiate with banks to get the best rates/train staff to be more efficient 7. Customer relations Poor communication with customers/slow response times, poor service/ negative feedback or reviews online/complaints How to over come Flexible responsive to customer needs/ know what the customer wants/give clear information about a product/service/address customer inquiries/complaint/ provide good customer service 8. Technology staying current/adopting new technologies How to over come Purchase/upgrade/ invest in new technology equipment/ train staff on new technologies/stay informed",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Challenge description",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "Challenge description",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: describe challenges facing the visited business. Three challenge descriptions at one each; number derived explicitly from 9/(1+2). The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Challenge description",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-3",
+              "kind": "criterion",
+              "verbatim": "Challenge description",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: describe challenges facing the visited business. Three challenge descriptions at one each; number derived explicitly from 9/(1+2). The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed.",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Challenge description",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Challenge description 1m; overall 9 mark with Way(s) to overcome 2m (1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              27
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2025-cl-c4d-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "c4d-2",
+          "level": "common",
+          "year": 2025,
+          "section": "C",
+          "questionRef": "2025 CL Section C Q4(d) — Ways to overcome those challenges",
+          "questionText": "Describe the challenges facing this business enterprise and how they can be overcome.",
+          "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "Way(s) to overcome",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: ways to overcome those challenges. Three matching remedies, two marks each (1+1). Keep chosen challenges visible. The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed. Complete original scheme guidance, including the matching other task for context: (d) Describe the challenges facing this organisation and how they can be overcome. (9 mark) Challenge description 1m Way(s) to overcome 2m (1+1) 1. Funding cashflow/securing funding/managing debt Proper budgeting/monitor expenses/look at all alternative funding sources/options/develop a repayment schedule/strategy How to over come keeping costs as low as possible/ negotiate with suppliers/negotiate with landlords on rent/negotiate with banks on interest rates/restructure repayments /make workers redundant 2. Staffing retaining staff/finding new staff/filling skills gap in a business How to over come Offer good wages/bonus options/good work environment/partner with universities/colleges/invest in employee training/consider temporary hire of individuals with necessary skills 3. Location May be a located in an area with no parking/poor transport links/poor broadband/too remote How to over come Enhance its online presence, offer delivery, facilities for parking or transport solutions. Flexible work options and low- band width tech can address poor broadband or transport links. Clear communication about access and services option 4. Competition Staying competitive/adapting to a new market How to over come Do market research and analysis/ have a unique product/service/flexible and responsive to customers’ needs Introduce new product lines/diversify/expand into other countries 5. Brexit/ U.S. Tariffs Disrupts trade flow, increasing costs and creating regulatory uncertainty How to over come Diversify into other export markets/source locally where possible 6. Increasing Business Costs It has become more expensive to run a business due to increased cost of raw materials, labour costs, rent electricity costs etc. How to over come Shop around to get cheaper prices Reduce waste in the business by turning off electrical appliances/negotiate with banks to get the best rates/train staff to be more efficient 7. Customer relations Poor communication with customers/slow response times, poor service/ negative feedback or reviews online/complaints How to over come Flexible responsive to customer needs/ know what the customer wants/give clear information about a product/service/address customer inquiries/complaint/ provide good customer service 8. Technology staying current/adopting new technologies How to over come Purchase/upgrade/ invest in new technology equipment/ train staff on new technologies/stay informed",
+              "parts": [
+                {
+                  "id": "component-2",
+                  "verbatim": "Way(s) to overcome",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "Way(s) to overcome",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: ways to overcome those challenges. Three matching remedies, two marks each (1+1). Keep chosen challenges visible. The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed.",
+              "parts": [
+                {
+                  "id": "component-2",
+                  "verbatim": "Way(s) to overcome",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-3",
+              "kind": "criterion",
+              "verbatim": "Way(s) to overcome",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: ways to overcome those challenges. Three matching remedies, two marks each (1+1). Keep chosen challenges visible. The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed.",
+              "parts": [
+                {
+                  "id": "component-2",
+                  "verbatim": "Way(s) to overcome",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Way(s) to overcome 2m (1+1); overall 9 mark with Challenge description 1m"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              27
+            ],
+            "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The paper asks for challenges and how they can be overcome. The scheme explicitly separates Challenge description 1m and Way(s) to overcome 2m (1+1), under nine marks. Split the challenge category 3 and remedy category 6, retaining the selected three challenge/remedy links.",
+      "labels": [
+        "describe challenges facing the visited business",
+        "ways to overcome those challenges"
+      ],
+      "paperPhysicalPages": [
+        25,
+        27
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "schemePrintedPages": [
+        13
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-paper-07.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-scheme-04.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2026-main-paper-07.png"
+      ],
+      "fullSchemeBlock": "(d) \nDescribe the challenges facing this organisation and how they can be overcome.\n \n \n \n \n \n \n \n \n \n \n                  (9 mark)\n \n \n \n \n \n \n \n \n \nChallenge description 1m \n \n \n \n \n \n \n \n \n   Way(s) to overcome   2m (1+1) \n \n \n \n \n \n \n \n \n \n \n \n1. Funding  \ncashflow/securing funding/managing \ndebt \nProper budgeting/monitor expenses/look \nat all alternative funding \nsources/options/develop a repayment \nschedule/strategy \nHow to over come \nkeeping costs as low as possible/ \nnegotiate with suppliers/negotiate with \nlandlords on rent/negotiate with banks \non interest rates/restructure repayments \n/make workers redundant \n2. Staffing \nretaining staff/finding new \nstaff/filling skills gap in a business \nHow to over come \nOffer good wages/bonus \noptions/good work \nenvironment/partner with \nuniversities/colleges/invest in \nemployee training/consider \ntemporary hire of individuals with \nnecessary skills \n \n \n3. Location \nMay be a located in an area with no \nparking/poor transport links/poor \nbroadband/too remote \nHow to over come \nEnhance its online presence, offer \ndelivery, facilities for parking or transport \nsolutions.  Flexible work options and low- \nband width tech can address poor \nbroadband or transport links. Clear \ncommunication about access and \nservices option \n4. Competition \nStaying competitive/adapting to a \nnew market \nHow to over come \nDo market research and analysis/ \nhave a unique \nproduct/service/flexible and \nresponsive to customers’ needs \nIntroduce new product \nlines/diversify/expand into other \ncountries \n5. Brexit/ U.S. Tariffs \nDisrupts trade flow, increasing costs and \ncreating regulatory uncertainty \nHow to over come \nDiversify into other export \nmarkets/source locally where possible \n6. Increasing Business Costs \nIt has become more expensive to run \na business due to increased cost of \nraw materials, labour costs, rent \nelectricity costs etc. \nHow to over come \nShop around to get cheaper prices \nReduce waste in the business by \nturning off electrical \nappliances/negotiate with banks to \nget the best rates/train staff to be \nmore efficient \n7. Customer relations \nPoor communication with \ncustomers/slow response times, poor \nservice/ negative feedback or reviews \nonline/complaints \nHow to over come \nFlexible responsive to customer needs/ \nknow what the customer wants/give \nclear information about a \nproduct/service/address customer \ninquiries/complaint/ provide good \ncustomer service  \n8. Technology \nstaying current/adopting new \ntechnologies \nHow to over come \nPurchase/upgrade/ invest in new \ntechnology equipment/ train staff on \nnew technologies/stay informed",
+      "sourceReview": "../2026-11-19-lcvp-r7-2025-2026/agreed-proposal.json"
+    },
+    {
+      "before": {
+        "id": "lcvp-2026-cl-c2c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-0",
+        "conceptId": "c2c",
+        "level": "common",
+        "year": 2026,
+        "section": "C",
+        "questionRef": "2026 CL Section C Q2(c)",
+        "questionText": "Name three barriers to good communication and describe how they might be overcome.",
+        "stem": "Enterprise Skills.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "barrier-1",
+            "kind": "criterion",
+            "verbatim": "Name of barrier",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Choose THREE different barriers. Each response requires the barrier name (1) and how to overcome THAT barrier (1+1). No repetition of descriptions. Complete original paired profiles: Language: the person giving the information uses terms that are too technical or difficult for the receiver to understand Overcome: Use simple language that everyone can understand | Authority: Too many people may be giving one-person instructions Overcome: Have a clear chain of command so that the receiver knows who is in charge. | Noise: People cannot hear the message that is being conveyed/interference Overcome: Give the message at a time when the receiver can hear/is not distracted | Time: The message may be relayed in a rush/the receiver does not have time to listen/understand/respond to the message Overcome: Ensure that the message is given at a time when it can be given slowly and clearly and received with time to ask question/seek clarification if questions arise | Information Overload: A person may be receiving too much information at one time, leading to confusion or communications being missed Overcome: Reduce the number of communications being directed at one time/to one person | No Record: Important messages are not given in writing, which may lead to disagreements later over what was relayed Overcome: Always make sure, if important, that written evidence of the message exists to avoid confusion later | Emotional state: stress/anger/conflict/lack of confidence/prejudice/doesn’t get on with the person/ not listening/ can affect how messages are sent, received or interpreted Overcome: stay calm and respectful, practice active listening, manage your own emotions, try create a supportive environment where people can express themselves | Cultural differences: people have different values, beliefs, body language/ways of expression, which can lead to misunderstandings Overcome: be respectful, open minded, learn about other cultures, avoid assumption and stereotypes / ask for clarification if unsure.",
+            "parts": [
+              {
+                "id": "name",
+                "verbatim": "Name of barrier",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "overcome",
+                "verbatim": "Description of how to overcome",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "barrier-2",
+            "kind": "criterion",
+            "verbatim": "Name of barrier",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different barrier and its matching solution. Name 1; explanation 0–2 on the printed 1+1 allocation.",
+            "parts": [
+              {
+                "id": "name",
+                "verbatim": "Name of barrier",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "overcome",
+                "verbatim": "Description of how to overcome",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "barrier-3",
+            "kind": "criterion",
+            "verbatim": "Name of barrier",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "contextNote": "Use a different barrier and its matching solution. Name 1; explanation 0–2 on the printed 1+1 allocation.",
+            "parts": [
+              {
+                "id": "name",
+                "verbatim": "Name of barrier",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "overcome",
+                "verbatim": "Description of how to overcome",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2026 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            20
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2026-cl-c2c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-0",
+          "conceptId": "c2c",
+          "level": "common",
+          "year": 2026,
+          "section": "C",
+          "questionRef": "2026 CL Section C Q2(c) — Name three communication barriers",
+          "questionText": "Name three barriers to good communication and describe how they might be overcome.",
+          "stem": "Enterprise Skills.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "barrier-1",
+              "kind": "criterion",
+              "verbatim": "Name of barrier",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: name three communication barriers. Three names at one mark each, one retained choice pool. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule. Complete original scheme guidance, including the matching other task for context: (c) Name three barriers to good communication and describe how they might be overcome. 9 marks 3@3m Name of barrier: 1m Description of how to overcome: 1+1 No repetition of descriptions 1. Language: the person giving the information uses terms that are too technical or difficult for the receiver to understand Overcome: Use simple language that everyone can understand 2. Authority: Too many people may be giving one-person instructions Overcome: Have a clear chain of command so that the receiver knows who is in charge. 11 3. Noise: People cannot hear the message that is being conveyed/interference Overcome: Give the message at a time when the receiver can hear/is not distracted 4. Time: The message may be relayed in a rush/the receiver does not have time to listen/understand/respond to the message Overcome: Ensure that the message is given at a time when it can be given slowly and clearly and received with time to ask question/seek clarification if questions arise 5. Information Overload: A person may be receiving too much information at one time, leading to confusion or communications being missed Overcome: Reduce the number of communications being directed at one time/to one person 6. No Record: Important messages are not given in writing, which may lead to disagreements later over what was relayed Overcome: Always make sure, if important, that written evidence of the message exists to avoid confusion later 7. Emotional state: stress/anger/conflict/lack of confidence/prejudice/doesn’t get on with the person/ not listening/ can affect how messages are sent, received or interpreted Overcome: stay calm and respectful, practice active listening, manage your own emotions, try create a supportive environment where people can express themselves 8. Cultural differences: people have different values, beliefs, body language/ways of expression, which can lead to misunderstandings Overcome: be respectful, open minded, learn about other cultures, avoid assumption and stereotypes / ask for clarification if unsure.",
+              "parts": [
+                {
+                  "id": "name",
+                  "verbatim": "Name of barrier",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "barrier-2",
+              "kind": "criterion",
+              "verbatim": "Name of barrier",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: name three communication barriers. Three names at one mark each, one retained choice pool. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule.",
+              "parts": [
+                {
+                  "id": "name",
+                  "verbatim": "Name of barrier",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "barrier-3",
+              "kind": "criterion",
+              "verbatim": "Name of barrier",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: name three communication barriers. Three names at one mark each, one retained choice pool. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule.",
+              "parts": [
+                {
+                  "id": "name",
+                  "verbatim": "Name of barrier",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Name of barrier: 1m; 3@3m total"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              20
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2026-cl-c2c-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-0",
+          "conceptId": "c2c-2",
+          "level": "common",
+          "year": 2026,
+          "section": "C",
+          "questionRef": "2026 CL Section C Q2(c) — Describe how those barriers may be overcome",
+          "questionText": "Name three barriers to good communication and describe how they might be overcome.",
+          "stem": "Enterprise Skills.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "barrier-1",
+              "kind": "criterion",
+              "verbatim": "Description of how to overcome",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: describe how those barriers may be overcome. Three linked remedy descriptions at two each; No repetition of descriptions. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule. Complete original scheme guidance, including the matching other task for context: (c) Name three barriers to good communication and describe how they might be overcome. 9 marks 3@3m Name of barrier: 1m Description of how to overcome: 1+1 No repetition of descriptions 1. Language: the person giving the information uses terms that are too technical or difficult for the receiver to understand Overcome: Use simple language that everyone can understand 2. Authority: Too many people may be giving one-person instructions Overcome: Have a clear chain of command so that the receiver knows who is in charge. 11 3. Noise: People cannot hear the message that is being conveyed/interference Overcome: Give the message at a time when the receiver can hear/is not distracted 4. Time: The message may be relayed in a rush/the receiver does not have time to listen/understand/respond to the message Overcome: Ensure that the message is given at a time when it can be given slowly and clearly and received with time to ask question/seek clarification if questions arise 5. Information Overload: A person may be receiving too much information at one time, leading to confusion or communications being missed Overcome: Reduce the number of communications being directed at one time/to one person 6. No Record: Important messages are not given in writing, which may lead to disagreements later over what was relayed Overcome: Always make sure, if important, that written evidence of the message exists to avoid confusion later 7. Emotional state: stress/anger/conflict/lack of confidence/prejudice/doesn’t get on with the person/ not listening/ can affect how messages are sent, received or interpreted Overcome: stay calm and respectful, practice active listening, manage your own emotions, try create a supportive environment where people can express themselves 8. Cultural differences: people have different values, beliefs, body language/ways of expression, which can lead to misunderstandings Overcome: be respectful, open minded, learn about other cultures, avoid assumption and stereotypes / ask for clarification if unsure.",
+              "parts": [
+                {
+                  "id": "overcome",
+                  "verbatim": "Description of how to overcome",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "barrier-2",
+              "kind": "criterion",
+              "verbatim": "Description of how to overcome",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: describe how those barriers may be overcome. Three linked remedy descriptions at two each; No repetition of descriptions. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule.",
+              "parts": [
+                {
+                  "id": "overcome",
+                  "verbatim": "Description of how to overcome",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "barrier-3",
+              "kind": "criterion",
+              "verbatim": "Description of how to overcome",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Practice scope: describe how those barriers may be overcome. Three linked remedy descriptions at two each; No repetition of descriptions. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule.",
+              "parts": [
+                {
+                  "id": "overcome",
+                  "verbatim": "Description of how to overcome",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Description of how to overcome: 1+1; three responses"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              20
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Both printed tasks are separately marked: Name of barrier: 1m; Description of how to overcome: 1+1, with 3@3m and three barriers requested. Split barrier names 3 plus remedies 6. Preserve all eight paired profiles and the continuation page.",
+      "labels": [
+        "name three communication barriers",
+        "describe how those barriers may be overcome"
+      ],
+      "paperPhysicalPages": [
+        19,
+        20
+      ],
+      "schemePhysicalPages": [
+        11,
+        12
+      ],
+      "schemePrintedPages": [
+        10,
+        11
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-paper-05.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-scheme-03.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2026-main-paper-05.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2026-main-scheme-03.png"
+      ],
+      "fullSchemeBlock": "(c) \nName three barriers to good communication and describe how they might be \novercome.    \n9 marks \n3@3m \nName of barrier: 1m \nDescription of how to overcome: 1+1 \nNo repetition of descriptions \n \n1. \nLanguage: the person giving the information uses terms that are too technical or \ndifficult for the receiver to understand \n \nOvercome: Use simple language that everyone can understand \n \n2. \nAuthority: Too many people may be giving one-person instructions \nOvercome: Have a clear chain of command so that the receiver knows who is in \ncharge. \n\n11 \n \n \n3. \nNoise: People cannot hear the message that is being conveyed/interference \nOvercome: Give the message at a time when the receiver can hear/is not distracted \n \n4. \nTime: The message may be relayed in a rush/the receiver does not have time to \nlisten/understand/respond to the message \nOvercome: Ensure that the message is given at a time when it can be given slowly \nand clearly and received with time to ask question/seek clarification if questions arise \n \n5. \nInformation Overload: A person may be receiving too much information at one time, \nleading to confusion or communications being missed \n \nOvercome: Reduce the number of communications being directed at one time/to \none person \n \n6. \nNo Record: Important messages are not given in writing, which may lead to \ndisagreements later over what was relayed \nOvercome: Always make sure, if important, that written evidence of the message \nexists to avoid confusion later \n \n7. Emotional state: stress/anger/conflict/lack of confidence/prejudice/doesn’t get on \nwith the person/ not listening/ can affect how messages are sent, received or \ninterpreted \n          Overcome: stay calm and respectful, practice active listening, manage your own \nemotions, try create a supportive environment where people can express themselves \n \n8.  Cultural differences: people have different values, beliefs, body language/ways of \nexpression, which can lead to misunderstandings \n          Overcome: be respectful, open minded, learn about other cultures, avoid assumption \nand stereotypes / ask for clarification if unsure.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2025-2026/agreed-proposal.json"
+    },
+    {
+      "before": {
+        "id": "lcvp-2026-cl-c4b",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-3",
+        "conceptId": "c4b",
+        "level": "common",
+        "year": 2026,
+        "section": "C",
+        "questionRef": "2026 CL Section C Q4(b)",
+        "questionText": "Interpersonal skills are very important in the workplace. Describe two different situations where interpersonal skills could be demonstrated during work placement.",
+        "stem": "Work experience/shadowing is a great learning experience.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Interpersonal skills are very important in the workplace. Describe two different situations where interpersonal skills could be demonstrated during work placement. 4 marks 2@2m (1+1)",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "contextNote": "Choose any 2 distinct responses across the full pool. Original allocation: Interpersonal skills are very important in the workplace. Describe two different situations where interpersonal skills could be demonstrated during work placement. 4 marks 2@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Dealing with customers/clients, answering queries/professionalism | 2. Asking others for help with a task/interacting with other staff/teamwork/ collaboration | 3. Interviewing a supervisor/owner about the type of work/preparing my career investigation | 4. Dealing with a difficult task/stressful situation/problem solving | 5. Feedback/review | 6. Active listening / participating in meetings / note taking / eye contact / clarifying duties The source also prints “Etc.”.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2026 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            25
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2026-cl-c4b",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-3",
+          "conceptId": "c4b",
+          "level": "common",
+          "year": 2026,
+          "section": "C",
+          "questionRef": "2026 CL Section C Q4(b)",
+          "questionText": "Interpersonal skills are very important in the workplace. Describe two different situations where interpersonal skills could be demonstrated during work placement.",
+          "stem": "Work experience/shadowing is a great learning experience.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Interpersonal skills are very important in the workplace. Describe two different situations where interpersonal skills could be demonstrated during work placement. 4 marks 2@2m (1+1)",
+              "marks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "contextNote": "Choose any 2 distinct responses across the full pool. Original allocation: Interpersonal skills are very important in the workplace. Describe two different situations where interpersonal skills could be demonstrated during work placement. 4 marks 2@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Dealing with customers/clients, answering queries/professionalism | 2. Asking others for help with a task/interacting with other staff/teamwork/ collaboration | 3. Interviewing a supervisor/owner about the type of work/preparing my career investigation | 4. Dealing with a difficult task/stressful situation/problem solving | 5. Feedback/review | 6. Active listening / participating in meetings / note taking / eye contact / clarifying duties The source also prints “Etc.”.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: The description of source option 5, Feedback/review. The scheme supplies only this two-word situation label. Retain it as printed and add the scoped missing-description notice; do not invent a feedback scenario. This notice adds no marks; the original printed criteria remain."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2026 allocation; complete source guidance retained"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              25
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The first sentence is context. The sole instruction is to describe two situations, with two interchangeable choices from the same pool. The scheme gives 2@2m (1+1); keep one four-mark ask rather than splitting the two freely selected examples.",
+      "labels": [
+        "two situations demonstrating interpersonal skills"
+      ],
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "schemePrintedPages": [
+        14
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2025-main-paper-07.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2026-main-scheme-04.png",
+        "../2026-11-19-lcvp-r7-2025-2026/second-reader-evidence/2026-main-paper-07.png"
+      ],
+      "fullSchemeBlock": "(b) \n Interpersonal skills are very important in the workplace. Describe two different \nsituations where interpersonal skills could be demonstrated during work \nplacement. \n \n \n \n \n \n \n                     4 marks                                   \n                                                                                                                                        2@2m (1+1) \n1. Dealing with customers/clients, answering queries/professionalism \n2. Asking others for help with a task/interacting with other staff/teamwork/ \ncollaboration \n3. Interviewing a supervisor/owner about the type of work/preparing my career \ninvestigation \n4. Dealing with a difficult task/stressful situation/problem solving \n5. Feedback/review \n6. Active listening / participating in meetings / note taking / eye contact / clarifying \nduties \n7. Etc.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2025-2026/agreed-proposal.json"
+    },
+    {
+      "before": {
+        "id": "lcvp-2026-cl-c5c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "c5c",
+        "level": "common",
+        "year": 2026,
+        "section": "C",
+        "questionRef": "2026 CL Section C Q5(c)",
+        "questionText": "Explain an out of school activity you engaged in to investigate this career. Give two pieces of information that you learned from this activity.",
+        "stem": "Career Investigation. (i) What job would you like to do when you leave school? (ii) What qualification would help you to achieve this career?",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "experience-name",
+            "kind": "criterion",
+            "verbatim": "name the experience",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ],
+            "contextNote": "Choose ONE out-of-school experience you actually used to investigate the SAME career. All original activity models: Work experience/job | Work shadowing | Relevant taster course | Careers exhibition | Interview a person in your chosen career | College open days | Volunteering/internships."
+          },
+          {
+            "id": "experience-explanation",
+            "kind": "criterion",
+            "verbatim": "Explain the experience",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Explain that SAME experience using the source’s 1m + 1m allocation."
+          },
+          {
+            "id": "information-learned",
+            "kind": "criterion",
+            "verbatim": "2 pieces of information",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "contextNote": "Two pieces learned from that SAME experience, 3 marks each (1+1+1). The source does not print a personal experience or learned-information model; none is invented.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2026 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            29
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original career and qualification context",
+            "pages": [
+              28
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2026-cl-c5c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c5c",
+          "level": "common",
+          "year": 2026,
+          "section": "C",
+          "questionRef": "2026 CL Section C Q5(c) — Out of school activity",
+          "questionText": "Explain an out of school activity you engaged in to investigate this career.",
+          "stem": "Career Investigation. (i) What job would you like to do when you leave school? (ii) What qualification would help you to achieve this career?",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "experience-name",
+              "kind": "criterion",
+              "verbatim": "name the experience",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Choose ONE out-of-school experience you actually used to investigate the SAME career. All original activity models: Work experience/job | Work shadowing | Relevant taster course | Careers exhibition | Interview a person in your chosen career | College open days | Volunteering/internships."
+            },
+            {
+              "id": "experience-explanation",
+              "kind": "criterion",
+              "verbatim": "Explain the experience",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Explain that SAME experience using the source’s 1m + 1m allocation."
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "This notice covers the two-mark personal explanation of the experience. The scheme prints seven activity names but no explanation of the chosen experience. The original 1 + 2 allocation remains above; this notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "1m – name the experience; 1m + 1m – Explain the experience"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              29
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original career and qualification context",
+              "pages": [
+                28
+              ],
+              "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        },
+        {
+          "id": "lcvp-2026-cl-c5c-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c5c-2",
+          "level": "common",
+          "year": 2026,
+          "section": "C",
+          "questionRef": "2026 CL Section C Q5(c) — Information learned",
+          "questionText": "Give two pieces of information that you learned from this activity.",
+          "stem": "Career Investigation. (i) What job would you like to do when you leave school? (ii) What qualification would help you to achieve this career?\n\nExplain an out of school activity you engaged in to investigate this career.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "unprinted": true,
+              "contextNote": "Printed criterion: 2 pieces of information. Printed allocation: 6 marks — 2@3m(1+1+1). Both pieces must come from the same career-investigation activity. The preceding activity prompt is retained as context; no learned-information model is supplied.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "2 pieces of information = 6 marks – 2@3m(1+1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              29
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original career and qualification context",
+              "pages": [
+                28
+              ],
+              "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "The first printed sentence asks for one explanation of an activity; the scheme’s name 1 plus explanation 1+1 are components of that single response. The second sentence separately requires two pieces of information, explicitly allocated six marks. Split 3 + 6; do not invent a third printed naming ask or split the two freely chosen information responses.",
+      "labels": [
+        "Out of school activity",
+        "Information learned"
+      ],
+      "paperPhysicalPages": [
+        28,
+        29
+      ],
+      "sourceImages": [
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2026-main-paper-07.png",
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2026-main-paper-08.png",
+        "../2026-11-19-lcvp-unlettered-asks/second-reader-evidence/2026-main-scheme-05.png"
+      ],
+      "printedSchemeAllocations": [
+        "1m – name the experience; 1m + 1m – Explain the experience",
+        "2 pieces of information = 6 marks – 2@3m(1+1+1)"
+      ],
+      "fullSchemeBlock": "(c) \nExplain an out of school activity you engaged in to investigate this career.                             \nGive two pieces of information that you learned from this activity.  \n9 marks \n                                                                                                                1m – name the experience \n1m + 1m – Explain the experience \n2 pieces of information = 6 marks – 2@3m(1+1+1) \n1. Work experience/job  \n2. Work shadowing  \n3. Relevant taster course  \n4. Careers exhibition  \n5. Interview a person in your chosen career  \n6. College open days \n7. Volunteering/internships.",
+      "schemePhysicalPages": [
+        17
+      ],
+      "schemePrintedPages": [
+        16
+      ],
+      "sourceReview": "../2026-11-19-lcvp-unlettered-asks/proposal.json"
+    }
+  ],
+  "totals": {
+    "beforeCards": 10,
+    "afterAsks": 18,
+    "beforeMarks": 62,
+    "afterMarks": 62,
+    "newCards": 8,
+    "unchangedOtherCards": 508
+  }
+}

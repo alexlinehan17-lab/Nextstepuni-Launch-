@@ -1,0 +1,117 @@
+{
+  "status": "candidate; shared-model change not applied",
+  "rows": [
+    {
+      "cardId": "ru-2011-hl-c2",
+      "fileid": "LC099ALP000EV.pdf",
+      "n": "c2-1",
+      "questionRef": "2011 HL Section C2 — Summary Sections 1–4",
+      "paperPages": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "schemePages": [
+        8,
+        9
+      ]
+    },
+    {
+      "cardId": "ru-2019-hl-l1",
+      "fileid": "LC099ALPA00BV.pdf",
+      "n": "l1-1",
+      "questionRef": "2019 HL Section L1 Q1",
+      "paperPages": [
+        2
+      ],
+      "schemePages": [
+        14
+      ]
+    },
+    {
+      "cardId": "ru-2019-hl-l2",
+      "fileid": "LC099ALPA00BV.pdf",
+      "n": "l2-1-i",
+      "questionRef": "2019 HL Section L2 Q1(i)",
+      "paperPages": [
+        3
+      ],
+      "schemePages": [
+        15
+      ]
+    },
+    {
+      "cardId": "ru-2019-hl-l3",
+      "fileid": "LC099ALPA00BV.pdf",
+      "n": "l3-1-i",
+      "questionRef": "2019 HL Section L3 Q1(i)",
+      "paperPages": [
+        4
+      ],
+      "schemePages": [
+        16
+      ]
+    },
+    {
+      "cardId": "ru-2019-hl-l4",
+      "fileid": "LC099ALPA00BV.pdf",
+      "n": "l4-1-i",
+      "questionRef": "2019 HL Section L4 Q1(i)",
+      "paperPages": [
+        5
+      ],
+      "schemePages": [
+        17
+      ]
+    },
+    {
+      "cardId": "ru-2020-hl-l1",
+      "fileid": "LC099ALPA00BV.pdf",
+      "n": "l1-1",
+      "questionRef": "2020 HL Section L1 Q1",
+      "paperPages": [
+        2
+      ],
+      "schemePages": [
+        17
+      ]
+    },
+    {
+      "cardId": "ru-2020-hl-l2",
+      "fileid": "LC099ALPA00BV.pdf",
+      "n": "l2-1-i",
+      "questionRef": "2020 HL Section L2 Q1(i)",
+      "paperPages": [
+        3
+      ],
+      "schemePages": [
+        18
+      ]
+    },
+    {
+      "cardId": "ru-2020-hl-l3",
+      "fileid": "LC099ALPA00BV.pdf",
+      "n": "l3-1",
+      "questionRef": "2020 HL Section L3 Q1",
+      "paperPages": [
+        4
+      ],
+      "schemePages": [
+        19
+      ]
+    },
+    {
+      "cardId": "ru-2020-hl-l4",
+      "fileid": "LC099ALPA00BV.pdf",
+      "n": "l4-1-i",
+      "questionRef": "2020 HL Section L4 Q1(i)",
+      "paperPages": [
+        5
+      ],
+      "schemePages": [
+        20
+      ]
+    }
+  ]
+}

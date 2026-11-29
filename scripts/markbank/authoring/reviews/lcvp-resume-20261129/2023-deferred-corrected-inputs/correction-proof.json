@@ -1,0 +1,228 @@
+{
+  "preparedAt": "2026-11-29T17:27:57.807540+00:00",
+  "frozenDraftCommit": "8166f87df23e23d7f6f363ee910d4ec3cb32a77b",
+  "frozenDraftPath": "docs/markbank/review/lcvp/2026-11-19/2023-deferred/candidate.json",
+  "frozenDraftSha256": "67cd973f737ed8e04f4db92edec3ecc7e6048685bd7e4d9eb570a66fd245ace1",
+  "observedMain": "a2c2c1025d4682a4aed9a07ec4d8ce8297402199",
+  "allDraftIdsAbsentFromMain": true,
+  "beforeDraftCards": 50,
+  "sourceAsksAndCorrectedCards": 52,
+  "offeredMarksBeforeAndAfter": 235,
+  "otherDraftCardsUnchanged": 49,
+  "before": {
+    "id": "lcvp-2023-cl-deferred-c4b",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-2",
+    "conceptId": "deferred-c4b-source",
+    "level": "common",
+    "year": 2023,
+    "section": "C",
+    "questionRef": "2023 CL Section C Q4(b) — Deferred sitting",
+    "questionText": "Consider a voluntary organisation that you are familiar with, and write an account of the above body under the following three headings. Services provided Finance Staffing",
+    "stem": "Voluntary organisations play an important role in our communities.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "contextNote": "One account under Services Provided, Finance and Staffing. Two or zero marks for each section, no heading marks. Keep all printed guiding questions; no organisation-specific example is printed. Complete original wording, models and allocation: Consider a voluntary organisation that you are familiar with and write an account of the above body under the following three headings: 6 marks 3 x 2m (0/2) Services Provided Finance Staffing No marks for headings 1. Services Provided. What the organisation does Who they help Why they were set up Do they need to change/extend the services that they offer? 2. Finance How they are financed? Fundraising activities Problems with getting finance/recession Are government grants or lotto money available? 3. Staffing What staff are needed? How they are recruited? Sourcing volunteers Training offered Benefit of working in the organisation",
+        "parts": [
+          {
+            "id": "response-1",
+            "verbatim": "Services Provided",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "response-2",
+            "verbatim": "Finance",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "response-3",
+            "verbatim": "Staffing",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ],
+        "unprinted": true
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2023 deferred marking scheme allocation."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original deferred question",
+      "pages": [
+        25
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  "after": [
+    {
+      "id": "lcvp-2023-cl-deferred-c4b",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-1-2",
+      "conceptId": "deferred-c4b-source",
+      "level": "common",
+      "year": 2023,
+      "section": "C",
+      "questionRef": "2023 CL Section C Q4(b) — Services provided — Deferred sitting",
+      "questionText": "Consider a voluntary organisation that you are familiar with, and write an account of the above body under the following three headings. Services provided Finance Staffing",
+      "stem": "Voluntary organisations play an important role in our communities.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 2,
+      "rows": [
+        {
+          "id": "unprinted-answer",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            2
+          ],
+          "contextNote": "Practice scope: Services provided. The scheme gives two or zero marks for this section, with no marks for headings. Use the same voluntary organisation in all three sections. Original allocation: 6 marks; 3 x 2m (0/2); No marks for headings. Original guiding questions: What the organisation does Who they help Why they were set up Do they need to change/extend the services that they offer?",
+          "unprinted": true
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original 2023 deferred allocation: 3 x 2m (0/2); practice scope: Services provided."
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original deferred question",
+        "pages": [
+          25
+        ],
+        "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c4b-2",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-1-2",
+      "conceptId": "deferred-c4b-source-r7-part-2",
+      "level": "common",
+      "year": 2023,
+      "section": "C",
+      "questionRef": "2023 CL Section C Q4(b) — Finance — Deferred sitting",
+      "questionText": "Consider a voluntary organisation that you are familiar with, and write an account of the above body under the following three headings. Services provided Finance Staffing",
+      "stem": "Voluntary organisations play an important role in our communities.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 2,
+      "rows": [
+        {
+          "id": "unprinted-answer",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            2
+          ],
+          "contextNote": "Practice scope: Finance. The scheme gives two or zero marks for this section, with no marks for headings. Use the same voluntary organisation in all three sections. Original allocation: 6 marks; 3 x 2m (0/2); No marks for headings. Original guiding questions: How they are financed? Fundraising activities Problems with getting finance/recession Are government grants or lotto money available?",
+          "unprinted": true
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original 2023 deferred allocation: 3 x 2m (0/2); practice scope: Finance."
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original deferred question",
+        "pages": [
+          25
+        ],
+        "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c4b-3",
+      "subjectId": "lcvp",
+      "topicId": "lcvp-link-modules-1-2",
+      "conceptId": "deferred-c4b-source-r7-part-3",
+      "level": "common",
+      "year": 2023,
+      "section": "C",
+      "questionRef": "2023 CL Section C Q4(b) — Staffing — Deferred sitting",
+      "questionText": "Consider a voluntary organisation that you are familiar with, and write an account of the above body under the following three headings. Services provided Finance Staffing",
+      "stem": "Voluntary organisations play an important role in our communities.",
+      "figureKey": "",
+      "labelKey": [],
+      "totalMarks": 2,
+      "rows": [
+        {
+          "id": "unprinted-answer",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            2
+          ],
+          "contextNote": "Practice scope: Staffing. The scheme gives two or zero marks for this section, with no marks for headings. Use the same voluntary organisation in all three sections. Original allocation: 6 marks; 3 x 2m (0/2); No marks for headings. Original guiding questions: What staff are needed? How they are recruited? Sourcing volunteers Training offered Benefit of working in the organisation",
+          "unprinted": true
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "Original 2023 deferred allocation: 3 x 2m (0/2); practice scope: Staffing."
+      },
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original deferred question",
+        "pages": [
+          25
+        ],
+        "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    }
+  ],
+  "rule": "Apply the final 19 November named-item rule: the paper names three sections and the scheme gives two marks to each.",
+  "sourcePages": {
+    "paper": 25,
+    "scheme": 15
+  },
+  "appliedToApplication": false,
+  "limits": [
+    "No fresh independent reading or final filing claimed.",
+    "Two original deferred A4/A6 filing differences remain with the coordinator.",
+    "The deferred recording is not downloaded or verified."
+  ]
+}

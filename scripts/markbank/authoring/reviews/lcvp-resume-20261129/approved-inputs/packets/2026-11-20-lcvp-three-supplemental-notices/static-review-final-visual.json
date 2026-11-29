@@ -1,0 +1,43 @@
+{
+  "at": "2026-11-20T11:57:52.218174+00:00",
+  "reviewer": "Root, manual image inspection",
+  "scope": "Static approval document only; no application clearance.",
+  "reviewHtmlSha256": "00c223310b9c3df4b4f0cfc3c1192768683001a81c669990be286d5d27547603",
+  "proposalSha256": "336cf5e24694b17a242b1ebd264fecd2a0cf70cdd92b0e57797078ccb0f7eae8",
+  "cardsSha256": "8b8c3b32daedad6f42f1a6a05bdc02af7fd6934277b2727a2e08f24ff5023fa4",
+  "images": [
+    {
+      "path": "review-proposed-1-390.png",
+      "sha256": "bdc9cec7f7ee5ec485dadd0555b94d1e03a2b8172354df26d393fd3b70ac6fb7",
+      "actuallyViewed": true
+    },
+    {
+      "path": "review-proposed-1-1440.png",
+      "sha256": "d0e697b6e32c71fc63282475feabee9d44bb6d271608b126c7feca5567200f7d",
+      "actuallyViewed": true
+    },
+    {
+      "path": "review-proposed-2-390.png",
+      "sha256": "190eae79d6ff33c02322d25d8dc6cf234e1676df61d816714b3cdb54e973a27d",
+      "actuallyViewed": true
+    },
+    {
+      "path": "review-proposed-2-1440.png",
+      "sha256": "4ec4d41a68eb2d782a31413611752b2c1369b3903d6e4d440f93f7a70a2a8382",
+      "actuallyViewed": true
+    },
+    {
+      "path": "review-proposed-3-390.png",
+      "sha256": "e086b66e8e1c813a7e617691cff9e882b8cd847da0f0786a85b654ddff73af72",
+      "actuallyViewed": true
+    },
+    {
+      "path": "review-proposed-3-1440.png",
+      "sha256": "ff99c5fafdcc83d282282e6d913fe7458ca98b8df6ac31a5d0c1fba73e6e5cb3",
+      "actuallyViewed": true
+    }
+  ],
+  "findings": "All three proposed cards are legible at phone and desktop widths. Full source context and guidance are visible; fixed notices,19marks andscoring steps are clear. No clipped text or sideways overflow observed.",
+  "exactChangeFromIndependentlyAuditedHtml": "Only null-mark display labels and link to current validation status changed; source/card content unchanged.",
+  "pending": "Live-card approval, shared display/notice interaction fixes, fresh SEC archive and current application/source/Atlas checks."
+}

@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-29",
+  "reader": "Codex",
+  "paperPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "auralPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schemePagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "writtenAsks": 19,
+  "listeningAsks": 20,
+  "totalAsks": 39,
+  "countsBySection": {
+    "RC": 9,
+    "LA1": 1,
+    "SUMMARY": 4,
+    "LA2": 1,
+    "SD": 1,
+    "GR": 1,
+    "SE": 1,
+    "GW": 1,
+    "L1": 6,
+    "L2": 5,
+    "L3": 5,
+    "L4": 4
+  },
+  "alreadyAnsweredExamples": [
+    {
+      "paperPage": 5,
+      "text": "The infinitive example above the nine-option choose-five table is already answered."
+    },
+    {
+      "paperPage": 9,
+      "text": "The vocabulary example above the ten answer spaces is given by the paper."
+    }
+  ],
+  "unchangedBoundaries": "The choose-five infinitive task, ten-word vocabulary task, matching table, grammar passage and each choose-one writing task remain one card. Four separately marked summaries are four cards. Listening subparts keep their own printed questions.",
+  "changesToReplay": [
+    "ru-2018-hl-se",
+    "ru-2018-hl-gw"
+  ],
+  "approval": "scripts/markbank/authoring/reviews/russian-after-release-20261119/approval.json"
+}

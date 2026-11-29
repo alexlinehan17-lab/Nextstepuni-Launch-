@@ -1,0 +1,9 @@
+test_all_published_cards_match_the_original_source_authoring (test_ru_2017_hl_sources.Russian2017OriginalSources) ... ok
+test_independent_original_census_is_complete (test_ru_2017_hl_sources.Russian2017OriginalSources) ... ok
+test_invented_or_wrong_page_alternative_rule_is_rejected (test_ru_2017_hl_sources.Russian2017OriginalSources) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.599s
+
+OK
+39 Russian cards: 473 answer/guidance slices verified against their original scheme pages and explicitly accepted paper bindings.

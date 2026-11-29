@@ -1,0 +1,2904 @@
+{
+  "year": 2018,
+  "scope": "Approved correction subset only; not the whole sitting denominator.",
+  "beforeCards": 9,
+  "resultingAsks": 15,
+  "sameMarks": 63,
+  "pairs": [
+    {
+      "packet": "2026-11-19-lcvp-fifteen-older-corrections",
+      "before": {
+        "id": "lcvp-2018-cl-a8",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "evidence-there-evan-aware-positive-impact",
+        "level": "common",
+        "year": 2018,
+        "section": "A",
+        "questionRef": "2018 CL Section A Q8",
+        "questionText": "What evidence is there that Evan is aware of the positive impact of IT on a business. How can he ensure that IT development continues to be beneficial?",
+        "stem": "",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "question-1",
+            "kind": "anyN",
+            "verbatim": "Question 1",
+            "marks": 2,
+            "openList": true,
+            "group": {
+              "claimMax": 2,
+              "perOption": 1,
+              "options": [
+                "Aware of the importance of a website.",
+                "Must have effective social media presence of their product."
+              ]
+            },
+            "contextNote": "Both original questions are required. First question: two answers at 1 mark each."
+          },
+          {
+            "id": "question-2",
+            "kind": "criterion",
+            "verbatim": "Question 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "contextNote": "Second question: two responses at 2 marks (1+1); retain the separate first-question allocation. Keep each response distinct and credit it only once. Complete original guidance: Continue to up-date their website, online sales, photographs. | Advertise the business on various platforms- use social media – blog/instagram/twitter to market the product. | Agree with other businesses to promote each other’s business by creating hyperlinks. | Keep up-to-date with changing IT developments. Complete a course on the use of IT in business to make sure he is making the most of the IT available to him.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2018 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            8
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "videoMaterial": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2018 LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2018/LC462CLP031EV.mp4",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2018/LC462CLP031EV.mp4",
+          "secFileid": "LC462CLP031EV.mp4",
+          "attribution": "State Examinations Commission — original 2018 Common Level English audiovisual recording.",
+          "presentationNote": "Watch the original Business Location sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original audiovisual instructions",
+            "pages": [
+              3
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2018-cl-a8",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "evidence-there-evan-aware-positive-impact",
+          "level": "common",
+          "year": 2018,
+          "section": "A",
+          "questionRef": "2018 CL Section A Q8 — Evidence about IT",
+          "questionText": "What evidence is there that Evan is aware of the positive impact of IT on a business.",
+          "stem": "",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "question-1",
+              "kind": "anyN",
+              "verbatim": "Question 1",
+              "marks": 2,
+              "openList": true,
+              "group": {
+                "claimMax": 2,
+                "perOption": 1,
+                "options": [
+                  "Aware of the importance of a website.",
+                  "Must have effective social media presence of their product."
+                ]
+              },
+              "contextNote": "Practice scope: Evidence about IT. Two answers at one mark each. Both original questions are required. First question: two answers at 1 mark each."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Question 1 | (2@1) | Question 2 | 2@2(1+1))"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              8
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "videoMaterial": {
+            "kind": "source-video",
+            "label": "OFFICIAL VIDEO",
+            "title": "2018 LCVP audiovisual examination",
+            "playbackUrl": "https://www.examinations.ie/archive/exampapers/2018/LC462CLP031EV.mp4",
+            "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2018/LC462CLP031EV.mp4",
+            "secFileid": "LC462CLP031EV.mp4",
+            "attribution": "State Examinations Commission — original 2018 Common Level English audiovisual recording.",
+            "presentationNote": "Watch the original Business Location sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original audiovisual instructions",
+              "pages": [
+                3
+              ],
+              "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        },
+        {
+          "id": "lcvp-2018-cl-a8-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "evidence-there-evan-aware-positive-impact-r7-part-2",
+          "level": "common",
+          "year": 2018,
+          "section": "A",
+          "questionRef": "2018 CL Section A Q8 — Future IT actions",
+          "questionText": "How can he ensure that IT development continues to be beneficial?",
+          "stem": "\n\nWhat evidence is there that Evan is aware of the positive impact of IT on a business. How can he ensure that IT development continues to be beneficial?",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "question-2",
+              "kind": "criterion",
+              "verbatim": "Question 2",
+              "marks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "contextNote": "Practice scope: Future IT actions. Two responses at two marks each, 1+1. Second question: two responses at 2 marks (1+1); retain the separate first-question allocation. Keep each response distinct and credit it only once. Complete original guidance: Continue to up-date their website, online sales, photographs. | Advertise the business on various platforms- use social media – blog/instagram/twitter to market the product. | Agree with other businesses to promote each other’s business by creating hyperlinks. | Keep up-to-date with changing IT developments. Complete a course on the use of IT in business to make sure he is making the most of the IT available to him.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Question 1 | (2@1) | Question 2 | 2@2(1+1))"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              8
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "videoMaterial": {
+            "kind": "source-video",
+            "label": "OFFICIAL VIDEO",
+            "title": "2018 LCVP audiovisual examination",
+            "playbackUrl": "https://www.examinations.ie/archive/exampapers/2018/LC462CLP031EV.mp4",
+            "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2018/LC462CLP031EV.mp4",
+            "secFileid": "LC462CLP031EV.mp4",
+            "attribution": "State Examinations Commission — original 2018 Common Level English audiovisual recording.",
+            "presentationNote": "Watch the original Business Location sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original audiovisual instructions",
+              "pages": [
+                3
+              ],
+              "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "Two printed questions have explicitly separate Question 1 and Question 2 allocations. Split two marks for evidence of awareness and four for continued beneficial development.",
+      "paperPhysicalPages": [
+        3,
+        8
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "schemePrintedPages": [
+        3
+      ],
+      "fullSchemeBlock": "Scheme physical page 5\n3 \nPart 3 \n \nQ.7 What has Evan learned from his self-evaluation of the business?                               6 marks \n1. \nLocation of business is very important/vibrant and supportive community. \n2. \nValue of mutually beneficial arrangements. Now working with a local photographer \nto sell his photo prints with his frame. \n3. \nBy helping the community to ensure local loyalty and helping himself. \n4. \nNeeds to update his website/stronger social media presence. \n5. \nFlexibility/ability to adapt when things are tough and when things are going \nwell/people more likely to buy smaller affordable pieces. \n6. \nBusiness is going well/expansion to a new workshop. \n \n \n \n \n \n \n \n \n \n \n3@2m (1+1) \nQ.8  What evidence is there that Evan is aware of the positive impact of IT on a business?  \n         How can he ensure that IT development continues to be beneficial?  \n \n \n \n6 marks \n \nQuestion 1 \n \n1. \nAware of the importance of a website. \n2. \nMust have effective social media presence of their product. \n \n \n \n \n \n \n \n \n \n \n \n(2@1) \nQuestion 2 \n3.    Continue to up-date their website, online sales, photographs. \n4.    Advertise the business on various platforms- use social media \n– blog/instagram/twitter to market the product. \n5.    Agree with other businesses to promote each other’s business by creating hyperlinks. \n6.    Keep up-to-date with changing IT developments.  Complete a course on the use of IT \nin business to make sure he is making the most of the IT available to him. \n  \n \n \n \n \n \n \n \n \n \n        2@2(1+1)) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-paper-01.png",
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-paper-02.png",
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-scheme-02.png"
+      ],
+      "readerExposure": "Existing live card questions, stems, identities, topics and some authored answer rows were exposed when the input was printed. Prior related reviews are known. All selected original paper/scheme pages and continuations were then directly read. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after original-page reading. This is independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2017-2018/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-fifteen-older-corrections",
+      "before": {
+        "id": "lcvp-2018-cl-b2i",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-2",
+        "conceptId": "might-have-influenced-tommy-when-choosing",
+        "level": "common",
+        "year": 2018,
+        "section": "B",
+        "questionRef": "2018 CL Section B Q2(i)",
+        "questionText": "What might have influenced Tommy when choosing where to volunteer? What might Tommy gain from volunteering?",
+        "stem": "VOLUNTEERING Many communities rely on volunteers to help deliver services and programmes that enhance the life of the people living in the area. Local Volunteer Centres were set up to help match those who needed volunteer workers with individuals offering their services. The Volunteer Centres offer advice, placement and support services to individuals and organisations who are interested in volunteering in Ireland. Opportunities also exist for those who wish to have the experience of volunteering abroad. Tailored volunteer projects are offered by many agencies. People volunteer for a variety of reasons. In Tommy’s case, having spent most of his working life in the construction industry, he found himself unemployed for a long period of time after his employer went out of business. He was becoming increasingly concerned about the challenges of gaining new employment. During a visit to his local Intreo Office he learned that he could volunteer and his jobseekers allowance would not be affected. Tommy decided to contact his local Volunteer Centre to explore some volunteering opportunities. This would give him the opportunity to develop new skills and gain valuable experience for his CV. Sarah is a Placement Officer in the Volunteer Centre; she matches organisations that need help with people who wish to volunteer. Tommy had a face‐to‐face meeting with Sarah during which she pointed out a number of things Tommy should consider if he wishes to volunteer while searching for a job. Volunteering is a great way to improve his chances of finding work but it is important not to let it interfere with his job search. Tommy discovered there are a number of aspects he should consider before committing to volunteering if his experience of being a volunteer is to be a positive one. Having registered with the Volunteer Centre, Tommy applied for work and secured a placement volunteering at a local care home for the elderly. His decision to accept this placement is due to his personal engagement with care homes. His elderly father has been living in a state‐of‐the‐art facility for the last 6 months. Through his experience in the care home Tommy realised that this type of work really suited him. He researched the qualifications that are required for this career and he applied to do a course in Care Skills at a Further Education College. Many organisations depend greatly on the positive impact of volunteering. Companies give back to society through their Corporate Social Responsibility strategy. Given the differences between commercial and volunteer organisations, it is important to ensure effective structures exist. Larger companies appoint Volunteer Co‐ordinators who play a vital and varied role for both the individual and the organisation. Experience has shown that involving all parties in decision‐making is vital to the success of volunteer agencies in Ireland.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "influences",
+            "kind": "anyN",
+            "verbatim": "Influences on where to volunteer.",
+            "marks": 4,
+            "openList": true,
+            "group": {
+              "claimMax": 4,
+              "perOption": 1,
+              "options": [
+                "Personal interest/father is a client of the care home/hobbies and interests",
+                "Opportunities to gain particular skills.",
+                "Potential for future employment – Career they are interested in, that they want to get experience in.",
+                "Convenience of location.",
+                "Times may suit him. Whether the volunteer has the time available that the voluntary organisation needs.",
+                "Volunteer somewhere where they can make a difference and contribute to the community or society/provide better amenities and services for a group of people/placement officer."
+              ]
+            },
+            "contextNote": "FOUR influences, 1 mark each, and FOUR gains, 1 mark each. Both components are required; retain the whole Tommy/Sarah case."
+          },
+          {
+            "id": "gains",
+            "kind": "anyN",
+            "verbatim": "What might Tommy gain from volunteering.",
+            "marks": 4,
+            "openList": true,
+            "group": {
+              "claimMax": 4,
+              "perOption": 1,
+              "options": [
+                "Social contact with new people. Meeting new people/something to do in their spare time/unemployed/similar interests.",
+                "He can develop new skills/improve existing skills.",
+                "Improves his CV – Reference/work experience.",
+                "Self esteem improved by giving back/confidence/active citizenship/feeling of connection to the community.",
+                "Training and experience may lead to paid employment/improve his chances of finding work/build networks/contact/help with job search.",
+                "Find out more about work you would consider as a future career/lets you know what the career involves."
+              ]
+            },
+            "contextNote": "FOUR distinct gains, 1 mark each; keep the separately required influences above."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2018 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Volunteering — complete case study",
+          "pages": [
+            9
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              11
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "after": [
+        {
+          "id": "lcvp-2018-cl-b2i",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-2",
+          "conceptId": "might-have-influenced-tommy-when-choosing",
+          "level": "common",
+          "year": 2018,
+          "section": "B",
+          "questionRef": "2018 CL Section B Q2(i) — Influences on volunteering",
+          "questionText": "What might have influenced Tommy when choosing where to volunteer?",
+          "stem": "VOLUNTEERING Many communities rely on volunteers to help deliver services and programmes that enhance the life of the people living in the area. Local Volunteer Centres were set up to help match those who needed volunteer workers with individuals offering their services. The Volunteer Centres offer advice, placement and support services to individuals and organisations who are interested in volunteering in Ireland. Opportunities also exist for those who wish to have the experience of volunteering abroad. Tailored volunteer projects are offered by many agencies. People volunteer for a variety of reasons. In Tommy’s case, having spent most of his working life in the construction industry, he found himself unemployed for a long period of time after his employer went out of business. He was becoming increasingly concerned about the challenges of gaining new employment. During a visit to his local Intreo Office he learned that he could volunteer and his jobseekers allowance would not be affected. Tommy decided to contact his local Volunteer Centre to explore some volunteering opportunities. This would give him the opportunity to develop new skills and gain valuable experience for his CV. Sarah is a Placement Officer in the Volunteer Centre; she matches organisations that need help with people who wish to volunteer. Tommy had a face‐to‐face meeting with Sarah during which she pointed out a number of things Tommy should consider if he wishes to volunteer while searching for a job. Volunteering is a great way to improve his chances of finding work but it is important not to let it interfere with his job search. Tommy discovered there are a number of aspects he should consider before committing to volunteering if his experience of being a volunteer is to be a positive one. Having registered with the Volunteer Centre, Tommy applied for work and secured a placement volunteering at a local care home for the elderly. His decision to accept this placement is due to his personal engagement with care homes. His elderly father has been living in a state‐of‐the‐art facility for the last 6 months. Through his experience in the care home Tommy realised that this type of work really suited him. He researched the qualifications that are required for this career and he applied to do a course in Care Skills at a Further Education College. Many organisations depend greatly on the positive impact of volunteering. Companies give back to society through their Corporate Social Responsibility strategy. Given the differences between commercial and volunteer organisations, it is important to ensure effective structures exist. Larger companies appoint Volunteer Co‐ordinators who play a vital and varied role for both the individual and the organisation. Experience has shown that involving all parties in decision‐making is vital to the success of volunteer agencies in Ireland.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "influences",
+              "kind": "anyN",
+              "verbatim": "Influences on where to volunteer.",
+              "marks": 4,
+              "openList": true,
+              "group": {
+                "claimMax": 4,
+                "perOption": 1,
+                "options": [
+                  "Personal interest/father is a client of the care home/hobbies and interests",
+                  "Opportunities to gain particular skills.",
+                  "Potential for future employment – Career they are interested in, that they want to get experience in.",
+                  "Convenience of location.",
+                  "Times may suit him. Whether the volunteer has the time available that the voluntary organisation needs.",
+                  "Volunteer somewhere where they can make a difference and contribute to the community or society/provide better amenities and services for a group of people/placement officer."
+                ]
+              },
+              "contextNote": "Practice scope: Influences on volunteering. Four influences at one mark each. FOUR influences, 1 mark each, and FOUR gains, 1 mark each. Both components are required; retain the whole Tommy/Sarah case."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Influences on where to volunteer. | 4 @ 1m each | What might Tommy gain from volunteering. | 4@1m each"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Volunteering — complete case study",
+            "pages": [
+              9
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                11
+              ],
+              "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        },
+        {
+          "id": "lcvp-2018-cl-b2i-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-2",
+          "conceptId": "might-have-influenced-tommy-when-choosing-r7-part-2",
+          "level": "common",
+          "year": 2018,
+          "section": "B",
+          "questionRef": "2018 CL Section B Q2(i) — Gains from volunteering",
+          "questionText": "What might Tommy gain from volunteering?",
+          "stem": "VOLUNTEERING Many communities rely on volunteers to help deliver services and programmes that enhance the life of the people living in the area. Local Volunteer Centres were set up to help match those who needed volunteer workers with individuals offering their services. The Volunteer Centres offer advice, placement and support services to individuals and organisations who are interested in volunteering in Ireland. Opportunities also exist for those who wish to have the experience of volunteering abroad. Tailored volunteer projects are offered by many agencies. People volunteer for a variety of reasons. In Tommy’s case, having spent most of his working life in the construction industry, he found himself unemployed for a long period of time after his employer went out of business. He was becoming increasingly concerned about the challenges of gaining new employment. During a visit to his local Intreo Office he learned that he could volunteer and his jobseekers allowance would not be affected. Tommy decided to contact his local Volunteer Centre to explore some volunteering opportunities. This would give him the opportunity to develop new skills and gain valuable experience for his CV. Sarah is a Placement Officer in the Volunteer Centre; she matches organisations that need help with people who wish to volunteer. Tommy had a face‐to‐face meeting with Sarah during which she pointed out a number of things Tommy should consider if he wishes to volunteer while searching for a job. Volunteering is a great way to improve his chances of finding work but it is important not to let it interfere with his job search. Tommy discovered there are a number of aspects he should consider before committing to volunteering if his experience of being a volunteer is to be a positive one. Having registered with the Volunteer Centre, Tommy applied for work and secured a placement volunteering at a local care home for the elderly. His decision to accept this placement is due to his personal engagement with care homes. His elderly father has been living in a state‐of‐the‐art facility for the last 6 months. Through his experience in the care home Tommy realised that this type of work really suited him. He researched the qualifications that are required for this career and he applied to do a course in Care Skills at a Further Education College. Many organisations depend greatly on the positive impact of volunteering. Companies give back to society through their Corporate Social Responsibility strategy. Given the differences between commercial and volunteer organisations, it is important to ensure effective structures exist. Larger companies appoint Volunteer Co‐ordinators who play a vital and varied role for both the individual and the organisation. Experience has shown that involving all parties in decision‐making is vital to the success of volunteer agencies in Ireland.\n\nWhat might have influenced Tommy when choosing where to volunteer? What might Tommy gain from volunteering?",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "gains",
+              "kind": "anyN",
+              "verbatim": "What might Tommy gain from volunteering.",
+              "marks": 4,
+              "openList": true,
+              "group": {
+                "claimMax": 4,
+                "perOption": 1,
+                "options": [
+                  "Social contact with new people. Meeting new people/something to do in their spare time/unemployed/similar interests.",
+                  "He can develop new skills/improve existing skills.",
+                  "Improves his CV – Reference/work experience.",
+                  "Self esteem improved by giving back/confidence/active citizenship/feeling of connection to the community.",
+                  "Training and experience may lead to paid employment/improve his chances of finding work/build networks/contact/help with job search.",
+                  "Find out more about work you would consider as a future career/lets you know what the career involves."
+                ]
+              },
+              "contextNote": "Practice scope: Gains from volunteering. Four gains at one mark each. FOUR distinct gains, 1 mark each; keep the separately required influences above."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Influences on where to volunteer. | 4 @ 1m each | What might Tommy gain from volunteering. | 4@1m each"
+          },
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "OFFICIAL SOURCE",
+            "title": "Volunteering — complete case study",
+            "pages": [
+              9
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "OFFICIAL SOURCE",
+              "title": "Original question",
+              "pages": [
+                11
+              ],
+              "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+              "presentationNote": "Read the complete original source and question in context."
+            }
+          ]
+        }
+      ],
+      "reason": "The two printed questions have distinct four-mark pools, influences and gains. Split 4+4 while retaining the whole Tommy case and the link to the chosen placement.",
+      "paperPhysicalPages": [
+        9,
+        11
+      ],
+      "schemePhysicalPages": [
+        6,
+        7
+      ],
+      "schemePrintedPages": [
+        4,
+        5
+      ],
+      "fullSchemeBlock": "Scheme physical page 6\n4 \n \nSection B \nCase Study \n        30 marks \nQ.1  Explain three of the following terms. \n6 marks \n(i) Volunteer \n \nA person who works for the benefit of other individuals/particular cause/society, without \nexpecting any financial reward for their work. \n \n(ii) Construction Industry  \n \nAll people/businesses involved in all aspects of the building industry, design teams, plumbers, \nbuilders, carpenters etc. \n \n(iii) Placement Officer \n \nSomeone who matches workers/employees with job vacancies. \nThe Placement officer will arrange the work placement/someone who matches organisations \nthat need help with people who volunteer. \n \n(iv) Corporate Social Responsibility \n \nCorporate Social Responsibility is a business practice which involves participation in initiatives \nthat benefit society/local community. Corporations are ethically & socially responsible.  They \nactively support an initiative, which encourages concern for the environment and social \nwellbeing; often go over and above what is required by law.  \n \n3@2m(0/2) \n \n \nQ.2  (i)  What might have influenced Tommy when choosing where to volunteer?  What might       \nTommy gain from volunteering?  \n     (ii)  Outline the steps in the recruitment process when an organisation is looking for a \nvolunteer. \n   12 marks             \n(i) \n \nInfluences on where to volunteer.  \n1. Personal interest/father is a client of the care home/hobbies and interests \n2. Opportunities to gain particular skills.  \n3. Potential for future employment – Career they are interested in, that they want to \nget experience in. \n4. Convenience of location. \n5. Times may suit him. Whether the volunteer has the time available that the voluntary \norganisation needs. \n6. Volunteer somewhere where they can make a difference and contribute to the \ncommunity or society/provide better amenities and services for a group of \npeople/placement officer. \n \n \n \n \n \n \n \n \n \n \n4 @ 1m each \n \n \n\n\nScheme physical page 7\n5 \n \n \nWhat might Tommy gain from volunteering. \n7.    Social contact with new people. Meeting new people/something to do in their spare    \ntime/unemployed/similar interests. \n8.    He can develop new skills/improve existing skills. \n9.    Improves his CV – Reference/work experience. \n10.  Self esteem improved by giving back/confidence/active citizenship/feeling of \nconnection to the community. \n11.  Training and experience may lead to paid employment/improve his chances of \nfinding work/build networks/contact/help with job search. \n12.   Find out more about work you would consider as a future career/lets you know \nwhat the career involves. \n \n \n \n \n \n4@1m each \n \n \n(ii) \nThe steps in the recruitment process when an organisation is looking for a \nvolunteer.  \n1. Contact volunteer centre/Volunteer Ireland for advice. \n2. Job description, what task will they need to carry out  \n3. Decide on the skills/qualities you want/person specification, from someone volunteering. \n4. Decide on how many hours per week volunteers will work.      \n5. Prepare an application form/apply with CV. \n6. Advertise the position. \n7. Decide on criteria for short listing/arrange and carry out interviews. \n8. Request references/Garda vetting. \n9. Appoint the volunteer and assign roles.   \n4@1m each \n \n \n \n \n \n \n \n \n \n \n \n \n \n                                                                                                                            \n \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-paper-03.png",
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-scheme-02.png"
+      ],
+      "readerExposure": "Existing live card questions, stems, identities, topics and some authored answer rows were exposed when the input was printed. Prior related reviews are known. All selected original paper/scheme pages and continuations were then directly read. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after original-page reading. This is independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2017-2018/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-fifteen-older-corrections",
+      "before": {
+        "id": "lcvp-2018-cl-c1c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "c1c",
+        "level": "common",
+        "year": 2018,
+        "section": "C",
+        "questionRef": "2018 CL Section C Q1(c)",
+        "questionText": "Identify two agencies which provide support for business start‐ups. Outline the type of support offered by each of these agencies.",
+        "stem": "Enterprise is essential for growth in the economy.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "profile-1",
+            "kind": "criterion",
+            "verbatim": "Name of agency",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "contextNote": "TWO distinct agencies: each name 1, its matching support 3 (1+1+1). Keep each support linked to the SAME agency. All twelve source profiles, including agencies for which no detailed support model is printed: Local Enterprise Office/LEO/CEB Mentoring services Gives advice Start your own business course/training Grants for feasibility studies Capital grants for equipment | Enterprise Ireland Offers grants Gives advice on export markets Networking Mentoring services | Local Area Partnerships companies/APC’s Grants Advice for new business in certain urban/rural/certain types of business Provide premises Workshops/training | ETB’s/SOLAS/FAS Provide training in certain areas Work with local colleges providing courses Employers can advertise jobs in their offices | Leader Plus | Teagasc | Udaras Na Gaeltacha | Failte Ireland | IDA Ireland | Intertrade Ireland | Bord Bia | Glas",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Name of agency",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Type of support",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "id": "profile-2",
+            "kind": "criterion",
+            "verbatim": "Name of agency",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "contextNote": "Use a different complete profile with its matching components.",
+            "parts": [
+              {
+                "id": "component-1",
+                "verbatim": "Name of agency",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "component-2",
+                "verbatim": "Type of support",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2018 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            17
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2018-cl-c1c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "c1c",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q1(c) — Two agencies",
+          "questionText": "Identify two agencies which provide support for business start‐ups.",
+          "stem": "Enterprise is essential for growth in the economy.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "Name of agency",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: Two agencies. Two agency names at one mark each. Keep the same two chosen agencies and their matching support across both asks. All twelve original agency profiles, including names without support models: Local Enterprise Office/LEO/CEB Mentoring services Gives advice Start your own business course/training Grants for feasibility studies Capital grants for equipment | Enterprise Ireland Offers grants Gives advice on export markets Networking Mentoring services | Local Area Partnerships companies/APC’s Grants Advice for new business in certain urban/rural/certain types of business Provide premises Workshops/training | ETB’s/SOLAS/FAS Provide training in certain areas Work with local colleges providing courses Employers can advertise jobs in their offices | Leader Plus | Teagasc | Udaras Na Gaeltacha | Failte Ireland | IDA Ireland | Intertrade Ireland | Bord Bia | Glas",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Name of agency",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "Name of agency",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "contextNote": "Practice scope: Two agencies. Two agency names at one mark each. Keep the same two chosen agencies and their matching support across both asks. ",
+              "parts": [
+                {
+                  "id": "component-1",
+                  "verbatim": "Name of agency",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Name of agency 2@1m | Type of support 2@3m(1+1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              17
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2018-cl-c1c-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-1",
+          "conceptId": "c1c-r7-part-2",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q1(c) — Support from those agencies",
+          "questionText": "Outline the type of support offered by each of these agencies.",
+          "stem": "Enterprise is essential for growth in the economy.\n\nIdentify two agencies which provide support for business start‐ups. Outline the type of support offered by each of these agencies.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 6,
+          "rows": [
+            {
+              "id": "profile-1",
+              "kind": "criterion",
+              "verbatim": "Type of support",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Practice scope: Support from those agencies. Two support accounts at three marks each, 1+1+1. Keep the same two chosen agencies and their matching support across both asks. All twelve original agency profiles, including names without support models: Local Enterprise Office/LEO/CEB Mentoring services Gives advice Start your own business course/training Grants for feasibility studies Capital grants for equipment | Enterprise Ireland Offers grants Gives advice on export markets Networking Mentoring services | Local Area Partnerships companies/APC’s Grants Advice for new business in certain urban/rural/certain types of business Provide premises Workshops/training | ETB’s/SOLAS/FAS Provide training in certain areas Work with local colleges providing courses Employers can advertise jobs in their offices | Leader Plus | Teagasc | Udaras Na Gaeltacha | Failte Ireland | IDA Ireland | Intertrade Ireland | Bord Bia | Glas",
+              "parts": [
+                {
+                  "id": "component-2",
+                  "verbatim": "Type of support",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profile-2",
+              "kind": "criterion",
+              "verbatim": "Type of support",
+              "marks": 3,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "contextNote": "Practice scope: Support from those agencies. Two support accounts at three marks each, 1+1+1. Keep the same two chosen agencies and their matching support across both asks. ",
+              "parts": [
+                {
+                  "id": "component-2",
+                  "verbatim": "Type of support",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: The scheme lists Leader Plus, Teagasc, Udaras Na Gaeltacha, Failte Ireland, IDA Ireland, Intertrade Ireland, Bord Bia and Glas (agencies5–12) but supplies no support models for them. Scope the fixed notice to their support while retaining all models for agencies1–4. The existing printed criteria carry the marks; this notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Name of agency 2@1m | Type of support 2@3m(1+1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              17
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Agency identification and the support each offers are separate printed instructions with separate name/support allocations. Split two plus six; each any-two choice remains together.",
+      "paperPhysicalPages": [
+        16,
+        17
+      ],
+      "schemePhysicalPages": [
+        9,
+        10
+      ],
+      "schemePrintedPages": [
+        7,
+        8
+      ],
+      "fullSchemeBlock": "Scheme physical page 9\n7 \n \nSection C \nGeneral Questions                                            100 marks \nQ.1 Enterprise is essential for growth in the economy.                       \n  \n(a) Explain what you understand by the term ‘enterprise’.           \n    4 marks                               \n \nEnterprise is when you take the risk to set up a business or showing initiative/being \ncreative/proactive/ taking on new challenges/showing innovation/profit/creates employment. \n \n \n \n \n \n           \n \n \n \n \n \n 2@2m(0/2) \n(b) Describe two examples of enterprise in action in each of the following.  \n      (i) Household     (ii) Local Community                                                                                      4 marks \n \nHousehold \n1. Budgeting – Planning income and expenditure. \n2. Recycling – Using green and brown bins/using secondhand shops/environmentally friendly. \n3. DIY – This means you do not have to pay a tradesman to do the work. \n4. Growing your own vegetables, this can be healthier/organic/cheaper than buying from shops. \n5. Planning – Dividing up the chores/rota/work is shared. \n6. Setting up a home based business e.g. home baking/B&B/creche. \n RP \n2@1m \n \nLocal Community \n1. Fundraising for locality – this helps a local charity or club so members can get better services. \n2. Local Community Organisation/Tidy Towns committee – improves the area and creates a \nsense of pride. \n3. Neighbourhood Watch/Community Alert – local residence feel safer/older people not afraid. \n4. Clubs/voluntary groups to benefit young people/aged etc. Cuts down on vandalism/loneliness. \n5. Visiting old people residential/care homes, offering services/entertainment.  \nRP \n2@1m \n \n(c) Identify two agencies which provide support for business start-ups. Outline the type of \nsupport offered by each of these agencies.                                                                           8 marks \nName of agency  \n2@1m \nType of support  \n2@3m(1+1+1) \n \n1. Local Enterprise Office/LEO/CEB \nMentoring services \nGives advice \nStart your own business course/training \nGrants for feasibility studies \nCapital grants for equipment \n \n2. Enterprise Ireland \nOffers grants \nGives advice on export markets \nNetworking \nMentoring services \n \n \n \n \n\n\nScheme physical page 10\n8 \n \n3. Local Area Partnerships companies/APC’s \nGrants \nAdvice for new business in certain urban/rural/certain types of business \nProvide premises \nWorkshops/training \n \n4. ETB’s/SOLAS/FAS \nProvide training in certain areas \nWork with local colleges providing courses \nEmployers can advertise jobs in their offices \n \n5. Leader Plus  \n6. Teagasc \n7. Udaras Na Gaeltacha \n8. Failte Ireland    \n \n9. IDA Ireland \n10. Intertrade Ireland  \n11. Bord Bia \n12. Glas \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-paper-04.png",
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-paper-05.png",
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-scheme-03.png"
+      ],
+      "readerExposure": "Existing live card questions, stems, identities, topics and some authored answer rows were exposed when the input was printed. Prior related reviews are known. All selected original paper/scheme pages and continuations were then directly read. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after original-page reading. This is independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2017-2018/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-fifteen-older-corrections",
+      "before": {
+        "id": "lcvp-2018-cl-c2a",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "c2a",
+        "level": "common",
+        "year": 2018,
+        "section": "C",
+        "questionRef": "2018 CL Section C Q2(a)",
+        "questionText": "Name one career you might be interested in and identify two skills/qualities required to pursue it.",
+        "stem": "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "career",
+            "kind": "point",
+            "verbatim": "Name of career",
+            "marks": 1
+          },
+          {
+            "id": "skills",
+            "kind": "criterion",
+            "verbatim": "Skills/qualities appropriate to the career",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "TWO skills/qualities appropriate to the SAME named career, 1 each. The original scheme supplies criteria, not a personal model; none is invented.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2018 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            19
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2018-cl-c2a",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c2a",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q2(a) — Career name",
+          "questionText": "Name one career you might be interested in and identify two skills/qualities required to pursue it.",
+          "stem": "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 1,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 1,
+              "permittedMarks": [
+                0,
+                1
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Career name. Name of career, one mark. Printed directions: Name of career 1 marks | Skills/qualities appropriate to the career 2@1 mark each. Original criterion: Name of career. "
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Name of career 1 marks | Skills/qualities appropriate to the career 2@1 mark each"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              19
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2018-cl-c2a-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c2a-r7-part-2",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q2(a) — Two relevant skills or qualities",
+          "questionText": "Name one career you might be interested in and identify two skills/qualities required to pursue it.",
+          "stem": "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.\n\nName one career you might be interested in and identify two skills/qualities required to pursue it.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 2,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Two relevant skills or qualities. Two appropriate skills or qualities at one mark each. Printed directions: Name of career 1 marks | Skills/qualities appropriate to the career 2@1 mark each. Original criterion: Skills/qualities appropriate to the career. TWO skills/qualities appropriate to the SAME named career, 1 each. The original scheme supplies criteria, not a personal model; none is invented.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Name of career 1 marks | Skills/qualities appropriate to the career 2@1 mark each"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              19
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Career naming and identifying two appropriate skills/qualities have explicit independent one-mark and two-mark allocations. Split 1+2 with the chosen career kept visible.",
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "schemePrintedPages": [
+        10
+      ],
+      "fullSchemeBlock": "Scheme physical page 12\n10 \n \nQ.2 As part of your LCVP you are required to undertake work experience/work shadowing which will help you \nmake informed career choices.  \n \n(a) Name one career you might be interested in and identify two skills/qualities required to pursue it.                   \n \n3 marks \n \nName of career \n \n \n \n \n \n \n1 marks \nSkills/qualities appropriate to the career \n \n \n \n2@1 mark each \n \n(b) (i) State two methods of finding work experience/work shadowing. \n \n(ii) Outline two advantages for one of the methods you have listed.  \n5 marks \n \n \n(i) Methods of finding a work experience/work shadowing.  \n1. Personal contacts/family/teachers/word of mouth \n2. Sending out CV’s to potential employers/letters \n3. Personal visit \n4. Phone call \n5. From part time work \n6. Use the internet \n7. Send an email \n8. Newspapers/notice boards \n \n2@1m \n \n(ii) Any two advantages related to one of the methods mentioned above \n1. Quick to get a reply \n2. Easy to make a good impression in person \n3. Easy to get a good recommendation \n4. Easy to get information on the job \n5. Might get experience in an area that its hard to get work experience in e.g. Accountants \nRP    Any 2 relevant points given \n  2m, 1m \n \n \n(c) Explain three reasons why it is helpful for an employee to have a clearly defined role in the \nworkplace.  \n9 marks \n \n1. So that work can be divided up/employees skills can be matched to a specific job. \n2. Each worker knows who their supervisor/manager is/less supervision. \n3. Each employee knows their job and each person knows what are responsible for. \n4. Work will be carried out to a higher standard if employees concentrate on certain jobs or \nwhat they are good at/Productivity. \n5. Less disputes/confusion/less boredom. \n6. Safety aspect/employees are trained for a particular job.  \n \n7. Motivation/Morale/better atmosphere in workplace/less stress.               3@3m(1+1+1) \n \n \n \n \n \n \n \n \n \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-paper-05.png",
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-scheme-03.png"
+      ],
+      "readerExposure": "Existing live card questions, stems, identities, topics and some authored answer rows were exposed when the input was printed. Prior related reviews are known. All selected original paper/scheme pages and continuations were then directly read. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after original-page reading. This is independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2017-2018/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-fifteen-older-corrections",
+      "before": {
+        "id": "lcvp-2018-cl-c2d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-2",
+        "conceptId": "c2d",
+        "level": "common",
+        "year": 2018,
+        "section": "C",
+        "questionRef": "2018 CL Section C Q2(d)",
+        "questionText": "Describe how your work experience/shadowing has influenced you in your choice of career. Refer to two possible career paths evaluating each.",
+        "stem": "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "evaluation",
+            "kind": "criterion",
+            "verbatim": "Describe how the work experience/shadowing has influenced you in your choice of career. Refer to two possible career paths evaluating each.",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "contextNote": "The original scheme explicitly prices this task at 8 although the actual paper page omits its individual tariff. Two influence/evaluation responses, 2 marks (1+1) each. Keep each response distinct and credit it only once. Complete original guidance: Helped to make a decision regarding their career choice/does or does not want to pursue it after they leave school. | Experienced the type of work involved in the career/enjoyed it or did not enjoy what was involved in this particular job. | Realised what skills are required for this career/have or do not have these skills. | Motivated the student to work harder in school to get the necessary points/entry requirements to study a course in college. | Found out about the job prospects/good/poor/salary.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "id": "career-paths",
+            "kind": "criterion",
+            "verbatim": "Two Career Paths-2 routes to same profession",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "contextNote": "The separately printed two career-path responses receive 2 (1+1) each. Preserve the source allowance for two routes to the SAME profession; do not require two different professions.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2018 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            21
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2018-cl-c2d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c2d",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q2(d) — Influence of work experience",
+          "questionText": "Describe how your work experience/shadowing has influenced you in your choice of career.",
+          "stem": "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "evaluation",
+              "kind": "criterion",
+              "verbatim": "Describe how your work experience/shadowing has influenced you in your choice of career.",
+              "marks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "contextNote": "Practice scope: Influence of work experience. Two influence responses at two marks each, 1+1. Both the original paper page21 and scheme give8marks for the complete question. This ask carries the separate4marks for influence on career choice, two responses at2 (1+1). Complete original guidance: Helped to make a decision regarding their career choice/does or does not want to pursue it after they leave school. | Experienced the type of work involved in the career/enjoyed it or did not enjoy what was involved in this particular job. | Realised what skills are required for this career/have or do not have these skills. | Motivated the student to work harder in school to get the necessary points/entry requirements to study a course in college. | Found out about the job prospects/good/poor/salary.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "2@ 2m (1+1) | Two Career Paths-2 routes to same profession | 2@2m (1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              21
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2018-cl-c2d-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-2",
+          "conceptId": "c2d-r7-part-2",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q2(d) — Two career paths evaluated",
+          "questionText": "Refer to two possible career paths evaluating each.",
+          "stem": "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.\n\nDescribe how your work experience/shadowing has influenced you in your choice of career. Refer to two possible career paths evaluating each.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 4,
+          "rows": [
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 4,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "unprinted": true,
+              "contextNote": "Practice scope: Two career paths evaluated. Two career paths at two marks each, 1+1. Printed directions: 2@ 2m (1+1) | Two Career Paths-2 routes to same profession | 2@2m (1+1). Original criterion: Two Career Paths-2 routes to same profession. The separately printed two career-path responses receive 2 (1+1) each. Preserve the source allowance for two routes to the SAME profession; do not require two different professions.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "2@ 2m (1+1) | Two Career Paths-2 routes to same profession | 2@2m (1+1)"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              21
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The paper prints two distinct instructions. Five work-experience influence models receive 2×2, followed by an explicitly separate Two Career Paths allocation of 2×2. Split four plus four while retaining the shared career choice.",
+      "paperPhysicalPages": [
+        14,
+        19,
+        21
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "schemePrintedPages": [
+        11
+      ],
+      "fullSchemeBlock": "Scheme physical page 13\n11 \n \n (d) Describe how the work experience/shadowing has influenced you in your choice of career. \nRefer to two possible career paths  evaluating each.  \n8 marks \n1. Helped to make a decision regarding their career choice/does or does not want to \npursue it after they leave school. \n2. Experienced the type of work involved in the career/enjoyed it or did not enjoy what \nwas involved in this particular job. \n3. Realised what skills are required for this career/have or do not have these skills. \n4. Motivated the student to work harder in school to get the necessary points/entry \nrequirements to study a course in college. \n5. Found out about the job prospects/good/poor/salary. \n \n \n \n2@ 2m (1+1) \n Two Career Paths-2 routes to same profession \n \n \n2@2m  (1+1) \n \n Q.3   Your local area has decided to enter the Tidy Towns competition. \n       \n         \n(a) List two sources of employment in the local area.  \n2 marks \nAny two workplaces named @ 1 mark each \n(b) Present the SWOT analysis the organising committee would draw-up for your local area.                         \n \n8 marks \nSWOT analysis: A relevant statement for each point \n \nStrengths:  \nLocation \n \n \nHistorical points of interest \n \n \nAmenities \n \n \nInfrastructure \n \n \nCommunity Spirit/people/availability of volunteers with skills \n \nWeaknesses: Parking and traffic management/infrastructure \n \n \nLack of accommodation for tourists \n \n \nLack of volunteers \n \n \n \nOpportunities: Develop tourism industry \n \n \nExploit the areas natural resources \n \n \nNew business opportunities  \n \nProvide more employment to local people \n \n \n \nThreats: \nCompetition from other similar towns/villages \n \n \nSecuring financial support \n \n \nOther communities applying for the same grants \n \n \nSeasonal activities and weather dependent  \n \n \nLack of community interest \n \n \n    \n \n \n \n \n \n \n             4@2m(1/1) \n2 points under each heading \n1 specific point to tidy towns \nNo marks for headings \nNo repetition of points \n \n \n \n \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-paper-04.png",
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-paper-05.png",
+        "../2026-11-19-lcvp-r7-2017-2018/additional-second-reader-evidence/2018-paper-06.png",
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-scheme-04.png"
+      ],
+      "readerExposure": "The parent supplied the four candidate identities, noting discovery from source reading, but no decisions. Current live card prompts, stems, topics, answer rows and marking notes were read. Some original pages were already seen in the immediately preceding independent pass. Root result files were not opened. Independent judgement, not pristine blindness; source-discovery selection is an exposure cue, not assumed split proof.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2017-2018/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-fifteen-older-corrections",
+      "before": {
+        "id": "lcvp-2018-cl-c4c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-0",
+        "conceptId": "benefits-business-good-industrial-relations-climate",
+        "level": "common",
+        "year": 2018,
+        "section": "C",
+        "questionRef": "2018 CL Section C Q4(c)",
+        "questionText": "Explain the benefits to a business of a good industrial relations climate. How might poor industrial relations affect the business?",
+        "stem": "A positive workplace atmosphere is of benefit to all.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "benefits",
+            "kind": "anyN",
+            "verbatim": "Benefits:",
+            "marks": 3,
+            "openList": true,
+            "group": {
+              "claimMax": 3,
+              "perOption": 1,
+              "options": [
+                "Good quality work is done.",
+                "Employees are flexible/willing to help out when needed.",
+                "Low staff turnover, so less training of new staff needed",
+                "Greater productivity/Profits should be up as sales will increase, avoids closure/loss of revenue due to strikes.",
+                "Public image won’t be affected. Public will continue to support the company in the future/affects share price/ sales/Good customer service",
+                "Good place to work - Lower absenteeism/better morale/better communication/motivation"
+              ]
+            },
+            "contextNote": "Both questions are required: three benefits of good relations, 1 each, and three effects of poor relations, 1 each."
+          },
+          {
+            "id": "poor-effects",
+            "kind": "anyN",
+            "verbatim": "Affect of poor Industrial relations.",
+            "marks": 3,
+            "openList": true,
+            "group": {
+              "claimMax": 3,
+              "perOption": 1,
+              "options": [
+                "Loss of customers who may never return.",
+                "High staff turnover – employees are unhappy. Leave the company to work elsewhere/must hire and train new staff/losing experienced staff. Not able to recruit workers.",
+                "Quality of work – employee morale will be low/employees lack enthusiasm/high absenteeism/",
+                "Loss of sales/reduction in profits.",
+                "Damages public image/relations.",
+                "Decreased innovation – people don’t feel motivated to help the business.",
+                "Causes disputes."
+              ]
+            },
+            "contextNote": "THREE distinct effects of poor relations, 1 each, beside the separately required benefits."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2018 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            26
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2018-cl-c4c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-0",
+          "conceptId": "benefits-business-good-industrial-relations-climate",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q4(c) — Good relations benefits",
+          "questionText": "Explain the benefits to a business of a good industrial relations climate.",
+          "stem": "A positive workplace atmosphere is of benefit to all.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "benefits",
+              "kind": "anyN",
+              "verbatim": "Benefits:",
+              "marks": 3,
+              "openList": true,
+              "group": {
+                "claimMax": 3,
+                "perOption": 1,
+                "options": [
+                  "Good quality work is done.",
+                  "Employees are flexible/willing to help out when needed.",
+                  "Low staff turnover, so less training of new staff needed",
+                  "Greater productivity/Profits should be up as sales will increase, avoids closure/loss of revenue due to strikes.",
+                  "Public image won’t be affected. Public will continue to support the company in the future/affects share price/ sales/Good customer service",
+                  "Good place to work - Lower absenteeism/better morale/better communication/motivation"
+                ]
+              },
+              "contextNote": "Practice scope: Good relations benefits. Three benefits at one mark each. Both questions are required: three benefits of good relations, 1 each, and three effects of poor relations, 1 each."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Benefits: | Affect of poor Industrial relations. | 3@1m"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              26
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        {
+          "id": "lcvp-2018-cl-c4c-2",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-0-0",
+          "conceptId": "benefits-business-good-industrial-relations-climate-r7-part-2",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q4(c) — Poor relations effects",
+          "questionText": "How might poor industrial relations affect the business?",
+          "stem": "A positive workplace atmosphere is of benefit to all.\n\nExplain the benefits to a business of a good industrial relations climate. How might poor industrial relations affect the business?",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 3,
+          "rows": [
+            {
+              "id": "poor-effects",
+              "kind": "anyN",
+              "verbatim": "Affect of poor Industrial relations.",
+              "marks": 3,
+              "openList": true,
+              "group": {
+                "claimMax": 3,
+                "perOption": 1,
+                "options": [
+                  "Loss of customers who may never return.",
+                  "High staff turnover – employees are unhappy. Leave the company to work elsewhere/must hire and train new staff/losing experienced staff. Not able to recruit workers.",
+                  "Quality of work – employee morale will be low/employees lack enthusiasm/high absenteeism/",
+                  "Loss of sales/reduction in profits.",
+                  "Damages public image/relations.",
+                  "Decreased innovation – people don’t feel motivated to help the business.",
+                  "Causes disputes."
+                ]
+              },
+              "contextNote": "Practice scope: Poor relations effects. Three effects at one mark each. THREE distinct effects of poor relations, 1 each, beside the separately required benefits."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Benefits: | Affect of poor Industrial relations. | 3@1m"
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              26
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "The paper separately asks good-relations benefits and poor-relations effects; the scheme prints a separate three-mark pool for each. Split 3+3.",
+      "paperPhysicalPages": [
+        25,
+        26
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "schemePrintedPages": [
+        13
+      ],
+      "fullSchemeBlock": "Scheme physical page 15\n13 \n         \n  \n \n      \n \n \nQ.4 A positive workplace atmosphere is of benefit to all. \n \n(a) (i) Name two Trade Unions? \n     (ii)What is a shop steward?  \n5 marks \n \n(i) Name any two trade unions eg: TUI/ASTI/INMO/UNITE/SIPTU/INTO/MANDATE/FORÁS  2@1m \n \n \n \n \n \n \n(ii) A shop steward is the worker who represents the union in the workplace. \n \n   3m \n (b)  Outline four reasons why an individual might join a trade union? \n \n           8 marks \n \n1. Trade unions negotiate agreements with employers on pay/conditions. \n2. The trade union will represent members during major changes to the work place such as large \nscale redundancies/work practices/court. \n3. They can provide their members with information, advice and support on entitlements e.g. \nholidays \n4. They can provide education facilities and training e.g. courses for shop stewards. \n5. They mediate with employers to resolve disputes/bullying incidents. \n6. Trade unions lead to greater solidarity among workers/strength in numbers/immunity. \n7. Consumer benefits such as discounted insurance/VHI. \n8. Can be compulsory to join a trade union. \n \n \n         \n \n \n4@2m(1+1) \n \n(c) Explain the benefits to a business of a good industrial relations climate.  How might poor \nindustrial relations affect the business?   \n6 marks  \nBenefits: \n1. Good quality work is done. \n2. Employees are flexible/willing to help out when needed.  \n3. Low staff turnover, so less training of new staff needed \n4. Greater productivity/Profits should be up as sales will increase, avoids closure/loss of revenue \ndue to strikes. \n5. Public image won’t be affected. Public will continue to support the company in the \nfuture/affects share price/ sales/Good customer service \n \n6. Good place to work - Lower absenteeism/better morale/better communication/motivation \n \n \n \n \n \n \n \n \n \n \n \n  3@1m \nAffect of poor Industrial relations. \n \n7. Loss of customers who may never return. \n8. High staff turnover – employees are unhappy. Leave the company to work elsewhere/must \nhire and train new staff/losing experienced staff. Not able to recruit workers. \n9. Quality of work – employee morale will be low/employees lack enthusiasm/high absenteeism/ \n10. Loss of sales/reduction in profits.  \n11. Damages public image/relations.  \n \n12. Decreased innovation – people don’t feel motivated to help the business.  \n13. Causes disputes. \n \n \n \n \n \n \n \n                   3@1m\n \n \n \n \n \n \n \n \n \n \n",
+      "sourceImages": [
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-paper-07.png",
+        "../2026-11-19-lcvp-r7-2017-2018/second-reader-evidence/2018-scheme-04.png"
+      ],
+      "readerExposure": "Existing live card questions, stems, identities, topics and some authored answer rows were exposed when the input was printed. Prior related reviews are known. All selected original paper/scheme pages and continuations were then directly read. Root and other reader results for this batch were not opened. Immutable main Atlas/curriculum hints were consulted after original-page reading. This is independent judgement, not pristine blindness.",
+      "sourceReview": "../2026-11-19-lcvp-r7-2017-2018/agreed-proposal.json"
+    },
+    {
+      "packet": "2026-11-19-lcvp-five-partial-notices",
+      "before": {
+        "id": "lcvp-2018-cl-c3b",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-2",
+        "conceptId": "present-swot-analysis-organising-committee-draw",
+        "level": "common",
+        "year": 2018,
+        "section": "C",
+        "questionRef": "2018 CL Section C Q3(b)",
+        "questionText": "Present the SWOT analysis the organising committee would draw‐up for your local area.",
+        "stem": "Your local area has decided to enter the Tidy Towns competition.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "strengths",
+            "kind": "criterion",
+            "verbatim": "Strengths:",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Across the whole SWOT answer, retain the exact source instructions: 4@2m(1/1); 2 points under each heading; 1 specific point to tidy towns; No marks for headings; No repetition of points.  Keep each response distinct and credit it only once. Complete original guidance: Location | Historical points of interest | Amenities | Infrastructure | Community Spirit/people/availability of volunteers with skills",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "weaknesses",
+            "kind": "criterion",
+            "verbatim": "Weaknesses:",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Two relevant points under this heading, 1 each. No repeated points or marks for writing the heading.  Keep each response distinct and credit it only once. Complete original guidance: Parking and traffic management/infrastructure | Lack of accommodation for tourists | Lack of volunteers",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "opportunities",
+            "kind": "criterion",
+            "verbatim": "Opportunities:",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Two relevant points under this heading, 1 each. No repeated points or marks for writing the heading.  Keep each response distinct and credit it only once. Complete original guidance: Develop tourism industry | Exploit the areas natural resources | New business opportunities | Provide more employment to local people",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "threats",
+            "kind": "criterion",
+            "verbatim": "Threats:",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ],
+            "contextNote": "Two relevant points under this heading, 1 each. No repeated points or marks for writing the heading.  Keep each response distinct and credit it only once. Complete original guidance: Competition from other similar towns/villages | Securing financial support | Other communities applying for the same grants | Seasonal activities and weather dependent | Lack of community interest",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2018 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            22
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2018-cl-c3b",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-2",
+          "conceptId": "present-swot-analysis-organising-committee-draw",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q3(b)",
+          "questionText": "Present the SWOT analysis the organising committee would draw‐up for your local area.",
+          "stem": "Your local area has decided to enter the Tidy Towns competition.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 8,
+          "rows": [
+            {
+              "id": "strengths",
+              "kind": "criterion",
+              "verbatim": "Strengths:",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Across the whole SWOT answer, retain the exact source instructions: 4@2m(1/1); 2 points under each heading; 1 specific point to tidy towns; No marks for headings; No repetition of points.  Keep each response distinct and credit it only once. Complete original guidance: Location | Historical points of interest | Amenities | Infrastructure | Community Spirit/people/availability of volunteers with skills",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "weaknesses",
+              "kind": "criterion",
+              "verbatim": "Weaknesses:",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Two relevant points under this heading, 1 each. No repeated points or marks for writing the heading.  Keep each response distinct and credit it only once. Complete original guidance: Parking and traffic management/infrastructure | Lack of accommodation for tourists | Lack of volunteers",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "opportunities",
+              "kind": "criterion",
+              "verbatim": "Opportunities:",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Two relevant points under this heading, 1 each. No repeated points or marks for writing the heading.  Keep each response distinct and credit it only once. Complete original guidance: Develop tourism industry | Exploit the areas natural resources | New business opportunities | Provide more employment to local people",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "threats",
+              "kind": "criterion",
+              "verbatim": "Threats:",
+              "marks": 2,
+              "permittedMarks": [
+                0,
+                1,
+                2
+              ],
+              "contextNote": "Two relevant points under this heading, 1 each. No repeated points or marks for writing the heading.  Keep each response distinct and credit it only once. Complete original guidance: Competition from other similar towns/villages | Securing financial support | Other communities applying for the same grants | Seasonal activities and weather dependent | Lack of community interest",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: the first four strengths are named as Location, Historical points of interest, Amenities and Infrastructure, without the required relevant statements. Keep all printed SWOT models, all four headings and the original eight marks. This notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2018 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              22
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Notice scope: the first four strengths are named as Location, Historical points of interest, Amenities and Infrastructure, without the required relevant statements. Keep all printed SWOT models, all four headings and the original eight marks. This notice adds no marks.",
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "schemePrintedPages": [
+        11
+      ],
+      "sourceImages": [
+        "evidence/2018-paper-06.png",
+        "evidence/2018-scheme-04.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 13\n11 \n \n (d) Describe how the work experience/shadowing has influenced you in your choice of career. \nRefer to two possible career paths  evaluating each.  \n8 marks \n1. Helped to make a decision regarding their career choice/does or does not want to \npursue it after they leave school. \n2. Experienced the type of work involved in the career/enjoyed it or did not enjoy what \nwas involved in this particular job. \n3. Realised what skills are required for this career/have or do not have these skills. \n4. Motivated the student to work harder in school to get the necessary points/entry \nrequirements to study a course in college. \n5. Found out about the job prospects/good/poor/salary. \n \n \n \n2@ 2m (1+1) \n Two Career Paths-2 routes to same profession \n \n \n2@2m  (1+1) \n \n Q.3   Your local area has decided to enter the Tidy Towns competition. \n       \n         \n(a) List two sources of employment in the local area.  \n2 marks \nAny two workplaces named @ 1 mark each \n(b) Present the SWOT analysis the organising committee would draw-up for your local area.                         \n \n8 marks \nSWOT analysis: A relevant statement for each point \n \nStrengths:  \nLocation \n \n \nHistorical points of interest \n \n \nAmenities \n \n \nInfrastructure \n \n \nCommunity Spirit/people/availability of volunteers with skills \n \nWeaknesses: Parking and traffic management/infrastructure \n \n \nLack of accommodation for tourists \n \n \nLack of volunteers \n \n \n \nOpportunities: Develop tourism industry \n \n \nExploit the areas natural resources \n \n \nNew business opportunities  \n \nProvide more employment to local people \n \n \n \nThreats: \nCompetition from other similar towns/villages \n \n \nSecuring financial support \n \n \nOther communities applying for the same grants \n \n \nSeasonal activities and weather dependent  \n \n \nLack of community interest \n \n \n    \n \n \n \n \n \n \n             4@2m(1/1) \n2 points under each heading \n1 specific point to tidy towns \nNo marks for headings \nNo repetition of points \n \n \n \n \n",
+      "independentReadings": {
+        "root": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2018-full-source-census/census-root-frozen.json",
+        "rootSha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+        "rootFinding": "partial: requires a relevant statement and one specific point to Tidy Towns; strengths Location, Historical points of interest, Amenities and Infrastructure are only named. Retain all printed models and do not invent statements.",
+        "second": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2018-full-source-census/census-second-reader.json",
+        "secondSha256": "7093570c4d86b4c917810af293b3c752812057f8683e4a3bbfa33bfa3c02ef53",
+        "secondFinding": "Strengths1–4 are only Location, Historical points of interest, Amenities and Infrastructure; the required relevant statements for those points are not printed. Preserve all source pools, including the more specific fifth strength, and scope a zero-mark final notice to those four unprinted statements."
+      }
+    },
+    {
+      "packet": "2026-11-19-lcvp-five-partial-notices",
+      "before": {
+        "id": "lcvp-2018-cl-c6d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-0",
+        "conceptId": "c6d",
+        "level": "common",
+        "year": 2018,
+        "section": "C",
+        "questionRef": "2018 CL Section C Q6(d)",
+        "questionText": "Outline four ways your partipication in this activity will benefit you in future employment.",
+        "stem": "Your LCVP class has been involved in carrying out an enterprise activity.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Outline four ways your participation in this activity will benefit you in future employment.",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "contextNote": "Original allocation: 4 responses at 2 marks, with each printed 1-mark component retained. Keep each response distinct and credit it only once. Complete original guidance: Personal skills/qualities learned or developed. | Teamwork skills learned. | Planning skills developed. | Problem solving/flexibility/adaptability | Knowledge of different aspects of running an activity, finance, advertising etc. | Awareness of broader issues | Gain networking contacts which may be useful in the future.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-4",
+                "verbatim": "Response 4",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2018 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            33
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2018-cl-c6d",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-0",
+          "conceptId": "c6d",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q6(d)",
+          "questionText": "Outline four ways your partipication in this activity will benefit you in future employment.",
+          "stem": "Your LCVP class has been involved in carrying out an enterprise activity.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 8,
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Outline four ways your participation in this activity will benefit you in future employment.",
+              "marks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "contextNote": "Original allocation: 4 responses at 2 marks, with each printed 1-mark component retained. Keep each response distinct and credit it only once. Complete original guidance: Personal skills/qualities learned or developed. | Teamwork skills learned. | Planning skills developed. | Problem solving/flexibility/adaptability | Knowledge of different aspects of running an activity, finance, advertising etc. | Awareness of broader issues | Gain networking contacts which may be useful in the future.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-4",
+                  "verbatim": "Response 4",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": 0,
+              "unprinted": true,
+              "contextNote": "Notice scope: models 1–6 name skills, knowledge or awareness without outlining their use in future employment. Keep all seven printed models, including model 7’s explicit future-use statement, and the original eight marks. This notice adds no marks."
+            }
+          ],
+          "tariffModel": {
+            "kind": "fixed",
+            "notation": "Original 2018 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              33
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Notice scope: models 1–6 name skills, knowledge or awareness without outlining their use in future employment. Keep all seven printed models, including model 7’s explicit future-use statement, and the original eight marks. This notice adds no marks.",
+      "paperPhysicalPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        19
+      ],
+      "schemePrintedPages": [
+        17
+      ],
+      "sourceImages": [
+        "evidence/2018-paper-09.png",
+        "evidence/2018-scheme-05.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 19\n17 \n \n \n \n (d) Outline four ways your participation in this activity will benefit you in future employment. \n \n \n 8 marks \n1. Personal skills/qualities learned or developed.  \n2. Teamwork skills learned. \n3. Planning skills developed. \n4. Problem solving/flexibility/adaptability \n5. Knowledge of different aspects of running an activity, finance, advertising etc. \n6. Awareness of broader issues \n7. Gain networking contacts which may be useful in the future. \n \n \n \n \n \n \n4@2(1+1)m \n",
+      "independentReadings": {
+        "root": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2018-full-source-census/census-root-frozen.json",
+        "rootSha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+        "rootFinding": "partial: models 1–6 name skills/knowledge/awareness but do not outline their use in future employment; model 7 explicitly links contacts to future use",
+        "second": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-2018-full-source-census/census-second-reader.json",
+        "secondSha256": "7093570c4d86b4c917810af293b3c752812057f8683e4a3bbfa33bfa3c02ef53",
+        "secondFinding": "Options1–6 name personal skills, teamwork, planning, problem solving/flexibility/adaptability, activity knowledge and broader awareness, without outlining their future-employment application. Retain every printed model and scope a final notice only to that missing development. Option7 explicitly links networking contacts to future use."
+      }
+    },
+    {
+      "packet": "2026-11-20-lcvp-three-supplemental-notices",
+      "before": {
+        "id": "lcvp-2018-cl-c6c",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-3",
+        "conceptId": "draft-marketing-section-have-included-report",
+        "level": "common",
+        "year": 2018,
+        "section": "C",
+        "questionRef": "2018 CL Section C Q6(c)",
+        "questionText": "Draft the marketing section you would have included in your report on this activity.",
+        "stem": "Your LCVP class has been involved in carrying out an enterprise activity.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "model-1",
+            "kind": "point",
+            "verbatim": "Market research/target market",
+            "marks": null,
+            "contextNote": "Numeric scoring held. Original source lists FIVE headings, then “2 points under each heading”, “No marks for headings” and “4@2(1+1)”, with total 8. All five headings and the full task remain; confidence review only pending authoritative clarification. No choose-four rule, removed research heading, repaired total or partial allocation is inferred."
+          },
+          {
+            "id": "model-2",
+            "kind": "point",
+            "verbatim": "Product/Packaging/USP/design",
+            "marks": null
+          },
+          {
+            "id": "model-3",
+            "kind": "point",
+            "verbatim": "Price",
+            "marks": null
+          },
+          {
+            "id": "model-4",
+            "kind": "point",
+            "verbatim": "Place",
+            "marks": null
+          },
+          {
+            "id": "model-5",
+            "kind": "point",
+            "verbatim": "Promotion",
+            "marks": null
+          }
+        ],
+        "tariffModel": {
+          "kind": "questionTotal",
+          "notation": "Original 2018 marking scheme allocation."
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            32
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "after": [
+        {
+          "id": "lcvp-2018-cl-c6c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-3",
+          "conceptId": "draft-marketing-section-have-included-report",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q6(c)",
+          "questionText": "Draft the marketing section you would have included in your report on this activity.",
+          "stem": "Your LCVP class has been involved in carrying out an enterprise activity.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 8,
+          "rows": [
+            {
+              "id": "model-1",
+              "kind": "point",
+              "verbatim": "Market research/target market",
+              "marks": null,
+              "contextNote": "Assess the complete response against the printed total of 8 marks. The scheme lists five headings and prints “2 points under each heading”, “No marks for headings” and “4@2(1+1)”. These instructions conflict. All five headings remain as guidance; the scheme gives no unambiguous allocation across them."
+            },
+            {
+              "id": "model-2",
+              "kind": "point",
+              "verbatim": "Product/Packaging/USP/design",
+              "marks": null
+            },
+            {
+              "id": "model-3",
+              "kind": "point",
+              "verbatim": "Price",
+              "marks": null
+            },
+            {
+              "id": "model-4",
+              "kind": "point",
+              "verbatim": "Place",
+              "marks": null
+            },
+            {
+              "id": "model-5",
+              "kind": "point",
+              "verbatim": "Promotion",
+              "marks": null
+            },
+            {
+              "id": "unprinted-answer",
+              "kind": "criterion",
+              "verbatim": "The scheme prints no answer for this part.",
+              "marks": null,
+              "unprinted": true,
+              "contextNote": "The scheme prints assessment headings and marking directions but no completed response. The printed total and all marking directions above remain."
+            }
+          ],
+          "tariffModel": {
+            "kind": "questionTotal",
+            "notation": "Original 2018 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              32
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        }
+      ],
+      "reason": "Keep the complete whole-question guidance already proposed in the earlier review, and add the fixed no-answer line after the five original guidance rows. The response is still assessed against its printed total.",
+      "scope": "whole",
+      "paperPhysicalPages": [
+        32
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "sourceImages": [
+        "evidence/2018-paper-08.png",
+        "evidence/2018-scheme-05.png"
+      ],
+      "fullSchemeBlock": "Scheme physical page 18\n16 \n \n    \n \n \n \n  \n (d) What recommendations would you give to students planning their first LCVP class activity.                                \n \n \n9 Marks \n             \n1. \nSet realistic goals/have clear aims/so everyone is clear on what needs to be done. \n2. \nPick suitable research methods/carry out research/ get advice before making plans.  No \npoint planning for something which will not work. \n3. \nSet out a time plan in advance, make a list of all that has to be considered and completed.  \nThis means you can ask for help in good time. \n4. \nAction steps/delegate roles/make sure the correct people are in charge of the correct jobs, \nthis leads to efficient completion of tasks. \n5. \nPlan finances/resourses required for the activity. \n6. \nBe aware that it is a team event and involves everyone, this means that everyone will pull \ntogether, help those who need it to complete their task. \n7. \nHave regular meetings and stick to the time plan, this will relieve stress. \n \n                                                                                                                                      3@3m(1+1+1) \n \n \nQ.6 Your LCVP class has been involved in carrying out an enterprise activity. \n \n              \n \n(a) List three methods of generating an idea for a class project. \n \n \n3 marks \n \n1. \nBrainstorming/suggestion box/mind map/class discussion/placemats. \n2. \nAsking other students/ask teacher /family/friends.  \n3. \nResearching projects online. \n4. \nReviewing needs in school/locality/ Study hobbies/interests/look at what is on sale in the \nshops. \n5. \nAdapt competitiors ideas/Ideas from abroad. \n6. \nFinding solutions to problems. \n7. \nDo market research/survey/questionnaire \n8. \nCopy idea from a previous business. \n \n \n \n \n \n \n \n \n \n \n \n \n3@1m \n(b)    Explain what is meant by the term “marketing mix”. \n6 marks \n \nA combination of /  Product, Price, Place and Promotion / to achieve goals, sell a product/service  \n \n1m \n         /  \n4@1m  \n \n            /     \n1m \n \n \n \n(c) Draft the marketing section you would have included in your report on this activity. \n \n \n8 marks \n1. \nMarket research/target market \n2. \nProduct/Packaging/USP/design \n3. \nPrice \n4. \nPlace \n5. \nPromotion \n \n \n \n \n \n \n \n \n \n2 points under each heading \n \n \n \n \n \n \n \n \n \nNo marks for headings \n \n \n \n \n \n \n \n \n \n4@2(1+1) \n  \n \n \n",
+      "independentReadings": {
+        "cardId": "lcvp-2018-cl-c6c",
+        "scope": "whole",
+        "root": "whole",
+        "second": [
+          {
+            "part": 1,
+            "scope": "whole",
+            "finding": "Only five headings and marking directions are printed; no marketing report text or two points under any heading are supplied.",
+            "askId": "lcvp-2018-cl-c6c",
+            "fixedLine": "The scheme prints no answer for this part.",
+            "archiveRecheck": "Outstanding: SEC archive blocked; cached-source finding only.",
+            "existingFixedNotice": false,
+            "proposedTreatment": "Printed marks and criterion/fixed line; retain every printed marking direction."
+          }
+        ]
+      },
+      "rootSha256": "6e6c58634a8e142106febfaf90fd5cb5a5acd2b4ee5d0b75048064de2e9219c9",
+      "secondSha256": "7093570c4d86b4c917810af293b3c752812057f8683e4a3bbfa33bfa3c02ef53",
+      "supersedes": {
+        "folder": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-whole-question",
+        "cardsSha256": "26657e4ea93f72554303f92425e92b5dbc66fcdf9e36be4f17b6d86ba2b4cc6c",
+        "requestSha256": "2b392e8c23d58475db5bc0e6f81452b9cffc9479e22fd8756b3d7b0e9d2edfb5",
+        "cardId": "lcvp-2018-cl-c6c",
+        "earlierProposedCard": {
+          "id": "lcvp-2018-cl-c6c",
+          "subjectId": "lcvp",
+          "topicId": "lcvp-link-modules-1-3",
+          "conceptId": "draft-marketing-section-have-included-report",
+          "level": "common",
+          "year": 2018,
+          "section": "C",
+          "questionRef": "2018 CL Section C Q6(c)",
+          "questionText": "Draft the marketing section you would have included in your report on this activity.",
+          "stem": "Your LCVP class has been involved in carrying out an enterprise activity.",
+          "figureKey": "",
+          "labelKey": [],
+          "totalMarks": 8,
+          "rows": [
+            {
+              "id": "model-1",
+              "kind": "point",
+              "verbatim": "Market research/target market",
+              "marks": null,
+              "contextNote": "Assess the complete response against the printed total of 8 marks. The scheme lists five headings and prints “2 points under each heading”, “No marks for headings” and “4@2(1+1)”. These instructions conflict. All five headings remain as guidance; the scheme gives no unambiguous allocation across them."
+            },
+            {
+              "id": "model-2",
+              "kind": "point",
+              "verbatim": "Product/Packaging/USP/design",
+              "marks": null
+            },
+            {
+              "id": "model-3",
+              "kind": "point",
+              "verbatim": "Price",
+              "marks": null
+            },
+            {
+              "id": "model-4",
+              "kind": "point",
+              "verbatim": "Place",
+              "marks": null
+            },
+            {
+              "id": "model-5",
+              "kind": "point",
+              "verbatim": "Promotion",
+              "marks": null
+            }
+          ],
+          "tariffModel": {
+            "kind": "questionTotal",
+            "notation": "Original 2018 marking scheme allocation."
+          },
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              32
+            ],
+            "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        },
+        "scope": "Supersedes only this card in the pending eight-guidance review; the other six proposed changes are unchanged."
+      }
+    }
+  ],
+  "filings": {
+    "lcvp-2018-cl-a8": [
+      [
+        "link-modules-common-audio-visual"
+      ],
+      "r2"
+    ],
+    "lcvp-2018-cl-a8-2": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2018-cl-b2i": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2018-cl-b2i-2": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2018-cl-c1c": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2018-cl-c1c-2": [
+      [
+        "link-modules-common-2-local-business-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2018-cl-c2a": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2018-cl-c2a-2": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2018-cl-c4c": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "r2"
+    ],
+    "lcvp-2018-cl-c4c-2": [
+      [
+        "link-modules-common-1-introduction-to-working-life"
+      ],
+      "r2"
+    ],
+    "lcvp-2018-cl-c2d": [
+      [
+        "link-modules-common-1-work-placement"
+      ],
+      "r2"
+    ],
+    "lcvp-2018-cl-c2d-2": [
+      [
+        "link-modules-common-1-career-investigation"
+      ],
+      "r2"
+    ],
+    "lcvp-2018-cl-c3b": [
+      [
+        "link-modules-common-2-local-voluntarycommunity-enterprises"
+      ],
+      "r2"
+    ],
+    "lcvp-2018-cl-c6d": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ],
+    "lcvp-2018-cl-c6c": [
+      [
+        "link-modules-common-2-an-enterprise-activity"
+      ],
+      "r2"
+    ]
+  },
+  "sourceBindings": [
+    {
+      "cardId": "lcvp-2018-cl-a8",
+      "beforeId": "lcvp-2018-cl-a8",
+      "year": 2018,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "8",
+      "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        8
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [
+        3
+      ],
+      "mapPaperPages": [
+        8
+      ],
+      "expectedSchemePages": [
+        5
+      ],
+      "mapSchemePages": [
+        5
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-audio-visual"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2018-cl-a8-2",
+      "beforeId": "lcvp-2018-cl-a8",
+      "year": 2018,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "8",
+      "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        8
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [
+        3
+      ],
+      "mapPaperPages": [
+        8
+      ],
+      "expectedSchemePages": [
+        5
+      ],
+      "mapSchemePages": [
+        5
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2018-cl-b2i",
+      "beforeId": "lcvp-2018-cl-b2i",
+      "year": 2018,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "10",
+      "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        11
+      ],
+      "separateSharedExtractPages": [
+        9
+      ],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        11
+      ],
+      "expectedSchemePages": [
+        6,
+        7
+      ],
+      "mapSchemePages": [
+        6,
+        7
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2018-cl-b2i-2",
+      "beforeId": "lcvp-2018-cl-b2i",
+      "year": 2018,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "10",
+      "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        11
+      ],
+      "separateSharedExtractPages": [
+        9
+      ],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        11
+      ],
+      "expectedSchemePages": [
+        6,
+        7
+      ],
+      "mapSchemePages": [
+        6,
+        7
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2018-cl-c1c",
+      "beforeId": "lcvp-2018-cl-c1c",
+      "year": 2018,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "12",
+      "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        17
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        16,
+        17,
+        18
+      ],
+      "expectedSchemePages": [
+        9,
+        10
+      ],
+      "mapSchemePages": [
+        9,
+        10,
+        11
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2018-cl-c1c-2",
+      "beforeId": "lcvp-2018-cl-c1c",
+      "year": 2018,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "12",
+      "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        17
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        16,
+        17,
+        18
+      ],
+      "expectedSchemePages": [
+        9,
+        10
+      ],
+      "mapSchemePages": [
+        9,
+        10,
+        11
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-business-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2018-cl-c2a",
+      "beforeId": "lcvp-2018-cl-c2a",
+      "year": 2018,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "13",
+      "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        19
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        19,
+        20,
+        21
+      ],
+      "expectedSchemePages": [
+        12
+      ],
+      "mapSchemePages": [
+        12,
+        13
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2018-cl-c2a-2",
+      "beforeId": "lcvp-2018-cl-c2a",
+      "year": 2018,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "13",
+      "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        19
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        19,
+        20,
+        21
+      ],
+      "expectedSchemePages": [
+        12
+      ],
+      "mapSchemePages": [
+        12,
+        13
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2018-cl-c2d",
+      "beforeId": "lcvp-2018-cl-c2d",
+      "year": 2018,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "13",
+      "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        21
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        19,
+        20,
+        21
+      ],
+      "expectedSchemePages": [
+        13
+      ],
+      "mapSchemePages": [
+        12,
+        13
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-work-placement"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2018-cl-c2d-2",
+      "beforeId": "lcvp-2018-cl-c2d",
+      "year": 2018,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "13",
+      "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        21
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        19,
+        20,
+        21
+      ],
+      "expectedSchemePages": [
+        13
+      ],
+      "mapSchemePages": [
+        12,
+        13
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-career-investigation"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2018-cl-c4c",
+      "beforeId": "lcvp-2018-cl-c4c",
+      "year": 2018,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "15",
+      "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        26
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        25,
+        26,
+        27
+      ],
+      "expectedSchemePages": [
+        15
+      ],
+      "mapSchemePages": [
+        15,
+        16
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-introduction-to-working-life"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2018-cl-c4c-2",
+      "beforeId": "lcvp-2018-cl-c4c",
+      "year": 2018,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "15",
+      "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        26
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        25,
+        26,
+        27
+      ],
+      "expectedSchemePages": [
+        15
+      ],
+      "mapSchemePages": [
+        15,
+        16
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-1-introduction-to-working-life"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2018-cl-c3b",
+      "beforeId": "lcvp-2018-cl-c3b",
+      "year": 2018,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "14",
+      "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        22
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        22,
+        23,
+        24
+      ],
+      "expectedSchemePages": [
+        13
+      ],
+      "mapSchemePages": [
+        13,
+        14
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-local-voluntarycommunity-enterprises"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2018-cl-c6d",
+      "beforeId": "lcvp-2018-cl-c6d",
+      "year": 2018,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "17",
+      "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        33
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        31,
+        32,
+        33
+      ],
+      "expectedSchemePages": [
+        19
+      ],
+      "mapSchemePages": [
+        18,
+        19
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-an-enterprise-activity"
+        ],
+        "r2"
+      ]
+    },
+    {
+      "cardId": "lcvp-2018-cl-c6c",
+      "beforeId": "lcvp-2018-cl-c6c",
+      "year": 2018,
+      "paperFileid": "LC462CLP000EV.pdf",
+      "n": "17",
+      "answerMap": "scripts/paper-trail/answers/2018/LC462CLP000EV.pdf.json",
+      "paperPages": [
+        32
+      ],
+      "separateSharedExtractPages": [],
+      "separateInstructionPages": [],
+      "mapPaperPages": [
+        31,
+        32,
+        33
+      ],
+      "expectedSchemePages": [
+        18
+      ],
+      "mapSchemePages": [
+        18,
+        19
+      ],
+      "literalQuestionFound": true,
+      "paperPageRangeCovered": true,
+      "schemePageRangeCovered": true,
+      "filing": [
+        [
+          "link-modules-common-2-an-enterprise-activity"
+        ],
+        "r2"
+      ]
+    }
+  ],
+  "appliedToApplication": false
+}

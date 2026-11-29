@@ -1,0 +1,111 @@
+{
+  "date": "2026-11-29",
+  "reader": "Codex",
+  "paperPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "auralPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schemePagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "writtenAsks": 24,
+  "listeningAsks": 18,
+  "totalAsks": 42,
+  "countsBySection": {
+    "IR1": 4,
+    "LA1": 1,
+    "IR2": 2,
+    "LA2": 1,
+    "MM": 1,
+    "SD": 1,
+    "CD": 12,
+    "SA": 1,
+    "EW": 1,
+    "L1": 5,
+    "L2": 4,
+    "L3": 4,
+    "L4": 5
+  },
+  "alreadyAnsweredExamples": [
+    {
+      "paperPage": 5,
+      "text": "The noun/adjective example is already supplied and cannot be used as an answer."
+    },
+    {
+      "paperPage": 10,
+      "text": "Interview questions 6, 7 and 10 are complete; the ten missing words occur across the other question lines."
+    }
+  ],
+  "changesToReplay": [
+    "ru-2013-ol-ir1-iii",
+    "ru-2013-ol-la1",
+    "ru-2013-ol-sa",
+    "ru-2013-ol-ew"
+  ],
+  "approval": "scripts/markbank/authoring/reviews/russian-after-release-20261119/approval.json",
+  "findings": [
+    "IR1(i): scheme PDF page 4 discounts the handwriting column because most candidates misunderstood it. It accepts English/either-language translations in either column, two marks each for eight entries. Preserve that printed exception and sixteen-mark total.",
+    "Booking form IR1(iii): paper page 4 asks for invented booking details, eight fields; scheme PDF page 5 gives one mark per line but repeats labels without completed answers. Use the exact approved missing-answer notice.",
+    "Language awareness 1: scheme PDF page 5 gives two marks per noun phrase (one for an appropriate noun or adjective) and accepts correct phrases not in the passage. It prints only the original example and blank response lines, so use the approved notice.",
+    "Short answers scheme PDF pages 9–10 and extended writing pages 11–12 supply rubrics and prompts without model answer content; both use the approved notice.",
+    "Structuring discourse scheme PDF page 7 explicitly gives two marks per missing word and alternatives for row 3 (Какая/Кто). Preserve those marks and exclude completed questions from the answer targets.",
+    "Listening pages 13–14 give five marks per correct point; sections II Q2(ii) and III Q4 require two points each. Eighteen printed asks account for twenty scoring points."
+  ],
+  "sources": {
+    "paper": {
+      "pages": 20,
+      "sha256": "48a29fa96259ea535913e07fde760949d91f854dacb10ae8a90cdb0eb9b18a07"
+    },
+    "aural": {
+      "pages": 8,
+      "sha256": "3aa28cebff239c2f82bdbf2d82e085112eaf1b8d514d0931e1d1bd37b8d79de2"
+    },
+    "scheme": {
+      "pages": 16,
+      "sha256": "0aafd6dfe0224a50fd53f45934ebb0e32e9241b05ba51c2854e8b712a792a0be"
+    }
+  }
+}

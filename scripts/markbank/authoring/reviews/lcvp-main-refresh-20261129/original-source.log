@@ -1,0 +1,383 @@
+{
+  "year": 2014,
+  "sitting": "main",
+  "sourceHashes": "verified",
+  "sourcePages": [
+    32,
+    2,
+    16
+  ],
+  "manualLeaves": 39,
+  "rawLeaves": 39,
+  "rawCapturedTariffSum": 44,
+  "rawTariffLimitation": "Older after-answer-space/continuation layout; independent original ledger governs 210 offered marks.",
+  "tasks": 45,
+  "paperAsks": 45,
+  "marks": 210,
+  "candidateWrittenMarks": 160,
+  "pricedMarks": 210,
+  "heldWholeTaskMarks": 0,
+  "continuityFlags": [],
+  "originalMarkBankCards": 0,
+  "previousAuthoredCards": 518,
+  "originalAtlasIdentities": 17,
+  "originalRuntimeIdentities": 17,
+  "caseBookletMatchesPaper": false,
+  "caseBookletDifference": "Exactly the two commas bracketing representing the local community in the main paper; main-paper punctuation retained.",
+  "authoredSubsetSha256": "72d45c4008ff2e3149b425a0d175a8ad76c1366b36ccedc732c2bcd66dff2634",
+  "wordingAlignment": [
+    {
+      "key": [
+        "A",
+        1,
+        null,
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "A",
+        2,
+        null,
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "A",
+        3,
+        null,
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "A",
+        4,
+        null,
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "A",
+        5,
+        null,
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "A",
+        6,
+        null,
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "A",
+        7,
+        null,
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "A",
+        8,
+        null,
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "B",
+        1,
+        null,
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "B",
+        2,
+        null,
+        "i"
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "B",
+        2,
+        null,
+        "ii"
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "B",
+        3,
+        null,
+        "i"
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "B",
+        3,
+        null,
+        "ii"
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        1,
+        "a",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        1,
+        "b",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        1,
+        "c",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        1,
+        "d",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        2,
+        "b",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        2,
+        "c",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        2,
+        "d",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        3,
+        "a",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        3,
+        "b",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        3,
+        "c",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        3,
+        "d",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        4,
+        "a",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        4,
+        "b",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        4,
+        "c",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        4,
+        "d",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        5,
+        "a",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        5,
+        "b",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        6,
+        "a",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        6,
+        "b",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        6,
+        "c",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        6,
+        "d",
+        null
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        5,
+        "c",
+        "i"
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        5,
+        "c",
+        "ii"
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        5,
+        "d",
+        "i"
+      ],
+      "wordingRecall": 1.0
+    },
+    {
+      "key": [
+        "C",
+        5,
+        "d",
+        "ii"
+      ],
+      "wordingRecall": 1.0
+    }
+  ],
+  "originalVideo": "Official MP4 listing/headers/prefix verified; no full-file hash or playback claim",
+  "scope": "All 50 original pages independently reviewed first. All 45 separately marked asks/full models retained; nine whole and three partial no-answer notices; 39 original printed leaf labels. Source-bound paired table, complete case/chart, compulsory agenda item, required SWOT categories and explanation conditions checked."
+}

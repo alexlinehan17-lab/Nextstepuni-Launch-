@@ -1,0 +1,550 @@
+{
+  "at": "2026-11-20T00:55:40.356078+00:00",
+  "main": "749f2609bfe556888c4a36bf698e5fc199e6b103",
+  "authoredSha256": "fffce0f1e7d347efc6835510377b27cfdc11105d540e8bd416e9556b79ae460f",
+  "scope": "10 independently counted June sittings only; not a whole-subject completion report.",
+  "sourceAsks": 475,
+  "liveSeparateCardsWithPrintedMarks": 387,
+  "asksStillNeedingSeparateCards": 88,
+  "sittings": [
+    {
+      "year": 2015,
+      "sourceAsks": 47,
+      "liveSeparateCardsWithPrintedMarks": 39,
+      "asksStillNeedingSeparateCards": 8,
+      "liveSittingCards": 43,
+      "combinedPrintedLeaves": [
+        {
+          "printedLeaf": "A3",
+          "existingId": "lcvp-2015-cl-a3",
+          "asks": 2,
+          "marks": [
+            1,
+            2
+          ]
+        },
+        {
+          "printedLeaf": "A7",
+          "existingId": "lcvp-2015-cl-a7",
+          "asks": 2,
+          "marks": [
+            2,
+            4
+          ]
+        },
+        {
+          "printedLeaf": "C1(a)",
+          "existingId": "lcvp-2015-cl-c1a",
+          "asks": 2,
+          "marks": [
+            2,
+            2
+          ]
+        },
+        {
+          "printedLeaf": "C5(c)",
+          "existingId": "lcvp-2015-cl-c5c",
+          "asks": 2,
+          "marks": [
+            2,
+            4
+          ]
+        }
+      ],
+      "missingSeparateCardIds": [
+        "lcvp-2015-cl-a3",
+        "lcvp-2015-cl-a3-2",
+        "lcvp-2015-cl-a7",
+        "lcvp-2015-cl-a7-2",
+        "lcvp-2015-cl-c1a",
+        "lcvp-2015-cl-c1a-2",
+        "lcvp-2015-cl-c5c",
+        "lcvp-2015-cl-c5c-2"
+      ]
+    },
+    {
+      "year": 2016,
+      "sourceAsks": 44,
+      "liveSeparateCardsWithPrintedMarks": 35,
+      "asksStillNeedingSeparateCards": 9,
+      "liveSittingCards": 39,
+      "combinedPrintedLeaves": [
+        {
+          "printedLeaf": "B3(b)",
+          "existingId": "lcvp-2016-cl-b3b",
+          "asks": 2,
+          "marks": [
+            1,
+            5
+          ]
+        },
+        {
+          "printedLeaf": "C4(d)",
+          "existingId": "lcvp-2016-cl-c4d",
+          "asks": 3,
+          "marks": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "printedLeaf": "C6(a)",
+          "existingId": "lcvp-2016-cl-c6a",
+          "asks": 2,
+          "marks": [
+            1,
+            3
+          ]
+        }
+      ],
+      "missingSeparateCardIds": [
+        "lcvp-2016-cl-b2a",
+        "lcvp-2016-cl-b2aii",
+        "lcvp-2016-cl-b3b",
+        "lcvp-2016-cl-b3b-2",
+        "lcvp-2016-cl-c4d",
+        "lcvp-2016-cl-c4d-2",
+        "lcvp-2016-cl-c4d-3",
+        "lcvp-2016-cl-c6a",
+        "lcvp-2016-cl-c6a-2"
+      ]
+    },
+    {
+      "year": 2017,
+      "sourceAsks": 43,
+      "liveSeparateCardsWithPrintedMarks": 33,
+      "asksStillNeedingSeparateCards": 10,
+      "liveSittingCards": 38,
+      "combinedPrintedLeaves": [
+        {
+          "printedLeaf": "A5",
+          "existingId": "lcvp-2017-cl-a5",
+          "asks": 2,
+          "marks": [
+            1,
+            3
+          ]
+        },
+        {
+          "printedLeaf": "C1(a)",
+          "existingId": "lcvp-2017-cl-c1a",
+          "asks": 2,
+          "marks": [
+            2,
+            2
+          ]
+        },
+        {
+          "printedLeaf": "C1(b)",
+          "existingId": "lcvp-2017-cl-c1b",
+          "asks": 2,
+          "marks": [
+            2,
+            2
+          ]
+        },
+        {
+          "printedLeaf": "C3(a)",
+          "existingId": "lcvp-2017-cl-c3a",
+          "asks": 2,
+          "marks": [
+            1,
+            2
+          ]
+        },
+        {
+          "printedLeaf": "C4(a)",
+          "existingId": "lcvp-2017-cl-c4a",
+          "asks": 2,
+          "marks": [
+            1,
+            2
+          ]
+        }
+      ],
+      "missingSeparateCardIds": [
+        "lcvp-2017-cl-a5",
+        "lcvp-2017-cl-a5-2",
+        "lcvp-2017-cl-c1a",
+        "lcvp-2017-cl-c1a-2",
+        "lcvp-2017-cl-c1b",
+        "lcvp-2017-cl-c1b-2",
+        "lcvp-2017-cl-c3a",
+        "lcvp-2017-cl-c3a-2",
+        "lcvp-2017-cl-c4a",
+        "lcvp-2017-cl-c4a-2"
+      ]
+    },
+    {
+      "year": 2018,
+      "sourceAsks": 48,
+      "liveSeparateCardsWithPrintedMarks": 33,
+      "asksStillNeedingSeparateCards": 15,
+      "liveSittingCards": 40,
+      "combinedPrintedLeaves": [
+        {
+          "printedLeaf": "A8",
+          "existingId": "lcvp-2018-cl-a8",
+          "asks": 2,
+          "marks": [
+            2,
+            4
+          ]
+        },
+        {
+          "printedLeaf": "B2(i)",
+          "existingId": "lcvp-2018-cl-b2i",
+          "asks": 2,
+          "marks": [
+            4,
+            4
+          ]
+        },
+        {
+          "printedLeaf": "C1(c)",
+          "existingId": "lcvp-2018-cl-c1c",
+          "asks": 2,
+          "marks": [
+            2,
+            6
+          ]
+        },
+        {
+          "printedLeaf": "C1(d)",
+          "existingId": "lcvp-2018-cl-c1d",
+          "asks": 3,
+          "marks": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "printedLeaf": "C2(a)",
+          "existingId": "lcvp-2018-cl-c2a",
+          "asks": 2,
+          "marks": [
+            1,
+            2
+          ]
+        },
+        {
+          "printedLeaf": "C2(d)",
+          "existingId": "lcvp-2018-cl-c2d",
+          "asks": 2,
+          "marks": [
+            4,
+            4
+          ]
+        },
+        {
+          "printedLeaf": "C4(c)",
+          "existingId": "lcvp-2018-cl-c4c",
+          "asks": 2,
+          "marks": [
+            3,
+            3
+          ]
+        }
+      ],
+      "missingSeparateCardIds": [
+        "lcvp-2018-cl-a8",
+        "lcvp-2018-cl-a8-2",
+        "lcvp-2018-cl-b2i",
+        "lcvp-2018-cl-b2i-2",
+        "lcvp-2018-cl-c1c",
+        "lcvp-2018-cl-c1c-2",
+        "lcvp-2018-cl-c1d",
+        "lcvp-2018-cl-c1d-2",
+        "lcvp-2018-cl-c1d-3",
+        "lcvp-2018-cl-c2a",
+        "lcvp-2018-cl-c2a-2",
+        "lcvp-2018-cl-c2d",
+        "lcvp-2018-cl-c2d-2",
+        "lcvp-2018-cl-c4c",
+        "lcvp-2018-cl-c4c-2"
+      ]
+    },
+    {
+      "year": 2019,
+      "sourceAsks": 49,
+      "liveSeparateCardsWithPrintedMarks": 41,
+      "asksStillNeedingSeparateCards": 8,
+      "liveSittingCards": 45,
+      "combinedPrintedLeaves": [
+        {
+          "printedLeaf": "B3(i)",
+          "existingId": "lcvp-2019-cl-b3i",
+          "asks": 2,
+          "marks": [
+            1,
+            2
+          ]
+        },
+        {
+          "printedLeaf": "C1(a)",
+          "existingId": "lcvp-2019-cl-c1a",
+          "asks": 2,
+          "marks": [
+            1,
+            3
+          ]
+        },
+        {
+          "printedLeaf": "C4(a)",
+          "existingId": "lcvp-2019-cl-c4a",
+          "asks": 2,
+          "marks": [
+            1,
+            2
+          ]
+        },
+        {
+          "printedLeaf": "C5(d)",
+          "existingId": "lcvp-2019-cl-c5d",
+          "asks": 2,
+          "marks": [
+            3,
+            3
+          ]
+        }
+      ],
+      "missingSeparateCardIds": [
+        "lcvp-2019-cl-b3i",
+        "lcvp-2019-cl-b3i-2",
+        "lcvp-2019-cl-c1a",
+        "lcvp-2019-cl-c1a-2",
+        "lcvp-2019-cl-c4a",
+        "lcvp-2019-cl-c4a-2",
+        "lcvp-2019-cl-c5d",
+        "lcvp-2019-cl-c5d-2"
+      ]
+    },
+    {
+      "year": 2020,
+      "sourceAsks": 47,
+      "liveSeparateCardsWithPrintedMarks": 45,
+      "asksStillNeedingSeparateCards": 2,
+      "liveSittingCards": 46,
+      "combinedPrintedLeaves": [
+        {
+          "printedLeaf": "C4(a)(i)",
+          "existingId": "lcvp-2020-cl-c4ai",
+          "asks": 2,
+          "marks": [
+            1,
+            1
+          ]
+        }
+      ],
+      "missingSeparateCardIds": [
+        "lcvp-2020-cl-c4ai",
+        "lcvp-2020-cl-c4ai-2"
+      ]
+    },
+    {
+      "year": 2021,
+      "sourceAsks": 49,
+      "liveSeparateCardsWithPrintedMarks": 41,
+      "asksStillNeedingSeparateCards": 8,
+      "liveSittingCards": 45,
+      "combinedPrintedLeaves": [
+        {
+          "printedLeaf": "A6(i)",
+          "existingId": "lcvp-2021-cl-a6i",
+          "asks": 2,
+          "marks": [
+            2,
+            2
+          ]
+        },
+        {
+          "printedLeaf": "B3(i)",
+          "existingId": "lcvp-2021-cl-b3i",
+          "asks": 2,
+          "marks": [
+            2,
+            2
+          ]
+        },
+        {
+          "printedLeaf": "C3(b)",
+          "existingId": "lcvp-2021-cl-c3b",
+          "asks": 2,
+          "marks": [
+            2,
+            2
+          ]
+        }
+      ],
+      "missingSeparateCardIds": [
+        "lcvp-2021-cl-a6i",
+        "lcvp-2021-cl-a6i-2",
+        "lcvp-2021-cl-b3i",
+        "lcvp-2021-cl-b3i-2",
+        "lcvp-2021-cl-c2a",
+        "lcvp-2021-cl-c2aii",
+        "lcvp-2021-cl-c3b",
+        "lcvp-2021-cl-c3b-2"
+      ]
+    },
+    {
+      "year": 2022,
+      "sourceAsks": 49,
+      "liveSeparateCardsWithPrintedMarks": 41,
+      "asksStillNeedingSeparateCards": 8,
+      "liveSittingCards": 45,
+      "combinedPrintedLeaves": [
+        {
+          "printedLeaf": "B2(i)",
+          "existingId": "lcvp-2022-cl-b2i",
+          "asks": 2,
+          "marks": [
+            1,
+            1
+          ]
+        },
+        {
+          "printedLeaf": "C5(d)",
+          "existingId": "lcvp-2022-cl-c5d",
+          "asks": 2,
+          "marks": [
+            6,
+            3
+          ]
+        },
+        {
+          "printedLeaf": "C7(c)",
+          "existingId": "lcvp-2022-cl-c7c",
+          "asks": 2,
+          "marks": [
+            4,
+            4
+          ]
+        }
+      ],
+      "missingSeparateCardIds": [
+        "lcvp-2022-cl-b2i",
+        "lcvp-2022-cl-b2i-2",
+        "lcvp-2022-cl-c2a",
+        "lcvp-2022-cl-c2aii",
+        "lcvp-2022-cl-c5d",
+        "lcvp-2022-cl-c5d-2",
+        "lcvp-2022-cl-c7c",
+        "lcvp-2022-cl-c7c-2"
+      ]
+    },
+    {
+      "year": 2024,
+      "sourceAsks": 52,
+      "liveSeparateCardsWithPrintedMarks": 38,
+      "asksStillNeedingSeparateCards": 14,
+      "liveSittingCards": 45,
+      "combinedPrintedLeaves": [
+        {
+          "printedLeaf": "B3(iii)",
+          "existingId": "lcvp-2024-cl-b3iii",
+          "asks": 2,
+          "marks": [
+            1,
+            3
+          ]
+        },
+        {
+          "printedLeaf": "C1(b)(i)",
+          "existingId": "lcvp-2024-cl-c1bi",
+          "asks": 2,
+          "marks": [
+            1,
+            3
+          ]
+        },
+        {
+          "printedLeaf": "C2(d)",
+          "existingId": "lcvp-2024-cl-c2d",
+          "asks": 2,
+          "marks": [
+            6,
+            3
+          ]
+        },
+        {
+          "printedLeaf": "C3(d)",
+          "existingId": "lcvp-2024-cl-c3d",
+          "asks": 2,
+          "marks": [
+            3,
+            6
+          ]
+        },
+        {
+          "printedLeaf": "C5(c)",
+          "existingId": "lcvp-2024-cl-c5c",
+          "asks": 2,
+          "marks": [
+            3,
+            3
+          ]
+        }
+      ],
+      "missingSeparateCardIds": [
+        "lcvp-2024-cl-b3iii",
+        "lcvp-2024-cl-b3iii-2",
+        "lcvp-2024-cl-c1bi",
+        "lcvp-2024-cl-c1bi-2",
+        "lcvp-2024-cl-c2a",
+        "lcvp-2024-cl-c2aii",
+        "lcvp-2024-cl-c2d",
+        "lcvp-2024-cl-c2d-2",
+        "lcvp-2024-cl-c3d",
+        "lcvp-2024-cl-c3d-2",
+        "lcvp-2024-cl-c5c",
+        "lcvp-2024-cl-c5c-2",
+        "lcvp-2024-cl-c7ai",
+        "lcvp-2024-cl-c7aii"
+      ]
+    },
+    {
+      "year": 2026,
+      "sourceAsks": 47,
+      "liveSeparateCardsWithPrintedMarks": 41,
+      "asksStillNeedingSeparateCards": 6,
+      "liveSittingCards": 44,
+      "combinedPrintedLeaves": [
+        {
+          "printedLeaf": "C2(c)",
+          "existingId": "lcvp-2026-cl-c2c",
+          "asks": 2,
+          "marks": [
+            3,
+            6
+          ]
+        },
+        {
+          "printedLeaf": "C5(c)",
+          "existingId": "lcvp-2026-cl-c5c",
+          "asks": 2,
+          "marks": [
+            3,
+            6
+          ]
+        }
+      ],
+      "missingSeparateCardIds": [
+        "lcvp-2026-cl-c2c",
+        "lcvp-2026-cl-c2c-2",
+        "lcvp-2026-cl-c5a",
+        "lcvp-2026-cl-c5aii",
+        "lcvp-2026-cl-c5c",
+        "lcvp-2026-cl-c5c-2"
+      ]
+    }
+  ],
+  "limitations": [
+    "The denominator is built only from frozen source readings, before card matching.",
+    "Separate-card presence does not certify exact content, R4 archive evidence, audio, topics or production behaviour.",
+    "Other years and deferred sittings are outside this report.",
+    "No application or shared-census change is applied."
+  ]
+}

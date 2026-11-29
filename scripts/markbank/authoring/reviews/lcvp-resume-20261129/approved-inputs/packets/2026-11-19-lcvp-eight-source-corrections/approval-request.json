@@ -1,0 +1,20 @@
+{
+  "at": "2026-11-19T22:50:40.339865+00:00",
+  "status": "Awaiting Alex response; no change applied",
+  "question": "Approve eight Link Modules corrections: seven cards split into14asks and one fixed no-answer correction, same37marks, existing identities/internal topics preserved.",
+  "proposalSha256": "a4be6d933226911f52cf0b0c2df6c46d41c7e634ae5a2f1ddf39e9acc033289d",
+  "cardsSha256": "966251fdb25e3144cbd93f13c802d8d00a245433a788d71c132fd808fbefa728",
+  "review": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-eight-source-corrections/review.html",
+  "backup": {
+    "id": "1E6Bb9Q8m6BtrNc8FAGsgBkRw6GJYnbXi",
+    "size": 42670080,
+    "sha256": "07b35f02aba6739b751fae017c7b7ecf44a005ff5f729d2d965e1cc71614f9a8",
+    "metadataVerified": true
+  },
+  "pending": [
+    "Fresh archive checking",
+    "Current-main preservation comparison",
+    "New ask source-range checks",
+    "Application checks"
+  ]
+}

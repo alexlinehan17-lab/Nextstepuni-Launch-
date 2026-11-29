@@ -1,0 +1,39 @@
+{
+  "reviewedAt": "2026-11-29T17:23:27.235998+00:00",
+  "contactsInspected": [
+    "changed-desktop-dark-answer-01.jpg",
+    "changed-desktop-dark-question-01.jpg",
+    "changed-desktop-light-answer-01.jpg",
+    "changed-desktop-light-question-01.jpg",
+    "original-sources-01.jpg",
+    "phone-dark-answer-01.jpg",
+    "phone-dark-question-01.jpg",
+    "phone-light-answer-01.jpg",
+    "phone-light-question-01.jpg"
+  ],
+  "all9Inspected": true,
+  "manualScoringScenariosPassed": 16,
+  "findings": [
+    "Full printed prompts and source controls remain visible; no horizontal overflow.",
+    "Manual full marks and individual component/criterion reductions match the candidate.",
+    "Practice scope appears once on each of the four updated whole-answer notices.",
+    "The unchanged shared UI still renders partial missing-answer notices as selectable 0m rows; the separate Select all failure remains open."
+  ],
+  "notClaimed": [
+    "Final filings or Atlas links for new IDs",
+    "Recording playback",
+    "Physical-device review",
+    "Release or complete UI acceptance"
+  ],
+  "contactSha256": {
+    "changed-desktop-dark-answer-01.jpg": "98e65c553fbd39f28d4f097c0b61739fb09840d30f4f6bfa255d9b0c6778d67f",
+    "changed-desktop-dark-question-01.jpg": "0bb53512ce04d1aa25b03eb89b02d89d850203cea9e3def7ba1bbc0105947251",
+    "changed-desktop-light-answer-01.jpg": "653baadf7edaf8a7633f8d404472251e4378e8d9b3f3b0e60bd4edbae07fb434",
+    "changed-desktop-light-question-01.jpg": "830ad8fd8c5fe474b78c855863ab4bf7066e48562ec4c33627667c325fb3805b",
+    "original-sources-01.jpg": "5117cca3b4df2adb968c40bb18de6752c4c48292607e2301860427a5dbdd92f8",
+    "phone-dark-answer-01.jpg": "ac15b161fbba99417812e8e7a23a66d6daf757f7e69fdd0a7078aba5178e64a7",
+    "phone-dark-question-01.jpg": "0e24e1db630c1836a9b41dee3b065f4a94e3b15f2b0a72e4ff5bd7d6c51bce2a",
+    "phone-light-answer-01.jpg": "8a7a1a57cfe4f8c4cbabb4bfa73eb9c22a71261a4a9f82d95adc92de0a6a5320",
+    "phone-light-question-01.jpg": "5bf121fc27af200618d0ad69c943fc0eda43e84f029543d4c55a86566b5ceea8"
+  }
+}
