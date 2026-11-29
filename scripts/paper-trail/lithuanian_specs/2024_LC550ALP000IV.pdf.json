@@ -1,0 +1,52 @@
+{
+ "year": 2024,
+ "paperFileid": "LC550ALP000IV.pdf",
+ "schemeFileid": "LC550ALP000IV.pdf",
+ "questions": [
+  {
+   "label": "Léamhthuiscint 1",
+   "paperPage": 4,
+   "paperY": 0.1464,
+   "schemeStartPage": 4,
+   "schemeStartY": 0.1286,
+   "schemeEndPage": 6,
+   "schemeEndY": 0.3779
+  },
+  {
+   "label": "Léamhthuiscint 2",
+   "paperPage": 7,
+   "paperY": 0.0702,
+   "schemeStartPage": 6,
+   "schemeStartY": 0.3779,
+   "schemeEndPage": 8,
+   "schemeEndY": 1.0
+  },
+  {
+   "label": "Ceist 3",
+   "paperPage": 10,
+   "paperY": 0.1212,
+   "schemeStartPage": 9,
+   "schemeStartY": 0.0657,
+   "schemeEndPage": 10,
+   "schemeEndY": 1.0
+  },
+  {
+   "label": "Ceist 4",
+   "paperPage": 13,
+   "paperY": 0.0702,
+   "schemeStartPage": 9,
+   "schemeStartY": 0.0657,
+   "schemeEndPage": 10,
+   "schemeEndY": 1.0
+  },
+  {
+   "label": "Ceist 5",
+   "paperPage": 16,
+   "paperY": 0.0702,
+   "schemeStartPage": 9,
+   "schemeStartY": 0.0657,
+   "schemeEndPage": 10,
+   "schemeEndY": 1.0
+  }
+ ]
+}
