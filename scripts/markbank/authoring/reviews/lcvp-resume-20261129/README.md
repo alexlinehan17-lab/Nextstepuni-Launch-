@@ -1,0 +1,7 @@
+# Link Modules source recounts, 29 November 2026
+
+Source-only preparation while Russian batch #434 and the main merge queue await the coordinator. No application cards, filings or generated model are changed here. PR #386 still authors only 2014; these records prepare later sittings.
+
+2013 Common: 41 asks counted from 38 printed leaves, with 210 marks offered across all choices. All 32 paper pages, two case-study pages and 20 scheme pages were read. Seven contact sheets were inspected, including the chart, separately marked tasks and financial/email layouts. The draft at `8166f87df` contains 41 matching asks; 35 filings are prepared and six still need method evidence. The sample email is printed answer content. The audiovisual file is identified in the saved media inventory; no recording was downloaded and no current playback claim is made.
+
+The full subject denominator is not yet recounted. Remaining preparation: 2012, 2011, 2010, 2022 deferred and 2023 deferred, followed by the approved 2015–2026 corrections. Russian remains the first release priority. See each JSON record for source hashes, exact counts and limits.
