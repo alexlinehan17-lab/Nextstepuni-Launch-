@@ -9,3 +9,5 @@ The final coordinator packet says: “A single ‘identify and explain N’ or �
 Before authoring, combine each saved three-mark pair into one six-mark card with the full printed question and all scheme guidance. Keep the main draft ID and concept ID, check both against live main before any mutation, and omit the unused new split ID. Preserve the evidence and the scheme’s missing-answer notice for the unsupplied explanations in C1(b). No live identity or marks change is authorised here.
 
 The reading JSON retains all 47 draft asks separately from the corrected list of 45 source asks. The ten contact sheets show the question layouts, marking components, other six genuine splits, source table and questionnaire.
+
+The corrected 45-card input and filing additions are now preserved in `2011-corrected-inputs/`. The actual current-main builder builds all 45 with zero dropped, retaining 210 marks and all answer content. This isolated check changes no application card; browser, Atlas and full-sitting checks still precede release.

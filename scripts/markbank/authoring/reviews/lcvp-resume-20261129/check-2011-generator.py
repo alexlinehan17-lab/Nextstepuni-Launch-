@@ -1,0 +1,121 @@
+"""Run the unchanged current-main builder on the corrected 45-ask fixture.
+
+Must run through tools/heavy.sh. A child OS sandbox confines writes to scratch
+and denies network access. This is selected-fixture evidence, not release QA.
+"""
+from pathlib import Path
+from datetime import datetime, timezone
+import argparse
+import hashlib
+import json
+import os
+import re
+import shutil
+import subprocess
+import traceback
+
+parser = argparse.ArgumentParser()
+parser.add_argument('--plans', type=Path, required=True)
+args = parser.parse_args()
+repo = Path.cwd()
+here = Path(__file__).resolve().parent
+out = here / '2011-corrected-inputs'
+git = lambda *a: subprocess.check_output(['git', *a], cwd=repo)
+sha = lambda value: hashlib.sha256(value).hexdigest()
+lock = Path('/private/tmp/claude-501/nsu-heavy.lock/pid')
+assert lock.exists(), 'Use tools/heavy.sh'
+holder = int(lock.read_text())
+ancestors = []
+pid = os.getppid()
+while pid > 1:
+    ancestors.append(pid)
+    pid = int(subprocess.check_output(['ps', '-o', 'ppid=', '-p', str(pid)]))
+assert holder in ancestors, 'Shared heavy slot not held by this process chain'
+assert shutil.disk_usage(repo).free >= 10 * 1024**3
+assert 'AC Power' in subprocess.check_output(['pmset', '-g', 'batt'], text=True)
+pin = git('rev-parse', 'origin/main').decode().strip()
+run_name = datetime.now(timezone.utc).strftime('2011-generator-%Y%m%dT%H%M%SZ')
+scratch = repo / 'tmp/lcvp-release-review' / run_name
+scratch.mkdir(parents=True)
+inputs = {}
+inventory = json.loads((args.plans / 'REVIEW/2026-11-20-lcvp-june-builder-recovery/june-generator-input-inventory.json').read_text())
+for entry in inventory['files']:
+    rel = Path(entry['path'])
+    data = Path(entry['sourcePath']).read_bytes() if 'sourcePath' in entry else git('show', pin + ':' + str(rel))
+    if 'sourcePath' in entry:
+        assert sha(data) == entry['sha256']
+    path = scratch / rel
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(data)
+    inputs[str(rel)] = {'sha256': sha(data), 'source': entry.get('sourcePath', pin + ':' + str(rel))}
+fixture = out / 'candidate-45.json'
+fixture_bytes = fixture.read_bytes()
+cards = json.loads(fixture_bytes)
+assert len(cards) == 45 and sum(c['totalMarks'] for c in cards) == 210
+(scratch / 'candidate.json').write_bytes(fixture_bytes)
+inputs['candidate.json'] = {'sha256': sha(fixture_bytes), 'source': str(fixture)}
+(scratch / 'components/MarkBank/cards/lcvp').mkdir(parents=True, exist_ok=True)
+profile = '(version 1) (allow default) (deny network*) (deny file-write*) (allow file-write* (subpath ' + json.dumps(str(scratch)) + '))'
+node = shutil.which('node')
+assert node and Path('/usr/bin/sandbox-exec').is_file()
+env = {**os.environ, 'GIT_OPTIONAL_LOCKS': '0'}
+report = {'checkedAt': datetime.now(timezone.utc).isoformat(), 'mainPin': pin, 'fixtureSha256': sha(fixture_bytes), 'inputs': inputs, 'success': False, 'scope': 'Actual current-main builder on 45 selected corrected 2011 asks; no full deck, filings, Atlas, browser or release claim.'}
+try:
+    result = subprocess.run(['/usr/bin/sandbox-exec', '-p', profile, node, 'scripts/markbank/build-deck.mjs', 'candidate.json'], cwd=scratch, env=env, capture_output=True, timeout=180)
+    (out / 'generator.stdout.log').write_bytes(result.stdout)
+    (out / 'generator.stderr.log').write_bytes(result.stderr)
+    report['generatorExit'] = result.returncode
+    log = result.stderr.decode()
+    assert result.returncode == 0, 'Generator exited unsuccessfully'
+    assert 'built 45 cards, dropped 0' in log, log
+    assert not any(text in log for text in ['DROPPED ', 'CORRECTED ', 'REPAIRED ', 'OVER CAP ', 'no paper in the Paper Trail index']), log
+    module = scratch / 'components/MarkBank/cards/lcvp/common.ts'
+    js = "const fs=require('node:fs'),vm=require('node:vm'),m=require('node:module');const code=m.stripTypeScriptTypes(fs.readFileSync(process.argv[1],'utf8'),{mode:'strip'}).replace('export const CARDS','const CARDS');process.stdout.write(vm.runInNewContext(code+'\\nJSON.stringify(CARDS)',Object.create(null),{timeout:3000}));"
+    parsed = subprocess.run(['/usr/bin/sandbox-exec', '-p', profile, node, '-e', js, str(module)], cwd=scratch, env=env, capture_output=True, timeout=30)
+    assert parsed.returncode == 0, parsed.stderr.decode()
+    generated = json.loads(parsed.stdout)
+    assert len(generated) == 45 and sum(c['totalMarks'] for c in generated) == 210
+    by = {c['id']: c for c in generated}
+    omissions = []
+    def without_empty_notes(value):
+        if isinstance(value, dict):
+            return {k: without_empty_notes(v) for k, v in value.items() if not (k == 'contextNote' and v == '')}
+        if isinstance(value, list):
+            return [without_empty_notes(v) for v in value]
+        return value
+    for card in cards:
+        runtime = by[card['id']]
+        for key, value in card.items():
+            if key in ['figureKey', 'labelKey']:
+                assert not value
+                continue
+            if value in ['', []] and key in ['stem', 'additionalTopicIds'] and key not in runtime:
+                omissions.append({'id': card['id'], 'field': key, 'reason': 'Existing serializer omits empty optional field'})
+                continue
+            assert key in runtime and without_empty_notes(runtime[key]) == without_empty_notes(value), (card['id'], key)
+            if runtime[key] != value:
+                omissions.append({'id': card['id'], 'field': key, 'reason': 'Existing serializer omits empty contextNote only'})
+        assert runtime['paperFileid'] == 'LC462CLP000EV' and runtime['schemeCitation']
+    (out / 'generated-45.json').write_text(json.dumps(generated, ensure_ascii=False, indent=2) + '\n')
+    writes = []
+    for path in scratch.rglob('*'):
+        if not path.is_file():
+            continue
+        rel = str(path.relative_to(scratch))
+        if rel not in inputs or sha(path.read_bytes()) != inputs[rel]['sha256']:
+            writes.append(rel)
+    assert set(writes) == {'components/MarkBank/cards/lcvp/common.ts', 'components/MarkBank/cards/sizes.json'}, writes
+    old_sizes = json.loads(git('show', pin + ':components/MarkBank/cards/sizes.json'))
+    new_sizes = json.loads((scratch / 'components/MarkBank/cards/sizes.json').read_text())
+    assert {k: v for k, v in old_sizes.items() if k != 'lcvp'} == {k: v for k, v in new_sizes.items() if k != 'lcvp'}
+    assert new_sizes['lcvp'] == {'common': 45}
+    assert fixture.read_bytes() == fixture_bytes
+    report.update(success=True, built=45, dropped=0, offeredMarks=210, authoredFieldsPreserved=True, emptyOptionalOmissions=omissions, scratchWrites=writes, applicationWritesPreventedBySandbox=True)
+except BaseException as error:
+    report['failure'] = repr(error)
+    report['traceback'] = traceback.format_exc()
+finally:
+    report['scratch'] = str(scratch)
+    (out / 'generator-result.json').write_text(json.dumps(report, indent=2) + '\n')
+print(json.dumps({key: report.get(key) for key in ['success', 'mainPin', 'built', 'dropped', 'failure']}))
+assert report['success'], 'Inspect generator-result.json before retrying'
