@@ -881,7 +881,7 @@
         }
       ],
       "questionText": "Write down a value of x for which h(x) = 50.",
-      "stem": "h(x) = x² + 1 for real x.",
+      "stem": "Let h(x) = x² + 1, where x ∈ ℝ.",
       "markingNote": "Either 7 or −7 is valid. This is an open request to find a value, with no printed answer-choice pool; retain one task and show both accepted values."
     },
     {
@@ -930,7 +930,7 @@
         }
       ],
       "questionText": "Copy and complete the table.",
-      "stem": "g(x) = 1/(x − 2), where x is real and x ≠ 2. The original partially completed table is retained.",
+      "stem": "Let g(x) = 1/(x − 2), where x ∈ ℝ and x ≠ 2.",
       "markingNote": "All five blank cells are required. Without work, one correct earns 3; two or three earn 4; four earn 7; five earn 10. Supplied values are context, not extra tasks."
     },
     {
@@ -960,7 +960,7 @@
         }
       ],
       "questionText": "Draw the graph of g in the domain 0 ≤ x ≤ 4, excluding x = 2.",
-      "stem": "g(x) = 1/(x − 2), where x is real and x ≠ 2. The original partially completed table is retained. Part (i) asks you to complete the table.",
+      "stem": "Let g(x) = 1/(x − 2), where x ∈ ℝ and x ≠ 2.",
       "markingNote": "Both branches and the actual or implied vertical asymptote are required. Points alone or one branch without an asymptote earn at most 4. The specified severe table errors cap the graph at attempt 3."
     },
     {
@@ -990,7 +990,7 @@
         }
       ],
       "questionText": "Find f′(x), the derivative of f(x).",
-      "stem": "f(x) = x − 5/x, where x is real and x ≠ 0.",
+      "stem": "Let f(x) = x − 5/x, where x ∈ ℝ and x ≠ 0.",
       "markingNote": "Power and quotient methods are both retained. The answer need not be simplified; the scheme carries later simplification errors to part (ii)."
     },
     {
@@ -1020,7 +1020,7 @@
         }
       ],
       "questionText": "Find the coordinates of the two points where the tangent to y = f(x) is parallel to y = 6x.",
-      "stem": "f(x) = x − 5/x, where x is real and x ≠ 0. Part (i) asks for f′(x).",
+      "stem": "Let f(x) = x − 5/x, where x ∈ ℝ and x ≠ 0.",
       "markingNote": "Both coordinate pairs are required. Finding only one x value and one corresponding y value incurs the two listed blunders."
     },
     {

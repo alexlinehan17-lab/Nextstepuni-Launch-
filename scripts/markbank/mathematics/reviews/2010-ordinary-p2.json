@@ -147,7 +147,7 @@
         "mathematics-ordinary-area-volume"
       ],
       "questionText": "Find the perimeter of the square.",
-      "stem": "A circle of radius 9 cm is inscribed in the square shown.",
+      "stem": "A circle is inscribed in a square as shown. The radius of the circle is 9 cm.",
       "markingNote": "Use the explicit award table. The special exchanged perimeter/area case and consistent follow-through are retained in the original notes."
     },
     {
@@ -187,7 +187,7 @@
         "mathematics-ordinary-area-volume"
       ],
       "questionText": "Calculate the area of the square.",
-      "stem": "A circle of radius 9 cm is inscribed in the square shown.",
+      "stem": "A circle is inscribed in a square as shown. The radius of the circle is 9 cm.",
       "markingNote": "Use the explicit award table. The special exchanged perimeter/area case and consistent follow-through are retained in the original notes."
     },
     {
@@ -240,7 +240,7 @@
         "mathematics-ordinary-area-volume"
       ],
       "questionText": "Use Simpson’s rule to estimate the area of the field.",
-      "stem": "The original field diagram gives perpendicular measurements at equal intervals of 5 m.",
+      "stem": "The diagram shows a sketch of a field ABCD that has one uneven edge. At equal intervals of 5 m along [BC], perpendicular measurements are made to the uneven edge, as shown on the sketch.",
       "markingNote": "The substitution and calculation are scored separately within one task. The answer 195 without substitution earns 3 + 2; with relevant substitution, apply the separate five-mark calculation table."
     },
     {
@@ -280,7 +280,7 @@
         "mathematics-ordinary-area-volume"
       ],
       "questionText": "The actual area of the field is 200 m². Find the percentage error in the estimate.",
-      "stem": "Part (i) asks for a Simpson’s-rule estimate using the original field diagram."
+      "stem": "The diagram shows a sketch of a field ABCD that has one uneven edge. At equal intervals of 5 m along [BC], perpendicular measurements are made to the uneven edge, as shown on the sketch."
     },
     {
       "id": "maths-2010-ol-p2-q1-c-i",
@@ -322,7 +322,7 @@
         "mathematics-ordinary-area-volume"
       ],
       "questionText": "Calculate the volume of the metal sphere, in terms of π.",
-      "stem": "The metal sphere has diameter 9 cm.",
+      "stem": "The diameter of a solid metal sphere is 9 cm.",
       "markingNote": "Use radius 4.5 cm. A correct answer without work earns attempt 3 only."
     },
     {
@@ -365,7 +365,7 @@
         "mathematics-ordinary-area-volume"
       ],
       "questionText": "Calculate r, correct to one decimal place.",
-      "stem": "The 9 cm diameter sphere is melted into a right circular cone and a right circular cylinder, each of height 8 cm and base radius r cm. Part (i) asks for the sphere’s volume.",
+      "stem": "The diameter of a solid metal sphere is 9 cm. The sphere is melted down. All of the metal is used to make a solid shape which consists of a cone on top of a cylinder, as shown in the diagram. The cone and the cylinder both have height 8 cm. The cylinder and the base of the cone both have radius r cm.",
       "markingNote": "All published volume methods are retained. Correct answer without work receives attempt 3; area formulas or unrelated volume formulas alone earn zero."
     },
     {
@@ -905,7 +905,7 @@
         "mathematics-ordinary-geometry"
       ],
       "questionText": "Find the value of x.",
-      "stem": "In the original diagram, A, B and C are collinear, |BC| = |BD|, and ∠ABD = 118°.",
+      "stem": "In the diagram, |BC| = |BD| and |∠ABD| = 118°.",
       "markingNote": "Follow through the candidate’s x in part (ii). The scheme accepts a correct answer without work."
     },
     {
@@ -939,7 +939,7 @@
         "mathematics-ordinary-geometry"
       ],
       "questionText": "Find the value of y.",
-      "stem": "In the original diagram, A, B and C are collinear, |BC| = |BD|, and ∠ABD = 118°.",
+      "stem": "In the diagram, |BC| = |BD| and |∠ABD| = 118°.",
       "markingNote": "Follow through the candidate’s x in part (ii). The scheme accepts a correct answer without work."
     },
     {
@@ -1046,7 +1046,6 @@
         "mathematics-ordinary-geometry"
       ],
       "questionText": "Draw the image OA′B′C′ under the enlargement of centre O and scale factor 2.5.",
-      "stem": "OABC is a square of side 4 cm. Its image under an enlargement of centre O and scale factor 2.5 is OA′B′C′.",
       "markingNote": "The image must be the correct size and location. Only 0, 2 or 5 are allowed for this part.",
       "measurementRequired": true
     },
@@ -1080,8 +1079,7 @@
       "examTopicIds": [
         "mathematics-ordinary-geometry"
       ],
-      "questionText": "Calculate the ratio of the area of OA′B′C′ to the area of OABC.",
-      "stem": "OABC is a square of side 4 cm. Its image under an enlargement of centre O and scale factor 2.5 is OA′B′C′."
+      "questionText": "Calculate the ratio of the area of OA′B′C′ to the area of OABC."
     },
     {
       "id": "maths-2010-ol-p2-q4-c-iv",
@@ -1114,7 +1112,7 @@
         "mathematics-ordinary-geometry"
       ],
       "questionText": "Find the scale factor of the enlargement.",
-      "stem": "Another square, OPQR, is the image of the 4 cm square OABC under a different enlargement. The area of OPQR is 324 cm²."
+      "stem": "Another square, OPQR, is the image of the square OABC under a different enlargement with centre O. The area of OPQR is 324 cm²."
     },
     {
       "id": "maths-2010-ol-p2-q5-a",
@@ -1148,7 +1146,7 @@
         "mathematics-ordinary-trigonometry"
       ],
       "questionText": "Calculate the area of triangle ABC, correct to the nearest cm².",
-      "stem": "The original diagram gives |AB| = 6 cm, |BC| = 5 cm and ∠ABC = 135°.",
+      "stem": "In the triangle ABC, |AB| = 6 cm, |BC| = 5 cm and |∠ABC| = 135°.",
       "markingNote": "All published methods are retained. The correct answer without work earns attempt 3."
     },
     {
@@ -1183,7 +1181,7 @@
         "mathematics-ordinary-trigonometry"
       ],
       "questionText": "Find the value of x.",
-      "stem": "The original right-angled triangle has hypotenuse 17, opposite side 15, adjacent side x and marked angle θ.",
+      "stem": "Consider the right-angled triangle shown in the diagram.",
       "markingNote": "The original notes retain exact fractions and consistent follow-through; decimals in parts (ii) and (iii) lose one mark."
     },
     {
@@ -1218,7 +1216,7 @@
         "mathematics-ordinary-trigonometry"
       ],
       "questionText": "Write down, as a fraction, the value of sin θ.",
-      "stem": "The original right-angled triangle has hypotenuse 17, opposite side 15, adjacent side x and marked angle θ.",
+      "stem": "Consider the right-angled triangle shown in the diagram.",
       "markingNote": "The original notes retain exact fractions and consistent follow-through; decimals in parts (ii) and (iii) lose one mark."
     },
     {
@@ -1253,7 +1251,7 @@
         "mathematics-ordinary-trigonometry"
       ],
       "questionText": "Write down, as a fraction, the value of cos θ.",
-      "stem": "The original right-angled triangle has hypotenuse 17, opposite side 15, adjacent side x and marked angle θ.",
+      "stem": "Consider the right-angled triangle shown in the diagram.",
       "markingNote": "The original notes retain exact fractions and consistent follow-through; decimals in parts (ii) and (iii) lose one mark."
     },
     {
@@ -1292,7 +1290,7 @@
         "mathematics-ordinary-trigonometry"
       ],
       "questionText": "Find the value of sin 2θ.",
-      "stem": "The original right-angled triangle has hypotenuse 17, opposite side 15, adjacent side x and marked angle θ.",
+      "stem": "Consider the right-angled triangle shown in the diagram.",
       "markingNote": "sin 2θ is hit-or-miss: 10 for a correct or consistent answer, otherwise 0. All three methods are retained."
     },
     {
@@ -1331,7 +1329,7 @@
         "mathematics-ordinary-trigonometry"
       ],
       "questionText": "Calculate the length of the cable PR, correct to the nearest metre.",
-      "stem": "The original mast diagram shows |SR| = 15 m, |RQ| = 17.4 m and ∠PRQ = 50°.",
+      "stem": "A vertical mast [PQ] is supported by two straight cables [PS] and [PR], as shown. The cables are joined to level ground at S and R where |SR| = 15 m, |RQ| = 17·4 m and |∠PRQ| = 50°.",
       "markingNote": "Only 0, 4 or 5 may be awarded; there is no attempt award. Any of the three published methods is accepted."
     },
     {
@@ -1370,7 +1368,7 @@
         "mathematics-ordinary-trigonometry"
       ],
       "questionText": "Calculate |PS|, correct to the nearest metre.",
-      "stem": "Use the original mast diagram. Part (i) asks for the length PR.",
+      "stem": "A vertical mast [PQ] is supported by two straight cables [PS] and [PR], as shown. The cables are joined to level ground at S and R where |SR| = 15 m, |RQ| = 17·4 m and |∠PRQ| = 50°.",
       "markingNote": "Only 0, 9 or 10 may be awarded. Follow through the candidate’s PR; one slip or rounding error earns 9."
     },
     {
@@ -1776,7 +1774,7 @@
         "mathematics-ordinary-statistics"
       ],
       "questionText": "Represent the data on a histogram.",
-      "stem": "The original table records 20 people in the donation intervals €5–€15, €15–€25, €25–€35 and €35–€65, with frequencies 2, 4, 8 and 6. Each interval includes its lower endpoint and excludes its upper endpoint.",
+      "stem": "The following table gives the distribution of donations, in euro, made by 20 people to an appeal fund: [Note: 5 - 15 means 5 or over but less than 15 etc.]",
       "markingNote": "The last interval is three times as wide, so its bar height must reflect frequency density. Keep axes, scale and area key; the original diagram shows the correct relative areas. Base awards are 10, 7, 4 and attempt 3, with a further one-mark deduction for an obvious misreading, subject to the attempt floor."
     },
     {
@@ -1816,7 +1814,7 @@
         "mathematics-ordinary-statistics"
       ],
       "questionText": "Taking mid-interval values, calculate the mean.",
-      "stem": "The original table records 20 people in the donation intervals €5–€15, €15–€25, €25–€35 and €35–€65, with frequencies 2, 4, 8 and 6. Each interval includes its lower endpoint and excludes its upper endpoint."
+      "stem": "The following table gives the distribution of donations, in euro, made by 20 people to an appeal fund: [Note: 5 - 15 means 5 or over but less than 15 etc.]"
     },
     {
       "id": "maths-2010-ol-p2-q7-a-iii",
@@ -1855,7 +1853,7 @@
         "mathematics-ordinary-statistics"
       ],
       "questionText": "Taking mid-interval values, calculate the standard deviation, correct to one decimal place.",
-      "stem": "The original table records 20 people in the donation intervals €5–€15, €15–€25, €25–€35 and €35–€65, with frequencies 2, 4, 8 and 6. Each interval includes its lower endpoint and excludes its upper endpoint. Part (ii) asks for the mean.",
+      "stem": "The following table gives the distribution of donations, in euro, made by 20 people to an appeal fund: [Note: 5 - 15 means 5 or over but less than 15 etc.]",
       "markingNote": "Use the population standard deviation. The official table also permits 14 for its specified sample-standard-deviation case and 5 for relevant work; no other awards are allowed."
     },
     {
@@ -1889,7 +1887,7 @@
         "mathematics-ordinary-statistics"
       ],
       "questionText": "Draw a cumulative frequency curve to illustrate the data.",
-      "stem": "The original table summarises the test marks of 400 candidates: cumulative frequencies 40, 150, 300, 380 and 400 at or below 20, 40, 60, 80 and 100."
+      "stem": "The cumulative frequency table below refers to the scores, in an aptitude test, of 400 candidates who applied for places on a particular course:"
     },
     {
       "id": "maths-2010-ol-p2-q7-b-ii",
@@ -1922,7 +1920,7 @@
         "mathematics-ordinary-statistics"
       ],
       "questionText": "Use your graph to estimate the median mark.",
-      "stem": "The original table summarises the test marks of 400 candidates: cumulative frequencies 40, 150, 300, 380 and 400 at or below 20, 40, 60, 80 and 100. Part (i) asks for the cumulative frequency curve."
+      "stem": "The cumulative frequency table below refers to the scores, in an aptitude test, of 400 candidates who applied for places on a particular course:"
     },
     {
       "id": "maths-2010-ol-p2-q7-b-iii",
@@ -1955,7 +1953,7 @@
         "mathematics-ordinary-statistics"
       ],
       "questionText": "Use your graph to estimate how many candidates were called for interview.",
-      "stem": "The original table summarises the test marks of 400 candidates: cumulative frequencies 40, 150, 300, 380 and 400 at or below 20, 40, 60, 80 and 100. Candidates scoring above 65 are called for interview. Part (i) asks for the cumulative frequency curve.",
+      "stem": "The cumulative frequency table below refers to the scores, in an aptitude test, of 400 candidates who applied for places on a particular course: Candidates who scored above 65 in the test were called for interview.",
       "markingNote": "Read the estimate from your graph. The scheme gives 75 and allows a tolerance of ±10 on your own graph."
     },
     {
@@ -1989,7 +1987,7 @@
         "mathematics-ordinary-geometry"
       ],
       "questionText": "Find |XP|.",
-      "stem": "The original intersecting-secant diagram gives |XY| = 5, |YP| = 4 and |CP| = 12."
+      "stem": "[XY] and [CD] are chords of a circle which, when produced, intersect at a point P outside the circle. |XY| = 5, |YP| = 4 and |CP| = 12."
     },
     {
       "id": "maths-2010-ol-p2-q8-a-ii",
@@ -2022,7 +2020,7 @@
         "mathematics-ordinary-geometry"
       ],
       "questionText": "Find |PD|.",
-      "stem": "The original intersecting-secant diagram gives |XY| = 5, |YP| = 4 and |CP| = 12."
+      "stem": "[XY] and [CD] are chords of a circle which, when produced, intersect at a point P outside the circle. |XY| = 5, |YP| = 4 and |CP| = 12."
     },
     {
       "id": "maths-2010-ol-p2-q8-b",
@@ -2092,7 +2090,7 @@
         "mathematics-ordinary-geometry"
       ],
       "questionText": "Find ∠PSQ.",
-      "stem": "O is the centre of the circle, QS is a diameter, |RQ| = |PR| and ∠PRQ = 42°, as shown in the original diagram.",
+      "stem": "In the diagram, O is the centre of the circle and |∠PRQ| = 42°. [QS] is a diameter and |RQ| = |PR|.",
       "markingNote": "Each angle is a separate hit-or-miss task: 5 for a correct or consistent answer, otherwise 0."
     },
     {
@@ -2130,7 +2128,7 @@
         "mathematics-ordinary-geometry"
       ],
       "questionText": "Find ∠SQP.",
-      "stem": "O is the centre of the circle, QS is a diameter, |RQ| = |PR| and ∠PRQ = 42°, as shown in the original diagram.",
+      "stem": "In the diagram, O is the centre of the circle and |∠PRQ| = 42°. [QS] is a diameter and |RQ| = |PR|.",
       "markingNote": "Each angle is a separate hit-or-miss task: 5 for a correct or consistent answer, otherwise 0."
     },
     {
@@ -2168,7 +2166,7 @@
         "mathematics-ordinary-geometry"
       ],
       "questionText": "Find ∠QPR.",
-      "stem": "O is the centre of the circle, QS is a diameter, |RQ| = |PR| and ∠PRQ = 42°, as shown in the original diagram.",
+      "stem": "In the diagram, O is the centre of the circle and |∠PRQ| = 42°. [QS] is a diameter and |RQ| = |PR|.",
       "markingNote": "Each angle is a separate hit-or-miss task: 5 for a correct or consistent answer, otherwise 0."
     },
     {
@@ -2206,7 +2204,7 @@
         "mathematics-ordinary-geometry"
       ],
       "questionText": "Find ∠RQS.",
-      "stem": "O is the centre of the circle, QS is a diameter, |RQ| = |PR| and ∠PRQ = 42°, as shown in the original diagram.",
+      "stem": "In the diagram, O is the centre of the circle and |∠PRQ| = 42°. [QS] is a diameter and |RQ| = |PR|.",
       "markingNote": "Each angle is a separate hit-or-miss task: 5 for a correct or consistent answer, otherwise 0."
     },
     {
@@ -2273,7 +2271,7 @@
         "mathematics-ordinary-geometry"
       ],
       "questionText": "Find |p + q|.",
-      "stem": "p = 7i + 9j and q = −2i + 3j. Part (i) asks for p + q."
+      "stem": "Let p⃗ = 7i⃗ + 9j⃗ and q⃗ = −2i⃗ + 3j⃗."
     },
     {
       "id": "maths-2010-ol-p2-q9-b-i",
@@ -2329,7 +2327,7 @@
         "mathematics-ordinary-geometry"
       ],
       "questionText": "On a separate diagram, draw y − x.",
-      "stem": "The original diagram shows vectors x and y. Draw each requested vector on its own diagram.",
+      "stem": "The diagram shows the vectors x⃗ and y⃗.",
       "markingNote": "Use the full-size original diagram for lengths. Constructed vectors and a single resultant have different permitted awards and tolerances. The same-origin penalty applies when the original multipart answers are combined on one diagram.",
       "measurementRequired": true
     },
@@ -2389,7 +2387,7 @@
         "mathematics-ordinary-geometry"
       ],
       "questionText": "On a separate diagram, draw 2x + y.",
-      "stem": "The original diagram shows vectors x and y. Draw each requested vector on its own diagram.",
+      "stem": "The diagram shows the vectors x⃗ and y⃗.",
       "markingNote": "Use the full-size original diagram for lengths. Constructed vectors and a single resultant have different permitted awards and tolerances. The same-origin penalty applies when the original multipart answers are combined on one diagram.",
       "measurementRequired": true
     },
@@ -2447,7 +2445,7 @@
         "mathematics-ordinary-geometry"
       ],
       "questionText": "On a separate diagram, draw ½x − y.",
-      "stem": "The original diagram shows vectors x and y. Draw each requested vector on its own diagram.",
+      "stem": "The diagram shows the vectors x⃗ and y⃗.",
       "markingNote": "Use the full-size original diagram for lengths. Constructed vectors and a single resultant have different permitted awards and tolerances. The same-origin penalty applies when the original multipart answers are combined on one diagram.",
       "measurementRequired": true
     },
@@ -2522,7 +2520,7 @@
         "mathematics-ordinary-geometry"
       ],
       "questionText": "Find u in terms of i and j.",
-      "stem": "r = 12i − 9j and s = 9i + 12j. Given OR + 3RU = OS, express the position vector u = OU in terms of i and j.",
+      "stem": "Let r⃗ = 12i⃗ − 9j⃗ and s⃗ = 9i⃗ + 12j⃗.",
       "markingNote": "Both components of u are required. Use RU = u − r, not u. The original vector equation is retained."
     },
     {
@@ -2723,7 +2721,7 @@
         "mathematics-ordinary-co-ordinate-geometry-of-the-line"
       ],
       "questionText": "Find the equation of k.",
-      "stem": "The original diagram shows the line k through (0, 2) and (4, 0).",
+      "stem": "The line k passes through the points (0, 2) and (4, 0).",
       "markingNote": "All published forms are accepted. Retain the shared coordinate-geometry guidance."
     },
     {
@@ -2764,7 +2762,7 @@
         "mathematics-ordinary-co-ordinate-geometry-of-the-line"
       ],
       "questionText": "Write down the three inequalities which together define the shaded region.",
-      "stem": "The original diagram shows a triangular region bounded by the axes and k through (0, 2) and (4, 0). Part (i) asks for k.",
+      "stem": "The line k passes through the points (0, 2) and (4, 0).",
       "markingNote": "All three inequalities are required. One correct earns 2, two earn 4 and all three earn 5. The scheme accepts strict or non-strict inequalities."
     },
     {
@@ -2812,7 +2810,7 @@
         "mathematics-ordinary-co-ordinate-geometry-of-the-line"
       ],
       "questionText": "Write the two inequalities in x and y and draw the feasible region on a coordinate diagram.",
-      "stem": "A transporter carries heavy and light containers. Each heavy container weighs 160 kg and takes 3 minutes to load; each light container weighs 40 kg and takes 2 minutes. Capacity is 2080 kg and loading time is at most 54 minutes. Charges are €48 per heavy container and €36 per light container. Let x and y be the numbers of heavy and light containers.",
+      "stem": "A contractor has the task of loading containers onto a truck. There are two types of container: heavy containers which weigh 160 kg each and light containers which weigh 40 kg each. The truck can carry, at most, a total weight of 2080 kg. The time taken to load a heavy container is 3 minutes. The time taken to load a light container is 2 minutes. The total time spent loading a truck cannot be greater than 54 minutes.",
       "markingNote": "Award up to ten marks for the better inequality, five for the other inequality, and five for the feasible-region graph."
     },
     {
@@ -2853,7 +2851,7 @@
         "mathematics-ordinary-co-ordinate-geometry-of-the-line"
       ],
       "questionText": "Find the number of each type of container that maximises the income.",
-      "stem": "A transporter carries heavy and light containers. Each heavy container weighs 160 kg and takes 3 minutes to load; each light container weighs 40 kg and takes 2 minutes. Capacity is 2080 kg and loading time is at most 54 minutes. Charges are €48 per heavy container and €36 per light container. Part (i) asks for the inequalities and feasible region.",
+      "stem": "A contractor has the task of loading containers onto a truck. There are two types of container: heavy containers which weigh 160 kg each and light containers which weigh 40 kg each. The truck can carry, at most, a total weight of 2080 kg. The time taken to load a heavy container is 3 minutes. The time taken to load a light container is 2 minutes. The total time spent loading a truck cannot be greater than 54 minutes. The contractor charges €48 to load each heavy container and €36 to load each light container.",
       "markingNote": "Compare the vertices, then explicitly state 0 heavy and 27 light containers. Testing only that vertex earns at most 2 even if the answer is correct; identifying the maximum without the concluding numbers earns 4."
     },
     {
@@ -2893,7 +2891,7 @@
         "mathematics-ordinary-co-ordinate-geometry-of-the-line"
       ],
       "questionText": "On your graph, show the region where the income is at most €576.",
-      "stem": "A transporter carries heavy and light containers. Each heavy container weighs 160 kg and takes 3 minutes to load; each light container weighs 40 kg and takes 2 minutes. Capacity is 2080 kg and loading time is at most 54 minutes. Charges are €48 per heavy container and €36 per light container. Part (i) asks for the original feasible region.",
+      "stem": "A contractor has the task of loading containers onto a truck. There are two types of container: heavy containers which weigh 160 kg each and light containers which weigh 40 kg each. The truck can carry, at most, a total weight of 2080 kg. The time taken to load a heavy container is 3 minutes. The time taken to load a light container is 2 minutes. The total time spent loading a truck cannot be greater than 54 minutes.",
       "markingNote": "The correct or consistent shaded region earns 10; relevant work earns 3, otherwise 0. Keep both the original constraints and the income line."
     }
   ],

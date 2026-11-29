@@ -222,7 +222,7 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "The steel beam is 2·4 metres long. Its cross-section is the shaded region between two squares: inner side 11 cm and outer side 12 cm. The original diagrams are supplied.",
+      "stem": "The diagram shows a steel beam that is 2·4 metres long. Its cross-section has the dimensions in part (a).",
       "questionText": "Find the volume of steel in the beam, in cm³."
     },
     {
@@ -249,7 +249,6 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "The steel beam is 2·4 metres long. Its cross-section is the shaded region between two squares: inner side 11 cm and outer side 12 cm. The original diagrams are supplied.",
       "questionText": "Each cm³ of steel weighs 7·9 grams. How much does the steel beam weigh, in kilograms?"
     },
     {
@@ -389,7 +388,7 @@
       "examTopicIds": [
         "mathematics-foundation-graphs-of-functions"
       ],
-      "stem": "The original graphs show f(x) = 8 + 3x − x² and g(x) = 2x² − 5x − 2. Use the diagram and show your work on it.",
+      "stem": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x² · g(x) = 2x² − 5x − 2 · Use the diagram to answer the questions below. Show your work on the diagram.",
       "questionText": "(a) Find f(2·6). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) ≤ 0. (e) Solve 8 + 3x − x² = 2x² − 5x − 2.",
       "measurementRequired": true
     },
@@ -419,7 +418,7 @@
       "examTopicIds": [
         "mathematics-foundation-arithmetic"
       ],
-      "stem": "Mary works in a shop. Her original time card shows daily start/finish times, lunch breaks and some calculated hours. Her standard working week is 37 hours. Saturday: 10:30–17:30 with 1 hour lunch; Sunday: 11:30–14:00, no lunch; Monday: 14:00–19:00, no lunch; Tuesday: 08:50–18:10 with 1 hour lunch; Wednesday: 08:45–18:45 with 1 hour lunch; Thursday: 09:00–18:55 with 1 hour lunch; Friday: 09:35–18:20 with 1 hour lunch.",
+      "stem": "Mary works in a shop. She has a time card for recording the hours she works every day, so that her pay for the week can be calculated. Her time card for one week is shown below. Some of the information is missing.",
       "questionText": "(i) Calculate Monday, Wednesday and Friday hours and insert them on the time card. (ii) Complete the summary: Saturday/Sunday hours, total weekday hours and weekday overtime."
     },
     {
@@ -448,7 +447,7 @@
       "examTopicIds": [
         "mathematics-foundation-arithmetic"
       ],
-      "stem": "Mary works in a shop. Her original time card shows daily start/finish times, lunch breaks and some calculated hours. Her standard working week is 37 hours. Saturday: 10:30–17:30 with 1 hour lunch; Sunday: 11:30–14:00, no lunch; Monday: 14:00–19:00, no lunch; Tuesday: 08:50–18:10 with 1 hour lunch; Wednesday: 08:45–18:45 with 1 hour lunch; Thursday: 09:00–18:55 with 1 hour lunch; Friday: 09:35–18:20 with 1 hour lunch.",
+      "stem": "Mary works in a shop. She has a time card for recording the hours she works every day, so that her pay for the week can be calculated. Her time card for one week is shown below. Some of the information is missing. Mary is paid €9·80 per hour for standard weekday hours. She is paid “time and a half” for weekday overtime. She is paid “double time” for work on Saturdays and Sundays.",
       "questionText": "Mary is paid €9·80 per hour for standard weekday hours, time and a half for weekday overtime, and double time for Saturdays and Sundays. Calculate her gross pay for the week."
     },
     {
@@ -500,7 +499,7 @@
       "examTopicIds": [
         "mathematics-foundation-algebra"
       ],
-      "stem": "A scientist grows bacteria in a dish. The number starts at 10 000 and doubles every hour. The original table uses thousands of bacteria and times 0–5 hours.",
+      "stem": "A scientist is growing bacteria in a dish. The number of bacteria starts at 10 000 and doubles every hour.",
       "questionText": "Complete the table to show the number of bacteria over the next five hours."
     },
     {
@@ -527,7 +526,7 @@
       "examTopicIds": [
         "mathematics-foundation-graphs-of-functions"
       ],
-      "stem": "A scientist grows bacteria in a dish. The number starts at 10 000 and doubles every hour. The original table uses thousands of bacteria and times 0–5 hours.",
+      "stem": "A scientist is growing bacteria in a dish. The number of bacteria starts at 10 000 and doubles every hour.",
       "questionText": "Draw a graph to show the number of bacteria over the five hours.",
       "measurementRequired": true
     },
@@ -557,7 +556,7 @@
       "examTopicIds": [
         "mathematics-foundation-graphs-of-functions"
       ],
-      "stem": "A scientist grows bacteria in a dish. The number starts at 10 000 and doubles every hour. The original table uses thousands of bacteria and times 0–5 hours.",
+      "stem": "A scientist is growing bacteria in a dish. The number of bacteria starts at 10 000 and doubles every hour.",
       "questionText": "Use your graph to estimate the number of bacteria after 2½ hours.",
       "measurementRequired": true
     },
@@ -587,7 +586,7 @@
       "examTopicIds": [
         "mathematics-foundation-graphs-of-functions"
       ],
-      "stem": "A scientist grows bacteria in a dish. The number starts at 10 000 and doubles every hour. The original table uses thousands of bacteria and times 0–5 hours.",
+      "stem": "A scientist is growing bacteria in a dish. The number of bacteria starts at 10 000 and doubles every hour. The scientist is growing the bacteria in order to do an experiment. She needs at least 250 000 bacteria in the dish to do the experiment. She started growing the bacteria at 10:00 in the morning.",
       "questionText": "The scientist needs at least 250 000 bacteria. She started growing them at 10:00 in the morning. At what time is the dish ready for the experiment?",
       "measurementRequired": true
     },

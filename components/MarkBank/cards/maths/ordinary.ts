@@ -53598,7 +53598,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-q6-b-i", topicId: "maths-5-1", conceptId: "p1-q6-b-i",
     section: "A", questionRef: "2012 OL Paper 1 Q6(b)(i)",
-    stem: "The original diagram shows part of the graph of a function f.",
+    stem: "The diagram shows part of the graph of a function f.",
     questionText: "Use the graph to estimate the values of x for which f(x) = 0.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -53621,7 +53621,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-q6-b-i",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-q6-b-i.png",
           "srcHash": "99edb4396785b0a24cf9c621fb6e9ec4",
-          "alt": "The question as printed on the paper — The original diagram shows part of the graph of a function f. Use the graph to estimate the values of x for which f(x) = 0.",
+          "alt": "The question as printed on the paper — The diagram shows part of the graph of a function f. Use the graph to estimate the values of x for which f(x) = 0.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -53643,7 +53643,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-q6-b-ii", topicId: "maths-5-2", conceptId: "p1-q6-b-ii",
     section: "A", questionRef: "2012 OL Paper 1 Q6(b)(ii)",
-    stem: "The original diagram shows part of the graph of a function f.",
+    stem: "The diagram shows part of the graph of a function f.",
     questionText: "Use the graph to estimate the values of x for which f′(x) = 0.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -53666,7 +53666,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-q6-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-q6-b-ii.png",
           "srcHash": "b151ddb4393ef9b938666958f6e9d62e",
-          "alt": "The question as printed on the paper — The original diagram shows part of the graph of a function f. Use the graph to estimate the values of x for which f′(x) = 0.",
+          "alt": "The question as printed on the paper — The diagram shows part of the graph of a function f. Use the graph to estimate the values of x for which f′(x) = 0.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -53688,7 +53688,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-q6-b-iii", topicId: "maths-5-2", conceptId: "p1-q6-b-iii",
     section: "A", questionRef: "2012 OL Paper 1 Q6(b)(iii)",
-    stem: "The original diagram shows part of the graph of a function f. Part (ii) asks where f′(x) = 0.",
+    stem: "The diagram shows part of the graph of a function f.",
     questionText: "Use the graph to estimate the range of x for which f′(x) < 0.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -53710,7 +53710,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-q6-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-q6-b-iii.png",
           "srcHash": "6aefed5179e452900901af3245b68a8d",
-          "alt": "The question as printed on the paper — The original diagram shows part of the graph of a function f. Part (ii) asks where f′(x) = 0. Use the graph to estimate the range of x for which f′(x) < 0.",
+          "alt": "The question as printed on the paper — The diagram shows part of the graph of a function f. Use the graph to estimate the range of x for which f′(x) < 0.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -53732,7 +53732,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-q6-c-i", topicId: "maths-5-2", conceptId: "p1-q6-c-i",
     section: "A", questionRef: "2012 OL Paper 1 Q6(c)(i)",
-    stem: "g(x) = x(3x² − 9), where x is real.",
+    stem: "Let g(x) = x(3x² − 9), where x ∈ ℝ.",
     questionText: "Find g′(x), the derivative of g(x).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -53754,7 +53754,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-q6-c-i",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-q6-c-i.png",
           "srcHash": "aaa8ff39789596425c45bebae07e151d",
-          "alt": "The question as printed on the paper — g(x) = x(3x² − 9), where x is real. Find g′(x), the derivative of g(x).",
+          "alt": "The question as printed on the paper — Let g(x) = x(3x² − 9), where x ∈ ℝ. Find g′(x), the derivative of g(x).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -53775,7 +53775,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-q6-c-ii", topicId: "maths-5-2", conceptId: "p1-q6-c-ii",
     section: "A", questionRef: "2012 OL Paper 1 Q6(c)(ii)",
-    stem: "g(x) = x(3x² − 9), where x is real.",
+    stem: "Let g(x) = x(3x² − 9), where x ∈ ℝ.",
     questionText: "Find the coordinates of the local maximum and local minimum of y = g(x).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -53797,7 +53797,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-q6-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-q6-c-ii.png",
           "srcHash": "1bd75529ab3d6c77bbd11c8f9a2324d0",
-          "alt": "The question as printed on the paper — g(x) = x(3x² − 9), where x is real. Find the coordinates of the local maximum and local minimum of y = g(x).",
+          "alt": "The question as printed on the paper — Let g(x) = x(3x² − 9), where x ∈ ℝ. Find the coordinates of the local maximum and local minimum of y = g(x).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -53818,7 +53818,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-q6-c-iii", topicId: "maths-5-2", conceptId: "p1-q6-c-iii",
     section: "A", questionRef: "2012 OL Paper 1 Q6(c)(iii)",
-    stem: "g(x) = x(3x² − 9), where x is real. Part (i) asks for g′(x).",
+    stem: "Let g(x) = x(3x² − 9), where x ∈ ℝ.",
     questionText: "Draw g′(x), the derivative of g(x), for −2 ≤ x ≤ 2.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -53841,7 +53841,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-q6-c-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-q6-c-iii.png",
           "srcHash": "30894dcde439307722ce425d3437f865",
-          "alt": "The question as printed on the paper — g(x) = x(3x² − 9), where x is real. Part (i) asks for g′(x). Draw g′(x), the derivative of g(x), for −2 ≤ x ≤ 2.",
+          "alt": "The question as printed on the paper — Let g(x) = x(3x² − 9), where x ∈ ℝ. Draw g′(x), the derivative of g(x), for −2 ≤ x ≤ 2.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55248,7 +55248,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q6-a-i", topicId: "maths-1-6", conceptId: "p2-q6-a-i",
     section: "B", questionRef: "2012 OL Paper 2 Q6(a)(i)",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
     questionText: "Show the annual total sales of cars over the six years, using a suitable chart.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -55270,7 +55270,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q6-a-i",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q6-a-i.png",
           "srcHash": "aa7c364076cb4c8281074796dc1be160",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Show the annual total sales of cars over the six years, using a suitable chart.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Show the annual total sales of cars over the six years, using a suitable chart.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55291,7 +55291,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q6-a-ii", topicId: "maths-1-6", conceptId: "p2-q6-a-ii",
     section: "B", questionRef: "2012 OL Paper 2 Q6(a)(ii)",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
     questionText: "Find the mean number of cars sold per year over the six years.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -55314,7 +55314,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q6-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q6-a-ii.png",
           "srcHash": "cd5be98c63c6a5e4ac71f136d6cb90b2",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Find the mean number of cars sold per year over the six years.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Find the mean number of cars sold per year over the six years.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55335,7 +55335,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q6-a-iii", topicId: "maths-1-6", conceptId: "p2-q6-a-iii",
     section: "B", questionRef: "2012 OL Paper 2 Q6(a)(iii)",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
     questionText: "Calculate the percentage increase in annual car sales between 2009 and 2011.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -55359,7 +55359,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q6-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q6-a-iii.png",
           "srcHash": "330020edab29980eb5e45cd92d274668",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Calculate the percentage increase in annual car sales between 2009 and 2011.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Calculate the percentage increase in annual car sales between 2009 and 2011.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55380,7 +55380,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q6-a-iv", topicId: "maths-1-6", conceptId: "p2-q6-a-iv",
     section: "B", questionRef: "2012 OL Paper 2 Q6(a)(iv)",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Part (a)(iii) calculates the increase from 2009 to 2011.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Aoife says that this increase shows car sales are currently going well. Paul says that car sales are currently going badly. He says that sales have fallen by 52% since 2007 and that they are well below average.",
     questionText: "Aoife says the increase shows car sales are currently going well. Paul says they are going badly: sales have fallen by 52% since 2007 and are well below average. Complete the sentences to give a criticism of each argument.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -55403,7 +55403,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q6-a-iv",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q6-a-iv.png",
           "srcHash": "c9bcb25b089161bd6c88f7ced791e766",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Part (a)(iii) calculates the increase from 2009 to 2011. Aoife says the increase shows car sales are currently going well. Paul says they are going badly: sales have fallen by 52% since 2007 and are well below average. Complete the sentences to give a criticism of each argument.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Aoife says that this increase shows car sales are currently going well. Paul says that car sales are currently going badly. He says that sales have fallen by 52% since 2007 and that they are well below average. Aoife says the increase shows car sales are currently going well. Paul says they are going badly: sales have fallen by 52% since 2007 and are well below average. Complete the sentences to give a criticism of each argument.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55424,7 +55424,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q6-a-v", topicId: "maths-1-6", conceptId: "p2-q6-a-v",
     section: "B", questionRef: "2012 OL Paper 2 Q6(a)(v)",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
     questionText: "Give a more balanced description of the pattern of car sales over the six years.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -55447,7 +55447,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q6-a-v",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q6-a-v.png",
           "srcHash": "a7c63651377d665b079e2229efe7e417",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Give a more balanced description of the pattern of car sales over the six years.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Give a more balanced description of the pattern of car sales over the six years.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55468,7 +55468,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q6-b-i", topicId: "maths-1-6", conceptId: "p2-q6-b-i",
     section: "B", questionRef: "2012 OL Paper 2 Q6(b)(i)",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
     questionText: "Describe how the sales of the cars are distributed over the four quarters of each year.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -55491,7 +55491,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q6-b-i",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q6-b-i.png",
           "srcHash": "b37a3c1ff8f7e545441ab879af22a8ed",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Describe how the sales of the cars are distributed over the four quarters of each year.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Describe how the sales of the cars are distributed over the four quarters of each year.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55512,7 +55512,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q6-b-ii", topicId: "maths-1-6", conceptId: "p2-q6-b-ii",
     section: "B", questionRef: "2012 OL Paper 2 Q6(b)(ii)",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Part (b)(i) describes the distribution over the four quarters.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
     questionText: "Suggest a reason for this pattern of sales.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -55535,7 +55535,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q6-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q6-b-ii.png",
           "srcHash": "830664b6c55e26975c607f12597d1f6a",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Part (b)(i) describes the distribution over the four quarters. Suggest a reason for this pattern of sales.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Suggest a reason for this pattern of sales.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55556,7 +55556,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q6-b-iii", topicId: "maths-1-6", conceptId: "p2-q6-b-iii",
     section: "B", questionRef: "2012 OL Paper 2 Q6(b)(iii)",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
     questionText: "The sales for the first quarter of 2012 are 36 081. Find, with justification, an estimate for the total annual sales for 2012.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -55579,7 +55579,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q6-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q6-b-iii.png",
           "srcHash": "2e2c35ddc229f2fb50da2d7a29794d5f",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. The sales for the first quarter of 2012 are 36 081. Find, with justification, an estimate for the total annual sales for 2012.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. The sales for the first quarter of 2012 are 36 081. Find, with justification, an estimate for the total annual sales for 2012.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55600,7 +55600,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q6-c-i", topicId: "maths-1-6", conceptId: "p2-q6-c-i",
     section: "B", questionRef: "2012 OL Paper 2 Q6(c)(i)",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Two pie charts are being used to show the change from 2006 to 2011 in the popularity of petrol and diesel cars.",
     questionText: "Two pie charts show the change from 2006 to 2011 in the popularity of petrol and diesel cars. Complete the second pie chart.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -55624,7 +55624,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q6-c-i",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q6-c-i.png",
           "srcHash": "c5607cc4ada51e9074a7c28918aeeb15",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Two pie charts show the change from 2006 to 2011 in the popularity of petrol and diesel cars. Complete the second pie chart.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Two pie charts are being used to show the change from 2006 to 2011 in the popularity of petrol and diesel cars. Two pie charts show the change from 2006 to 2011 in the popularity of petrol and diesel cars. Complete the second pie chart.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55645,7 +55645,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q6-c-ii", topicId: "maths-1-6", conceptId: "p2-q6-c-ii",
     section: "B", questionRef: "2012 OL Paper 2 Q6(c)(ii)",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
     questionText: "Which of statements A–E best describes the change over time in the popularity of diesel cars as a percentage of the total? Write the letter corresponding to the correct answer in the box.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -55668,7 +55668,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q6-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q6-c-ii.png",
           "srcHash": "aae9ae42d1d090f0d5f53b66a37b6e33",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Which of statements A–E best describes the change over time in the popularity of diesel cars as a percentage of the total? Write the letter corresponding to the correct answer in the box.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Which of statements A–E best describes the change over time in the popularity of diesel cars as a percentage of the total? Write the letter corresponding to the correct answer in the box.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55689,7 +55689,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q6-d-i", topicId: "maths-1-6", conceptId: "p2-q6-d-i",
     section: "B", questionRef: "2012 OL Paper 2 Q6(d)(i)",
-    stem: "Use the original CO₂ emissions data (g/km) for the 12 diesel and 12 petrol models. Part (d)(i) asks for a back-to-back stem-and-leaf plot.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. A survey of some of the most popular models of private cars sold in 2011 examined the CO₂ emissions in g/km from diesel engines and petrol engines. The data are as follows:",
     questionText: "Construct a back-to-back stem-and-leaf plot of the above data.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -55711,7 +55711,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q6-d-i",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q6-d-i.png",
           "srcHash": "833bcb0ad01ad3900ad3c433b05a1465",
-          "alt": "The question as printed on the paper — Use the original CO₂ emissions data (g/km) for the 12 diesel and 12 petrol models. Part (d)(i) asks for a back-to-back stem-and-leaf plot. Construct a back-to-back stem-and-leaf plot of the above data.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. A survey of some of the most popular models of private cars sold in 2011 examined the CO₂ emissions in g/km from diesel engines and petrol engines. The data are as follows: Construct a back-to-back stem-and-leaf plot of the above data.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55732,7 +55732,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q6-d-ii", topicId: "maths-1-6", conceptId: "p2-q6-d-ii",
     section: "B", questionRef: "2012 OL Paper 2 Q6(d)(ii)",
-    stem: "Use the original CO₂ emissions data (g/km) for the 12 diesel and 12 petrol models. Part (d)(i) asks for a back-to-back stem-and-leaf plot.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. A survey of some of the most popular models of private cars sold in 2011 examined the CO₂ emissions in g/km from diesel engines and petrol engines. The data are as follows:",
     questionText: "Does the information suggest that diesel engines produce lower CO₂ emissions than petrol engines? Refer to the stem-and-leaf plot and an appropriate measure of central tendency.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -55754,7 +55754,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q6-d-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q6-d-ii.png",
           "srcHash": "2325a79c8ad777e2bec9d19f419a0c36",
-          "alt": "The question as printed on the paper — Use the original CO₂ emissions data (g/km) for the 12 diesel and 12 petrol models. Part (d)(i) asks for a back-to-back stem-and-leaf plot. Does the information suggest that diesel engines produce lower CO₂ emissions than petrol engines? Refer to the stem-and-leaf plot and an appropriate measure of central tendency.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. A survey of some of the most popular models of private cars sold in 2011 examined the CO₂ emissions in g/km from diesel engines and petrol engines. The data are as follows: Does the information suggest that diesel engines produce lower CO₂ emissions than petrol engines? Refer to the stem-and-leaf plot and an appropriate measure of central tendency.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55775,7 +55775,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q6-d-iii", topicId: "maths-1-6", conceptId: "p2-q6-d-iii",
     section: "B", questionRef: "2012 OL Paper 2 Q6(d)(iii)",
-    stem: "Use the original CO₂ emissions data (g/km) for the 12 diesel and 12 petrol models. Part (d)(i) asks for a back-to-back stem-and-leaf plot.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. A survey of some of the most popular models of private cars sold in 2011 examined the CO₂ emissions in g/km from diesel engines and petrol engines. The data are as follows:",
     questionText: "Does the information suggest greater variation in the CO₂ emissions of diesel engines than petrol engines? Refer to the stem-and-leaf plot and an appropriate measure of variability.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -55797,7 +55797,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q6-d-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q6-d-iii.png",
           "srcHash": "4238c3cfa7d1b450b9b6bce1a16075f2",
-          "alt": "The question as printed on the paper — Use the original CO₂ emissions data (g/km) for the 12 diesel and 12 petrol models. Part (d)(i) asks for a back-to-back stem-and-leaf plot. Does the information suggest greater variation in the CO₂ emissions of diesel engines than petrol engines? Refer to the stem-and-leaf plot and an appropriate measure of variability.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. A survey of some of the most popular models of private cars sold in 2011 examined the CO₂ emissions in g/km from diesel engines and petrol engines. The data are as follows: Does the information suggest greater variation in the CO₂ emissions of diesel engines than petrol engines? Refer to the stem-and-leaf plot and an appropriate measure of variability.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55818,7 +55818,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q7-a", topicId: "maths-2-1", conceptId: "p2-q7-a",
     section: "B", questionRef: "2012 OL Paper 2 Q7(a)",
-    stem: "The planned roof supports form scalene triangles of different sizes.",
+    stem: "The planned supports for the roof of a building form scalene triangles of different sizes.",
     questionText: "Explain what is meant by a scalene triangle.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -55840,7 +55840,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q7-a",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q7-a.png",
           "srcHash": "da78a9f5c8f7c71651e930c31a76a704",
-          "alt": "The question as printed on the paper — The planned roof supports form scalene triangles of different sizes. Explain what is meant by a scalene triangle.",
+          "alt": "The question as printed on the paper — The planned supports for the roof of a building form scalene triangles of different sizes. Explain what is meant by a scalene triangle.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55861,7 +55861,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q7-b", topicId: "maths-2-1", conceptId: "p2-q7-b",
     section: "B", questionRef: "2012 OL Paper 2 Q7(b)",
-    stem: "Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram.",
+    stem: "The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°.",
     questionText: "Find the length of [FG].",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -55884,7 +55884,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q7-b",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q7-b.png",
           "srcHash": "0f25d486228cdcdecc698d50b5edbb04",
-          "alt": "The question as printed on the paper — Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram. Find the length of [FG].",
+          "alt": "The question as printed on the paper — The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Find the length of [FG].",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55905,7 +55905,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q7-c", topicId: "maths-2-4", conceptId: "p2-q7-c",
     section: "B", questionRef: "2012 OL Paper 2 Q7(c)",
-    stem: "Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram.",
+    stem: "The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°.",
     questionText: "Find the length of [BD], correct to three decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -55928,7 +55928,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q7-c",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q7-c.png",
           "srcHash": "ccf74e194f5d7c438c5f7c1aeefd7943",
-          "alt": "The question as printed on the paper — Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram. Find the length of [BD], correct to three decimal places.",
+          "alt": "The question as printed on the paper — The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Find the length of [BD], correct to three decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55949,7 +55949,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q7-d", topicId: "maths-2-1", conceptId: "p2-q7-d",
     section: "B", questionRef: "2012 OL Paper 2 Q7(d)",
-    stem: "Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram.",
+    stem: "The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°.",
     questionText: "The centre of the enlargement is O. Find the distance from O to the point B.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -55972,7 +55972,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q7-d",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q7-d.png",
           "srcHash": "2618cc7ca9ba25d1c21019ffc4043115",
-          "alt": "The question as printed on the paper — Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram. The centre of the enlargement is O. Find the distance from O to the point B.",
+          "alt": "The question as printed on the paper — The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. The centre of the enlargement is O. Find the distance from O to the point B.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -55993,7 +55993,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-q7-e", topicId: "maths-2-4", conceptId: "p2-q7-e",
     section: "B", questionRef: "2012 OL Paper 2 Q7(e)",
-    stem: "Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram.",
+    stem: "The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. A condition of the planning is that the height of the point G above the horizontal line BF cannot exceed 11·6 m.",
     questionText: "The height of G above the horizontal line BF cannot exceed 11·6 m. Does the plan meet this condition? Justify your answer by calculation.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -56016,7 +56016,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q7-e",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q7-e.png",
           "srcHash": "71b2c049ed82c4ce648171868057a7e6",
-          "alt": "The question as printed on the paper — Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram. The height of G above the horizontal line BF cannot exceed 11·6 m. Does the plan meet this condition? Justify your answer by calculation.",
+          "alt": "The question as printed on the paper — The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. A condition of the planning is that the height of the point G above the horizontal line BF cannot exceed 11·6 m. The height of G above the horizontal line BF cannot exceed 11·6 m. Does the plan meet this condition? Justify your answer by calculation.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -56615,7 +56615,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q3-b-c-d", topicId: "maths-3-1", conceptId: "p1-project-q3-b-c-d",
     section: "A", questionRef: "2012 OL Paper 1 Q3(b), (c), (d) — Project Maths",
-    stem: "The complex number z = 1 − 4i, where i² = −1. Part (a) asks you to plot z and −2z; use the original Argand diagram.",
+    stem: "The complex number z = 1 − 4i, where i² = −1.",
     questionText: "(b) Show that 2|z| = |−2z|. (c) What does this tell you about the points plotted in (a)? (d) Let k be real with |z + k| = 5. Find the two possible values of k.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -56643,7 +56643,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q3-b",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q3-b.png",
           "srcHash": "303836ddf88f2940042c25f2137b1d31",
-          "alt": "The question as printed on the paper — The complex number z = 1 − 4i, where i² = −1. Part (a) asks you to plot z and −2z; use the original Argand diagram. (b) Show that 2|z| = |−2z|. (c) What does this tell you about the points plotted in (a)? (d) Let k be real with |z + k| = 5. Find the two possible values of k.",
+          "alt": "The question as printed on the paper — The complex number z = 1 − 4i, where i² = −1. (b) Show that 2|z| = |−2z|. (c) What does this tell you about the points plotted in (a)? (d) Let k be real with |z + k| = 5. Find the two possible values of k.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -56708,7 +56708,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q5-a", topicId: "maths-5-1", conceptId: "p1-project-q5-a",
     section: "A", questionRef: "2012 OL Paper 1 Q5(a) — Project Maths",
-    stem: "Use the original graph of f. The graph of g is a straight line with g(−1) = −6 and g(3) = 6.",
+    stem: "The diagram shows the graph of a function f. The graph of another function g is a straight line. g(−1) = −6 and g(3) = 6.",
     questionText: "Draw the graph of g on the diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -56734,7 +56734,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q5-a",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q5-a.png",
           "srcHash": "1e5983923d518bb27b39517278a3d1b3",
-          "alt": "The question as printed on the paper — Use the original graph of f. The graph of g is a straight line with g(−1) = −6 and g(3) = 6. Draw the graph of g on the diagram.",
+          "alt": "The question as printed on the paper — The diagram shows the graph of a function f. The graph of another function g is a straight line. g(−1) = −6 and g(3) = 6. Draw the graph of g on the diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -56755,7 +56755,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q5-b", topicId: "maths-5-1", conceptId: "p1-project-q5-b",
     section: "A", questionRef: "2012 OL Paper 1 Q5(b) — Project Maths",
-    stem: "Use the original graph of f. The graph of g is a straight line with g(−1) = −6 and g(3) = 6.",
+    stem: "The diagram shows the graph of a function f.",
     questionText: "Use the graphs to find both values of x for which g(x) = f(x).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -56782,7 +56782,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q5-b",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q5-b.png",
           "srcHash": "2fd6b8087d7b3a94e945d481c71f70b6",
-          "alt": "The question as printed on the paper — Use the original graph of f. The graph of g is a straight line with g(−1) = −6 and g(3) = 6. Use the graphs to find both values of x for which g(x) = f(x).",
+          "alt": "The question as printed on the paper — The diagram shows the graph of a function f. Use the graphs to find both values of x for which g(x) = f(x).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -56803,7 +56803,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q5-c", topicId: "maths-4-2", conceptId: "p1-project-q5-c",
     section: "A", questionRef: "2012 OL Paper 1 Q5(c) — Project Maths",
-    stem: "Use the original graph of f. The graph of g is a straight line with g(−1) = −6 and g(3) = 6.",
+    stem: "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b · f: x ↦ x² + px + q · where a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown.",
     questionText: "For x ∈ ℝ, g(x) = ax + b and f(x) = x² + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at −1 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -56828,7 +56828,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q5-c",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q5-c.png",
           "srcHash": "998fc04abd6de60efa483d52e08a69f5",
-          "alt": "The question as printed on the paper — Use the original graph of f. The graph of g is a straight line with g(−1) = −6 and g(3) = 6. For x ∈ ℝ, g(x) = ax + b and f(x) = x² + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at −1 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x).",
+          "alt": "The question as printed on the paper — The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b · f: x ↦ x² + px + q · where a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown. For x ∈ ℝ, g(x) = ax + b and f(x) = x² + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at −1 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -56849,7 +56849,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q6-a", topicId: "maths-5-1", conceptId: "p1-project-q6-a",
     section: "A", questionRef: "2012 OL Paper 1 Q6(a) — Project Maths",
-    stem: "The original diagram shows f(x) = x³ − x² − x + 6 for x ∈ ℝ.",
+    stem: "The diagram shows the graph of the cubic function f, defined for x ∈ ℝ as f: x ↦ x³ − x² − x + 6.",
     questionText: "Find the coordinates of the point at which f cuts the y-axis.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -56874,7 +56874,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q6-a",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q6-a.png",
           "srcHash": "387869bb0cbc1ba47725238fe9b4069f",
-          "alt": "The question as printed on the paper — The original diagram shows f(x) = x³ − x² − x + 6 for x ∈ ℝ. Find the coordinates of the point at which f cuts the y-axis.",
+          "alt": "The question as printed on the paper — The diagram shows the graph of the cubic function f, defined for x ∈ ℝ as f: x ↦ x³ − x² − x + 6. Find the coordinates of the point at which f cuts the y-axis.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -56895,7 +56895,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q6-b", topicId: "maths-5-2", conceptId: "p1-project-q6-b",
     section: "A", questionRef: "2012 OL Paper 1 Q6(b) — Project Maths",
-    stem: "The original diagram shows f(x) = x³ − x² − x + 6 for x ∈ ℝ.",
+    stem: "The diagram shows the graph of the cubic function f, defined for x ∈ ℝ as f: x ↦ x³ − x² − x + 6.",
     questionText: "f has a minimum turning point at (1, 5). Find the coordinates of the maximum turning point.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -56921,7 +56921,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q6-b",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q6-b.png",
           "srcHash": "a0401915c7b6e1644f01a96a97177093",
-          "alt": "The question as printed on the paper — The original diagram shows f(x) = x³ − x² − x + 6 for x ∈ ℝ. f has a minimum turning point at (1, 5). Find the coordinates of the maximum turning point.",
+          "alt": "The question as printed on the paper — The diagram shows the graph of the cubic function f, defined for x ∈ ℝ as f: x ↦ x³ − x² − x + 6. f has a minimum turning point at (1, 5). Find the coordinates of the maximum turning point.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -56942,7 +56942,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q6-c", topicId: "maths-5-2", conceptId: "p1-project-q6-c",
     section: "A", questionRef: "2012 OL Paper 1 Q6(c) — Project Maths",
-    stem: "The original diagram shows f(x) = x³ − x² − x + 6 for x ∈ ℝ.",
+    stem: "The diagram shows the graph of the cubic function f, defined for x ∈ ℝ as f: x ↦ x³ − x² − x + 6. The lines k and l are tangents to the curve y = f(x) and l is parallel to k. The equation of k is 4x − y + 9 = 0.",
     questionText: "The lines k and l are parallel tangents to y = f(x). The equation of k is 4x − y + 9 = 0. Find the x-coordinate of the point where l is tangent to the curve.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -56967,7 +56967,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q6-c",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q6-c.png",
           "srcHash": "2e35d3af3047e1c87d13e7077489d002",
-          "alt": "The question as printed on the paper — The original diagram shows f(x) = x³ − x² − x + 6 for x ∈ ℝ. The lines k and l are parallel tangents to y = f(x). The equation of k is 4x − y + 9 = 0. Find the x-coordinate of the point where l is tangent to the curve.",
+          "alt": "The question as printed on the paper — The diagram shows the graph of the cubic function f, defined for x ∈ ℝ as f: x ↦ x³ − x² − x + 6. The lines k and l are tangents to the curve y = f(x) and l is parallel to k. The equation of k is 4x − y + 9 = 0. The lines k and l are parallel tangents to y = f(x). The equation of k is 4x − y + 9 = 0. Find the x-coordinate of the point where l is tangent to the curve.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -56988,7 +56988,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q7-a", topicId: "maths-3-1", conceptId: "p1-project-q7-a",
     section: "B", questionRef: "2012 OL Paper 1 Q7(a) — Project Maths",
-    stem: "In the examination model, Clark’s rule is C = (W/68) × A, where C is the child’s dose, A the adult dose and W the child’s weight in kg.",
+    stem: "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A · where C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day.",
     questionText: "The adult dose is 125 mg per day. Calculate the dose for a child weighing 30 kg using Clark’s rule, to the nearest 5 mg.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -57012,7 +57012,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q7-a",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q7-a.png",
           "srcHash": "e4554f0f58e53decea06e948b4ad4831",
-          "alt": "The question as printed on the paper — In the examination model, Clark’s rule is C = (W/68) × A, where C is the child’s dose, A the adult dose and W the child’s weight in kg. The adult dose is 125 mg per day. Calculate the dose for a child weighing 30 kg using Clark’s rule, to the nearest 5 mg.",
+          "alt": "The question as printed on the paper — Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A · where C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day. The adult dose is 125 mg per day. Calculate the dose for a child weighing 30 kg using Clark’s rule, to the nearest 5 mg.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -57033,7 +57033,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q7-b-i", topicId: "maths-4-1", conceptId: "p1-project-q7-b-i",
     section: "B", questionRef: "2012 OL Paper 1 Q7(b)(i) — Project Maths",
-    stem: "Write a formula that exactly matches the supplied description of Young’s rule. State clearly the meaning of any letters used.",
+    stem: "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out the child’s dose is called Young’s rule. Below are three different descriptions of Young’s rule, taken from the internet.",
     questionText: "Divide the child’s age by the child’s age plus 12, then multiply by the usual adult dose.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57057,7 +57057,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q7-b-i",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q7-b-i.png",
           "srcHash": "a96b5192ce1684f2fbebde6225c9759e",
-          "alt": "The question as printed on the paper — Write a formula that exactly matches the supplied description of Young’s rule. State clearly the meaning of any letters used. Divide the child’s age by the child’s age plus 12, then multiply by the usual adult dose.",
+          "alt": "The question as printed on the paper — Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out the child’s dose is called Young’s rule. Below are three different descriptions of Young’s rule, taken from the internet. Divide the child’s age by the child’s age plus 12, then multiply by the usual adult dose.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -57078,7 +57078,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q7-b-ii", topicId: "maths-4-1", conceptId: "p1-project-q7-b-ii",
     section: "B", questionRef: "2012 OL Paper 1 Q7(b)(ii) — Project Maths",
-    stem: "Write a formula that exactly matches the supplied description of Young’s rule. State clearly the meaning of any letters used.",
+    stem: "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out the child’s dose is called Young’s rule. Below are three different descriptions of Young’s rule, taken from the internet.",
     questionText: "Add 12 to the child’s age, divide the sum by the child’s age, then divide the adult dose by the figure obtained.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57102,7 +57102,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q7-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q7-b-ii.png",
           "srcHash": "b4cd9c2c7ee5c4fdc2168cbbe3cf722a",
-          "alt": "The question as printed on the paper — Write a formula that exactly matches the supplied description of Young’s rule. State clearly the meaning of any letters used. Add 12 to the child’s age, divide the sum by the child’s age, then divide the adult dose by the figure obtained.",
+          "alt": "The question as printed on the paper — Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out the child’s dose is called Young’s rule. Below are three different descriptions of Young’s rule, taken from the internet. Add 12 to the child’s age, divide the sum by the child’s age, then divide the adult dose by the figure obtained.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -57124,7 +57124,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q7-b-iii", topicId: "maths-4-1", conceptId: "p1-project-q7-b-iii",
     section: "B", questionRef: "2012 OL Paper 1 Q7(b)(iii) — Project Maths",
-    stem: "Write a formula that exactly matches the supplied description of Young’s rule. State clearly the meaning of any letters used.",
+    stem: "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out the child’s dose is called Young’s rule. Below are three different descriptions of Young’s rule, taken from the internet.",
     questionText: "Multiply the adult dose by the child’s age in years and divide the result by the child’s age plus 12.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57148,7 +57148,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q7-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q7-b-iii.png",
           "srcHash": "af08b39f7d6659c11b8984d8713fd5a4",
-          "alt": "The question as printed on the paper — Write a formula that exactly matches the supplied description of Young’s rule. State clearly the meaning of any letters used. Multiply the adult dose by the child’s age in years and divide the result by the child’s age plus 12.",
+          "alt": "The question as printed on the paper — Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out the child’s dose is called Young’s rule. Below are three different descriptions of Young’s rule, taken from the internet. Multiply the adult dose by the child’s age in years and divide the result by the child’s age plus 12.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -57170,7 +57170,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q7-c", topicId: "maths-4-1", conceptId: "p1-project-q7-c",
     section: "B", questionRef: "2012 OL Paper 1 Q7(c) — Project Maths",
-    stem: "Young’s rule is described three ways: divide age by (age + 12), then multiply by adult dose; divide adult dose by ((age + 12)/age); or divide (adult dose × age) by (age + 12).",
+    stem: "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure.",
     questionText: "Explain why the three formulae in part (b) all give the same result.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57193,7 +57193,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q7-c",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q7-c.png",
           "srcHash": "334a2ee8a3427b14f91dc9aea28bc4d2",
-          "alt": "The question as printed on the paper — Young’s rule is described three ways: divide age by (age + 12), then multiply by adult dose; divide adult dose by ((age + 12)/age); or divide (adult dose × age) by (age + 12). Explain why the three formulae in part (b) all give the same result.",
+          "alt": "The question as printed on the paper — Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Explain why the three formulae in part (b) all give the same result.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -57214,7 +57214,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q7-d", topicId: "maths-4-1", conceptId: "p1-project-q7-d",
     section: "B", questionRef: "2012 OL Paper 1 Q7(d) — Project Maths",
-    stem: "Young’s rule is described three ways: divide age by (age + 12), then multiply by adult dose; divide adult dose by ((age + 12)/age); or divide (adult dose × age) by (age + 12).",
+    stem: "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. The adult dose of a certain medicine is 150 mg per day.",
     questionText: "The adult dose is 150 mg per day. According to Young’s rule, what is the correct dose for a six-year-old child?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57238,7 +57238,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q7-d",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q7-d.png",
           "srcHash": "cdb8a91647b62f1e1cd9825141138ead",
-          "alt": "The question as printed on the paper — Young’s rule is described three ways: divide age by (age + 12), then multiply by adult dose; divide adult dose by ((age + 12)/age); or divide (adult dose × age) by (age + 12). The adult dose is 150 mg per day. According to Young’s rule, what is the correct dose for a six-year-old child?",
+          "alt": "The question as printed on the paper — Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. The adult dose of a certain medicine is 150 mg per day. The adult dose is 150 mg per day. According to Young’s rule, what is the correct dose for a six-year-old child?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -57259,7 +57259,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q7-e", topicId: "maths-4-2", conceptId: "p1-project-q7-e",
     section: "B", questionRef: "2012 OL Paper 1 Q7(e) — Project Maths",
-    stem: "Young’s rule is described three ways: divide age by (age + 12), then multiply by adult dose; divide adult dose by ((age + 12)/age); or divide (adult dose × age) by (age + 12).",
+    stem: "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Young’s rule results in a certain child being given one fifth of the adult dose of a medicine.",
     questionText: "Young’s rule gives a child one fifth of the adult dose. How old is the child?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57285,7 +57285,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q7-e",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q7-e.png",
           "srcHash": "eb69bc90a971f26727b8a4c89c948378",
-          "alt": "The question as printed on the paper — Young’s rule is described three ways: divide age by (age + 12), then multiply by adult dose; divide adult dose by ((age + 12)/age); or divide (adult dose × age) by (age + 12). Young’s rule gives a child one fifth of the adult dose. How old is the child?",
+          "alt": "The question as printed on the paper — Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Young’s rule results in a certain child being given one fifth of the adult dose of a medicine. Young’s rule gives a child one fifth of the adult dose. How old is the child?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -57306,7 +57306,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q7-f", topicId: "maths-5-1", conceptId: "p1-project-q7-f",
     section: "B", questionRef: "2012 OL Paper 1 Q7(f) — Project Maths",
-    stem: "Use the original BSA chart and the examination rule: child’s dose = (child’s BSA in m² / 1·73) × adult dose. Join height on the left scale to weight on the right to read the BSA.",
+    stem: "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose · BSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day.",
     questionText: "The adult dose is 200 mg per day. Use the BSA rule to calculate the dose for a child of height 125 cm and weight 26 kg.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57333,7 +57333,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q7-f",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q7-f.png",
           "srcHash": "8f902d2c06362ceaf7d39a0fda2242b1",
-          "alt": "The question as printed on the paper — Use the original BSA chart and the examination rule: child’s dose = (child’s BSA in m² / 1·73) × adult dose. Join height on the left scale to weight on the right to read the BSA. The adult dose is 200 mg per day. Use the BSA rule to calculate the dose for a child of height 125 cm and weight 26 kg.",
+          "alt": "The question as printed on the paper — Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose · BSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day. The adult dose is 200 mg per day. Use the BSA rule to calculate the dose for a child of height 125 cm and weight 26 kg.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -57354,7 +57354,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q7-g", topicId: "maths-4-2", conceptId: "p1-project-q7-g",
     section: "B", questionRef: "2012 OL Paper 1 Q7(g) — Project Maths",
-    stem: "In the examination model, Clark’s rule is C = (W/68) × A, where C is the child’s dose, A the adult dose and W the child’s weight in kg. Young’s rule is described three ways: divide age by (age + 12), then multiply by adult dose; divide adult dose by ((age + 12)/age); or divide (adult dose × age) by (age + 12). Use the original BSA chart and the examination rule: child’s dose = (child’s BSA in m² / 1·73) × adult dose. Join height on the left scale to weight on the right to read the BSA.",
+    stem: "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. The following apply in the case of a certain medicine and a certain child: ▪ the child is nine years old ▪ Clark’s rule and Young’s rule both give a dose of 90 mg per day ▪ the BSA rule gives a dose of 130 mg per day.",
     questionText: "A child is nine years old. Clark’s and Young’s rules both give 90 mg per day; the BSA rule gives 130 mg per day. Find the weight and height of the child.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57381,7 +57381,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q7-g",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q7-g.png",
           "srcHash": "0e822d4e1d28d3bb7b319b8f5a82ba27",
-          "alt": "The question as printed on the paper — In the examination model, Clark’s rule is C = (W/68) × A, where C is the child’s dose, A the adult dose and W the child’s weight in kg. Young’s rule is described three ways: divide age by (age + 12), then multiply by adult dose; divide adult dose by ((age + 12)/age); or divide (adult dose × age) by (age + 12). Use the original BSA chart and the examination rule: child’s dose = (child’s BSA in m² / 1·73) × adult dose. Join height on the left scale to weight on the right to read the BSA. A child is nine years old. Clark’s and Young’s rules both give 90 mg per day; the BSA rule gives 130 mg per day. Find the weight and height of the child.",
+          "alt": "The question as printed on the paper — Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. The following apply in the case of a certain medicine and a certain child: ▪ the child is nine years old ▪ Clark’s rule and Young’s rule both give a dose of 90 mg per day ▪ the BSA rule gives a dose of 130 mg per day. A child is nine years old. Clark’s and Young’s rules both give 90 mg per day; the BSA rule gives 130 mg per day. Find the weight and height of the child.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -57402,7 +57402,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q8-a", topicId: "maths-4-1", conceptId: "p1-project-q8-a",
     section: "B", questionRef: "2012 OL Paper 1 Q8(a) — Project Maths",
-    stem: "Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table.",
+    stem: "Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below.",
     questionText: "Draw the next row of coins, continuing the same pattern.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -57424,7 +57424,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q8-a",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q8-a.png",
           "srcHash": "7549d735ada5bc06c0a5954b4b6d361a",
-          "alt": "The question as printed on the paper — Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table. Draw the next row of coins, continuing the same pattern.",
+          "alt": "The question as printed on the paper — Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below. Draw the next row of coins, continuing the same pattern.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -57445,7 +57445,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q8-b", topicId: "maths-4-1", conceptId: "p1-project-q8-b",
     section: "B", questionRef: "2012 OL Paper 1 Q8(b) — Project Maths",
-    stem: "Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table.",
+    stem: "Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below. The table below gives the number of coins and the total value of the coins in each row.",
     questionText: "Complete the table for rows 4 to 7, giving the number of each denomination, total number and total value.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -57469,7 +57469,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q8-b",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q8-b.png",
           "srcHash": "f265a7e7be2d2d6ea102e07816fe8442",
-          "alt": "The question as printed on the paper — Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table. Complete the table for rows 4 to 7, giving the number of each denomination, total number and total value.",
+          "alt": "The question as printed on the paper — Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below. The table below gives the number of coins and the total value of the coins in each row. Complete the table for rows 4 to 7, giving the number of each denomination, total number and total value.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -57490,7 +57490,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q8-c", topicId: "maths-4-1", conceptId: "p1-project-q8-c",
     section: "B", questionRef: "2012 OL Paper 1 Q8(c)(i), (c)(ii) — Project Maths",
-    stem: "Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table.",
+    stem: "Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below.",
     questionText: "Complete both sentences in terms of n: (i) if n is odd, row n has 1-cent coins and 5-cent coins; (ii) if n is even, row n has 1-cent coins and 5-cent coins.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57516,7 +57516,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q8-c-i",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q8-c-i.png",
           "srcHash": "d156b6a57e3a6c98997f363eecc9d01a",
-          "alt": "The question as printed on the paper — Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table. Complete both sentences in terms of n: (i) if n is odd, row n has ___ 1-cent coins and ___ 5-cent coins; (ii) if n is even, row n has ___ 1-cent coins and ___ 5-cent coins.",
+          "alt": "The question as printed on the paper — Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below. Complete both sentences in terms of n: (i) if n is odd, row n has ___ 1-cent coins and ___ 5-cent coins; (ii) if n is even, row n has ___ 1-cent coins and ___ 5-cent coins.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -57537,7 +57537,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q8-d", topicId: "maths-4-1", conceptId: "p1-project-q8-d",
     section: "B", questionRef: "2012 OL Paper 1 Q8(d) — Project Maths",
-    stem: "Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table.",
+    stem: "Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below.",
     questionText: "Find the total number of coins in the 40th row.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -57563,7 +57563,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q8-d",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q8-d.png",
           "srcHash": "cd99a81e335d7527d48ee0fe1fd348d3",
-          "alt": "The question as printed on the paper — Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table. Find the total number of coins in the 40th row.",
+          "alt": "The question as printed on the paper — Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below. Find the total number of coins in the 40th row.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -57584,7 +57584,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q8-e", topicId: "maths-4-1", conceptId: "p1-project-q8-e",
     section: "B", questionRef: "2012 OL Paper 1 Q8(e) — Project Maths",
-    stem: "Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table.",
+    stem: "Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below.",
     questionText: "Find the total value of the coins in the 40th row.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57612,7 +57612,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q8-e",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q8-e.png",
           "srcHash": "73c507756434490b779fb42e9125990c",
-          "alt": "The question as printed on the paper — Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table. Find the total value of the coins in the 40th row.",
+          "alt": "The question as printed on the paper — Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below. Find the total value of the coins in the 40th row.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -57633,7 +57633,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p1-project-q8-f-g", topicId: "maths-4-1", conceptId: "p1-project-q8-f-g",
     section: "B", questionRef: "2012 OL Paper 1 Q8(f), (g) — Project Maths",
-    stem: "Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table.",
+    stem: "Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below.",
     questionText: "(f) Which row has coins with a total value of 337 cent? (g) Find the total value of the coins in the first 40 rows.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57663,7 +57663,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p1-project-q8-f",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p1-project-q8-f.png",
           "srcHash": "fa10d4b21cc07d82d528ed45ff6936b5",
-          "alt": "The question as printed on the paper — Lucy arranges 1-cent and 5-cent coins in rows. Use the original row pattern and table. (f) Which row has coins with a total value of 337 cent? (g) Find the total value of the coins in the first 40 rows.",
+          "alt": "The question as printed on the paper — Lucy is arranging 1 cent and 5 cent coins in rows. The pattern of coins in each row is as shown below. (f) Which row has coins with a total value of 337 cent? (g) Find the total value of the coins in the first 40 rows.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -58925,7 +58925,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q7-a-i", topicId: "maths-1-6", conceptId: "p2-project-q7-a-i",
     section: "B", questionRef: "2012 OL Paper 2 Q7(a)(i) — Project Maths",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
     questionText: "Show the annual total sales of cars over the six years, using a suitable chart.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -58947,7 +58947,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q7-a-i",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q7-a-i.png",
           "srcHash": "d070e8c7993ca8b836b261fde7530a54",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Show the annual total sales of cars over the six years, using a suitable chart.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Show the annual total sales of cars over the six years, using a suitable chart.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -58968,7 +58968,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q7-a-ii", topicId: "maths-1-6", conceptId: "p2-project-q7-a-ii",
     section: "B", questionRef: "2012 OL Paper 2 Q7(a)(ii) — Project Maths",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
     questionText: "Find the mean number of cars sold per year over the six years.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -58991,7 +58991,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q7-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q7-a-ii.png",
           "srcHash": "42796b9b2dea6a8bec2d387cf97b9df1",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Find the mean number of cars sold per year over the six years.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Find the mean number of cars sold per year over the six years.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -59012,7 +59012,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q7-a-iii", topicId: "maths-1-6", conceptId: "p2-project-q7-a-iii",
     section: "B", questionRef: "2012 OL Paper 2 Q7(a)(iii) — Project Maths",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
     questionText: "Calculate the percentage increase in annual car sales between 2009 and 2011.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -59036,7 +59036,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q7-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q7-a-iii.png",
           "srcHash": "1217acb66ac925d98423b79feaf77667",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Calculate the percentage increase in annual car sales between 2009 and 2011.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Calculate the percentage increase in annual car sales between 2009 and 2011.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -59057,7 +59057,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q7-a-iv", topicId: "maths-1-6", conceptId: "p2-project-q7-a-iv",
     section: "B", questionRef: "2012 OL Paper 2 Q7(a)(iv) — Project Maths",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Part (a)(iii) calculates the increase from 2009 to 2011.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Aoife says that this increase shows car sales are currently going well. Paul says that car sales are currently going badly. He says that sales have fallen by 52% since 2007 and that they are well below average.",
     questionText: "Aoife says the increase shows car sales are currently going well. Paul says they are going badly: sales have fallen by 52% since 2007 and are well below average. Complete the sentences to give a criticism of each argument.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -59080,7 +59080,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q7-a-iv",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q7-a-iv.png",
           "srcHash": "b0e0580a33b89dc30c9b68560eefb04d",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Part (a)(iii) calculates the increase from 2009 to 2011. Aoife says the increase shows car sales are currently going well. Paul says they are going badly: sales have fallen by 52% since 2007 and are well below average. Complete the sentences to give a criticism of each argument.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Aoife says that this increase shows car sales are currently going well. Paul says that car sales are currently going badly. He says that sales have fallen by 52% since 2007 and that they are well below average. Aoife says the increase shows car sales are currently going well. Paul says they are going badly: sales have fallen by 52% since 2007 and are well below average. Complete the sentences to give a criticism of each argument.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -59101,7 +59101,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q7-a-v", topicId: "maths-1-6", conceptId: "p2-project-q7-a-v",
     section: "B", questionRef: "2012 OL Paper 2 Q7(a)(v) — Project Maths",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
     questionText: "Give a more balanced description of the pattern of car sales over the six years.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -59124,7 +59124,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q7-a-v",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q7-a-v.png",
           "srcHash": "a34a0bb88bb368677a2820a512e79881",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Give a more balanced description of the pattern of car sales over the six years.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Give a more balanced description of the pattern of car sales over the six years.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -59145,7 +59145,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q7-b-i", topicId: "maths-1-6", conceptId: "p2-project-q7-b-i",
     section: "B", questionRef: "2012 OL Paper 2 Q7(b)(i) — Project Maths",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
     questionText: "Describe how the sales of the cars are distributed over the four quarters of each year.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -59168,7 +59168,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q7-b-i",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q7-b-i.png",
           "srcHash": "120c52676eaa84a7bca9e2c58996ba1c",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Describe how the sales of the cars are distributed over the four quarters of each year.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Describe how the sales of the cars are distributed over the four quarters of each year.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -59189,7 +59189,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q7-b-ii", topicId: "maths-1-6", conceptId: "p2-project-q7-b-ii",
     section: "B", questionRef: "2012 OL Paper 2 Q7(b)(ii) — Project Maths",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Part (b)(i) describes the distribution over the four quarters.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
     questionText: "Suggest a reason for this pattern of sales.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -59212,7 +59212,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q7-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q7-b-ii.png",
           "srcHash": "b92ce5c84bac21aa428836583e9c344c",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Part (b)(i) describes the distribution over the four quarters. Suggest a reason for this pattern of sales.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Suggest a reason for this pattern of sales.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -59233,7 +59233,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q7-b-iii", topicId: "maths-1-6", conceptId: "p2-project-q7-b-iii",
     section: "B", questionRef: "2012 OL Paper 2 Q7(b)(iii) — Project Maths",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
     questionText: "The sales for the first quarter of 2012 are 36 081. Find, with justification, an estimate for the total annual sales for 2012.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -59256,7 +59256,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q7-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q7-b-iii.png",
           "srcHash": "7e09835ba13a93093e933445848a8cea",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. The sales for the first quarter of 2012 are 36 081. Find, with justification, an estimate for the total annual sales for 2012.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. The sales for the first quarter of 2012 are 36 081. Find, with justification, an estimate for the total annual sales for 2012.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -59277,7 +59277,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q7-c-i", topicId: "maths-1-6", conceptId: "p2-project-q7-c-i",
     section: "B", questionRef: "2012 OL Paper 2 Q7(c)(i) — Project Maths",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Two pie charts are being used to show the change from 2006 to 2011 in the popularity of petrol and diesel cars.",
     questionText: "Two pie charts show the change from 2006 to 2011 in the popularity of petrol and diesel cars. Complete the second pie chart.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -59301,7 +59301,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q7-c-i",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q7-c-i.png",
           "srcHash": "67867fa7cb1a6d5b433f2dfda4cd83f3",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Two pie charts show the change from 2006 to 2011 in the popularity of petrol and diesel cars. Complete the second pie chart.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Two pie charts are being used to show the change from 2006 to 2011 in the popularity of petrol and diesel cars. Two pie charts show the change from 2006 to 2011 in the popularity of petrol and diesel cars. Complete the second pie chart.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -59322,7 +59322,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q7-c-ii", topicId: "maths-1-6", conceptId: "p2-project-q7-c-ii",
     section: "B", questionRef: "2012 OL Paper 2 Q7(c)(ii) — Project Maths",
-    stem: "Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011.",
     questionText: "Which of statements A–E best describes the change over time in the popularity of diesel cars as a percentage of the total? Write the letter corresponding to the correct answer in the box.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -59345,7 +59345,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q7-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q7-c-ii.png",
           "srcHash": "4b62405b5a0b27b5bfb55647e40553d9",
-          "alt": "The question as printed on the paper — Use the original table of new private cars sold in Ireland in each quarter of each year from 2006 to 2011, including the annual totals and engine types. Which of statements A–E best describes the change over time in the popularity of diesel cars as a percentage of the total? Write the letter corresponding to the correct answer in the box.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. Which of statements A–E best describes the change over time in the popularity of diesel cars as a percentage of the total? Write the letter corresponding to the correct answer in the box.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -59366,7 +59366,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q7-d-i", topicId: "maths-1-6", conceptId: "p2-project-q7-d-i",
     section: "B", questionRef: "2012 OL Paper 2 Q7(d)(i) — Project Maths",
-    stem: "Use the original CO₂ emissions data (g/km) for the 12 diesel and 12 petrol models. Part (d)(i) asks for a back-to-back stem-and-leaf plot.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. A survey of some of the most popular models of private cars sold in 2011 examined the CO₂ emissions in g/km from diesel engines and petrol engines. The data are as follows:",
     questionText: "Construct a back-to-back stem-and-leaf plot of the above data.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -59388,7 +59388,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q6-d-i",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q6-d-i.png",
           "srcHash": "833bcb0ad01ad3900ad3c433b05a1465",
-          "alt": "The question as printed on the paper — Use the original CO₂ emissions data (g/km) for the 12 diesel and 12 petrol models. Part (d)(i) asks for a back-to-back stem-and-leaf plot. Construct a back-to-back stem-and-leaf plot of the above data.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. A survey of some of the most popular models of private cars sold in 2011 examined the CO₂ emissions in g/km from diesel engines and petrol engines. The data are as follows: Construct a back-to-back stem-and-leaf plot of the above data.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -59409,7 +59409,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q7-d-ii", topicId: "maths-1-6", conceptId: "p2-project-q7-d-ii",
     section: "B", questionRef: "2012 OL Paper 2 Q7(d)(ii) — Project Maths",
-    stem: "Use the original CO₂ emissions data (g/km) for the 12 diesel and 12 petrol models. Part (d)(i) asks for a back-to-back stem-and-leaf plot.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. A survey of some of the most popular models of private cars sold in 2011 examined the CO₂ emissions in g/km from diesel engines and petrol engines. The data are as follows:",
     questionText: "Does the information suggest that diesel engines produce lower CO₂ emissions than petrol engines? Refer to the stem-and-leaf plot and an appropriate measure of central tendency.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -59431,7 +59431,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q6-d-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q6-d-ii.png",
           "srcHash": "2325a79c8ad777e2bec9d19f419a0c36",
-          "alt": "The question as printed on the paper — Use the original CO₂ emissions data (g/km) for the 12 diesel and 12 petrol models. Part (d)(i) asks for a back-to-back stem-and-leaf plot. Does the information suggest that diesel engines produce lower CO₂ emissions than petrol engines? Refer to the stem-and-leaf plot and an appropriate measure of central tendency.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. A survey of some of the most popular models of private cars sold in 2011 examined the CO₂ emissions in g/km from diesel engines and petrol engines. The data are as follows: Does the information suggest that diesel engines produce lower CO₂ emissions than petrol engines? Refer to the stem-and-leaf plot and an appropriate measure of central tendency.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -59452,7 +59452,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q7-d-iii", topicId: "maths-1-6", conceptId: "p2-project-q7-d-iii",
     section: "B", questionRef: "2012 OL Paper 2 Q7(d)(iii) — Project Maths",
-    stem: "Use the original CO₂ emissions data (g/km) for the 12 diesel and 12 petrol models. Part (d)(i) asks for a back-to-back stem-and-leaf plot.",
+    stem: "The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. A survey of some of the most popular models of private cars sold in 2011 examined the CO₂ emissions in g/km from diesel engines and petrol engines. The data are as follows:",
     questionText: "Does the information suggest greater variation in the CO₂ emissions of diesel engines than petrol engines? Refer to the stem-and-leaf plot and an appropriate measure of variability.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -59474,7 +59474,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-q6-d-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q6-d-iii.png",
           "srcHash": "4238c3cfa7d1b450b9b6bce1a16075f2",
-          "alt": "The question as printed on the paper — Use the original CO₂ emissions data (g/km) for the 12 diesel and 12 petrol models. Part (d)(i) asks for a back-to-back stem-and-leaf plot. Does the information suggest greater variation in the CO₂ emissions of diesel engines than petrol engines? Refer to the stem-and-leaf plot and an appropriate measure of variability.",
+          "alt": "The question as printed on the paper — The following table gives data on new private cars sold in Ireland in each quarter of each year from 2006 to 2011. A survey of some of the most popular models of private cars sold in 2011 examined the CO₂ emissions in g/km from diesel engines and petrol engines. The data are as follows: Does the information suggest greater variation in the CO₂ emissions of diesel engines than petrol engines? Refer to the stem-and-leaf plot and an appropriate measure of variability.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level — © State Examinations Commission"
     },
@@ -59495,7 +59495,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q8-a-i", topicId: "maths-2-1", conceptId: "p2-project-q8-a-i",
     section: "B", questionRef: "2012 OL Paper 2 Q8(a)(i) — Project Maths",
-    stem: "The planned roof supports form scalene triangles of different sizes.",
+    stem: "The planned supports for the roof of a building form scalene triangles of different sizes.",
     questionText: "Explain what is meant by a scalene triangle.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -59517,7 +59517,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q8-a-i",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q8-a-i.png",
           "srcHash": "1fccbe2da2b8e3737e93f3fbe87a6b17",
-          "alt": "The question as printed on the paper — The planned roof supports form scalene triangles of different sizes. Explain what is meant by a scalene triangle.",
+          "alt": "The question as printed on the paper — The planned supports for the roof of a building form scalene triangles of different sizes. Explain what is meant by a scalene triangle.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -59539,7 +59539,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q8-a-ii", topicId: "maths-2-1", conceptId: "p2-project-q8-a-ii",
     section: "B", questionRef: "2012 OL Paper 2 Q8(a)(ii) — Project Maths",
-    stem: "Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram.",
+    stem: "The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°.",
     questionText: "Find the length of [FG].",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -59562,7 +59562,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q8-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q8-a-ii.png",
           "srcHash": "b9db8c0af299760ef72dd5a9dcebe1d3",
-          "alt": "The question as printed on the paper — Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram. Find the length of [FG].",
+          "alt": "The question as printed on the paper — The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Find the length of [FG].",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -59584,7 +59584,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q8-a-iii", topicId: "maths-2-4", conceptId: "p2-project-q8-a-iii",
     section: "B", questionRef: "2012 OL Paper 2 Q8(a)(iii) — Project Maths",
-    stem: "Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram.",
+    stem: "The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°.",
     questionText: "Find the length of [BD], correct to three decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -59607,7 +59607,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q8-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q8-a-iii.png",
           "srcHash": "4d930df2ba5c4b541a9153e8f73d98c0",
-          "alt": "The question as printed on the paper — Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram. Find the length of [BD], correct to three decimal places.",
+          "alt": "The question as printed on the paper — The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Find the length of [BD], correct to three decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -59629,7 +59629,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q8-a-iv", topicId: "maths-2-1", conceptId: "p2-project-q8-a-iv",
     section: "B", questionRef: "2012 OL Paper 2 Q8(a)(iv) — Project Maths",
-    stem: "Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram.",
+    stem: "The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°.",
     questionText: "The centre of the enlargement is O. Find the distance from O to the point B.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -59652,7 +59652,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q8-a-iv",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q8-a-iv.png",
           "srcHash": "9c535f1c470a3be349959dcc2560c750",
-          "alt": "The question as printed on the paper — Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram. The centre of the enlargement is O. Find the distance from O to the point B.",
+          "alt": "The question as printed on the paper — The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. The centre of the enlargement is O. Find the distance from O to the point B.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -59674,7 +59674,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q8-a-v", topicId: "maths-2-4", conceptId: "p2-project-q8-a-v",
     section: "B", questionRef: "2012 OL Paper 2 Q8(a)(v) — Project Maths",
-    stem: "Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram.",
+    stem: "The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. A condition of the planning is that the height of the point G above the horizontal line BF cannot exceed 11·6 m.",
     questionText: "The height of G above the horizontal line BF cannot exceed 11·6 m. Does the plan meet this condition? Justify your answer by calculation.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -59697,7 +59697,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q8-a-v",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q8-a-v.png",
           "srcHash": "359e78cceb9aef87f30dd29a19360aa7",
-          "alt": "The question as printed on the paper — Triangles ABC, CDE and EFG form roof supports. CDE is the enlargement of ABC and EFG is the enlargement of CDE under the same enlargement. |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. Use the original diagram. The height of G above the horizontal line BF cannot exceed 11·6 m. Does the plan meet this condition? Justify your answer by calculation.",
+          "alt": "The question as printed on the paper — The planned supports for the roof of a building form scalene triangles of different sizes. The triangle EFG is the image of the triangle CDE under an enlargement and the triangle CDE is the image of the triangle ABC under the same enlargement. The proposed dimensions for the structure are |AB| = 7·2 m, |BC| = 8 m, |CD| = 9 m and |∠DCB| = 60°. A condition of the planning is that the height of the point G above the horizontal line BF cannot exceed 11·6 m. The height of G above the horizontal line BF cannot exceed 11·6 m. Does the plan meet this condition? Justify your answer by calculation.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -59719,7 +59719,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q8-b-i", topicId: "maths-3-4", conceptId: "p2-project-q8-b-i",
     section: "B", questionRef: "2012 OL Paper 2 Q8(b)(i) — Project Maths",
-    stem: "A horizontal line is drawn across the widest part of an irregular shape and five offsets at equal intervals. Each grid unit represents 5 mm.",
+    stem: "In order to estimate the area of the irregular shape shown below, a horizontal line was drawn across the widest part of the shape and five offsets (perpendicular lines) were drawn at equal intervals along this line.",
     questionText: "Find the lengths of the horizontal line and the offsets, taking each grid unit as 5 mm, and record the lengths on the diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -59743,7 +59743,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q8-b-i",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q8-b-i.png",
           "srcHash": "3fa14f52d78204e7d53b9dbd827d6756",
-          "alt": "The question as printed on the paper — A horizontal line is drawn across the widest part of an irregular shape and five offsets at equal intervals. Each grid unit represents 5 mm. Find the lengths of the horizontal line and the offsets, taking each grid unit as 5 mm, and record the lengths on the diagram.",
+          "alt": "The question as printed on the paper — In order to estimate the area of the irregular shape shown below, a horizontal line was drawn across the widest part of the shape and five offsets (perpendicular lines) were drawn at equal intervals along this line. Find the lengths of the horizontal line and the offsets, taking each grid unit as 5 mm, and record the lengths on the diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -59764,7 +59764,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Ordinary Level — © State Examinations Commission.",
     id: "maths-2012-ol-p2-project-q8-b-ii", topicId: "maths-3-4", conceptId: "p2-project-q8-b-ii",
     section: "B", questionRef: "2012 OL Paper 2 Q8(b)(ii) — Project Maths",
-    stem: "A horizontal line is drawn across the widest part of an irregular shape and five offsets at equal intervals. Each grid unit represents 5 mm. Part (b)(i) asks for the lengths of the horizontal line and offsets.",
+    stem: "In order to estimate the area of the irregular shape shown below, a horizontal line was drawn across the widest part of the shape and five offsets (perpendicular lines) were drawn at equal intervals along this line.",
     questionText: "Use the trapezoidal rule to estimate the area of the shape.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -59787,7 +59787,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-OL-ask-p2-project-q8-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-OL-ask-p2-project-q8-b-ii.png",
           "srcHash": "7d88a71a2344f8a28cf671e8e2b8a8b8",
-          "alt": "The question as printed on the paper — A horizontal line is drawn across the widest part of an irregular shape and five offsets at equal intervals. Each grid unit represents 5 mm. Part (b)(i) asks for the lengths of the horizontal line and offsets. Use the trapezoidal rule to estimate the area of the shape.",
+          "alt": "The question as printed on the paper — In order to estimate the area of the irregular shape shown below, a horizontal line was drawn across the widest part of the shape and five offsets (perpendicular lines) were drawn at equal intervals along this line. Use the trapezoidal rule to estimate the area of the shape.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Ordinary Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -61198,7 +61198,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-q6-a-i", topicId: "maths-5-1", conceptId: "p1-q6-a-i",
     section: "A", questionRef: "2011 OL Paper 1 Q6(a)(i)",
-    stem: "f is the periodic function defined for all real x by the original graph.",
+    stem: "f: x → f(x) is a periodic function defined for x ∈ ℝ. The period is as indicated in the diagram.",
     questionText: "Write down the period and range of f.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -61221,7 +61221,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-q6-a-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-q6-a-i.png",
           "srcHash": "6d89ddcdee498038f20c4f69acded5ad",
-          "alt": "The question as printed on the paper — f is the periodic function defined for all real x by the original graph. Write down the period and range of f.",
+          "alt": "The question as printed on the paper — f: x → f(x) is a periodic function defined for x ∈ ℝ. The period is as indicated in the diagram. Write down the period and range of f.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -61242,7 +61242,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-q6-a-ii", topicId: "maths-5-1", conceptId: "p1-q6-a-ii",
     section: "A", questionRef: "2011 OL Paper 1 Q6(a)(ii)",
-    stem: "f is the periodic function defined for all real x by the original graph.",
+    stem: "f: x → f(x) is a periodic function defined for x ∈ ℝ. The period is as indicated in the diagram.",
     questionText: "Find f(71).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -61265,7 +61265,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-q6-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-q6-a-ii.png",
           "srcHash": "878e679d5cbc7f9fb72d456280c696ca",
-          "alt": "The question as printed on the paper — f is the periodic function defined for all real x by the original graph. Find f(71).",
+          "alt": "The question as printed on the paper — f: x → f(x) is a periodic function defined for x ∈ ℝ. The period is as indicated in the diagram. Find f(71).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -61371,7 +61371,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-q6-c-i", topicId: "maths-5-2", conceptId: "p1-q6-c-i",
     section: "A", questionRef: "2011 OL Paper 1 Q6(c)(i)",
-    stem: "f(x) = 2x + 1/x, for real x ≠ 0.",
+    stem: "Let f(x) = 2x + 1/x, where x ∈ ℝ and x ≠ 0.",
     questionText: "Find the tangent to y = f(x) at P(1, 3).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -61393,7 +61393,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-q6-c-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-q6-c-i.png",
           "srcHash": "be0903f1434d7d15531ea6c00f63076b",
-          "alt": "The question as printed on the paper — f(x) = 2x + 1/x, for real x ≠ 0. Find the tangent to y = f(x) at P(1, 3).",
+          "alt": "The question as printed on the paper — Let f(x) = 2x + 1/x, where x ∈ ℝ and x ≠ 0. Find the tangent to y = f(x) at P(1, 3).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -61414,7 +61414,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-q6-c-ii", topicId: "maths-5-2", conceptId: "p1-q6-c-ii",
     section: "A", questionRef: "2011 OL Paper 1 Q6(c)(ii)",
-    stem: "f(x) = 2x + 1/x, for real x ≠ 0.",
+    stem: "Let f(x) = 2x + 1/x, where x ∈ ℝ and x ≠ 0. Q is another point on the curve y = f(x) such that the tangent at Q is parallel to the tangent at P.",
     questionText: "Q is another point on y = f(x) whose tangent is parallel to the tangent at P(1, 3). Find Q.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -61437,7 +61437,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-q6-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-q6-c-ii.png",
           "srcHash": "dcced2d0bf5f9f4769affd4f6b5f428f",
-          "alt": "The question as printed on the paper — f(x) = 2x + 1/x, for real x ≠ 0. Q is another point on y = f(x) whose tangent is parallel to the tangent at P(1, 3). Find Q.",
+          "alt": "The question as printed on the paper — Let f(x) = 2x + 1/x, where x ∈ ℝ and x ≠ 0. Q is another point on the curve y = f(x) such that the tangent at Q is parallel to the tangent at P. Q is another point on y = f(x) whose tangent is parallel to the tangent at P(1, 3). Find Q.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -61716,7 +61716,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-q8-i", topicId: "maths-5-1", conceptId: "p1-q8-i",
     section: "A", questionRef: "2011 OL Paper 1 Q8(i)",
-    stem: "f(x) = 1/(x + 2), where x is real and x ≠ −2.",
+    stem: "Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2.",
     questionText: "Copy and complete the original table of f(x).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -61738,7 +61738,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-q8-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-q8-i.png",
           "srcHash": "4283608e86ec93b351ac1b099df14fff",
-          "alt": "The question as printed on the paper — f(x) = 1/(x + 2), where x is real and x ≠ −2. Copy and complete the original table of f(x).",
+          "alt": "The question as printed on the paper — Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2. Copy and complete the original table of f(x).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -61759,7 +61759,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-q8-ii", topicId: "maths-5-1", conceptId: "p1-q8-ii",
     section: "A", questionRef: "2011 OL Paper 1 Q8(ii)",
-    stem: "f(x) = 1/(x + 2), where x is real and x ≠ −2.",
+    stem: "Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2. The diagram shows part of the graph of the function f.",
     questionText: "Copy and complete the original graph from x = −5 to x = 1.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -61782,7 +61782,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-q8-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-q8-ii.png",
           "srcHash": "a701d2a544e4beb16aacee42828a692d",
-          "alt": "The question as printed on the paper — f(x) = 1/(x + 2), where x is real and x ≠ −2. Copy and complete the original graph from x = −5 to x = 1.",
+          "alt": "The question as printed on the paper — Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2. The diagram shows part of the graph of the function f. Copy and complete the original graph from x = −5 to x = 1.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -61803,7 +61803,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-q8-iii", topicId: "maths-5-1", conceptId: "p1-q8-iii",
     section: "A", questionRef: "2011 OL Paper 1 Q8(iii)",
-    stem: "f(x) = 1/(x + 2), where x is real and x ≠ −2. Complete f’s original graph from x = −5 to x = 1.",
+    stem: "Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2.",
     questionText: "On the same diagram, draw g(x) = x + 2 for −5 ≤ x ≤ 1.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -61826,7 +61826,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-q8-iii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-q8-iii.png",
           "srcHash": "cba961b5173994d248c9a1fd28f99885",
-          "alt": "The question as printed on the paper — f(x) = 1/(x + 2), where x is real and x ≠ −2. Complete f’s original graph from x = −5 to x = 1. On the same diagram, draw g(x) = x + 2 for −5 ≤ x ≤ 1.",
+          "alt": "The question as printed on the paper — Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2. On the same diagram, draw g(x) = x + 2 for −5 ≤ x ≤ 1.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -61847,7 +61847,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-q8-iv", topicId: "maths-5-1", conceptId: "p1-q8-iv",
     section: "A", questionRef: "2011 OL Paper 1 Q8(iv)",
-    stem: "f(x) = 1/(x + 2), where x is real and x ≠ −2. g(x) = x + 2, drawn for −5 ≤ x ≤ 1; complete the original graph of f on that same interval.",
+    stem: "Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2.",
     questionText: "Use your graphs to estimate the range of x for which f(x) ≤ g(x).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -61869,7 +61869,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-q8-iv",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-q8-iv.png",
           "srcHash": "3d5fa57f773bc915d07a2e9a28fdde26",
-          "alt": "The question as printed on the paper — f(x) = 1/(x + 2), where x is real and x ≠ −2. g(x) = x + 2, drawn for −5 ≤ x ≤ 1; complete the original graph of f on that same interval. Use your graphs to estimate the range of x for which f(x) ≤ g(x).",
+          "alt": "The question as printed on the paper — Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2. Use your graphs to estimate the range of x for which f(x) ≤ g(x).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -61891,7 +61891,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-q8-v", topicId: "maths-5-2", conceptId: "p1-q8-v",
     section: "A", questionRef: "2011 OL Paper 1 Q8(v)",
-    stem: "f(x) = 1/(x + 2), where x is real and x ≠ −2.",
+    stem: "Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2.",
     questionText: "Prove that y = f(x) has no turning points.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -61914,7 +61914,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-q8-v",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-q8-v.png",
           "srcHash": "1bc71ff0e3dab747d4365e6af5bf23db",
-          "alt": "The question as printed on the paper — f(x) = 1/(x + 2), where x is real and x ≠ −2. Prove that y = f(x) has no turning points.",
+          "alt": "The question as printed on the paper — Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2. Prove that y = f(x) has no turning points.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -61935,7 +61935,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q1-a-i", topicId: "maths-3-4", conceptId: "p2-q1-a-i",
     section: "A", questionRef: "2011 OL Paper 2 Q1(a)(i)",
-    stem: "The original diagram shows a 14 cm by 8 cm rectangle with an unshaded right triangle of height 5 cm and base 14 − 10 cm.",
     questionText: "Calculate the area of the rectangle.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -61957,7 +61956,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q1-a-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q1-a-i.png",
           "srcHash": "d60250fce79246ed5646feac66bf9af9",
-          "alt": "The question as printed on the paper — The original diagram shows a 14 cm by 8 cm rectangle with an unshaded right triangle of height 5 cm and base 14 − 10 cm. Calculate the area of the rectangle.",
+          "alt": "The question as printed on the paper — Calculate the area of the rectangle.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -61978,7 +61977,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q1-a-ii", topicId: "maths-3-4", conceptId: "p2-q1-a-ii",
     section: "A", questionRef: "2011 OL Paper 2 Q1(a)(ii)",
-    stem: "The original diagram shows a 14 cm by 8 cm rectangle with an unshaded right triangle of height 5 cm and base 14 − 10 cm.",
     questionText: "Hence calculate the area of the shaded region.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -62000,7 +61998,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q1-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q1-a-ii.png",
           "srcHash": "061e515f1909034a5740227e7477f1d6",
-          "alt": "The question as printed on the paper — The original diagram shows a 14 cm by 8 cm rectangle with an unshaded right triangle of height 5 cm and base 14 − 10 cm. Hence calculate the area of the shaded region.",
+          "alt": "The question as printed on the paper — Hence calculate the area of the shaded region.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -62021,7 +62019,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q1-b-i", topicId: "maths-3-4", conceptId: "p2-q1-b-i",
     section: "A", questionRef: "2011 OL Paper 2 Q1(b)(i)",
-    stem: "The original sketch gives seven perpendicular heights 0, 0.6, 1.8, 2.7, 2.2, 2.4 and 2.0 metres at equal intervals of 1.2 metres.",
+    stem: "The sketch shows a section of a wall that is to be painted. At equal intervals of 1·2 m along the bottom of the wall, perpendicular measurements are made to the uneven edge, as shown on the sketch.",
     questionText: "Use Simpson’s rule to estimate the area of the wall section.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -62043,7 +62041,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q1-b-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q1-b-i.png",
           "srcHash": "cb32b0e639a77fe167a87eceafc7acfc",
-          "alt": "The question as printed on the paper — The original sketch gives seven perpendicular heights 0, 0.6, 1.8, 2.7, 2.2, 2.4 and 2.0 metres at equal intervals of 1.2 metres. Use Simpson’s rule to estimate the area of the wall section.",
+          "alt": "The question as printed on the paper — The sketch shows a section of a wall that is to be painted. At equal intervals of 1·2 m along the bottom of the wall, perpendicular measurements are made to the uneven edge, as shown on the sketch. Use Simpson’s rule to estimate the area of the wall section.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -62064,7 +62062,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q1-b-ii", topicId: "maths-3-4", conceptId: "p2-q1-b-ii",
     section: "A", questionRef: "2011 OL Paper 2 Q1(b)(ii)",
-    stem: "The original sketch gives seven perpendicular heights 0, 0.6, 1.8, 2.7, 2.2, 2.4 and 2.0 metres at equal intervals of 1.2 metres. First estimate the wall area using Simpson’s rule.",
+    stem: "The sketch shows a section of a wall that is to be painted. At equal intervals of 1·2 m along the bottom of the wall, perpendicular measurements are made to the uneven edge, as shown on the sketch.",
     questionText: "How many litres of paint are needed if one litre covers 2.2 m²? Round to the nearest litre.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -62086,7 +62084,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q1-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q1-b-ii.png",
           "srcHash": "fed1a001872a9b09c1009351c0fc3997",
-          "alt": "The question as printed on the paper — The original sketch gives seven perpendicular heights 0, 0.6, 1.8, 2.7, 2.2, 2.4 and 2.0 metres at equal intervals of 1.2 metres. First estimate the wall area using Simpson’s rule. How many litres of paint are needed if one litre covers 2.2 m²? Round to the nearest litre.",
+          "alt": "The question as printed on the paper — The sketch shows a section of a wall that is to be painted. At equal intervals of 1·2 m along the bottom of the wall, perpendicular measurements are made to the uneven edge, as shown on the sketch. How many litres of paint are needed if one litre covers 2.2 m²? Round to the nearest litre.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -62107,7 +62105,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q1-c-i", topicId: "maths-3-4", conceptId: "p2-q1-c-i",
     section: "A", questionRef: "2011 OL Paper 2 Q1(c)(i)",
-    stem: "A cylinder has hemispherical ends of the same radius. Each hemisphere has volume 144π cm³.",
+    stem: "A solid object consists of a cylinder with hemispherical ends, as shown. The cylinder and hemispheres have the same radius. The volume of each hemisphere is 144π cm³.",
     questionText: "Find the radius of each hemisphere.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -62129,7 +62127,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q1-c-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q1-c-i.png",
           "srcHash": "d77b7fbc4c62f715752c2878288110f8",
-          "alt": "The question as printed on the paper — A cylinder has hemispherical ends of the same radius. Each hemisphere has volume 144π cm³. Find the radius of each hemisphere.",
+          "alt": "The question as printed on the paper — A solid object consists of a cylinder with hemispherical ends, as shown. The cylinder and hemispheres have the same radius. The volume of each hemisphere is 144π cm³. Find the radius of each hemisphere.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -62150,7 +62148,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q1-c-ii", topicId: "maths-3-4", conceptId: "p2-q1-c-ii",
     section: "A", questionRef: "2011 OL Paper 2 Q1(c)(ii)",
-    stem: "A cylinder has hemispherical ends of the same radius. Each hemisphere has volume 144π cm³.",
+    stem: "A solid object consists of a cylinder with hemispherical ends, as shown. The cylinder and hemispheres have the same radius. The volume of each hemisphere is 144π cm³. The total volume of the object is 720π cm³.",
     questionText: "The total volume is 720π cm³. Find d, the full length of the object.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -62172,7 +62170,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q1-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q1-c-ii.png",
           "srcHash": "4c885f7985a64c87ec2e9aaac057acb5",
-          "alt": "The question as printed on the paper — A cylinder has hemispherical ends of the same radius. Each hemisphere has volume 144π cm³. The total volume is 720π cm³. Find d, the full length of the object.",
+          "alt": "The question as printed on the paper — A solid object consists of a cylinder with hemispherical ends, as shown. The cylinder and hemispheres have the same radius. The volume of each hemisphere is 144π cm³. The total volume of the object is 720π cm³. The total volume is 720π cm³. Find d, the full length of the object.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -62838,7 +62836,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q4-a-i", topicId: "maths-2-1", conceptId: "p2-q4-a-i",
     section: "A", questionRef: "2011 OL Paper 2 Q4(a)(i)",
-    stem: "The original diagram has a line through A parallel to BC, ∠ABC = 42° and ∠BAC = 76°.",
+    stem: "In the diagram, the line l passes through the point A and is parallel to BC.",
     questionText: "Find angle x.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -62860,7 +62858,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q4-a-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q4-a-i.png",
           "srcHash": "d7115925596bd52f5a1888ab3c9ba1f7",
-          "alt": "The question as printed on the paper — The original diagram has a line through A parallel to BC, ∠ABC = 42° and ∠BAC = 76°. Find angle x.",
+          "alt": "The question as printed on the paper — In the diagram, the line l passes through the point A and is parallel to BC. Find angle x.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -62881,7 +62879,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q4-a-ii", topicId: "maths-2-1", conceptId: "p2-q4-a-ii",
     section: "A", questionRef: "2011 OL Paper 2 Q4(a)(ii)",
-    stem: "The original diagram has a line through A parallel to BC, ∠ABC = 42° and ∠BAC = 76°.",
+    stem: "In the diagram, the line l passes through the point A and is parallel to BC.",
     questionText: "Find angle y.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -62903,7 +62901,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q4-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q4-a-ii.png",
           "srcHash": "a98b3ec54643f497811ad2edc5a3adea",
-          "alt": "The question as printed on the paper — The original diagram has a line through A parallel to BC, ∠ABC = 42° and ∠BAC = 76°. Find angle y.",
+          "alt": "The question as printed on the paper — In the diagram, the line l passes through the point A and is parallel to BC. Find angle y.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -62966,7 +62964,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q4-c-i", topicId: "maths-2-4", conceptId: "p2-q4-c-i",
     section: "A", questionRef: "2011 OL Paper 2 Q4(c)(i)",
-    stem: "Triangle ORS is the enlargement of OPQ with centre O; OQ = 6, QS = 9 and RS = 6. The original diagram shows the corresponding vertices.",
+    stem: "The triangle ORS is the image of the triangle OPQ under an enlargement of centre O. |OQ| = 6, |QS| = 9 and |RS| = 6.",
     questionText: "Find the enlargement scale factor.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -62988,7 +62986,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q4-c-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q4-c-i.png",
           "srcHash": "6142f19c18f884a6cc9b9e3b597e2af0",
-          "alt": "The question as printed on the paper — Triangle ORS is the enlargement of OPQ with centre O; OQ = 6, QS = 9 and RS = 6. The original diagram shows the corresponding vertices. Find the enlargement scale factor.",
+          "alt": "The question as printed on the paper — The triangle ORS is the image of the triangle OPQ under an enlargement of centre O. |OQ| = 6, |QS| = 9 and |RS| = 6. Find the enlargement scale factor.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -63009,7 +63007,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q4-c-ii", topicId: "maths-2-4", conceptId: "p2-q4-c-ii",
     section: "A", questionRef: "2011 OL Paper 2 Q4(c)(ii)",
-    stem: "Triangle ORS is the enlargement of OPQ with centre O; OQ = 6, QS = 9 and RS = 6. The original diagram shows the corresponding vertices.",
+    stem: "The triangle ORS is the image of the triangle OPQ under an enlargement of centre O. |OQ| = 6, |QS| = 9 and |RS| = 6.",
     questionText: "Find PQ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -63031,7 +63029,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q4-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q4-c-ii.png",
           "srcHash": "9fa8052a171381faef6ed6a1b99e4939",
-          "alt": "The question as printed on the paper — Triangle ORS is the enlargement of OPQ with centre O; OQ = 6, QS = 9 and RS = 6. The original diagram shows the corresponding vertices. Find PQ.",
+          "alt": "The question as printed on the paper — The triangle ORS is the image of the triangle OPQ under an enlargement of centre O. |OQ| = 6, |QS| = 9 and |RS| = 6. Find PQ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -63052,7 +63050,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q4-c-iii", topicId: "maths-2-4", conceptId: "p2-q4-c-iii",
     section: "A", questionRef: "2011 OL Paper 2 Q4(c)(iii)",
-    stem: "Triangle ORS is the enlargement of OPQ with centre O; OQ = 6, QS = 9 and RS = 6. The original diagram shows the corresponding vertices.",
+    stem: "The triangle ORS is the image of the triangle OPQ under an enlargement of centre O. |OQ| = 6, |QS| = 9 and |RS| = 6.",
     questionText: "The area of OPQ is 7.2 square units. Find the area of ORS.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -63074,7 +63072,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q4-c-iii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q4-c-iii.png",
           "srcHash": "001e87d466ce5e9847782ad499538a68",
-          "alt": "The question as printed on the paper — Triangle ORS is the enlargement of OPQ with centre O; OQ = 6, QS = 9 and RS = 6. The original diagram shows the corresponding vertices. The area of OPQ is 7.2 square units. Find the area of ORS.",
+          "alt": "The question as printed on the paper — The triangle ORS is the image of the triangle OPQ under an enlargement of centre O. |OQ| = 6, |QS| = 9 and |RS| = 6. The area of OPQ is 7.2 square units. Find the area of ORS.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -63095,7 +63093,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q4-c-iv", topicId: "maths-2-4", conceptId: "p2-q4-c-iv",
     section: "A", questionRef: "2011 OL Paper 2 Q4(c)(iv)",
-    stem: "Triangle ORS is the enlargement of OPQ with centre O; OQ = 6, QS = 9 and RS = 6. The original diagram shows the corresponding vertices. The area of OPQ is 7.2 square units.",
+    stem: "The triangle ORS is the image of the triangle OPQ under an enlargement of centre O. |OQ| = 6, |QS| = 9 and |RS| = 6.",
     questionText: "Find the area of quadrilateral PRSQ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -63117,7 +63115,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q4-c-iv",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q4-c-iv.png",
           "srcHash": "714de9ed655a7d12ef97aed6ff58303d",
-          "alt": "The question as printed on the paper — Triangle ORS is the enlargement of OPQ with centre O; OQ = 6, QS = 9 and RS = 6. The original diagram shows the corresponding vertices. The area of OPQ is 7.2 square units. Find the area of quadrilateral PRSQ.",
+          "alt": "The question as printed on the paper — The triangle ORS is the image of the triangle OPQ under an enlargement of centre O. |OQ| = 6, |QS| = 9 and |RS| = 6. Find the area of quadrilateral PRSQ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -63866,7 +63864,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q7-b-i", topicId: "maths-1-6", conceptId: "p2-q7-b-i",
     section: "A", questionRef: "2011 OL Paper 2 Q7(b)(i)",
-    stem: "The original school-entry table gives six successive 20-minute intervals from 18:00 to 20:00, with frequencies 35, 55, 190, 140, 110 and 70. Intervals include their starting time and exclude their ending time.",
+    stem: "An information evening was held at a school. The number of people who entered the school during 20 minute intervals, beginning at 18:00, is given in the following table: [Note: 18:20 - 18:40 means 18:20 or later, but before 18:40, etc.]",
     questionText: "Complete the cumulative frequency table.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -63888,7 +63886,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q7-b-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q7-b-i.png",
           "srcHash": "8d3ce864ddaf30a0761fa20c3d5980b7",
-          "alt": "The question as printed on the paper — The original school-entry table gives six successive 20-minute intervals from 18:00 to 20:00, with frequencies 35, 55, 190, 140, 110 and 70. Intervals include their starting time and exclude their ending time. Complete the cumulative frequency table.",
+          "alt": "The question as printed on the paper — An information evening was held at a school. The number of people who entered the school during 20 minute intervals, beginning at 18:00, is given in the following table: [Note: 18:20 - 18:40 means 18:20 or later, but before 18:40, etc.] Complete the cumulative frequency table.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -63909,7 +63907,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q7-b-ii", topicId: "maths-1-6", conceptId: "p2-q7-b-ii",
     section: "A", questionRef: "2011 OL Paper 2 Q7(b)(ii)",
-    stem: "The original school-entry table gives six successive 20-minute intervals from 18:00 to 20:00, with frequencies 35, 55, 190, 140, 110 and 70. Intervals include their starting time and exclude their ending time.",
+    stem: "An information evening was held at a school. The number of people who entered the school during 20 minute intervals, beginning at 18:00, is given in the following table: [Note: 18:20 - 18:40 means 18:20 or later, but before 18:40, etc.]",
     questionText: "Draw the cumulative frequency curve (ogive).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -63931,7 +63929,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q7-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q7-b-ii.png",
           "srcHash": "e14d3d62f64c835887d96c629d18b872",
-          "alt": "The question as printed on the paper — The original school-entry table gives six successive 20-minute intervals from 18:00 to 20:00, with frequencies 35, 55, 190, 140, 110 and 70. Intervals include their starting time and exclude their ending time. Draw the cumulative frequency curve (ogive).",
+          "alt": "The question as printed on the paper — An information evening was held at a school. The number of people who entered the school during 20 minute intervals, beginning at 18:00, is given in the following table: [Note: 18:20 - 18:40 means 18:20 or later, but before 18:40, etc.] Draw the cumulative frequency curve (ogive).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -63952,7 +63950,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q7-b-iii", topicId: "maths-1-7", conceptId: "p2-q7-b-iii",
     section: "A", questionRef: "2011 OL Paper 2 Q7(b)(iii)",
-    stem: "The original school-entry table gives six successive 20-minute intervals from 18:00 to 20:00, with frequencies 35, 55, 190, 140, 110 and 70. Intervals include their starting time and exclude their ending time.",
+    stem: "An information evening was held at a school. The number of people who entered the school during 20 minute intervals, beginning at 18:00, is given in the following table: [Note: 18:20 - 18:40 means 18:20 or later, but before 18:40, etc.]",
     questionText: "Use your curve to estimate the interquartile range.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -63974,7 +63972,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q7-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q7-b-iii.png",
           "srcHash": "cd4d7c8d3f457866fcbe7ebbc7ec3af7",
-          "alt": "The question as printed on the paper — The original school-entry table gives six successive 20-minute intervals from 18:00 to 20:00, with frequencies 35, 55, 190, 140, 110 and 70. Intervals include their starting time and exclude their ending time. Use your curve to estimate the interquartile range.",
+          "alt": "The question as printed on the paper — An information evening was held at a school. The number of people who entered the school during 20 minute intervals, beginning at 18:00, is given in the following table: [Note: 18:20 - 18:40 means 18:20 or later, but before 18:40, etc.] Use your curve to estimate the interquartile range.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -63995,7 +63993,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q7-c-i", topicId: "maths-1-6", conceptId: "p2-q7-c-i",
     section: "A", questionRef: "2011 OL Paper 2 Q7(c)(i)",
-    stem: "The original histogram uses unequal class widths 20–30, 30–40, 40–60, 60–90 and 90–100. The first class contains four candidates.",
+    stem: "The histogram represents the marks obtained by candidates in an examination.",
     questionText: "Complete the frequency table from the histogram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -64017,7 +64015,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q7-c-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q7-c-i.png",
           "srcHash": "776907db3da0ffa245dfc8a1f30df9b0",
-          "alt": "The question as printed on the paper — The original histogram uses unequal class widths 20–30, 30–40, 40–60, 60–90 and 90–100. The first class contains four candidates. Complete the frequency table from the histogram.",
+          "alt": "The question as printed on the paper — The histogram represents the marks obtained by candidates in an examination. Complete the frequency table from the histogram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -64038,7 +64036,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q7-c-ii", topicId: "maths-1-6", conceptId: "p2-q7-c-ii",
     section: "A", questionRef: "2011 OL Paper 2 Q7(c)(ii)",
-    stem: "The original histogram uses unequal class widths 20–30, 30–40, 40–60, 60–90 and 90–100. The first class contains four candidates.",
+    stem: "The histogram represents the marks obtained by candidates in an examination. The mean mark was 60.",
     questionText: "The mean mark is 60. Use the completed table’s mid-interval values to find the standard deviation, to the nearest integer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -64060,7 +64058,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q7-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q7-c-ii.png",
           "srcHash": "2f3b6680dc047ec18d26623ee816db5b",
-          "alt": "The question as printed on the paper — The original histogram uses unequal class widths 20–30, 30–40, 40–60, 60–90 and 90–100. The first class contains four candidates. The mean mark is 60. Use the completed table’s mid-interval values to find the standard deviation, to the nearest integer.",
+          "alt": "The question as printed on the paper — The histogram represents the marks obtained by candidates in an examination. The mean mark was 60. The mean mark is 60. Use the completed table’s mid-interval values to find the standard deviation, to the nearest integer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -64082,7 +64080,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q7-c-iii", topicId: "maths-1-7", conceptId: "p2-q7-c-iii",
     section: "A", questionRef: "2011 OL Paper 2 Q7(c)(iii)",
-    stem: "The original histogram uses unequal class widths 20–30, 30–40, 40–60, 60–90 and 90–100. The first class contains four candidates. The mean is 60; first calculate the standard deviation from the completed grouped table.",
+    stem: "The histogram represents the marks obtained by candidates in an examination.",
     questionText: "Find the greatest possible number of candidates whose marks were within one standard deviation of the mean.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -64104,7 +64102,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q7-c-iii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q7-c-iii.png",
           "srcHash": "a2bd0712b0d60270bfeaabf193d2c1fc",
-          "alt": "The question as printed on the paper — The original histogram uses unequal class widths 20–30, 30–40, 40–60, 60–90 and 90–100. The first class contains four candidates. The mean is 60; first calculate the standard deviation from the completed grouped table. Find the greatest possible number of candidates whose marks were within one standard deviation of the mean.",
+          "alt": "The question as printed on the paper — The histogram represents the marks obtained by candidates in an examination. Find the greatest possible number of candidates whose marks were within one standard deviation of the mean.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -64125,7 +64123,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q8-a-i", topicId: "maths-2-1", conceptId: "p2-q8-a-i",
     section: "B", questionRef: "2011 OL Paper 2 Q8(a)(i)",
-    stem: "P, Q, R and S lie on a circle with centre O and ∠SPQ = 65°. The original diagram labels central angle x and angle y at R.",
+    stem: "The points P, Q, R and S lie on a circle, centre O. |∠SPQ| = 65°.",
     questionText: "Find the value of x.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -64147,7 +64145,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q8-a-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q8-a-i.png",
           "srcHash": "1502bb0ef975a1c09411349e4eca6379",
-          "alt": "The question as printed on the paper — P, Q, R and S lie on a circle with centre O and ∠SPQ = 65°. The original diagram labels central angle x and angle y at R. Find x.",
+          "alt": "The question as printed on the paper — The points P, Q, R and S lie on a circle, centre O. |∠SPQ| = 65°. Find x.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -64168,7 +64166,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q8-a-ii", topicId: "maths-2-1", conceptId: "p2-q8-a-ii",
     section: "B", questionRef: "2011 OL Paper 2 Q8(a)(ii)",
-    stem: "P, Q, R and S lie on a circle with centre O and ∠SPQ = 65°. The original diagram labels central angle x and angle y at R.",
+    stem: "The points P, Q, R and S lie on a circle, centre O. |∠SPQ| = 65°.",
     questionText: "Find the value of y.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -64190,7 +64188,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q8-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q8-a-ii.png",
           "srcHash": "bd70e2f3a98b7e6e3a5d43496081b1f5",
-          "alt": "The question as printed on the paper — P, Q, R and S lie on a circle with centre O and ∠SPQ = 65°. The original diagram labels central angle x and angle y at R. Find y.",
+          "alt": "The question as printed on the paper — The points P, Q, R and S lie on a circle, centre O. |∠SPQ| = 65°. Find y.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -64253,7 +64251,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q8-c-i", topicId: "maths-2-1", conceptId: "p2-q8-c-i",
     section: "B", questionRef: "2011 OL Paper 2 Q8(c)(i)",
-    stem: "QS is tangent to circle c, RS is a diameter, and QR cuts the circle at P. QP = 8 and QS = 4√5.",
+    stem: "The line QS is a tangent to the circle c. [RS] is a diameter of the circle. [QR] cuts the circle at P. |QP| = 8 and |QS| = 4√5.",
     questionText: "Calculate RP.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -64275,7 +64273,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q8-c-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q8-c-i.png",
           "srcHash": "4ab71f037cb1bd35f7ca4891170f3f78",
-          "alt": "The question as printed on the paper — QS is tangent to circle c, RS is a diameter, and QR cuts the circle at P. QP = 8 and QS = 4√5. Calculate RP.",
+          "alt": "The question as printed on the paper — The line QS is a tangent to the circle c. [RS] is a diameter of the circle. [QR] cuts the circle at P. |QP| = 8 and |QS| = 4√5. Calculate RP.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -64296,7 +64294,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-q8-c-ii", topicId: "maths-2-1", conceptId: "p2-q8-c-ii",
     section: "B", questionRef: "2011 OL Paper 2 Q8(c)(ii)",
-    stem: "QS is tangent to circle c, RS is a diameter, and QR cuts the circle at P. QP = 8 and QS = 4√5.",
+    stem: "The line QS is a tangent to the circle c. [RS] is a diameter of the circle. [QR] cuts the circle at P. |QP| = 8 and |QS| = 4√5.",
     questionText: "Hence calculate RS in the form a√b, where a and b are natural numbers and a > 1.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -64318,7 +64316,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-q8-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-q8-c-ii.png",
           "srcHash": "a6f411ed55c5392b931a3fbbd68d5a44",
-          "alt": "The question as printed on the paper — QS is tangent to circle c, RS is a diameter, and QR cuts the circle at P. QP = 8 and QS = 4√5. Hence calculate RS in the form a√b, where a and b are natural numbers and a > 1.",
+          "alt": "The question as printed on the paper — The line QS is a tangent to the circle c. [RS] is a diameter of the circle. [QR] cuts the circle at P. |QP| = 8 and |QS| = 4√5. Hence calculate RS in the form a√b, where a and b are natural numbers and a > 1.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level — © State Examinations Commission"
     },
@@ -66263,7 +66261,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-project-q7-a-i", topicId: "maths-5-1", conceptId: "p1-project-q7-a-i",
     section: "C", questionRef: "2011 OL Paper 1 Q7(a)(i) — Project Maths",
-    stem: "f is the periodic function defined for all real x by the original graph.",
+    stem: "f: x → f(x) is a periodic function defined for x ∈ ℝ. The period is as indicated in the diagram.",
     questionText: "Write down the period and range of f.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -66286,7 +66284,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-project-q7-a-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-project-q7-a-i.png",
           "srcHash": "3fb481f7dc4d933bc7acdada6b3bbcd0",
-          "alt": "The question as printed on the paper — f is the periodic function defined for all real x by the original graph. Write down the period and range of f.",
+          "alt": "The question as printed on the paper — f: x → f(x) is a periodic function defined for x ∈ ℝ. The period is as indicated in the diagram. Write down the period and range of f.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -66307,7 +66305,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-project-q7-a-ii", topicId: "maths-5-1", conceptId: "p1-project-q7-a-ii",
     section: "C", questionRef: "2011 OL Paper 1 Q7(a)(ii) — Project Maths",
-    stem: "f is the periodic function defined for all real x by the original graph.",
+    stem: "f: x → f(x) is a periodic function defined for x ∈ ℝ. The period is as indicated in the diagram.",
     questionText: "Find f(71).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -66330,7 +66328,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-project-q7-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-project-q7-a-ii.png",
           "srcHash": "7dec3d1b52b3e4fa0dcb88eda526c7a4",
-          "alt": "The question as printed on the paper — f is the periodic function defined for all real x by the original graph. Find f(71).",
+          "alt": "The question as printed on the paper — f: x → f(x) is a periodic function defined for x ∈ ℝ. The period is as indicated in the diagram. Find f(71).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -66436,7 +66434,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-project-q7-c-i", topicId: "maths-5-2", conceptId: "p1-project-q7-c-i",
     section: "C", questionRef: "2011 OL Paper 1 Q7(c)(i) — Project Maths",
-    stem: "f(x) = 2x + 1/x, for real x ≠ 0.",
+    stem: "Let f(x) = 2x + 1/x, where x ∈ ℝ and x ≠ 0.",
     questionText: "Find the tangent to y = f(x) at P(1, 3).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -66458,7 +66456,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-project-q7-c-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-project-q7-c-i.png",
           "srcHash": "bdd31228da849b50447616ce4c93aab2",
-          "alt": "The question as printed on the paper — f(x) = 2x + 1/x, for real x ≠ 0. Find the tangent to y = f(x) at P(1, 3).",
+          "alt": "The question as printed on the paper — Let f(x) = 2x + 1/x, where x ∈ ℝ and x ≠ 0. Find the tangent to y = f(x) at P(1, 3).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -66479,7 +66477,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-project-q7-c-ii", topicId: "maths-5-2", conceptId: "p1-project-q7-c-ii",
     section: "C", questionRef: "2011 OL Paper 1 Q7(c)(ii) — Project Maths",
-    stem: "f(x) = 2x + 1/x, for real x ≠ 0.",
+    stem: "Let f(x) = 2x + 1/x, where x ∈ ℝ and x ≠ 0. Q is another point on the curve y = f(x) such that the tangent at Q is parallel to the tangent at P.",
     questionText: "Q is another point on y = f(x) whose tangent is parallel to the tangent at P(1, 3). Find Q.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -66503,7 +66501,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-project-q7-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-project-q7-c-ii.png",
           "srcHash": "656b0b071b04fa2fbafd752b5281fda8",
-          "alt": "The question as printed on the paper — f(x) = 2x + 1/x, for real x ≠ 0. Q is another point on y = f(x) whose tangent is parallel to the tangent at P(1, 3). Find Q.",
+          "alt": "The question as printed on the paper — Let f(x) = 2x + 1/x, where x ∈ ℝ and x ≠ 0. Q is another point on the curve y = f(x) such that the tangent at Q is parallel to the tangent at P. Q is another point on y = f(x) whose tangent is parallel to the tangent at P(1, 3). Find Q.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -66782,7 +66780,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-project-q9-i", topicId: "maths-5-1", conceptId: "p1-project-q9-i",
     section: "C", questionRef: "2011 OL Paper 1 Q9(i) — Project Maths",
-    stem: "f(x) = 1/(x + 2), where x is real and x ≠ −2.",
+    stem: "Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2.",
     questionText: "Copy and complete the original table of f(x).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -66804,7 +66802,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-project-q9-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-project-q9-i.png",
           "srcHash": "60839d666b34fa52c5a0e541b5739236",
-          "alt": "The question as printed on the paper — f(x) = 1/(x + 2), where x is real and x ≠ −2. Copy and complete the original table of f(x).",
+          "alt": "The question as printed on the paper — Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2. Copy and complete the original table of f(x).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -66825,7 +66823,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-project-q9-ii", topicId: "maths-5-1", conceptId: "p1-project-q9-ii",
     section: "C", questionRef: "2011 OL Paper 1 Q9(ii) — Project Maths",
-    stem: "f(x) = 1/(x + 2), where x is real and x ≠ −2.",
+    stem: "Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2. The diagram shows part of the graph of the function f.",
     questionText: "Copy and complete the original graph from x = −5 to x = 1.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -66848,7 +66846,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-project-q9-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-project-q9-ii.png",
           "srcHash": "1baa0e553065ec988f392a1c598a3439",
-          "alt": "The question as printed on the paper — f(x) = 1/(x + 2), where x is real and x ≠ −2. Copy and complete the original graph from x = −5 to x = 1.",
+          "alt": "The question as printed on the paper — Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2. The diagram shows part of the graph of the function f. Copy and complete the original graph from x = −5 to x = 1.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -66869,7 +66867,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-project-q9-iii", topicId: "maths-5-1", conceptId: "p1-project-q9-iii",
     section: "C", questionRef: "2011 OL Paper 1 Q9(iii) — Project Maths",
-    stem: "f(x) = 1/(x + 2), where x is real and x ≠ −2. Complete f’s original graph from x = −5 to x = 1.",
+    stem: "Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2.",
     questionText: "On the same diagram, draw g(x) = x + 2 for −5 ≤ x ≤ 1.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -66892,7 +66890,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-project-q9-iii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-project-q9-iii.png",
           "srcHash": "81dd70b54ff3288ea1569db50ee164f9",
-          "alt": "The question as printed on the paper — f(x) = 1/(x + 2), where x is real and x ≠ −2. Complete f’s original graph from x = −5 to x = 1. On the same diagram, draw g(x) = x + 2 for −5 ≤ x ≤ 1.",
+          "alt": "The question as printed on the paper — Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2. On the same diagram, draw g(x) = x + 2 for −5 ≤ x ≤ 1.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -66913,7 +66911,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-project-q9-iv", topicId: "maths-5-1", conceptId: "p1-project-q9-iv",
     section: "C", questionRef: "2011 OL Paper 1 Q9(iv) — Project Maths",
-    stem: "f(x) = 1/(x + 2), where x is real and x ≠ −2. g(x) = x + 2, drawn for −5 ≤ x ≤ 1; complete the original graph of f on that same interval.",
+    stem: "Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2.",
     questionText: "Use your graphs to estimate the range of x for which f(x) ≤ g(x).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -66936,7 +66934,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-project-q9-iv",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-project-q9-iv.png",
           "srcHash": "1663c5b04aaf6c1b969b12066c662a87",
-          "alt": "The question as printed on the paper — f(x) = 1/(x + 2), where x is real and x ≠ −2. g(x) = x + 2, drawn for −5 ≤ x ≤ 1; complete the original graph of f on that same interval. Use your graphs to estimate the range of x for which f(x) ≤ g(x).",
+          "alt": "The question as printed on the paper — Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2. Use your graphs to estimate the range of x for which f(x) ≤ g(x).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -66958,7 +66956,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p1-project-q9-v", topicId: "maths-5-2", conceptId: "p1-project-q9-v",
     section: "C", questionRef: "2011 OL Paper 1 Q9(v) — Project Maths",
-    stem: "f(x) = 1/(x + 2), where x is real and x ≠ −2.",
+    stem: "Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2.",
     questionText: "Prove that y = f(x) has no turning points.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -66982,7 +66980,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p1-project-q9-v",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p1-project-q9-v.png",
           "srcHash": "f4a18c2a3261c1ea71caaa96bb67240b",
-          "alt": "The question as printed on the paper — f(x) = 1/(x + 2), where x is real and x ≠ −2. Prove that y = f(x) has no turning points.",
+          "alt": "The question as printed on the paper — Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2. Prove that y = f(x) has no turning points.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -67003,7 +67001,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q1-a", topicId: "maths-2-2", conceptId: "p2-project-q1-a",
     section: "A", questionRef: "2011 OL Paper 2 Q1(a) — Project Maths",
-    stem: "A(6, 1) and B(2, −1) are shown on the original coordinate diagram.",
+    stem: "The points A(6, 1) and B(2, –1) are shown on the diagram.",
     questionText: "Find the equation of the line AB.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -67027,7 +67025,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q1-a",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q1-a.png",
           "srcHash": "afb5813efda29e100a0cae106bc6ee19",
-          "alt": "The question as printed on the paper — A(6, 1) and B(2, −1) are shown on the original coordinate diagram. Find the equation of the line AB.",
+          "alt": "The question as printed on the paper — The points A(6, 1) and B(2, –1) are shown on the diagram. Find the equation of the line AB.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -67048,7 +67046,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q1-b", topicId: "maths-2-2", conceptId: "p2-project-q1-b",
     section: "A", questionRef: "2011 OL Paper 2 Q1(b) — Project Maths",
-    stem: "A(6, 1) and B(2, −1) are shown on the original coordinate diagram.",
+    stem: "The points A(6, 1) and B(2, –1) are shown on the diagram.",
     questionText: "The line AB crosses the y-axis at C. Find the coordinates of C.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -67072,7 +67070,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q1-b",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q1-b.png",
           "srcHash": "e55961e80ec57a2c18c49b9edb02bb0a",
-          "alt": "The question as printed on the paper — A(6, 1) and B(2, −1) are shown on the original coordinate diagram. The line AB crosses the y-axis at C. Find the coordinates of C.",
+          "alt": "The question as printed on the paper — The points A(6, 1) and B(2, –1) are shown on the diagram. The line AB crosses the y-axis at C. Find the coordinates of C.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -67093,7 +67091,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q1-c", topicId: "maths-2-2", conceptId: "p2-project-q1-c",
     section: "A", questionRef: "2011 OL Paper 2 Q1(c) — Project Maths",
-    stem: "A(6, 1) and B(2, −1) are shown on the original coordinate diagram. C is the y-axis intercept of AB; find it first if practising independently.",
+    stem: "The points A(6, 1) and B(2, –1) are shown on the diagram.",
     questionText: "Find |AB|/|AC| in the form p/q, where p and q are whole numbers.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -67117,7 +67115,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q1-c",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q1-c.png",
           "srcHash": "0dce95ae0819c36eda02de7f7a65427c",
-          "alt": "The question as printed on the paper — A(6, 1) and B(2, −1) are shown on the original coordinate diagram. C is the y-axis intercept of AB; find it first if practising independently. Find |AB|/|AC| in the form p/q, where p and q are whole numbers.",
+          "alt": "The question as printed on the paper — The points A(6, 1) and B(2, –1) are shown on the diagram. Find |AB|/|AC| in the form p/q, where p and q are whole numbers.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -67492,7 +67490,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q4-a", topicId: "maths-1-6", conceptId: "p2-project-q4-a",
     section: "A", questionRef: "2011 OL Paper 2 Q4(a) — Project Maths",
-    stem: "The original stem-and-leaf plot records the number of sweets in nineteen packets.",
+    stem: "Below is a stem-and-leaf plot showing the number of sweets in each of nineteen packets of sweets. Key: 2 | 5 means 25 sweets.",
     questionText: "What is the median number of sweets?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -67515,7 +67513,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q4-a",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q4-a.png",
           "srcHash": "e6983b7bcf8c01631fe8d55335d318b7",
-          "alt": "The question as printed on the paper — The original stem-and-leaf plot records the number of sweets in nineteen packets. What is the median number of sweets?",
+          "alt": "The question as printed on the paper — Below is a stem-and-leaf plot showing the number of sweets in each of nineteen packets of sweets. Key: 2 | 5 means 25 sweets. What is the median number of sweets?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -67536,7 +67534,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q4-b", topicId: "maths-1-6", conceptId: "p2-project-q4-b",
     section: "A", questionRef: "2011 OL Paper 2 Q4(b) — Project Maths",
-    stem: "The original stem-and-leaf plot records the number of sweets in nineteen packets.",
+    stem: "Below is a stem-and-leaf plot showing the number of sweets in each of nineteen packets of sweets. Key: 2 | 5 means 25 sweets.",
     questionText: "What is the range of the data?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -67559,7 +67557,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q4-b",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q4-b.png",
           "srcHash": "f7ddec250be8b26a0347419acc256d3a",
-          "alt": "The question as printed on the paper — The original stem-and-leaf plot records the number of sweets in nineteen packets. What is the range of the data?",
+          "alt": "The question as printed on the paper — Below is a stem-and-leaf plot showing the number of sweets in each of nineteen packets of sweets. Key: 2 | 5 means 25 sweets. What is the range of the data?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -67580,7 +67578,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q4-c", topicId: "maths-1-6", conceptId: "p2-project-q4-c",
     section: "A", questionRef: "2011 OL Paper 2 Q4(c) — Project Maths",
-    stem: "The original stem-and-leaf plot records the number of sweets in nineteen packets.",
+    stem: "Below is a stem-and-leaf plot showing the number of sweets in each of nineteen packets of sweets. Key: 2 | 5 means 25 sweets.",
     questionText: "Find the interquartile range of the data.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -67603,7 +67601,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q4-c",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q4-c.png",
           "srcHash": "762e8641132cb1731ed911795eeb1c00",
-          "alt": "The question as printed on the paper — The original stem-and-leaf plot records the number of sweets in nineteen packets. Find the interquartile range of the data.",
+          "alt": "The question as printed on the paper — Below is a stem-and-leaf plot showing the number of sweets in each of nineteen packets of sweets. Key: 2 | 5 means 25 sweets. Find the interquartile range of the data.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -67624,7 +67622,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q4-d", topicId: "maths-1-4", conceptId: "p2-project-q4-d",
     section: "A", questionRef: "2011 OL Paper 2 Q4(d) — Project Maths",
-    stem: "The original stem-and-leaf plot records the number of sweets in nineteen packets.",
+    stem: "Below is a stem-and-leaf plot showing the number of sweets in each of nineteen packets of sweets. Key: 2 | 5 means 25 sweets. The sentences below describe the type of data shown in the stem-and-leaf plot above.",
     questionText: "Delete the incorrect word in each pair: [univariate / bivariate] data; [discrete / continuous] data.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -67646,7 +67644,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q4-d",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q4-d.png",
           "srcHash": "b493cb851243b82f619b7ece8882e311",
-          "alt": "The question as printed on the paper — The original stem-and-leaf plot records the number of sweets in nineteen packets. Delete the incorrect word in each pair: [univariate / bivariate] data; [discrete / continuous] data.",
+          "alt": "The question as printed on the paper — Below is a stem-and-leaf plot showing the number of sweets in each of nineteen packets of sweets. Key: 2 | 5 means 25 sweets. The sentences below describe the type of data shown in the stem-and-leaf plot above. Delete the incorrect word in each pair: [univariate / bivariate] data; [discrete / continuous] data.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -67885,7 +67883,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q6b", topicId: "maths-2-1", conceptId: "p2-project-q6b",
     section: "A", questionRef: "2011 OL Paper 2 Q6B — Project Maths",
-    stem: "In the original diagram, ABCD is a cyclic quadrilateral and ABCF is a parallelogram.",
+    stem: "In the diagram, ABCD is a cyclic quadrilateral and ABCF is a parallelogram.",
     questionText: "Show that DEFG is a cyclic quadrilateral.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
     rows: [
@@ -67908,7 +67906,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q6B",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q6B.png",
           "srcHash": "2759fbf426523e8852348d28e49b7eb6",
-          "alt": "The question as printed on the paper — In the original diagram, ABCD is a cyclic quadrilateral and ABCF is a parallelogram. Show that DEFG is a cyclic quadrilateral.",
+          "alt": "The question as printed on the paper — In the diagram, ABCD is a cyclic quadrilateral and ABCF is a parallelogram. Show that DEFG is a cyclic quadrilateral.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -67929,7 +67927,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q7-a-i", topicId: "maths-1-6", conceptId: "p2-project-q7-a-i",
     section: "B", questionRef: "2011 OL Paper 2 Q7(a)(i) — Project Maths",
-    stem: "Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household.",
+    stem: "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland.",
     questionText: "In 1966, how many households had exactly eight people?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -67951,7 +67949,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q7-a-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q7-a-i.png",
           "srcHash": "8f23ce7af8822b80f281e3ce41be8b5d",
-          "alt": "The question as printed on the paper — Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household. In 1966, how many households had exactly eight people?",
+          "alt": "The question as printed on the paper — One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. In 1966, how many households had exactly eight people?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -67972,7 +67970,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q7-a-ii", topicId: "maths-1-6", conceptId: "p2-project-q7-a-ii",
     section: "B", questionRef: "2011 OL Paper 2 Q7(a)(ii) — Project Maths",
-    stem: "Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household.",
+    stem: "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland.",
     questionText: "In 1986, how many people lived in households of exactly seven people?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -67995,7 +67993,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q7-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q7-a-ii.png",
           "srcHash": "84b272ac4c72c15c7436908124fed43f",
-          "alt": "The question as printed on the paper — Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household. In 1986, how many people lived in households of exactly seven people?",
+          "alt": "The question as printed on the paper — One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. In 1986, how many people lived in households of exactly seven people?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -68016,7 +68014,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q7-a-iii", topicId: "maths-1-6", conceptId: "p2-project-q7-a-iii",
     section: "B", questionRef: "2011 OL Paper 2 Q7(a)(iii) — Project Maths",
-    stem: "Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household.",
+    stem: "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland.",
     questionText: "Estimate the mean number of people per household in 2006, correct to one decimal place.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -68040,7 +68038,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q7-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q7-a-iii.png",
           "srcHash": "fb399c6ddbdcddbc140dd67d6562006d",
-          "alt": "The question as printed on the paper — Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household. Estimate the mean number of people per household in 2006, correct to one decimal place.",
+          "alt": "The question as printed on the paper — One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. Estimate the mean number of people per household in 2006, correct to one decimal place.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -68061,7 +68059,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q7-b", topicId: "maths-1-6", conceptId: "p2-project-q7-b",
     section: "B", questionRef: "2011 OL Paper 2 Q7(b) — Project Maths",
-    stem: "Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household.",
+    stem: "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. Conor, Fiona, and Ray were each asked, separately, to make a presentation about the patterns they could see in the data. They each spoke for one minute and showed one slide. The slides they made are shown below.",
     questionText: "State the main point or points that each of Conor, Fiona and Ray was trying to make in the three original slides.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -68085,7 +68083,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q7-b",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q7-b.png",
           "srcHash": "2acd7a1d0f86d911e70f32f23cab4bdb",
-          "alt": "The question as printed on the paper — Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household. State the main point or points that each of Conor, Fiona and Ray was trying to make in the three original slides.",
+          "alt": "The question as printed on the paper — One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. Conor, Fiona, and Ray were each asked, separately, to make a presentation about the patterns they could see in the data. They each spoke for one minute and showed one slide. The slides they made are shown below. State the main point or points that each of Conor, Fiona and Ray was trying to make in the three original slides.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -68107,7 +68105,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q7-c", topicId: "maths-1-3", conceptId: "p2-project-q7-c",
     section: "B", questionRef: "2011 OL Paper 2 Q7(c) — Project Maths",
-    stem: "Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household.",
+    stem: "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. A household is randomly selected from among all the households in 2006.",
     questionText: "A household is chosen randomly from all households in 2006. What is the probability that it has seven or eight people?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -68131,7 +68129,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q7-c",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q7-c.png",
           "srcHash": "d7bfc6bb83df12976da4a255b7850836",
-          "alt": "The question as printed on the paper — Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household. A household is chosen randomly from all households in 2006. What is the probability that it has seven or eight people?",
+          "alt": "The question as printed on the paper — One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. A household is randomly selected from among all the households in 2006. A household is chosen randomly from all households in 2006. What is the probability that it has seven or eight people?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -68152,7 +68150,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q7-d", topicId: "maths-1-3", conceptId: "p2-project-q7-d",
     section: "B", questionRef: "2011 OL Paper 2 Q7(d) — Project Maths",
-    stem: "Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household.",
+    stem: "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. 1000 households are to be randomly selected from among all the households in 2006. Let X represent the number of 4-person households selected.",
     questionText: "1000 households are randomly selected from all households in 2006. If X is the number of four-person households selected, find E(X).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -68176,7 +68174,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q7-d",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q7-d.png",
           "srcHash": "2efa99b190b344c02f478a00040c10ad",
-          "alt": "The question as printed on the paper — Use the original census table of permanent private households in Ireland from 1926 to 2006. Ignore other types of household. 1000 households are randomly selected from all households in 2006. If X is the number of four-person households selected, find E(X).",
+          "alt": "The question as printed on the paper — One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. 1000 households are to be randomly selected from among all the households in 2006. Let X represent the number of 4-person households selected. 1000 households are randomly selected from all households in 2006. If X is the number of four-person households selected, find E(X).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -68197,7 +68195,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q7-e-i", topicId: "maths-1-6", conceptId: "p2-project-q7-e-i",
     section: "B", questionRef: "2011 OL Paper 2 Q7(e)(i) — Project Maths",
-    stem: "Use the original 2006 charts of household sizes in Dublin City and South Dublin. The vertical axes show percentages of households.",
+    stem: "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. Mary wonders whether there are differences in size between the households in South Dublin and those in Dublin City. She gets the relevant data for 2006 and makes the following charts.",
     questionText: "Describe the differences between the two distributions.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -68220,7 +68218,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q7-e-i",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q7-e-i.png",
           "srcHash": "35d468845edf8c950992ee3f644c53b6",
-          "alt": "The question as printed on the paper — Use the original 2006 charts of household sizes in Dublin City and South Dublin. The vertical axes show percentages of households. Describe the differences between the two distributions.",
+          "alt": "The question as printed on the paper — One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. Mary wonders whether there are differences in size between the households in South Dublin and those in Dublin City. She gets the relevant data for 2006 and makes the following charts. Describe the differences between the two distributions.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -68242,7 +68240,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q7-e-ii", topicId: "maths-1-6", conceptId: "p2-project-q7-e-ii",
     section: "B", questionRef: "2011 OL Paper 2 Q7(e)(ii) — Project Maths",
-    stem: "Use the original 2006 charts of household sizes in Dublin City and South Dublin. The vertical axes show percentages of households.",
+    stem: "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. Mary wonders whether there are differences in size between the households in South Dublin and those in Dublin City. She gets the relevant data for 2006 and makes the following charts. There are approximately 81,000 households in South Dublin.",
     questionText: "There are about 81,000 households in South Dublin. Estimate how many people live in four-person households.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -68266,7 +68264,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q7-e-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q7-e-ii.png",
           "srcHash": "e9a7b161fa2ccff0acb9020827f97db0",
-          "alt": "The question as printed on the paper — Use the original 2006 charts of household sizes in Dublin City and South Dublin. The vertical axes show percentages of households. There are about 81,000 households in South Dublin. Estimate how many people live in four-person households.",
+          "alt": "The question as printed on the paper — One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. Mary wonders whether there are differences in size between the households in South Dublin and those in Dublin City. She gets the relevant data for 2006 and makes the following charts. There are approximately 81,000 households in South Dublin. There are about 81,000 households in South Dublin. Estimate how many people live in four-person households.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -68287,7 +68285,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q7-e-iii", topicId: "maths-1-6", conceptId: "p2-project-q7-e-iii",
     section: "B", questionRef: "2011 OL Paper 2 Q7(e)(iii) — Project Maths",
-    stem: "Use the original 2006 charts of household sizes in Dublin City and South Dublin. The vertical axes show percentages of households.",
+    stem: "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. Mary wonders whether there are differences in size between the households in South Dublin and those in Dublin City. She gets the relevant data for 2006 and makes the following charts.",
     questionText: "What is the median household size in Dublin City?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -68311,7 +68309,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q7-e-iii",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q7-e-iii.png",
           "srcHash": "073ed41bd9a070af2b9c2a1a97412d3d",
-          "alt": "The question as printed on the paper — Use the original 2006 charts of household sizes in Dublin City and South Dublin. The vertical axes show percentages of households. What is the median household size in Dublin City?",
+          "alt": "The question as printed on the paper — One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. Mary wonders whether there are differences in size between the households in South Dublin and those in Dublin City. She gets the relevant data for 2006 and makes the following charts. What is the median household size in Dublin City?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -68332,7 +68330,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Ordinary Level — © State Examinations Commission.",
     id: "maths-2011-ol-p2-project-q7-e-iv", topicId: "maths-1-3", conceptId: "p2-project-q7-e-iv",
     section: "B", questionRef: "2011 OL Paper 2 Q7(e)(iv) — Project Maths",
-    stem: "Use the original 2006 charts of household sizes in Dublin City and South Dublin. The vertical axes show percentages of households.",
+    stem: "One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. Mary wonders whether there are differences in size between the households in South Dublin and those in Dublin City. She gets the relevant data for 2006 and makes the following charts. A person is selected at random from among all those living in Dublin City.",
     questionText: "A person is randomly selected from all people living in Dublin City. Is the person more likely to live alone or in a three-person household? Explain.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -68357,7 +68355,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-OL-ask-p2-project-q7-e-iv",
           "src": "/exam-figures/maths/markbank/maths-2011-OL-ask-p2-project-q7-e-iv.png",
           "srcHash": "b427d1116da73663c8298d736304d86f",
-          "alt": "The question as printed on the paper — Use the original 2006 charts of household sizes in Dublin City and South Dublin. The vertical axes show percentages of households. A person is randomly selected from all people living in Dublin City. Is the person more likely to live alone or in a three-person household? Explain.",
+          "alt": "The question as printed on the paper — One of the items of information gathered in a census is the size of every household. The size of the household is the number of people living in it. The following table shows the number of “Permanent Private Households” of each size in Ireland, according to the census held in various years from 1926 to 2006. For the purposes of this question, you should ignore the fact that there are also other types of household in Ireland. Mary wonders whether there are differences in size between the households in South Dublin and those in Dublin City. She gets the relevant data for 2006 and makes the following charts. A person is selected at random from among all those living in Dublin City. A person is randomly selected from all people living in Dublin City. Is the person more likely to live alone or in a three-person household? Explain.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Ordinary Level Project Maths — © State Examinations Commission"
     },
@@ -69677,7 +69675,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p1-q6-a", topicId: "maths-5-1", conceptId: "p1-q6-a",
     section: "A", questionRef: "2010 OL Paper 1 Q6(a)",
-    stem: "h(x) = x² + 1 for real x.",
+    stem: "Let h(x) = x² + 1, where x ∈ ℝ.",
     questionText: "Write down a value of x for which h(x) = 50.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -69699,7 +69697,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p1-q6-a",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p1-q6-a.png",
           "srcHash": "3182d00161bba48ae38b161753d2ae42",
-          "alt": "The question as printed on the paper — h(x) = x² + 1 for real x. Write down a value of x for which h(x) = 50.",
+          "alt": "The question as printed on the paper — Let h(x) = x² + 1, where x ∈ ℝ. Write down a value of x for which h(x) = 50.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -69720,7 +69718,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p1-q6-b-i", topicId: "maths-5-1", conceptId: "p1-q6-b-i",
     section: "A", questionRef: "2010 OL Paper 1 Q6(b)(i)",
-    stem: "g(x) = 1/(x − 2), where x is real and x ≠ 2. The original partially completed table is retained.",
+    stem: "Let g(x) = 1/(x − 2), where x ∈ ℝ and x ≠ 2.",
     questionText: "Copy and complete the table.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -69742,7 +69740,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p1-q6-b-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p1-q6-b-i.png",
           "srcHash": "f7b07cd6e0f9f4c86a0f5a0106bf835e",
-          "alt": "The question as printed on the paper — g(x) = 1/(x − 2), where x is real and x ≠ 2. The original partially completed table is retained. Copy and complete the table.",
+          "alt": "The question as printed on the paper — Let g(x) = 1/(x − 2), where x ∈ ℝ and x ≠ 2. Copy and complete the table.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -69763,7 +69761,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p1-q6-b-ii", topicId: "maths-5-1", conceptId: "p1-q6-b-ii",
     section: "A", questionRef: "2010 OL Paper 1 Q6(b)(ii)",
-    stem: "g(x) = 1/(x − 2), where x is real and x ≠ 2. The original partially completed table is retained. Part (i) asks you to complete the table.",
+    stem: "Let g(x) = 1/(x − 2), where x ∈ ℝ and x ≠ 2.",
     questionText: "Draw the graph of g in the domain 0 ≤ x ≤ 4, excluding x = 2.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -69785,7 +69783,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p1-q6-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p1-q6-b-ii.png",
           "srcHash": "41168a4ed1f2f5ddff552e7da0b376db",
-          "alt": "The question as printed on the paper — g(x) = 1/(x − 2), where x is real and x ≠ 2. The original partially completed table is retained. Part (i) asks you to complete the table. Draw the graph of g in the domain 0 ≤ x ≤ 4, excluding x = 2.",
+          "alt": "The question as printed on the paper — Let g(x) = 1/(x − 2), where x ∈ ℝ and x ≠ 2. Draw the graph of g in the domain 0 ≤ x ≤ 4, excluding x = 2.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -69806,7 +69804,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p1-q6-c-i", topicId: "maths-5-2", conceptId: "p1-q6-c-i",
     section: "A", questionRef: "2010 OL Paper 1 Q6(c)(i)",
-    stem: "f(x) = x − 5/x, where x is real and x ≠ 0.",
+    stem: "Let f(x) = x − 5/x, where x ∈ ℝ and x ≠ 0.",
     questionText: "Find f′(x), the derivative of f(x).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -69828,7 +69826,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p1-q6-c-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p1-q6-c-i.png",
           "srcHash": "b75b801034eb71a8771a216921e4a172",
-          "alt": "The question as printed on the paper — f(x) = x − 5/x, where x is real and x ≠ 0. Find f′(x), the derivative of f(x).",
+          "alt": "The question as printed on the paper — Let f(x) = x − 5/x, where x ∈ ℝ and x ≠ 0. Find f′(x), the derivative of f(x).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -69849,7 +69847,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p1-q6-c-ii", topicId: "maths-5-2", conceptId: "p1-q6-c-ii",
     section: "A", questionRef: "2010 OL Paper 1 Q6(c)(ii)",
-    stem: "f(x) = x − 5/x, where x is real and x ≠ 0. Part (i) asks for f′(x).",
+    stem: "Let f(x) = x − 5/x, where x ∈ ℝ and x ≠ 0.",
     questionText: "Find the coordinates of the two points where the tangent to y = f(x) is parallel to y = 6x.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -69871,7 +69869,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p1-q6-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p1-q6-c-ii.png",
           "srcHash": "90117f475ab024cf93f0d7d6e5bec8ad",
-          "alt": "The question as printed on the paper — f(x) = x − 5/x, where x is real and x ≠ 0. Part (i) asks for f′(x). Find the coordinates of the two points where the tangent to y = f(x) is parallel to y = 6x.",
+          "alt": "The question as printed on the paper — Let f(x) = x − 5/x, where x ∈ ℝ and x ≠ 0. Find the coordinates of the two points where the tangent to y = f(x) is parallel to y = 6x.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -70364,7 +70362,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q1-a-i", topicId: "maths-3-4", conceptId: "p2-q1-a-i",
     section: "A", questionRef: "2010 OL Paper 2 Q1(a)(i)",
-    stem: "A circle of radius 9 cm is inscribed in the square shown.",
+    stem: "A circle is inscribed in a square as shown. The radius of the circle is 9 cm.",
     questionText: "Find the perimeter of the square.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -70386,7 +70384,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q1-a-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q1-a-i.png",
           "srcHash": "ed55c9d325d5885b122d1078cb51e6ca",
-          "alt": "The question as printed on the paper — A circle of radius 9 cm is inscribed in the square shown. Find the perimeter of the square.",
+          "alt": "The question as printed on the paper — A circle is inscribed in a square as shown. The radius of the circle is 9 cm. Find the perimeter of the square.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -70407,7 +70405,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q1-a-ii", topicId: "maths-3-4", conceptId: "p2-q1-a-ii",
     section: "A", questionRef: "2010 OL Paper 2 Q1(a)(ii)",
-    stem: "A circle of radius 9 cm is inscribed in the square shown.",
+    stem: "A circle is inscribed in a square as shown. The radius of the circle is 9 cm.",
     questionText: "Calculate the area of the square.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -70429,7 +70427,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q1-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q1-a-ii.png",
           "srcHash": "9dd82ac20a0dcd4541963bf56891bc13",
-          "alt": "The question as printed on the paper — A circle of radius 9 cm is inscribed in the square shown. Calculate the area of the square.",
+          "alt": "The question as printed on the paper — A circle is inscribed in a square as shown. The radius of the circle is 9 cm. Calculate the area of the square.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -70450,7 +70448,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q1-b-i", topicId: "maths-3-4", conceptId: "p2-q1-b-i",
     section: "A", questionRef: "2010 OL Paper 2 Q1(b)(i)",
-    stem: "The original field diagram gives perpendicular measurements at equal intervals of 5 m.",
+    stem: "The diagram shows a sketch of a field ABCD that has one uneven edge. At equal intervals of 5 m along [BC], perpendicular measurements are made to the uneven edge, as shown on the sketch.",
     questionText: "Use Simpson’s rule to estimate the area of the field.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -70472,7 +70470,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q1-b-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q1-b-i.png",
           "srcHash": "bd30bc6356cdfa232fabb6d746e98260",
-          "alt": "The question as printed on the paper — The original field diagram gives perpendicular measurements at equal intervals of 5 m. Use Simpson’s rule to estimate the area of the field.",
+          "alt": "The question as printed on the paper — The diagram shows a sketch of a field ABCD that has one uneven edge. At equal intervals of 5 m along [BC], perpendicular measurements are made to the uneven edge, as shown on the sketch. Use Simpson’s rule to estimate the area of the field.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -70493,7 +70491,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q1-b-ii", topicId: "maths-3-4", conceptId: "p2-q1-b-ii",
     section: "A", questionRef: "2010 OL Paper 2 Q1(b)(ii)",
-    stem: "Part (i) asks for a Simpson’s-rule estimate using the original field diagram.",
+    stem: "The diagram shows a sketch of a field ABCD that has one uneven edge. At equal intervals of 5 m along [BC], perpendicular measurements are made to the uneven edge, as shown on the sketch.",
     questionText: "The actual area of the field is 200 m². Find the percentage error in the estimate.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -70515,7 +70513,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q1-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q1-b-ii.png",
           "srcHash": "c9618a3ab6cb5f7d2ef9445a05c8165e",
-          "alt": "The question as printed on the paper — Part (i) asks for a Simpson’s-rule estimate using the original field diagram. The actual area of the field is 200 m². Find the percentage error in the estimate.",
+          "alt": "The question as printed on the paper — The diagram shows a sketch of a field ABCD that has one uneven edge. At equal intervals of 5 m along [BC], perpendicular measurements are made to the uneven edge, as shown on the sketch. The actual area of the field is 200 m². Find the percentage error in the estimate.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -70536,7 +70534,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q1-c-i", topicId: "maths-3-4", conceptId: "p2-q1-c-i",
     section: "A", questionRef: "2010 OL Paper 2 Q1(c)(i)",
-    stem: "The metal sphere has diameter 9 cm.",
+    stem: "The diameter of a solid metal sphere is 9 cm.",
     questionText: "Calculate the volume of the metal sphere, in terms of π.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -70558,7 +70556,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q1-c-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q1-c-i.png",
           "srcHash": "2a512bf739edc32bcee37623b9117da5",
-          "alt": "The question as printed on the paper — The metal sphere has diameter 9 cm. Calculate the volume of the metal sphere, in terms of π.",
+          "alt": "The question as printed on the paper — The diameter of a solid metal sphere is 9 cm. Calculate the volume of the metal sphere, in terms of π.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -70579,7 +70577,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q1-c-ii", topicId: "maths-3-4", conceptId: "p2-q1-c-ii",
     section: "A", questionRef: "2010 OL Paper 2 Q1(c)(ii)",
-    stem: "The 9 cm diameter sphere is melted into a right circular cone and a right circular cylinder, each of height 8 cm and base radius r cm. Part (i) asks for the sphere’s volume.",
+    stem: "The diameter of a solid metal sphere is 9 cm. The sphere is melted down. All of the metal is used to make a solid shape which consists of a cone on top of a cylinder, as shown in the diagram. The cone and the cylinder both have height 8 cm. The cylinder and the base of the cone both have radius r cm.",
     questionText: "Calculate r, correct to one decimal place.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -70601,7 +70599,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q1-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q1-c-ii.png",
           "srcHash": "f095070d54c52d6403394813ebd94086",
-          "alt": "The question as printed on the paper — The 9 cm diameter sphere is melted into a right circular cone and a right circular cylinder, each of height 8 cm and base radius r cm. Part (i) asks for the sphere’s volume. Calculate r, correct to one decimal place.",
+          "alt": "The question as printed on the paper — The diameter of a solid metal sphere is 9 cm. The sphere is melted down. All of the metal is used to make a solid shape which consists of a cone on top of a cylinder, as shown in the diagram. The cone and the cylinder both have height 8 cm. The cylinder and the base of the cone both have radius r cm. Calculate r, correct to one decimal place.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -71223,7 +71221,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q4-a-i", topicId: "maths-2-1", conceptId: "p2-q4-a-i",
     section: "A", questionRef: "2010 OL Paper 2 Q4(a)(i)",
-    stem: "In the original diagram, A, B and C are collinear, |BC| = |BD|, and ∠ABD = 118°.",
+    stem: "In the diagram, |BC| = |BD| and |∠ABD| = 118°.",
     questionText: "Find the value of x.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -71245,7 +71243,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q4-a-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q4-a-i.png",
           "srcHash": "eed5588f9f510da442ae797aa2dc92ed",
-          "alt": "The question as printed on the paper — In the original diagram, A, B and C are collinear, |BC| = |BD|, and ∠ABD = 118°. Find the value of x.",
+          "alt": "The question as printed on the paper — In the diagram, |BC| = |BD| and |∠ABD| = 118°. Find the value of x.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -71266,7 +71264,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q4-a-ii", topicId: "maths-2-1", conceptId: "p2-q4-a-ii",
     section: "A", questionRef: "2010 OL Paper 2 Q4(a)(ii)",
-    stem: "In the original diagram, A, B and C are collinear, |BC| = |BD|, and ∠ABD = 118°.",
+    stem: "In the diagram, |BC| = |BD| and |∠ABD| = 118°.",
     questionText: "Find the value of y.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -71288,7 +71286,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q4-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q4-a-ii.png",
           "srcHash": "8fe0117a94105348896da5ab09e5d809",
-          "alt": "The question as printed on the paper — In the original diagram, A, B and C are collinear, |BC| = |BD|, and ∠ABD = 118°. Find the value of y.",
+          "alt": "The question as printed on the paper — In the diagram, |BC| = |BD| and |∠ABD| = 118°. Find the value of y.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -71394,7 +71392,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q4-c-ii", topicId: "maths-2-1", conceptId: "p2-q4-c-ii",
     section: "A", questionRef: "2010 OL Paper 2 Q4(c)(ii)",
-    stem: "OABC is a square of side 4 cm. Its image under an enlargement of centre O and scale factor 2.5 is OA′B′C′.",
     questionText: "Draw the image OA′B′C′ under the enlargement of centre O and scale factor 2.5.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -71417,7 +71414,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q4-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q4-c-ii.png",
           "srcHash": "92720c2a236a79221508854b67697dda",
-          "alt": "The question as printed on the paper — OABC is a square of side 4 cm. Its image under an enlargement of centre O and scale factor 2.5 is OA′B′C′. Draw the image OA′B′C′ under the enlargement of centre O and scale factor 2.5.",
+          "alt": "The question as printed on the paper — Draw the image OA′B′C′ under the enlargement of centre O and scale factor 2.5.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -71438,7 +71435,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q4-c-iii", topicId: "maths-2-1", conceptId: "p2-q4-c-iii",
     section: "A", questionRef: "2010 OL Paper 2 Q4(c)(iii)",
-    stem: "OABC is a square of side 4 cm. Its image under an enlargement of centre O and scale factor 2.5 is OA′B′C′.",
     questionText: "Calculate the ratio of the area of OA′B′C′ to the area of OABC.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -71460,7 +71456,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q4-c-iii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q4-c-iii.png",
           "srcHash": "31821f4af578bfb28e2662100ca76c1b",
-          "alt": "The question as printed on the paper — OABC is a square of side 4 cm. Its image under an enlargement of centre O and scale factor 2.5 is OA′B′C′. Calculate the ratio of the area of OA′B′C′ to the area of OABC.",
+          "alt": "The question as printed on the paper — Calculate the ratio of the area of OA′B′C′ to the area of OABC.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -71481,7 +71477,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q4-c-iv", topicId: "maths-2-1", conceptId: "p2-q4-c-iv",
     section: "A", questionRef: "2010 OL Paper 2 Q4(c)(iv)",
-    stem: "Another square, OPQR, is the image of the 4 cm square OABC under a different enlargement. The area of OPQR is 324 cm².",
+    stem: "Another square, OPQR, is the image of the square OABC under a different enlargement with centre O. The area of OPQR is 324 cm².",
     questionText: "Find the scale factor of the enlargement.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -71503,7 +71499,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q4-c-iv",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q4-c-iv.png",
           "srcHash": "454127c3e0222e9c6be05007b23e1afa",
-          "alt": "The question as printed on the paper — Another square, OPQR, is the image of the 4 cm square OABC under a different enlargement. The area of OPQR is 324 cm². Find the scale factor of the enlargement.",
+          "alt": "The question as printed on the paper — Another square, OPQR, is the image of the square OABC under a different enlargement with centre O. The area of OPQR is 324 cm². Find the scale factor of the enlargement.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -71524,7 +71520,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q5-a", topicId: "maths-2-3", conceptId: "p2-q5-a",
     section: "A", questionRef: "2010 OL Paper 2 Q5(a)",
-    stem: "The original diagram gives |AB| = 6 cm, |BC| = 5 cm and ∠ABC = 135°.",
+    stem: "In the triangle ABC, |AB| = 6 cm, |BC| = 5 cm and |∠ABC| = 135°.",
     questionText: "Calculate the area of triangle ABC, correct to the nearest cm².",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -71546,7 +71542,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q5-a",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q5-a.png",
           "srcHash": "9ddcf60d1348c262ab05c10d23190c7b",
-          "alt": "The question as printed on the paper — The original diagram gives |AB| = 6 cm, |BC| = 5 cm and ∠ABC = 135°. Calculate the area of triangle ABC, correct to the nearest cm².",
+          "alt": "The question as printed on the paper — In the triangle ABC, |AB| = 6 cm, |BC| = 5 cm and |∠ABC| = 135°. Calculate the area of triangle ABC, correct to the nearest cm².",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -71567,7 +71563,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q5-b-i", topicId: "maths-2-3", conceptId: "p2-q5-b-i",
     section: "A", questionRef: "2010 OL Paper 2 Q5(b)(i)",
-    stem: "The original right-angled triangle has hypotenuse 17, opposite side 15, adjacent side x and marked angle θ.",
+    stem: "Consider the right-angled triangle shown in the diagram.",
     questionText: "Find the value of x.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -71589,7 +71585,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q5-b-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q5-b-i.png",
           "srcHash": "9cb9ab01e324ecae81713b42ec4d6595",
-          "alt": "The question as printed on the paper — The original right-angled triangle has hypotenuse 17, opposite side 15, adjacent side x and marked angle θ. Find the value of x.",
+          "alt": "The question as printed on the paper — Consider the right-angled triangle shown in the diagram. Find the value of x.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -71610,7 +71606,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q5-b-ii", topicId: "maths-2-3", conceptId: "p2-q5-b-ii",
     section: "A", questionRef: "2010 OL Paper 2 Q5(b)(ii)",
-    stem: "The original right-angled triangle has hypotenuse 17, opposite side 15, adjacent side x and marked angle θ.",
+    stem: "Consider the right-angled triangle shown in the diagram.",
     questionText: "Write down, as a fraction, the value of sin θ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -71632,7 +71628,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q5-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q5-b-ii.png",
           "srcHash": "43ffd9deb36f69fcf4c6bf7c7763c78a",
-          "alt": "The question as printed on the paper — The original right-angled triangle has hypotenuse 17, opposite side 15, adjacent side x and marked angle θ. Write down, as a fraction, the value of sin θ.",
+          "alt": "The question as printed on the paper — Consider the right-angled triangle shown in the diagram. Write down, as a fraction, the value of sin θ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -71653,7 +71649,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q5-b-iii", topicId: "maths-2-3", conceptId: "p2-q5-b-iii",
     section: "A", questionRef: "2010 OL Paper 2 Q5(b)(iii)",
-    stem: "The original right-angled triangle has hypotenuse 17, opposite side 15, adjacent side x and marked angle θ.",
+    stem: "Consider the right-angled triangle shown in the diagram.",
     questionText: "Write down, as a fraction, the value of cos θ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -71675,7 +71671,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q5-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q5-b-iii.png",
           "srcHash": "e602a12621a433bcd1ae262d802bb362",
-          "alt": "The question as printed on the paper — The original right-angled triangle has hypotenuse 17, opposite side 15, adjacent side x and marked angle θ. Write down, as a fraction, the value of cos θ.",
+          "alt": "The question as printed on the paper — Consider the right-angled triangle shown in the diagram. Write down, as a fraction, the value of cos θ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -71696,7 +71692,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q5-b-iv", topicId: "maths-2-3", conceptId: "p2-q5-b-iv",
     section: "A", questionRef: "2010 OL Paper 2 Q5(b)(iv)",
-    stem: "The original right-angled triangle has hypotenuse 17, opposite side 15, adjacent side x and marked angle θ.",
+    stem: "Consider the right-angled triangle shown in the diagram.",
     questionText: "Find the value of sin 2θ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -71718,7 +71714,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q5-b-iv",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q5-b-iv.png",
           "srcHash": "dc0a2de96558cbeba5075cd4bb7654e0",
-          "alt": "The question as printed on the paper — The original right-angled triangle has hypotenuse 17, opposite side 15, adjacent side x and marked angle θ. Find the value of sin 2θ.",
+          "alt": "The question as printed on the paper — Consider the right-angled triangle shown in the diagram. Find the value of sin 2θ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -71739,7 +71735,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q5-c-i", topicId: "maths-2-3", conceptId: "p2-q5-c-i",
     section: "A", questionRef: "2010 OL Paper 2 Q5(c)(i)",
-    stem: "The original mast diagram shows |SR| = 15 m, |RQ| = 17.4 m and ∠PRQ = 50°.",
+    stem: "A vertical mast [PQ] is supported by two straight cables [PS] and [PR], as shown. The cables are joined to level ground at S and R where |SR| = 15 m, |RQ| = 17·4 m and |∠PRQ| = 50°.",
     questionText: "Calculate the length of the cable PR, correct to the nearest metre.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -71761,7 +71757,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q5-c-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q5-c-i.png",
           "srcHash": "8cfd04c429f2deb61fcae6cf5d8409b4",
-          "alt": "The question as printed on the paper — The original mast diagram shows |SR| = 15 m, |RQ| = 17.4 m and ∠PRQ = 50°. Calculate the length of the cable PR, correct to the nearest metre.",
+          "alt": "The question as printed on the paper — A vertical mast [PQ] is supported by two straight cables [PS] and [PR], as shown. The cables are joined to level ground at S and R where |SR| = 15 m, |RQ| = 17·4 m and |∠PRQ| = 50°. Calculate the length of the cable PR, correct to the nearest metre.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -71782,7 +71778,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q5-c-ii", topicId: "maths-2-3", conceptId: "p2-q5-c-ii",
     section: "A", questionRef: "2010 OL Paper 2 Q5(c)(ii)",
-    stem: "Use the original mast diagram. Part (i) asks for the length PR.",
+    stem: "A vertical mast [PQ] is supported by two straight cables [PS] and [PR], as shown. The cables are joined to level ground at S and R where |SR| = 15 m, |RQ| = 17·4 m and |∠PRQ| = 50°.",
     questionText: "Calculate |PS|, correct to the nearest metre.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -71804,7 +71800,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q5-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q5-c-ii.png",
           "srcHash": "e3a434f456e37f6ea9cda02608348c49",
-          "alt": "The question as printed on the paper — Use the original mast diagram. Part (i) asks for the length PR. Calculate |PS|, correct to the nearest metre.",
+          "alt": "The question as printed on the paper — A vertical mast [PQ] is supported by two straight cables [PS] and [PR], as shown. The cables are joined to level ground at S and R where |SR| = 15 m, |RQ| = 17·4 m and |∠PRQ| = 50°. Calculate |PS|, correct to the nearest metre.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -72254,7 +72250,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q7-a-i", topicId: "maths-1-6", conceptId: "p2-q7-a-i",
     section: "A", questionRef: "2010 OL Paper 2 Q7(a)(i)",
-    stem: "The original table records 20 people in the donation intervals €5–€15, €15–€25, €25–€35 and €35–€65, with frequencies 2, 4, 8 and 6. Each interval includes its lower endpoint and excludes its upper endpoint.",
+    stem: "The following table gives the distribution of donations, in euro, made by 20 people to an appeal fund: [Note: 5 - 15 means 5 or over but less than 15 etc.]",
     questionText: "Represent the data on a histogram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -72276,7 +72272,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q7-a-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q7-a-i.png",
           "srcHash": "2c75ac70a99f955195c8ba33f35eeb2f",
-          "alt": "The question as printed on the paper — The original table records 20 people in the donation intervals €5–€15, €15–€25, €25–€35 and €35–€65, with frequencies 2, 4, 8 and 6. Each interval includes its lower endpoint and excludes its upper endpoint. Represent the data on a histogram.",
+          "alt": "The question as printed on the paper — The following table gives the distribution of donations, in euro, made by 20 people to an appeal fund: [Note: 5 - 15 means 5 or over but less than 15 etc.] Represent the data on a histogram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -72297,7 +72293,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q7-a-ii", topicId: "maths-1-7", conceptId: "p2-q7-a-ii",
     section: "A", questionRef: "2010 OL Paper 2 Q7(a)(ii)",
-    stem: "The original table records 20 people in the donation intervals €5–€15, €15–€25, €25–€35 and €35–€65, with frequencies 2, 4, 8 and 6. Each interval includes its lower endpoint and excludes its upper endpoint.",
+    stem: "The following table gives the distribution of donations, in euro, made by 20 people to an appeal fund: [Note: 5 - 15 means 5 or over but less than 15 etc.]",
     questionText: "Taking mid-interval values, calculate the mean.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -72319,7 +72315,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q7-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q7-a-ii.png",
           "srcHash": "71d41892c063552f84d18ec1ee388584",
-          "alt": "The question as printed on the paper — The original table records 20 people in the donation intervals €5–€15, €15–€25, €25–€35 and €35–€65, with frequencies 2, 4, 8 and 6. Each interval includes its lower endpoint and excludes its upper endpoint. Taking mid-interval values, calculate the mean.",
+          "alt": "The question as printed on the paper — The following table gives the distribution of donations, in euro, made by 20 people to an appeal fund: [Note: 5 - 15 means 5 or over but less than 15 etc.] Taking mid-interval values, calculate the mean.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -72340,7 +72336,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q7-a-iii", topicId: "maths-1-7", conceptId: "p2-q7-a-iii",
     section: "A", questionRef: "2010 OL Paper 2 Q7(a)(iii)",
-    stem: "The original table records 20 people in the donation intervals €5–€15, €15–€25, €25–€35 and €35–€65, with frequencies 2, 4, 8 and 6. Each interval includes its lower endpoint and excludes its upper endpoint. Part (ii) asks for the mean.",
+    stem: "The following table gives the distribution of donations, in euro, made by 20 people to an appeal fund: [Note: 5 - 15 means 5 or over but less than 15 etc.]",
     questionText: "Taking mid-interval values, calculate the standard deviation, correct to one decimal place.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -72362,7 +72358,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q7-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q7-a-iii.png",
           "srcHash": "9fd6c9669b09750f8a1232c21cbd8c24",
-          "alt": "The question as printed on the paper — The original table records 20 people in the donation intervals €5–€15, €15–€25, €25–€35 and €35–€65, with frequencies 2, 4, 8 and 6. Each interval includes its lower endpoint and excludes its upper endpoint. Part (ii) asks for the mean. Taking mid-interval values, calculate the standard deviation, correct to one decimal place.",
+          "alt": "The question as printed on the paper — The following table gives the distribution of donations, in euro, made by 20 people to an appeal fund: [Note: 5 - 15 means 5 or over but less than 15 etc.] Taking mid-interval values, calculate the standard deviation, correct to one decimal place.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -72384,7 +72380,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q7-b-i", topicId: "maths-1-6", conceptId: "p2-q7-b-i",
     section: "A", questionRef: "2010 OL Paper 2 Q7(b)(i)",
-    stem: "The original table summarises the test marks of 400 candidates: cumulative frequencies 40, 150, 300, 380 and 400 at or below 20, 40, 60, 80 and 100.",
+    stem: "The cumulative frequency table below refers to the scores, in an aptitude test, of 400 candidates who applied for places on a particular course:",
     questionText: "Draw a cumulative frequency curve to illustrate the data.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -72406,7 +72402,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q7-b-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q7-b-i.png",
           "srcHash": "34beac01d797be9d06d6d9f933c4e23f",
-          "alt": "The question as printed on the paper — The original table summarises the test marks of 400 candidates: cumulative frequencies 40, 150, 300, 380 and 400 at or below 20, 40, 60, 80 and 100. Draw a cumulative frequency curve to illustrate the data.",
+          "alt": "The question as printed on the paper — The cumulative frequency table below refers to the scores, in an aptitude test, of 400 candidates who applied for places on a particular course: Draw a cumulative frequency curve to illustrate the data.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -72427,7 +72423,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q7-b-ii", topicId: "maths-1-7", conceptId: "p2-q7-b-ii",
     section: "A", questionRef: "2010 OL Paper 2 Q7(b)(ii)",
-    stem: "The original table summarises the test marks of 400 candidates: cumulative frequencies 40, 150, 300, 380 and 400 at or below 20, 40, 60, 80 and 100. Part (i) asks for the cumulative frequency curve.",
+    stem: "The cumulative frequency table below refers to the scores, in an aptitude test, of 400 candidates who applied for places on a particular course:",
     questionText: "Use your graph to estimate the median mark.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -72449,7 +72445,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q7-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q7-b-ii.png",
           "srcHash": "12c565d8a8e2367a88ad8911e0ca6e24",
-          "alt": "The question as printed on the paper — The original table summarises the test marks of 400 candidates: cumulative frequencies 40, 150, 300, 380 and 400 at or below 20, 40, 60, 80 and 100. Part (i) asks for the cumulative frequency curve. Use your graph to estimate the median mark.",
+          "alt": "The question as printed on the paper — The cumulative frequency table below refers to the scores, in an aptitude test, of 400 candidates who applied for places on a particular course: Use your graph to estimate the median mark.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -72470,7 +72466,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q7-b-iii", topicId: "maths-1-7", conceptId: "p2-q7-b-iii",
     section: "A", questionRef: "2010 OL Paper 2 Q7(b)(iii)",
-    stem: "The original table summarises the test marks of 400 candidates: cumulative frequencies 40, 150, 300, 380 and 400 at or below 20, 40, 60, 80 and 100. Candidates scoring above 65 are called for interview. Part (i) asks for the cumulative frequency curve.",
+    stem: "The cumulative frequency table below refers to the scores, in an aptitude test, of 400 candidates who applied for places on a particular course: Candidates who scored above 65 in the test were called for interview.",
     questionText: "Use your graph to estimate how many candidates were called for interview.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -72492,7 +72488,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q7-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q7-b-iii.png",
           "srcHash": "1979066e47fcb37948739a1d5eeb1b56",
-          "alt": "The question as printed on the paper — The original table summarises the test marks of 400 candidates: cumulative frequencies 40, 150, 300, 380 and 400 at or below 20, 40, 60, 80 and 100. Candidates scoring above 65 are called for interview. Part (i) asks for the cumulative frequency curve. Use your graph to estimate how many candidates were called for interview.",
+          "alt": "The question as printed on the paper — The cumulative frequency table below refers to the scores, in an aptitude test, of 400 candidates who applied for places on a particular course: Candidates who scored above 65 in the test were called for interview. Use your graph to estimate how many candidates were called for interview.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -72513,7 +72509,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q8-a-i", topicId: "maths-2-1", conceptId: "p2-q8-a-i",
     section: "B", questionRef: "2010 OL Paper 2 Q8(a)(i)",
-    stem: "The original intersecting-secant diagram gives |XY| = 5, |YP| = 4 and |CP| = 12.",
+    stem: "[XY] and [CD] are chords of a circle which, when produced, intersect at a point P outside the circle. |XY| = 5, |YP| = 4 and |CP| = 12.",
     questionText: "Find |XP|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -72535,7 +72531,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q8-a-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q8-a-i.png",
           "srcHash": "2bd71cc3446d64b61f9345022f0ceca9",
-          "alt": "The question as printed on the paper — The original intersecting-secant diagram gives |XY| = 5, |YP| = 4 and |CP| = 12. Find |XP|.",
+          "alt": "The question as printed on the paper — [XY] and [CD] are chords of a circle which, when produced, intersect at a point P outside the circle. |XY| = 5, |YP| = 4 and |CP| = 12. Find |XP|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -72557,7 +72553,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q8-a-ii", topicId: "maths-2-1", conceptId: "p2-q8-a-ii",
     section: "B", questionRef: "2010 OL Paper 2 Q8(a)(ii)",
-    stem: "The original intersecting-secant diagram gives |XY| = 5, |YP| = 4 and |CP| = 12.",
+    stem: "[XY] and [CD] are chords of a circle which, when produced, intersect at a point P outside the circle. |XY| = 5, |YP| = 4 and |CP| = 12.",
     questionText: "Find |PD|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -72579,7 +72575,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q8-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q8-a-ii.png",
           "srcHash": "087977d9e226e83635a1b23957aac5f3",
-          "alt": "The question as printed on the paper — The original intersecting-secant diagram gives |XY| = 5, |YP| = 4 and |CP| = 12. Find |PD|.",
+          "alt": "The question as printed on the paper — [XY] and [CD] are chords of a circle which, when produced, intersect at a point P outside the circle. |XY| = 5, |YP| = 4 and |CP| = 12. Find |PD|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -72644,7 +72640,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q8-c-i", topicId: "maths-2-1", conceptId: "p2-q8-c-i",
     section: "B", questionRef: "2010 OL Paper 2 Q8(c)(i)",
-    stem: "O is the centre of the circle, QS is a diameter, |RQ| = |PR| and ∠PRQ = 42°, as shown in the original diagram.",
+    stem: "In the diagram, O is the centre of the circle and |∠PRQ| = 42°. [QS] is a diameter and |RQ| = |PR|.",
     questionText: "Find ∠PSQ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -72666,7 +72662,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q8-c-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q8-c-i.png",
           "srcHash": "090bce896c98c9203b5730653674bb5d",
-          "alt": "The question as printed on the paper — O is the centre of the circle, QS is a diameter, |RQ| = |PR| and ∠PRQ = 42°, as shown in the original diagram. Find ∠PSQ.",
+          "alt": "The question as printed on the paper — In the diagram, O is the centre of the circle and |∠PRQ| = 42°. [QS] is a diameter and |RQ| = |PR|. Find ∠PSQ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -72687,7 +72683,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q8-c-ii", topicId: "maths-2-1", conceptId: "p2-q8-c-ii",
     section: "B", questionRef: "2010 OL Paper 2 Q8(c)(ii)",
-    stem: "O is the centre of the circle, QS is a diameter, |RQ| = |PR| and ∠PRQ = 42°, as shown in the original diagram.",
+    stem: "In the diagram, O is the centre of the circle and |∠PRQ| = 42°. [QS] is a diameter and |RQ| = |PR|.",
     questionText: "Find ∠SQP.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -72709,7 +72705,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q8-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q8-c-ii.png",
           "srcHash": "c7b4bdf77be197a02ab6b2da2e27de71",
-          "alt": "The question as printed on the paper — O is the centre of the circle, QS is a diameter, |RQ| = |PR| and ∠PRQ = 42°, as shown in the original diagram. Find ∠SQP.",
+          "alt": "The question as printed on the paper — In the diagram, O is the centre of the circle and |∠PRQ| = 42°. [QS] is a diameter and |RQ| = |PR|. Find ∠SQP.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -72730,7 +72726,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q8-c-iii", topicId: "maths-2-1", conceptId: "p2-q8-c-iii",
     section: "B", questionRef: "2010 OL Paper 2 Q8(c)(iii)",
-    stem: "O is the centre of the circle, QS is a diameter, |RQ| = |PR| and ∠PRQ = 42°, as shown in the original diagram.",
+    stem: "In the diagram, O is the centre of the circle and |∠PRQ| = 42°. [QS] is a diameter and |RQ| = |PR|.",
     questionText: "Find ∠QPR.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -72752,7 +72748,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q8-c-iii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q8-c-iii.png",
           "srcHash": "fa7682f1676421f3fcf6a562557148bd",
-          "alt": "The question as printed on the paper — O is the centre of the circle, QS is a diameter, |RQ| = |PR| and ∠PRQ = 42°, as shown in the original diagram. Find ∠QPR.",
+          "alt": "The question as printed on the paper — In the diagram, O is the centre of the circle and |∠PRQ| = 42°. [QS] is a diameter and |RQ| = |PR|. Find ∠QPR.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -72773,7 +72769,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q8-c-iv", topicId: "maths-2-1", conceptId: "p2-q8-c-iv",
     section: "B", questionRef: "2010 OL Paper 2 Q8(c)(iv)",
-    stem: "O is the centre of the circle, QS is a diameter, |RQ| = |PR| and ∠PRQ = 42°, as shown in the original diagram.",
+    stem: "In the diagram, O is the centre of the circle and |∠PRQ| = 42°. [QS] is a diameter and |RQ| = |PR|.",
     questionText: "Find ∠RQS.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -72795,7 +72791,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q8-c-iv",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q8-c-iv.png",
           "srcHash": "df0a277d7090e8e7fca90ede9a36d4ba",
-          "alt": "The question as printed on the paper — O is the centre of the circle, QS is a diameter, |RQ| = |PR| and ∠PRQ = 42°, as shown in the original diagram. Find ∠RQS.",
+          "alt": "The question as printed on the paper — In the diagram, O is the centre of the circle and |∠PRQ| = 42°. [QS] is a diameter and |RQ| = |PR|. Find ∠RQS.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -72859,7 +72855,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q9-a-ii", topicId: "maths-2-4", conceptId: "p2-q9-a-ii",
     section: "B", questionRef: "2010 OL Paper 2 Q9(a)(ii)",
-    stem: "p = 7i + 9j and q = −2i + 3j. Part (i) asks for p + q.",
+    stem: "Let p⃗ = 7i⃗ + 9j⃗ and q⃗ = −2i⃗ + 3j⃗.",
     questionText: "Find |p + q|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -72881,7 +72877,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q9-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q9-a-ii.png",
           "srcHash": "1fe72828bb710dc6a3aac46ce765f1ab",
-          "alt": "The question as printed on the paper — p = 7i + 9j and q = −2i + 3j. Part (i) asks for p + q. Find |p + q|.",
+          "alt": "The question as printed on the paper — Let p⃗ = 7i⃗ + 9j⃗ and q⃗ = −2i⃗ + 3j⃗. Find |p + q|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -72902,7 +72898,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q9-b-i", topicId: "maths-2-4", conceptId: "p2-q9-b-i",
     section: "B", questionRef: "2010 OL Paper 2 Q9(b)(i)",
-    stem: "The original diagram shows vectors x and y. Draw each requested vector on its own diagram.",
+    stem: "The diagram shows the vectors x⃗ and y⃗.",
     questionText: "On a separate diagram, draw y − x.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -72925,7 +72921,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q9-b-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q9-b-i.png",
           "srcHash": "73847e49a919d92bc332e4b14fc30ebc",
-          "alt": "The question as printed on the paper — The original diagram shows vectors x and y. Draw each requested vector on its own diagram. On a separate diagram, draw y − x.",
+          "alt": "The question as printed on the paper — The diagram shows the vectors x⃗ and y⃗. On a separate diagram, draw y − x.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -72946,7 +72942,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q9-b-ii", topicId: "maths-2-4", conceptId: "p2-q9-b-ii",
     section: "B", questionRef: "2010 OL Paper 2 Q9(b)(ii)",
-    stem: "The original diagram shows vectors x and y. Draw each requested vector on its own diagram.",
+    stem: "The diagram shows the vectors x⃗ and y⃗.",
     questionText: "On a separate diagram, draw 2x + y.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -72969,7 +72965,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q9-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q9-b-ii.png",
           "srcHash": "69977dc8066ee6e90abf486ca3c596ce",
-          "alt": "The question as printed on the paper — The original diagram shows vectors x and y. Draw each requested vector on its own diagram. On a separate diagram, draw 2x + y.",
+          "alt": "The question as printed on the paper — The diagram shows the vectors x⃗ and y⃗. On a separate diagram, draw 2x + y.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -72990,7 +72986,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q9-b-iii", topicId: "maths-2-4", conceptId: "p2-q9-b-iii",
     section: "B", questionRef: "2010 OL Paper 2 Q9(b)(iii)",
-    stem: "The original diagram shows vectors x and y. Draw each requested vector on its own diagram.",
+    stem: "The diagram shows the vectors x⃗ and y⃗.",
     questionText: "On a separate diagram, draw ½x − y.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -73013,7 +73009,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q9-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q9-b-iii.png",
           "srcHash": "074e4240c267a9748f7567ff3c6daa6f",
-          "alt": "The question as printed on the paper — The original diagram shows vectors x and y. Draw each requested vector on its own diagram. On a separate diagram, draw ½x − y.",
+          "alt": "The question as printed on the paper — The diagram shows the vectors x⃗ and y⃗. On a separate diagram, draw ½x − y.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -73077,7 +73073,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q9-c-ii", topicId: "maths-2-4", conceptId: "p2-q9-c-ii",
     section: "B", questionRef: "2010 OL Paper 2 Q9(c)(ii)",
-    stem: "r = 12i − 9j and s = 9i + 12j. Given OR + 3RU = OS, express the position vector u = OU in terms of i and j.",
+    stem: "Let r⃗ = 12i⃗ − 9j⃗ and s⃗ = 9i⃗ + 12j⃗.",
     questionText: "Find u in terms of i and j.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -73099,7 +73095,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q9-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q9-c-ii.png",
           "srcHash": "9bc50bce6c4efa5b8d0e1b1c0448452e",
-          "alt": "The question as printed on the paper — r = 12i − 9j and s = 9i + 12j. Given OR + 3RU = OS, express the position vector u = OU in terms of i and j. Find u in terms of i and j.",
+          "alt": "The question as printed on the paper — Let r⃗ = 12i⃗ − 9j⃗ and s⃗ = 9i⃗ + 12j⃗. Find u in terms of i and j.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -73332,7 +73328,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q11-a-i", topicId: "maths-2-2", conceptId: "p2-q11-a-i",
     section: "B", questionRef: "2010 OL Paper 2 Q11(a)(i)",
-    stem: "The original diagram shows the line k through (0, 2) and (4, 0).",
+    stem: "The line k passes through the points (0, 2) and (4, 0).",
     questionText: "Find the equation of k.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -73354,7 +73350,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q11-a-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q11-a-i.png",
           "srcHash": "5c25966bd2a33cc56bf048a60ae45863",
-          "alt": "The question as printed on the paper — The original diagram shows the line k through (0, 2) and (4, 0). Find the equation of k.",
+          "alt": "The question as printed on the paper — The line k passes through the points (0, 2) and (4, 0). Find the equation of k.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -73375,7 +73371,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q11-a-ii", topicId: "maths-4-3", conceptId: "p2-q11-a-ii",
     section: "B", questionRef: "2010 OL Paper 2 Q11(a)(ii)",
-    stem: "The original diagram shows a triangular region bounded by the axes and k through (0, 2) and (4, 0). Part (i) asks for k.",
+    stem: "The line k passes through the points (0, 2) and (4, 0).",
     questionText: "Write down the three inequalities which together define the shaded region.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -73397,7 +73393,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q11-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q11-a-ii.png",
           "srcHash": "7178ffd187c2eb9372e15a6f308b7761",
-          "alt": "The question as printed on the paper — The original diagram shows a triangular region bounded by the axes and k through (0, 2) and (4, 0). Part (i) asks for k. Write down the three inequalities which together define the shaded region.",
+          "alt": "The question as printed on the paper — The line k passes through the points (0, 2) and (4, 0). Write down the three inequalities which together define the shaded region.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -73418,7 +73414,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q11-b-i", topicId: "maths-4-3", conceptId: "p2-q11-b-i",
     section: "B", questionRef: "2010 OL Paper 2 Q11(b)(i)",
-    stem: "A transporter carries heavy and light containers. Each heavy container weighs 160 kg and takes 3 minutes to load; each light container weighs 40 kg and takes 2 minutes. Capacity is 2080 kg and loading time is at most 54 minutes. Charges are €48 per heavy container and €36 per light container. Let x and y be the numbers of heavy and light containers.",
+    stem: "A contractor has the task of loading containers onto a truck. There are two types of container: heavy containers which weigh 160 kg each and light containers which weigh 40 kg each. The truck can carry, at most, a total weight of 2080 kg. The time taken to load a heavy container is 3 minutes. The time taken to load a light container is 2 minutes. The total time spent loading a truck cannot be greater than 54 minutes.",
     questionText: "Write the two inequalities in x and y and draw the feasible region on a coordinate diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
@@ -73440,7 +73436,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q11-b-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q11-b-i.png",
           "srcHash": "3796ba447c309afb2706831de9beb244",
-          "alt": "The question as printed on the paper — A transporter carries heavy and light containers. Each heavy container weighs 160 kg and takes 3 minutes to load; each light container weighs 40 kg and takes 2 minutes. Capacity is 2080 kg and loading time is at most 54 minutes. Charges are €48 per heavy container and €36 per light container. Let x and y be the numbers of heavy and light containers. Write the two inequalities in x and y and draw the feasible region on a coordinate diagram.",
+          "alt": "The question as printed on the paper — A contractor has the task of loading containers onto a truck. There are two types of container: heavy containers which weigh 160 kg each and light containers which weigh 40 kg each. The truck can carry, at most, a total weight of 2080 kg. The time taken to load a heavy container is 3 minutes. The time taken to load a light container is 2 minutes. The total time spent loading a truck cannot be greater than 54 minutes. Write the two inequalities in x and y and draw the feasible region on a coordinate diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -73461,7 +73457,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q11-b-ii", topicId: "maths-4-3", conceptId: "p2-q11-b-ii",
     section: "B", questionRef: "2010 OL Paper 2 Q11(b)(ii)",
-    stem: "A transporter carries heavy and light containers. Each heavy container weighs 160 kg and takes 3 minutes to load; each light container weighs 40 kg and takes 2 minutes. Capacity is 2080 kg and loading time is at most 54 minutes. Charges are €48 per heavy container and €36 per light container. Part (i) asks for the inequalities and feasible region.",
+    stem: "A contractor has the task of loading containers onto a truck. There are two types of container: heavy containers which weigh 160 kg each and light containers which weigh 40 kg each. The truck can carry, at most, a total weight of 2080 kg. The time taken to load a heavy container is 3 minutes. The time taken to load a light container is 2 minutes. The total time spent loading a truck cannot be greater than 54 minutes. The contractor charges €48 to load each heavy container and €36 to load each light container.",
     questionText: "Find the number of each type of container that maximises the income.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -73483,7 +73479,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q11-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q11-b-ii.png",
           "srcHash": "705864ddccd5cb404548177bae4eb7a5",
-          "alt": "The question as printed on the paper — A transporter carries heavy and light containers. Each heavy container weighs 160 kg and takes 3 minutes to load; each light container weighs 40 kg and takes 2 minutes. Capacity is 2080 kg and loading time is at most 54 minutes. Charges are €48 per heavy container and €36 per light container. Part (i) asks for the inequalities and feasible region. Find the number of each type of container that maximises the income.",
+          "alt": "The question as printed on the paper — A contractor has the task of loading containers onto a truck. There are two types of container: heavy containers which weigh 160 kg each and light containers which weigh 40 kg each. The truck can carry, at most, a total weight of 2080 kg. The time taken to load a heavy container is 3 minutes. The time taken to load a light container is 2 minutes. The total time spent loading a truck cannot be greater than 54 minutes. The contractor charges €48 to load each heavy container and €36 to load each light container. Find the number of each type of container that maximises the income.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -73504,7 +73500,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-q11-b-iii", topicId: "maths-4-3", conceptId: "p2-q11-b-iii",
     section: "B", questionRef: "2010 OL Paper 2 Q11(b)(iii)",
-    stem: "A transporter carries heavy and light containers. Each heavy container weighs 160 kg and takes 3 minutes to load; each light container weighs 40 kg and takes 2 minutes. Capacity is 2080 kg and loading time is at most 54 minutes. Charges are €48 per heavy container and €36 per light container. Part (i) asks for the original feasible region.",
+    stem: "A contractor has the task of loading containers onto a truck. There are two types of container: heavy containers which weigh 160 kg each and light containers which weigh 40 kg each. The truck can carry, at most, a total weight of 2080 kg. The time taken to load a heavy container is 3 minutes. The time taken to load a light container is 2 minutes. The total time spent loading a truck cannot be greater than 54 minutes.",
     questionText: "On your graph, show the region where the income is at most €576.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -73526,7 +73522,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-q11-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-q11-b-iii.png",
           "srcHash": "069829da3c09bdef29bdc787ac2ef472",
-          "alt": "The question as printed on the paper — A transporter carries heavy and light containers. Each heavy container weighs 160 kg and takes 3 minutes to load; each light container weighs 40 kg and takes 2 minutes. Capacity is 2080 kg and loading time is at most 54 minutes. Charges are €48 per heavy container and €36 per light container. Part (i) asks for the original feasible region. On your graph, show the region where the income is at most €576.",
+          "alt": "The question as printed on the paper — A contractor has the task of loading containers onto a truck. There are two types of container: heavy containers which weigh 160 kg each and light containers which weigh 40 kg each. The truck can carry, at most, a total weight of 2080 kg. The time taken to load a heavy container is 3 minutes. The time taken to load a light container is 2 minutes. The total time spent loading a truck cannot be greater than 54 minutes. On your graph, show the region where the income is at most €576.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -73547,7 +73543,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q1-a-i", topicId: "maths-3-4", conceptId: "p2-project-q1-a-i",
     section: "A", questionRef: "2010 OL Paper 2 Q1(a)(i) — Project Maths",
-    stem: "A circle of radius 9 cm is inscribed in the square shown.",
+    stem: "A circle is inscribed in a square as shown. The radius of the circle is 9 cm.",
     questionText: "Find the perimeter of the square.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -73569,7 +73565,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q1-a-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q1-a-i.png",
           "srcHash": "b1556fb8809b31672c3220e2507d419f",
-          "alt": "The question as printed on the paper — A circle of radius 9 cm is inscribed in the square shown. Find the perimeter of the square.",
+          "alt": "The question as printed on the paper — A circle is inscribed in a square as shown. The radius of the circle is 9 cm. Find the perimeter of the square.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -73590,7 +73586,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q1-a-ii", topicId: "maths-3-4", conceptId: "p2-project-q1-a-ii",
     section: "A", questionRef: "2010 OL Paper 2 Q1(a)(ii) — Project Maths",
-    stem: "A circle of radius 9 cm is inscribed in the square shown.",
+    stem: "A circle is inscribed in a square as shown. The radius of the circle is 9 cm.",
     questionText: "Calculate the area of the square.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -73612,7 +73608,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q1-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q1-a-ii.png",
           "srcHash": "db54b51c973b47b675c7d109192e2a9b",
-          "alt": "The question as printed on the paper — A circle of radius 9 cm is inscribed in the square shown. Calculate the area of the square.",
+          "alt": "The question as printed on the paper — A circle is inscribed in a square as shown. The radius of the circle is 9 cm. Calculate the area of the square.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -73633,7 +73629,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q1-b-i", topicId: "maths-3-4", conceptId: "p2-project-q1-b-i",
     section: "A", questionRef: "2010 OL Paper 2 Q1(b)(i) — Project Maths",
-    stem: "The original field diagram gives perpendicular measurements at equal intervals of 5 m.",
+    stem: "The diagram shows a sketch of a field ABCD that has one uneven edge. At equal intervals of 5 m along [BC], perpendicular measurements are made to the uneven edge, as shown on the sketch.",
     questionText: "Use Simpson’s rule to estimate the area of the field.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -73655,7 +73651,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q1-b-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q1-b-i.png",
           "srcHash": "b6eca0b0668c2c7a58061685d4a03c67",
-          "alt": "The question as printed on the paper — The original field diagram gives perpendicular measurements at equal intervals of 5 m. Use Simpson’s rule to estimate the area of the field.",
+          "alt": "The question as printed on the paper — The diagram shows a sketch of a field ABCD that has one uneven edge. At equal intervals of 5 m along [BC], perpendicular measurements are made to the uneven edge, as shown on the sketch. Use Simpson’s rule to estimate the area of the field.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -73676,7 +73672,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q1-b-ii", topicId: "maths-3-4", conceptId: "p2-project-q1-b-ii",
     section: "A", questionRef: "2010 OL Paper 2 Q1(b)(ii) — Project Maths",
-    stem: "Part (i) asks for a Simpson’s-rule estimate using the original field diagram.",
+    stem: "The diagram shows a sketch of a field ABCD that has one uneven edge. At equal intervals of 5 m along [BC], perpendicular measurements are made to the uneven edge, as shown on the sketch.",
     questionText: "The actual area of the field is 200 m². Find the percentage error in the estimate.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -73699,7 +73695,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q1-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q1-b-ii.png",
           "srcHash": "76cb22184d68d0ca867ea1964d2dfc82",
-          "alt": "The question as printed on the paper — Part (i) asks for a Simpson’s-rule estimate using the original field diagram. The actual area of the field is 200 m². Find the percentage error in the estimate.",
+          "alt": "The question as printed on the paper — The diagram shows a sketch of a field ABCD that has one uneven edge. At equal intervals of 5 m along [BC], perpendicular measurements are made to the uneven edge, as shown on the sketch. The actual area of the field is 200 m². Find the percentage error in the estimate.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -73720,7 +73716,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q1-c-i", topicId: "maths-3-4", conceptId: "p2-project-q1-c-i",
     section: "A", questionRef: "2010 OL Paper 2 Q1(c)(i) — Project Maths",
-    stem: "The metal sphere has diameter 9 cm.",
+    stem: "The diameter of a solid metal sphere is 9 cm.",
     questionText: "Calculate the volume of the metal sphere, in terms of π.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -73742,7 +73738,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q1-c-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q1-c-i.png",
           "srcHash": "4641a6f2759de4733af5887641f2bf4b",
-          "alt": "The question as printed on the paper — The metal sphere has diameter 9 cm. Calculate the volume of the metal sphere, in terms of π.",
+          "alt": "The question as printed on the paper — The diameter of a solid metal sphere is 9 cm. Calculate the volume of the metal sphere, in terms of π.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -73763,7 +73759,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q1-c-ii", topicId: "maths-3-4", conceptId: "p2-project-q1-c-ii",
     section: "A", questionRef: "2010 OL Paper 2 Q1(c)(ii) — Project Maths",
-    stem: "The 9 cm diameter sphere is melted into a right circular cone and a right circular cylinder, each of height 8 cm and base radius r cm. Part (i) asks for the sphere’s volume.",
+    stem: "The sphere is melted down. All of the metal is used to make a solid shape which consists of a cone on top of a cylinder, as shown in the diagram. The cone and the cylinder both have height 8 cm. The cylinder and the base of the cone both have radius r cm.",
     questionText: "Calculate r, correct to one decimal place.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -73785,7 +73781,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q1-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q1-c-ii.png",
           "srcHash": "d2784c85f6bc6bd583a51e1b508c5945",
-          "alt": "The question as printed on the paper — The 9 cm diameter sphere is melted into a right circular cone and a right circular cylinder, each of height 8 cm and base radius r cm. Part (i) asks for the sphere’s volume. Calculate r, correct to one decimal place.",
+          "alt": "The question as printed on the paper — The sphere is melted down. All of the metal is used to make a solid shape which consists of a cone on top of a cylinder, as shown in the diagram. The cone and the cylinder both have height 8 cm. The cylinder and the base of the cone both have radius r cm. Calculate r, correct to one decimal place.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -74021,7 +74017,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q4-a", topicId: "maths-1-6", conceptId: "p2-project-q4-a",
     section: "A", questionRef: "2010 OL Paper 2 Q4(a) — Project Maths",
-    stem: "Values x: 20, 30, 40, 50; frequencies f: 16, 38, 26, 20.",
     questionText: "Find the mean and standard deviation of the data in the frequency table.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -74043,7 +74038,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q4-a",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q4-a.png",
           "srcHash": "7859abcd827d6e8bcc8de992e0930c09",
-          "alt": "The question as printed on the paper — Values x: 20, 30, 40, 50; frequencies f: 16, 38, 26, 20. Find the mean and standard deviation of the data in the frequency table.",
+          "alt": "The question as printed on the paper — Find the mean and standard deviation of the data in the frequency table.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -74064,7 +74059,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q4-b-i", topicId: "maths-1-6", conceptId: "p2-project-q4-b-i",
     section: "A", questionRef: "2010 OL Paper 2 Q4(b)(i) — Project Maths",
-    stem: "Use the original split stem-and-leaf plot of student heights; 13 | 3 means 133 cm.",
+    stem: "Below is a stem-and-leaf plot of the heights of a group of students, in centimetres. Key: 13 | 3 means 133 cm.",
     questionText: "How many students are in the group?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -74086,7 +74081,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q4-b-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q4-b-i.png",
           "srcHash": "f76fea4fe3d25e9a54ca1a3d03bfefef",
-          "alt": "The question as printed on the paper — Use the original split stem-and-leaf plot of student heights; 13 | 3 means 133 cm. How many students are in the group?",
+          "alt": "The question as printed on the paper — Below is a stem-and-leaf plot of the heights of a group of students, in centimetres. Key: 13 | 3 means 133 cm. How many students are in the group?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -74107,7 +74102,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q4-b-ii", topicId: "maths-1-6", conceptId: "p2-project-q4-b-ii",
     section: "A", questionRef: "2010 OL Paper 2 Q4(b)(ii) — Project Maths",
-    stem: "Use the original split stem-and-leaf plot of student heights; 13 | 3 means 133 cm.",
+    stem: "Below is a stem-and-leaf plot of the heights of a group of students, in centimetres. Key: 13 | 3 means 133 cm.",
     questionText: "What is the range of heights in the group?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -74129,7 +74124,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q4-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q4-b-ii.png",
           "srcHash": "c80ff8b32ea0b8f641ae8255577e82bc",
-          "alt": "The question as printed on the paper — Use the original split stem-and-leaf plot of student heights; 13 | 3 means 133 cm. What is the range of heights in the group?",
+          "alt": "The question as printed on the paper — Below is a stem-and-leaf plot of the heights of a group of students, in centimetres. Key: 13 | 3 means 133 cm. What is the range of heights in the group?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -74150,7 +74145,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q4-b-iii", topicId: "maths-1-6", conceptId: "p2-project-q4-b-iii",
     section: "A", questionRef: "2010 OL Paper 2 Q4(b)(iii) — Project Maths",
-    stem: "Use the original split stem-and-leaf plot of student heights; 13 | 3 means 133 cm.",
+    stem: "Below is a stem-and-leaf plot of the heights of a group of students, in centimetres. Key: 13 | 3 means 133 cm.",
     questionText: "What percentage of the students are between 145 cm and 154 cm in height?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -74172,7 +74167,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q4-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q4-b-iii.png",
           "srcHash": "f5d36e8e8950c7237e7c334f247d7b7c",
-          "alt": "The question as printed on the paper — Use the original split stem-and-leaf plot of student heights; 13 | 3 means 133 cm. What percentage of the students are between 145 cm and 154 cm in height?",
+          "alt": "The question as printed on the paper — Below is a stem-and-leaf plot of the heights of a group of students, in centimetres. Key: 13 | 3 means 133 cm. What percentage of the students are between 145 cm and 154 cm in height?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -74753,7 +74748,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q8-a", topicId: "maths-2-1", conceptId: "p2-project-q8-a",
     section: "B", questionRef: "2010 OL Paper 2 Q8(a) — Project Maths",
-    stem: "In the pointed-arch window, arc AB has centre C and arc AC has centre B. |BD| = 2.4 m and |DE| = 1.8 m. Use the original labelled diagram.",
+    stem: "Windows are sometimes in the shape of a pointed arch, like the one shown in the picture. A person is designing such an arched window. The outline is shown in the diagram below the picture. The centre for the arc AB is C and the centre for the arc AC is B. |BD| = 2·4 metres and |DE| = 1·8 metres.",
     questionText: "Show that ∠ABC = 60°.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -74775,7 +74770,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q8-a",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q8-a.png",
           "srcHash": "8c99a70db428c23a897832fd73ad1fdb",
-          "alt": "The question as printed on the paper — In the pointed-arch window, arc AB has centre C and arc AC has centre B. |BD| = 2.4 m and |DE| = 1.8 m. Use the original labelled diagram. Show that ∠ABC = 60°.",
+          "alt": "The question as printed on the paper — Windows are sometimes in the shape of a pointed arch, like the one shown in the picture. A person is designing such an arched window. The outline is shown in the diagram below the picture. The centre for the arc AB is C and the centre for the arc AC is B. |BD| = 2·4 metres and |DE| = 1·8 metres. Show that ∠ABC = 60°.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -74796,7 +74791,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q8-b", topicId: "maths-2-4", conceptId: "p2-project-q8-b",
     section: "B", questionRef: "2010 OL Paper 2 Q8(b) — Project Maths",
-    stem: "In the pointed-arch window, arc AB has centre C and arc AC has centre B. |BD| = 2.4 m and |DE| = 1.8 m. Use the original labelled diagram.",
+    stem: "Windows are sometimes in the shape of a pointed arch, like the one shown in the picture. A person is designing such an arched window. The outline is shown in the diagram below the picture. The centre for the arc AB is C and the centre for the arc AC is B. |BD| = 2·4 metres and |DE| = 1·8 metres.",
     questionText: "Find the length of arc AB in metres, correct to three decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -74818,7 +74813,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q8-b",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q8-b.png",
           "srcHash": "6d45e094a00f012cf5e4741b101b9387",
-          "alt": "The question as printed on the paper — In the pointed-arch window, arc AB has centre C and arc AC has centre B. |BD| = 2.4 m and |DE| = 1.8 m. Use the original labelled diagram. Find the length of arc AB in metres, correct to three decimal places.",
+          "alt": "The question as printed on the paper — Windows are sometimes in the shape of a pointed arch, like the one shown in the picture. A person is designing such an arched window. The outline is shown in the diagram below the picture. The centre for the arc AB is C and the centre for the arc AC is B. |BD| = 2·4 metres and |DE| = 1·8 metres. Find the length of arc AB in metres, correct to three decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -74839,7 +74834,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q8-c", topicId: "maths-2-4", conceptId: "p2-project-q8-c",
     section: "B", questionRef: "2010 OL Paper 2 Q8(c) — Project Maths",
-    stem: "In the pointed-arch window, arc AB has centre C and arc AC has centre B. |BD| = 2.4 m and |DE| = 1.8 m. Use the original labelled diagram.",
+    stem: "Windows are sometimes in the shape of a pointed arch, like the one shown in the picture. A person is designing such an arched window. The outline is shown in the diagram below the picture. The centre for the arc AB is C and the centre for the arc AC is B. |BD| = 2·4 metres and |DE| = 1·8 metres.",
     questionText: "Find the perimeter of the window in metres, correct to two decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -74861,7 +74856,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q8-c",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q8-c.png",
           "srcHash": "5519f4480d5f448997418dd31f66a4c0",
-          "alt": "The question as printed on the paper — In the pointed-arch window, arc AB has centre C and arc AC has centre B. |BD| = 2.4 m and |DE| = 1.8 m. Use the original labelled diagram. Find the perimeter of the window in metres, correct to two decimal places.",
+          "alt": "The question as printed on the paper — Windows are sometimes in the shape of a pointed arch, like the one shown in the picture. A person is designing such an arched window. The outline is shown in the diagram below the picture. The centre for the arc AB is C and the centre for the arc AC is B. |BD| = 2·4 metres and |DE| = 1·8 metres. Find the perimeter of the window in metres, correct to two decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -74882,7 +74877,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q8-d", topicId: "maths-2-4", conceptId: "p2-project-q8-d",
     section: "B", questionRef: "2010 OL Paper 2 Q8(d) — Project Maths",
-    stem: "In the pointed-arch window, arc AB has centre C and arc AC has centre B. |BD| = 2.4 m and |DE| = 1.8 m. Use the original labelled diagram.",
+    stem: "Windows are sometimes in the shape of a pointed arch, like the one shown in the picture. A person is designing such an arched window. The outline is shown in the diagram below the picture. The centre for the arc AB is C and the centre for the arc AC is B. |BD| = 2·4 metres and |DE| = 1·8 metres.",
     questionText: "Find the height of the window in metres, correct to two decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -74905,7 +74900,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q8-d",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q8-d.png",
           "srcHash": "ac4407d7c3f5c5a77bc3ab7b3d21ae97",
-          "alt": "The question as printed on the paper — In the pointed-arch window, arc AB has centre C and arc AC has centre B. |BD| = 2.4 m and |DE| = 1.8 m. Use the original labelled diagram. Find the height of the window in metres, correct to two decimal places.",
+          "alt": "The question as printed on the paper — Windows are sometimes in the shape of a pointed arch, like the one shown in the picture. A person is designing such an arched window. The outline is shown in the diagram below the picture. The centre for the arc AB is C and the centre for the arc AC is B. |BD| = 2·4 metres and |DE| = 1·8 metres. Find the height of the window in metres, correct to two decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -74926,7 +74921,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q8-e", topicId: "maths-2-1", conceptId: "p2-project-q8-e",
     section: "B", questionRef: "2010 OL Paper 2 Q8(e) — Project Maths",
-    stem: "In the pointed-arch window, arc AB has centre C and arc AC has centre B. |BD| = 2.4 m and |DE| = 1.8 m. Use the original labelled diagram.",
+    stem: "Windows are sometimes in the shape of a pointed arch, like the one shown in the picture. A person is designing such an arched window. The outline is shown in the diagram below the picture. The centre for the arc AB is C and the centre for the arc AC is B. |BD| = 2·4 metres and |DE| = 1·8 metres.",
     questionText: "Make an accurate drawing of the window outline at scale 1:30: 1 cm represents 30 cm.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -74950,7 +74945,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q8-e",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q8-e.png",
           "srcHash": "85a6b9ee8169fe948aae8e557a20fc49",
-          "alt": "The question as printed on the paper — In the pointed-arch window, arc AB has centre C and arc AC has centre B. |BD| = 2.4 m and |DE| = 1.8 m. Use the original labelled diagram. Make an accurate drawing of the window outline at scale 1:30: 1 cm represents 30 cm.",
+          "alt": "The question as printed on the paper — Windows are sometimes in the shape of a pointed arch, like the one shown in the picture. A person is designing such an arched window. The outline is shown in the diagram below the picture. The centre for the arc AB is C and the centre for the arc AC is B. |BD| = 2·4 metres and |DE| = 1·8 metres. Make an accurate drawing of the window outline at scale 1:30: 1 cm represents 30 cm.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -75232,7 +75227,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q9b-a-i", topicId: "maths-3-4", conceptId: "p2-project-q9b-a-i",
     section: "B", questionRef: "2010 OL Paper 2 Q9B(a)(i) — Project Maths",
-    stem: "The original photo and diagram show the Dockland building in Hamburg. Its side is a parallelogram, 29 m high, with top and bottom edges 88 m long.",
+    stem: "The photograph shows the Dockland building in Hamburg, Germany. The diagram below is a side view of the building. It is a parallelogram. The parallelogram is 29 metres high. The top and bottom edges are 88 metres long.",
     questionText: "Find the area of this side of the building.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -75254,7 +75249,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q9B-a-i",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q9B-a-i.png",
           "srcHash": "fc116fe3f1e574207271712a10bb9c01",
-          "alt": "The question as printed on the paper — The original photo and diagram show the Dockland building in Hamburg. Its side is a parallelogram, 29 m high, with top and bottom edges 88 m long. Find the area of this side of the building.",
+          "alt": "The question as printed on the paper — The photograph shows the Dockland building in Hamburg, Germany. The diagram below is a side view of the building. It is a parallelogram. The parallelogram is 29 metres high. The top and bottom edges are 88 metres long. Find the area of this side of the building.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -75275,7 +75270,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q9b-a-ii", topicId: "maths-2-4", conceptId: "p2-project-q9b-a-ii",
     section: "B", questionRef: "2010 OL Paper 2 Q9B(a)(ii) — Project Maths",
-    stem: "The original photo and diagram show the Dockland building in Hamburg. Its side is a parallelogram, 29 m high, with top and bottom edges 88 m long.",
+    stem: "The photograph shows the Dockland building in Hamburg, Germany. The diagram below is a side view of the building. It is a parallelogram. The parallelogram is 29 metres high. The top and bottom edges are 88 metres long.",
     questionText: "If |BD| = |AD|, find |BC|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -75297,7 +75292,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q9B-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q9B-a-ii.png",
           "srcHash": "709e90dedd4fde3f3781e81d9936e6ad",
-          "alt": "The question as printed on the paper — The original photo and diagram show the Dockland building in Hamburg. Its side is a parallelogram, 29 m high, with top and bottom edges 88 m long. If |BD| = |AD|, find |BC|.",
+          "alt": "The question as printed on the paper — The photograph shows the Dockland building in Hamburg, Germany. The diagram below is a side view of the building. It is a parallelogram. The parallelogram is 29 metres high. The top and bottom edges are 88 metres long. If |BD| = |AD|, find |BC|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -75319,7 +75314,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q9b-a-iii", topicId: "maths-2-4", conceptId: "p2-project-q9b-a-iii",
     section: "B", questionRef: "2010 OL Paper 2 Q9B(a)(iii) — Project Maths",
-    stem: "The original photo and diagram show the Dockland building in Hamburg. Its side is a parallelogram, 29 m high, with top and bottom edges 88 m long. Use |BD| = |AD| from part (ii).",
+    stem: "The photograph shows the Dockland building in Hamburg, Germany. The diagram below is a side view of the building. It is a parallelogram. The parallelogram is 29 metres high. The top and bottom edges are 88 metres long. The lines BC and AD are parallel.",
     questionText: "Find the distance between the parallel lines BC and AD.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -75342,7 +75337,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q9B-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q9B-a-iii.png",
           "srcHash": "0bd6e2de70b281286ec6906d26240c6a",
-          "alt": "The question as printed on the paper — The original photo and diagram show the Dockland building in Hamburg. Its side is a parallelogram, 29 m high, with top and bottom edges 88 m long. Use |BD| = |AD| from part (ii). Find the distance between the parallel lines BC and AD.",
+          "alt": "The question as printed on the paper — The photograph shows the Dockland building in Hamburg, Germany. The diagram below is a side view of the building. It is a parallelogram. The parallelogram is 29 metres high. The top and bottom edges are 88 metres long. The lines BC and AD are parallel. Find the distance between the parallel lines BC and AD.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
@@ -75406,7 +75401,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Ordinary Level — © State Examinations Commission.",
     id: "maths-2010-ol-p2-project-q9b-c", topicId: "maths-2-1", conceptId: "p2-project-q9b-c",
     section: "B", questionRef: "2010 OL Paper 2 Q9B(c) — Project Maths",
-    stem: "Line l is tangent to the circle in the original diagram; the marked angle is 42°.",
+    stem: "In the diagram, the line l is a tangent to the circle.",
     questionText: "Find the values of x, y and z.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -75428,7 +75423,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-OL-ask-p2-project-q9B-c",
           "src": "/exam-figures/maths/markbank/maths-2010-OL-ask-p2-project-q9B-c.png",
           "srcHash": "b957dbedd087626beb1851c7f997064e",
-          "alt": "The question as printed on the paper — Line l is tangent to the circle in the original diagram; the marked angle is 42°. Find the values of x, y and z.",
+          "alt": "The question as printed on the paper — In the diagram, the line l is a tangent to the circle. Find the values of x, y and z.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Ordinary Level — © State Examinations Commission"
     },
