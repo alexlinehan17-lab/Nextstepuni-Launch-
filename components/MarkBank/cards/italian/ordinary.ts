@@ -6087,7 +6087,7 @@ export const CARDS: SecCard[] = [
           "label": "SECTION C",
           "title": "Writing",
           "pages": [
-                16
+                17
           ],
           "attribution": "SEC Italian 2026 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "The task as the examination paper prints it."
@@ -7215,7 +7215,7 @@ export const CARDS: SecCard[] = [
           "label": "SECTION C",
           "title": "Writing",
           "pages": [
-                16
+                17
           ],
           "attribution": "SEC Italian 2025 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "The task as the examination paper prints it."
@@ -8338,7 +8338,7 @@ export const CARDS: SecCard[] = [
           "label": "SECTION C",
           "title": "Writing",
           "pages": [
-                16
+                17
           ],
           "attribution": "SEC Italian 2024 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "The task as the examination paper prints it."
@@ -9463,7 +9463,7 @@ export const CARDS: SecCard[] = [
           "label": "SECTION C",
           "title": "Writing",
           "pages": [
-                16
+                17
           ],
           "attribution": "SEC Italian 2023 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "The task as the examination paper prints it."
@@ -10598,7 +10598,7 @@ export const CARDS: SecCard[] = [
           "label": "SECTION C",
           "title": "Writing",
           "pages": [
-                16
+                17
           ],
           "attribution": "SEC Italian 2022 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "The task as the examination paper prints it."
@@ -11723,7 +11723,7 @@ export const CARDS: SecCard[] = [
           "label": "SECTION C",
           "title": "Writing",
           "pages": [
-                16
+                17
           ],
           "attribution": "SEC Italian 2021 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "The task as the examination paper prints it."
@@ -13716,7 +13716,7 @@ export const CARDS: SecCard[] = [
           "label": "SECTION C",
           "title": "Writing",
           "pages": [
-                16
+                17
           ],
           "attribution": "SEC Italian 2019 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "The task as the examination paper prints it."
@@ -15737,7 +15737,7 @@ export const CARDS: SecCard[] = [
           "label": "SECTION C",
           "title": "Writing",
           "pages": [
-                16
+                17
           ],
           "attribution": "SEC Italian 2018 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "The task as the examination paper prints it."
@@ -17800,7 +17800,7 @@ export const CARDS: SecCard[] = [
           "label": "SECTION C",
           "title": "Writing",
           "pages": [
-                16
+                17
           ],
           "attribution": "SEC Italian 2017 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "The task as the examination paper prints it."
@@ -19915,7 +19915,7 @@ export const CARDS: SecCard[] = [
           "label": "SECTION C",
           "title": "Writing",
           "pages": [
-                16
+                17
           ],
           "attribution": "SEC Italian 2016 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "The task as the examination paper prints it."
