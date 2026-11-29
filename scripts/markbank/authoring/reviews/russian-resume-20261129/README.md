@@ -1,0 +1,9 @@
+# Russian batch 5 — 29 November 2026
+
+Four separately committed sittings: 2018 Ordinary (43 asks), 2018 Higher (39), 2017 Higher (39), 2016 Ordinary (73). All 194 printed asks were recounted from the original written and aural papers and compared with the complete schemes. Eleven changes match Alex’s approved 19 November proposal. IDs, concept IDs and total marks remain unchanged; all other cards remain unchanged. See each sitting’s reading record, live-card before/after list and source checks.
+
+The 54-file Russian and integration suite contains 4,843 tests. Five assertions described superseded behavior and were updated to the approved card treatment; the affected files then passed. Both type checks, scoped lint and the production build pass. Initial failures and successful retries are retained in `batch-5-checks/`; `summary.json` explains them. The build output was removed.
+
+Browser review used the real SessionScreen with the Russian Atlas model, 50 sampled cards (every fifth card in each sitting plus every changed card), 390×844 and 1440×900, light and dark: 200 scenarios passed. Checks covered the exact question, Atlas link, original-paper rendering, answer reveal, required notices, horizontal overflow and grading. All 21 contact sheets were visually inspected. Headless Chrome is not a physical-phone check. Matching local PDF files supplied the source viewer; their hashes are in the results. Live hosting, recording playback, login and full-site navigation were not tested. SEC and media requests were blocked. No UI code changed.
+
+The five additional reading records for 2016 Higher through 2014 Higher are source-only preparation (228 asks), not additional authored sittings in this PR. Thirteen sitting replays and both Atlas directions remain. PR #434 is the four-sitting batch; take main once after the coordinator posts MERGES LANDED and regenerate generated files. Only the coordinator merges and deploys.

@@ -2,7 +2,7 @@
   "status": "active",
   "branch": "codex/russian-completion-20261129",
   "base": "ca12634f41ab551ec4774f85835c252c8a854428",
-  "currentSitting": "2016 hl next",
+  "currentSitting": "Batch 5 verified; PR #434 ready after verification commit. Source-only recounts continue.",
   "remainingSittings": [
     {
       "year": 2016,
@@ -161,5 +161,17 @@
       "checksPassed": 4433
     }
   ],
-  "updatedAt": "2026-11-29T14:03:58.027143+00:00"
+  "updatedAt": "2026-11-29T14:24:44.418121+00:00",
+  "pullRequest": {
+    "number": 434,
+    "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/434",
+    "head": "b3a731afd5cb2c764df8c749b8bfac11bc152839",
+    "status": "batch verified; ready for coordinator after MERGES LANDED refresh"
+  },
+  "verification": "batch-5-checks/summary.json",
+  "nextSourceOnlyRecounts": {
+    "sittings": 5,
+    "asksCounted": 228,
+    "notYetReplayed": true
+  }
 }
