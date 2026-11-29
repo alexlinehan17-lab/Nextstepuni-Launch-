@@ -15,7 +15,7 @@ O = P / 'sitting-patches'
 O.mkdir(exist_ok=True)
 repo = '/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119'
 pin = '47fb0f0669d7877e9fd264c2c5b89f0b8b309072'
-candidate_path = P / 'singleton-ruling-2100/candidate-905.json'
+candidate_path = P / 'answer-source-review/2011-paper-scheme-differences/candidate-905.json'
 def read(path): return json.loads(path.read_text())
 def sha(data): return hashlib.sha256(data).hexdigest()
 def write(name, value):

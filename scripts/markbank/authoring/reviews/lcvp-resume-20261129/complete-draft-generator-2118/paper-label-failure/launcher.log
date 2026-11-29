@@ -1,0 +1,5 @@
+{"success": false, "mainPin": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7", "built": null, "dropped": null, "failure": "AssertionError('Link Modules: built 903 cards, dropped 2\\nLEDGER unavailable (python3 missing?) \u2014 run reconcile.py by hand\\n  DROPPED lcvp-2011-cl-b2ii: 1 marking point(s) not found in the 2011 common scheme, e.g. \"Sara will be running this business on her own (sole trader).\"\\n  DROPPED lcvp-2011-cl-b3ii: 1 marking point(s) not found in the 2011 common scheme, e.g. \"Discuss, under relevant headings, the main issues that Sara \"\\n  common: 903 cards -> components/MarkBank/cards/lcvp/common.ts\\n')"}
+Traceback (most recent call last):
+  File "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/check-2011-generator.py", line 170, in <module>
+    assert report['success'], 'Inspect generator-result.json before retrying'
+AssertionError: Inspect generator-result.json before retrying

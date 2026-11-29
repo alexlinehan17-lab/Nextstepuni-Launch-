@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-29T21:30:47.725947+00:00",
+  "built": 903,
+  "dropped": 2,
+  "ids": [
+    "lcvp-2011-cl-b2ii",
+    "lcvp-2011-cl-b3ii"
+  ],
+  "cause": "Review-only answer-row labels were replaced with paper wording, but the original scheme quotes those questions differently on physical pages 7 and 9. The main builder correctly rejected strings absent from the scheme.",
+  "correction": "Restore those two literal scheme quotations; keep front questionText from the paper. Preserve all other fields and original source files.",
+  "sharedCodeChanged": false
+}

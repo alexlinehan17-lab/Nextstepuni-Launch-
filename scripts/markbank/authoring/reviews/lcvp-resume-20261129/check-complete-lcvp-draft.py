@@ -9,7 +9,7 @@ import sys
 root = Path(__file__).resolve().parent
 out = root / 'complete-draft-generator-2118'
 out.mkdir(exist_ok=True)
-source = root / 'singleton-ruling-2100/candidate-905.json'
+source = root / 'answer-source-review/2011-paper-scheme-differences/candidate-905.json'
 data = source.read_bytes()
 cards = json.loads(data)
 assert len(cards) == 905

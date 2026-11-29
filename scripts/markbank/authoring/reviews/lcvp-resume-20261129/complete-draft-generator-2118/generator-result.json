@@ -1,99 +1,99 @@
 {
-  "checkedAt": "2026-11-29T21:23:44.935368+00:00",
-  "mainPin": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7",
-  "fixtureSha256": "04e16f43a72b70382f12ebc67dae3caa8cebfa019af86148a2e9991995574fba",
+  "checkedAt": "2026-11-29T21:34:01.331586+00:00",
+  "mainPin": "e872dcbeec011d8b185c8568cbe1c5323ac45f13",
+  "fixtureSha256": "8a081ca7dec242405589a5e489611ce92cbd1e9dcccc1d05e72341a29471eac0",
   "inputs": {
     "components/MarkBank/cards/sizes.json": {
       "sha256": "a34a0439d9272844e0da45bf5bce259d51381596f1dbfb4240bb52863f2364ee",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:components/MarkBank/cards/sizes.json"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:components/MarkBank/cards/sizes.json"
     },
     "paperTrailData.ts": {
       "sha256": "8e0cb6765a036c78726debfb8488f03ebfba7c89e8d56837ac6ae55079f6e513",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:paperTrailData.ts"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:paperTrailData.ts"
     },
     "scripts/markbank/audioMaterial.mjs": {
       "sha256": "154341273ca4a2179731f53f09bbafc33db4dc33410473d048aa258a73d589d8",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/audioMaterial.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/audioMaterial.mjs"
     },
     "scripts/markbank/authoring/glyphmap.json": {
       "sha256": "a0e32f8c0233f1cb2499a8b0e7538c79406d9b9552b3e2318159a77bfeadadeb",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/authoring/glyphmap.json"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/authoring/glyphmap.json"
     },
     "scripts/markbank/authoring/ligature_words.json": {
       "sha256": "798f9eb4bc037127c376f8592042179d7823cd625451cc201baf794989d88f5a",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/authoring/ligature_words.json"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/authoring/ligature_words.json"
     },
     "scripts/markbank/build-deck.mjs": {
       "sha256": "e87961fdf2e8e942ba8a94fe21ba978c1ce483703f4ff583f4b302c611006280",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/build-deck.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/build-deck.mjs"
     },
     "scripts/markbank/card-corrections.json": {
       "sha256": "379b6cdc9c346a5078437d899dbb3c9b90ec6d79be753f7d3ceec86eb53af823",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/card-corrections.json"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/card-corrections.json"
     },
     "scripts/markbank/card-source-bindings.json": {
       "sha256": "23eee78402bf3de0cdeccbe33f76dbd6a167e3d56e7ac55e66f13b2e60328913",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/card-source-bindings.json"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/card-source-bindings.json"
     },
     "scripts/markbank/contentFree.mjs": {
       "sha256": "60d344e30b18bea538f827f4a371d10a1f887f71c1fe3460a4e66a9e0811f034",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/contentFree.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/contentFree.mjs"
     },
     "scripts/markbank/economicsEditions.mjs": {
       "sha256": "7abe7b4ee8b71fed375198ccd31a393f9697b0379108a95f767d533a552e8950",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/economicsEditions.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/economicsEditions.mjs"
     },
     "scripts/markbank/homeEconomicsSources.mjs": {
       "sha256": "2854aff2c4e3c484ac05e8ab327f2e3490a44c64442c8b686c034e166c6f9400",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/homeEconomicsSources.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/homeEconomicsSources.mjs"
     },
     "scripts/markbank/lcvpSources.mjs": {
       "sha256": "bb4f3f035fc96bed79a4e8d5bfef7d6b075ed058ccbb1a0dde857a03349ad352",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/lcvpSources.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/lcvpSources.mjs"
     },
     "scripts/markbank/live-concept-ids.json": {
       "sha256": "7349161fe4ff60770020a9794b2b7cfaf01747282ede0324d9af419368628a39",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/live-concept-ids.json"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/live-concept-ids.json"
     },
     "scripts/markbank/liveConceptIds.mjs": {
       "sha256": "5077537c3cdfda19a0a424f53a66cf4917815b932c4e308f1a667bc2692845b1",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/liveConceptIds.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/liveConceptIds.mjs"
     },
     "scripts/markbank/mathematics/marking-rules.mjs": {
       "sha256": "c06160901362fedb2a556a8e84bc56db4cf2a643f439e8e2917e80459e0cda24",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/mathematics/marking-rules.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/mathematics/marking-rules.mjs"
     },
     "scripts/markbank/mathematics/review.mjs": {
       "sha256": "90a1593efb49487f5c8a02a69e8197dffd24fe871245aff4c56e8d6feb01c175",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/mathematics/review.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/mathematics/review.mjs"
     },
     "scripts/markbank/optionCap.mjs": {
       "sha256": "a64eed3732dcf6edf59ad7cd6d58ee2a448e9caa514843234151bc7e0d59833f",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/optionCap.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/optionCap.mjs"
     },
     "scripts/markbank/paperIndex.mjs": {
       "sha256": "ec61355be073757d3b216a259e5232802f3bf93f2e11b96ac6982e50361eb8e5",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/paperIndex.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/paperIndex.mjs"
     },
     "scripts/markbank/physicsSources.mjs": {
       "sha256": "2093f298fddab316d980edd470cf571323790ed0fa3169efc4cf09cdbcf1b36c",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/physicsSources.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/physicsSources.mjs"
     },
     "scripts/markbank/questionText.mjs": {
       "sha256": "fc25d8f19c5601ffac2c066bd3133e1ff1540b9ba67fa9cbe59b8e1a91edba52",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/questionText.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/questionText.mjs"
     },
     "scripts/markbank/schemeText.mjs": {
       "sha256": "ae924fbbcc104e3d0a6449a6a98b77babf6e6930a68be7843d4e4e301fee5559",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/schemeText.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/schemeText.mjs"
     },
     "scripts/markbank/taskGroups.mjs": {
       "sha256": "c0a5b15cda0770afbdf1afa08b511116f497e68eb8e522d47f7a9d99564821b9",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/taskGroups.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/taskGroups.mjs"
     },
     "scripts/markbank/videoMaterial.mjs": {
       "sha256": "aa630cf448a2b81d81fe67dd9ebbfe80b402c757b692e4cd12a0f2275a89635e",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/videoMaterial.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/videoMaterial.mjs"
     },
     "examiner-reports/lcvp/schemes/2010-cl.md": {
       "sha256": "82d62f8e700e718c8350b1dad3494ddbf0c9748b3ad26de6ed2cf72bcea410a7",
@@ -113,7 +113,7 @@
     },
     "scripts/markbank/deferredIds.mjs": {
       "sha256": "4ee161c9830b0d399273fb7d8567bcbb382e78019f099d9d79e3f7dca22b3763",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:scripts/markbank/deferredIds.mjs"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:scripts/markbank/deferredIds.mjs"
     },
     "scripts/markbank/authoring/lcvp/2022-cl-deferred-review.json": {
       "sha256": "02a3037d30f1895ce3cb8bf886a76d10fb210c61fbdee9a5f4b86b7986df8676",
@@ -165,65 +165,899 @@
     },
     "examiner-reports/lcvp/schemes/2014-cl.md": {
       "sha256": "29e7aca2cf768f75d061351aad5791182df1c236e6b0ad318cfe5702a4f4692c",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:examiner-reports/lcvp/schemes/2014-cl.md"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:examiner-reports/lcvp/schemes/2014-cl.md"
     },
     "examiner-reports/lcvp/schemes/2015-cl.md": {
       "sha256": "be0b5c19c7dd3ab556a6e20a09c7977ec76ec438e5871fb91860d0bae29ffc72",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:examiner-reports/lcvp/schemes/2015-cl.md"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:examiner-reports/lcvp/schemes/2015-cl.md"
     },
     "examiner-reports/lcvp/schemes/2016-cl.md": {
       "sha256": "eb6d03bba376a583b36c31145a1cb8ce18e1426e298d0a38f5bea0d23984f0b6",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:examiner-reports/lcvp/schemes/2016-cl.md"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:examiner-reports/lcvp/schemes/2016-cl.md"
     },
     "examiner-reports/lcvp/schemes/2017-cl.md": {
       "sha256": "eedc322c794a8bc2c16c039d70a0f4262eecded21e42784ff69d87217deec09c",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:examiner-reports/lcvp/schemes/2017-cl.md"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:examiner-reports/lcvp/schemes/2017-cl.md"
     },
     "examiner-reports/lcvp/schemes/2018-cl.md": {
       "sha256": "91d1940fb150f391a482a10ee3a266f9805f4d5e984d5e42df0417a77e8dd1ec",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:examiner-reports/lcvp/schemes/2018-cl.md"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:examiner-reports/lcvp/schemes/2018-cl.md"
     },
     "examiner-reports/lcvp/schemes/2019-cl.md": {
       "sha256": "33274c59bee9c2425d631472ab77474e840a21a016ec742a2ebceb70e1daf52b",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:examiner-reports/lcvp/schemes/2019-cl.md"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:examiner-reports/lcvp/schemes/2019-cl.md"
     },
     "examiner-reports/lcvp/schemes/2020-cl.md": {
       "sha256": "28f84618797da654e2da3ca26aa7099383150b9d1e350c7650fc663c613bd6de",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:examiner-reports/lcvp/schemes/2020-cl.md"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:examiner-reports/lcvp/schemes/2020-cl.md"
     },
     "examiner-reports/lcvp/schemes/2021-cl.md": {
       "sha256": "7ab7335bccad89b61a52d2998181b106475a0dd7327d07a5795d76dee1d7887a",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:examiner-reports/lcvp/schemes/2021-cl.md"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:examiner-reports/lcvp/schemes/2021-cl.md"
     },
     "examiner-reports/lcvp/schemes/2022-cl.md": {
       "sha256": "c04ada28fa073e0e8392d50e2bdfea67b8902d8af0c062dcdee371bbee523380",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:examiner-reports/lcvp/schemes/2022-cl.md"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:examiner-reports/lcvp/schemes/2022-cl.md"
     },
     "examiner-reports/lcvp/schemes/2023-cl.md": {
       "sha256": "0a222b8cb3eb8fa135cc6aa086fecb71d48604e3511cf1662a3a3fe3bb2a30e5",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:examiner-reports/lcvp/schemes/2023-cl.md"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:examiner-reports/lcvp/schemes/2023-cl.md"
     },
     "examiner-reports/lcvp/schemes/2024-cl.md": {
       "sha256": "0cf87597b016f20f409f44b0b003f7e6f20f2ff53c3b0c41a1e596fda6581ab1",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:examiner-reports/lcvp/schemes/2024-cl.md"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:examiner-reports/lcvp/schemes/2024-cl.md"
     },
     "examiner-reports/lcvp/schemes/2025-cl.md": {
       "sha256": "05c05e543f8ecf0604d204cb3509ba4881b065bc63e0328c204c513609960cd0",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:examiner-reports/lcvp/schemes/2025-cl.md"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:examiner-reports/lcvp/schemes/2025-cl.md"
     },
     "examiner-reports/lcvp/schemes/2026-cl.md": {
       "sha256": "c90e5f86636efa5c2aa392ff9dbba26b993e0b0880b3eee3516247daa9c24d8a",
-      "source": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7:examiner-reports/lcvp/schemes/2026-cl.md"
+      "source": "e872dcbeec011d8b185c8568cbe1c5323ac45f13:examiner-reports/lcvp/schemes/2026-cl.md"
     },
     "candidate.json": {
-      "sha256": "04e16f43a72b70382f12ebc67dae3caa8cebfa019af86148a2e9991995574fba",
+      "sha256": "8a081ca7dec242405589a5e489611ce92cbd1e9dcccc1d05e72341a29471eac0",
       "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/complete-draft-generator-2118/candidate-905.json"
     }
   },
-  "success": false,
+  "success": true,
   "scope": "Actual current-main builder on 905 selected asks from complete-draft-generator-2118; no full deck, filings, Atlas, browser, approval or release claim.",
   "generatorExit": 0,
-  "failure": "AssertionError('Link Modules: built 903 cards, dropped 2\\nLEDGER unavailable (python3 missing?) \u2014 run reconcile.py by hand\\n  DROPPED lcvp-2011-cl-b2ii: 1 marking point(s) not found in the 2011 common scheme, e.g. \"Sara will be running this business on her own (sole trader).\"\\n  DROPPED lcvp-2011-cl-b3ii: 1 marking point(s) not found in the 2011 common scheme, e.g. \"Discuss, under relevant headings, the main issues that Sara \"\\n  common: 903 cards -> components/MarkBank/cards/lcvp/common.ts\\n')",
-  "traceback": "Traceback (most recent call last):\n  File \"/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/check-2011-generator.py\", line 114, in <module>\n    assert f'built {expected_cards} cards, dropped 0' in log, log\nAssertionError: Link Modules: built 903 cards, dropped 2\nLEDGER unavailable (python3 missing?) \u2014 run reconcile.py by hand\n  DROPPED lcvp-2011-cl-b2ii: 1 marking point(s) not found in the 2011 common scheme, e.g. \"Sara will be running this business on her own (sole trader).\"\n  DROPPED lcvp-2011-cl-b3ii: 1 marking point(s) not found in the 2011 common scheme, e.g. \"Discuss, under relevant headings, the main issues that Sara \"\n  common: 903 cards -> components/MarkBank/cards/lcvp/common.ts\n\n",
-  "scratch": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/codex-resume-20261129/generator-scratch/complete-draft-generator-2118-generator-20261129T212344Z"
+  "built": 905,
+  "dropped": 0,
+  "offeredMarks": 4175,
+  "authoredFieldsPreserved": true,
+  "emptyOptionalOmissions": [
+    {
+      "id": "lcvp-2018-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2018-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2018-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2018-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2018-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2018-cl-a6",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2018-cl-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2018-cl-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2019-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2019-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2019-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2019-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2019-cl-a5i",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2019-cl-a5ii",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2019-cl-a6",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2019-cl-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2019-cl-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2020-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2020-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2020-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2020-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2020-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2020-cl-a6i",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2020-cl-a7i",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2020-cl-a7ii",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2020-cl-a8i",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2020-cl-a8ii",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2020-cl-c2aii",
+      "field": "rows",
+      "reason": "Existing serializer omits empty contextNote only"
+    },
+    {
+      "id": "lcvp-2021-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2021-cl-a1",
+      "field": "rows",
+      "reason": "Existing serializer omits empty contextNote only"
+    },
+    {
+      "id": "lcvp-2021-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2021-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2021-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2021-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2021-cl-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2021-cl-a8i",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2021-cl-a8ii",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2021-cl-c1di",
+      "field": "rows",
+      "reason": "Existing serializer omits empty contextNote only"
+    },
+    {
+      "id": "lcvp-2022-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2022-cl-a1",
+      "field": "rows",
+      "reason": "Existing serializer omits empty contextNote only"
+    },
+    {
+      "id": "lcvp-2022-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2022-cl-a2",
+      "field": "rows",
+      "reason": "Existing serializer omits empty contextNote only"
+    },
+    {
+      "id": "lcvp-2022-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2022-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2022-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2022-cl-a6",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2022-cl-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2022-cl-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2023-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2023-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2023-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2023-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2023-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2023-cl-a6",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2023-cl-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2023-cl-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2024-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2024-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2024-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2024-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2024-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2024-cl-a6",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2024-cl-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2024-cl-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2025-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2025-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2025-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2025-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2025-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2025-cl-a6i",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2025-cl-a6ii",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2025-cl-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2025-cl-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2026-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2026-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2026-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2026-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2026-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2026-cl-a6",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2026-cl-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2026-cl-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2017-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2017-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2017-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2017-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2017-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2017-cl-a5-2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2017-cl-a6",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2017-cl-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2017-cl-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2016-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2016-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2016-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2016-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2016-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2016-cl-a6",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2016-cl-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2016-cl-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2015-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2015-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2015-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2015-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2015-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2015-cl-a6",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2015-cl-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2015-cl-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2014-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2014-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2014-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2014-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2014-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2014-cl-a6",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2014-cl-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2014-cl-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2010-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2010-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2010-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2010-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2010-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2010-cl-a6",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2010-cl-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2010-cl-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2011-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2011-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2011-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2011-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2011-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2011-cl-a6",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2011-cl-a7-2",
+      "field": "rows",
+      "reason": "Existing serializer omits empty contextNote only"
+    },
+    {
+      "id": "lcvp-2011-cl-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2012-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2012-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2012-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2012-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2012-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2012-cl-a6",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2012-cl-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2012-cl-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2013-cl-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2013-cl-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2013-cl-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2013-cl-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2013-cl-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2013-cl-a6",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2013-cl-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2013-cl-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2013-cl-b2i",
+      "field": "rows",
+      "reason": "Existing serializer omits empty contextNote only"
+    },
+    {
+      "id": "lcvp-2013-cl-c1b",
+      "field": "rows",
+      "reason": "Existing serializer omits empty contextNote only"
+    },
+    {
+      "id": "lcvp-2013-cl-c1b-2",
+      "field": "rows",
+      "reason": "Existing serializer omits empty contextNote only"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a6",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a1",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a2",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a3",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a4",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a5",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a6",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a7",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-a8",
+      "field": "stem",
+      "reason": "Existing serializer omits empty optional field"
+    }
+  ],
+  "scratchWrites": [
+    "components/MarkBank/cards/sizes.json",
+    "components/MarkBank/cards/lcvp/common.ts"
+  ],
+  "applicationWritesPreventedBySandbox": true,
+  "scratch": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/codex-resume-20261129/generator-scratch/complete-draft-generator-2118-generator-20261129T213401Z"
 }

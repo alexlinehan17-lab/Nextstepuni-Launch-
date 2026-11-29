@@ -1,0 +1,505 @@
+{
+  "at": "2026-11-29T21:34:17.103899+00:00",
+  "cards": 17,
+  "flags": 54,
+  "resolvedAsControls": 51,
+  "pending2020ProposalFlags": 3,
+  "cases": [
+    {
+      "cardId": "lcvp-2019-cl-c3b",
+      "labels": [
+        {
+          "pointer": "/rows/1/verbatim",
+          "text": "Agenda items"
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/markingschemes/2019/LC462CLP000EV.pdf",
+        "sha256": "a342ee8e6a4394b8bb3e49e2809f165ebfb951dabe272783ee58129147037259",
+        "pageCountFromReadingRecord": 20
+      },
+      "schemePhysicalPages": [
+        12
+      ],
+      "finding": "Neutral group label for the five one-mark agenda items; heading mark remains separate.",
+      "changeProposed": false
+    },
+    {
+      "cardId": "lcvp-2019-cl-c5d-2",
+      "labels": [
+        {
+          "pointer": "/rows/0/parts/0/verbatim",
+          "text": "Way relevant to challenge 1"
+        },
+        {
+          "pointer": "/rows/0/parts/1/verbatim",
+          "text": "Way relevant to challenge 2"
+        },
+        {
+          "pointer": "/rows/0/parts/2/verbatim",
+          "text": "Way relevant to challenge 3"
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/markingschemes/2019/LC462CLP000EV.pdf",
+        "sha256": "a342ee8e6a4394b8bb3e49e2809f165ebfb951dabe272783ee58129147037259",
+        "pageCountFromReadingRecord": 20
+      },
+      "schemePhysicalPages": [
+        16
+      ],
+      "finding": "Three ordinal controls for descriptions relevant to the selected challenges, one mark each, matching the printed relationship.",
+      "changeProposed": false
+    },
+    {
+      "cardId": "lcvp-2020-cl-c4d",
+      "labels": [
+        {
+          "pointer": "/rows/0/parts/1/verbatim",
+          "text": "Explanation"
+        },
+        {
+          "pointer": "/rows/1/parts/1/verbatim",
+          "text": "Explanation"
+        },
+        {
+          "pointer": "/rows/2/parts/1/verbatim",
+          "text": "Explanation"
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/markingschemes/2020/LC462CLP000EV.pdf",
+        "sha256": "64a81c98ffb5ac3bd511c23e4f0215c8c5a06430c7332496123d8adcd9cf90c4",
+        "pageCountFromReadingRecord": 22
+      },
+      "schemePhysicalPages": [
+        16
+      ],
+      "finding": "Printed split is numeric only, 1m + (0/2). Benefit/Explanation give semantic names not assigned by the allocation. Separate source-exact nine-string proposal awaits coordinator review.",
+      "changeProposed": true
+    },
+    {
+      "cardId": "lcvp-2022-cl-c7c",
+      "labels": [
+        {
+          "pointer": "/rows/0/parts/0/verbatim",
+          "text": "Way 1"
+        },
+        {
+          "pointer": "/rows/0/parts/1/verbatim",
+          "text": "Way 2"
+        },
+        {
+          "pointer": "/rows/0/parts/2/verbatim",
+          "text": "Way 3"
+        },
+        {
+          "pointer": "/rows/0/parts/3/verbatim",
+          "text": "Way 4"
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+        "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+        "pageCountFromReadingRecord": 23
+      },
+      "schemePhysicalPages": [
+        20,
+        21
+      ],
+      "finding": "Way 1–4 are ordinal controls for four printed way components, one mark each.",
+      "changeProposed": false
+    },
+    {
+      "cardId": "lcvp-2022-cl-c7c-2",
+      "labels": [
+        {
+          "pointer": "/rows/0/parts/0/verbatim",
+          "text": "Reason 1"
+        },
+        {
+          "pointer": "/rows/0/parts/1/verbatim",
+          "text": "Reason 2"
+        },
+        {
+          "pointer": "/rows/0/parts/2/verbatim",
+          "text": "Reason 3"
+        },
+        {
+          "pointer": "/rows/0/parts/3/verbatim",
+          "text": "Reason 4"
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/markingschemes/2022/LC462CLP000EV.pdf",
+        "sha256": "34482210d864fc13e7d0c4b86a058a03108545a067ace49b82973a4db84b9338",
+        "pageCountFromReadingRecord": 23
+      },
+      "schemePhysicalPages": [
+        20,
+        21
+      ],
+      "finding": "Reason 1–4 are ordinal controls for four printed why components, one mark each; approved split retained.",
+      "changeProposed": false
+    },
+    {
+      "cardId": "lcvp-2024-cl-c2b",
+      "labels": [
+        {
+          "pointer": "/rows/2/verbatim",
+          "text": "Other agenda items"
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+        "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+        "pageCountFromReadingRecord": 16
+      },
+      "schemePhysicalPages": [
+        8
+      ],
+      "finding": "Four other items plus separately required Election of Officers give five item marks; heading adds one.",
+      "changeProposed": false
+    },
+    {
+      "cardId": "lcvp-2024-cl-c2d",
+      "labels": [
+        {
+          "pointer": "/rows/0/verbatim",
+          "text": "Method + Expansion"
+        },
+        {
+          "pointer": "/rows/1/verbatim",
+          "text": "Method + Expansion"
+        },
+        {
+          "pointer": "/rows/2/verbatim",
+          "text": "Method + Expansion"
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+        "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+        "pageCountFromReadingRecord": 16
+      },
+      "schemePhysicalPages": [
+        8,
+        9
+      ],
+      "finding": "Method and Expansion are explicitly named in the scheme, one mark each; joined row preserves both controls. Reason remains its approved separate ask.",
+      "changeProposed": false
+    },
+    {
+      "cardId": "lcvp-2024-cl-c3d-2",
+      "labels": [
+        {
+          "pointer": "/rows/0/parts/0/verbatim",
+          "text": "First way to overcome"
+        },
+        {
+          "pointer": "/rows/0/parts/1/verbatim",
+          "text": "Second way to overcome"
+        },
+        {
+          "pointer": "/rows/1/parts/0/verbatim",
+          "text": "First way to overcome"
+        },
+        {
+          "pointer": "/rows/1/parts/1/verbatim",
+          "text": "Second way to overcome"
+        },
+        {
+          "pointer": "/rows/2/parts/0/verbatim",
+          "text": "First way to overcome"
+        },
+        {
+          "pointer": "/rows/2/parts/1/verbatim",
+          "text": "Second way to overcome"
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/markingschemes/2024/LC462CLP000EV.pdf",
+        "sha256": "62fa33261a67ea4c80cea654d4e33d49380281db4d34d002013ae9139c7cb7d4",
+        "pageCountFromReadingRecord": 16
+      },
+      "schemePhysicalPages": [
+        10
+      ],
+      "finding": "Scheme explicitly gives two ways to overcome, one mark each. First/Second labels only order those controls; fixed notice retained for unprinted second examples.",
+      "changeProposed": false
+    },
+    {
+      "cardId": "lcvp-2025-cl-c1c",
+      "labels": [
+        {
+          "pointer": "/rows/0/parts/3/verbatim",
+          "text": "Question 1"
+        },
+        {
+          "pointer": "/rows/0/parts/4/verbatim",
+          "text": "Question 2"
+        },
+        {
+          "pointer": "/rows/0/parts/5/verbatim",
+          "text": "Question 3"
+        },
+        {
+          "pointer": "/rows/0/parts/6/verbatim",
+          "text": "Question 4"
+        },
+        {
+          "pointer": "/rows/0/parts/7/verbatim",
+          "text": "Question 5"
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+        "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+        "pageCountFromReadingRecord": 20
+      },
+      "schemePhysicalPages": [
+        9
+      ],
+      "finding": "Five questionnaire questions at one mark each plus three printed layout marks; labels do not invent model questions.",
+      "changeProposed": false
+    },
+    {
+      "cardId": "lcvp-2026-cl-c7d",
+      "labels": [
+        {
+          "pointer": "/rows/0/parts/0/verbatim",
+          "text": "Group method"
+        },
+        {
+          "pointer": "/rows/0/parts/1/verbatim",
+          "text": "Personal method"
+        },
+        {
+          "pointer": "/rows/0/parts/2/verbatim",
+          "text": "Other group or personal method"
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+        "sha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+        "pageCountFromReadingRecord": 22
+      },
+      "schemePhysicalPages": [
+        21
+      ],
+      "finding": "Scheme explicitly requires one group, one personal and one other group/personal method, three marks each.",
+      "changeProposed": false
+    },
+    {
+      "cardId": "lcvp-2017-cl-c6d",
+      "labels": [
+        {
+          "pointer": "/rows/0/parts/1/verbatim",
+          "text": "Statement 1"
+        },
+        {
+          "pointer": "/rows/0/parts/2/verbatim",
+          "text": "Statement 2"
+        },
+        {
+          "pointer": "/rows/1/parts/1/verbatim",
+          "text": "Statement 1"
+        },
+        {
+          "pointer": "/rows/1/parts/2/verbatim",
+          "text": "Statement 2"
+        },
+        {
+          "pointer": "/rows/2/parts/1/verbatim",
+          "text": "Statement 1"
+        },
+        {
+          "pointer": "/rows/2/parts/2/verbatim",
+          "text": "Statement 2"
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/markingschemes/2017/LC462CLP000EV.pdf",
+        "sha256": "ea64635f6bdbebea17ce35fb814768be75a929aea94c0abe9900a86d8aa7d46f",
+        "pageCountFromReadingRecord": 16
+      },
+      "schemePhysicalPages": [
+        14
+      ],
+      "finding": "Method plus two statements is the printed three-mark division; Statement 1/2 label its two one-mark controls.",
+      "changeProposed": false
+    },
+    {
+      "cardId": "lcvp-2015-cl-c5c",
+      "labels": [
+        {
+          "pointer": "/rows/0/parts/0/verbatim",
+          "text": "Subject 1"
+        },
+        {
+          "pointer": "/rows/0/parts/1/verbatim",
+          "text": "Subject 2"
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/markingschemes/2015/LC462CLP000EV.pdf",
+        "sha256": "6905321d42cfa0d8da3e9b167a1441fb5bb328eb033a169addcb5cdbbe3288a1",
+        "pageCountFromReadingRecord": 20
+      },
+      "schemePhysicalPages": [
+        14
+      ],
+      "finding": "Two subject-name controls at one mark each; labels add no answer content.",
+      "changeProposed": false
+    },
+    {
+      "cardId": "lcvp-2015-cl-c5c-2",
+      "labels": [
+        {
+          "pointer": "/rows/0/parts/0/verbatim",
+          "text": "Relevance of subject 1"
+        },
+        {
+          "pointer": "/rows/0/parts/1/verbatim",
+          "text": "Relevance of subject 2"
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/markingschemes/2015/LC462CLP000EV.pdf",
+        "sha256": "6905321d42cfa0d8da3e9b167a1441fb5bb328eb033a169addcb5cdbbe3288a1",
+        "pageCountFromReadingRecord": 20
+      },
+      "schemePhysicalPages": [
+        14
+      ],
+      "finding": "Two relevance controls at two marks each, following the scheme’s named relationship to the selected subjects.",
+      "changeProposed": false
+    },
+    {
+      "cardId": "lcvp-2012-cl-c1c",
+      "labels": [
+        {
+          "pointer": "/rows/0/parts/2/verbatim",
+          "text": "Opening- Dear.. / Closing- Yours.."
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+        "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+        "pageCountFromReadingRecord": 20
+      },
+      "schemePhysicalPages": [
+        10
+      ],
+      "finding": "Opening-Dear and Closing-Yours share one printed mark. Joined label does not add an addressee award.",
+      "changeProposed": false
+    },
+    {
+      "cardId": "lcvp-2012-cl-c6a",
+      "labels": [
+        {
+          "pointer": "/rows/0/parts/1/verbatim",
+          "text": "Example 1"
+        },
+        {
+          "pointer": "/rows/0/parts/2/verbatim",
+          "text": "Example 2"
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+        "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+        "pageCountFromReadingRecord": 20
+      },
+      "schemePhysicalPages": [
+        18
+      ],
+      "finding": "Mix of people gets one mark; two examples get one each. Example 1/2 are ordinal controls.",
+      "changeProposed": false
+    },
+    {
+      "cardId": "lcvp-2022-cl-deferred-c6c",
+      "labels": [
+        {
+          "pointer": "/rows/0/parts/0/verbatim",
+          "text": "Source 1"
+        },
+        {
+          "pointer": "/rows/0/parts/1/verbatim",
+          "text": "Source 2"
+        },
+        {
+          "pointer": "/rows/0/parts/2/verbatim",
+          "text": "Source 3"
+        },
+        {
+          "pointer": "/rows/0/parts/3/verbatim",
+          "text": "Source 4"
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+        "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+        "pageCountFromReadingRecord": 20
+      },
+      "schemePhysicalPages": [
+        16,
+        17
+      ],
+      "finding": "Four source controls follow the final source-read four-plus-four boundary; no new allocation decision.",
+      "changeProposed": false
+    },
+    {
+      "cardId": "lcvp-2022-cl-deferred-c6c-2",
+      "labels": [
+        {
+          "pointer": "/rows/0/parts/0/verbatim",
+          "text": "Relevance of source 1"
+        },
+        {
+          "pointer": "/rows/0/parts/1/verbatim",
+          "text": "Relevance of source 2"
+        },
+        {
+          "pointer": "/rows/0/parts/2/verbatim",
+          "text": "Relevance of source 3"
+        },
+        {
+          "pointer": "/rows/0/parts/3/verbatim",
+          "text": "Relevance of source 4"
+        }
+      ],
+      "scheme": {
+        "role": "scheme",
+        "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC462CLP000EV.pdf",
+        "sha256": "9b14e6acf76be8d4467c394e15d5e59ecc2a0deaab5c52f4f2d887159f071ba2",
+        "pageCountFromReadingRecord": 20
+      },
+      "schemePhysicalPages": [
+        16,
+        17
+      ],
+      "finding": "Four relevance controls follow the same approved boundary and selected sources; no new allocation decision.",
+      "changeProposed": false
+    }
+  ],
+  "scope": "Interpretation of these labels after native original-page readings and review of row/part structures. Not a new independent reading, allocation approval, complete scoring/answer review or application verification.",
+  "sourceDifferences2011": "Separate 2011-paper-scheme-differences packet supersedes the earlier two-row paper-only comparison.",
+  "applicationChanged": false
+}

@@ -1,8 +1,8 @@
 {
-  "at": "2026-11-29T21:16:25.671983+00:00",
+  "at": "2026-11-29T21:34:41.247234+00:00",
   "baseMain": "47fb0f0669d7877e9fd264c2c5b89f0b8b309072",
   "baseAuthoredSha256": "ec9b66c7f8df202949e864e01908503a43b94be73d5b5681b825fb60e6c30df6",
-  "preparedCandidateSha256": "04e16f43a72b70382f12ebc67dae3caa8cebfa019af86148a2e9991995574fba",
+  "preparedCandidateSha256": "8a081ca7dec242405589a5e489611ce92cbd1e9dcccc1d05e72341a29471eac0",
   "sourceAsks": 905,
   "sourceSittings": 19,
   "patches": 18,
@@ -43,7 +43,7 @@
       "newCards": 45,
       "preparedCards": 45,
       "patch": "2011-main.json",
-      "sha256": "d7f1e35ffd304549fcc241e4f70975543a81847ed11c429fef775ee44ec70959",
+      "sha256": "91252ca60779ff112b2645f0f51429ebd061b5cc7147f5e13ace417ec65c2f0b",
       "pendingFilingIds": []
     },
     {

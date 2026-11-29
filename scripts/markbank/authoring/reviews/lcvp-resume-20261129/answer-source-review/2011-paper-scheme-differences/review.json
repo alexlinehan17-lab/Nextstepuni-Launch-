@@ -1,0 +1,62 @@
+{
+  "at": "2026-11-29T21:30:16.742081+00:00",
+  "reason": "The original paper and scheme themselves word these questions differently. Earlier review wrongly classified the scheme row quotations as copy errors by comparing them only with the paper.",
+  "changes": [
+    {
+      "id": "lcvp-2011-cl-b2ii",
+      "pointer": "/rows/0/verbatim",
+      "before": "Sara will be running this business on her own (sole trader). What impact will Information and Communication Technology (ICT) have on Sweet Dreams?",
+      "after": "Sara will be running this business on her own (sole trader). What impact will Information and Communications Technology (ICT) have on Sweet Dreams?",
+      "paperQuestion": "Sara will be running this business on her own (sole trader). What impact will Information and Communication Technology (ICT) have on Sweet Dreams?",
+      "paperPhysicalPage": 10,
+      "schemeLabelPhysicalPage": 7,
+      "schemeAnswersPhysicalPage": 8,
+      "questionTextUnchanged": true,
+      "totalMarksUnchanged": 8
+    },
+    {
+      "id": "lcvp-2011-cl-b3ii",
+      "pointer": "/rows/0/verbatim",
+      "before": "Discuss, under relevant headings, the main issues that Sara must plan for in her new enterprise start-up.",
+      "after": "Discuss, under relevant headings, the main issues that Sara must consider for in her new enterprise start-up.",
+      "paperQuestion": "Discuss, under relevant headings, the main issues that Sara must plan for in her new enterprise start-up.",
+      "paperPhysicalPage": 11,
+      "schemeLabelPhysicalPage": 9,
+      "schemeAnswersPhysicalPage": 10,
+      "questionTextUnchanged": true,
+      "totalMarksUnchanged": 6
+    }
+  ],
+  "other903CardsIdentical": true,
+  "allOtherFieldsIdentical": true,
+  "combinedMarksUnchanged": 14,
+  "sourceSha256": {
+    "paper-trail-corpus/exampapers/2011/LC462CLP000EV.pdf": "29ae5c3837408a0de0881d46a6871d1e0f1dae7c4915049becba3a43537570e4",
+    "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f"
+  },
+  "applicationChanged": false,
+  "visualInspection": {
+    "at": "2026-11-29T21:31:05.455546+00:00",
+    "reviewer": "Codex",
+    "pages": [
+      7,
+      9
+    ],
+    "observations": [
+      "Page 7 visibly prints Information and Communications Technology, including the final s.",
+      "Page 9 visibly prints must consider for, including the awkward original wording.",
+      "These are source differences from the paper; both row quotations are restored literally."
+    ],
+    "images": [
+      {
+        "file": "scheme-page-7.png",
+        "sha256": "54eb4a5935dfa2190507e39f3ec1c5edb853b22a66e144350c955960c933b100"
+      },
+      {
+        "file": "scheme-page-9.png",
+        "sha256": "177dab3ef7a4c4c3c2c752df114ed525d95f603f1e7027a201e6070ae638e1c6"
+      }
+    ]
+  },
+  "supersedes": "The two row-label changes in answer-source-review/2011-question-labels; the paper question text and all other repairs remain."
+}

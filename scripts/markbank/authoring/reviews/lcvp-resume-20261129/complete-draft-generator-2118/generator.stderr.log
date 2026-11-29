@@ -1,5 +1,3 @@
-Link Modules: built 903 cards, dropped 2
+Link Modules: built 905 cards, dropped 0
 LEDGER unavailable (python3 missing?) — run reconcile.py by hand
-  DROPPED lcvp-2011-cl-b2ii: 1 marking point(s) not found in the 2011 common scheme, e.g. "Sara will be running this business on her own (sole trader)."
-  DROPPED lcvp-2011-cl-b3ii: 1 marking point(s) not found in the 2011 common scheme, e.g. "Discuss, under relevant headings, the main issues that Sara "
-  common: 903 cards -> components/MarkBank/cards/lcvp/common.ts
+  common: 905 cards -> components/MarkBank/cards/lcvp/common.ts

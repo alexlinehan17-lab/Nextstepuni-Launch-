@@ -1,0 +1,9 @@
+{
+  "at": "2026-11-29T21:23:44.468158+00:00",
+  "source": "{'kind': 'markingschemes', 'year': 2014, 'path': 'paper-trail-corpus/markingschemes/2014/LC462CLP000EV.pdf', 'fileid': 'LC462CLP000EV.pdf', 'sha256': 'eb92d0d5926e3af0053800e7ae1c911a4ee6403a201078e1b85d47fbe60b27f8', 'pages': 16}",
+  "sha256": "04e16f43a72b70382f12ebc67dae3caa8cebfa019af86148a2e9991995574fba",
+  "cards": 905,
+  "sittings": 19,
+  "offeredMarks": 4175,
+  "pendingSourceWordingProposalsIncluded": false
+}

@@ -1,0 +1,140 @@
+{
+  "sourceAsks": 905,
+  "observedCards": 905,
+  "coveredAsks": 905,
+  "openAsks": 0,
+  "excluded": 0,
+  "orphans": 0,
+  "duplicateIdentities": 0,
+  "unreadSourceRecords": 0,
+  "papers": [
+    {
+      "sitting": "2010-main",
+      "asks": 48,
+      "covered": 48,
+      "open": 0
+    },
+    {
+      "sitting": "2011-main",
+      "asks": 45,
+      "covered": 45,
+      "open": 0
+    },
+    {
+      "sitting": "2012-main",
+      "asks": 47,
+      "covered": 47,
+      "open": 0
+    },
+    {
+      "sitting": "2013-main",
+      "asks": 41,
+      "covered": 41,
+      "open": 0
+    },
+    {
+      "sitting": "2014-main",
+      "asks": 45,
+      "covered": 45,
+      "open": 0
+    },
+    {
+      "sitting": "2015-main",
+      "asks": 47,
+      "covered": 47,
+      "open": 0
+    },
+    {
+      "sitting": "2016-main",
+      "asks": 44,
+      "covered": 44,
+      "open": 0
+    },
+    {
+      "sitting": "2017-main",
+      "asks": 43,
+      "covered": 43,
+      "open": 0
+    },
+    {
+      "sitting": "2018-main",
+      "asks": 48,
+      "covered": 48,
+      "open": 0
+    },
+    {
+      "sitting": "2019-main",
+      "asks": 49,
+      "covered": 49,
+      "open": 0
+    },
+    {
+      "sitting": "2020-main",
+      "asks": 47,
+      "covered": 47,
+      "open": 0
+    },
+    {
+      "sitting": "2021-main",
+      "asks": 49,
+      "covered": 49,
+      "open": 0
+    },
+    {
+      "sitting": "2022-main",
+      "asks": 49,
+      "covered": 49,
+      "open": 0
+    },
+    {
+      "sitting": "2022-deferred",
+      "asks": 48,
+      "covered": 48,
+      "open": 0
+    },
+    {
+      "sitting": "2023-main",
+      "asks": 52,
+      "covered": 52,
+      "open": 0
+    },
+    {
+      "sitting": "2023-deferred",
+      "asks": 52,
+      "covered": 52,
+      "open": 0
+    },
+    {
+      "sitting": "2024-main",
+      "asks": 52,
+      "covered": 52,
+      "open": 0
+    },
+    {
+      "sitting": "2025-main",
+      "asks": 52,
+      "covered": 52,
+      "open": 0
+    },
+    {
+      "sitting": "2026-main",
+      "asks": 47,
+      "covered": 47,
+      "open": 0
+    }
+  ],
+  "open": [],
+  "orphanIds": [],
+  "duplicateIds": [],
+  "exclusions": [],
+  "sourceErrors": [],
+  "limits": [
+    "Coverage of explicit written-paper asks, not an answer, Atlas, audio, video, deployment or browser check.",
+    "The archived absence records for 2024/2025 deferred papers remain separate; zero unread here describes the 19 available written papers.",
+    "The shared printed-part ledger is unchanged and must also be run."
+  ],
+  "passed": true,
+  "inputKind": "Actual complete main-builder output from all 905 review-only prepared inputs; not live.",
+  "mainPin": "e872dcbeec011d8b185c8568cbe1c5323ac45f13",
+  "at": "2026-11-29T21:34:01.771806+00:00"
+}
