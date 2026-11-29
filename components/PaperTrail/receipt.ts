@@ -13,6 +13,7 @@
  */
 
 import { type GapKind } from './attemptStore';
+import { COLORS } from '../../design/tokens';
 
 export interface LoopReceiptStats {
   /** ISO date of the session, e.g. "2026-07-07". */
@@ -108,7 +109,7 @@ const INK_2 = '#575757';
 const INK_3 = '#6b6b6b';
 const HAIRLINE = '#e5e5e5';
 const LINE = '#d6d6d6';
-const ORANGE = '#eb692a';
+const ORANGE = COLORS.accent;
 
 const W = 640;
 const SCALE = 2; // retina-crisp PNG

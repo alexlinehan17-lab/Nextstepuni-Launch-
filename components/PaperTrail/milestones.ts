@@ -12,6 +12,7 @@
 import { getStreak } from './streakStore';
 import { masteredCount } from './topicMastery';
 import { prettyDate } from './receipt';
+import { COLORS } from '../../design/tokens';
 import { DARK_ARTWORK } from '../../data/darkArtwork';
 import type { StarCrewArtwork } from '../../data/starCrewTypes';
 
@@ -107,20 +108,21 @@ export function buildMilestoneCardHtml(m: Milestone, dateIso: string, assets: Mi
   ${face('ABC Diatype', assets.sans, 400)}
   ${face('ABC Diatype', assets.sansBold, 700)}
   ${face('Departure Mono', assets.mono, 400)}
+  :root { --page:#fff; --ink:#171717; --ink-2:#575757; --ink-3:#6b6b6b; --line:#d6d6d6; --hairline:#e5e5e5; --orange:${COLORS.accent}; }
   * { box-sizing:border-box; margin:0; padding:0; }
-  body { min-height:100vh; display:grid; place-items:center; background:#fff; color:#171717; font-family:"ABC Diatype",system-ui,-apple-system,sans-serif; -webkit-font-smoothing:antialiased; }
+  body { min-height:100vh; display:grid; place-items:center; background:var(--page); color:var(--ink); font-family:"ABC Diatype",system-ui,-apple-system,sans-serif; -webkit-font-smoothing:antialiased; }
   .wrap { position:relative; isolation:isolate; }
-  .card { position:relative; width:min(92vw,420px); padding:28px 30px 22px; border:1px solid #d6d6d6; border-radius:20px; background:#fff; text-align:center;
-    box-shadow:0 2px 3px rgba(0,0,0,.03), 0 13px 25px -9px rgba(0,0,0,.14); }
-  .card::before, .card::after { content:""; position:absolute; inset:0; z-index:-1; border:1px solid #d6d6d6; border-radius:20px; background:#fff; transform:rotate(-1.3deg); }
+  .card { position:relative; width:min(92vw,420px); padding:28px 30px 22px; border:1px solid var(--line); border-radius:20px; background:var(--page); text-align:center;
+    box-shadow:0 2px 3px #00000008, 0 13px 25px -9px #00000024; }
+  .card::before, .card::after { content:""; position:absolute; inset:0; z-index:-1; border:1px solid var(--line); border-radius:20px; background:var(--page); transform:rotate(-1.3deg); }
   .card::after { transform:rotate(1.3deg); }
   .crew { display:block; width:120px; height:120px; margin:0 auto 14px; }
-  .label { font-size:11px; line-height:14px; letter-spacing:.1em; text-transform:uppercase; color:#6b6b6b; }
+  .label { font-size:11px; line-height:14px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-3); }
   h1 { margin-top:8px; font-size:29px; line-height:33px; font-weight:400; letter-spacing:-.04em; }
-  p.line { margin:10px auto 0; max-width:330px; font-size:15px; line-height:21px; color:#575757; text-wrap:balance; }
-  .foot { display:flex; justify-content:center; align-items:baseline; gap:6px; margin-top:20px; padding-top:14px; border-top:1px solid #e5e5e5; font-size:13px; line-height:16px; color:#6b6b6b; }
-  .wordmark { font-size:16px; font-weight:700; letter-spacing:-.043em; color:#171717; white-space:nowrap; }
-  .wordmark i { font-style:normal; color:#eb692a; }
+  p.line { margin:10px auto 0; max-width:330px; font-size:15px; line-height:21px; color:var(--ink-2); text-wrap:balance; }
+  .foot { display:flex; justify-content:center; align-items:baseline; gap:6px; margin-top:20px; padding-top:14px; border-top:1px solid var(--hairline); font-size:13px; line-height:16px; color:var(--ink-3); }
+  .wordmark { font-size:16px; font-weight:700; letter-spacing:-.043em; color:var(--ink); white-space:nowrap; }
+  .wordmark i { font-style:normal; color:var(--orange); }
   .mono { font-family:"Departure Mono",ui-monospace,monospace; font-variant-numeric:tabular-nums; letter-spacing:.02em; }
 </style></head>
 <body><div class="wrap"><div class="card">
