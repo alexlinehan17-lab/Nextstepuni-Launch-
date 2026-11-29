@@ -93,10 +93,12 @@ def load_cards():
     return out
 
 
-PINNED = {}
+PINNED, _RECORDED_BEFORE = {}, {}
 if os.path.exists(RECORD):
     with open(RECORD, encoding='utf-8') as _f:
-        PINNED = {e['id']: e['kind'] for e in json.load(_f)['cards']}
+        for _e in json.load(_f)['cards']:
+            PINNED[_e['id']] = _e['kind']
+            _RECORDED_BEFORE[_e['id']] = _e['stemBefore']
 
 
 
@@ -886,9 +888,17 @@ def reading_verdict(r, lifted, job):
         return None
     qt = squash(r['qt'])
     extra = [s for s in _sentences(theirs) if _norm(s) not in _norm(lifted) and squash(s) not in qt]
+    in_qt = [s for s in _sentences(theirs) if _norm(s) not in _norm(lifted) and squash(s) in qt]
+    shared = [s for s in _sentences(lifted) if _norm(s) not in _norm(theirs)]
     if not extra:
-        return ('agrees on every printed word; the reader also counted setup the card\'s own question '
-                'text already carries, which the rule leaves out of the stem')
+        why = []
+        if shared:
+            why.append('the stem also carries setup printed between the parts before this one, which the reader '
+                       'filed under the earlier part')
+        if in_qt:
+            why.append('the reader also counted setup the card\'s own question text already carries, which the '
+                       'rule leaves out of the stem')
+        return 'agrees on every printed word; ' + '; '.join(why or ['the two differ only in spacing'])
     if all(re.search(r'= \(1 2 3 /', s) for s in extra):
         return ('agrees on every printed word; the reader also wrote out the printed permutation arrays, '
                 'which the rule leaves to the printed question picture')
@@ -1109,6 +1119,16 @@ def main():
         unexplained = [cid for cid, v in verdicts.items() if v is None]
         print('independent reading:', collections.Counter('agrees' if v == 'agrees' else ('explained' if v else 'UNEXPLAINED') for v in verdicts.values()))
         assert not unexplained, unexplained
+    if '--record' in sys.argv:
+        # rewrite the per-card record only (after --write), from the same lift and readings
+        assert PINNED, 'no record yet; use --write'
+        for cid, p in change.items():
+            r = [r for r in R if r['id'] == cid][0]
+            assert (r['stem'] or '') == (p['new'] or ''), cid
+            p['old'] = _RECORDED_BEFORE[cid]
+        write_record(P, verdicts)
+        print('record rewritten')
+        return
     if '--check' in sys.argv:
         assert PINNED, 'no record to check against'
         for cid, p in change.items():
