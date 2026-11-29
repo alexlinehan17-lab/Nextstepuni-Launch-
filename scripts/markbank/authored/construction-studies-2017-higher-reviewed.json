@@ -6138,7 +6138,7 @@
             "kind": "criterion",
             "verbatim": "Note",
             "marks": 8,
-            "contextNote": "Such as, the slump test: an oiled mould on a level plate filled in three layers, each tamped 25 times; the mould lifted and the slump measured, the same for all batches on the job. Or the cube test: cubes cast in three layers, cured in water and crushed at 7, 14, 21 and 28 days.",
+            "contextNote": "Slump Test\nProcedure:\n• clean the internal surface of the mould and apply oil\n• place the mould on a smooth horizontal non-porous base plate\n• fill the mould with the prepared concrete mix in 3 approximately equal layers\n• tamp each layer with 25 strokes of the rounded end of the tamping rod in a uniform manner over the cross section of the mould\n• for the subsequent layers, the tamping should penetrate into the underlying layer\n• remove the excess concrete and level the surface with a trowel\n• clean away the mortar or water leaked out between the mould and the base plate\n• raise the mould from the concrete immediately and slowly in vertical direction\n• measure the slump as the difference between the height of the mould and that of high point of the specimen being tested\n• the greater the slump, the weaker the concrete\n• batches for the same job, i.e. foundations - should have the same slump.\nCube Test\n• the cube test assesses the strength of concrete used in a structure, by selecting a sample cube of the concrete and by testing that sample\n• clean and lightly oil all surfaces of the steel cube mould\n• select a representative sample of concrete\n• place the concrete in the mould in three equal layers\n• tamp each layer 6 times with the tamping rod\n• clean off surplus concrete and rub exposed top surface smooth using a steel trowel\n• store the concrete cube overnight internally and ensure an ambient room temperature is maintained\n• strike the steel mould after 12 hours\n• record essential information-(date/ strength/ location) on the top surface of the cube using a waterproof marker\n• store the concrete cube in a designated heated water storage tank until collected and brought to the testing facility\n• cubes may be tested at 7 day intervals starting from the date of pouring (7, 14, 21, 28 days)\n• cubes are tested using Uniformly Distributed Loading, UDL applied at constant increasing pressure - to destruction\n• the crushing strength is recorded as N/mm².",
             "permittedMarks": [
               0,
               1,
@@ -6491,7 +6491,7 @@
             "kind": "criterion",
             "verbatim": "Note",
             "marks": 8,
-            "contextNote": "Such as, the slump test: an oiled mould on a level plate filled in three layers, each tamped 25 times; the mould lifted and the slump measured, the same for all batches on the job. Or the cube test: cubes cast in three layers, cured in water and crushed at 7, 14, 21 and 28 days.",
+            "contextNote": "Slump Test\nProcedure:\n• clean the internal surface of the mould and apply oil\n• place the mould on a smooth horizontal non-porous base plate\n• fill the mould with the prepared concrete mix in 3 approximately equal layers\n• tamp each layer with 25 strokes of the rounded end of the tamping rod in a uniform manner over the cross section of the mould\n• for the subsequent layers, the tamping should penetrate into the underlying layer\n• remove the excess concrete and level the surface with a trowel\n• clean away the mortar or water leaked out between the mould and the base plate\n• raise the mould from the concrete immediately and slowly in vertical direction\n• measure the slump as the difference between the height of the mould and that of high point of the specimen being tested\n• the greater the slump, the weaker the concrete\n• batches for the same job, i.e. foundations - should have the same slump.\nCube Test\n• the cube test assesses the strength of concrete used in a structure, by selecting a sample cube of the concrete and by testing that sample\n• clean and lightly oil all surfaces of the steel cube mould\n• select a representative sample of concrete\n• place the concrete in the mould in three equal layers\n• tamp each layer 6 times with the tamping rod\n• clean off surplus concrete and rub exposed top surface smooth using a steel trowel\n• store the concrete cube overnight internally and ensure an ambient room temperature is maintained\n• strike the steel mould after 12 hours\n• record essential information-(date/ strength/ location) on the top surface of the cube using a waterproof marker\n• store the concrete cube in a designated heated water storage tank until collected and brought to the testing facility\n• cubes may be tested at 7 day intervals starting from the date of pouring (7, 14, 21, 28 days)\n• cubes are tested using Uniformly Distributed Loading, UDL applied at constant increasing pressure - to destruction\n• the crushing strength is recorded as N/mm².",
             "permittedMarks": [
               0,
               1,
@@ -9734,12 +9734,15 @@
     {
       "cardId": "cons-2017-hl-q9-c",
       "priorSha256": "902131fb4b2be583e59d8342d72a51461f8d2efbdcf14306584f744d20441685",
-      "correctedSha256": "d411eca79e0b78a619d25ef297dc2fb5b79496f54faa593462a6860379ae4c93",
+      "correctedSha256": "86a5cf2540f31a8890cf697ba88379916657ece7004c4a980d2d8dd18c28f6a1",
       "priorTotalMarks": 16,
       "correctedTotalMarks": 16,
       "priorTopicId": "cons-1-1",
       "correctedTopicId": "cons-2-7",
-      "reason": "Question wording lifted from the paper. Reshaped to the printed note 8 + sketch 8 for one test; tariff unchanged (16)."
+      "reason": "Question wording lifted from the paper. Reshaped to the printed note 8 + sketch 8 for one test; tariff unchanged (16). 29 Nov 2026: the Note carried a summary written for the app, not the scheme's words (it also blurred the two tests: the scheme tamps the slump test 25 times and the cube test 6 times). Replaced by the scheme's own procedure lists for (c), word for word from the 2017 Higher Level marking scheme, PDF pages 20-21 (printed 18-19): \"Slump Test\", \"Procedure:\" and its eleven bullets, \"Cube Test\" and its thirteen bullets (lift_card_faults_20261129.py). Marks unchanged; found by the audit decisions page, 29 Nov 2026.",
+      "supersededSha256": [
+        "d411eca79e0b78a619d25ef297dc2fb5b79496f54faa593462a6860379ae4c93"
+      ]
     },
     {
       "cardId": "cons-2017-hl-q10-a",
@@ -10822,8 +10825,11 @@
     {
       "cardId": "cons-2017-hl-q9-complete",
       "priorSha256": "74d525996056e1cb8811a07767d350676ed7dac48fe194c94875232c348be8fc",
-      "correctedSha256": "1affca341234d273c4fdcba6a989070b15ed181f8317ab398c9160c87bb2230a",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "e8904e503ca2415b90d73383d7b7c5bd3692e7e0ccc1ad1f9f496c32e890a8b2",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: the Note carried a summary written for the app, not the scheme's words (it also blurred the two tests: the scheme tamps the slump test 25 times and the cube test 6 times). Replaced by the scheme's own procedure lists for (c), word for word from the 2017 Higher Level marking scheme, PDF pages 20-21 (printed 18-19): \"Slump Test\", \"Procedure:\" and its eleven bullets, \"Cube Test\" and its thirteen bullets (lift_card_faults_20261129.py). Marks unchanged; found by the audit decisions page, 29 Nov 2026.",
+      "supersededSha256": [
+        "1affca341234d273c4fdcba6a989070b15ed181f8317ab398c9160c87bb2230a"
+      ]
     },
     {
       "cardId": "cons-2017-hl-q5-complete",

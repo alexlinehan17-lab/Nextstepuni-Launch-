@@ -414,7 +414,7 @@
       "examTopicIds": [
         "mathematics-ordinary-co-ordinate-geometry-the-circle"
       ],
-      "stem": "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram.",
+      "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
       "questionText": "Find the equation of c₁."
     },
     {
@@ -441,7 +441,7 @@
       "examTopicIds": [
         "mathematics-ordinary-co-ordinate-geometry-the-circle"
       ],
-      "stem": "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram.",
+      "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
       "questionText": "Show that the point P(−3, 4) is on c₁."
     },
     {
@@ -469,7 +469,7 @@
       "examTopicIds": [
         "mathematics-ordinary-co-ordinate-geometry-the-circle"
       ],
-      "stem": "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram.",
+      "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0).",
       "questionText": "The two circles touch at P(−3, 4). P is on the line joining the two centres. Find the equation of c₂."
     },
     {
@@ -497,7 +497,7 @@
       "examTopicIds": [
         "mathematics-ordinary-co-ordinate-geometry-the-circle"
       ],
-      "stem": "Two circles c₁ and c₂ have equal radius. c₁ has centre (0, 0) and cuts the x-axis at (5, 0). Use the original diagram. The circles touch at P(−3, 4), which lies on the line joining their centres.",
+      "stem": "The diagram shows two circles c₁ and c₂ of equal radius. c₁ has centre (0, 0) and it cuts the x-axis at (5, 0). The two circles touch at P(−3, 4). P is on the line joining the two centres.",
       "questionText": "Find the equation of the common tangent at P."
     },
     {
