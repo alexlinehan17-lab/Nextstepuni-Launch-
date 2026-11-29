@@ -1041,6 +1041,179 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
+    id: "lt-2017-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kas-skatina-musu-vartotojiskuma",
+    section: "U1", questionRef: "2017 HL Section I Q2",
+    questionText: "Kas skatina mūsų vartotojiškumą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Vartotojiškumą skatina mados tendencijos, gyvenimo kokybės standartai. Šv. Valentino diena, Helovinas ir kitos populiarios šventės pritraukia jaunimą, vilioja nauja patirtimi, netikėtomis atrakcijomis. Jos švenčiamos kavinėse, baruose, kur vartojama įvairių alkoholinių gėrimų. Gyvenimo tempas mus skatina skubėti, todėl pritrūksta laiko dovanos, papuošalo pasigaminimui. Amatai nyksta, tampa daug paprasčiau nusipirkti jau pagamintą prekę nei ją pasidaryti pačiam.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2017 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
+    id: "lt-2017-hl-i-3", topicId: "lithuanian-2-0", conceptId: "kuo-mokytojos-skiriasi-pilietiskumo-tautinio-tapatumo",
+    section: "U1", questionRef: "2017 HL Section I Q3",
+    questionText: "Kuo, anot mokytojos, skiriasi pilietiškumo ir tautinio tapatumo sąvokos?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Pilietis yra žmogus, kuris atlieka visuomeninius įsipareigojimus, lojalus savo valstybei. Tautinis tapatumas siejamas su tuo, kaip žmogus priima ir kaip vertina tautos tradicijas, papročius, kiek jis pats gyvena pagal tautos kultūros tradicinį kalendorių.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2017 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
+    id: "lt-2017-hl-i-4", topicId: "lithuanian-2-0", conceptId: "kokius-gebejimus-turetume-isugdyti-ateinancioms-kartoms",
+    section: "U1", questionRef: "2017 HL Section I Q4",
+    questionText: "Kokius gebėjimus turėtume išugdyti ateinančioms kartoms?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "1. Mes turime išugdyti gebėjimus saugoti iš savo tėvų perimtą tautinio tapatumo turinį. 2. Išsaugoję savo tradicijas ir papročius mes turime juos kūrybiškai papildyti. 3. Mes turime gebėti perduoti ateinančioms kartoms etninės kultūros esmę.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2017 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
+    id: "lt-2017-hl-i-5", topicId: "lithuanian-2-0", conceptId: "kas-kelia-gresme-musu-tautos-savitumui",
+    section: "U1", questionRef: "2017 HL Section I Q5",
+    questionText: "Kas kelia grėsmę mūsų tautos savitumui ir kaip mes turėtume išsaugoti tautiškumą?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Mūsų tautos savitumui grėsmę kelia stiprios globalizacijos tendencijos, mados, gyvenimo ritmas, vartotojiškumas. Gyvenimo kokybės standartai skverbdamiesi gožia mūsų etninę kultūrą, niveliuoja papročius. Išlaikyti savo tautiškumą nėra lengva, nes net norėdami išsaugoti etninę kultūrą, kartais turime paklūsti visai kitokiems pasaulio reikalavimams. „Šiuo metu mano karta išgyvename kontrasto situaciją – tarp to, ką norėtume teigti, atsinešdami iš etninės kultūros, ir to, ką teigia pasaulis“. Taigi reikia daug vidinės jėgos, kad išlaikytume savo tautiškumą, nepasiduotume globalizacijos tendencijų įtakai, neišduotume savęs. Kad išlaikytume mūsų tautiškumą, mes turėtume gyventi pagal tautos kultūros tradicinį kalendorių, minėti tautos tradicijas ir papročius.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2017 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
+    id: "lt-2017-hl-i-6", topicId: "lithuanian-2-0", conceptId: "paaiskinkite-sakini-musu-kulturai-budingas-gamtos",
+    section: "U1", questionRef: "2017 HL Section I Q6",
+    questionText: "Remdamiesi tekstu paaiškinkite šį sakinį: „Mūsų kultūrai būdingas gamtos rato ciklas“. Savo atsakymą argumentuokite.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Lietuvio ryšys su gamta yra stiprus ir ypatingas. „Mūsų kultūrai būdingas gamtos rato ciklas“. Mes gyvename cikliniame laike, kurį sudaro keturi metų laikai, dvylika mėnesių. Gamtos rato ciklui būdinga nuolatinė kaita, virsmas, kiekvienas metų laikas pulsuoja žemės darbų ritmu, juos vainikuoja kalendorinės šventės. Išlaikyti lietuviški mėnesių pavadinimai atspindi mūsų tautos sąsają su gamta ir žemdirbystės darbais. „Natūralus gamtos ritmas mums suteikia galimybę išgyventi kasdieną, gyventi čia ir dabar“. „Kaip priešprieša tokiam gyvenimo būdui – ciklas, kuriame nuolatinė kaita, ryškios sustojimo „stotelės“ – šventės. Tradicija siūlo gyventi pagal gamtos laiko ciklus. Tarpinės švenčių „stotelės“ leidžia nurimti, susikaupti. Ilgas ruošimasis sutikti didžiąsias šventes – šv. Velykas ir šv. Kalėdas – nuoširdus pasninkavimas apvalo ne tik žmogaus kūną, bet ir sielą. Pasninkas ugdo kantrybę ir sutvirtina valią“. „Mūsų tauta, gražiai priėmusi krikščioniškąjį kalendorių, savitai susiejo gamtos ciklo šventes“.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2017 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
+    id: "lt-2017-hl-ii", topicId: "lithuanian-2-2", conceptId: "jusu-patirtimi-pakomentuokite-sia-istrauka-savo",
+    section: "II", questionRef: "2017 HL Section II",
+    questionText: "Remdamiesi tekstu ir jūsų patirtimi, pakomentuokite šią ištrauką. Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių). „Svarbūs pasauliui esame tiek, kiek gebame vartoti. O įdomūs tik tuo, kuo skiriamės, kiek mumyse liko autentiškumo“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Mažoms valstybėms yra sunku paveikti pasaulį, jo vystymosi raidą. Stiprios globalizacijos tendencijos veikia mažesnes tautas paversdamos jas aktyviais vartotojais. Kad mes pritrauktume investuotojus į mūsų šalį, mes turime būti originalūs, sukurti unikalius produktus, skatinti kūrybiškumą. Kad mūsų tauta susidomėtų, turime parodyti, kuo mes skiriamės nuo kitų šalių, kokius papročius ir tradicijas minime, kuo mes esame autentiški. Mes įdomūs pasauliui tuo, kad išsaugojome savo tautos unikalius papročius, kad krikščionišką kalendorių savitai susiejome su gamtos ciklo šventėmis, kad turime archajišką kalbą, autentiškas liaudies dainas, sutartines, turtingą tautosakos lobyną. Mūsų tautos stiprybė, kad išlikome vieningi, kovojome už savo šalį ir kalbą, nepasidavėme okupantams. Daug sporto šakų, ypač krepšinis, garsina Lietuvos vardą pasaulyje, suvienija tautą ir yra mūsų šalies pasididžiavimas. Džiugu, kad turime puikių menininkų, mokslininkų, įvairių amatų puoselėtojų, kurie taip pat populiarina Lietuvos vardą pasaulyje.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
+    id: "lt-2017-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "esu-aktyvus-svenciu-puoseletojas-stebetojas",
+    section: "III", questionRef: "2017 HL Section III Q1",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "Aš esu aktyvus švenčių puoselėtojas ar stebėtojas? Kodėl?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
+    id: "lt-2017-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "kiekvieno-nuomone-svarbi-turetu-buti-vertinama",
+    section: "III", questionRef: "2017 HL Section III Q2",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "Kiekvieno nuomonė yra svarbi ir turėtų būti vertinama vienodai. Parašykite samprotavimo rašinį remdamiesi šiuolaikinio pasaulio kontekstu, ypač socialine žiniasklaida.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2018, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2018 Higher Level — © State Examinations Commission.",

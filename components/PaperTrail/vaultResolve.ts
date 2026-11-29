@@ -569,10 +569,13 @@ export const VAULT_PREFER_ANCHORS = new Map<string, (fileid: string) => boolean>
  * 2022-2026 written papers by printed question (Higher 1-5, Ordinary 1-5); the 2024
  * and 2025 Higher sidecars number the 21 reading sub-parts and the 2022 and 2024
  * Ordinary sidecars five regions inside the reading texts, so row 3 (Question 3, a
- * written task) would open "Reading Comprehension 1 (c)". Their hosted anchors
+ * written task) would open "Reading Comprehension 1 (c)"; the old 2015-2017 Higher
+ * sidecars number the three parts (I, II, III DALIS) where the Atlas lists I Q1-Q6, II, III.
+ * Their hosted anchors
  * (scripts/paper-trail/lithuanian_anchors.py) carry the printed starts.
  */
 export const VAULT_PREFER_ANCHOR_PAPERS = new Set([
+  'lithuanian|2017|LC550ALP000EV.pdf',
   'lithuanian|2022|LC550GLP000EV.pdf',
   'lithuanian|2022|LC550GLP000IV.pdf',
   'lithuanian|2024|LC550ALP000EV.pdf',
