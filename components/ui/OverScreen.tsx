@@ -18,6 +18,10 @@
  * still, focus moves in (to the leave control) and goes back to what opened it,
  * and Escape calls onEscape. A layer opened inside it that takes Escape for
  * itself (a figure enlarged, a source page) stops the key before it arrives.
+ *
+ * `away`: a link on it opened another tool in place (a Mark Bank card's "Open original paper"). It stays
+ * mounted, everything in it as it was, but hidden and inert, and it gives the page lock, the keys and the
+ * tab bar back until Back returns to it; then focus moves in again, as when it opened.
  */
 import React, { useEffect, useRef, type CSSProperties, type ReactNode } from 'react';
 import { FramePortal, useFrameTask } from './Frame';
@@ -36,19 +40,22 @@ export interface OverScreenProps {
   left?: number;
   className?: string;
   children: ReactNode;
+  /** Out of sight for a moment, kept as it is (see above). Default false. */
+  away?: boolean;
   /** Extra data attributes (a screen's own state, for its stylesheet and its tests). */
   [data: `data-${string}`]: string | boolean | undefined;
 }
 
 export const OverScreen = React.forwardRef<HTMLDivElement, OverScreenProps>(function OverScreen(
-  { label, onEscape, modal = true, left = 0, className = '', children, ...data },
+  { label, onEscape, modal = true, left = 0, className = '', away = false, children, ...data },
   ref,
 ) {
   const own = useRef<HTMLDivElement | null>(null);
   const escape = useRef(onEscape);
   escape.current = onEscape;
-  useFrameTask(true);
+  useFrameTask(!away);
   useEffect(() => {
+    if (away) return undefined;
     const previous = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     const release = lockBodyScroll();
     const frame = requestAnimationFrame(() => {
@@ -70,7 +77,7 @@ export const OverScreen = React.forwardRef<HTMLDivElement, OverScreenProps>(func
       release();
       if (previous?.isConnected) previous.focus();
     };
-  }, []);
+  }, [away]);
   return (
     <FramePortal>
       <div
@@ -81,7 +88,9 @@ export const OverScreen = React.forwardRef<HTMLDivElement, OverScreenProps>(func
           else if (ref) ref.current = element;
         }}
         role="dialog"
-        aria-modal={modal || undefined}
+        aria-modal={(modal && !away) || undefined}
+        hidden={away || undefined}
+        inert={away || undefined}
         aria-label={label}
         tabIndex={-1}
         className={`ui-part ui-over frame-takeover ${className}`.trim()}

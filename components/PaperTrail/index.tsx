@@ -23,7 +23,7 @@ import { COLORS } from '../../design/tokens';
 
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { ArrowRight, Bookmark } from 'lucide-react';
-import { useBackStep } from '../../contexts/NavigationContext';
+import { useBackStep, useOptionalNavigation } from '../../contexts/NavigationContext';
 import PaperSelection, { LEVEL_LABEL, paperLabel, type YearCell } from './PaperSelection';
 import KobraScope from '../approved-ui-runtime';
 import { PaperSubjects, PaperSubjectArtwork, PaperSubjectFinder } from './PaperSubjects';
@@ -71,7 +71,7 @@ import {
   type FormulaeHandle,
 } from '../../data/paperTrailFormulae';
 import { usePaperFinder } from '../../hooks/usePaperFinder';
-import { getBootParam } from '../../utils/bootParams';
+import { getLinkParam, linkGeneration, linkOpenedInPlace } from '../../utils/inPlaceLink';
 import { resolvePaperDeepLink } from './paperDeepLink';
 import { findIndexedItem, yearEntryView } from './indexLookup';
 import { hasInitialVaultTopic } from './vaultDeepLink';
@@ -184,10 +184,11 @@ const syllabusSuffix = (subjectId: string, year: number) =>
 
 
 // Deep-link params are snapshotted at boot by utils/bootParams (this lazy
-// chunk loads long after NavigationContext rewrites the URL). Applied at most
-// once per page load, inside an effect (StrictMode-safe: state survives the
-// simulated remount, and the module flag stops a second application).
-let bootApplied = false;
+// chunk loads long after NavigationContext rewrites the URL), or held for a
+// link opened in place (utils/inPlaceLink). Each link is applied at most once,
+// inside an effect (StrictMode-safe: state survives the simulated remount, and
+// the module's record of the link generation stops a second application).
+let bootAppliedGeneration = -1;
 
 /** A Topic Vault feed launch origin — closing the viewer returns here instead
  *  of the subject paper list, so a "Full paper" round-trip keeps the feed. */
@@ -197,7 +198,7 @@ type View =
   | { v: 'home' }
   | { v: 'saved' }
   | { v: 'practice' }
-  | { v: 'revise'; restore?: VaultOrigin }
+  | { v: 'revise'; restore?: VaultOrigin; byLink?: boolean }
   | { v: 'review' }
   | { v: 'progress' }
   | { v: 'mock' }
@@ -221,6 +222,9 @@ type View =
        *  dumping them on the subject year-grid. Absent for the normal
        *  open-from-year-grid flow (openItem), which falls back to the grid. */
       returnTo?: View;
+      /** Opened by a link pressed in another tool (a Mark Bank card's "Open original paper"):
+       *  Close goes back there. */
+      byLink?: boolean;
     };
 
 interface PaperTrailProps {
@@ -258,10 +262,10 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
 
   const [view, setView] = useState<View>(() => {
     const launch = peekTopicPractice(uid);
-    return launch ? { v: 'revise', restore: launch } : initialView === 'revise' ? { v: 'revise' } : { v: 'home' };
+    return launch ? { v: 'revise', restore: launch, ...(launch.byLink ? { byLink: true } : {}) } : initialView === 'revise' ? { v: 'revise' } : { v: 'home' };
   });
   useEffect(() => { clearTopicPractice(uid); }, [uid]);
-  const [paperEntryPending, setPaperEntryPending] = useState(() => !bootApplied && !!getBootParam('paper'));
+  const [paperEntryPending, setPaperEntryPending] = useState(() => bootAppliedGeneration !== linkGeneration() && !!getLinkParam('paper'));
   const [level, setLevel] = useState<PaperLevel | null>(null);
   const [lang, setLang] = useState<PaperLang | null>(null);
   const [year, setYear] = useState<number | null>(null);
@@ -269,7 +273,10 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
   // archive: the top bar's one Back returns to the archive's front page before
   // it leaves the tool (navigation.md: Back returns to the screen you came from).
   // The viewer comes up over the subject and has its own Close.
-  useBackStep(!initialView && view.v !== 'home' && view.v !== 'viewer', () => { setView({ v: 'home' }); setYear(null); setAllYears(false); });
+  // A topic a link in another tool opened (a Mark Bank card's "In the Topic Atlas") is the first page of
+  // this visit: Back returns to the card, not to the archive's front page.
+  useBackStep(!initialView && view.v !== 'home' && view.v !== 'viewer' && !(view.v === 'revise' && view.byLink), () => { setView({ v: 'home' }); setYear(null); setAllYears(false); });
+  const nav = useOptionalNavigation();
   // All years on a subject's page: held here so closing the reader returns to the list it was opened from.
   const [allYears, setAllYears] = useState(false);
   const [scope, setScope] = useState<'mine' | 'all'>('mine');
@@ -418,24 +425,27 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
 
   // ── deep link (?tool=paper-trail&subject=…&year=…), applied once per load ──
   useEffect(() => {
-    if (bootApplied || !isLoaded) return;
-    bootApplied = true;
+    if (bootAppliedGeneration === linkGeneration() || !isLoaded) return;
+    bootAppliedGeneration = linkGeneration();
     setPaperEntryPending(false);
+    // A link pressed in another tool, opened in place: what it opens returns there (Back, Close).
+    const byLink = linkOpenedInPlace();
     // A shared Topic Vault link (?subject=…&topic=…) opens the vault feed; the
     // feed itself consumes the target subject/topic. Wins over the paper-list
     // deep link when a valid topic is present.
-    if (hasInitialVaultTopic()) { setView({ v: 'revise' }); return; }
-    const subjectId = getBootParam('subject');
+    if (hasInitialVaultTopic()) { setView(byLink ? { v: 'revise', byLink } : { v: 'revise' }); return; }
+    const subjectId = getLinkParam('subject');
     if (!subjectId || !subjectById.has(subjectId)) return;
     const subj = subjectById.get(subjectId)!;
     if (junior !== (subj.cycle === 'jc')) return; // cycle guard
-    const y = Number(getBootParam('year') ?? '');
+    const y = Number(getLinkParam('year') ?? '');
     if (Number.isFinite(y) && y > 1990) setYear(y);
-    const target = resolvePaperDeepLink(subjectId, getBootParam);
+    const target = resolvePaperDeepLink(subjectId, getLinkParam);
     if (target) {
       setLevel(target.entry.level);
       setLang(target.entry.lang);
       openItem(subj, target.entry, target.item, target.side);
+      if (byLink) setView(opened => (opened.v === 'viewer' ? { ...opened, byLink } : opened));
     } else {
       setView({ v: 'subject', subjectId });
     }
@@ -456,7 +466,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
     if (!item) return;
     setView(prev => {
       const returnTo: View = from
-        ? { v: 'revise', restore: from }
+        ? { v: 'revise', restore: from, ...(prev.v === 'revise' && prev.byLink ? { byLink: true } : {}) }
         : prev.v === 'viewer'
           ? prev.returnTo ?? { v: 'subject', subjectId: t.subjectId }
           : prev;
@@ -543,7 +553,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
 
   // Keep direct document entries covered during hydration and the first
   // commit, before the boot-link effect replaces the archive with the reader.
-  if (getBootParam('paper') && (!isLoaded || paperEntryPending)) {
+  if (getLinkParam('paper') && (!isLoaded || paperEntryPending)) {
     return <LoadingSpinner overlay label="Opening your paper" />;
   }
   if (!isLoaded) {
@@ -567,6 +577,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
           barOver={`${viewerYearText(view.year, view.item)} · ${LEVEL_LABEL[view.level]} · ${paperLabel(view.item.label)}${view.lang === 'iv' ? ' · Gaeilge' : ''}${syllabusSuffix(subj.id, view.year)}`}
           url={url('paper', view.item.doc.f)}
           onClose={() => {
+            if (view.byLink && nav) { nav.goBack(); return; }
             setLevel(view.level);
             setLang(view.lang);
             setYear(view.year);
@@ -640,6 +651,8 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
         initialSchemePage={view.schemePage ?? 1}
         onClose={() => {
           finishReading();
+          // Opened by a link in another tool (a Mark Bank card): Close returns there, the run as it was.
+          if (view.byLink && nav) { nav.goBack(); return; }
           setLevel(view.level);
           setLang(view.lang);
           setYear(view.year);
@@ -675,6 +688,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
         uid={uid}
         subjectLabel={subjectLabelForId}
         restore={view.restore}
+        openedByLink={view.byLink}
         onOpenQuestion={openCrossYear}
         onBack={() => setView({ v: 'home' })}
       />

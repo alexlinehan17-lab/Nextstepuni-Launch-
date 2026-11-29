@@ -69,6 +69,8 @@ import { SearchField } from './ui/Field';
 import ThemeArtwork from './ThemeArtwork';
 import './launchpad/catalogue.css';
 import { ToolBarContext, type ToolBarState } from './launchpad/toolBar';
+import { OpenInPlaceContext } from './launchpad/openInPlace';
+import { holdLinkInPlace } from '../utils/inPlaceLink';
 import { isLeavingTool } from './launchpad/leavingTools';
 import { type ToolIconKey } from './ToolIconBlob';
 import { isActiveSeniorYear, isLcaYear } from '../utils/authUtils';
@@ -933,6 +935,62 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
     }, [recommendationStorageKey, mobileAppDesign]);
 
     const currentTool = tools.find(t => t.id === activeTool);
+
+    // Links between tools open in place (launchpad/openInPlace.ts): a Mark Bank card's "Open original
+    // paper" and "In the Topic Atlas", a Topic Atlas question's "Practise these parts in the Mark Bank".
+    // The practice run a card's link left stays mounted, out of sight and exactly as it was, until Back
+    // (or the sidebar's Mark Bank) brings it back. A practice opened by a link while a run waits is a
+    // Mark Bank of its own, above it; each run leaves when the student leaves it some other way.
+    const [markBankRuns, setMarkBankRuns] = useState<{ key: string; parked: boolean }[]>([]);
+    const activeToolRef = useRef(activeTool);
+    activeToolRef.current = activeTool;
+    const openInPlace = useCallback((href: string) => {
+      const tool = holdLinkInPlace(href);
+      if (!tool) return;
+      setMarkBankRuns(runs => {
+        if (activeToolRef.current === 'mark-bank') {
+          const top = runs[runs.length - 1];
+          return top ? [...runs.slice(0, -1), { ...top, parked: true }] : [{ key: 'mark-bank', parked: true }];
+        }
+        return tool === 'mark-bank' && runs.some(run => run.parked) ? [...runs, { key: `mark-bank-${runs.length + 1}`, parked: false }] : runs;
+      });
+      setActiveTool(tool);
+    }, [setActiveTool]);
+    useEffect(() => {
+      setMarkBankRuns(runs => {
+        if (!runs.length) return runs;
+        if (!activeTool) return [];
+        if (activeTool === 'mark-bank') {
+          const top = runs[runs.length - 1];
+          return top.parked ? [...runs.slice(0, -1), { ...top, parked: false }] : runs;
+        }
+        const waiting = runs.filter(run => run.parked);
+        return waiting.length === runs.length ? runs : waiting;
+      });
+    }, [activeTool]);
+    const markBankTool = tools.find(t => t.id === 'mark-bank');
+    const shownRunKey = activeTool === 'mark-bank' ? markBankRuns[markBankRuns.length - 1]?.key ?? 'mark-bank' : null;
+    const markBankAway = (away: boolean) => (React.isValidElement(markBankTool?.component)
+      ? React.cloneElement(markBankTool.component as React.ReactElement<{ away?: boolean }>, { away })
+      : null);
+    const toolLoading = <LoadingSpinner variant="compact" placement="panel" label={getToolLoadingLabel(activeTool, user?.curriculumLevel)} />;
+    // One list of keyed siblings, so a run keeps its place in React as it goes out of sight and back.
+    const toolSlots = [
+      ...markBankRuns.filter(run => run.parked && run.key !== shownRunKey).map(run => (
+        <ToolErrorBoundary key={run.key} toolName="Mark Bank" onBack={() => nav.navigateToInnovationZone()}>
+          <Suspense fallback={null}>{markBankAway(true)}</Suspense>
+        </ToolErrorBoundary>
+      )),
+      <ToolErrorBoundary
+        key={shownRunKey ?? currentTool?.id}
+        toolName={currentTool?.title ?? 'this tool'}
+        onBack={() => nav.navigateToInnovationZone()}
+      >
+        <Suspense fallback={toolLoading}>
+          {shownRunKey ? markBankAway(false) : currentTool?.component}
+        </Suspense>
+      </ToolErrorBoundary>,
+    ];
     const toolTitle = currentTool ? MOBILE_TOOL_TITLES[currentTool.id] ?? currentTool.title : 'The Launchpad';
     const toolEyebrow = currentTool ? MOBILE_TOOL_EYEBROWS[currentTool.id] ?? TOOL_CHROME[currentTool.id]?.eyebrow ?? 'Your next move' : 'Your next move';
     const toolArtwork = (activeTool === 'syllabus-xray' ? 'war-room' : activeTool ?? 'meet-tools') as ToolIconKey;
@@ -1049,15 +1107,9 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
                     <ToolIntroductionContext.Provider value>
                     <ToolBarContext.Provider value={setToolBar}>
                     <InnovationDataProvider uid={user?.uid} subjectProfile={subjectProfile}>
-                        <ToolErrorBoundary
-                            key={currentTool?.id}
-                            toolName={currentTool?.title ?? 'this tool'}
-                            onBack={() => nav.navigateToInnovationZone()}
-                        >
-                            <Suspense fallback={<LoadingSpinner variant="compact" placement="panel" label={getToolLoadingLabel(activeTool, user?.curriculumLevel)} />}>
-                                {currentTool?.component}
-                            </Suspense>
-                        </ToolErrorBoundary>
+                        <OpenInPlaceContext.Provider value={openInPlace}>
+                            {toolSlots}
+                        </OpenInPlaceContext.Provider>
                     </InnovationDataProvider>
                     </ToolBarContext.Provider>
                     </ToolIntroductionContext.Provider>

@@ -37,6 +37,7 @@ import { audioForPaper } from './paperRecording';
 import FrenchPaperAudio from './FrenchPaperAudio';
 import AudioSourcePlayer from '../MarkBank/AudioSourcePlayer';
 import { asksForQuestion, isModelSubject, markBankLinkForCards } from './atlasModel';
+import { inPlaceLinkProps, useOpenInPlace } from '../launchpad/openInPlace';
 import { isUnpricedSectionCard, unpricedSectionChip, type SecCard } from '../../types/markBank';
 
 const LVL: Record<string, string> = { higher: 'Higher', ordinary: 'Ordinary', foundation: 'Foundation', common: 'Common' };
@@ -159,6 +160,8 @@ const PartsOnThisTopic: React.FC<{ sibling: TopicSibling; topicId: string; onOpe
   const asks = useMemo(() => asksForQuestion(sibling.subjectId, sibling.year, sibling.level, sibling.fileid, sibling.n), [sibling]);
   const here = useMemo(() => asks.filter(a => a.topics.some(t => t.id === topicId)), [asks, topicId]);
   const [cards, setCards] = useState<SecCard[] | null>(null);
+  // In the app the practice opens in place, and Back returns to this topic (openInPlace.ts).
+  const openInPlace = useOpenInPlace();
   useEffect(() => {
     let cancelled = false;
     const ids = new Set(here.map(a => a.cardId));
@@ -218,7 +221,7 @@ const PartsOnThisTopic: React.FC<{ sibling: TopicSibling; topicId: string; onOpe
           ))}
         </div>
       )}
-      <a href={markBankLinkForCards(here.map(a => a.cardId))} target="_blank" rel="noopener noreferrer"
+      <a {...inPlaceLinkProps(markBankLinkForCards(here.map(a => a.cardId)), openInPlace)}
         className="ui-part ui-btn ta-parts-practise">
         <span>Practise {here.length === 1 ? 'this part' : `these ${here.length} parts`} in the Mark Bank</span>
         <Arrow meaning="forward" size={20} />

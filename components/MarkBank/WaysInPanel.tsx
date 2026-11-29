@@ -249,7 +249,8 @@ const WaysInPanel: React.FC<WaysInPanelProps> = ({
   useEffect(() => {
     const focus = requestAnimationFrame(() => titleRef.current?.focus());
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key !== 'Escape') return;
+      // Not while the practice it sits in is out of sight (a card's link opened another tool in place).
+      if (event.key !== 'Escape' || titleRef.current?.closest('[hidden]')) return;
       stopReading();
       onClose();
     };

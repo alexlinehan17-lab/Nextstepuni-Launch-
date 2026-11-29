@@ -40,6 +40,7 @@ import KobraScope from '../approved-ui-runtime';
 import { TopBar } from '../ui/Bars';
 import { Arrow, Button as UiButton, Glyph, TextButton } from '../ui/Button';
 import { OverScreen } from '../ui/OverScreen';
+import { inPlaceLinkProps, useOpenInPlace } from '../launchpad/openInPlace';
 import { SelectionMark } from '../ui/Choice';
 import { MarkTick, marksLabel } from './ClaimRows';
 import './mark-bank-session-paper.css';
@@ -252,6 +253,9 @@ export interface SessionResponse {
 export interface SessionScreenProps {
   /** Approved compact paper surface with a state-preserving full-screen view. */
   paperLayout?: boolean;
+  /** A link on the card opened another tool in place: the run stays mounted, out of sight, exactly as it
+   *  is, until Back returns to it (openInPlace.ts). Default false. */
+  away?: boolean;
   /** A finite post-study check using this same question and scoring surface. */
   studyReview?: {
     banner: React.ReactNode;
@@ -2364,8 +2368,10 @@ const useSidebarEdge = (active: boolean) => {
 };
 
 const SessionScreen: React.FC<SessionScreenProps> = ({
-  cards, subjectLabel, reviewPoolTotal, reviewPoolLabel, onGrade, onExit, onFinish, paperLayout = false, studyReview, embedded,
+  cards, subjectLabel, reviewPoolTotal, reviewPoolLabel, onGrade, onExit, onFinish, paperLayout = false, studyReview, embedded, away = false,
 }) => {
+  // The card's links to the paper and the Topic Atlas open in place inside the app (openInPlace.ts).
+  const openInPlace = useOpenInPlace();
   const mobileAppDesign = useMobileAppDesign();
   const [expanded, setExpanded] = useState(false);
   const advancedStudyCard = useRef<string | null>(null);
@@ -3220,9 +3226,9 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
               </figure>
             )}
 
-            {paperLayout && assessmentCard.paperFileid && <a className="mb-original-paper" href={`/?view=innovation-zone&tool=paper-trail&subject=${encodeURIComponent(assessmentCard.subjectId)}&year=${assessmentCard.year}&level=${assessmentCard.level}&lang=ev&paper=${encodeURIComponent(assessmentCard.paperFileid.endsWith('.pdf')?assessmentCard.paperFileid:assessmentCard.paperFileid+'.pdf')}`} target="_blank" rel="noopener noreferrer">Open original paper<Arrow meaning="forward" /></a>}
+            {paperLayout && assessmentCard.paperFileid && <a className="mb-original-paper" {...inPlaceLinkProps(`/?view=innovation-zone&tool=paper-trail&subject=${encodeURIComponent(assessmentCard.subjectId)}&year=${assessmentCard.year}&level=${assessmentCard.level}&lang=ev&paper=${encodeURIComponent(assessmentCard.paperFileid.endsWith('.pdf')?assessmentCard.paperFileid:assessmentCard.paperFileid+'.pdf')}`, openInPlace)}>Open original paper<Arrow meaning="forward" /></a>}
             {/* The single model (atlasModel.ts): the card knows its Topic Atlas question and heading. */}
-            {paperLayout && atlasLink && <a className="mb-original-paper" data-testid="mb-atlas-link" style={{ display: 'flex', marginTop: 10 }} href={atlasLink.href} target="_blank" rel="noopener noreferrer">In the Topic Atlas: {atlasLink.heading.label} · {atlasLink.question}<Arrow meaning="forward" /></a>}
+            {paperLayout && atlasLink && <a className="mb-original-paper" data-testid="mb-atlas-link" style={{ display: 'flex', marginTop: 10 }} {...inPlaceLinkProps(atlasLink.href, openInPlace)}>In the Topic Atlas: {atlasLink.heading.label} · {atlasLink.question}<Arrow meaning="forward" /></a>}
             {/* Irish listening cards show their readers beside the recording, above. */}
             {!(audioMaterial && !printedQuestionReplacesText && assessmentCard.subjectId !== 'french') && sourceReaders}
 
@@ -3809,7 +3815,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     // before leaving, as the dialog did; Escape inside Ways In closes Ways In.
     const covers = phone || expanded || sideEdge === 0;
     return (
-      <OverScreen ref={practiceRef} className="mb-practice" data-expanded={String(expanded)} modal={covers} left={covers ? 0 : sideEdge}
+      <OverScreen ref={practiceRef} className="mb-practice" data-expanded={String(expanded)} modal={covers} left={covers ? 0 : sideEdge} away={away}
         label={`Practice: ${studyReview ? studyReview.topicTitle(assessmentCard) : reviewPoolLabel || subjectLabel}`}
         onEscape={() => { if (confirmExit || waysInOpen) return; if (expanded) setExpanded(false); else openExitConfirmation(); }}>
         <KobraScope className="mb-practice-scope">{surface}</KobraScope>

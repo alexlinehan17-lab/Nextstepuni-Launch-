@@ -1,5 +1,7 @@
 import { markBankCurriculumMenu, cardsForMenuTopic } from './curriculumMenu';
 import { consumeInitialPracticeLink } from './markBankDeepLink';
+import { linkOpenedInPlace } from '../../utils/inPlaceLink';
+import { useOptionalNavigation } from '../../contexts/NavigationContext';
 import { loadAtlasModel } from '../PaperTrail/atlasModel';
 import { resolveSubjectId } from '../../curriculumRegistry';
 /**
@@ -54,7 +56,7 @@ import { DEMO_STUDENT_UID } from '../../data/devStudent';
 type Screen =
   | { name: 'board' }
   | { name: 'starting-point' }
-  | { name: 'session'; cards: SecCard[]; topicId?: string }
+  | { name: 'session'; cards: SecCard[]; topicId?: string; byLink?: boolean }
   | { name: 'close'; results: SessionCardResult[]; topicId?: string };
 
 export interface MarkBankProps {
@@ -73,6 +75,9 @@ export interface MarkBankProps {
   onLeaveStudio?: () => void;
   /** Injected for tests. */
   now?: () => number;
+  /** A link on a practice card opened another tool in place: the run stays as it is, out of sight,
+   *  until Back returns to it (launchpad/openInPlace.ts). Default false. */
+  away?: boolean;
 }
 
 const isListeningSubject = (subjectId: string) => (LISTENING_SUBJECT_IDS as readonly string[]).includes(subjectId);
@@ -122,7 +127,8 @@ export function profileDeckChoice(studentSubjects?: MarkBankProps['studentSubjec
   return null;
 }
 
-const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, studio = false, onOpenListeningStudio, onLeaveStudio, now = () => Date.now() }) => {
+const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, studio = false, onOpenListeningStudio, onLeaveStudio, now = () => Date.now(), away = false }) => {
+  const nav = useOptionalNavigation();
   const canSelectSubject = useSubjectAccess();
   /* Read synchronously on mount. A Chemistry Ordinary student must never watch
      the tool open on Biology Higher and correct it — that is two clicks every
@@ -151,7 +157,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
     const linkLevel = link && levelsFor(link.subjectId).find(l => l === link.level);
     // The deck choice is rebuilt from the deck's own subject and level values, never copied from the URL.
     return link && subject && linkLevel && canSelectSubject(subject.title) && deckSize(subject.id, linkLevel) > 0
-      ? { subjectId: subject.id, level: linkLevel, ids: link.ids } : null;
+      ? { subjectId: subject.id, level: linkLevel, ids: link.ids, inPlace: linkOpenedInPlace() } : null;
   });
   const linkedChoice = practiceLink ? { subjectId: practiceLink.subjectId, level: practiceLink.level } : null;
   const studioSubjects = useMemo(
@@ -283,7 +289,8 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
     practiceLinkUsed.current = true;
     const byId = new Map(cards.map(card => [card.id, card]));
     const queue = practiceLink.ids.map(id => byId.get(id)).filter((card): card is SecCard => Boolean(card));
-    if (queue.length) setScreen({ name: 'session', cards: queue });
+    // Opened by a link pressed in the Topic Atlas inside the app: closing the practice returns there.
+    if (queue.length) setScreen(practiceLink.inPlace ? { name: 'session', cards: queue, byLink: true } : { name: 'session', cards: queue });
   }, [practiceLink, cards, cardsLoading, subjectId, level]);
 
   const memories = deck.cards;
@@ -360,11 +367,15 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
         reviewPoolTotal={reviewPool.length}
         reviewPoolLabel={reviewPoolLabel}
         onGrade={handleGrade}
-        onExit={() => setScreen({ name: 'board' })}
+        onExit={() => { if (screen.byLink && nav) nav.goBack(); else setScreen({ name: 'board' }); }}
         onFinish={results => setScreen({ name: 'close', results, topicId: screen.topicId })}
+        away={away}
       />
     );
   }
+
+  // Kept out of sight while a link it opened is on screen: only a practice run is kept (above).
+  if (away) return null;
 
   /* -------------------------------------------------------------- close ---- */
 

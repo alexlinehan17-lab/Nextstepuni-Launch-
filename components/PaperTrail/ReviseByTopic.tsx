@@ -28,6 +28,8 @@ import { Menu, MenuAction, MenuPanel } from '../ui/Menu';
 import { SearchField } from '../ui/Field';
 import { showMessage } from '../ui/Message';
 import { useBackStep } from '../../contexts/NavigationContext';
+import { OpenInPlaceContext, useOpenInPlace } from '../launchpad/openInPlace';
+import { queueTopicPractice } from '../../utils/topicLaunch';
 import { PaperSubjectArtwork } from './PaperSubjects';
 import './atlas.css';
 import { releaseVaultPdfs } from './vaultDocs';
@@ -118,11 +120,14 @@ interface Props {
   /** Re-open the feed at this subject/topic — set when returning from a
    *  "Full paper" round-trip (the parent carries it on the viewer view). */
   restore?: { subjectId: string; subtopicId: string; level?: string };
+  /** Opened by a link pressed in another tool (a Mark Bank card's "In the Topic Atlas"): Back from the
+   *  topic it opened on returns there. Default false. */
+  openedByLink?: boolean;
   onOpenQuestion: (t: TopicSibling, origin: { subjectId: string; subtopicId: string; level?: string }) => void;
   onBack: () => void;
 }
 
-const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, restore, onOpenQuestion, onBack }) => {
+const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, restore, openedByLink = false, onOpenQuestion, onBack }) => {
   // A shared "?subject=…&topic=…" link opens the vault straight at that topic
   // (consumed once per load — see vaultDeepLink; safe, never touches history).
   const [boot] = useState(() => consumeInitialVaultLocation());
@@ -155,8 +160,16 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   const [mapLevel, setMapLevel] = useState<string | null>(null);
   // Which questions showed as a printed picture and which as a row into the full paper.
   const [kinds, setKinds] = useState<Record<string, 'row' | 'printed'>>({});
-  // A topic is a step of the map: the bar's one Back returns to the map first.
-  useBackStep(Boolean(subjectId && subtopicId), () => setSubtopicId(null));
+  // A topic is a step of the map: the bar's one Back returns to the map first. The topic a link from another
+  // tool opened on is the first page of this visit, so Back from it returns to where the link was pressed.
+  const landedByLink = openedByLink && Boolean(subjectId && subtopicId)
+    && ((boot?.subjectId === subjectId && boot?.subtopicId === subtopicId) || (restore?.subjectId === subjectId && restore?.subtopicId === subtopicId));
+  useBackStep(Boolean(subjectId && subtopicId) && !landedByLink, () => setSubtopicId(null));
+  // "Practise these parts in the Mark Bank" opens in place; Back from the practice reopens this topic.
+  const openInPlace = useOpenInPlace();
+  const practiseInPlace = useMemo(() => (openInPlace && uid && subjectId && subtopicId
+    ? (href: string) => { queueTopicPractice(uid, subjectId, subtopicId, levelFilter === 'all' ? undefined : levelFilter, landedByLink); openInPlace(href); }
+    : openInPlace), [openInPlace, uid, subjectId, subtopicId, levelFilter, landedByLink]);
   // A subject picker in a tool lists the student's own subjects (Alex, 26 Nov 2026), and the one open.
   const pickerSubjects = mineIds.length ? subjects.filter(s => mineIds.includes(s.id) || s.id === subjectId) : subjects;
   // Language preference — English by default, remembered per device. The feed
@@ -309,6 +322,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
     // The level, where every question on the topic is set at one (a subject filed by level).
     const eyebrowLevel = levels.length === 1 && LEVEL_WORD[levels[0]] ? LEVEL_WORD[levels[0]] : null;
     return (
+      <OpenInPlaceContext.Provider value={practiseInPlace}>
       <div className="ta-feed w-full pb-12">
         <header className="ta-top ta-topic-head">
           <div className="ta-topic-copy">
@@ -409,6 +423,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
           })}
         </div>
       </div>
+      </OpenInPlaceContext.Provider>
     );
   }
 
