@@ -4251,11 +4251,15 @@ LCVP_FURNITURE = re.compile(
     r'|(?:PART|Part)\s+\d\s*$)', re.I)
 
 
-def census_lcvp(subject, year, level):
-    """LCVP's own section walker. See LCVP_HEAD/LCVP_INDEX above for why."""
-    root = PP.papers_dir(subject)
-    files = sorted(os.path.join(root, f) for f in os.listdir(root)
-                   if re.fullmatch(rf'{year}-{level}-paper\.pdf', f))
+def census_lcvp(subject, year, level, files=None):
+    """LCVP's own section walker. See LCVP_HEAD/LCVP_INDEX above for why.
+
+    `files` reads a booklet named by its caller instead of June's
+    <year>-<level>-paper.pdf: the deferred sitting's (census_lcvp_deferred)."""
+    if files is None:
+        root = PP.papers_dir(subject)
+        files = sorted(os.path.join(root, f) for f in os.listdir(root)
+                       if re.fullmatch(rf'{year}-{level}-paper\.pdf', f))
     if not files:
         raise FileNotFoundError(f'no {year} {level} paper for {subject}')
 
@@ -5123,6 +5127,8 @@ def _census_subject(subject):
         papers.extend(census_construction_deferred())
     if subject == 'physical-education':
         papers.extend(census_pe_deferred())
+    if subject == 'lcvp':
+        papers.extend(census_lcvp_deferred())
     return {'subject': subject, 'mode': cfg['mode'], 'papers': papers}
 
 
@@ -5174,6 +5180,40 @@ def census_construction_deferred():
             'year': year, 'level': level, 'paper': 'Deferred',
             'leafCount': len(leaves),
             'leaves': [{'key': list(k), 'label': key_label(k, 'construction-studies'),
+                        'text': texts.get(k, '')[:160]} for k in leaves],
+            'marksSum': None, 'marksQuestions': 0, 'flags': flags,
+        })
+    return papers
+
+
+# The SEC's deferred Link Modules (LCVP) sittings in the archive, English version: deferredexams/<year>/LC462CLP000EV.pdf
+# (Common Level, 2022 and 2023; nothing for 2024-2025), its scheme in deferredmarkingschemes/.
+LCVP_DEFERRED_SITTINGS = ((2022, 'cl'), (2023, 'cl'))
+
+
+def census_lcvp_deferred():
+    """Each deferred Link Modules sitting (LCVP_DEFERRED_SITTINGS), read by June's walker (census_lcvp over its own
+    booklet) and keyed 'Deferred', as Biology keys its own (census_biology_deferred), so a deferred ask never lands on
+    a June leaf with the same address, nor a June card on a deferred one. The checksum is not run on it. A booklet
+    missing from the corpus is reported as an unread paper, as June's are, never as a sitting with no asks."""
+    papers = []
+    for year, level in LCVP_DEFERRED_SITTINGS:
+        files = [os.path.join(ROOT, 'paper-trail-corpus', 'deferredexams', str(year), 'LC462CLP000EV.pdf')]
+        try:
+            if not os.path.exists(files[0]):
+                raise FileNotFoundError(f'no {year} {level} deferred paper for lcvp at {files[0]}')
+            parts, texts, _files, _marks, _stems = census_lcvp('lcvp', year, level, files=files)
+        except Exception as e:                       # noqa: BLE001
+            papers.append({'year': year, 'level': level, 'paper': 'Deferred',
+                           'error': f'{type(e).__name__}: {e}'})
+            continue
+        leaves = leaves_of(parts)
+        flags = [f for f in continuity_flags(parts, texts, 'lcvp')
+                 if not short_ask_ok('lcvp', year, level, f, sitting='deferred')]
+        papers.append({
+            'year': year, 'level': level, 'paper': 'Deferred',
+            'leafCount': len(leaves),
+            'leaves': [{'key': list(k), 'label': key_label(k, 'lcvp'),
                         'text': texts.get(k, '')[:160]} for k in leaves],
             'marksSum': None, 'marksQuestions': 0, 'flags': flags,
         })
