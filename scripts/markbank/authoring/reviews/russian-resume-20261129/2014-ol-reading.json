@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-29",
+  "reader": "Codex",
+  "paperPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "auralPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schemePagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "writtenAsks": 30,
+  "listeningAsks": 20,
+  "totalAsks": 50,
+  "countsBySection": {
+    "IR1": 6,
+    "LA1": 1,
+    "IR2": 6,
+    "LA2": 1,
+    "MM": 1,
+    "SD": 1,
+    "CD": 12,
+    "SA": 1,
+    "EW": 1,
+    "L1": 5,
+    "L2": 5,
+    "L3": 5,
+    "L4": 5
+  },
+  "alreadyAnsweredExamples": [
+    {
+      "paperPage": 10,
+      "text": "Mix and Match row5 (childhood dream: Стать пилотом) is already completed. Ten unanswered rows make the forty-mark exercise."
+    }
+  ],
+  "unchangedBoundaries": "Handwriting, noun/adjective sorting, the ten unanswered Mix and Match rows, the two interview gap groups, the choose-two short-answer task and the choose-one writing task remain whole cards. Every numbered comprehension and listening part is counted.",
+  "changesToReplay": [
+    "ru-2014-ol-la1",
+    "ru-2014-ol-sa",
+    "ru-2014-ol-ew"
+  ],
+  "approval": "scripts/markbank/authoring/reviews/russian-after-release-20261119/approval.json",
+  "findings": [
+    "Handwriting: paper page5 gives three marks for letter formation and three for accurate transcription. Scheme PDF page4 repeats a printed sentence without a handwritten answer; retain the printed marks and exact missing-answer notice.",
+    "Short answers: scheme PDF page9 gives C12/coherence3 for each of two answers without indicative answer content. Extended writing pages10–11 give prompts and the C12/E12/coherence6 rubric without an answer. Both receive the approved notice.",
+    "Mix and Match: scheme PDF page6 permits the two occupation/position answers in either row10/11. Preserve that printed interchange and the already-completed row5.",
+    "Listening: scheme PDF pages12–13 give five marks per correct point; SectionII2(ii) gives three for the alternative information-pack answer. Retain that partial credit."
+  ],
+  "sources": {
+    "paper": {
+      "pages": 20,
+      "sha256": "fa8c43f85b8c65aa24a0989c22213a548c729106057965052908d8a887107eef"
+    },
+    "aural": {
+      "pages": 8,
+      "sha256": "1e2b3340b53b7ecd8f8e2deeb9ff5ed3b96914f41f3c77aafe21e13f37468720"
+    },
+    "scheme": {
+      "pages": 16,
+      "sha256": "b3186b37ad28e970e617c4c9fc3710628400da21c59a2dd18e51f444799e2d3c"
+    }
+  }
+}

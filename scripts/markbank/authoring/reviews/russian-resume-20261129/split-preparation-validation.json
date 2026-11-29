@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-29",
+  "mode": "preparation only; no runtime card or filing applied",
+  "exactApprovalProposalHash": "9413a0398e73b0dd7cdad12eaa16f30137927a0775adc061ce139f874b15882c",
+  "thirteenBuildersMatchReviewedAuthoredCards": true,
+  "cardsInRemainingBuilders": 559,
+  "asksInRemainingPapers": 560,
+  "filings": [
+    {
+      "id": "ru-2012-hl-la1",
+      "new": false,
+      "filing": [
+        [
+          "russian-3-2"
+        ],
+        "x"
+      ],
+      "oldMarks": 6,
+      "approvedMarks": 2,
+      "idAndConceptPreserved": true,
+      "existingFilingPreserved": true,
+      "proposalReviewStatus": "required",
+      "authorizedBy": "Alex: Approve the 108 changes, 19 November 2026 13:44 UTC; earlier 2011 approval retained."
+    },
+    {
+      "id": "ru-2011-hl-c2",
+      "new": false,
+      "filing": [
+        [
+          "russian-3-1"
+        ],
+        "rs"
+      ],
+      "oldMarks": 45,
+      "approvedMarks": 12,
+      "idAndConceptPreserved": true,
+      "existingFilingPreserved": true,
+      "proposalReviewStatus": "already approved",
+      "authorizedBy": "Alex: Approve the 108 changes, 19 November 2026 13:44 UTC; earlier 2011 approval retained."
+    },
+    {
+      "id": "ru-2010-hl-la1",
+      "new": false,
+      "filing": [
+        [
+          "russian-3-2"
+        ],
+        "x"
+      ],
+      "oldMarks": 12,
+      "approvedMarks": 2,
+      "idAndConceptPreserved": true,
+      "existingFilingPreserved": true,
+      "proposalReviewStatus": "required",
+      "authorizedBy": "Alex: Approve the 108 changes, 19 November 2026 13:44 UTC; earlier 2011 approval retained."
+    },
+    {
+      "id": "ru-2011-hl-c2-2",
+      "new": true,
+      "filing": [
+        [
+          "russian-3-1"
+        ],
+        "x"
+      ]
+    },
+    {
+      "id": "ru-2011-hl-c2-3",
+      "new": true,
+      "filing": [
+        [
+          "russian-3-1"
+        ],
+        "x"
+      ]
+    },
+    {
+      "id": "ru-2011-hl-c2-4",
+      "new": true,
+      "filing": [
+        [
+          "russian-3-1"
+        ],
+        "x"
+      ]
+    },
+    {
+      "id": "ru-2012-hl-la1-ii",
+      "new": true,
+      "filing": [
+        [
+          "russian-3-2"
+        ],
+        "x"
+      ]
+    },
+    {
+      "id": "ru-2012-hl-la1-iii",
+      "new": true,
+      "filing": [
+        [
+          "russian-3-2"
+        ],
+        "x"
+      ]
+    },
+    {
+      "id": "ru-2010-hl-la1-1-ii",
+      "new": true,
+      "filing": [
+        [
+          "russian-3-2"
+        ],
+        "x"
+      ]
+    },
+    {
+      "id": "ru-2010-hl-la1-2-i",
+      "new": true,
+      "filing": [
+        [
+          "russian-3-2"
+        ],
+        "x"
+      ]
+    },
+    {
+      "id": "ru-2010-hl-la1-2-ii",
+      "new": true,
+      "filing": [
+        [
+          "russian-3-2"
+        ],
+        "x"
+      ]
+    },
+    {
+      "id": "ru-2010-hl-la1-3",
+      "new": true,
+      "filing": [
+        [
+          "russian-3-2"
+        ],
+        "x"
+      ]
+    },
+    {
+      "id": "ru-2010-hl-la1-4",
+      "new": true,
+      "filing": [
+        [
+          "russian-3-2"
+        ],
+        "x"
+      ]
+    }
+  ]
+}
