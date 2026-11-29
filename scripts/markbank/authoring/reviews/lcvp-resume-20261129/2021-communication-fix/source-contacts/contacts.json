@@ -1,0 +1,18 @@
+[
+  {
+    "file": "paper-01.jpg",
+    "kind": "paper",
+    "pdfPages": [
+      6
+    ],
+    "sourceSha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445"
+  },
+  {
+    "file": "scheme-01.jpg",
+    "kind": "scheme",
+    "pdfPages": [
+      5
+    ],
+    "sourceSha256": "3ac15fb1ca2dc4c37401c3f5d9472323c51d07e04e285bd16905469efe37ca98"
+  }
+]
