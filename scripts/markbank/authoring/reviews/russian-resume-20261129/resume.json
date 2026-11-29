@@ -1,44 +1,9 @@
 {
   "status": "active",
-  "branch": "codex/russian-completion-20261129",
-  "base": "ca12634f41ab551ec4774f85835c252c8a854428",
-  "currentSitting": "All seventeen source recounts complete; four sitting replays in PR #434. Thirteen replays remain.",
+  "branch": "codex/russian-batch7-20261129",
+  "base": "15ef7d378ce8261a8a869e23a6329f357c5c4dfe",
+  "currentSitting": "2013 ol next",
   "remainingSittings": [
-    {
-      "year": 2016,
-      "level": "hl",
-      "asksCountedFromPapers": 40,
-      "candidateCards": 40,
-      "note": ""
-    },
-    {
-      "year": 2015,
-      "level": "ol",
-      "asksCountedFromPapers": 54,
-      "candidateCards": 54,
-      "note": ""
-    },
-    {
-      "year": 2015,
-      "level": "hl",
-      "asksCountedFromPapers": 44,
-      "candidateCards": 43,
-      "note": "Two printed listening asks share one unsplit 8-mark award; retain the source evidence."
-    },
-    {
-      "year": 2014,
-      "level": "ol",
-      "asksCountedFromPapers": 50,
-      "candidateCards": 50,
-      "note": ""
-    },
-    {
-      "year": 2014,
-      "level": "hl",
-      "asksCountedFromPapers": 40,
-      "candidateCards": 40,
-      "note": ""
-    },
     {
       "year": 2013,
       "level": "ol",
@@ -115,8 +80,8 @@
       "sourceReview": 43
     }
   ],
-  "next": "Coordinator review of shared Atlas proposal; after MERGES LANDED refresh Russian and #386 once and regenerate. Continue the next four sitting replays after the coordinator releases the batch boundary.",
-  "otherActiveWork": "#386 refreshed and pushed at 66244332255d9e2906510dedeaea9d4af3845ad9; 45 approved filings; final main refresh after MERGES LANDED.",
+  "next": "2013 Ordinary, 2013 Higher, 2012 Ordinary complete batch seven; open its PR after four sittings. #446 remains separate and unchanged.",
+  "otherActiveWork": "LCVP complete 905-card draft/source coverage verified and pushed at 074a89fd7; actual main coverage 505/905. Russian task-boundary evidence pushed at 61f7731da.",
   "constraints": [
     "No main merge or deploy",
     "One worker; every heavy command uses tools/heavy.sh",
@@ -159,9 +124,18 @@
       "changedCards": 3,
       "newCards": 0,
       "checksPassed": 4433
+    },
+    {
+      "year": 2014,
+      "level": "hl",
+      "asksCarded": 40,
+      "asksCountedFromPapers": 40,
+      "changedCards": 3,
+      "newCards": 0,
+      "checksPassed": 4446
     }
   ],
-  "updatedAt": "2026-11-29T15:26:17.574530+00:00",
+  "updatedAt": "2026-11-29T22:03:21.109545+00:00",
   "pullRequest": {
     "number": 434,
     "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/434",
@@ -183,5 +157,48 @@
     "atlasProjection": "atlas-proposal/candidate-validation.json",
     "noAnswerRegister": "no-answer-register.json",
     "appliedToRuntime": false
+  },
+  "submittedPendingMainSittings": [
+    {
+      "year": 2016,
+      "level": "hl",
+      "asksCarded": 40,
+      "asksCountedFromPapers": 40,
+      "changedCards": 1,
+      "newCards": 0,
+      "checksPassed": 4444
+    },
+    {
+      "year": 2015,
+      "level": "ol",
+      "asksCarded": 54,
+      "asksCountedFromPapers": 54,
+      "changedCards": 3,
+      "newCards": 0,
+      "checksPassed": 4440
+    },
+    {
+      "year": 2015,
+      "level": "hl",
+      "asksCarded": 44,
+      "asksCountedFromPapers": 44,
+      "changedCards": 2,
+      "newCards": 0,
+      "checksPassed": 4444
+    },
+    {
+      "year": 2014,
+      "level": "ol",
+      "asksCarded": 50,
+      "asksCountedFromPapers": 50,
+      "changedCards": 4,
+      "newCards": 0,
+      "checksPassed": 4441
+    }
+  ],
+  "submittedPendingMainPullRequest": {
+    "number": 446,
+    "head": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+    "state": "ready; not merged when batch seven started"
   }
 }
