@@ -16,8 +16,10 @@
  *                      recently saved first; one starts a practice of them with it first
  *   search             from the bar: topics across every strand
  *
- * A subject with one unit (Mathematics, Geography, Politics and Society) has no
- * strands: its topics sit under one row, "All 27 topics". On a laptop (1024px and
+ * A subject with one unit (Geography, Politics and Society, Foundation Mathematics) has
+ * no strands: its topics sit under one row, "All 10 topics". Higher and Ordinary
+ * Mathematics have two rows, Paper 1 and Paper 2, each topic under the paper that
+ * printed its questions (curriculumMenu.ts). On a laptop (1024px and
  * wider) the home's strands sit at the right, and a strand's topics sit at the
  * left with the chosen topic at the right (today's laptop bones). The one Back
  * (the Launchpad's bar) steps back through these pages, to where the student was.
@@ -125,7 +127,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
     const grouped = new Map<string, SecCard[]>();
     for (const card of cards) for (const id of menuTopicIds(card, menu)) { const list = grouped.get(id) ?? []; list.push(card); grouped.set(id, list); }
     return grouped;
-  }, [cards, menu.spec]);
+  }, [cards, menu]);
   const memories = state.cards;
   const allTopics = useMemo(() => strands.flatMap((strand, strandIndex) => strand.topics.map((topic, topicIndex) => ({ ...topic, strand, strandIndex, topicIndex }))), [strands]);
   const topicStats = useMemo(() => new Map(allTopics.map(topic => {
@@ -311,7 +313,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
     const queue = list.length ? queueFor(topic.id) : [];
     const sizes = [...new Set([3, 6, 12].map(n => Math.min(n, list.length)))];
     const Heading = headingLevel;
-    const label = `${strands.length > 1 ? topic.strand.label || `Strand ${topic.strandIndex + 1}` : unitTitle(topic.strand.title)} · ${topicNumber(topic)}`;
+    const label = `${topic.strand.paper ? topic.strand.title : strands.length > 1 ? topic.strand.label || `Strand ${topic.strandIndex + 1}` : unitTitle(topic.strand.title)} · ${topicNumber(topic)}`;
     const sections = [...list.reduce((map, card) => map.set(card.section, (map.get(card.section) ?? 0) + 1), new Map<string, number>())]
       .sort((a, b) => a[0].localeCompare(b[0], undefined, { numeric: true }));
     const span = bankYears ? bankYears.to - bankYears.from + 1 : 0;
@@ -375,7 +377,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
         {settled && (recent.length > 0 || savedCards.length > 0) && <section className="mb-sec" aria-labelledby="mb-recent">
           <div className="mb-sec-head"><h2 id="mb-recent" className="t-heading">Jump back in</h2></div>
           <List label="Jump back in">{recent.map(topic => { const s = statsOf(topic.id); return (
-            <Row key={topic.id} title={topic.title} meta={`${whenWords(s.last, now_)} · ${s.tried} of ${s.count} tried`} onPress={() => openTopic(topic.id)} />
+            <Row key={topic.id} title={topic.title} meta={`${topic.strand.paper ? `${topic.strand.title} · ` : ''}${whenWords(s.last, now_)} · ${s.tried} of ${s.count} tried`} onPress={() => openTopic(topic.id)} />
           ); })}
             {/* Saved questions (the boards): the bookmark at the left; not shown when nothing is saved. */}
             {savedCards.length > 0 && <Row key="saved" icon={<Bookmark />} title="Saved questions" meta={`${savedCards.length.toLocaleString()} you marked to come back to`} onPress={() => push({ at: 'saved' })} />}

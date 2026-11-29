@@ -22,18 +22,18 @@ import SessionScreen from '../components/MarkBank/SessionScreen';
 afterEach(cleanup);
 const NOW = Date.UTC(2026, 10, 27, 12);
 let biology: SecCard[] = [];
-let maths: SecCard[] = [];
+let mathsFoundation: SecCard[] = [];
 beforeAll(async () => {
   await Promise.all([loadAtlasModel('biology'), loadAtlasModel('maths')]);
   biology = (await loadCards('biology', 'higher')).filter(card => !card.audioMaterial);
-  maths = (await loadCards('maths', 'higher')).filter(card => !card.audioMaterial);
+  mathsFoundation = (await loadCards('maths', 'foundation')).filter(card => !card.audioMaterial);
 }, 60000);
 
-function library(subjectId: string, cards: SecCard[], options: { state?: DeckState; pages?: LibraryPage[] } = {}) {
+function library(subjectId: string, cards: SecCard[], options: { state?: DeckState; pages?: LibraryPage[]; level?: 'higher' | 'foundation' } = {}) {
   const onStart = vi.fn();
   const onPagesChange = vi.fn();
   const props = {
-    subjectId, level: 'higher' as const, cards, state: options.state ?? { v: 1, cards: {}, updatedAt: 0 }, now: () => NOW,
+    subjectId, level: options.level ?? 'higher' as const, cards, state: options.state ?? { v: 1, cards: {}, updatedAt: 0 }, now: () => NOW,
     chooseSubject: vi.fn(), chooseLevel: vi.fn(), canSelectSubject: () => true, onStart, busy: false, ready: true,
     loading: false, error: false, onRetry: vi.fn(), online: true,
   };
@@ -66,8 +66,10 @@ describe('the subject home', () => {
   });
 
   it('puts a subject with no strands under one row, with the real count of its topics', () => {
-    library('maths', maths);
-    const menu = markBankCurriculumMenu('maths', 'higher', undefined, maths);
+    // Area 11 (piece 11): Higher Maths now has two rows, Paper 1 and Paper 2 (test/mathsPapers.test.tsx);
+    // Foundation Maths, one paper since 2015, is the subject with one row.
+    library('maths', mathsFoundation, { level: 'foundation' });
+    const menu = markBankCurriculumMenu('maths', 'foundation', undefined, mathsFoundation);
     expect(menu.strands).toHaveLength(1);
     const count = menu.strands[0].topics.length;
     const row = within(screen.getByRole('list', { name: 'All topics' })).getByRole('button');
