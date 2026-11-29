@@ -70,7 +70,7 @@
 .nsu-your-setup .ys-points > div { display: flex; flex-direction: column-reverse; align-items: center; gap: 6px; }
 .nsu-your-setup .ys-points dt { font-size: 13px; line-height: 18px; color: var(--ink-muted); }
 .nsu-your-setup .ys-points dd { margin: 0; font-size: 40px; line-height: 40px; letter-spacing: -.055em; font-variant-numeric: tabular-nums; color: var(--ink-primary); }
-.nsu-your-setup .ys-points-goal dd { color: var(--accent-text); }
+.nsu-your-setup .ys-points-goal dd { color: var(--ink-primary); } /* no points figure is orange (29 Nov 2026) */
 .nsu-your-setup .ys-points p { grid-column: 1 / -1; margin: 0; font-size: 13px; line-height: 18px; color: var(--ink-muted); }
 
 /* The study week: one mark per day, ink for a study day, a thin line for a rest day. */

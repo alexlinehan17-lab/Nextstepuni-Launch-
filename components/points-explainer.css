@@ -12,6 +12,7 @@
 .jp-sheet-rates dt .t-row { font-size: 16px; line-height: 21px; }
 .jp-sheet-rates dd { display: grid; grid-template-columns: auto 22px; align-items: baseline; column-gap: var(--space-1); }
 .jp-sheet-amount { color: var(--ink-primary); font-size: 30px; line-height: 32px; letter-spacing: -0.055em; font-variant-numeric: lining-nums tabular-nums; text-align: right; }
-.jp-sheet-amount--live { color: var(--accent-text); }
+/* No points figure is orange (owner, 29 Nov 2026: "Change the study room orange jp to black"). */
+.jp-sheet-amount--live { color: var(--ink-primary); }
 .jp-sheet-varies { color: var(--ink-primary); font-size: 21px; line-height: 26px; letter-spacing: -0.03em; text-align: right; }
 .jp-sheet-unit { color: var(--ink-muted); font-size: 13px; line-height: 18px; }
