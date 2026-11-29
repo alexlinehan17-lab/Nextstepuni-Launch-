@@ -934,18 +934,7 @@
             0,
             1
           ],
-          "contextNote": "Practice scope: three distinct challenges, one mark each. Keep the same chosen challenges for the following solutions ask. THREE distinct challenges 1 each plus THREE matching descriptions of how they can be overcome 1 each. Keep each solution linked to its challenge. Full original 10-model challenge pool: Funding/sponsorship/donations - to enable the organisation to set up/offer a service/cover running costs | Lack of volunteers/staff/having suitable volunteers at the times you want. Hiring qualified skilled/ hardworking committed staff/properly qualified | Retaining volunteers/volunteers with lack of time/aging volunteers | Lack of Confidentiality/GDPR issues/volunteers with access to sensitive material | Bad publicity/controversy over salaries and payments/attitude of locals/getting the backing of the community so that they do not object to the organisations/attitudes of people to corruption in voluntary organisations | Legal issues – Garda vetting/ health and safety/start-up of the organisations/planning/ownership/obtaining suitable permits/compliance with regulations. | Assigning roles - who is responsible for the setup/roles, define who does what/deciding what people need to do. Lack of skills/expertise needed to manage or run the organisation | Marketing their service/product – finding clients, volunteers, creating awareness of the organisation | Dealing with competitors – dealing with competing voluntary organisations | Finding a suitable location. The scheme prints no completed solution examples; none is invented.",
-          "parts": [
-            {
-              "id": "component-1",
-              "verbatim": "challenge",
-              "marks": 1,
-              "permittedMarks": [
-                0,
-                1
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: three distinct challenges, one mark each. Keep the same chosen challenges for the following solutions ask. THREE distinct challenges 1 each plus THREE matching descriptions of how they can be overcome 1 each. Keep each solution linked to its challenge. Full original 10-model challenge pool: Funding/sponsorship/donations - to enable the organisation to set up/offer a service/cover running costs | Lack of volunteers/staff/having suitable volunteers at the times you want. Hiring qualified skilled/ hardworking committed staff/properly qualified | Retaining volunteers/volunteers with lack of time/aging volunteers | Lack of Confidentiality/GDPR issues/volunteers with access to sensitive material | Bad publicity/controversy over salaries and payments/attitude of locals/getting the backing of the community so that they do not object to the organisations/attitudes of people to corruption in voluntary organisations | Legal issues – Garda vetting/ health and safety/start-up of the organisations/planning/ownership/obtaining suitable permits/compliance with regulations. | Assigning roles - who is responsible for the setup/roles, define who does what/deciding what people need to do. Lack of skills/expertise needed to manage or run the organisation | Marketing their service/product – finding clients, volunteers, creating awareness of the organisation | Dealing with competitors – dealing with competing voluntary organisations | Finding a suitable location. The scheme prints no completed solution examples; none is invented."
         },
         {
           "id": "profile-2",
@@ -956,18 +945,7 @@
             0,
             1
           ],
-          "contextNote": "Practice scope: three distinct challenges, one mark each. Keep the same chosen challenges for the following solutions ask. Use a different challenge.",
-          "parts": [
-            {
-              "id": "component-1",
-              "verbatim": "challenge",
-              "marks": 1,
-              "permittedMarks": [
-                0,
-                1
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: three distinct challenges, one mark each. Keep the same chosen challenges for the following solutions ask. Use a different challenge."
         },
         {
           "id": "profile-3",
@@ -978,18 +956,7 @@
             0,
             1
           ],
-          "contextNote": "Practice scope: three distinct challenges, one mark each. Keep the same chosen challenges for the following solutions ask. Use a different challenge.",
-          "parts": [
-            {
-              "id": "component-1",
-              "verbatim": "challenge",
-              "marks": 1,
-              "permittedMarks": [
-                0,
-                1
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: three distinct challenges, one mark each. Keep the same chosen challenges for the following solutions ask. Use a different challenge."
         }
       ],
       "tariffModel": {

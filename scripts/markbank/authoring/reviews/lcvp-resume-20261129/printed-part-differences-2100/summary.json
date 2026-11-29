@@ -1,0 +1,188 @@
+{
+  "at": "2026-11-29T21:15:33.988717+00:00",
+  "readerPin": "31e23f4694cda09ad7aeca7dffcca42d8e2337c2",
+  "readerPullRequest": 440,
+  "sourceAsks": 905,
+  "printedParts": 820,
+  "all905AsksMatchPrintedParts": true,
+  "everyPrintedPartHasPreparedCard": true,
+  "additionalAsksWithinParts": 95,
+  "additionalPartsInOneCard": 10,
+  "selectedSittings": [
+    {
+      "year": 2010,
+      "sitting": "main",
+      "sourceAsks": 48,
+      "printedParts": 41,
+      "additionalAsksWithinParts": 8,
+      "additionalPartsInOneCard": 1,
+      "multiAskParts": {
+        "Section B Q2(i)": [
+          "lcvp-2010-cl-b2i",
+          "lcvp-2010-cl-b2i-2"
+        ],
+        "Section B Q2(ii)": [
+          "lcvp-2010-cl-b2ii",
+          "lcvp-2010-cl-b2ii-2"
+        ],
+        "Section B Q3(i)": [
+          "lcvp-2010-cl-b3i",
+          "lcvp-2010-cl-b3i-2"
+        ],
+        "Section C Q2(a)": [
+          "lcvp-2010-cl-c2a",
+          "lcvp-2010-cl-c2a-2"
+        ],
+        "Section C Q3(a)": [
+          "lcvp-2010-cl-c3a",
+          "lcvp-2010-cl-c3a-2",
+          "lcvp-2010-cl-c3a-3"
+        ],
+        "Section C Q4(a)": [
+          "lcvp-2010-cl-c4a",
+          "lcvp-2010-cl-c4a-2"
+        ],
+        "Section C Q6(c)": [
+          "lcvp-2010-cl-c6c",
+          "lcvp-2010-cl-c6c-2"
+        ]
+      },
+      "cardsCoveringSeveralParts": [
+        {
+          "cardId": "lcvp-2010-cl-c6d",
+          "sourceAskId": "lcvp:2010:cl:main:C6d",
+          "printedParts": [
+            "Section C Q6(d)(i)",
+            "Section C Q6(d)(ii)"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "sitting": "deferred",
+      "sourceAsks": 48,
+      "printedParts": 47,
+      "additionalAsksWithinParts": 4,
+      "additionalPartsInOneCard": 3,
+      "multiAskParts": {
+        "Section B Q3(i)": [
+          "lcvp-2022-cl-deferred-b3i",
+          "lcvp-2022-cl-deferred-b3i-2"
+        ],
+        "Section C Q4(c)": [
+          "lcvp-2022-cl-deferred-c4c",
+          "lcvp-2022-cl-deferred-c4c-2"
+        ],
+        "Section C Q4(d)": [
+          "lcvp-2022-cl-deferred-c4d",
+          "lcvp-2022-cl-deferred-c4d-2"
+        ],
+        "Section C Q6(c)": [
+          "lcvp-2022-cl-deferred-c6c",
+          "lcvp-2022-cl-deferred-c6c-2"
+        ]
+      },
+      "cardsCoveringSeveralParts": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-b1",
+          "sourceAskId": "lcvp:2022:cl:deferred:B1",
+          "printedParts": [
+            "Section B Q1(i)",
+            "Section B Q1(ii)",
+            "Section B Q1(iii)",
+            "Section B Q1(iv)"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "sitting": "deferred",
+      "sourceAsks": 52,
+      "printedParts": 43,
+      "additionalAsksWithinParts": 9,
+      "additionalPartsInOneCard": 0,
+      "multiAskParts": {
+        "Section B Q2(ii)": [
+          "lcvp-2023-cl-deferred-b2ii",
+          "lcvp-2023-cl-deferred-b2ii-2"
+        ],
+        "Section C Q1(a)": [
+          "lcvp-2023-cl-deferred-c1a",
+          "lcvp-2023-cl-deferred-c1a-2"
+        ],
+        "Section C Q1(d)(ii)": [
+          "lcvp-2023-cl-deferred-c1dii",
+          "lcvp-2023-cl-deferred-c1dii-2"
+        ],
+        "Section C Q2(a)": [
+          "lcvp-2023-cl-deferred-c2a",
+          "lcvp-2023-cl-deferred-c2a-2"
+        ],
+        "Section C Q2(b)": [
+          "lcvp-2023-cl-deferred-c2b",
+          "lcvp-2023-cl-deferred-c2b-2"
+        ],
+        "Section C Q3(b)": [
+          "lcvp-2023-cl-deferred-c3b",
+          "lcvp-2023-cl-deferred-c3b-2"
+        ],
+        "Section C Q4(b)": [
+          "lcvp-2023-cl-deferred-c4b",
+          "lcvp-2023-cl-deferred-c4b-2",
+          "lcvp-2023-cl-deferred-c4b-3"
+        ],
+        "Section C Q6(b)": [
+          "lcvp-2023-cl-deferred-c6b",
+          "lcvp-2023-cl-deferred-c6b-2"
+        ]
+      },
+      "cardsCoveringSeveralParts": []
+    }
+  ],
+  "coverage": {
+    "merged-386-runtime": {
+      "covered": 570,
+      "excluded": 0,
+      "open": 250,
+      "orphans": [],
+      "unparsed": [],
+      "cards": 563
+    },
+    "prepared-905": {
+      "covered": 820,
+      "excluded": 0,
+      "open": 0,
+      "orphans": [],
+      "unparsed": [],
+      "cards": 905
+    }
+  },
+  "pinnedDependencies": [
+    {
+      "path": "scripts/markbank/authoring/econ_legacy_census.py",
+      "sha256": "efbbc36af4f39f371fc1ec58d0955c29888304fdadec534f7dad3b50c4236d0a"
+    },
+    {
+      "path": "scripts/markbank/authoring/ja_review_refs.py",
+      "sha256": "2441890451c0f326b1832d8270afb35bc93de3063e153d6d9746dcd346f32eb1"
+    },
+    {
+      "path": "scripts/markbank/authoring/paper.py",
+      "sha256": "a1fde8dc6995c77d11e1dc0ce7edcdf0bb79bea4fc596c2c8fbbbadeab8fdd68"
+    },
+    {
+      "path": "scripts/markbank/authoring/strip_pages.py",
+      "sha256": "c4b98734f07ca5a108b3f5af8f5d3907dbb2836da26611a94f1e1b51be8b70a4"
+    }
+  ],
+  "applicationChanged": false,
+  "scope": "#440 reader on saved original PDFs and captured runtime/prepared inputs. #440 is not yet merged. Source-wording, scoring and headings are separate.",
+  "capturedRuntimeProvenance": {
+    "currentMainObserved": "de3be12d6a49f7df93f31ecc19ecfd30c554e5e7",
+    "runtimeFile": "components/MarkBank/cards/lcvp/common.ts",
+    "sha256": "ab71baa3ff028729d99420b4e859a6083fde98b1da21d4315577d2c7e27ca460",
+    "byteIdenticalToCapturedMerged386": true
+  }
+}

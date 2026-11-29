@@ -1845,18 +1845,7 @@
             0,
             1
           ],
-          "contextNote": "Response 4 of 4. The scheme gives 3 @ 2m (1 + 1), plus 1 @ 1m. Four distinct responses; no uniform mark allocation is inferred. Complete original guidance: Employers should make sure that students receive proper training e.g. Health and Safety information/good induction at the start of the job. | A clearly defined job description should be provided,including start and finish times, dress code, lunch arrangements etc. | They should provide a variety of tasks to broaden the experience. Not given boring non meaningful work. Kept busy/not over worked. | There should be a mentor assigned to the student who will look after them and answer any questions/provide feedback. | Treat the student as a full time employee as far as possible. Not ignored, discriminated against. | Provide information on a career path.",
-          "parts": [
-            {
-              "id": "component-1",
-              "verbatim": "1m",
-              "marks": 1,
-              "permittedMarks": [
-                0,
-                1
-              ]
-            }
-          ]
+          "contextNote": "Response 4 of 4. The scheme gives 3 @ 2m (1 + 1), plus 1 @ 1m. Four distinct responses; no uniform mark allocation is inferred. Complete original guidance: Employers should make sure that students receive proper training e.g. Health and Safety information/good induction at the start of the job. | A clearly defined job description should be provided,including start and finish times, dress code, lunch arrangements etc. | They should provide a variety of tasks to broaden the experience. Not given boring non meaningful work. Kept busy/not over worked. | There should be a mentor assigned to the student who will look after them and answer any questions/provide feedback. | Treat the student as a full time employee as far as possible. Not ignored, discriminated against. | Provide information on a career path."
         }
       ],
       "tariffModel": {

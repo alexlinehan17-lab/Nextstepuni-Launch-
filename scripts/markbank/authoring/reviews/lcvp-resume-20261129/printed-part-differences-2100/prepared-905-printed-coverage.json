@@ -1,0 +1,188 @@
+{
+  "subject": "lcvp",
+  "mode": "sections",
+  "cards": 905,
+  "leaves": 820,
+  "covered": 820,
+  "excluded": 0,
+  "open": 0,
+  "coveragePct": 100.0,
+  "orphans": [],
+  "unparsed": [],
+  "staleExclusions": [],
+  "papers": [
+    {
+      "year": 2010,
+      "level": "cl",
+      "paper": null,
+      "leaves": 41,
+      "covered": 41,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2011,
+      "level": "cl",
+      "paper": null,
+      "leaves": 39,
+      "covered": 39,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2012,
+      "level": "cl",
+      "paper": null,
+      "leaves": 42,
+      "covered": 42,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2013,
+      "level": "cl",
+      "paper": null,
+      "leaves": 38,
+      "covered": 38,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2014,
+      "level": "cl",
+      "paper": null,
+      "leaves": 39,
+      "covered": 39,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2015,
+      "level": "cl",
+      "paper": null,
+      "leaves": 43,
+      "covered": 43,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2016,
+      "level": "cl",
+      "paper": null,
+      "leaves": 40,
+      "covered": 40,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2017,
+      "level": "cl",
+      "paper": null,
+      "leaves": 38,
+      "covered": 38,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2018,
+      "level": "cl",
+      "paper": null,
+      "leaves": 43,
+      "covered": 43,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2019,
+      "level": "cl",
+      "paper": null,
+      "leaves": 45,
+      "covered": 45,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2020,
+      "level": "cl",
+      "paper": null,
+      "leaves": 46,
+      "covered": 46,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2021,
+      "level": "cl",
+      "paper": null,
+      "leaves": 49,
+      "covered": 49,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2022,
+      "level": "cl",
+      "paper": "Deferred",
+      "leaves": 47,
+      "covered": 47,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2022,
+      "level": "cl",
+      "paper": null,
+      "leaves": 46,
+      "covered": 46,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2023,
+      "level": "cl",
+      "paper": "Deferred",
+      "leaves": 43,
+      "covered": 43,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2023,
+      "level": "cl",
+      "paper": null,
+      "leaves": 43,
+      "covered": 43,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2024,
+      "level": "cl",
+      "paper": null,
+      "leaves": 47,
+      "covered": 47,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2025,
+      "level": "cl",
+      "paper": null,
+      "leaves": 46,
+      "covered": 46,
+      "excluded": 0,
+      "open": []
+    },
+    {
+      "year": 2026,
+      "level": "cl",
+      "paper": null,
+      "leaves": 45,
+      "covered": 45,
+      "excluded": 0,
+      "open": []
+    }
+  ],
+  "censusFlags": 0,
+  "unreadPapers": []
+}

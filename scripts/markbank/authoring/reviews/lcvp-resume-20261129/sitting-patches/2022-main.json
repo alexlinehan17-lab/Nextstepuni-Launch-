@@ -776,19 +776,7 @@
             1,
             2
           ],
-          "contextNote": "Practice scope: Three challenges. Three challenges at two marks each, printed 1+1. Use the same three chosen challenges across both asks. Full original paired examples and open local alternative: Lack of affordable housing/homelessness - discussion with council/politicians to plan for this. | Availability of jobs - attract in new employers so that jobs can be created. Work with local colleges or SOLAS to provide training so that locals have the skills for new jobs or due to high employment rates it may be hard to fill certain positions in workplaces. Allow asylum seekers the opportunity to work. | Transport/infrastructure - locals can go to council to raise concerns and lobby for improved road network. | School places - locals should plan in advance so that there are schools for the primary & second level population. Approach department for new schools or extensions to existing schools. | Environmental issues – Pollution/area specific solutions/voluntary groups/available funding/ car charging points. | Lack of facilities – Garda station/post office/childcare/youth clubs/playground – politicians/ local authorities/available funding/premises/land. | Vandalism/drug addiction/alcoholism - community groups/surveillance cameras/available funding. | Any local point relevant to their local area.",
-          "parts": [
-            {
-              "id": "component-1",
-              "verbatim": "Challenge",
-              "marks": 2,
-              "permittedMarks": [
-                0,
-                1,
-                2
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: Three challenges. Three challenges at two marks each, printed 1+1. Use the same three chosen challenges across both asks. Full original paired examples and open local alternative: Lack of affordable housing/homelessness - discussion with council/politicians to plan for this. | Availability of jobs - attract in new employers so that jobs can be created. Work with local colleges or SOLAS to provide training so that locals have the skills for new jobs or due to high employment rates it may be hard to fill certain positions in workplaces. Allow asylum seekers the opportunity to work. | Transport/infrastructure - locals can go to council to raise concerns and lobby for improved road network. | School places - locals should plan in advance so that there are schools for the primary & second level population. Approach department for new schools or extensions to existing schools. | Environmental issues – Pollution/area specific solutions/voluntary groups/available funding/ car charging points. | Lack of facilities – Garda station/post office/childcare/youth clubs/playground – politicians/ local authorities/available funding/premises/land. | Vandalism/drug addiction/alcoholism - community groups/surveillance cameras/available funding. | Any local point relevant to their local area."
         },
         {
           "id": "profile-2",
@@ -800,19 +788,7 @@
             1,
             2
           ],
-          "contextNote": "Practice scope: Three challenges. Three challenges at two marks each, printed 1+1. Use the same three chosen challenges across both asks. ",
-          "parts": [
-            {
-              "id": "component-1",
-              "verbatim": "Challenge",
-              "marks": 2,
-              "permittedMarks": [
-                0,
-                1,
-                2
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: Three challenges. Three challenges at two marks each, printed 1+1. Use the same three chosen challenges across both asks. "
         },
         {
           "id": "profile-3",
@@ -824,19 +800,7 @@
             1,
             2
           ],
-          "contextNote": "Practice scope: Three challenges. Three challenges at two marks each, printed 1+1. Use the same three chosen challenges across both asks. ",
-          "parts": [
-            {
-              "id": "component-1",
-              "verbatim": "Challenge",
-              "marks": 2,
-              "permittedMarks": [
-                0,
-                1,
-                2
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: Three challenges. Three challenges at two marks each, printed 1+1. Use the same three chosen challenges across both asks. "
         }
       ],
       "tariffModel": {
@@ -878,18 +842,7 @@
             0,
             1
           ],
-          "contextNote": "Practice scope: Ways to overcome the same challenges. One way for each of the same three challenges, one mark each. Use the same three chosen challenges across both asks. Full original paired examples and open local alternative: Lack of affordable housing/homelessness - discussion with council/politicians to plan for this. | Availability of jobs - attract in new employers so that jobs can be created. Work with local colleges or SOLAS to provide training so that locals have the skills for new jobs or due to high employment rates it may be hard to fill certain positions in workplaces. Allow asylum seekers the opportunity to work. | Transport/infrastructure - locals can go to council to raise concerns and lobby for improved road network. | School places - locals should plan in advance so that there are schools for the primary & second level population. Approach department for new schools or extensions to existing schools. | Environmental issues – Pollution/area specific solutions/voluntary groups/available funding/ car charging points. | Lack of facilities – Garda station/post office/childcare/youth clubs/playground – politicians/ local authorities/available funding/premises/land. | Vandalism/drug addiction/alcoholism - community groups/surveillance cameras/available funding. | Any local point relevant to their local area.",
-          "parts": [
-            {
-              "id": "component-2",
-              "verbatim": "way to overcome",
-              "marks": 1,
-              "permittedMarks": [
-                0,
-                1
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: Ways to overcome the same challenges. One way for each of the same three challenges, one mark each. Use the same three chosen challenges across both asks. Full original paired examples and open local alternative: Lack of affordable housing/homelessness - discussion with council/politicians to plan for this. | Availability of jobs - attract in new employers so that jobs can be created. Work with local colleges or SOLAS to provide training so that locals have the skills for new jobs or due to high employment rates it may be hard to fill certain positions in workplaces. Allow asylum seekers the opportunity to work. | Transport/infrastructure - locals can go to council to raise concerns and lobby for improved road network. | School places - locals should plan in advance so that there are schools for the primary & second level population. Approach department for new schools or extensions to existing schools. | Environmental issues – Pollution/area specific solutions/voluntary groups/available funding/ car charging points. | Lack of facilities – Garda station/post office/childcare/youth clubs/playground – politicians/ local authorities/available funding/premises/land. | Vandalism/drug addiction/alcoholism - community groups/surveillance cameras/available funding. | Any local point relevant to their local area."
         },
         {
           "id": "profile-2",
@@ -900,18 +853,7 @@
             0,
             1
           ],
-          "contextNote": "Practice scope: Ways to overcome the same challenges. One way for each of the same three challenges, one mark each. Use the same three chosen challenges across both asks. ",
-          "parts": [
-            {
-              "id": "component-2",
-              "verbatim": "way to overcome",
-              "marks": 1,
-              "permittedMarks": [
-                0,
-                1
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: Ways to overcome the same challenges. One way for each of the same three challenges, one mark each. Use the same three chosen challenges across both asks. "
         },
         {
           "id": "profile-3",
@@ -922,18 +864,7 @@
             0,
             1
           ],
-          "contextNote": "Practice scope: Ways to overcome the same challenges. One way for each of the same three challenges, one mark each. Use the same three chosen challenges across both asks. ",
-          "parts": [
-            {
-              "id": "component-2",
-              "verbatim": "way to overcome",
-              "marks": 1,
-              "permittedMarks": [
-                0,
-                1
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: Ways to overcome the same challenges. One way for each of the same three challenges, one mark each. Use the same three chosen challenges across both asks. "
         }
       ],
       "tariffModel": {

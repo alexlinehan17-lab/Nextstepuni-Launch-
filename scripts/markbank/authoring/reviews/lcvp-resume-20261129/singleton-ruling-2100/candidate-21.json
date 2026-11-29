@@ -1,0 +1,1560 @@
+[
+  {
+    "id": "lcvp-2018-cl-c1c",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "c1c",
+    "level": "common",
+    "year": 2018,
+    "section": "C",
+    "questionRef": "2018 CL Section C Q1(c) — Two agencies",
+    "questionText": "Identify two agencies which provide support for business start‐ups.",
+    "stem": "Enterprise is essential for growth in the economy.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Name of agency",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Two agencies. Two agency names at one mark each. Keep the same two chosen agencies and their matching support across both asks. All twelve original agency profiles, including names without support models: Local Enterprise Office/LEO/CEB Mentoring services Gives advice Start your own business course/training Grants for feasibility studies Capital grants for equipment | Enterprise Ireland Offers grants Gives advice on export markets Networking Mentoring services | Local Area Partnerships companies/APC’s Grants Advice for new business in certain urban/rural/certain types of business Provide premises Workshops/training | ETB’s/SOLAS/FAS Provide training in certain areas Work with local colleges providing courses Employers can advertise jobs in their offices | Leader Plus | Teagasc | Udaras Na Gaeltacha | Failte Ireland | IDA Ireland | Intertrade Ireland | Bord Bia | Glas"
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Name of agency",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Two agencies. Two agency names at one mark each. Keep the same two chosen agencies and their matching support across both asks. "
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Name of agency 2@1m | Type of support 2@3m(1+1+1)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        17
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2018-cl-c1c-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "c1c-r7-part-2",
+    "level": "common",
+    "year": 2018,
+    "section": "C",
+    "questionRef": "2018 CL Section C Q1(c) — Support from those agencies",
+    "questionText": "Outline the type of support offered by each of these agencies.",
+    "stem": "Enterprise is essential for growth in the economy.\n\nIdentify two agencies which provide support for business start‐ups. Outline the type of support offered by each of these agencies.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Type of support",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "contextNote": "Practice scope: Support from those agencies. Two support accounts at three marks each, 1+1+1. Keep the same two chosen agencies and their matching support across both asks. All twelve original agency profiles, including names without support models: Local Enterprise Office/LEO/CEB Mentoring services Gives advice Start your own business course/training Grants for feasibility studies Capital grants for equipment | Enterprise Ireland Offers grants Gives advice on export markets Networking Mentoring services | Local Area Partnerships companies/APC’s Grants Advice for new business in certain urban/rural/certain types of business Provide premises Workshops/training | ETB’s/SOLAS/FAS Provide training in certain areas Work with local colleges providing courses Employers can advertise jobs in their offices | Leader Plus | Teagasc | Udaras Na Gaeltacha | Failte Ireland | IDA Ireland | Intertrade Ireland | Bord Bia | Glas"
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Type of support",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "contextNote": "Practice scope: Support from those agencies. Two support accounts at three marks each, 1+1+1. Keep the same two chosen agencies and their matching support across both asks. "
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: The scheme lists Leader Plus, Teagasc, Udaras Na Gaeltacha, Failte Ireland, IDA Ireland, Intertrade Ireland, Bord Bia and Glas (agencies5–12) but supplies no support models for them. Scope the fixed notice to their support while retaining all models for agencies1–4. The existing printed criteria carry the marks; this notice adds no marks."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Name of agency 2@1m | Type of support 2@3m(1+1+1)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        17
+      ],
+      "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2019-cl-c5d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-2",
+    "conceptId": "c5d",
+    "level": "common",
+    "year": 2019,
+    "section": "C",
+    "questionRef": "2019 CL Section C Q5(d) — Three challenges",
+    "questionText": "Name three challenges facing voluntary organisations.",
+    "stem": "Voluntary organisations play a valuable role in our society.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "challenge",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: three distinct challenges, one mark each. Keep the same chosen challenges for the following solutions ask. THREE distinct challenges 1 each plus THREE matching descriptions of how they can be overcome 1 each. Keep each solution linked to its challenge. Full original 10-model challenge pool: Funding/sponsorship/donations - to enable the organisation to set up/offer a service/cover running costs | Lack of volunteers/staff/having suitable volunteers at the times you want. Hiring qualified skilled/ hardworking committed staff/properly qualified | Retaining volunteers/volunteers with lack of time/aging volunteers | Lack of Confidentiality/GDPR issues/volunteers with access to sensitive material | Bad publicity/controversy over salaries and payments/attitude of locals/getting the backing of the community so that they do not object to the organisations/attitudes of people to corruption in voluntary organisations | Legal issues – Garda vetting/ health and safety/start-up of the organisations/planning/ownership/obtaining suitable permits/compliance with regulations. | Assigning roles - who is responsible for the setup/roles, define who does what/deciding what people need to do. Lack of skills/expertise needed to manage or run the organisation | Marketing their service/product – finding clients, volunteers, creating awareness of the organisation | Dealing with competitors – dealing with competing voluntary organisations | Finding a suitable location. The scheme prints no completed solution examples; none is invented."
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "challenge",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: three distinct challenges, one mark each. Keep the same chosen challenges for the following solutions ask. Use a different challenge."
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "challenge",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: three distinct challenges, one mark each. Keep the same chosen challenges for the following solutions ask. Use a different challenge."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Three valid challenges | 3 x 1 mark | Three valid descriptions relevant to the challenges identified"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        30
+      ],
+      "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2022-cl-c5d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-4",
+    "conceptId": "challenges-might-local-area-face-over",
+    "level": "common",
+    "year": 2022,
+    "section": "C",
+    "questionRef": "2022 CL Section C Q5(d) — Three challenges",
+    "questionText": "What challenges might your local area face over the next five years?",
+    "stem": "Learning about your local area.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Challenge",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Three challenges. Three challenges at two marks each, printed 1+1. Use the same three chosen challenges across both asks. Full original paired examples and open local alternative: Lack of affordable housing/homelessness - discussion with council/politicians to plan for this. | Availability of jobs - attract in new employers so that jobs can be created. Work with local colleges or SOLAS to provide training so that locals have the skills for new jobs or due to high employment rates it may be hard to fill certain positions in workplaces. Allow asylum seekers the opportunity to work. | Transport/infrastructure - locals can go to council to raise concerns and lobby for improved road network. | School places - locals should plan in advance so that there are schools for the primary & second level population. Approach department for new schools or extensions to existing schools. | Environmental issues – Pollution/area specific solutions/voluntary groups/available funding/ car charging points. | Lack of facilities – Garda station/post office/childcare/youth clubs/playground – politicians/ local authorities/available funding/premises/land. | Vandalism/drug addiction/alcoholism - community groups/surveillance cameras/available funding. | Any local point relevant to their local area."
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Challenge",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Three challenges. Three challenges at two marks each, printed 1+1. Use the same three chosen challenges across both asks. "
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "Challenge",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: Three challenges. Three challenges at two marks each, printed 1+1. Use the same three chosen challenges across both asks. "
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "3 x 3 marks (1+1+1) | Challenge (1+1) way to overcome (1m)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        32
+      ],
+      "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2022-cl-c5d-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-4",
+    "conceptId": "challenges-might-local-area-face-over-r7-part-2",
+    "level": "common",
+    "year": 2022,
+    "section": "C",
+    "questionRef": "2022 CL Section C Q5(d) — Ways to overcome the same challenges",
+    "questionText": "How might these be overcome?",
+    "stem": "Learning about your local area.\n\nWhat challenges might your local area face over the next five years?",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "way to overcome",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Ways to overcome the same challenges. One way for each of the same three challenges, one mark each. Use the same three chosen challenges across both asks. Full original paired examples and open local alternative: Lack of affordable housing/homelessness - discussion with council/politicians to plan for this. | Availability of jobs - attract in new employers so that jobs can be created. Work with local colleges or SOLAS to provide training so that locals have the skills for new jobs or due to high employment rates it may be hard to fill certain positions in workplaces. Allow asylum seekers the opportunity to work. | Transport/infrastructure - locals can go to council to raise concerns and lobby for improved road network. | School places - locals should plan in advance so that there are schools for the primary & second level population. Approach department for new schools or extensions to existing schools. | Environmental issues – Pollution/area specific solutions/voluntary groups/available funding/ car charging points. | Lack of facilities – Garda station/post office/childcare/youth clubs/playground – politicians/ local authorities/available funding/premises/land. | Vandalism/drug addiction/alcoholism - community groups/surveillance cameras/available funding. | Any local point relevant to their local area."
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "way to overcome",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Ways to overcome the same challenges. One way for each of the same three challenges, one mark each. Use the same three chosen challenges across both asks. "
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "way to overcome",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Ways to overcome the same challenges. One way for each of the same three challenges, one mark each. Use the same three chosen challenges across both asks. "
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "3 x 3 marks (1+1+1) | Challenge (1+1) way to overcome (1m)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        32
+      ],
+      "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2023-cl-b3i",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "different-types-research-may-have-been",
+    "level": "common",
+    "year": 2023,
+    "section": "B",
+    "questionRef": "2023 CL Section B Q3(i) — Two research types",
+    "questionText": "Identify two different types of research that may have been used by the Community Development Committee and give an example of each. Give an advantage of each method.",
+    "stem": "Ballyfert Ballyfert is a small, picturesque town with a population of approximately 1,200 people. It is situated on the popular Wild Atlantic Way tourist route and it is very dependent on its tourism trade. In recent years it has suffered from rural depopulation. A large number of young people have left to attend third level education in other parts of the country. Upon graduation they have moved to big cities to secure employment and have not returned to live in Ballyfert. The town is now hosting 320 refugees and the local people have extended a very warm welcome to them. The local community held a family festival to help increase visitors to the local area and integrate the refugees. One of the main events at the festival was an open‐air market, where local producers showcased their produce and the refugees performed cookery demonstrations of their country’s cuisine. Locals and tourists sampled the produce on show. The event was a great success. A local Community Development Committee has been in existence for a number of years. They noticed a change in the demographics of Ballyfert. They undertook some research which identified two key areas that needed to be focused on. Firstly, in order to make it more attractive for locals to stay, and to encourage people to relocate to Ballyfert, suitable work spaces would have to be available. The committee is aware that future trends in the workplace include more employees working remotely and support for new innovations. The Covid‐19 pandemic has shown the benefits of remote working and having a better work life balance. Secondly, the research also found that to support the integration of the refugees in the local community, a number of initiatives needed to be set up. Suggestions made included English language classes, Start Your Own Business programmes and also clothing and toy appeals. The Community Development Committee must plan continuously so that they can capitalise on their findings. To do this, they requested advice from the Western Development Commission on different types of remote working facilities and Innovation Centres. They were informed that there are numerous options available, for which suitable vacant properties have been identified. It also learned that one of the key areas to the success of the plan is broadband provision. The committee is relieved that Ballyfert has recently benefitted from the National Broadband Plan and the town now has access to high‐speed broadband. The Community Development Committee had a lot of work to do to put their plan into action, all suggestions made are now up and running. A public meeting was called by the chairperson to outline the plans to the community and everyone was invited to become involved. The Community Development Committee plan has now been in operation for six months. A recent evaluation of the plan showed that Ballyfert’s population is growing, bringing back life, activity, enterprise and innovation to the town. The capacity of the community is increasing, leading it to be more sustainable in the long term.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "research-1",
+        "kind": "criterion",
+        "verbatim": "Primary/Field",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Two research types. Two types at one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Primary/Field. Complete original example pool: Survey/questionnaire | Face to face interviews | Focus groups | Suggestion boxes | Visit to other locations/observation | Telephone interviews | Postal surveys. The source gives no completed model advantage; none is invented."
+      },
+      {
+        "id": "research-2",
+        "kind": "criterion",
+        "verbatim": "Secondary/Desk",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Two research types. Two types at one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Secondary/Desk. Complete original example pool: Publications/census | Internet | Case studies | Press releases etc.. The source gives no completed model advantage; none is invented."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "2 x 3 mark (1+1+1) | 1m for type | 1m for example | 1m for advantage | Any relevant advantage – no repetition"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Ballyfert — complete case study",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2023-cl-b3i-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "different-types-research-may-have-been-r7-part-2",
+    "level": "common",
+    "year": 2023,
+    "section": "B",
+    "questionRef": "2023 CL Section B Q3(i) — Example of each type",
+    "questionText": "Identify two different types of research that may have been used by the Community Development Committee and give an example of each. Give an advantage of each method.",
+    "stem": "Ballyfert Ballyfert is a small, picturesque town with a population of approximately 1,200 people. It is situated on the popular Wild Atlantic Way tourist route and it is very dependent on its tourism trade. In recent years it has suffered from rural depopulation. A large number of young people have left to attend third level education in other parts of the country. Upon graduation they have moved to big cities to secure employment and have not returned to live in Ballyfert. The town is now hosting 320 refugees and the local people have extended a very warm welcome to them. The local community held a family festival to help increase visitors to the local area and integrate the refugees. One of the main events at the festival was an open‐air market, where local producers showcased their produce and the refugees performed cookery demonstrations of their country’s cuisine. Locals and tourists sampled the produce on show. The event was a great success. A local Community Development Committee has been in existence for a number of years. They noticed a change in the demographics of Ballyfert. They undertook some research which identified two key areas that needed to be focused on. Firstly, in order to make it more attractive for locals to stay, and to encourage people to relocate to Ballyfert, suitable work spaces would have to be available. The committee is aware that future trends in the workplace include more employees working remotely and support for new innovations. The Covid‐19 pandemic has shown the benefits of remote working and having a better work life balance. Secondly, the research also found that to support the integration of the refugees in the local community, a number of initiatives needed to be set up. Suggestions made included English language classes, Start Your Own Business programmes and also clothing and toy appeals. The Community Development Committee must plan continuously so that they can capitalise on their findings. To do this, they requested advice from the Western Development Commission on different types of remote working facilities and Innovation Centres. They were informed that there are numerous options available, for which suitable vacant properties have been identified. It also learned that one of the key areas to the success of the plan is broadband provision. The committee is relieved that Ballyfert has recently benefitted from the National Broadband Plan and the town now has access to high‐speed broadband. The Community Development Committee had a lot of work to do to put their plan into action, all suggestions made are now up and running. A public meeting was called by the chairperson to outline the plans to the community and everyone was invited to become involved. The Community Development Committee plan has now been in operation for six months. A recent evaluation of the plan showed that Ballyfert’s population is growing, bringing back life, activity, enterprise and innovation to the town. The capacity of the community is increasing, leading it to be more sustainable in the long term.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "research-1",
+        "kind": "criterion",
+        "verbatim": "Primary/Field",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Example of each type. One example for each of the same two types, one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Primary/Field. Complete original example pool: Survey/questionnaire | Face to face interviews | Focus groups | Suggestion boxes | Visit to other locations/observation | Telephone interviews | Postal surveys. The source gives no completed model advantage; none is invented."
+      },
+      {
+        "id": "research-2",
+        "kind": "criterion",
+        "verbatim": "Secondary/Desk",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Example of each type. One example for each of the same two types, one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Secondary/Desk. Complete original example pool: Publications/census | Internet | Case studies | Press releases etc.. The source gives no completed model advantage; none is invented."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "2 x 3 mark (1+1+1) | 1m for type | 1m for example | 1m for advantage | Any relevant advantage – no repetition"
+    },
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL SOURCE",
+      "title": "Ballyfert — complete case study",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original question",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2024-cl-c2d-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "methods-could-be-used-evaluate-visit-r7-part-2",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q2(d) — Reasons for each choice",
+    "questionText": "Give one reason for each method chosen.",
+    "stem": "Your Link Modules class is organising a visit in from a business enterprise.\n\nDescribe three methods that could be used to evaluate the visit in.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Reason method chosen",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Reasons for each choice. One reason for each of the same three methods, one mark each. Preserve all seven full models over scheme pages 8–9, including explanations and selection reasons. No repetition of reasons. Keep visit-in stem and same three chosen methods. Complete original guidance: Analyse the success of the activity/were the aims achieved – comparison to the action plan/schedule of time/information received etc. Measure the results against the aims/objectives. This is a good method to choose as it allows you to see clearly if the aims of the activity have been met, discover what we would do differently next time | Group discussion – everyone gets a chance to speak/review of how the team worked/disagreements/how were disputes settled – easy to do/inexpensive/variety of opinions given | Ask teacher/visitor/another adult – can give objective opinion on how they think the event went - This allows the class to practise communication skills If questions are unclear they can be explained It is very easy to organise and carry out There is no cost involved/honest feedback/review of the activity can be received | Survey/Questionnaire – can be given to all parties involved-anonymous/easy to administer/collate results/generally inexpensive/good response rate/objectivity | Compare your performance with other teams/other year groups – will be able to see the similarities and differences. Review teamwork – what teamwork elements worked well/didn’t work well? Did all team members work well as a team? Were all class members aware of their role and function? How were any conflicts handled? | Self-evaluation – students can gain an insight into what was learned/set future goals for improvement/consider what strengths and weaknesses they have – may critique their own future work within a team | Quality of portfolio item written – if you have enough information to complete the portfolio item. This is an easy method to use as class members must produce a report for the Portfolio of Coursework. Reports can be discussed/compared for quality and content"
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Reason method chosen",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Reasons for each choice. One reason for each of the same three methods, one mark each. Preserve all seven full models over scheme pages 8–9, including explanations and selection reasons. No repetition of reasons. Keep visit-in stem and same three chosen methods."
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "Reason method chosen",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Reasons for each choice. One reason for each of the same three methods, one mark each. Preserve all seven full models over scheme pages 8–9, including explanations and selection reasons. No repetition of reasons. Keep visit-in stem and same three chosen methods."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "9 marks 3@3m (1 + 1 + 1) | Method, expansion, and reason method chosen | No repetition of reason allowed"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        21
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c3d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-4",
+    "conceptId": "issues-might-arise-local-communities-these",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q3(d) — Three community issues",
+    "questionText": "Identify three issues that might arise in local communities.",
+    "stem": "My Own Place encourages change for the future.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Challenge/Issue",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Three community issues. Three issues at one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions. Complete original guidance: Challenge/Issue → Way to overcome (Examples) | Housing/homelessness → Discussion with council/politicians | Employment/availability of jobs/lack of workers → Attract new employers to the local areas/work with education partners to provide training to attract certain industries | Transport/Infrastructure → Lobby transport companies/council to provide infrastructure/local link buses | Education/school places → Contact Dept. of Education to increase places | Environment/Litter/pollution → Promote environmental awareness in the local area/voluntary groups/clean ups/electric car charging points | Lack of facilities → Politicians/Local Authority/Funding/Fundraise/Donations | Social issues (vandalism/crime/gangs/addiction) → Community groups /cameras/available funding | Any other relevant point"
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Challenge/Issue",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Three community issues. Three issues at one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions."
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "Challenge/Issue",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Three community issues. Three issues at one mark each. Retain the same three chosen issues with the second part. Preserve the full seven-row issue/ways table and Any other relevant point. The scheme requires two ways per issue, not one way with two invented expansions. Housing shows Discussion with council/politicians. Preserve this wording; do not automatically count the slash as two independent actions."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "9 marks 3@3m (1 + 1 + 1) | Challenge/Issue 1m + 2 ways to overcome 1m, 1m"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        24
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c5c",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "resources-needed-run-apprenticeship-fair-each",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q5(c) — Identify resources for fair",
+    "questionText": "Identify the resources needed to run this Apprenticeship Fair.",
+    "stem": "Your Link Modules class has decided to run an Apprenticeship Fair for the students in your school.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Resource",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Identify resources for fair. Three resources at one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair. Complete original guidance: Exhibitors – businesses/colleges to come into school and students | Staffing – e.g. need teachers involved to help with organising the event e.g. Career Guidance teacher/Caretakers | Materials – exhibitor booths/refreshments/socket points/free merchandise | Facilities – location of the exhibition/right venue | Finance – attendance fee/sponsorship | Internet and ICT - customise an event page/promotion of the fair/set up registration Any relevant statement why the resource is needed for the Apprenticeship Fair"
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Resource",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Identify resources for fair. Three resources at one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair."
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "Resource",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Identify resources for fair. Three resources at one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Identify the Resource = 1m | Why needed = 1m | 6 marks 3@2m (1 + 1) | Any relevant statement why the resource is needed for the Apprenticeship Fair"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        29
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2024-cl-c5c-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-3",
+    "conceptId": "resources-needed-run-apprenticeship-fair-each-r7-part-2",
+    "level": "common",
+    "year": 2024,
+    "section": "C",
+    "questionRef": "2024 CL Section C Q5(c) — Why each is needed",
+    "questionText": "Outline why each resource is needed.",
+    "stem": "Your Link Modules class has decided to run an Apprenticeship Fair for the students in your school.\n\nIdentify the resources needed to run this Apprenticeship Fair.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Why needed",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Why each is needed. One reason for each of the same three resources, one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair. Complete original guidance: Exhibitors – businesses/colleges to come into school and students | Staffing – e.g. need teachers involved to help with organising the event e.g. Career Guidance teacher/Caretakers | Materials – exhibitor booths/refreshments/socket points/free merchandise | Facilities – location of the exhibition/right venue | Finance – attendance fee/sponsorship | Internet and ICT - customise an event page/promotion of the fair/set up registration Any relevant statement why the resource is needed for the Apprenticeship Fair"
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Why needed",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Why each is needed. One reason for each of the same three resources, one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair."
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "Why needed",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: Why each is needed. One reason for each of the same three resources, one mark each. Retain the full Apprenticeship Fair stem and same three resources. Preserve all six resource models and every printed example. Any reason must relate to the Apprenticeship Fair."
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: Options 1 Exhibitors, 3 Materials, 4 Facilities and 5 Finance list people/items/examples without a model explaining why they are needed. Options 2 and 6 do supply purpose clauses. Keep all six and scope the fixed-line notice to absent reasons. The existing printed criteria carry the marks; this notice adds no marks."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Identify the Resource = 1m | Why needed = 1m | 6 marks 3@2m (1 + 1) | Any relevant statement why the resource is needed for the Apprenticeship Fair"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        29
+      ],
+      "attribution": "SEC LCVP Link Modules 2024 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2025-cl-c2d-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "sources-information-used-when-investigating-chosen-2",
+    "level": "common",
+    "year": 2025,
+    "section": "C",
+    "questionRef": "2025 CL Section C Q2(d) — Reasons for choosing those sources",
+    "questionText": "Give a reason for choosing each source.",
+    "stem": "You have been asked to complete an investigation on a career of your choice.\n\nDescribe three sources of information you used when investigating your chosen career.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Reason",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: reasons for choosing those sources. One reason for each of the same three sources; no extra invented models. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists. Complete original scheme guidance, including the matching other task for context: (d) Describe three sources of information you used when investigating your chosen career. Give a reason for choosing each source. 9 marks Source + Description + Reason 3@3m (1+1+1) 1. Career Guidance Teacher: this is where the student will book an appointment to review test results/suitability for career/course options 2. Internet/websites e.g. Careers Portal/Qualifax/CAO/college websites 3. Open Day/Career fairs: organised day to talk to lecturers/students/ attend lectures/get to see facilities/speak to students/lecturers/careers exhibition e.g. His /her options variety of third level institutions in one place 4. Work Experience/shadowing: this is where a student will get to experience the day to day duties involved in the career 5. Interview: talking to someone doing this job allows you to ask questions e.g. salary, advantages and disadvantages of the job 6. College prospectus/brochures/newspaper articles/pamphlets/library 7. Self-assessment/aptitude tests: These are tests students can take to show their abilities/aptitude towards a particular career/highlights personal attributes"
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Reason",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: reasons for choosing those sources. One reason for each of the same three sources; no extra invented models. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists."
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "Reason",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: reasons for choosing those sources. One reason for each of the same three sources; no extra invented models. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists."
+      },
+      {
+        "id": "unprinted-answer",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 0,
+        "unprinted": true,
+        "contextNote": "Notice scope: Reasons for choosing source options 2 and 6. These two entries supply only source names. Retain the functional information printed for the other five entries, which can support a reason (for example direct experience of day-to-day duties); do not invent extra reasons. This notice adds no marks; the original printed criteria remain."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Reason within 3@3m (1+1+1): 3 × 1 = 3"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        21
+      ],
+      "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2025-cl-c4d",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "c4d",
+    "level": "common",
+    "year": 2025,
+    "section": "C",
+    "questionRef": "2025 CL Section C Q4(d) — Describe challenges facing the visited business",
+    "questionText": "Describe the challenges facing this business enterprise and how they can be overcome.",
+    "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Challenge description",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: describe challenges facing the visited business. Three challenge descriptions at one each; number derived explicitly from 9/(1+2). The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed. Complete original scheme guidance, including the matching other task for context: (d) Describe the challenges facing this organisation and how they can be overcome. (9 mark) Challenge description 1m Way(s) to overcome 2m (1+1) 1. Funding cashflow/securing funding/managing debt Proper budgeting/monitor expenses/look at all alternative funding sources/options/develop a repayment schedule/strategy How to over come keeping costs as low as possible/ negotiate with suppliers/negotiate with landlords on rent/negotiate with banks on interest rates/restructure repayments /make workers redundant 2. Staffing retaining staff/finding new staff/filling skills gap in a business How to over come Offer good wages/bonus options/good work environment/partner with universities/colleges/invest in employee training/consider temporary hire of individuals with necessary skills 3. Location May be a located in an area with no parking/poor transport links/poor broadband/too remote How to over come Enhance its online presence, offer delivery, facilities for parking or transport solutions. Flexible work options and low- band width tech can address poor broadband or transport links. Clear communication about access and services option 4. Competition Staying competitive/adapting to a new market How to over come Do market research and analysis/ have a unique product/service/flexible and responsive to customers’ needs Introduce new product lines/diversify/expand into other countries 5. Brexit/ U.S. Tariffs Disrupts trade flow, increasing costs and creating regulatory uncertainty How to over come Diversify into other export markets/source locally where possible 6. Increasing Business Costs It has become more expensive to run a business due to increased cost of raw materials, labour costs, rent electricity costs etc. How to over come Shop around to get cheaper prices Reduce waste in the business by turning off electrical appliances/negotiate with banks to get the best rates/train staff to be more efficient 7. Customer relations Poor communication with customers/slow response times, poor service/ negative feedback or reviews online/complaints How to over come Flexible responsive to customer needs/ know what the customer wants/give clear information about a product/service/address customer inquiries/complaint/ provide good customer service 8. Technology staying current/adopting new technologies How to over come Purchase/upgrade/ invest in new technology equipment/ train staff on new technologies/stay informed"
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Challenge description",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: describe challenges facing the visited business. Three challenge descriptions at one each; number derived explicitly from 9/(1+2). The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed."
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "Challenge description",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: describe challenges facing the visited business. Three challenge descriptions at one each; number derived explicitly from 9/(1+2). The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Challenge description 1m; overall 9 mark with Way(s) to overcome 2m (1+1)"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        27
+      ],
+      "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2025-cl-c4d-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-1",
+    "conceptId": "c4d-2",
+    "level": "common",
+    "year": 2025,
+    "section": "C",
+    "questionRef": "2025 CL Section C Q4(d) — Ways to overcome those challenges",
+    "questionText": "Describe the challenges facing this business enterprise and how they can be overcome.",
+    "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "profile-1",
+        "kind": "criterion",
+        "verbatim": "Way(s) to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: ways to overcome those challenges. Three matching remedies, two marks each (1+1). Keep chosen challenges visible. The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed. Complete original scheme guidance, including the matching other task for context: (d) Describe the challenges facing this organisation and how they can be overcome. (9 mark) Challenge description 1m Way(s) to overcome 2m (1+1) 1. Funding cashflow/securing funding/managing debt Proper budgeting/monitor expenses/look at all alternative funding sources/options/develop a repayment schedule/strategy How to over come keeping costs as low as possible/ negotiate with suppliers/negotiate with landlords on rent/negotiate with banks on interest rates/restructure repayments /make workers redundant 2. Staffing retaining staff/finding new staff/filling skills gap in a business How to over come Offer good wages/bonus options/good work environment/partner with universities/colleges/invest in employee training/consider temporary hire of individuals with necessary skills 3. Location May be a located in an area with no parking/poor transport links/poor broadband/too remote How to over come Enhance its online presence, offer delivery, facilities for parking or transport solutions. Flexible work options and low- band width tech can address poor broadband or transport links. Clear communication about access and services option 4. Competition Staying competitive/adapting to a new market How to over come Do market research and analysis/ have a unique product/service/flexible and responsive to customers’ needs Introduce new product lines/diversify/expand into other countries 5. Brexit/ U.S. Tariffs Disrupts trade flow, increasing costs and creating regulatory uncertainty How to over come Diversify into other export markets/source locally where possible 6. Increasing Business Costs It has become more expensive to run a business due to increased cost of raw materials, labour costs, rent electricity costs etc. How to over come Shop around to get cheaper prices Reduce waste in the business by turning off electrical appliances/negotiate with banks to get the best rates/train staff to be more efficient 7. Customer relations Poor communication with customers/slow response times, poor service/ negative feedback or reviews online/complaints How to over come Flexible responsive to customer needs/ know what the customer wants/give clear information about a product/service/address customer inquiries/complaint/ provide good customer service 8. Technology staying current/adopting new technologies How to over come Purchase/upgrade/ invest in new technology equipment/ train staff on new technologies/stay informed"
+      },
+      {
+        "id": "profile-2",
+        "kind": "criterion",
+        "verbatim": "Way(s) to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: ways to overcome those challenges. Three matching remedies, two marks each (1+1). Keep chosen challenges visible. The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed."
+      },
+      {
+        "id": "profile-3",
+        "kind": "criterion",
+        "verbatim": "Way(s) to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: ways to overcome those challenges. Three matching remedies, two marks each (1+1). Keep chosen challenges visible. The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Way(s) to overcome 2m (1+1); overall 9 mark with Challenge description 1m"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        27
+      ],
+      "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2026-cl-c2c",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-0",
+    "conceptId": "c2c",
+    "level": "common",
+    "year": 2026,
+    "section": "C",
+    "questionRef": "2026 CL Section C Q2(c) — Name three communication barriers",
+    "questionText": "Name three barriers to good communication and describe how they might be overcome.",
+    "stem": "Enterprise Skills.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "barrier-1",
+        "kind": "criterion",
+        "verbatim": "Name of barrier",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: name three communication barriers. Three names at one mark each, one retained choice pool. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule. Complete original scheme guidance, including the matching other task for context: (c) Name three barriers to good communication and describe how they might be overcome. 9 marks 3@3m Name of barrier: 1m Description of how to overcome: 1+1 No repetition of descriptions 1. Language: the person giving the information uses terms that are too technical or difficult for the receiver to understand Overcome: Use simple language that everyone can understand 2. Authority: Too many people may be giving one-person instructions Overcome: Have a clear chain of command so that the receiver knows who is in charge. 11 3. Noise: People cannot hear the message that is being conveyed/interference Overcome: Give the message at a time when the receiver can hear/is not distracted 4. Time: The message may be relayed in a rush/the receiver does not have time to listen/understand/respond to the message Overcome: Ensure that the message is given at a time when it can be given slowly and clearly and received with time to ask question/seek clarification if questions arise 5. Information Overload: A person may be receiving too much information at one time, leading to confusion or communications being missed Overcome: Reduce the number of communications being directed at one time/to one person 6. No Record: Important messages are not given in writing, which may lead to disagreements later over what was relayed Overcome: Always make sure, if important, that written evidence of the message exists to avoid confusion later 7. Emotional state: stress/anger/conflict/lack of confidence/prejudice/doesn’t get on with the person/ not listening/ can affect how messages are sent, received or interpreted Overcome: stay calm and respectful, practice active listening, manage your own emotions, try create a supportive environment where people can express themselves 8. Cultural differences: people have different values, beliefs, body language/ways of expression, which can lead to misunderstandings Overcome: be respectful, open minded, learn about other cultures, avoid assumption and stereotypes / ask for clarification if unsure."
+      },
+      {
+        "id": "barrier-2",
+        "kind": "criterion",
+        "verbatim": "Name of barrier",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: name three communication barriers. Three names at one mark each, one retained choice pool. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule."
+      },
+      {
+        "id": "barrier-3",
+        "kind": "criterion",
+        "verbatim": "Name of barrier",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Practice scope: name three communication barriers. Three names at one mark each, one retained choice pool. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Name of barrier: 1m; 3@3m total"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        20
+      ],
+      "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2026-cl-c2c-2",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-1-0",
+    "conceptId": "c2c-2",
+    "level": "common",
+    "year": 2026,
+    "section": "C",
+    "questionRef": "2026 CL Section C Q2(c) — Describe how those barriers may be overcome",
+    "questionText": "Name three barriers to good communication and describe how they might be overcome.",
+    "stem": "Enterprise Skills.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "barrier-1",
+        "kind": "criterion",
+        "verbatim": "Description of how to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: describe how those barriers may be overcome. Three linked remedy descriptions at two each; No repetition of descriptions. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule. Complete original scheme guidance, including the matching other task for context: (c) Name three barriers to good communication and describe how they might be overcome. 9 marks 3@3m Name of barrier: 1m Description of how to overcome: 1+1 No repetition of descriptions 1. Language: the person giving the information uses terms that are too technical or difficult for the receiver to understand Overcome: Use simple language that everyone can understand 2. Authority: Too many people may be giving one-person instructions Overcome: Have a clear chain of command so that the receiver knows who is in charge. 11 3. Noise: People cannot hear the message that is being conveyed/interference Overcome: Give the message at a time when the receiver can hear/is not distracted 4. Time: The message may be relayed in a rush/the receiver does not have time to listen/understand/respond to the message Overcome: Ensure that the message is given at a time when it can be given slowly and clearly and received with time to ask question/seek clarification if questions arise 5. Information Overload: A person may be receiving too much information at one time, leading to confusion or communications being missed Overcome: Reduce the number of communications being directed at one time/to one person 6. No Record: Important messages are not given in writing, which may lead to disagreements later over what was relayed Overcome: Always make sure, if important, that written evidence of the message exists to avoid confusion later 7. Emotional state: stress/anger/conflict/lack of confidence/prejudice/doesn’t get on with the person/ not listening/ can affect how messages are sent, received or interpreted Overcome: stay calm and respectful, practice active listening, manage your own emotions, try create a supportive environment where people can express themselves 8. Cultural differences: people have different values, beliefs, body language/ways of expression, which can lead to misunderstandings Overcome: be respectful, open minded, learn about other cultures, avoid assumption and stereotypes / ask for clarification if unsure."
+      },
+      {
+        "id": "barrier-2",
+        "kind": "criterion",
+        "verbatim": "Description of how to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: describe how those barriers may be overcome. Three linked remedy descriptions at two each; No repetition of descriptions. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule."
+      },
+      {
+        "id": "barrier-3",
+        "kind": "criterion",
+        "verbatim": "Description of how to overcome",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Practice scope: describe how those barriers may be overcome. Three linked remedy descriptions at two each; No repetition of descriptions. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Description of how to overcome: 1+1; three responses"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        20
+      ],
+      "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  },
+  {
+    "id": "lcvp-2010-cl-a8",
+    "subjectId": "lcvp",
+    "conceptId": "a8-2010-source",
+    "level": "common",
+    "year": 2010,
+    "section": "A",
+    "questionRef": "2010 CL Section A Q8",
+    "questionText": "In Jane’s opinion how are some people responding positively to the downturn in the economy?",
+    "stem": "",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "response-1",
+        "kind": "criterion",
+        "verbatim": "In Jane’s opinion how are some people responding positively to the downturn in the economy?",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "contextNote": "Response 1 of 2. Two distinct statements. The scheme gives one statement four marks (2+2), and the other two or zero. It does not assign a particular printed statement to the higher award. Complete printed support notes and allocation: 1. Some people are opting to start their own businesses/Entrepreneurial activity is strong in Ireland which is good for the economy/will bring on even more business/ some past candidates who used her services are now employing people themselves. 2. Many are using the fact that they are out of a job as a chance to review their own career paths. Two statements 1@ 4m (2 + 2) 1@ 2m (0, 2) Complete original guidance: Some people are opting to start their own businesses/Entrepreneurial activity is strong in Ireland which is good for the economy/will bring on even more business/ some past candidates who used her services are now employing people themselves. | Many are using the fact that they are out of a job as a chance to review their own career paths.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "2m",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "2m",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "response-2",
+        "kind": "criterion",
+        "verbatim": "In Jane’s opinion how are some people responding positively to the downturn in the economy?",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Response 2 of 2. Two distinct statements. The scheme gives one statement four marks (2+2), and the other two or zero. It does not assign a particular printed statement to the higher award. Complete printed support notes and allocation: 1. Some people are opting to start their own businesses/Entrepreneurial activity is strong in Ireland which is good for the economy/will bring on even more business/ some past candidates who used her services are now employing people themselves. 2. Many are using the fact that they are out of a job as a chance to review their own career paths. Two statements 1@ 4m (2 + 2) 1@ 2m (0, 2) Complete original guidance: Some people are opting to start their own businesses/Entrepreneurial activity is strong in Ireland which is good for the economy/will bring on even more business/ some past candidates who used her services are now employing people themselves. | Many are using the fact that they are out of a job as a chance to review their own career paths."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2010 marking scheme allocation."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        7
+      ],
+      "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "topicId": "lcvp-link-modules-1-1",
+    "additionalTopicIds": [
+      "lcvp-link-modules-0-2"
+    ],
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2010 LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/exampapers/2010/LC462CLP031EV.mov",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC462CLP031EV.mov",
+      "secFileid": "LC462CLP031EV.mov",
+      "attribution": "State Examinations Commission — original 2010 Common Level English audiovisual recording.",
+      "presentationNote": "Watch the original sequence with sound before answering. Follow the printed viewing instructions."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original audiovisual instructions",
+        "pages": [
+          2
+        ],
+        "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2010-cl-c3b",
+    "subjectId": "lcvp",
+    "conceptId": "c3b-2010-source",
+    "level": "common",
+    "year": 2010,
+    "section": "C",
+    "questionRef": "2010 CL Section C Q3(b)",
+    "questionText": "Why do you think Gourmet Café want a customer-focused person for this job?",
+    "stem": "A Job Advertisement with questions relating to recruitment. Gourmet Café Vacancy for Deli Assistant We are looking for an enthusiastic, customer-focused, friendly and hardworking person to work in our busy Kilkenny store. We are offering an attractive salary and flexible working hours. Please reply with CV including two referees to mgleeson@gourmetcafe.ie Gourmet Café is an equal opportunities employer.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 5,
+    "rows": [
+      {
+        "id": "response-1",
+        "kind": "criterion",
+        "verbatim": "Why do you think Gourmet Cafe want a customer-focused person for this job?",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Response 1 of 3. Three distinct points: two receive two or zero marks and one receives one mark. Do not assign particular printed points to the higher awards. Complete printed support notes and allocation: 1. The work involves dealing with the public. 2. The worker must be willing to satisfy the demands of the customer in a pleasant way/good public image/good reputation. 3. It is important that the customers feel happy with the service so that they return. 4. Gives the business a competitive edge/boosts sales. 3 points 2 @ 2m (0, 2) 1 @ 1m Complete original guidance: The work involves dealing with the public. | The worker must be willing to satisfy the demands of the customer in a pleasant way/good public image/good reputation. | It is important that the customers feel happy with the service so that they return. | Gives the business a competitive edge/boosts sales."
+      },
+      {
+        "id": "response-2",
+        "kind": "criterion",
+        "verbatim": "Why do you think Gourmet Cafe want a customer-focused person for this job?",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Response 2 of 3. Three distinct points: two receive two or zero marks and one receives one mark. Do not assign particular printed points to the higher awards. Complete printed support notes and allocation: 1. The work involves dealing with the public. 2. The worker must be willing to satisfy the demands of the customer in a pleasant way/good public image/good reputation. 3. It is important that the customers feel happy with the service so that they return. 4. Gives the business a competitive edge/boosts sales. 3 points 2 @ 2m (0, 2) 1 @ 1m Complete original guidance: The work involves dealing with the public. | The worker must be willing to satisfy the demands of the customer in a pleasant way/good public image/good reputation. | It is important that the customers feel happy with the service so that they return. | Gives the business a competitive edge/boosts sales."
+      },
+      {
+        "id": "response-3",
+        "kind": "criterion",
+        "verbatim": "Why do you think Gourmet Cafe want a customer-focused person for this job?",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Response 3 of 3. Three distinct points: two receive two or zero marks and one receives one mark. Do not assign particular printed points to the higher awards. Complete printed support notes and allocation: 1. The work involves dealing with the public. 2. The worker must be willing to satisfy the demands of the customer in a pleasant way/good public image/good reputation. 3. It is important that the customers feel happy with the service so that they return. 4. Gives the business a competitive edge/boosts sales. 3 points 2 @ 2m (0, 2) 1 @ 1m Complete original guidance: The work involves dealing with the public. | The worker must be willing to satisfy the demands of the customer in a pleasant way/good public image/good reputation. | It is important that the customers feel happy with the service so that they return. | Gives the business a competitive edge/boosts sales."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2010 marking scheme allocation."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        21
+      ],
+      "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "topicId": "lcvp-link-modules-1-0",
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-text",
+        "label": "OFFICIAL SOURCE",
+        "title": "Complete Gourmet Café advertisement",
+        "pages": [
+          20
+        ],
+        "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2010-cl-c3d",
+    "subjectId": "lcvp",
+    "conceptId": "c3d-2010-source",
+    "level": "common",
+    "year": 2010,
+    "section": "C",
+    "questionRef": "2010 CL Section C Q3(d)",
+    "questionText": "Outline four pieces of information which should be included in a contract of employment.",
+    "stem": "A Job Advertisement with questions relating to recruitment. Gourmet Café Vacancy for Deli Assistant We are looking for an enthusiastic, customer-focused, friendly and hardworking person to work in our busy Kilkenny store. We are offering an attractive salary and flexible working hours. Please reply with CV including two referees to mgleeson@gourmetcafe.ie Gourmet Café is an equal opportunities employer.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "response-1",
+        "kind": "criterion",
+        "verbatim": "Outline four pieces of information that should be included in a Contract of Employment.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Response 1 of 4. Four distinct pieces of information: two receive two one-mark components each, and two receive one mark each. Preserve all nine alternatives. Complete printed support notes and allocation: 1. Details on wages/salary, how much you are paid/when you are paid/ how you are paid/overtime bonus. 2. Holiday entitlements such as when work year begins/ when you can take holidays/ how many days holidays. 3. Sick leave entitlements, how many days before a cert is needed/ details on payment while you are ill. 4. Details of the job you are appointed to do/ job title 5. Code of conduct/grievance procedure, who you can complain to and how you should complain. 6. Details on statutory leave such as parental leave/maternity leave. 7. Employers’ name/address, Employees’ name/address. 8. Employees’ start date/duration of contract. 9. Signature of employee. 2 @ 2m (1+1) 2 @ 1m Complete original guidance: Details on wages/salary, how much you are paid/when you are paid/ how you are paid/overtime bonus. | Holiday entitlements such as when work year begins/ when you can take holidays/ how many days holidays. | Sick leave entitlements, how many days before a cert is needed/ details on payment while you are ill. | Details of the job you are appointed to do/ job title | Code of conduct/grievance procedure, who you can complain to and how you should complain. | Details on statutory leave such as parental leave/maternity leave. | Employers’ name/address, Employees’ name/address. | Employees’ start date/duration of contract. | Signature of employee.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "1m",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "1m",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "response-2",
+        "kind": "criterion",
+        "verbatim": "Outline four pieces of information that should be included in a Contract of Employment.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Response 2 of 4. Four distinct pieces of information: two receive two one-mark components each, and two receive one mark each. Preserve all nine alternatives. Complete printed support notes and allocation: 1. Details on wages/salary, how much you are paid/when you are paid/ how you are paid/overtime bonus. 2. Holiday entitlements such as when work year begins/ when you can take holidays/ how many days holidays. 3. Sick leave entitlements, how many days before a cert is needed/ details on payment while you are ill. 4. Details of the job you are appointed to do/ job title 5. Code of conduct/grievance procedure, who you can complain to and how you should complain. 6. Details on statutory leave such as parental leave/maternity leave. 7. Employers’ name/address, Employees’ name/address. 8. Employees’ start date/duration of contract. 9. Signature of employee. 2 @ 2m (1+1) 2 @ 1m Complete original guidance: Details on wages/salary, how much you are paid/when you are paid/ how you are paid/overtime bonus. | Holiday entitlements such as when work year begins/ when you can take holidays/ how many days holidays. | Sick leave entitlements, how many days before a cert is needed/ details on payment while you are ill. | Details of the job you are appointed to do/ job title | Code of conduct/grievance procedure, who you can complain to and how you should complain. | Details on statutory leave such as parental leave/maternity leave. | Employers’ name/address, Employees’ name/address. | Employees’ start date/duration of contract. | Signature of employee.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "1m",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "1m",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "response-3",
+        "kind": "criterion",
+        "verbatim": "Outline four pieces of information that should be included in a Contract of Employment.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Response 3 of 4. Four distinct pieces of information: two receive two one-mark components each, and two receive one mark each. Preserve all nine alternatives. Complete printed support notes and allocation: 1. Details on wages/salary, how much you are paid/when you are paid/ how you are paid/overtime bonus. 2. Holiday entitlements such as when work year begins/ when you can take holidays/ how many days holidays. 3. Sick leave entitlements, how many days before a cert is needed/ details on payment while you are ill. 4. Details of the job you are appointed to do/ job title 5. Code of conduct/grievance procedure, who you can complain to and how you should complain. 6. Details on statutory leave such as parental leave/maternity leave. 7. Employers’ name/address, Employees’ name/address. 8. Employees’ start date/duration of contract. 9. Signature of employee. 2 @ 2m (1+1) 2 @ 1m Complete original guidance: Details on wages/salary, how much you are paid/when you are paid/ how you are paid/overtime bonus. | Holiday entitlements such as when work year begins/ when you can take holidays/ how many days holidays. | Sick leave entitlements, how many days before a cert is needed/ details on payment while you are ill. | Details of the job you are appointed to do/ job title | Code of conduct/grievance procedure, who you can complain to and how you should complain. | Details on statutory leave such as parental leave/maternity leave. | Employers’ name/address, Employees’ name/address. | Employees’ start date/duration of contract. | Signature of employee."
+      },
+      {
+        "id": "response-4",
+        "kind": "criterion",
+        "verbatim": "Outline four pieces of information that should be included in a Contract of Employment.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Response 4 of 4. Four distinct pieces of information: two receive two one-mark components each, and two receive one mark each. Preserve all nine alternatives. Complete printed support notes and allocation: 1. Details on wages/salary, how much you are paid/when you are paid/ how you are paid/overtime bonus. 2. Holiday entitlements such as when work year begins/ when you can take holidays/ how many days holidays. 3. Sick leave entitlements, how many days before a cert is needed/ details on payment while you are ill. 4. Details of the job you are appointed to do/ job title 5. Code of conduct/grievance procedure, who you can complain to and how you should complain. 6. Details on statutory leave such as parental leave/maternity leave. 7. Employers’ name/address, Employees’ name/address. 8. Employees’ start date/duration of contract. 9. Signature of employee. 2 @ 2m (1+1) 2 @ 1m Complete original guidance: Details on wages/salary, how much you are paid/when you are paid/ how you are paid/overtime bonus. | Holiday entitlements such as when work year begins/ when you can take holidays/ how many days holidays. | Sick leave entitlements, how many days before a cert is needed/ details on payment while you are ill. | Details of the job you are appointed to do/ job title | Code of conduct/grievance procedure, who you can complain to and how you should complain. | Details on statutory leave such as parental leave/maternity leave. | Employers’ name/address, Employees’ name/address. | Employees’ start date/duration of contract. | Signature of employee."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2010 marking scheme allocation."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        22
+      ],
+      "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "topicId": "lcvp-link-modules-0-0",
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-text",
+        "label": "OFFICIAL SOURCE",
+        "title": "Complete Gourmet Café advertisement",
+        "pages": [
+          20
+        ],
+        "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  {
+    "id": "lcvp-2010-cl-c5c",
+    "subjectId": "lcvp",
+    "conceptId": "c5c-2010-source",
+    "level": "common",
+    "year": 2010,
+    "section": "C",
+    "questionRef": "2010 CL Section C Q5(c)",
+    "questionText": "Explain the importance of financial planning for this activity.",
+    "stem": "Your class have decided to run a non-uniform day as a charity fundraiser.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 5,
+    "rows": [
+      {
+        "id": "response-1",
+        "kind": "criterion",
+        "verbatim": "Explain the importance of financial planning for this activity.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "contextNote": "Response 1 of 2. Two distinct responses: one receives three marks (2+1), the other two or zero. Do not fix a particular printed model to the higher award. Complete printed support notes and allocation: 1. Targets can be set so that a realistic amount for the charity can be raised/is it worth doing/going ahead with? 2. Monitor the amount of money collected for the charity by keeping lists. 3. Financial planning to decide on what to charge. 4. It will allow students interact with business if they decided to get sponsorship. 1 @ 3m (2 + 1) 1 @ 2m (0, 2) Complete original guidance: Targets can be set so that a realistic amount for the charity can be raised/is it worth doing/going ahead with? | Monitor the amount of money collected for the charity by keeping lists. | Financial planning to decide on what to charge. | It will allow students interact with business if they decided to get sponsorship.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "2m",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "1m",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "response-2",
+        "kind": "criterion",
+        "verbatim": "Explain the importance of financial planning for this activity.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Response 2 of 2. Two distinct responses: one receives three marks (2+1), the other two or zero. Do not fix a particular printed model to the higher award. Complete printed support notes and allocation: 1. Targets can be set so that a realistic amount for the charity can be raised/is it worth doing/going ahead with? 2. Monitor the amount of money collected for the charity by keeping lists. 3. Financial planning to decide on what to charge. 4. It will allow students interact with business if they decided to get sponsorship. 1 @ 3m (2 + 1) 1 @ 2m (0, 2) Complete original guidance: Targets can be set so that a realistic amount for the charity can be raised/is it worth doing/going ahead with? | Monitor the amount of money collected for the charity by keeping lists. | Financial planning to decide on what to charge. | It will allow students interact with business if they decided to get sponsorship."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2010 marking scheme allocation."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        27
+      ],
+      "attribution": "SEC LCVP Link Modules 2010 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "topicId": "lcvp-link-modules-1-0"
+  },
+  {
+    "id": "lcvp-2013-cl-c2c",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-3",
+    "conceptId": "lcvp-2013-c2c",
+    "level": "common",
+    "year": 2013,
+    "section": "C",
+    "questionRef": "2013 CL Section C Q2(c)",
+    "questionText": "Explain how an employer can ensure that students have a meaningful and useful work experience.",
+    "stem": "Work Experience/Shadowing is a great learning experience.",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 7,
+    "rows": [
+      {
+        "id": "response-1",
+        "kind": "criterion",
+        "verbatim": "Explain how an employer can ensure that students have a meaningful and useful work experience.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Response 1 of 4. The scheme gives 3 @ 2m (1 + 1), plus 1 @ 1m. Four distinct responses; no uniform mark allocation is inferred. Complete original guidance: Employers should make sure that students receive proper training e.g. Health and Safety information/good induction at the start of the job. | A clearly defined job description should be provided,including start and finish times, dress code, lunch arrangements etc. | They should provide a variety of tasks to broaden the experience. Not given boring non meaningful work. Kept busy/not over worked. | There should be a mentor assigned to the student who will look after them and answer any questions/provide feedback. | Treat the student as a full time employee as far as possible. Not ignored, discriminated against. | Provide information on a career path.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "1m",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "1m",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "response-2",
+        "kind": "criterion",
+        "verbatim": "Explain how an employer can ensure that students have a meaningful and useful work experience.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Response 2 of 4. The scheme gives 3 @ 2m (1 + 1), plus 1 @ 1m. Four distinct responses; no uniform mark allocation is inferred. Complete original guidance: Employers should make sure that students receive proper training e.g. Health and Safety information/good induction at the start of the job. | A clearly defined job description should be provided,including start and finish times, dress code, lunch arrangements etc. | They should provide a variety of tasks to broaden the experience. Not given boring non meaningful work. Kept busy/not over worked. | There should be a mentor assigned to the student who will look after them and answer any questions/provide feedback. | Treat the student as a full time employee as far as possible. Not ignored, discriminated against. | Provide information on a career path.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "1m",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "1m",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "response-3",
+        "kind": "criterion",
+        "verbatim": "Explain how an employer can ensure that students have a meaningful and useful work experience.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "Response 3 of 4. The scheme gives 3 @ 2m (1 + 1), plus 1 @ 1m. Four distinct responses; no uniform mark allocation is inferred. Complete original guidance: Employers should make sure that students receive proper training e.g. Health and Safety information/good induction at the start of the job. | A clearly defined job description should be provided,including start and finish times, dress code, lunch arrangements etc. | They should provide a variety of tasks to broaden the experience. Not given boring non meaningful work. Kept busy/not over worked. | There should be a mentor assigned to the student who will look after them and answer any questions/provide feedback. | Treat the student as a full time employee as far as possible. Not ignored, discriminated against. | Provide information on a career path.",
+        "parts": [
+          {
+            "id": "component-1",
+            "verbatim": "1m",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "component-2",
+            "verbatim": "1m",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "response-4",
+        "kind": "criterion",
+        "verbatim": "Explain how an employer can ensure that students have a meaningful and useful work experience.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Response 4 of 4. The scheme gives 3 @ 2m (1 + 1), plus 1 @ 1m. Four distinct responses; no uniform mark allocation is inferred. Complete original guidance: Employers should make sure that students receive proper training e.g. Health and Safety information/good induction at the start of the job. | A clearly defined job description should be provided,including start and finish times, dress code, lunch arrangements etc. | They should provide a variety of tasks to broaden the experience. Not given boring non meaningful work. Kept busy/not over worked. | There should be a mentor assigned to the student who will look after them and answer any questions/provide feedback. | Treat the student as a full time employee as far as possible. Not ignored, discriminated against. | Provide information on a career path."
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2013 marking scheme allocation."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        18
+      ],
+      "attribution": "SEC LCVP Link Modules 2013 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  }
+]

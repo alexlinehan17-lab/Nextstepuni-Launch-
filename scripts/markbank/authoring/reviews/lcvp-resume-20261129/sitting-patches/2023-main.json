@@ -975,18 +975,7 @@
             0,
             1
           ],
-          "contextNote": "Practice scope: Two research types. Two types at one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Primary/Field. Complete original example pool: Survey/questionnaire | Face to face interviews | Focus groups | Suggestion boxes | Visit to other locations/observation | Telephone interviews | Postal surveys. The source gives no completed model advantage; none is invented.",
-          "parts": [
-            {
-              "id": "type",
-              "verbatim": "type",
-              "marks": 1,
-              "permittedMarks": [
-                0,
-                1
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: Two research types. Two types at one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Primary/Field. Complete original example pool: Survey/questionnaire | Face to face interviews | Focus groups | Suggestion boxes | Visit to other locations/observation | Telephone interviews | Postal surveys. The source gives no completed model advantage; none is invented."
         },
         {
           "id": "research-2",
@@ -997,18 +986,7 @@
             0,
             1
           ],
-          "contextNote": "Practice scope: Two research types. Two types at one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Secondary/Desk. Complete original example pool: Publications/census | Internet | Case studies | Press releases etc.. The source gives no completed model advantage; none is invented.",
-          "parts": [
-            {
-              "id": "type",
-              "verbatim": "type",
-              "marks": 1,
-              "permittedMarks": [
-                0,
-                1
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: Two research types. Two types at one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Secondary/Desk. Complete original example pool: Publications/census | Internet | Case studies | Press releases etc.. The source gives no completed model advantage; none is invented."
         }
       ],
       "tariffModel": {
@@ -1062,18 +1040,7 @@
             0,
             1
           ],
-          "contextNote": "Practice scope: Example of each type. One example for each of the same two types, one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Primary/Field. Complete original example pool: Survey/questionnaire | Face to face interviews | Focus groups | Suggestion boxes | Visit to other locations/observation | Telephone interviews | Postal surveys. The source gives no completed model advantage; none is invented.",
-          "parts": [
-            {
-              "id": "example",
-              "verbatim": "example",
-              "marks": 1,
-              "permittedMarks": [
-                0,
-                1
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: Example of each type. One example for each of the same two types, one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Primary/Field. Complete original example pool: Survey/questionnaire | Face to face interviews | Focus groups | Suggestion boxes | Visit to other locations/observation | Telephone interviews | Postal surveys. The source gives no completed model advantage; none is invented."
         },
         {
           "id": "research-2",
@@ -1084,18 +1051,7 @@
             0,
             1
           ],
-          "contextNote": "Practice scope: Example of each type. One example for each of the same two types, one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Secondary/Desk. Complete original example pool: Publications/census | Internet | Case studies | Press releases etc.. The source gives no completed model advantage; none is invented.",
-          "parts": [
-            {
-              "id": "example",
-              "verbatim": "example",
-              "marks": 1,
-              "permittedMarks": [
-                0,
-                1
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: Example of each type. One example for each of the same two types, one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Secondary/Desk. Complete original example pool: Publications/census | Internet | Case studies | Press releases etc.. The source gives no completed model advantage; none is invented."
         }
       ],
       "tariffModel": {

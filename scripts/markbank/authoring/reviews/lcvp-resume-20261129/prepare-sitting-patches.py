@@ -15,7 +15,7 @@ O = P / 'sitting-patches'
 O.mkdir(exist_ok=True)
 repo = '/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119'
 pin = '47fb0f0669d7877e9fd264c2c5b89f0b8b309072'
-candidate_path = P / 'answer-source-review/2011-question-labels/candidate-905-with-source-label-repairs.json'
+candidate_path = P / 'singleton-ruling-2100/candidate-905.json'
 def read(path): return json.loads(path.read_text())
 def sha(data): return hashlib.sha256(data).hexdigest()
 def write(name, value):
@@ -99,8 +99,8 @@ summary = dict(at=datetime.datetime.now(datetime.timezone.utc).isoformat(), base
     requirementsBeforeApplication=['Respect EVENING MERGES LANDED and refresh from main as instructed.',
         'Re-check every before card against actual refreshed authoring data; stop on unexpected drift.',
         'Use the canonical section 9 filings and the coordinator decisions; five My Own Place asks remain unresolved.',
-        'Wait for or incorporate the coordinator-owned singleton-parts repair for affected cards.',
+        'The 21:00 coordinator ruling is applied: redundant singleton parts are removed from 52 rows on 21 prepared cards; the unchanged main builder builds all 21.',
         'One runtime commit per sitting; required generation, source, preservation, Atlas and application checks still apply.',
-        'The separate proposed 2023 C1(c) note wording is not included pending coordinator review.'])
+        'The separate proposed 2020 C4(d) labels and 2023 C1(c) note wording are not included pending coordinator review.'])
 write('manifest.json', summary)
 print(json.dumps({k:summary[k] for k in ['patches','sourceAsks','existingCards','changedExisting','newCards','unchangedExisting','changedExistingMarkValues','allMarkChangesMatchApprovedAllocations','applicationChanged']}))

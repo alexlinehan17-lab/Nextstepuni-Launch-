@@ -1,0 +1,1190 @@
+{
+  "at": "2026-11-29T21:13:03.665655+00:00",
+  "ruling": "Coordinator STATUS.md 29 November 21:00 UTC, item 1",
+  "input": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/answer-source-review/2011-question-labels/candidate-905-with-source-label-repairs.json",
+  "inputSha256": "64e1d0c5de3a66122f1f520fe948e3215324501a61412e53c84bcb01ad2554a2",
+  "cardsChanged": 21,
+  "rowsSimplified": 52,
+  "otherCardsIdentical": 884,
+  "changes": [
+    {
+      "id": "lcvp-2018-cl-c1c",
+      "rowId": "profile-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "Name of agency",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Name of agency"
+    },
+    {
+      "id": "lcvp-2018-cl-c1c",
+      "rowId": "profile-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "Name of agency",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Name of agency"
+    },
+    {
+      "id": "lcvp-2018-cl-c1c-2",
+      "rowId": "profile-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "component-2",
+          "verbatim": "Type of support",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "rowMarks": 3,
+      "permittedMarks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "remainingLabel": "Type of support"
+    },
+    {
+      "id": "lcvp-2018-cl-c1c-2",
+      "rowId": "profile-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "component-2",
+          "verbatim": "Type of support",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "rowMarks": 3,
+      "permittedMarks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "remainingLabel": "Type of support"
+    },
+    {
+      "id": "lcvp-2019-cl-c5d",
+      "rowId": "profile-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "challenge",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "challenge"
+    },
+    {
+      "id": "lcvp-2019-cl-c5d",
+      "rowId": "profile-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "challenge",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "challenge"
+    },
+    {
+      "id": "lcvp-2019-cl-c5d",
+      "rowId": "profile-3",
+      "pointer": "/rows/2/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "challenge",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "challenge"
+    },
+    {
+      "id": "lcvp-2022-cl-c5d",
+      "rowId": "profile-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "Challenge",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "rowMarks": 2,
+      "permittedMarks": [
+        0,
+        1,
+        2
+      ],
+      "remainingLabel": "Challenge"
+    },
+    {
+      "id": "lcvp-2022-cl-c5d",
+      "rowId": "profile-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "Challenge",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "rowMarks": 2,
+      "permittedMarks": [
+        0,
+        1,
+        2
+      ],
+      "remainingLabel": "Challenge"
+    },
+    {
+      "id": "lcvp-2022-cl-c5d",
+      "rowId": "profile-3",
+      "pointer": "/rows/2/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "Challenge",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "rowMarks": 2,
+      "permittedMarks": [
+        0,
+        1,
+        2
+      ],
+      "remainingLabel": "Challenge"
+    },
+    {
+      "id": "lcvp-2022-cl-c5d-2",
+      "rowId": "profile-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "component-2",
+          "verbatim": "way to overcome",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "way to overcome"
+    },
+    {
+      "id": "lcvp-2022-cl-c5d-2",
+      "rowId": "profile-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "component-2",
+          "verbatim": "way to overcome",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "way to overcome"
+    },
+    {
+      "id": "lcvp-2022-cl-c5d-2",
+      "rowId": "profile-3",
+      "pointer": "/rows/2/parts",
+      "removed": [
+        {
+          "id": "component-2",
+          "verbatim": "way to overcome",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "way to overcome"
+    },
+    {
+      "id": "lcvp-2023-cl-b3i",
+      "rowId": "research-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "type",
+          "verbatim": "type",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Primary/Field"
+    },
+    {
+      "id": "lcvp-2023-cl-b3i",
+      "rowId": "research-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "type",
+          "verbatim": "type",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Secondary/Desk"
+    },
+    {
+      "id": "lcvp-2023-cl-b3i-2",
+      "rowId": "research-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "example",
+          "verbatim": "example",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Primary/Field"
+    },
+    {
+      "id": "lcvp-2023-cl-b3i-2",
+      "rowId": "research-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "example",
+          "verbatim": "example",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Secondary/Desk"
+    },
+    {
+      "id": "lcvp-2024-cl-c2d-2",
+      "rowId": "profile-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "component-3",
+          "verbatim": "Reason method chosen",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Reason method chosen"
+    },
+    {
+      "id": "lcvp-2024-cl-c2d-2",
+      "rowId": "profile-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "component-3",
+          "verbatim": "Reason method chosen",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Reason method chosen"
+    },
+    {
+      "id": "lcvp-2024-cl-c2d-2",
+      "rowId": "profile-3",
+      "pointer": "/rows/2/parts",
+      "removed": [
+        {
+          "id": "component-3",
+          "verbatim": "Reason method chosen",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Reason method chosen"
+    },
+    {
+      "id": "lcvp-2024-cl-c3d",
+      "rowId": "profile-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "Challenge/Issue",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Challenge/Issue"
+    },
+    {
+      "id": "lcvp-2024-cl-c3d",
+      "rowId": "profile-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "Challenge/Issue",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Challenge/Issue"
+    },
+    {
+      "id": "lcvp-2024-cl-c3d",
+      "rowId": "profile-3",
+      "pointer": "/rows/2/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "Challenge/Issue",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Challenge/Issue"
+    },
+    {
+      "id": "lcvp-2024-cl-c5c",
+      "rowId": "profile-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "Resource",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Resource"
+    },
+    {
+      "id": "lcvp-2024-cl-c5c",
+      "rowId": "profile-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "Resource",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Resource"
+    },
+    {
+      "id": "lcvp-2024-cl-c5c",
+      "rowId": "profile-3",
+      "pointer": "/rows/2/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "Resource",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Resource"
+    },
+    {
+      "id": "lcvp-2024-cl-c5c-2",
+      "rowId": "profile-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "component-2",
+          "verbatim": "Why needed",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Why needed"
+    },
+    {
+      "id": "lcvp-2024-cl-c5c-2",
+      "rowId": "profile-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "component-2",
+          "verbatim": "Why needed",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Why needed"
+    },
+    {
+      "id": "lcvp-2024-cl-c5c-2",
+      "rowId": "profile-3",
+      "pointer": "/rows/2/parts",
+      "removed": [
+        {
+          "id": "component-2",
+          "verbatim": "Why needed",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Why needed"
+    },
+    {
+      "id": "lcvp-2025-cl-c2d-2",
+      "rowId": "profile-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "component-3",
+          "verbatim": "Reason",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Reason"
+    },
+    {
+      "id": "lcvp-2025-cl-c2d-2",
+      "rowId": "profile-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "component-3",
+          "verbatim": "Reason",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Reason"
+    },
+    {
+      "id": "lcvp-2025-cl-c2d-2",
+      "rowId": "profile-3",
+      "pointer": "/rows/2/parts",
+      "removed": [
+        {
+          "id": "component-3",
+          "verbatim": "Reason",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Reason"
+    },
+    {
+      "id": "lcvp-2025-cl-c4d",
+      "rowId": "profile-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "Challenge description",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Challenge description"
+    },
+    {
+      "id": "lcvp-2025-cl-c4d",
+      "rowId": "profile-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "Challenge description",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Challenge description"
+    },
+    {
+      "id": "lcvp-2025-cl-c4d",
+      "rowId": "profile-3",
+      "pointer": "/rows/2/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "Challenge description",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Challenge description"
+    },
+    {
+      "id": "lcvp-2025-cl-c4d-2",
+      "rowId": "profile-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "component-2",
+          "verbatim": "Way(s) to overcome",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "rowMarks": 2,
+      "permittedMarks": [
+        0,
+        1,
+        2
+      ],
+      "remainingLabel": "Way(s) to overcome"
+    },
+    {
+      "id": "lcvp-2025-cl-c4d-2",
+      "rowId": "profile-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "component-2",
+          "verbatim": "Way(s) to overcome",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "rowMarks": 2,
+      "permittedMarks": [
+        0,
+        1,
+        2
+      ],
+      "remainingLabel": "Way(s) to overcome"
+    },
+    {
+      "id": "lcvp-2025-cl-c4d-2",
+      "rowId": "profile-3",
+      "pointer": "/rows/2/parts",
+      "removed": [
+        {
+          "id": "component-2",
+          "verbatim": "Way(s) to overcome",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "rowMarks": 2,
+      "permittedMarks": [
+        0,
+        1,
+        2
+      ],
+      "remainingLabel": "Way(s) to overcome"
+    },
+    {
+      "id": "lcvp-2026-cl-c2c",
+      "rowId": "barrier-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "name",
+          "verbatim": "Name of barrier",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Name of barrier"
+    },
+    {
+      "id": "lcvp-2026-cl-c2c",
+      "rowId": "barrier-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "name",
+          "verbatim": "Name of barrier",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Name of barrier"
+    },
+    {
+      "id": "lcvp-2026-cl-c2c",
+      "rowId": "barrier-3",
+      "pointer": "/rows/2/parts",
+      "removed": [
+        {
+          "id": "name",
+          "verbatim": "Name of barrier",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Name of barrier"
+    },
+    {
+      "id": "lcvp-2026-cl-c2c-2",
+      "rowId": "barrier-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "overcome",
+          "verbatim": "Description of how to overcome",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "rowMarks": 2,
+      "permittedMarks": [
+        0,
+        1,
+        2
+      ],
+      "remainingLabel": "Description of how to overcome"
+    },
+    {
+      "id": "lcvp-2026-cl-c2c-2",
+      "rowId": "barrier-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "overcome",
+          "verbatim": "Description of how to overcome",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "rowMarks": 2,
+      "permittedMarks": [
+        0,
+        1,
+        2
+      ],
+      "remainingLabel": "Description of how to overcome"
+    },
+    {
+      "id": "lcvp-2026-cl-c2c-2",
+      "rowId": "barrier-3",
+      "pointer": "/rows/2/parts",
+      "removed": [
+        {
+          "id": "overcome",
+          "verbatim": "Description of how to overcome",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "rowMarks": 2,
+      "permittedMarks": [
+        0,
+        1,
+        2
+      ],
+      "remainingLabel": "Description of how to overcome"
+    },
+    {
+      "id": "lcvp-2010-cl-a8",
+      "rowId": "response-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "2m",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            2
+          ]
+        }
+      ],
+      "rowMarks": 2,
+      "permittedMarks": [
+        0,
+        2
+      ],
+      "remainingLabel": "In Jane’s opinion how are some people responding positively to the downturn in the economy?"
+    },
+    {
+      "id": "lcvp-2010-cl-c3b",
+      "rowId": "response-1",
+      "pointer": "/rows/0/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "2m",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            2
+          ]
+        }
+      ],
+      "rowMarks": 2,
+      "permittedMarks": [
+        0,
+        2
+      ],
+      "remainingLabel": "Why do you think Gourmet Cafe want a customer-focused person for this job?"
+    },
+    {
+      "id": "lcvp-2010-cl-c3b",
+      "rowId": "response-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "2m",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            2
+          ]
+        }
+      ],
+      "rowMarks": 2,
+      "permittedMarks": [
+        0,
+        2
+      ],
+      "remainingLabel": "Why do you think Gourmet Cafe want a customer-focused person for this job?"
+    },
+    {
+      "id": "lcvp-2010-cl-c3b",
+      "rowId": "response-3",
+      "pointer": "/rows/2/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "1m",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Why do you think Gourmet Cafe want a customer-focused person for this job?"
+    },
+    {
+      "id": "lcvp-2010-cl-c3d",
+      "rowId": "response-3",
+      "pointer": "/rows/2/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "1m",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Outline four pieces of information that should be included in a Contract of Employment."
+    },
+    {
+      "id": "lcvp-2010-cl-c3d",
+      "rowId": "response-4",
+      "pointer": "/rows/3/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "1m",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Outline four pieces of information that should be included in a Contract of Employment."
+    },
+    {
+      "id": "lcvp-2010-cl-c5c",
+      "rowId": "response-2",
+      "pointer": "/rows/1/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "2m",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            2
+          ]
+        }
+      ],
+      "rowMarks": 2,
+      "permittedMarks": [
+        0,
+        2
+      ],
+      "remainingLabel": "Explain the importance of financial planning for this activity."
+    },
+    {
+      "id": "lcvp-2013-cl-c2c",
+      "rowId": "response-4",
+      "pointer": "/rows/3/parts",
+      "removed": [
+        {
+          "id": "component-1",
+          "verbatim": "1m",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rowMarks": 1,
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "remainingLabel": "Explain how an employer can ensure that students have a meaningful and useful work experience."
+    }
+  ],
+  "onlyPartsRemoved": true,
+  "allOtherFieldsIdentical": true,
+  "totalMarksUnchanged": true,
+  "selectedCardMarks": 86,
+  "rowMarksAndPermittedStepsIdentical": true,
+  "removedWordingAlreadyInRowOrContext": true,
+  "applicationChanged": false,
+  "pendingSourceWordingProposalsIncluded": false,
+  "scope": "Prepared inputs only; builder and actual-screen verification are separate."
+}

@@ -26,6 +26,6 @@ These are review records outside the application. All 563 current IDs and concep
 | 2025-main | 52 | 33 | 12 | 7 |
 | 2026-main | 47 | 34 | 10 | 3 |
 
-Do not apply during the evening freeze. After Russian, use Alex’s order: 2010–2013, the two deferred sittings, then the approved 2015–2026 corrections. Refresh from main first and compare every before record with that actual main. Five My Own Place filings and the coordinator’s shared singleton-parts fix remain dependencies. Required generation, source, preservation, both Atlas directions and application checks remain to be run for each sitting. No runtime commit, merge, deployment or whole-subject completion is claimed.
+Do not apply during the evening freeze. After Russian, use Alex’s order: 2010–2013, the two deferred sittings, then the approved 2015–2026 corrections. Refresh from main first and compare every before record with that actual main. Five My Own Place filings remain with the coordinator. The 21:00 singleton ruling is applied to these inputs: 52 redundant parts fields are removed from 21 cards, with no other field changed; all 21 build on unchanged main. The pending 2020 C4(d) and 2023 C1(c) source-wording proposals remain separate. Required generation, source, preservation, both Atlas directions and application checks remain to be run for each sitting. No runtime commit, merge, deployment or whole-subject completion is claimed.
 
 The separate 2023 C1(c) duplicated-note proposal is not included pending coordinator review.

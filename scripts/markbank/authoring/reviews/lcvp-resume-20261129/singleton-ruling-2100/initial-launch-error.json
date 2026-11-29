@@ -1,0 +1,6 @@
+{
+  "at": "2026-11-29T21:13:15.412976+00:00",
+  "failure": "Launcher passed --expected-marks 111; the 21 source input cards actually sum to 86. The fixture assertion stopped before builder execution.",
+  "correction": "Repeat with measured 86; inputs unchanged.",
+  "applicationChanged": false
+}

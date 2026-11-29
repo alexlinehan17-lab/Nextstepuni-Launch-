@@ -1,8 +1,8 @@
 {
-  "at": "2026-11-29T20:53:19.279766+00:00",
+  "at": "2026-11-29T21:16:25.671983+00:00",
   "baseMain": "47fb0f0669d7877e9fd264c2c5b89f0b8b309072",
   "baseAuthoredSha256": "ec9b66c7f8df202949e864e01908503a43b94be73d5b5681b825fb60e6c30df6",
-  "preparedCandidateSha256": "64e1d0c5de3a66122f1f520fe948e3215324501a61412e53c84bcb01ad2554a2",
+  "preparedCandidateSha256": "04e16f43a72b70382f12ebc67dae3caa8cebfa019af86148a2e9991995574fba",
   "sourceAsks": 905,
   "sourceSittings": 19,
   "patches": 18,
@@ -31,7 +31,7 @@
       "newCards": 48,
       "preparedCards": 48,
       "patch": "2010-main.json",
-      "sha256": "9de3705b6af81323068f24cabb60f796a7fe8db9197b3b188f1dc360c54a73b6",
+      "sha256": "cb21ccc6ac829f955453be0d062722966f5f7655f050da0a5edb6f06d293a628",
       "pendingFilingIds": []
     },
     {
@@ -67,7 +67,7 @@
       "newCards": 41,
       "preparedCards": 41,
       "patch": "2013-main.json",
-      "sha256": "389e471024eeccae1e3f926c6c9018af4b1ab5d3d66dacc8cda7dae11e01f6ca",
+      "sha256": "675068844dd82dc6bc343a7ee7f3a3b9ebc2ec5353e28b15b8d7f66e4f663809",
       "pendingFilingIds": []
     },
     {
@@ -126,7 +126,7 @@
       "newCards": 8,
       "preparedCards": 48,
       "patch": "2018-main.json",
-      "sha256": "682aded534b8b46cf94aec83c398ea3e0082edefeef579822bed1af4ce3e2222",
+      "sha256": "89e6649789ccfc57ac3aeb0d80c483f5fedda23a270438cdbe1aaece99d9fb72",
       "pendingFilingIds": []
     },
     {
@@ -138,7 +138,7 @@
       "newCards": 4,
       "preparedCards": 49,
       "patch": "2019-main.json",
-      "sha256": "a06859b301e5183e4a9323edb45b37d8012d3be19effae7c69c27c09005bc2fc",
+      "sha256": "43afc315fb82b273ecbf0a6815da409e185ec74d2e1596bfb3c790a8abf8d57e",
       "pendingFilingIds": []
     },
     {
@@ -190,7 +190,7 @@
       "newCards": 4,
       "preparedCards": 49,
       "patch": "2022-main.json",
-      "sha256": "bbcc962201c2d0d0d71265d409649d91df2b94510d0d2b87aa33fd1ae847da36",
+      "sha256": "3a98f2757b0cbbc4688ffd97943641c235145bd14f972337978f628add9ac8f4",
       "pendingFilingIds": []
     },
     {
@@ -214,7 +214,7 @@
       "newCards": 9,
       "preparedCards": 52,
       "patch": "2023-main.json",
-      "sha256": "bf5b355b56007834be1f082108ed14b14a26c863651d63858d21f33d5ab31ffa",
+      "sha256": "48eb0f64a13c6c3d40ba123741e4bf46795b269a4c5c0d6e6db0c39de3c568ae",
       "pendingFilingIds": []
     },
     {
@@ -226,7 +226,7 @@
       "newCards": 7,
       "preparedCards": 52,
       "patch": "2024-main.json",
-      "sha256": "b86d74e7a5f5c66b96e1dddf76dce07e82dec986a8f163a0ce3eaf47e39b2bef",
+      "sha256": "a89538170b110ab00a47a4fda3afbae023b48e7c9f1eb29e40fa3c371faa99b2",
       "pendingFilingIds": [
         "lcvp-2024-cl-c3d",
         "lcvp-2024-cl-c3d-2"
@@ -241,7 +241,7 @@
       "newCards": 7,
       "preparedCards": 52,
       "patch": "2025-main.json",
-      "sha256": "9ade5b995262e057da50ef98b5ea6af65d9d29727fa47237b2426a87b130f604",
+      "sha256": "39c1dc8712c80231cd18c4a1b2746f8dd48ef62790f5e0e963311669490eef42",
       "pendingFilingIds": []
     },
     {
@@ -253,7 +253,7 @@
       "newCards": 3,
       "preparedCards": 47,
       "patch": "2026-main.json",
-      "sha256": "55808a1f2b5ececd6e2b8900e813b58d96f19f74be8b2a09e2169c1110f0c032",
+      "sha256": "7efe9ba462c6759fafebbff3c80e1451da30b7fec690c367f45adf1d7db5b61a",
       "pendingFilingIds": []
     }
   ],
@@ -281,8 +281,8 @@
     "Respect EVENING MERGES LANDED and refresh from main as instructed.",
     "Re-check every before card against actual refreshed authoring data; stop on unexpected drift.",
     "Use the canonical section 9 filings and the coordinator decisions; five My Own Place asks remain unresolved.",
-    "Wait for or incorporate the coordinator-owned singleton-parts repair for affected cards.",
+    "The 21:00 coordinator ruling is applied: redundant singleton parts are removed from 52 rows on 21 prepared cards; the unchanged main builder builds all 21.",
     "One runtime commit per sitting; required generation, source, preservation, Atlas and application checks still apply.",
-    "The separate proposed 2023 C1(c) note wording is not included pending coordinator review."
+    "The separate proposed 2020 C4(d) labels and 2023 C1(c) note wording are not included pending coordinator review."
   ]
 }

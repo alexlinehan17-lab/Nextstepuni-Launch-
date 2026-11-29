@@ -1253,18 +1253,7 @@
             0,
             1
           ],
-          "contextNote": "Practice scope: Two agencies. Two agency names at one mark each. Keep the same two chosen agencies and their matching support across both asks. All twelve original agency profiles, including names without support models: Local Enterprise Office/LEO/CEB Mentoring services Gives advice Start your own business course/training Grants for feasibility studies Capital grants for equipment | Enterprise Ireland Offers grants Gives advice on export markets Networking Mentoring services | Local Area Partnerships companies/APC’s Grants Advice for new business in certain urban/rural/certain types of business Provide premises Workshops/training | ETB’s/SOLAS/FAS Provide training in certain areas Work with local colleges providing courses Employers can advertise jobs in their offices | Leader Plus | Teagasc | Udaras Na Gaeltacha | Failte Ireland | IDA Ireland | Intertrade Ireland | Bord Bia | Glas",
-          "parts": [
-            {
-              "id": "component-1",
-              "verbatim": "Name of agency",
-              "marks": 1,
-              "permittedMarks": [
-                0,
-                1
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: Two agencies. Two agency names at one mark each. Keep the same two chosen agencies and their matching support across both asks. All twelve original agency profiles, including names without support models: Local Enterprise Office/LEO/CEB Mentoring services Gives advice Start your own business course/training Grants for feasibility studies Capital grants for equipment | Enterprise Ireland Offers grants Gives advice on export markets Networking Mentoring services | Local Area Partnerships companies/APC’s Grants Advice for new business in certain urban/rural/certain types of business Provide premises Workshops/training | ETB’s/SOLAS/FAS Provide training in certain areas Work with local colleges providing courses Employers can advertise jobs in their offices | Leader Plus | Teagasc | Udaras Na Gaeltacha | Failte Ireland | IDA Ireland | Intertrade Ireland | Bord Bia | Glas"
         },
         {
           "id": "profile-2",
@@ -1275,18 +1264,7 @@
             0,
             1
           ],
-          "contextNote": "Practice scope: Two agencies. Two agency names at one mark each. Keep the same two chosen agencies and their matching support across both asks. ",
-          "parts": [
-            {
-              "id": "component-1",
-              "verbatim": "Name of agency",
-              "marks": 1,
-              "permittedMarks": [
-                0,
-                1
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: Two agencies. Two agency names at one mark each. Keep the same two chosen agencies and their matching support across both asks. "
         }
       ],
       "tariffModel": {
@@ -1330,20 +1308,7 @@
             2,
             3
           ],
-          "contextNote": "Practice scope: Support from those agencies. Two support accounts at three marks each, 1+1+1. Keep the same two chosen agencies and their matching support across both asks. All twelve original agency profiles, including names without support models: Local Enterprise Office/LEO/CEB Mentoring services Gives advice Start your own business course/training Grants for feasibility studies Capital grants for equipment | Enterprise Ireland Offers grants Gives advice on export markets Networking Mentoring services | Local Area Partnerships companies/APC’s Grants Advice for new business in certain urban/rural/certain types of business Provide premises Workshops/training | ETB’s/SOLAS/FAS Provide training in certain areas Work with local colleges providing courses Employers can advertise jobs in their offices | Leader Plus | Teagasc | Udaras Na Gaeltacha | Failte Ireland | IDA Ireland | Intertrade Ireland | Bord Bia | Glas",
-          "parts": [
-            {
-              "id": "component-2",
-              "verbatim": "Type of support",
-              "marks": 3,
-              "permittedMarks": [
-                0,
-                1,
-                2,
-                3
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: Support from those agencies. Two support accounts at three marks each, 1+1+1. Keep the same two chosen agencies and their matching support across both asks. All twelve original agency profiles, including names without support models: Local Enterprise Office/LEO/CEB Mentoring services Gives advice Start your own business course/training Grants for feasibility studies Capital grants for equipment | Enterprise Ireland Offers grants Gives advice on export markets Networking Mentoring services | Local Area Partnerships companies/APC’s Grants Advice for new business in certain urban/rural/certain types of business Provide premises Workshops/training | ETB’s/SOLAS/FAS Provide training in certain areas Work with local colleges providing courses Employers can advertise jobs in their offices | Leader Plus | Teagasc | Udaras Na Gaeltacha | Failte Ireland | IDA Ireland | Intertrade Ireland | Bord Bia | Glas"
         },
         {
           "id": "profile-2",
@@ -1356,20 +1321,7 @@
             2,
             3
           ],
-          "contextNote": "Practice scope: Support from those agencies. Two support accounts at three marks each, 1+1+1. Keep the same two chosen agencies and their matching support across both asks. ",
-          "parts": [
-            {
-              "id": "component-2",
-              "verbatim": "Type of support",
-              "marks": 3,
-              "permittedMarks": [
-                0,
-                1,
-                2,
-                3
-              ]
-            }
-          ]
+          "contextNote": "Practice scope: Support from those agencies. Two support accounts at three marks each, 1+1+1. Keep the same two chosen agencies and their matching support across both asks. "
         },
         {
           "id": "unprinted-answer",

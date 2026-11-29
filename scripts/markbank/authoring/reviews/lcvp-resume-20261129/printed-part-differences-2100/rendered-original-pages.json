@@ -1,0 +1,26 @@
+[
+  {
+    "source": "paper-trail-corpus/exampapers/2010/LC462CLP000EV.pdf",
+    "sourceSha256": "4669535c42a2604efb2288fef4d1e814e52949af561cef5ee04f93b3e86935a7",
+    "physicalPage": 12,
+    "image": "2010-main-paper-page-12.png"
+  },
+  {
+    "source": "paper-trail-corpus/exampapers/2010/LC462CLP000EV.pdf",
+    "sourceSha256": "4669535c42a2604efb2288fef4d1e814e52949af561cef5ee04f93b3e86935a7",
+    "physicalPage": 13,
+    "image": "2010-main-paper-page-13.png"
+  },
+  {
+    "source": "paper-trail-corpus/exampapers/2010/LC462CLP000EV.pdf",
+    "sourceSha256": "4669535c42a2604efb2288fef4d1e814e52949af561cef5ee04f93b3e86935a7",
+    "physicalPage": 31,
+    "image": "2010-main-paper-page-31.png"
+  },
+  {
+    "source": "paper-trail-corpus/deferredexams/2022/LC462CLP000EV.pdf",
+    "sourceSha256": "e345113703ad6ab2ed12634e6f6cba9b71795cc89cb20437fe61529443096835",
+    "physicalPage": 11,
+    "image": "2022-deferred-paper-page-11.png"
+  }
+]

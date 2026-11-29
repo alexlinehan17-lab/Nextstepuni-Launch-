@@ -1,0 +1,29 @@
+{
+  "at": "2026-11-29T21:16:25.729365+00:00",
+  "reviewer": "Codex",
+  "imagesInspected": [
+    {
+      "file": "2010-main-paper-page-12.png",
+      "sha256": "4c2c628f79794a95c8d4858641e18ebecadedf26a300756f99354c5f6ea7d40d"
+    },
+    {
+      "file": "2010-main-paper-page-13.png",
+      "sha256": "05fab3a7532d1cbbce2e8c1774983decc02da6025c467d91149ef46d2817f72e"
+    },
+    {
+      "file": "2010-main-paper-page-31.png",
+      "sha256": "91cefdb6fdb047bf85834bc2dadc5d96ba5b19874c114e776d10cb1dbbb6e583"
+    },
+    {
+      "file": "2022-deferred-paper-page-11.png",
+      "sha256": "6e0753715e32f3c7c15ae41c927e0b06f3df9ec6a641db907c6a7e10179723ce"
+    }
+  ],
+  "observations": [
+    "2010 page 13 prints an INDEX AND SUMMARY and page ranges using a hyphen. It gives the (i)/(ii) good-communicator instructions under Q4(d), not Q6(d).",
+    "2010 page 31 prints one whole C6(d): describe four difficulties during work shadowing or work experience, eight marks. It has no (i) or (ii).",
+    "2010 page 12 is the continuation answer area of the preceding Section B task; no further printed ask.",
+    "2022 deferred page 11 prints explain three of four named terms, labelled (i) to (iv). The one-card choice spans all four reader leaves."
+  ],
+  "applicationChanged": false
+}
