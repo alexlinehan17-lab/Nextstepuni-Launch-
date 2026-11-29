@@ -1,0 +1,130 @@
+{
+  "id": "lcvp-2020-cl-c4d",
+  "subjectId": "lcvp",
+  "topicId": "lcvp-link-modules-0-0",
+  "conceptId": "employers-require-dynamic-workforce-compete-today",
+  "level": "common",
+  "year": 2020,
+  "section": "C",
+  "questionRef": "2020 CL Section C Q4(d)",
+  "questionText": "Employers require a dynamic workforce to compete in today’s business world. Describe three benefits to the employer when they employ highly skilled and educated employees.",
+  "stem": "You have been asked to complete an investigation on a career of your choice.",
+  "figureKey": "",
+  "labelKey": [],
+  "totalMarks": 9,
+  "rows": [
+    {
+      "id": "benefit-1",
+      "kind": "criterion",
+      "verbatim": "Three valid benefits",
+      "marks": 3,
+      "permittedMarks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "contextNote": "THREE distinct benefits. Literal allocation3x3marks(1m+(0/2)): each benefit1 plus explanation2or0; no1mark explanation step. Complete original pool: Less training required/reducing costs for the employer. | Competent employees lead to higher productivity/more efficient/less accidents. | Through training and education employees will have better teamwork skills/can upskill other employees. | Better quality products and services/satisfied customers/higher sales/profits/good reputation. | Up to date with technology/new production methods/new ideas/helps the business stay ahead of competitors.",
+      "parts": [
+        {
+          "id": "benefit",
+          "verbatim": "Benefit",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "explanation",
+          "verbatim": "Explanation",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "benefit-2",
+      "kind": "criterion",
+      "verbatim": "Three valid benefits",
+      "marks": 3,
+      "permittedMarks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "contextNote": "Use a different benefit and its matching explanation, following1+(0/2).",
+      "parts": [
+        {
+          "id": "benefit",
+          "verbatim": "Benefit",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "explanation",
+          "verbatim": "Explanation",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "benefit-3",
+      "kind": "criterion",
+      "verbatim": "Three valid benefits",
+      "marks": 3,
+      "permittedMarks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "contextNote": "Use a different benefit and its matching explanation, following1+(0/2).",
+      "parts": [
+        {
+          "id": "benefit",
+          "verbatim": "Benefit",
+          "marks": 1,
+          "permittedMarks": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "explanation",
+          "verbatim": "Explanation",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "tariffModel": {
+    "kind": "fixed",
+    "notation": "Original 2020 allocation; conflicting quotas explicitly held"
+  },
+  "sourceMaterial": {
+    "kind": "source-question",
+    "label": "OFFICIAL SOURCE",
+    "title": "Original question",
+    "pages": [
+      27
+    ],
+    "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
+    "presentationNote": "Read the complete original source and question in context."
+  }
+}

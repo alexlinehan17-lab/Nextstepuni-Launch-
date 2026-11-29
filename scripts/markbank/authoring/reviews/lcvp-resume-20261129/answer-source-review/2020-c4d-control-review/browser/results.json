@@ -1,0 +1,435 @@
+{
+  "at": "2026-11-29T21:06:40.497Z",
+  "results": [
+    {
+      "variant": "before",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "rows": [
+        {
+          "criterion": 1,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        },
+        {
+          "criterion": 2,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        },
+        {
+          "criterion": 3,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        }
+      ],
+      "horizontalOverflow": false,
+      "screenshot": "before-390-light-numeric-controls.png",
+      "ok": true
+    },
+    {
+      "variant": "after",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "rows": [
+        {
+          "criterion": 1,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        },
+        {
+          "criterion": 2,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        },
+        {
+          "criterion": 3,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        }
+      ],
+      "horizontalOverflow": false,
+      "screenshot": "after-390-light-numeric-controls.png",
+      "ok": true
+    },
+    {
+      "variant": "before",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "rows": [
+        {
+          "criterion": 1,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        },
+        {
+          "criterion": 2,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        },
+        {
+          "criterion": 3,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        }
+      ],
+      "horizontalOverflow": false,
+      "screenshot": "before-390-dark-numeric-controls.png",
+      "ok": true
+    },
+    {
+      "variant": "after",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "rows": [
+        {
+          "criterion": 1,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        },
+        {
+          "criterion": 2,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        },
+        {
+          "criterion": 3,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        }
+      ],
+      "horizontalOverflow": false,
+      "screenshot": "after-390-dark-numeric-controls.png",
+      "ok": true
+    },
+    {
+      "variant": "before",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "rows": [
+        {
+          "criterion": 1,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        },
+        {
+          "criterion": 2,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        },
+        {
+          "criterion": 3,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        }
+      ],
+      "horizontalOverflow": false,
+      "screenshot": "before-1440-light-numeric-controls.png",
+      "fullScreenshot": "before-desktop-answer.png",
+      "ok": true
+    },
+    {
+      "variant": "after",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "rows": [
+        {
+          "criterion": 1,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        },
+        {
+          "criterion": 2,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        },
+        {
+          "criterion": 3,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        }
+      ],
+      "horizontalOverflow": false,
+      "screenshot": "after-1440-light-numeric-controls.png",
+      "fullScreenshot": "after-desktop-answer.png",
+      "ok": true
+    },
+    {
+      "variant": "before",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "rows": [
+        {
+          "criterion": 1,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        },
+        {
+          "criterion": 2,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        },
+        {
+          "criterion": 3,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        }
+      ],
+      "horizontalOverflow": false,
+      "screenshot": "before-1440-dark-numeric-controls.png",
+      "ok": true
+    },
+    {
+      "variant": "after",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "rows": [
+        {
+          "criterion": 1,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        },
+        {
+          "criterion": 2,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        },
+        {
+          "criterion": 3,
+          "choices": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "fullThreeMarks": true
+        }
+      ],
+      "horizontalOverflow": false,
+      "screenshot": "after-1440-dark-numeric-controls.png",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "blocked": [],
+  "ok": true,
+  "scope": "Before/after source wording, numeric choices and manual full marks in the unchanged local component; no Atlas or production claim."
+}

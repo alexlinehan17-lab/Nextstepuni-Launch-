@@ -1,0 +1,19 @@
+{
+  "source": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/components/MarkBank/cards/lcvp/common.ts",
+  "sourceSha256": "ab71baa3ff028729d99420b4e859a6083fde98b1da21d4315577d2c7e27ca460",
+  "mainPin": "47fb0f0669d7877e9fd264c2c5b89f0b8b309072",
+  "changedStringFields": [
+    "/rows/0/parts/0/verbatim",
+    "/rows/0/parts/1/verbatim",
+    "/rows/0/contextNote",
+    "/rows/1/parts/0/verbatim",
+    "/rows/1/parts/1/verbatim",
+    "/rows/1/contextNote",
+    "/rows/2/parts/0/verbatim",
+    "/rows/2/parts/1/verbatim",
+    "/rows/2/contextNote"
+  ],
+  "allOtherRuntimeFieldsIdentical": true,
+  "applicationChanged": false,
+  "componentSha256": "7e6fdefb3d1b61f8de145da1e1b851c665e407b3a5f475f2f72cfa73f2e3b600"
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "benefit-1",
+    "kind": "criterion",
+    "verbatim": "Three valid benefits",
+    "marks": 3,
+    "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "contextNote": "THREE distinct benefits. Literal allocation3x3marks(1m+(0/2)): each benefit1 plus explanation2or0; no1mark explanation step. Complete original pool: Less training required/reducing costs for the employer. | Competent employees lead to higher productivity/more efficient/less accidents. | Through training and education employees will have better teamwork skills/can upskill other employees. | Better quality products and services/satisfied customers/higher sales/profits/good reputation. | Up to date with technology/new production methods/new ideas/helps the business stay ahead of competitors.",
+    "parts": [
+      {
+        "id": "benefit",
+        "verbatim": "Benefit",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": "explanation",
+        "verbatim": "Explanation",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "benefit-2",
+    "kind": "criterion",
+    "verbatim": "Three valid benefits",
+    "marks": 3,
+    "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "contextNote": "Use a different benefit and its matching explanation, following1+(0/2).",
+    "parts": [
+      {
+        "id": "benefit",
+        "verbatim": "Benefit",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": "explanation",
+        "verbatim": "Explanation",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "benefit-3",
+    "kind": "criterion",
+    "verbatim": "Three valid benefits",
+    "marks": 3,
+    "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "contextNote": "Use a different benefit and its matching explanation, following1+(0/2).",
+    "parts": [
+      {
+        "id": "benefit",
+        "verbatim": "Benefit",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": "explanation",
+        "verbatim": "Explanation",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ]
+  }
+]

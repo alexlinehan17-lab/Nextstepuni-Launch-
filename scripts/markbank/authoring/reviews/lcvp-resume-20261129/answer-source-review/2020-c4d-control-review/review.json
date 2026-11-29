@@ -1,0 +1,66 @@
+{
+  "at": "2026-11-29T21:02:39.652716+00:00",
+  "id": "lcvp-2020-cl-c4d",
+  "mainPin": "47fb0f0669d7877e9fd264c2c5b89f0b8b309072",
+  "source": "paper-trail-corpus/markingschemes/2020/LC462CLP000EV.pdf",
+  "sourceSha256": "64a81c98ffb5ac3bd511c23e4f0215c8c5a06430c7332496123d8adcd9cf90c4",
+  "physicalPage": 16,
+  "printedPage": 16,
+  "authoringFileSha256": "ec9b66c7f8df202949e864e01908503a43b94be73d5b5681b825fb60e6c30df6",
+  "changes": [
+    {
+      "pointer": "/rows/0/parts/0/verbatim",
+      "before": "Benefit",
+      "after": "1m"
+    },
+    {
+      "pointer": "/rows/0/parts/1/verbatim",
+      "before": "Explanation",
+      "after": "(0/2)"
+    },
+    {
+      "pointer": "/rows/0/contextNote",
+      "before": "THREE distinct benefits. Literal allocation3x3marks(1m+(0/2)): each benefit1 plus explanation2or0; no1mark explanation step. Complete original pool: Less training required/reducing costs for the employer. | Competent employees lead to higher productivity/more efficient/less accidents. | Through training and education employees will have better teamwork skills/can upskill other employees. | Better quality products and services/satisfied customers/higher sales/profits/good reputation. | Up to date with technology/new production methods/new ideas/helps the business stay ahead of competitors.",
+      "after": "Employers require a dynamic workforce to compete in today’s business world. Describe three benefits to the employer when they employ highly skilled and educated employees. Three valid benefits 3 x 3 marks (1m + (0/2)) 1. Less training required/reducing costs for the employer. 2. Competent employees lead to higher productivity/more efficient/less accidents. 3. Through training and education employees will have better teamwork skills/can upskill other employees. 4. Better quality products and services/satisfied customers/higher sales/profits/good reputation. 5. Up to date with technology/new production methods/new ideas/helps the business stay ahead of competitors."
+    },
+    {
+      "pointer": "/rows/1/parts/0/verbatim",
+      "before": "Benefit",
+      "after": "1m"
+    },
+    {
+      "pointer": "/rows/1/parts/1/verbatim",
+      "before": "Explanation",
+      "after": "(0/2)"
+    },
+    {
+      "pointer": "/rows/1/contextNote",
+      "before": "Use a different benefit and its matching explanation, following1+(0/2).",
+      "after": "Three valid benefits 3 x 3 marks (1m + (0/2))"
+    },
+    {
+      "pointer": "/rows/2/parts/0/verbatim",
+      "before": "Benefit",
+      "after": "1m"
+    },
+    {
+      "pointer": "/rows/2/parts/1/verbatim",
+      "before": "Explanation",
+      "after": "(0/2)"
+    },
+    {
+      "pointer": "/rows/2/contextNote",
+      "before": "Use a different benefit and its matching explanation, following1+(0/2).",
+      "after": "Three valid benefits 3 x 3 marks (1m + (0/2))"
+    }
+  ],
+  "idConceptMarksAndPermittedScoresUnchanged": true,
+  "totalMarks": 9,
+  "fiveOriginalAnswerModelsRetained": true,
+  "allOtherFieldsIdentical": true,
+  "currentPreparedDraftIdenticalToLiveBefore": true,
+  "applicationChanged": false,
+  "integratedIntoLatestCandidate": false,
+  "reviewStatus": "Coordinator review under the 20 November live-card answer-text ruling; no mark approval requested.",
+  "rationale": "The printed numeric split is retained without assigning an unprinted semantic name to either component. No answer or extra rule is written."
+}

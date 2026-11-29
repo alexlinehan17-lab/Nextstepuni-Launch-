@@ -1,0 +1,53 @@
+{
+  "at": "2026-11-29T21:11:07.617553+00:00",
+  "reviewer": "Codex",
+  "scenariosPassed": 8,
+  "imagesInspected": [
+    {
+      "file": "browser/after-1440-dark-numeric-controls.png",
+      "sha256": "08d296a7829f05d415c1ef3d58374fc9998700e9b0a9b474066045efb660f5ad"
+    },
+    {
+      "file": "browser/after-1440-light-numeric-controls.png",
+      "sha256": "0a0df1f5fbe9220d1af2e48d1a29c6261b1597b52eea408869e414c5a4aca257"
+    },
+    {
+      "file": "browser/after-390-dark-numeric-controls.png",
+      "sha256": "ae4b479cbc5ea287f154ef4fb824073f53406fc519c09e46be1ee220744ced8a"
+    },
+    {
+      "file": "browser/after-390-light-numeric-controls.png",
+      "sha256": "fd1385b11fcd7fc9add6b67a25d1203cf359a3a2a33b40c1c16b7901298c0bd9"
+    },
+    {
+      "file": "browser/after-desktop-answer.png",
+      "sha256": "cceaa1fc3709925902f9d98f15923cb0de790ec316411a931f915546d92955cd"
+    },
+    {
+      "file": "browser/before-1440-dark-numeric-controls.png",
+      "sha256": "24b46d308ed95fb397608d4f98590ab5d06b952f89afd70d675277b6210112f1"
+    },
+    {
+      "file": "browser/before-1440-light-numeric-controls.png",
+      "sha256": "28c3b8e9574f094a0cf112820255f182806d2d2f6e0fe3bc1b189aa93f4605b9"
+    },
+    {
+      "file": "browser/before-390-dark-numeric-controls.png",
+      "sha256": "eb1a6af0923e247f8f95452cc23d52794dad53c37c924628b1e9bb0f3140d158"
+    },
+    {
+      "file": "browser/before-390-light-numeric-controls.png",
+      "sha256": "85bda0a28cc571c2efe6861495e594b1d0d30d787e7910d789b0166ddc04c9ad"
+    },
+    {
+      "file": "browser/before-desktop-answer.png",
+      "sha256": "f23c1947d029650768748d4e24041f6274f2bdcba8c12f6bfabbe0648222b10e"
+    }
+  ],
+  "observations": [
+    "Before controls say Benefit and Explanation; proposed controls say 1m and (0/2), exactly as the printed allocation.",
+    "Both widths and themes display the labels and 0/1 and 0/2 controls legibly without clipping.",
+    "Desktop before/after show the same nine claimed marks and Got it choice; only the proposed labels and copied scheme context differ."
+  ],
+  "scope": "Original unchanged review component with review-only card overlays. No production or Atlas claim."
+}
