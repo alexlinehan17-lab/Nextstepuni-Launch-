@@ -1596,6 +1596,7 @@ const LITHUANIAN_ADDED_TO_FROZEN: Record<number, { higher: number; ordinary: num
   2016: { higher: 8, ordinary: 0 },
   2015: { higher: 8, ordinary: 0 },
   2014: { higher: 8, ordinary: 0 },
+  2013: { higher: 8, ordinary: 0 },
 };
 /* The listening booklet (sections LA-LE) and Section B's written tasks, which
  * have no live card, by their ids; the reading asks the generator refused, by

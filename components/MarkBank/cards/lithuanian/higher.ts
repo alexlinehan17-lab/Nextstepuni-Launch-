@@ -561,6 +561,179 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2013 Higher Level — © State Examinations Commission.",
+    id: "lt-2013-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kokios-tyrimo-emigracija-isvados-kaip-emigrantai",
+    section: "U1", questionRef: "2013 HL Section I Q2",
+    questionText: "Kokios yra tyrimo apie emigraciją išvados ir kaip emigrantai į jas reaguoja?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Tyrimo išvados: „Ne pinigai – laimė, o emigracija dėl didesnio uždarbio yra klaida.“ Emigrantai nesutinka su tyrimo išvadomis, piktinasi, jaučiasi pažeminti.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2013 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2013 Higher Level — © State Examinations Commission.",
+    id: "lt-2013-hl-i-3", topicId: "lithuanian-2-0", conceptId: "emigrantai-labai-sunkiai-kalba-savo-problemas",
+    section: "U1", questionRef: "2013 HL Section I Q3",
+    questionText: "Kodėl „emigrantai labai sunkiai kalba apie savo problemas“?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Emigrantai, išvažiuodami iš Lietuvos, ją niekino, o jų lūkesčiams nepasiteisinus, nenori pripažinti savo nesėkmės. Kuriamas gero gyvenimo įvaizdis, bet realybė kartais yra visai kitokia. Jiems gėda pripažinti, kad klydo, kad nepavyko įgyvendinti svajonių. Emigrantai mano, jog jie neturi teisės skųstis, nes patys pasirinko šį kelią.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2013 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2013 Higher Level — © State Examinations Commission.",
+    id: "lt-2013-hl-i-4", topicId: "lithuanian-2-0", conceptId: "paaiskinkite-emigrantu-drama-mums-kalba-autore",
+    section: "U1", questionRef: "2013 HL Section I Q4",
+    questionText: "Paaiškinkite apie kokią emigrantų dramą mums kalba autorė?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Autorė kalba apie trečiosios kartos emigrantų identiteto dramą. Jie neturi savo tapatumo, savasties. Jie netapo amerikiečiais, britais ir turbūt jais netaps. Jie „blaškosi tarp paniekos dar nesuprastai kitos kultūros realybei, paliktajai Lietuvai ir naujojo lietuviškumo paieškų“. . Emigrantui sunku, nes jis paliko Lietuvą dėl ekonominių priežasčių, o užsienyje, kur yra daugiau galimybių, jam trūksta Lietuvos.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2013 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2013 Higher Level — © State Examinations Commission.",
+    id: "lt-2013-hl-i-5", topicId: "lithuanian-2-0", conceptId: "kokius-atgimusio-lietuviskumo-pavyzdzius-pateikia-autore",
+    section: "U1", questionRef: "2013 HL Section I Q5",
+    questionText: "Kokius atgimusio lietuviškumo pavyzdžius pateikia autorė? Kodėl?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Autorė pateikia du atgimusio lietuviškumo pavyzdžius. Vienas Londono lietuvis vos kelias knygas per gyvenimą perskaitęs čiumpa lyg juodą duoną Platono „Valstybę“, kitas lietuvis savo laisvalaikį praleidžia Lietuvos naujienų svetainėse. Autorė nori parodyti lietuvybės svarbą emigracijoje, ilgesį Lietuvai.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2013 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2013 Higher Level — © State Examinations Commission.",
+    id: "lt-2013-hl-i-6", topicId: "lithuanian-2-0", conceptId: "emigracijos-lietuva-vadinama-nelaimingaja-jus-tuo",
+    section: "U1", questionRef: "2013 HL Section I Q6",
+    questionText: "Kodėl emigracijos Lietuva vadinama nelaimingąja? Ar jūs su tuo sutinkate? Paaiškinkite, kodėl.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Emigracijos Lietuva autorei yra iš Lietuvos emigravę lietuviai. Emigracijos Lietuva vadinama nelaimingąja todėl, kad emigrantai niekur neranda savo laimės: nei Lietuvoje, nei svetur. „Lietuvoje trūko pinigų ir galimybių, o ten, kur jų yra, trūksta Lietuvos“. Nelaimingoji emigracija, nes irsta šeimos, be tėvų Lietuvoje auga vaikai, žmones kamuoja tėvynės ilgesys.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2013 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2013 Higher Level — © State Examinations Commission.",
+    id: "lt-2013-hl-ii", topicId: "lithuanian-2-2", conceptId: "pakomentuokite-sia-istrauka-pateikta-klausima-savo",
+    section: "II", questionRef: "2013 HL Section II",
+    questionText: "Pakomentuokite šią ištrauką ir atsakykite į pateiktą klausimą. Savo teiginius argumentuokite. (ne mažiau kaip 100 žodžių) Kokia Jūsų nuomone yra tikroji realybė? „Lietuvių susibūrimai [...] primena viena už kitą labiau pagyrūniškų istorijų konkursą [...]. O visai greta – tikros, bet garsiai nepapasakotos istorijos [...].“",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Šioje ištraukoje autorė kalba apie dvi skirtingas realybes, kurios viena kitai prieštarauja. Viena realybė – gražios, bet išgalvotos istorijos apie lietuvių pasiekimus emigracijoje, kita – tikros, bet nutylimos istorijos apie ilgesį Lietuvai, irstančias šeimas, nepasisekimus. Iš teksto paaiškėja, kad tikroji realybė yra kita, skaudi, todėl nepasakojama. Galima manyti, kad emigrantas, palikdamas Lietuvą, turėjo daug vilčių, kad jo gyvenimas pagerės. Išvykus paaiškėjo, kad gyvenimas svetur nėra vien rožėmis klotas. Emigrantui sunku pripažinti, kad jis galbūt padarė klaidą emigruodamas, kad nors išvykdamas jis niekino Lietuvą, dabar jam trūksta gimtinės, trūksta paliktos šeimos. Todėl emigrantai yra piversti užsidėti kaukę, pagražinti skaudžią realybę, kad nereikėtų pripažinti nesėkmės ir kad gyvenimas atrodytų gražesnis. Aš manau, kad yra įvairių laimingų ir nelaimingų emigracijos istorijų. Manau, kad visi iš pradžių susiduria su didesniais ar mažesniais adaptacijos svetimoje šalyje sunkumais. Nors vėliau emigrantai ir yra laimingi, bet jiems nuolat trūksta jų šaknų.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, žodyno, gramatikos taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2013 Higher Level — © State Examinations Commission.",
+    id: "lt-2013-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "mano-namai-ten-kur-esu",
+    section: "III", questionRef: "2013 HL Section III Q1",
+    stem: "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių).",
+    questionText: "Mano namai - ten, kur aš esu.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, žodyno, gramatikos taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2013, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2013 Higher Level — © State Examinations Commission.",
+    id: "lt-2013-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "kelias-svajoniu-link-vien-rozemis-klotas",
+    section: "III", questionRef: "2013 HL Section III Q2",
+    stem: "Esė Pasirinkite vieną iš pasiūlytų temų ir parašykite esė (apytiksliai 300 žodžių).",
+    questionText: "Kelias svajonių link ne vien rožėmis klotas.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir sugeba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Dėstymo tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas sugeba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, žodyno, gramatikos taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2014, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2014 Higher Level — © State Examinations Commission.",
