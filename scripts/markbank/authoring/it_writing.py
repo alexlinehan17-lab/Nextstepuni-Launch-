@@ -128,7 +128,10 @@ IRISH = re.compile(r'\b(?:agus|na|an|ar|do|le|go|nó|Freagair|Scr[íi]obh|Roghna
                    r'marc|Scr[íi]bhneoireacht|l[ée]amhthuiscint|sliocht|faoi|Threoir|'
                    r'Fhoirmi[úu]il|Litir|Comhr[áa]|Neamhfhoirmi[úu]il|ceist|cheist|D[ée]an|s[íi]os)\b', re.I)
 PAGE_FURNITURE = re.compile(r'^(?:Leaving Certificate|Italian\s*[—–-]|Iod[áa]ilis\s*[—–-]|Scr[úu]d[úu]'
-                            r'|Lch\s+\d|Page\s+\d|\d{1,3}$|_+$)', re.I)
+                            r'|Lch\s+\d|Page\s+\d|\d{1,3}$|_+$'
+                            # the folio cut at the midline, its "Lch 17 de"
+                            # left in the Irish column: "20 / Page 17 of 20" (2013)
+                            r'|\d{1,3}\s*/\s*Page\s+\d+\s+of\s+\d+\s*$)', re.I)
 
 
 # Where the last task ends: the back pages that follow it (extra-work pages,
@@ -543,6 +546,10 @@ def ordinary(year):
         col, p1 = english_column(year, 'ol', 1)
         seen = [k for k, l in enumerate(col) if l.startswith('(a)')]
         t1 = col[:seen[1]] if len(seen) > 1 else col[:4]
+    # 2013 prints the choice and the letter's Italian task with no stop
+    # between them ("… or (b) Dialogue (a) Francesco/a ha intenzione …"): the
+    # head ends at "(b) Dialogue".
+    t1 = [re.sub(r'(\(b\)\s*Dialogue)\s+\(a\)\s.*$', r'\1', l) for l in t1]
     head = join_lines(t1)
     choice = {'a': head, 'b': head}
     # Each option's card opens the page its own task is printed on: (b)
@@ -581,10 +588,14 @@ def ordinary(year):
             task_page[letter], 30,
             note=S.lines[S.at(r'^Question 1 30 marks', c0)], pages=opages))
     # C2 form-filling: two boxes, each priced by its best N answers
-    i2 = S.at(r'^Question 2 FORM-FILLING', c0)
+    # 2013 and earlier head the form "Question 2 QUESTIONARIO 22 marks"; the
+    # waiver appendix after it prints "Question 2 Form-filling: Candidates
+    # will not be penalised …", which is not the question.
+    head2 = r'^Question 2 (?:FORM-FILLING|QUESTIONARIO)'
+    i2 = S.at(head2, c0)
     # It ends where Question 3 begins: "3. <title>" or "Question 3" (2019,
     # 2022), never inside Question 3's own numbered lines.
-    q2 = S.span(r'^Question 2 FORM-FILLING', r'^(?:3\.\s|Question 3\b)', c0)
+    q2 = S.span(head2, r'^(?:3\.\s|Question 3\b)', c0)
     ia = next((k for k, l in enumerate(q2) if l.startswith('Box A')), None)
     t2, p2 = english_sentences(year, 'ol', 2)
     # The task's opening sentence ("You are going to volunteer in an animal
@@ -608,6 +619,11 @@ def ordinary(year):
         # printed field, labelled with the field's name as printed.
         crit, first = [], None
         for k, l in enumerate(q2[1:], 1):
+            if l.startswith('(') and crit:
+                # A bracketed line under a field is that field's note:
+                # 2013 "Cittadinanza 2 marks" over "(If given as a noun 1 mark)".
+                crit[-1]['guidance'].append(l)
+                continue
             m = re.match(r'^(.+?)\s+(\d+)\s+marks?\b', l)
             if not m:
                 continue
@@ -621,7 +637,7 @@ def ordinary(year):
     # Its head is "3. Francesca has a very busy weekend ahead (8x1 mark)"
     # (2025-2026), "3. Andrea's school schedule 8 marks" over "(8x1 mark)"
     # (2021) or "Question 3" over the title (2022): the eight lines follow.
-    q3 = S.span(r'^(?:Question 3\b|3\.\s)', r'^APPENDIX 1', S.at(r'^Question 2 FORM', c0))
+    q3 = S.span(r'^(?:Question 3\b|3\.\s)', r'^APPENDIX 1', i2)
     rows, cur = [], None
     # An examiner's instruction printed in capitals in brackets under the
     # lines (2016: "(IF THE LAST PIECE OF THE SEQUENCE IS IN THE EIGHT SPOT

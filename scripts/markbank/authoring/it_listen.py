@@ -766,6 +766,17 @@ OVERRIDES = {
     # mark". The second line is the "why", not a shorter answer: the
     # dialogue's printed 18 marks need its 1 (4 + 5 + 5 + 4).
     (2013, 'hl', 2, 1): {'total': 4, 'points': [('Skis', 3), ('Because he had broken them', 1)]},
+    # 2013 Ordinary Dialogue 2 Q3 "Name two things that Anna will bring to the
+    # party": "3. A cake" over "Strawberries and cream 5 marks (2+2+1)". Two
+    # answers, a split of three: the scheme does not say which earns which,
+    # so the card is judged against the printed 5 (as 2014 Higher LB3 Q7).
+    (2013, 'ol', 2, 3): {
+        'total': 5, 'tariff': 'questionTotal',
+        'rows': [{'kind': 'criterion', 'verbatim': 'A cake', 'marks': None,
+                  'contextNote': ('The scheme prints “3. A cake” over “Strawberries and cream 5 marks (2+2+1)” and '
+                                  'does not say which answer earns which part: judge your two answers against the '
+                                  '5 marks. It also prints, for a shorter answer: “(Dessert 2 marks)”.')},
+                 {'kind': 'criterion', 'verbatim': 'Strawberries and cream', 'marks': None}]},
     # 2013 Higher Dialogue 3 Q2: "Food, climate and culture are similar to
     # Italy (- one element 3 marks) 4 marks": one answer worth 4, and 3 where
     # one of its three elements is missing.

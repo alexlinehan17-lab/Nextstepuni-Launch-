@@ -523,20 +523,121 @@ SPLIT_KEPT = [
     ('it-2013-hl-a-2-a', 'per gli studenti/i genitori/la famiglia/ ', '(4+1)'),
     ('it-2013-hl-a-4-b', 'per tre volte ha navigato ', '(3+2)'),
     ('it-2013-hl-b1-4-a', 'conoscenze, ma un maggior ', '(3+2)'),
+    # 2013 Ordinary prints the tariff first, "(b) He gets together with people
+    # from his own 4 marks (3+1)" over "country (Sri Lankans)": the same.
+    ('it-2013-ol-a1-2-b', 'with people from his own ', '(3+1)'),
 ]
 
 
 def _split_kept(cards, year, level):
+    import re as _re
     ws = None
     for cid, before, split in SPLIT_KEPT:
         if not cid.startswith(f'it-{year}-{level}-'):
             continue
         ws = ws or it_writing.Scheme(year, level)
-        ws.check(f'{before.rstrip()} {split}')
+        # Printed as "<words> (3+2) 5 marks" (2010-2013 Higher) or "<words> 4
+        # marks (3+1)" (2013 Ordinary): the words, then the split or the
+        # tariff and the split.
+        printed = _re.compile(_re.escape(it_writing.flat(before)) + r'\s+(?:\d{1,2}\s*marks?\s+)?'
+                              + _re.escape(split))
+        assert printed.search(ws.flat), f'{cid}: {before!r} {split!r} is not printed so'
         card = next(c for c in cards if c['id'] == cid)
         hits = [r for r in card['rows'] if before in (r.get('verbatim') or '')]
         assert len(hits) == 1 and hits[0]['verbatim'].count(before) == 1, cid
         hits[0]['verbatim'] = hits[0]['verbatim'].replace(before, f'{before}{split} ')
+
+
+# A publicity piece whose second part is a matching task nested under "(b)",
+# with no question number above either part (2013 Ordinary Section B2, "I
+# cibi della salute"): the scheme prices "(a) (Dark) chocolate 1 mark", "Eggs
+# 1 mark", "Pasta 1 mark", "Spinach 1 mark" for the paper's four prompts, then
+# "(b) 8 16 Marks (8 x 2)" over seven numbers on lines of their own, one per
+# item (a)-(h) in the paper's order; the page's folio follows them. (a) is one
+# card, its four prompts each a row; (b) is carded like every Ordinary matching
+# task, two cards of four items (MAX_ROWS), cited "Q(b), items (a)-(d)" so the
+# citation reaches the eight (b) items and not the (a) above them.
+NESTED_MATCHING = {
+    (2013, 'ol', 'B2'): {
+        'a': [('To have good skin:', '(Dark) chocolate'), ('To have good hair:', 'Eggs'),
+              ('To be in good form:', 'Pasta'), ('To have healthy eyes:', 'Spinach')],
+        'a_marks': 1,
+        'b_head': '(b) 8 16 Marks (8 x 2)',
+        'b_lines': ['1', '5', '4', '6', '3', '7', '2'],
+        'b_marks': 2,
+    },
+}
+
+
+def _nested_matching(P, S, year, level, cards, refused):
+    import re as _re
+    for (y, lvl, token), o in NESTED_MATCHING.items():
+        if (y, lvl) != (year, level):
+            continue
+        pp = [a for a in P.asks() if a[0] == token]
+        ws = it_writing.Scheme(year, level)
+        ws.check(*[f'{ans} {o["a_marks"]} mark' for _q, ans in o['a']], o['b_head'])
+        raw = open(ws.path, encoding='utf-8').read().split('\n')
+        at = raw.index(o['b_head'])
+        assert raw[at + 1:at + 1 + len(o['b_lines'])] == o['b_lines'], f'{year} {level} {token}: (b) answers'
+        answers = [o['b_head'].split()[1]] + o['b_lines']
+        a_text, page = next((t, pg) for sec, _it, le, t, pg in pp if le == 'a')
+        for prompt, _ans in o['a']:
+            assert prompt in a_text, prompt
+        items = [(le[1], t) for _sec, _it, le, t, _pg in pp if isinstance(le, tuple)]
+        assert len(items) == len(answers) == 8 and sorted(map(int, answers)) == list(range(1, 9))
+        assert int(o['b_head'].split()[2]) == o['b_marks'] * len(items)
+        stem_all = P.matching_stem(token)
+        b_stem = _re.search(r'\(b\)\s+(.*?)\s+\(a\)\s', stem_all).group(1)
+        language = it_all.answer_language(level, a_text)
+        source = it_all.source_material(P, token, language, level, year)
+        a_card = {
+            'id': it_all.card_id(year, level, token, None, 'a'),
+            'subjectId': 'italian', 'level': it_all.LEVEL_WORD[level], 'year': year,
+            'section': it_all.CARD_SECTION[token[0]],
+            'topicId': it_all.topic_for(level, token),
+            'conceptId': it_all.concept_for(a_text),
+            'questionRef': it_all.question_ref(year, level, token, None, 'a'),
+            'questionText': a_text, 'tariffModel': {'kind': 'fixed'},
+            'totalMarks': o['a_marks'] * len(o['a']),
+            'rows': [{'id': f'r-{k}', 'kind': 'point', 'verbatim': f'{q} — {ans}', 'marks': o['a_marks']}
+                     for k, (q, ans) in enumerate(o['a'], start=1)],
+            'notes': (f'The scheme prices each of the four prompts {o["a_marks"]} mark; the paper prints this '
+                      f'ask on page {page}.'),
+        }
+        a_card['rows'][0]['contextNote'] = (f'{it_all.language_note(language)} Each row is one of the '
+                                            'paper\'s four prompts, with the food the scheme gives for it.').strip()
+        if source:
+            a_card['sourceMaterial'] = source
+        out = [a_card]
+        for start in (0, 4):
+            chunk = list(zip(items[start:start + 4], answers[start:start + 4]))
+            rows = [{'id': f'r-{n}', 'kind': 'point', 'verbatim': f'({le}) {" ".join(t.split())} — {ans}',
+                     'marks': o['b_marks']} for n, ((le, t), ans) in enumerate(chunk, start=1)]
+            rows[0]['contextNote'] = (
+                'Each sentence is matched to the number of the printed advice it refers to, on the page this '
+                f'card opens. The examination prints {len(items)} sentences; this card takes {len(chunk)} of '
+                f'them. ' + it_all.language_note(language)).strip()
+            first, last = chunk[0][0][0], chunk[-1][0][0]
+            card = {
+                'id': it_all.card_id(year, level, token, None, 'b', f'{first}-match'),
+                'subjectId': 'italian', 'level': it_all.LEVEL_WORD[level], 'year': year,
+                'section': it_all.CARD_SECTION[token[0]],
+                'topicId': it_all.topic_for(level, token, matching=True),
+                'conceptId': 'match-printed-points-to-topics',
+                'questionRef': f'{it_all.question_ref(year, level, token, None, "b")}, items ({first})–({last})',
+                'questionText': b_stem, 'tariffModel': {'kind': 'fixed'},
+                'totalMarks': o['b_marks'] * len(rows), 'rows': rows,
+                'notes': (f'The scheme prints “{o["b_head"]}” over the other seven numbers; the paper prints '
+                          f'the advice on page {P.source_pages.get(token)}.'),
+            }
+            if source:
+                card['sourceMaterial'] = source
+            out.append(card)
+        cards[:] = [c for c in cards if c['id'] not in {x['id'] for x in out}] + out
+        refs = {it_all.question_ref(year, level, sec, it, le) for sec, it, le, _t, _p in pp}
+        refused[:] = [r for r in refused if r['ref'] not in refs and not r['ref'].startswith(
+            f'{year} {level.upper()} Section {token} Q((')]
 
 
 def _note_fixes(cards, year, level):
@@ -850,6 +951,7 @@ def sitting(year, level):
             options_card(P, S, year, level, *key[2:], reading)
             ref = it_all.question_ref(year, level, key[2], key[3], key[4])
             refused[:] = [r for r in refused if r['ref'] != ref]
+    _nested_matching(P, S, year, level, reading, refused)
     for r in [r for r in refused if r['reason'].startswith(TOTAL_ONLY)]:
         key = next((sec, it, le) for sec, it, le, _t, _p in P.asks()
                    if it_all.question_ref(year, level, sec, it, le) == r['ref'])
