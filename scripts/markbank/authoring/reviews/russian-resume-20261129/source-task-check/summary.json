@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-29T21:58:55.074916+00:00",
+  "observed": {
+    "main": {
+      "countedAsks": 560,
+      "coveredAsks": 547,
+      "openAsks": 13,
+      "gapCards": 13
+    },
+    "submitted-446": {
+      "countedAsks": 560,
+      "coveredAsks": 547,
+      "openAsks": 13,
+      "gapCards": 13
+    }
+  },
+  "positiveCandidateAsks": 560,
+  "originalSourcesVerified": 39,
+  "deletionProbesCaught": 559,
+  "otherNegativeProbesCaught": 11,
+  "applicationChanged": false,
+  "wholeSubjectCompletion": false,
+  "limitation": "Task identity, question, route and mark-boundary check for thirteen older sittings. Answers, headings, recordings and the other twenty sittings are outside this check."
+}

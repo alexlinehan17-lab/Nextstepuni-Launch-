@@ -1,0 +1,6 @@
+{
+  "exitCode": 1,
+  "exception": "FileNotFoundError",
+  "path": "examiner-reports/russian/papers/2016-hl-030-paper.pdf",
+  "reason": "Review runner assumed 030; the checked authoring source uses A00 for the local listening booklet. No application change."
+}

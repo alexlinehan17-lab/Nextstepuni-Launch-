@@ -1,0 +1,13 @@
+# Russian source-reviewed task coverage
+
+The actual app exports at main `15ef7d378` and submitted PR #446 `62465e123` both cover 547 of 560 source-counted asks in these thirteen older sittings. Thirteen asks have no matching separate task: ten card IDs are absent, and three retained IDs still hold their old combined question and marks. The approved splits are already recorded; no new mark decision is requested.
+
+The whole-subject printed-part ledger currently reports 1,489 covered and zero open. This additional check exposes what that number does not establish. It deliberately checks task boundaries and identity as well as existence: ID, subject, year, level, concept, question reference, exact question text, total marks and paper-file route. It does not replace the printed-part ledger, and does not prove answers, headings, recordings or whole-subject completion.
+
+The denominator comes from the prior original-paper reading records, not card-array length. Their complete recorded page lists and 39 original PDF hashes were verified. Section counts also reconcile through six explicit, source-quoted label correspondences: the reading record's LA3 is the second task called LA2 on five existing card pairs; 2010 Cultural awareness is C1 question 5. No live ID, reference or heading is renamed. The two 2015 Higher listening asks retain one card because the scheme gives them one shared eight-mark award.
+
+The 559-card reviewed candidate covers all 560 asks in this identity/boundary check. That is prepared coverage, not an application or live claim. Removing any individual candidate card is detected (559 probes, including both asks of the shared listening card); nine field changes, a duplicate and an orphan are also caught. Real exports are bundled from fixed Git commits, with all 246 dependency hashes recorded for each capture. No shared code or application file changed.
+
+The initial local runner errors are retained: it first used the wrong local listening-booklet filename, then treated different record/card section labels as the same vocabulary. The final run uses the established A00 filename and the source-verified six-entry correspondence.
+
+Re-run the read-only evidence collection through the plans folder's tools/heavy.sh using run_review.py. To check a new export against the stored task index, run check_russian_reviewed_tasks.py with cards.json, task-bindings.json and an output filename. The check exits nonzero while any task is missing or differs, or if it finds duplicates or orphans. This scope excludes twenty earlier-completed sittings and all answer/heading/recording checks.

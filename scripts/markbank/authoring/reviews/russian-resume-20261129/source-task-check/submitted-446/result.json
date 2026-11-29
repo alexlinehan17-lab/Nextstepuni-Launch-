@@ -1,0 +1,304 @@
+{
+  "countedAsks": 560,
+  "coveredAsks": 547,
+  "openAsks": 13,
+  "expectedCards": 559,
+  "coveredCards": 546,
+  "gapCards": 13,
+  "gaps": [
+    {
+      "id": "ru-2012-hl-la1",
+      "asks": 1,
+      "year": 2012,
+      "level": "hl",
+      "reasons": [
+        {
+          "kind": "field-mismatch",
+          "field": "questionRef",
+          "expected": "2012 HL Section LA1 Q(i)",
+          "actual": "2012 HL Section LA1 Q"
+        },
+        {
+          "kind": "field-mismatch",
+          "field": "questionText",
+          "expected": "In the paragraph below find the examples of each of the following\n\nGive an example of a noun in the accusative case",
+          "actual": "In the paragraph below find the examples of each of the following (6 marks)\n\nGive an example of a noun in the accusative case\nGive an example of a noun in the prepositional case.\nGive an example of a noun in the instrumental case"
+        },
+        {
+          "kind": "field-mismatch",
+          "field": "totalMarks",
+          "expected": 2,
+          "actual": 6
+        }
+      ]
+    },
+    {
+      "id": "ru-2012-hl-la1-ii",
+      "asks": 1,
+      "year": 2012,
+      "level": "hl",
+      "reasons": [
+        {
+          "kind": "missing",
+          "matches": 0
+        }
+      ]
+    },
+    {
+      "id": "ru-2012-hl-la1-iii",
+      "asks": 1,
+      "year": 2012,
+      "level": "hl",
+      "reasons": [
+        {
+          "kind": "missing",
+          "matches": 0
+        }
+      ]
+    },
+    {
+      "id": "ru-2011-hl-c2",
+      "asks": 1,
+      "year": 2011,
+      "level": "hl",
+      "reasons": [
+        {
+          "kind": "field-mismatch",
+          "field": "questionRef",
+          "expected": "2011 HL Section C2 Q1",
+          "actual": "2011 HL Section C2 — Summary Sections 1–4"
+        },
+        {
+          "kind": "field-mismatch",
+          "field": "questionText",
+          "expected": "Write a summary in English of the content of each Section as instructed.\n\nHow did the writer end up spending two years in two English boarding schools? Give five details.",
+          "actual": "Write a summary in English of the content of each Section as instructed.\n\nSection 1\nHow did the writer end up spending two years in two English boarding schools? Give five details.\n\nSection 2\nAnna describes how the British educational system differs from the Russian one. Give five details.\n\nSection 3\nApart from classroom learning, what activities do British boarding schools support? Give five details.\n\nSection 4\nWhat benefits has Anna derived from studying in British schools? Give five details."
+        },
+        {
+          "kind": "field-mismatch",
+          "field": "totalMarks",
+          "expected": 12,
+          "actual": 45
+        }
+      ]
+    },
+    {
+      "id": "ru-2011-hl-c2-2",
+      "asks": 1,
+      "year": 2011,
+      "level": "hl",
+      "reasons": [
+        {
+          "kind": "missing",
+          "matches": 0
+        }
+      ]
+    },
+    {
+      "id": "ru-2011-hl-c2-3",
+      "asks": 1,
+      "year": 2011,
+      "level": "hl",
+      "reasons": [
+        {
+          "kind": "missing",
+          "matches": 0
+        }
+      ]
+    },
+    {
+      "id": "ru-2011-hl-c2-4",
+      "asks": 1,
+      "year": 2011,
+      "level": "hl",
+      "reasons": [
+        {
+          "kind": "missing",
+          "matches": 0
+        }
+      ]
+    },
+    {
+      "id": "ru-2010-hl-la1",
+      "asks": 1,
+      "year": 2010,
+      "level": "hl",
+      "reasons": [
+        {
+          "kind": "field-mismatch",
+          "field": "questionRef",
+          "expected": "2010 HL Section LA1 Q1(i)",
+          "actual": "2010 HL Section LA1"
+        },
+        {
+          "kind": "field-mismatch",
+          "field": "questionText",
+          "expected": "Section 1\n\nGive an example of a feminine noun in the instrumental case:",
+          "actual": "Language awareness (12 marks) Section 1 Give an example of a feminine noun in the instrumental case: Give an example of a feminine noun in the dative case: Section 2 Give an example of a reflexive verb: Give an example of a plural noun in the dative case: Section 3 Give an example of a masculine noun in the genitive case: Section 4 Give an example of a feminine adjective in the accusative case: _____________________________________"
+        },
+        {
+          "kind": "field-mismatch",
+          "field": "totalMarks",
+          "expected": 2,
+          "actual": 12
+        }
+      ]
+    },
+    {
+      "id": "ru-2010-hl-la1-1-ii",
+      "asks": 1,
+      "year": 2010,
+      "level": "hl",
+      "reasons": [
+        {
+          "kind": "missing",
+          "matches": 0
+        }
+      ]
+    },
+    {
+      "id": "ru-2010-hl-la1-2-i",
+      "asks": 1,
+      "year": 2010,
+      "level": "hl",
+      "reasons": [
+        {
+          "kind": "missing",
+          "matches": 0
+        }
+      ]
+    },
+    {
+      "id": "ru-2010-hl-la1-2-ii",
+      "asks": 1,
+      "year": 2010,
+      "level": "hl",
+      "reasons": [
+        {
+          "kind": "missing",
+          "matches": 0
+        }
+      ]
+    },
+    {
+      "id": "ru-2010-hl-la1-3",
+      "asks": 1,
+      "year": 2010,
+      "level": "hl",
+      "reasons": [
+        {
+          "kind": "missing",
+          "matches": 0
+        }
+      ]
+    },
+    {
+      "id": "ru-2010-hl-la1-4",
+      "asks": 1,
+      "year": 2010,
+      "level": "hl",
+      "reasons": [
+        {
+          "kind": "missing",
+          "matches": 0
+        }
+      ]
+    }
+  ],
+  "orphans": [],
+  "duplicates": [],
+  "sittings": [
+    {
+      "year": 2016,
+      "level": "hl",
+      "countedAsks": 40,
+      "coveredAsks": 40,
+      "openAsks": 0
+    },
+    {
+      "year": 2015,
+      "level": "ol",
+      "countedAsks": 54,
+      "coveredAsks": 54,
+      "openAsks": 0
+    },
+    {
+      "year": 2015,
+      "level": "hl",
+      "countedAsks": 44,
+      "coveredAsks": 44,
+      "openAsks": 0
+    },
+    {
+      "year": 2014,
+      "level": "ol",
+      "countedAsks": 50,
+      "coveredAsks": 50,
+      "openAsks": 0
+    },
+    {
+      "year": 2014,
+      "level": "hl",
+      "countedAsks": 40,
+      "coveredAsks": 40,
+      "openAsks": 0
+    },
+    {
+      "year": 2013,
+      "level": "ol",
+      "countedAsks": 42,
+      "coveredAsks": 42,
+      "openAsks": 0
+    },
+    {
+      "year": 2013,
+      "level": "hl",
+      "countedAsks": 40,
+      "coveredAsks": 40,
+      "openAsks": 0
+    },
+    {
+      "year": 2012,
+      "level": "ol",
+      "countedAsks": 42,
+      "coveredAsks": 42,
+      "openAsks": 0
+    },
+    {
+      "year": 2012,
+      "level": "hl",
+      "countedAsks": 42,
+      "coveredAsks": 39,
+      "openAsks": 3
+    },
+    {
+      "year": 2011,
+      "level": "ol",
+      "countedAsks": 42,
+      "coveredAsks": 42,
+      "openAsks": 0
+    },
+    {
+      "year": 2011,
+      "level": "hl",
+      "countedAsks": 39,
+      "coveredAsks": 35,
+      "openAsks": 4
+    },
+    {
+      "year": 2010,
+      "level": "ol",
+      "countedAsks": 42,
+      "coveredAsks": 42,
+      "openAsks": 0
+    },
+    {
+      "year": 2010,
+      "level": "hl",
+      "countedAsks": 43,
+      "coveredAsks": 37,
+      "openAsks": 6
+    }
+  ],
+  "scope": "Thirteen source-reviewed older sittings only; task identity and boundaries, not answer/heading/recording or whole-subject completion."
+}

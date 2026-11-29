@@ -1,0 +1,13 @@
+{
+  "exitCode": 1,
+  "exception": "AssertionError",
+  "sitting": "2016-hl",
+  "actualCardSections": {
+    "LA2": 2
+  },
+  "readingLabels": {
+    "LA2": 1,
+    "LA3": 1
+  },
+  "reason": "The paper-reading record labels the second language-awareness task LA3 while existing card identity/section calls the pair LA2. Explicit source-bound crosswalk required; no live ID or questionRef rename."
+}

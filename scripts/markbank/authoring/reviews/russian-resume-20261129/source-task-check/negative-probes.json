@@ -1,0 +1,2851 @@
+[
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir1-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir1-iv",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir1-v",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir1-vi",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir1-vii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir1-viii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir1-ix",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir2-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir2-iv",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir2-v",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir2-vi",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir2-vii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ir2-viii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-cd-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-cd-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-cd-1-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-cd-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-cd-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-cd-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-cd-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-cd-3-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-cd-4-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-cd-4-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-la1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-la2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-mm-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-mm-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-mm-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-sd",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-sa",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-ew",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l1-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l1-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l1-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l1-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l1-5",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l2-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l2-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l2-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l2-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l3-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l3-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l3-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l3-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l3-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l4-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l4-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l4-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-ol-l4-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-ir1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-ir1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-ir1-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-ir1-iv",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-ir1-v",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-ir1-vi",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-ir2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-ir2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-ir2-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-ir2-iv",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-ir2-v",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-ir2-vi",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-cd-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-cd-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-cd-1-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-cd-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-cd-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-cd-2-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-cd-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-cd-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-cd-3-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-cd-4-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-cd-4-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-cd-4-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-la1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-la2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-mm",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-sd",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-sa",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-ew",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l1-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l1-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l1-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l1-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l1-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l2-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l2-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l2-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l2-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l3-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l3-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l3-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l3-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l3-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l4-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l4-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l4-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l4-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-ol-l4-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-ir1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-ir1-ii-a",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-ir1-ii-b",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-ir1-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-ir2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-ir2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-cd-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-cd-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-cd-1-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-cd-1-iv",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-cd-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-cd-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-cd-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-cd-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-cd-4-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-cd-4-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-cd-4-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-cd-4-iv",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-la1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-la2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-mm",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-sd",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-sa",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-ew",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l1-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l1-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l1-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l1-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l1-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l2-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l2-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l2-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l3-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l3-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l3-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l3-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l4-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l4-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l4-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l4-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-ol-l4-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-ir1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-ir1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-ir1-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-ir1-iv-a",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-ir1-iv-b",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-ir1-iv-c",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-ir1-iv-d",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-ir2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-ir2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-ir2-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-cd-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-cd-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-cd-1-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-cd-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-cd-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-cd-2-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-cd-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-cd-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-la2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-mm",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-sd",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-sa",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-ew",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l1-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l1-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l1-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l1-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l1-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l2-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l2-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l2-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l3-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l3-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l3-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l3-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l3-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l4-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l4-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l4-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l4-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-ol-l4-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-ir1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-ir1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-ir1-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-ir1-iv",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-ir1-v",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-ir1-vi",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-ir1-vii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-ir1-viii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-ir1-ix",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-ir2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-ir2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-ir2-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-ir2-iv",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-cd-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-cd-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-cd-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-cd-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-cd-4-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-cd-4-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-cd-5-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-cd-5-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-la2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-mm",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-sd",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-sa",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-ew",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-l1-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-l1-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-l1-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-l1-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-l2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-l2-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-l2-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-l2-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-l2-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-l3-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-l3-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-l3-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-l4-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-l4-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-l4-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-ol-l4-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-ir1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-ir1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-ir1-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-ir1-iv",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-ir1-v",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-ir1-vi",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-ir1-vii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-ir2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-ir2-ii-a",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-ir2-ii-b",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-ir2-ii-c",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-ir2-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-ir2-iv",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-cd-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-cd-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-cd-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-cd-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-cd-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-la1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-la2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-mm",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-sd",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-sa",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-ew",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l1-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l1-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l1-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l1-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l1-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l2-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l2-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l2-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l3-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l3-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l3-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l3-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l4-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l4-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l4-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-ol-l4-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-c1-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-c1-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-c1-1-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-c1-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-c1-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-c1-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-c1-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-c1-4-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-c1-4-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-c2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-c2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-c2-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-c2-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-la1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-la2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-la2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-sd",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-gr",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-se",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-gw",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l1-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l1-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l1-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l1-4-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l1-4-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l2-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l2-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l2-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l3-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l3-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l3-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l3-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l3-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l3-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l4-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l4-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l4-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l4-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2016-hl-l4-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c1-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c1-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c1-1-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c1-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c1-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c1-2-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c1-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c1-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c1-3-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c1-4-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c1-4-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c1-4-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c1-4-iv",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c2-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-c2-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-la1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-la2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-la2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-sd",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-gr",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-se",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-gw",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l1-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l1-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l1-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l1-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l1-5",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l2-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l2-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l3-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l3-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l3-3",
+    "missingAsksCaught": 2
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l3-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l4-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l4-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l4-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l4-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l4-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2015-hl-l4-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-c1-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-c1-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-c1-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-c1-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-c1-2-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-c1-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-c1-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-c1-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-c2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-c2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-c2-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-c2-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-la1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-ca1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-la2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-la2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-sd",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-gr",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-se",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-gw",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l1-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l1-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l1-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l1-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l1-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l2-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l2-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l3-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l3-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l3-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l3-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l3-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l3-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l4-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l4-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l4-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l4-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2014-hl-l4-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-c1-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-c1-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-c1-1-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-c1-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-c1-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-c1-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-c1-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-c1-3-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-c1-4-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-c1-4-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-c2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-c2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-c2-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-c2-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-la1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-la2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-sd",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-gr",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-se",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-gw",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l1-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l1-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l1-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l1-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l1-4-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l1-4-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l2-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l3-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l3-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l3-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l3-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l4-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l4-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l4-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l4-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l4-4-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-l4-4-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-c1-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-c1-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-c1-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-c1-2-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-c1-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-c1-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-c1-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-c2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-c2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-c2-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-c2-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-la1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-ca1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-la2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-la2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-sd",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-gr",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-se",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-gw",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l1-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l1-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l1-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l1-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l1-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l2-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l2-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l3-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l3-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l3-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l3-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l3-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l3-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l4-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l4-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l4-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l4-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-l4-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-c1-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-c1-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-c1-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-c1-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-c1-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-c1-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-c1-4-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-c1-4-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-c2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-la1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-ca1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-la2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-sd",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-gr",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-se",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-gw",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l1-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l1-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l1-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l1-4-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l1-4-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l2-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l2-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l2-3-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l3-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l3-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l3-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l3-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l4-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l4-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l4-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l4-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l4-4-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-l4-4-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2013-hl-ca1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-c1-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-c1-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-c1-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-c1-2-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-c1-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-c1-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-c1-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-c1-5",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-c2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-c2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-c2-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-c2-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-c2-5",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-la1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-la2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-la2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-sd",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-gr",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-se",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-gw",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l1-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l1-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l1-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l1-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l1-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l2-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l2-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l2-4-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l2-4-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l3-1-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l3-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l3-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l3-3-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l3-3-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l4-1",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l4-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-l4-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-c1-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-c2-2",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-c2-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2011-hl-c2-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-la1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2012-hl-la1-iii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-la1-1-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-la1-2-i",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-la1-2-ii",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-la1-3",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "delete-card",
+    "id": "ru-2010-hl-la1-4",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "wrong-field",
+    "field": "id",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "wrong-field",
+    "field": "subjectId",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "wrong-field",
+    "field": "year",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "wrong-field",
+    "field": "level",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "wrong-field",
+    "field": "conceptId",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "wrong-field",
+    "field": "questionRef",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "wrong-field",
+    "field": "questionText",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "wrong-field",
+    "field": "totalMarks",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "wrong-field",
+    "field": "paperFileid",
+    "missingAsksCaught": 1
+  },
+  {
+    "kind": "duplicate-card",
+    "id": "ru-2015-ol-ir1-i",
+    "caught": true
+  },
+  {
+    "kind": "orphan-card",
+    "caught": true
+  }
+]

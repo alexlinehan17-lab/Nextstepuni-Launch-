@@ -1,0 +1,103 @@
+{
+  "originalSourcesVerified": 39,
+  "sittingsWithCompleteRecordedPageReads": 13,
+  "countedAsks": 560,
+  "dependencies": [
+    {
+      "commit": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/manifest.json",
+      "sha256": "13cef1dfcc7820d9d319562881cf13a46445fb208f45520e14cd6d53006264c9",
+      "bytes": 14812
+    },
+    {
+      "commit": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/approved-runtime-targets.json",
+      "sha256": "eb0a29056c1d02cedfdab08202bed64815cc2122f7d1085b11471d5eee7eece9",
+      "bytes": 3017769
+    },
+    {
+      "commit": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/scripts/markbank/authoring/reviews/russian-r7-split-20261119/2015-hl-shared-listening-allocation.json",
+      "sha256": "7690554134451f9db6171861c3ee3a25d56b59fb59e438c61098524be45007e5",
+      "bytes": 885
+    },
+    {
+      "commit": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/2016-hl-reading.json",
+      "sha256": "2be40d4eb0fe18b6a194388664da7a78432247a53f5d153fbe5b596eaca3fc60",
+      "bytes": 2156
+    },
+    {
+      "commit": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/2015-ol-reading.json",
+      "sha256": "e1b317a8bc47e011abb6b1eeca7816448f209a3602c354787ef8df62a8a54376",
+      "bytes": 2733
+    },
+    {
+      "commit": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/2015-hl-reading.json",
+      "sha256": "ca9e507fee667494546203fdc683a77c1a34659197464ca53fa89a5c0795fce0",
+      "bytes": 2535
+    },
+    {
+      "commit": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/2014-ol-reading.json",
+      "sha256": "386ecac2fc549242bd6f8c8f828ea4f93302227caa6b941632ef1b085854fd04",
+      "bytes": 2669
+    },
+    {
+      "commit": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/2014-hl-reading.json",
+      "sha256": "9b0f0ff8517beae84892cf412b6431a5fffc61b72d03b14e4e95c0e7755dd86f",
+      "bytes": 2563
+    },
+    {
+      "commit": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/2013-ol-reading.json",
+      "sha256": "e4a5a471c334bded3818e4369cd90b0f46c003b35c145f8349df6e03ebace55f",
+      "bytes": 2994
+    },
+    {
+      "commit": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/2013-hl-reading.json",
+      "sha256": "b9b9dcddff59bfe88f591afea3db3b789a1bf2b222c424914de1304bc9d6e0f4",
+      "bytes": 2634
+    },
+    {
+      "commit": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/2012-ol-reading.json",
+      "sha256": "3508a621364044a1763a5e19ab4f81b60f06fe626b4c4e557ac26a0499d32326",
+      "bytes": 2554
+    },
+    {
+      "commit": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/2012-hl-reading.json",
+      "sha256": "d6e7328052855e593434379055b0e5aaf9a36379f1f3516b5f63f1ee34ef3eff",
+      "bytes": 3460
+    },
+    {
+      "commit": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/2011-ol-reading.json",
+      "sha256": "351ffe6c3bc8ec4fc243451ea7a12a980c6a954ca5ac8119256b80e606a44428",
+      "bytes": 2348
+    },
+    {
+      "commit": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/2011-hl-reading.json",
+      "sha256": "e1562e170d96efaaeac1ced614aaefad7f82cdbd34074d10dce64af200658253",
+      "bytes": 3008
+    },
+    {
+      "commit": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/2010-ol-reading.json",
+      "sha256": "b59f4e4d3cfbc024e655e9285f101d1705be4d2f48bffa241d892e87c07d3819",
+      "bytes": 2355
+    },
+    {
+      "commit": "62465e123a49ffa4e0b12db605f3d7caee047a64",
+      "path": "scripts/markbank/authoring/reviews/russian-resume-20261129/2010-hl-reading.json",
+      "sha256": "8230a0c41498b208fbad751e9329b168e66a60455055b187905518214028cd4f",
+      "bytes": 3863
+    }
+  ]
+}
