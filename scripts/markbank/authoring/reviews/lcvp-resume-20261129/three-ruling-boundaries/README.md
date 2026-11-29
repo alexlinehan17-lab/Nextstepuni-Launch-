@@ -1,5 +1,7 @@
 # Three further live-card splits under the existing final ruling
 
+Update: Alex approved the exact listed mark allocations on 29 November in [the combined approval record](../remaining-eleven-live-review/approval.json). The original proposal records below are preserved; recorded coordinator dependencies remain.
+
 These review-only proposals turn three current cards into eight asks, preserving **23 marks**:
 
 | Card | Current marks | Proposed marks |

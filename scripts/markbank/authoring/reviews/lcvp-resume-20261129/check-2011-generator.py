@@ -21,6 +21,7 @@ parser.add_argument('--candidate', default='candidate-45.json')
 parser.add_argument('--expected-cards', type=int, default=45)
 parser.add_argument('--expected-marks', type=int, default=210)
 parser.add_argument('--paper-bindings')
+parser.add_argument('--extra-inputs', help='Hash-verified review fixture inputs, copied only into scratch')
 args = parser.parse_args()
 repo = Path.cwd()
 here = Path(__file__).resolve().parent
@@ -56,13 +57,26 @@ for entry in inventory['files']:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(data)
     inputs[str(rel)] = {'sha256': sha(data), 'source': entry.get('sourcePath', pin + ':' + str(rel))}
+if args.extra_inputs:
+    extra_path = (out / args.extra_inputs).resolve()
+    assert extra_path.parent == out
+    for entry in json.loads(extra_path.read_text())['files']:
+        rel = Path(entry['path'])
+        assert not rel.is_absolute() and '..' not in rel.parts and str(rel) not in inputs
+        data = Path(entry['sourcePath']).read_bytes()
+        assert sha(data) == entry['sha256']
+        target = scratch / rel
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
+        inputs[str(rel)] = {'sha256': sha(data), 'source': entry['sourcePath']}
 fixture = out / args.candidate
 fixture_bytes = fixture.read_bytes()
 cards = json.loads(fixture_bytes)
 assert len(cards) == expected_cards and sum(c['totalMarks'] for c in cards) == expected_marks
 paper_bindings = json.loads((out / args.paper_bindings).read_text()) if args.paper_bindings else None
-for year in sorted({card['year'] for card in cards}):
-    rel = f'examiner-reports/lcvp/schemes/{year}-cl.md'
+for year, deferred in sorted({(card['year'], '-deferred-' in card['id']) for card in cards}):
+    suffix = '-deferred' if deferred else ''
+    rel = f'examiner-reports/lcvp/schemes/{year}-cl{suffix}.md'
     if rel in inputs:
         continue
     data = git('show', pin + ':' + rel)
@@ -115,6 +129,8 @@ try:
                 omissions.append({'id': card['id'], 'field': key, 'reason': 'Existing serializer omits empty contextNote only'})
         expected_fileid = paper_bindings[str(card['year'])]['fileid'] if paper_bindings else 'LC462CLP000EV'
         assert runtime['paperFileid'] == expected_fileid and runtime['schemeCitation'], (card['id'], runtime['paperFileid'], expected_fileid)
+        if '-deferred-' in card['id']:
+            assert expected_fileid.endswith('-deferred') and 'deferred examination' in runtime['schemeCitation']
     (out / f'generated-{expected_cards}.json').write_text(json.dumps(generated, ensure_ascii=False, indent=2) + '\n')
     writes = []
     for path in scratch.rglob('*'):

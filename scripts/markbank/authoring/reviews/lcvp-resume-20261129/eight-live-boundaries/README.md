@@ -1,5 +1,7 @@
 # Eight source-backed live-card splits — review only
 
+Update: Alex approved the exact listed mark allocations on 29 November in [the combined approval record](../remaining-eleven-live-review/approval.json). The original proposal records below are preserved; recorded coordinator dependencies remain.
+
 These eight existing cards contain 17 asks according to both preserved full source readings. The combined maximum stays **44 marks**. Existing IDs and concept IDs remain on the first ask; nine proposed IDs are absent from main and the earlier approved payload. No live card has changed.
 
 | Existing card | Current marks | Proposed marks |
