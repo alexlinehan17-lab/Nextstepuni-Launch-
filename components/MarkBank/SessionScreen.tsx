@@ -71,6 +71,7 @@ import {
   type PclmCriterionId,
   type PclmRubric,
   type SecCard,
+  type SecPointCard,
   type SecRubricCard,
   UNPRINTED_ANSWER,
 } from '../../types/markBank';
@@ -220,6 +221,44 @@ const partMarksClaimed = (part: MarkRowPart, claim: RowClaim) => {
 /** A row priced in named components scores what was placed on each part, never above the row. */
 export const partsMarksClaimed = (row: MarkRow, id: string, claims: Record<string, RowClaim>) =>
   Math.min(row.marks ?? 0, (row.parts ?? []).reduce((sum, part) => sum + partMarksClaimed(part, claims[partClaimId(id, part.id)] ?? 'no'), 0));
+
+/**
+ * What "Select all" claims on a point card: every row, or, given a route,
+ * every row of that route and every row outside all routes with the other
+ * routes cleared (routeSelection); menus fill to their cap.
+ *
+ * A row priced in named components scores its parts, never its own claim
+ * (partsMarksClaimed), so each part is set to its printed maximum, the value
+ * pressing its top mark sets, and a part on a route not taken is cleared.
+ * Setting only the row's claim left Link Modules 2018 A6 ("2 responses at 2
+ * marks (1+1)") at 0 of 4 after "Select all".
+ */
+export function selectAllClaims(card: SecPointCard, route?: string): {
+  claims: Record<string, RowClaim>;
+  picks: Record<string, number[]>;
+} {
+  const claims: Record<string, RowClaim> = {};
+  const picks: Record<string, number[]> = {};
+  if (route !== undefined) {
+    const chosen = routeSelection(card.rows, route);
+    Object.assign(claims, chosen.claims);
+    Object.assign(picks, chosen.picks);
+  } else {
+    card.rows.forEach((r, i) => {
+      const id = rowId(r, i);
+      claims[id] = 'yes';
+      if (r.kind === 'anyN' && r.group) {
+        picks[id] = Array.from({ length: r.group.claimMax }, (_, k) => k);
+      }
+    });
+  }
+  card.rows.forEach((r, i) => {
+    const id = rowId(r, i);
+    for (const part of r.parts ?? []) claims[partClaimId(id, part.id)] = claims[id] === 'yes' ? part.marks : 'no';
+  });
+  if (card.questionBonus) claims[card.questionBonus.id] = 'yes';
+  return { claims, picks };
+}
 
 export interface SessionCardResult {
   cardId: string;
@@ -2815,18 +2854,9 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     if (!assessmentCard || !isPointCard(assessmentCard)) return;
     studyReview?.onCue('tap');
     setSchemeInteracted(true);
-    const all: Record<string, RowClaim> = {};
-    const allPicks: Record<string, number[]> = {};
-    assessmentCard.rows.forEach((r, i) => {
-      const id = rowId(r, i);
-      all[id] = 'yes';
-      if (r.kind === 'anyN' && r.group) {
-        allPicks[id] = Array.from({ length: r.group.claimMax }, (_, k) => k);
-      }
-    });
-    if (assessmentCard.questionBonus) all[assessmentCard.questionBonus.id] = 'yes';
-    setClaims(prev => ({ ...prev, ...all }));
-    setPicks(prev => ({ ...prev, ...allPicks }));
+    const chosen = selectAllClaims(assessmentCard);
+    setClaims(prev => ({ ...prev, ...chosen.claims }));
+    setPicks(prev => ({ ...prev, ...chosen.picks }));
   }, [assessmentCard, studyReview]);
 
   /** "Select all" on one answer route: only one route scores (routes.ts). */
@@ -2834,8 +2864,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     if (!assessmentCard || !isPointCard(assessmentCard)) return;
     studyReview?.onCue('tap');
     setSchemeInteracted(true);
-    const chosen = routeSelection(assessmentCard.rows, route);
-    if (assessmentCard.questionBonus) chosen.claims[assessmentCard.questionBonus.id] = 'yes';
+    const chosen = selectAllClaims(assessmentCard, route);
     setClaims(prev => ({ ...prev, ...chosen.claims }));
     setPicks(prev => ({ ...prev, ...chosen.picks }));
   }, [assessmentCard, studyReview]);
