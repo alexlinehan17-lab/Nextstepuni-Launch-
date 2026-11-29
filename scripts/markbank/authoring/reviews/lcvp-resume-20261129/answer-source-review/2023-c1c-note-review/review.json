@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-29T20:50:38.483389+00:00",
+  "id": "lcvp-2023-cl-c1c",
+  "mainPin": "47fb0f0669d7877e9fd264c2c5b89f0b8b309072",
+  "authoringFileSha256": "ec9b66c7f8df202949e864e01908503a43b94be73d5b5681b825fb60e6c30df6",
+  "field": "rows[0].contextNote",
+  "beforeTail": "No repetition of expansions.",
+  "afterTail": "No repetitions of expansions",
+  "marks": 6,
+  "allOtherFieldsIdentical": true,
+  "exactSourceWordingAlreadyElsewhereOnSameRow": true,
+  "printedPhysicalPage": 9,
+  "printedPage": 8,
+  "reviewStatus": "Prepared for coordinator under standing live-card answer-text review; not applied or integrated into latest candidate.",
+  "sourceFile": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+  "sourceSha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+  "noNewTeachingOrScoringRule": true,
+  "originalPageVisuallyVerified": true
+}

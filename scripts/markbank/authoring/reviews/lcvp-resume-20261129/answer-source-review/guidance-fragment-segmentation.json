@@ -1,0 +1,1601 @@
+[
+  {
+    "index": 0,
+    "cardId": "lcvp-2019-cl-b3i-2",
+    "pages": [
+      7
+    ],
+    "originalFragment": "ONE reason for the SAME named school-based enterprise, 1+1. Original name 1 and reason 2 are separately printed; preserve the whole response. Named enterprise context, not a model reason: MUST be a SCHOOL BASED ACTIVITY/ENTERPRISE. Complete original pool: Primary school garden/plant native flowers/grow vegetables/allotment",
+    "quoteCandidates": [
+      "MUST be a SCHOOL BASED ACTIVITY/ENTERPRISE.",
+      "Primary school garden/plant native flowers/grow vegetables/allotment"
+    ],
+    "separatedControlText": [
+      "ONE reason for the SAME named school-based enterprise, 1+1. Original name 1 and reason 2 are separately printed; preserve the whole response. ",
+      "Named enterprise context, not a model reason:",
+      "Complete original pool:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 1,
+    "cardId": "lcvp-2019-cl-c4a-2",
+    "pages": [
+      14
+    ],
+    "originalFragment": "TWO reasons for choosing the SAME named local business, 1 each; business name 1 separately. No personal model answer printed or invented.",
+    "quoteCandidates": [],
+    "separatedControlText": [
+      "TWO reasons for choosing the SAME named local business, 1 each; business name 1 separately. No personal model answer printed or invented."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 2,
+    "cardId": "lcvp-2019-cl-c5d-2",
+    "pages": [
+      16
+    ],
+    "originalFragment": "THREE distinct challenges 1 each plus THREE matching descriptions of how they can be overcome 1 each. Keep each solution linked to its challenge. Full original 10-model challenge pool: Funding/sponsorship/donations - to enable the organisation to set up/offer a service/cover running costs",
+    "quoteCandidates": [
+      "Funding/sponsorship/donations - to enable the organisation to set up/offer a service/cover running costs"
+    ],
+    "separatedControlText": [
+      "THREE distinct challenges 1 each plus THREE matching descriptions of how they can be overcome 1 each. Keep each solution linked to its challenge. ",
+      "Full original 10-model challenge pool:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 3,
+    "cardId": "lcvp-2019-cl-c5d-2",
+    "pages": [
+      16
+    ],
+    "originalFragment": "Finding a suitable location.",
+    "quoteCandidates": [
+      "Finding a suitable location."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 4,
+    "cardId": "lcvp-2020-cl-c4ai",
+    "pages": [
+      15
+    ],
+    "originalFragment": "Name the career investigated; the source prints no named career example and none is invented.",
+    "quoteCandidates": [],
+    "separatedControlText": [
+      "Name the career investigated; the source prints no named career example and none is invented."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 5,
+    "cardId": "lcvp-2023-cl-b3i",
+    "pages": [
+      7
+    ],
+    "originalFragment": "Postal surveys.",
+    "quoteCandidates": [
+      "Postal surveys."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 6,
+    "cardId": "lcvp-2023-cl-b3i",
+    "pages": [
+      7
+    ],
+    "originalFragment": "Press releases etc..",
+    "quoteCandidates": [
+      "Press releases etc.."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 7,
+    "cardId": "lcvp-2023-cl-c1c",
+    "pages": [
+      9,
+      10
+    ],
+    "originalFragment": "10. Provides a product or service to the local community No repetition of expansions.",
+    "quoteCandidates": [
+      "10. Provides a product or service to the local community",
+      "No repetition of expansions"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": false,
+    "operations": [
+      "Separated printed repetition instruction for its own source lookup; repetition is retained."
+    ],
+    "completeCardApproved": false
+  },
+  {
+    "index": 8,
+    "cardId": "lcvp-2023-cl-c3c",
+    "pages": [
+      14
+    ],
+    "originalFragment": "8. Keeps a business relevant/up to date in the modern business world No repetition of expansions No repetition of expansions.",
+    "quoteCandidates": [
+      "8. Keeps a business relevant/up to date in the modern business world",
+      "No repetition of expansions",
+      "No repetition of expansions"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": false,
+    "operations": [
+      "Separated printed repetition instruction for its own source lookup; repetition is retained."
+    ],
+    "completeCardApproved": false
+  },
+  {
+    "index": 9,
+    "cardId": "lcvp-2024-cl-c3b",
+    "pages": [
+      9
+    ],
+    "originalFragment": "Three questions relevant to the aspect mentioned in part (a). No repetition of questions/need to be specific to the one aspect only..",
+    "quoteCandidates": [
+      "Three questions relevant to the aspect mentioned in part (a). No repetition of questions/need to be specific to the one aspect only.."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 10,
+    "cardId": "lcvp-2024-cl-c3d",
+    "pages": [
+      10
+    ],
+    "originalFragment": "Challenge/Issue → Way to overcome (Examples)",
+    "quoteCandidates": [
+      "Challenge/Issue",
+      "Way to overcome (Examples)"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 11,
+    "cardId": "lcvp-2024-cl-c3d",
+    "pages": [
+      10
+    ],
+    "originalFragment": "Housing/homelessness → Discussion with council/politicians",
+    "quoteCandidates": [
+      "Housing/homelessness",
+      "Discussion with council/politicians"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 12,
+    "cardId": "lcvp-2024-cl-c3d",
+    "pages": [
+      10
+    ],
+    "originalFragment": "Employment/availability of jobs/lack of workers → Attract new employers to the local areas/work with education partners to provide training to attract certain industries",
+    "quoteCandidates": [
+      "Employment/availability of jobs/lack of workers",
+      "Attract new employers to the local areas/work with education partners to provide training to attract certain industries"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 13,
+    "cardId": "lcvp-2024-cl-c3d",
+    "pages": [
+      10
+    ],
+    "originalFragment": "Transport/Infrastructure → Lobby transport companies/council to provide infrastructure/local link buses",
+    "quoteCandidates": [
+      "Transport/Infrastructure",
+      "Lobby transport companies/council to provide infrastructure/local link buses"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 14,
+    "cardId": "lcvp-2024-cl-c3d",
+    "pages": [
+      10
+    ],
+    "originalFragment": "Education/school places → Contact Dept. of Education to increase places",
+    "quoteCandidates": [
+      "Education/school places",
+      "Contact Dept. of Education to increase places"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 15,
+    "cardId": "lcvp-2024-cl-c3d",
+    "pages": [
+      10
+    ],
+    "originalFragment": "Environment/Litter/pollution → Promote environmental awareness in the local area/voluntary groups/clean ups/electric car charging points",
+    "quoteCandidates": [
+      "Environment/Litter/pollution",
+      "Promote environmental awareness in the local area/voluntary groups/clean ups/electric car charging points"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 16,
+    "cardId": "lcvp-2024-cl-c3d",
+    "pages": [
+      10
+    ],
+    "originalFragment": "Lack of facilities → Politicians/Local Authority/Funding/Fundraise/Donations",
+    "quoteCandidates": [
+      "Lack of facilities",
+      "Politicians/Local Authority/Funding/Fundraise/Donations"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 17,
+    "cardId": "lcvp-2024-cl-c3d",
+    "pages": [
+      10
+    ],
+    "originalFragment": "Social issues (vandalism/crime/gangs/addiction) → Community groups /cameras/available funding",
+    "quoteCandidates": [
+      "Social issues (vandalism/crime/gangs/addiction)",
+      "Community groups /cameras/available funding"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 18,
+    "cardId": "lcvp-2024-cl-c6d",
+    "pages": [
+      15
+    ],
+    "originalFragment": "10. Compliance with Health and Safety regulations leads to less chance of inspections and therefore less chance your business will be closed down/avoids fines No repetition of points.",
+    "quoteCandidates": [
+      "10. Compliance with Health and Safety regulations leads to less chance of inspections and therefore less chance your business will be closed down/avoids fines",
+      "No repetition of points"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": false,
+    "operations": [
+      "Separated printed repetition instruction for its own source lookup; repetition is retained."
+    ],
+    "completeCardApproved": false
+  },
+  {
+    "index": 19,
+    "cardId": "lcvp-2017-cl-c2b",
+    "pages": [
+      10
+    ],
+    "originalFragment": "Non visual: Body language, gestures, tone of voice. Original instruction: No repetition.",
+    "quoteCandidates": [
+      "Non visual: Body language, gestures, tone of voice."
+    ],
+    "separatedControlText": [
+      "Original instruction: No repetition."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 20,
+    "cardId": "lcvp-2016-cl-c2b",
+    "pages": [
+      10
+    ],
+    "originalFragment": "Decide on the charity they will donate the money raised. Materials have already been purchased. Keep advertising in the original pool; the source excludes purchased materials, not advertising.",
+    "quoteCandidates": [
+      "Decide on the charity they will donate the money raised."
+    ],
+    "separatedControlText": [
+      "Materials have already been purchased. Keep advertising in the original pool; the source excludes purchased materials, not advertising."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 21,
+    "cardId": "lcvp-2016-cl-c2d",
+    "pages": [
+      10
+    ],
+    "originalFragment": "Review of portfolio item – have enough information to write up an Enterprise Report/Action Plan/Summary Report. Original 3@3m (1+1+1). No repetition of points.",
+    "quoteCandidates": [
+      "Review of portfolio item – have enough information to write up an Enterprise Report/Action Plan/Summary Report."
+    ],
+    "separatedControlText": [
+      "Original 3@3m (1+1+1). No repetition of points."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 22,
+    "cardId": "lcvp-2015-cl-c2b",
+    "pages": [
+      9
+    ],
+    "originalFragment": "Rely on people who work for nothing e.g. volunteers. — Employ staff and pay wages to workers.",
+    "quoteCandidates": [
+      "Rely on people who work for nothing e.g. volunteers.",
+      "Employ staff and pay wages to workers."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 23,
+    "cardId": "lcvp-2015-cl-c2b",
+    "pages": [
+      9
+    ],
+    "originalFragment": "Non profit making/concerned with social issues. — Motivated by making profit.",
+    "quoteCandidates": [
+      "Non profit making/concerned with social issues.",
+      "Motivated by making profit."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 24,
+    "cardId": "lcvp-2015-cl-c2b",
+    "pages": [
+      9
+    ],
+    "originalFragment": "They are financed by donations/grants/fundraising. — Raise funds through loans, investors.",
+    "quoteCandidates": [
+      "They are financed by donations/grants/fundraising.",
+      "Raise funds through loans, investors."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 25,
+    "cardId": "lcvp-2015-cl-c2b",
+    "pages": [
+      9
+    ],
+    "originalFragment": "They are accountable to those who avail of services/clients. — They are accountable to shareholders/owners.",
+    "quoteCandidates": [
+      "They are accountable to those who avail of services/clients.",
+      "They are accountable to shareholders/owners."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 26,
+    "cardId": "lcvp-2015-cl-c2b",
+    "pages": [
+      9
+    ],
+    "originalFragment": "Aim is to help others. — Aim is to produce a product/supply service.",
+    "quoteCandidates": [
+      "Aim is to help others.",
+      "Aim is to produce a product/supply service."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 27,
+    "cardId": "lcvp-2015-cl-c2b",
+    "pages": [
+      9
+    ],
+    "originalFragment": "Benefits the community. — Benefits owners/investors",
+    "quoteCandidates": [
+      "Benefits the community.",
+      "Benefits owners/investors"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 28,
+    "cardId": "lcvp-2014-cl-c6a",
+    "pages": [
+      14
+    ],
+    "originalFragment": "Self Confident The printed names above are retained; the scheme prints no explanation for them.",
+    "quoteCandidates": [
+      "Self Confident"
+    ],
+    "separatedControlText": [
+      "The printed names above are retained; the scheme prints no explanation for them."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 29,
+    "cardId": "lcvp-2014-cl-c6d",
+    "pages": [
+      14
+    ],
+    "originalFragment": "Comes up with an idea/sets up the business — Implements entrepeneur’s idea/runs the business on a daily basis",
+    "quoteCandidates": [
+      "Comes up with an idea/sets up the business",
+      "Implements entrepeneur’s idea/runs the business on a daily basis"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 30,
+    "cardId": "lcvp-2014-cl-c6d",
+    "pages": [
+      14
+    ],
+    "originalFragment": "Owns the business — Is an employee of the business",
+    "quoteCandidates": [
+      "Owns the business",
+      "Is an employee of the business"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 31,
+    "cardId": "lcvp-2014-cl-c6d",
+    "pages": [
+      14
+    ],
+    "originalFragment": "Takes a risk — Manages the risk/takes no personal/monetary risk",
+    "quoteCandidates": [
+      "Takes a risk",
+      "Manages the risk/takes no personal/monetary risk"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 32,
+    "cardId": "lcvp-2014-cl-c6d",
+    "pages": [
+      14
+    ],
+    "originalFragment": "May make a large profit or make a loss — Earns a set salary",
+    "quoteCandidates": [
+      "May make a large profit or make a loss",
+      "Earns a set salary"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 33,
+    "cardId": "lcvp-2014-cl-c6d",
+    "pages": [
+      14
+    ],
+    "originalFragment": "May not have specific skills — Usually have a skill or qualification in management",
+    "quoteCandidates": [
+      "May not have specific skills",
+      "Usually have a skill or qualification in management"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 34,
+    "cardId": "lcvp-2014-cl-c6d",
+    "pages": [
+      14
+    ],
+    "originalFragment": "Long term planning — Implements short term plan",
+    "quoteCandidates": [
+      "Long term planning",
+      "Implements short term plan"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 35,
+    "cardId": "lcvp-2010-cl-a5",
+    "pages": [
+      4
+    ],
+    "originalFragment": "1. His CV is not as good as it could be/it is not a good show case. 2. His CV is not updated e.g. further education 3. He has worked as an Architectural technician/ it is hard to get employment in the construction sector. 4. Not flexible/not willing to emigrate 5. No personal contact with potential employers/he is sending out, uploading CV to employers 6. Lacks employment experience 2 @ 2m (1 + 1) Complete original guidance: His CV is not as good as it could be/it is not a good show case.",
+    "quoteCandidates": [
+      "1. His CV is not as good as it could be/it is not a good show case. 2. His CV is not updated e.g. further education 3. He has worked as an Architectural technician/ it is hard to get employment in the construction sector. 4. Not flexible/not willing to emigrate 5. No personal contact with potential employers/he is sending out, uploading CV to employers 6. Lacks employment experience 2 @ 2m (1 + 1)",
+      "His CV is not as good as it could be/it is not a good show case."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 36,
+    "cardId": "lcvp-2010-cl-a7",
+    "pages": [
+      5
+    ],
+    "originalFragment": "1. Your answers allow an employer to get to know more about you and more about your personality than what is on your CV/give detailed responses/research the company/anticipate questions in advance/prepare answers. 2. You only get one chance to make a first impression so dress appropriately/ use of body language/shaking hands/asking inappropriate questions 3. Ensure employers won’t find out anything inappropriate about you from social networking sites. 4. Interviews become easier when you have practiced public speaking. 3 @ 2m (1 + 1) Complete original guidance: Your answers allow an employer to get to know more about you and more about your personality than what is on your CV/give detailed responses/research the company/anticipate questions in advance/prepare answers.",
+    "quoteCandidates": [
+      "1. Your answers allow an employer to get to know more about you and more about your personality than what is on your CV/give detailed responses/research the company/anticipate questions in advance/prepare answers. 2. You only get one chance to make a first impression so dress appropriately/ use of body language/shaking hands/asking inappropriate questions 3. Ensure employers won’t find out anything inappropriate about you from social networking sites. 4. Interviews become easier when you have practiced public speaking. 3 @ 2m (1 + 1)",
+      "Your answers allow an employer to get to know more about you and more about your personality than what is on your CV/give detailed responses/research the company/anticipate questions in advance/prepare answers."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 37,
+    "cardId": "lcvp-2010-cl-a8",
+    "pages": [
+      5
+    ],
+    "originalFragment": "1. Some people are opting to start their own businesses/Entrepreneurial activity is strong in Ireland which is good for the economy/will bring on even more business/ some past candidates who used her services are now employing people themselves. 2. Many are using the fact that they are out of a job as a chance to review their own career paths. Two statements 1@ 4m (2 + 2) 1@ 2m (0, 2) Complete original guidance: Some people are opting to start their own businesses/Entrepreneurial activity is strong in Ireland which is good for the economy/will bring on even more business/ some past candidates who used her services are now employing people themselves.",
+    "quoteCandidates": [
+      "1. Some people are opting to start their own businesses/Entrepreneurial activity is strong in Ireland which is good for the economy/will bring on even more business/ some past candidates who used her services are now employing people themselves. 2. Many are using the fact that they are out of a job as a chance to review their own career paths. Two statements 1@ 4m (2 + 2) 1@ 2m (0, 2)",
+      "Some people are opting to start their own businesses/Entrepreneurial activity is strong in Ireland which is good for the economy/will bring on even more business/ some past candidates who used her services are now employing people themselves."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 38,
+    "cardId": "lcvp-2010-cl-b2i",
+    "pages": [
+      6
+    ],
+    "originalFragment": "1. The County Enterprise Boards promote entrepreneurship/by helping existing Enterprises and new enterprises in local areas/help new enterprises with grants, advice or mentoring. 2. The County Councils look after local areas/ they have responsibility for planning/ environmental issues and amenities in these areas. 2 @ 3m (2 + 1) Complete original guidance: The County Enterprise Boards promote entrepreneurship/by helping existing Enterprises and new enterprises in local areas/help new enterprises with grants, advice or mentoring.",
+    "quoteCandidates": [
+      "1. The County Enterprise Boards promote entrepreneurship/by helping existing Enterprises and new enterprises in local areas/help new enterprises with grants, advice or mentoring. 2. The County Councils look after local areas/ they have responsibility for planning/ environmental issues and amenities in these areas. 2 @ 3m (2 + 1)",
+      "The County Enterprise Boards promote entrepreneurship/by helping existing Enterprises and new enterprises in local areas/help new enterprises with grants, advice or mentoring."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 39,
+    "cardId": "lcvp-2010-cl-b2i-2",
+    "pages": [
+      6
+    ],
+    "originalFragment": "1. The County Enterprise Boards promote entrepreneurship/by helping existing Enterprises and new enterprises in local areas/help new enterprises with grants, advice or mentoring. 2. The County Councils look after local areas/ they have responsibility for planning/ environmental issues and amenities in these areas. 2 @ 3m (2 + 1) Complete original guidance: The County Councils look after local areas/ they have responsibility for planning/ environmental issues and amenities in these areas.",
+    "quoteCandidates": [
+      "1. The County Enterprise Boards promote entrepreneurship/by helping existing Enterprises and new enterprises in local areas/help new enterprises with grants, advice or mentoring. 2. The County Councils look after local areas/ they have responsibility for planning/ environmental issues and amenities in these areas. 2 @ 3m (2 + 1)",
+      "The County Councils look after local areas/ they have responsibility for planning/ environmental issues and amenities in these areas."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 40,
+    "cardId": "lcvp-2010-cl-b3iii",
+    "pages": [
+      8
+    ],
+    "originalFragment": "1. Scenic walks/Tidy Towns/Litter Campaigns/landscaping 2. Beach 3. Mill 4. Adventure Centre 5. Resource Centre 6. Employer 7. Creche 8. Website 2 @ 3m 1m – statement of the project 1m – how they met the challenge 1m – retain what’s good about the area No repetition of points. Complete original guidance: Scenic walks/Tidy Towns/Litter Campaigns/landscaping",
+    "quoteCandidates": [
+      "1. Scenic walks/Tidy Towns/Litter Campaigns/landscaping 2. Beach 3. Mill 4. Adventure Centre 5. Resource Centre 6. Employer 7. Creche 8. Website 2 @ 3m 1m – statement of the project 1m – how they met the challenge 1m – retain what’s good about the area No repetition of points.",
+      "Scenic walks/Tidy Towns/Litter Campaigns/landscaping"
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 41,
+    "cardId": "lcvp-2010-cl-c1d",
+    "pages": [
+      9
+    ],
+    "originalFragment": "1. An entrepreneur comes up with an idea/ a manager is responsible for implementing it/a particular function/running the business. 2. An entrepreneur takes risks whereas a manager does not necessarily take a risk. 3. An entrepreneur works for themselves whereas a manager is often employed by others. 4. An entrepreneur may not have specific training whereas a manager has specific training in one or more areas. 5. An entrepreneur has the potential to make high profits whereas a manager is paid a set salary. 6. An entrepreneur sets up the business and the manager runs it. Contrasts must be evident. No repetition of points. 3 @ 3m (1 + 2) Complete original guidance: An entrepreneur comes up with an idea/ a manager is responsible for implementing it/a particular function/running the business.",
+    "quoteCandidates": [
+      "1. An entrepreneur comes up with an idea/ a manager is responsible for implementing it/a particular function/running the business. 2. An entrepreneur takes risks whereas a manager does not necessarily take a risk. 3. An entrepreneur works for themselves whereas a manager is often employed by others. 4. An entrepreneur may not have specific training whereas a manager has specific training in one or more areas. 5. An entrepreneur has the potential to make high profits whereas a manager is paid a set salary. 6. An entrepreneur sets up the business and the manager runs it. Contrasts must be evident. No repetition of points. 3 @ 3m (1 + 2)",
+      "An entrepreneur comes up with an idea/ a manager is responsible for implementing it/a particular function/running the business."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 42,
+    "cardId": "lcvp-2010-cl-c2b",
+    "pages": [
+      10
+    ],
+    "originalFragment": "Benefits of teamwork 1. You get more work done/quicker/work shared. 2. Everyone takes ownership of the part they are responsible for/responsibility shared/no one under too much pressure 3. Experience & skills are shared/ variety of strengths/weaknesses/more ideas. 4. Disputes are avoided as communication with each other is essential in teamwork/everyone has a say. 5. Workers are more contented as relationships with colleagues improve/better motivation. 6. Workers can work closely with those who have a common interest. 7. Easier to solve problems, more than one approach reviewed. 8. Communication/interpersonal skills improved. 3 @ 2m (1 + 1) Complete original guidance: You get more work done/quicker/work shared.",
+    "quoteCandidates": [
+      "Benefits of teamwork 1. You get more work done/quicker/work shared. 2. Everyone takes ownership of the part they are responsible for/responsibility shared/no one under too much pressure 3. Experience & skills are shared/ variety of strengths/weaknesses/more ideas. 4. Disputes are avoided as communication with each other is essential in teamwork/everyone has a say. 5. Workers are more contented as relationships with colleagues improve/better motivation. 6. Workers can work closely with those who have a common interest. 7. Easier to solve problems, more than one approach reviewed. 8. Communication/interpersonal skills improved. 3 @ 2m (1 + 1)",
+      "You get more work done/quicker/work shared."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 43,
+    "cardId": "lcvp-2010-cl-c2d",
+    "pages": [
+      11
+    ],
+    "originalFragment": "1. Compare what was achieved to the plans/targets drawn up/aims/goals/ how successful was the activity? 2. Class discussion. 3. Ask teachers/other adults. 4. Teams can review how each member has developed/ new skills learnt/quality of what was learned?/do a SWOT/SCOT/SPOT analysis 5. Were there many disagreements? 6. How were disputes settled? 7. Questionnaires. 3 @ 3m (1 + 1 + 1) Complete original guidance: Compare what was achieved to the plans/targets drawn up/aims/goals/ how successful was the activity?",
+    "quoteCandidates": [
+      "1. Compare what was achieved to the plans/targets drawn up/aims/goals/ how successful was the activity? 2. Class discussion. 3. Ask teachers/other adults. 4. Teams can review how each member has developed/ new skills learnt/quality of what was learned?/do a SWOT/SCOT/SPOT analysis 5. Were there many disagreements? 6. How were disputes settled? 7. Questionnaires. 3 @ 3m (1 + 1 + 1)",
+      "Compare what was achieved to the plans/targets drawn up/aims/goals/ how successful was the activity?"
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 44,
+    "cardId": "lcvp-2010-cl-c3b",
+    "pages": [
+      11
+    ],
+    "originalFragment": "1. The work involves dealing with the public. 2. The worker must be willing to satisfy the demands of the customer in a pleasant way/good public image/good reputation. 3. It is important that the customers feel happy with the service so that they return. 4. Gives the business a competitive edge/boosts sales. 3 points 2 @ 2m (0, 2) 1 @ 1m Complete original guidance: The work involves dealing with the public.",
+    "quoteCandidates": [
+      "1. The work involves dealing with the public. 2. The worker must be willing to satisfy the demands of the customer in a pleasant way/good public image/good reputation. 3. It is important that the customers feel happy with the service so that they return. 4. Gives the business a competitive edge/boosts sales. 3 points 2 @ 2m (0, 2) 1 @ 1m",
+      "The work involves dealing with the public."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 45,
+    "cardId": "lcvp-2010-cl-c3c",
+    "pages": [
+      12
+    ],
+    "originalFragment": "1. Follow all instructions/use black biro/block caps/include photos if requested. 2. Print details so that your handwriting can be read/complete on computer if you can/legibility/correct spelling. 3. Answer all parts/be honest/include an extra sheet if necessary/ensure you sign the form 4. Take a copy of the blank form and practise filling it in. 5. Keep a copy of the completed form/for interview preparation. Submit in good time so you are not disqualified for being late. 6. Do not leave to the last minute/rush filling in the form. 4 @ 2m (1+1) Complete original guidance: Follow all instructions/use black biro/block caps/include photos if requested.",
+    "quoteCandidates": [
+      "1. Follow all instructions/use black biro/block caps/include photos if requested. 2. Print details so that your handwriting can be read/complete on computer if you can/legibility/correct spelling. 3. Answer all parts/be honest/include an extra sheet if necessary/ensure you sign the form 4. Take a copy of the blank form and practise filling it in. 5. Keep a copy of the completed form/for interview preparation. Submit in good time so you are not disqualified for being late. 6. Do not leave to the last minute/rush filling in the form. 4 @ 2m (1+1)",
+      "Follow all instructions/use black biro/block caps/include photos if requested."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 46,
+    "cardId": "lcvp-2010-cl-c3d",
+    "pages": [
+      12
+    ],
+    "originalFragment": "1. Details on wages/salary, how much you are paid/when you are paid/ how you are paid/overtime bonus. 2. Holiday entitlements such as when work year begins/ when you can take holidays/ how many days holidays. 3. Sick leave entitlements, how many days before a cert is needed/ details on payment while you are ill. 4. Details of the job you are appointed to do/ job title 5. Code of conduct/grievance procedure, who you can complain to and how you should complain. 6. Details on statutory leave such as parental leave/maternity leave. 7. Employers’ name/address, Employees’ name/address. 8. Employees’ start date/duration of contract. 9. Signature of employee. 2 @ 2m (1+1) 2 @ 1m Complete original guidance: Details on wages/salary, how much you are paid/when you are paid/ how you are paid/overtime bonus.",
+    "quoteCandidates": [
+      "1. Details on wages/salary, how much you are paid/when you are paid/ how you are paid/overtime bonus. 2. Holiday entitlements such as when work year begins/ when you can take holidays/ how many days holidays. 3. Sick leave entitlements, how many days before a cert is needed/ details on payment while you are ill. 4. Details of the job you are appointed to do/ job title 5. Code of conduct/grievance procedure, who you can complain to and how you should complain. 6. Details on statutory leave such as parental leave/maternity leave. 7. Employers’ name/address, Employees’ name/address. 8. Employees’ start date/duration of contract. 9. Signature of employee. 2 @ 2m (1+1) 2 @ 1m",
+      "Details on wages/salary, how much you are paid/when you are paid/ how you are paid/overtime bonus."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 47,
+    "cardId": "lcvp-2010-cl-c4b",
+    "pages": [
+      13
+    ],
+    "originalFragment": "1. A good planner will ensure goals are achieved and carried out. 2. They have a knowledge of all aspects of the work of the organisation. 3. Charismatic personality so that people will work with them. 4. Good decision maker so that progress can be made. 5. Having good communication and listening skills. 6. Being innovative, not afraid to try out new things. 7. Being a good motivator so that he/she can encourage others in the organisation. 8. Able to delegate. 3 @ 2m (1+1) Complete original guidance: A good planner will ensure goals are achieved and carried out.",
+    "quoteCandidates": [
+      "1. A good planner will ensure goals are achieved and carried out. 2. They have a knowledge of all aspects of the work of the organisation. 3. Charismatic personality so that people will work with them. 4. Good decision maker so that progress can be made. 5. Having good communication and listening skills. 6. Being innovative, not afraid to try out new things. 7. Being a good motivator so that he/she can encourage others in the organisation. 8. Able to delegate. 3 @ 2m (1+1)",
+      "A good planner will ensure goals are achieved and carried out."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 48,
+    "cardId": "lcvp-2010-cl-c4c",
+    "pages": [
+      13
+    ],
+    "originalFragment": "1. They are more profitable/sucessful. 2. They have a good reputation as an employer and generally. 3. Workers are happy/less stressed/ less staff turnover/less industrial relations problems. 4. Staff know their role/more productivity/motivated 3 @ 2m (1 + 1) Complete original guidance: They are more profitable/sucessful.",
+    "quoteCandidates": [
+      "1. They are more profitable/sucessful. 2. They have a good reputation as an employer and generally. 3. Workers are happy/less stressed/ less staff turnover/less industrial relations problems. 4. Staff know their role/more productivity/motivated 3 @ 2m (1 + 1)",
+      "They are more profitable/sucessful."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 49,
+    "cardId": "lcvp-2010-cl-c4dii",
+    "pages": [
+      14
+    ],
+    "originalFragment": "1 Attend training course to get outside help. 2 Practise speaking in public/join a drama group 3 Improve your ICT skills/report writing skills 4 Be well prepared so that you are not worrying about being caught out/you can answer questions asked/Mock Interviews 5 Research/read self help books/web sites. 3 @ 2m (1 + 1) Complete original guidance: Attend training course to get outside help.",
+    "quoteCandidates": [
+      "1 Attend training course to get outside help. 2 Practise speaking in public/join a drama group 3 Improve your ICT skills/report writing skills 4 Be well prepared so that you are not worrying about being caught out/you can answer questions asked/Mock Interviews 5 Research/read self help books/web sites. 3 @ 2m (1 + 1)",
+      "Attend training course to get outside help."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 50,
+    "cardId": "lcvp-2010-cl-c5b",
+    "pages": [
+      14
+    ],
+    "originalFragment": "1. The classes teamwork skills are practised/importance of listening to others. 2. Awareness of helping others/the charity, is created which is good. 3. Personal skills can be developed as the students can pick different roles to carry out. 4. The self esteem of the students will improve as they will have a high profile around the school during this activity/work with people you have never worked with before. 5. Taught the importance of planning which will help drawing up plans/study plans. 6. Helped to complete an item for the Link Modules portfolio. 3 @ 2m (1+1) Complete original guidance: The classes teamwork skills are practised/importance of listening to others.",
+    "quoteCandidates": [
+      "1. The classes teamwork skills are practised/importance of listening to others. 2. Awareness of helping others/the charity, is created which is good. 3. Personal skills can be developed as the students can pick different roles to carry out. 4. The self esteem of the students will improve as they will have a high profile around the school during this activity/work with people you have never worked with before. 5. Taught the importance of planning which will help drawing up plans/study plans. 6. Helped to complete an item for the Link Modules portfolio. 3 @ 2m (1+1)",
+      "The classes teamwork skills are practised/importance of listening to others."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 51,
+    "cardId": "lcvp-2010-cl-c5c",
+    "pages": [
+      15
+    ],
+    "originalFragment": "1. Targets can be set so that a realistic amount for the charity can be raised/is it worth doing/going ahead with? 2. Monitor the amount of money collected for the charity by keeping lists. 3. Financial planning to decide on what to charge. 4. It will allow students interact with business if they decided to get sponsorship. 1 @ 3m (2 + 1) 1 @ 2m (0, 2) Complete original guidance: Targets can be set so that a realistic amount for the charity can be raised/is it worth doing/going ahead with?",
+    "quoteCandidates": [
+      "1. Targets can be set so that a realistic amount for the charity can be raised/is it worth doing/going ahead with? 2. Monitor the amount of money collected for the charity by keeping lists. 3. Financial planning to decide on what to charge. 4. It will allow students interact with business if they decided to get sponsorship. 1 @ 3m (2 + 1) 1 @ 2m (0, 2)",
+      "Targets can be set so that a realistic amount for the charity can be raised/is it worth doing/going ahead with?"
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 52,
+    "cardId": "lcvp-2010-cl-c5d",
+    "pages": [
+      15
+    ],
+    "originalFragment": "1. Ask the teacher to act as mediator/listens to everyone’s opinions/get written opinions, statements /impartial. 2. Have class discussion about who would be best doing what/each person can explain their strengths/that the best is chosen for the job. 3. Define each responsibility/role so that each member is clear about what is involved in each/should eliminate disagreements so everyone is involved. 4. Set up small teams rather than individuals to take on responsibilities/shared skills,workload/better decisions. 3 @ 3m (1+1+1) Complete original guidance: Ask the teacher to act as mediator/listens to everyone’s opinions/get written opinions, statements /impartial.",
+    "quoteCandidates": [
+      "1. Ask the teacher to act as mediator/listens to everyone’s opinions/get written opinions, statements /impartial. 2. Have class discussion about who would be best doing what/each person can explain their strengths/that the best is chosen for the job. 3. Define each responsibility/role so that each member is clear about what is involved in each/should eliminate disagreements so everyone is involved. 4. Set up small teams rather than individuals to take on responsibilities/shared skills,workload/better decisions. 3 @ 3m (1+1+1)",
+      "Ask the teacher to act as mediator/listens to everyone’s opinions/get written opinions, statements /impartial."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 53,
+    "cardId": "lcvp-2010-cl-c6a",
+    "pages": [
+      16
+    ],
+    "originalFragment": "1. You get to know what is involved in a particular job. 2. You experience the reality of having to be somewhere on time/ each day etc./taste of the world of work. 3. You have a referee for your CV/a contact. 4. You may get offered summer/ part time work. 5. You can make more informed decisions about your career choices. 6. You learn new skills/improve skills. 7. You can improve your self esteem/confidence from interaction with other adults. 8. Helped complete your Link Modules portfolio. 9. Motivates you to work harder in school. 2 @ 2m (1 + 1) Complete original guidance: You get to know what is involved in a particular job.",
+    "quoteCandidates": [
+      "1. You get to know what is involved in a particular job. 2. You experience the reality of having to be somewhere on time/ each day etc./taste of the world of work. 3. You have a referee for your CV/a contact. 4. You may get offered summer/ part time work. 5. You can make more informed decisions about your career choices. 6. You learn new skills/improve skills. 7. You can improve your self esteem/confidence from interaction with other adults. 8. Helped complete your Link Modules portfolio. 9. Motivates you to work harder in school. 2 @ 2m (1 + 1)",
+      "You get to know what is involved in a particular job."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 54,
+    "cardId": "lcvp-2010-cl-c6b",
+    "pages": [
+      16
+    ],
+    "originalFragment": "1. To provide safe working condition/proper facilities/breaks/holidays/proper working machines etc. 2. To provide proper training/instruction/adequate signs displayed/fire drills 3. To provide safety clothing & equipment. 4. Prepare a safety statement/ensure risks are assessed. 5. Take steps to avoid bullying. 6. Appoint a Safety Officer/report accidents to Health and Safety Officer. 2 @ 3m (1 + 2) Explanation and example Complete original guidance: To provide safe working condition/proper facilities/breaks/holidays/proper working machines etc.",
+    "quoteCandidates": [
+      "1. To provide safe working condition/proper facilities/breaks/holidays/proper working machines etc. 2. To provide proper training/instruction/adequate signs displayed/fire drills 3. To provide safety clothing & equipment. 4. Prepare a safety statement/ensure risks are assessed. 5. Take steps to avoid bullying. 6. Appoint a Safety Officer/report accidents to Health and Safety Officer. 2 @ 3m (1 + 2) Explanation and example",
+      "To provide safe working condition/proper facilities/breaks/holidays/proper working machines etc."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 55,
+    "cardId": "lcvp-2010-cl-c6b",
+    "pages": [
+      16
+    ],
+    "originalFragment": "Appoint a Safety Officer/report accidents to Health and Safety Officer. The source prints (1 + 2), then Explanation and example, without assigning either word to a particular number. Preserve the numeric components without reversing or semantically labelling them.",
+    "quoteCandidates": [
+      "Appoint a Safety Officer/report accidents to Health and Safety Officer."
+    ],
+    "separatedControlText": [
+      "The source prints (1 + 2), then Explanation and example, without assigning either word to a particular number. Preserve the numeric components without reversing or semantically labelling them."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 56,
+    "cardId": "lcvp-2010-cl-c6d",
+    "pages": [
+      17
+    ],
+    "originalFragment": "1. Not having work to do/boredom. 2. Finding it hard to talk to other people/overcoming personal worries/shyness. 3. Lack of training for tasks/no instructions given/finding the work difficult. 4. Not being treated well by the organisation/workers/over worked/exploited/long hours.. 5. Practical issues/transport/timekeeping/dress code. 6. Being excluded/employees not interested in helping the student. 4 @ 2m (1+1) Complete original guidance: Not having work to do/boredom.",
+    "quoteCandidates": [
+      "1. Not having work to do/boredom. 2. Finding it hard to talk to other people/overcoming personal worries/shyness. 3. Lack of training for tasks/no instructions given/finding the work difficult. 4. Not being treated well by the organisation/workers/over worked/exploited/long hours.. 5. Practical issues/transport/timekeeping/dress code. 6. Being excluded/employees not interested in helping the student. 4 @ 2m (1+1)",
+      "Not having work to do/boredom."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 57,
+    "cardId": "lcvp-2011-cl-c1c",
+    "pages": [
+      11
+    ],
+    "originalFragment": "1. You learn new skills such as communication skills by having to get information or pass on information successfully. 2. Improve personal skills e.g. you improve planning/research/organisation skills. 3. Easy to gain awareness/information about the career. 4. You can have new experiences such as interviewing someone from the career/learn about the type of work available/world of work. 5. Complete a portfolio item for the Link Modules on a career investigation. 6. Helped to focus you for the future/make decisions/make contacts/more motivated at school. 3 @ 3m (1 + 2) Complete original guidance: You learn new skills such as communication skills by having to get information or pass on information successfully.",
+    "quoteCandidates": [
+      "1. You learn new skills such as communication skills by having to get information or pass on information successfully. 2. Improve personal skills e.g. you improve planning/research/organisation skills. 3. Easy to gain awareness/information about the career. 4. You can have new experiences such as interviewing someone from the career/learn about the type of work available/world of work. 5. Complete a portfolio item for the Link Modules on a career investigation. 6. Helped to focus you for the future/make decisions/make contacts/more motivated at school. 3 @ 3m (1 + 2)",
+      "You learn new skills such as communication skills by having to get information or pass on information successfully."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 58,
+    "cardId": "lcvp-2011-cl-c1d",
+    "pages": [
+      12
+    ],
+    "originalFragment": "1. Seek unpaid work experience in a relevant business to show that you are really interested in this area of work. 2. Do voluntary work to show you are interested in adding to your CV/ not being idle/personal satisfaction. 3. Investigate what further courses you could take so that you can keep up your skills/retrain/FAS/upskill. 4. Be flexible in what work you would do as this will make you more attractive as an employee. 5. Develop personal skills, such as teamwork which will make you more efficient as a worker. 6. Make personal contact with potential employers/recruitment agencies. 7. Set up your own business: grants/mentoring/fulfill personal ambition. 8. Emigrate: move to a country where your skills /qualifications are needed. You are upskilled/trained which enhances your CV. 3 @ 3m (1 + 2) Complete original guidance: Seek unpaid work experience in a relevant business to show that you are really interested in this area of work.",
+    "quoteCandidates": [
+      "1. Seek unpaid work experience in a relevant business to show that you are really interested in this area of work. 2. Do voluntary work to show you are interested in adding to your CV/ not being idle/personal satisfaction. 3. Investigate what further courses you could take so that you can keep up your skills/retrain/FAS/upskill. 4. Be flexible in what work you would do as this will make you more attractive as an employee. 5. Develop personal skills, such as teamwork which will make you more efficient as a worker. 6. Make personal contact with potential employers/recruitment agencies. 7. Set up your own business: grants/mentoring/fulfill personal ambition. 8. Emigrate: move to a country where your skills /qualifications are needed. You are upskilled/trained which enhances your CV. 3 @ 3m (1 + 2)",
+      "Seek unpaid work experience in a relevant business to show that you are really interested in this area of work."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 59,
+    "cardId": "lcvp-2011-cl-c2c",
+    "pages": [
+      13
+    ],
+    "originalFragment": "1. How well the visit was planned? 2. Did arrangements work according to plan? 3. Participation of all the class members. 4. How welcoming/prepared the organisation we visited was for us? 5. The quality of the research on the organisation. 6. Quality of the questions asked/information received. 3 @ 3m (1 + 2) Complete original guidance: How well the visit was planned?",
+    "quoteCandidates": [
+      "1. How well the visit was planned? 2. Did arrangements work according to plan? 3. Participation of all the class members. 4. How welcoming/prepared the organisation we visited was for us? 5. The quality of the research on the organisation. 6. Quality of the questions asked/information received. 3 @ 3m (1 + 2)",
+      "How well the visit was planned?"
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 60,
+    "cardId": "lcvp-2011-cl-c4d",
+    "pages": [
+      19
+    ],
+    "originalFragment": "1. Improve skills: Better chance of promotion in their job/retention of work. 2. Helps to find work in the future/Enhances your CV/Gives the employee choice for their future. 3. New challenges: Keeps the employee motivated and interested. 4. Certain careers (such as IT) need constant updating because of new developments.. 5. Employees now change careers more often so new qualifications are needed. 6. Renumeration/greater responsibility. 3 @ 3m (1 + 2) Complete original guidance: Improve skills: Better chance of promotion in their job/retention of work.",
+    "quoteCandidates": [
+      "1. Improve skills: Better chance of promotion in their job/retention of work. 2. Helps to find work in the future/Enhances your CV/Gives the employee choice for their future. 3. New challenges: Keeps the employee motivated and interested. 4. Certain careers (such as IT) need constant updating because of new developments.. 5. Employees now change careers more often so new qualifications are needed. 6. Renumeration/greater responsibility. 3 @ 3m (1 + 2)",
+      "Improve skills: Better chance of promotion in their job/retention of work."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 61,
+    "cardId": "lcvp-2011-cl-c5c",
+    "pages": [
+      21
+    ],
+    "originalFragment": "Questionnaire Q.1 Male □ Female □ Q.2 What year are you in? 1st □ 2nd □ 3rd □ 5th □ 6th □ Q.3 Would you buy a Friendship Bracelet? Yes □ No □ Q.4 If yes, would you buy bracelets in more than one colour? Yes □ No □ Q.5 Would you buy them for yourself or as a gift? ______________________ Q.6* How much would you be willing to pay for 1 bracelet? ________________ Layout Heading Neatness Instructions Variety of question styles 5 marks 5 @ 1m 5 Questions 5 marks 5 @ 1m *Compulsory Question",
+    "quoteCandidates": [
+      "Questionnaire Q.1 Male □ Female □ Q.2 What year are you in? 1st □ 2nd □ 3rd □ 5th □ 6th □ Q.3 Would you buy a Friendship Bracelet? Yes □ No □ Q.4 If yes, would you buy bracelets in more than one colour? Yes □ No □ Q.5 Would you buy them for yourself or as a gift? ______________________ Q.6* How much would you be willing to pay for 1 bracelet? ________________ Layout Heading Neatness Instructions Variety of question styles 5 marks 5 @ 1m 5 Questions 5 marks 5 @ 1m *Compulsory Question"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 62,
+    "cardId": "lcvp-2012-cl-a6",
+    "pages": [
+      6
+    ],
+    "originalFragment": "What could Dermot have done to reduce Tom’s stress levels on this particular project? 4 marks 1. He should have regular meetings from the beginning of the project to make sure that everyone is clear on all aspects of the job. 2. He could have provided proper IT training from the outset + valid expansion. 3. He should have made sure the schedule was more realistic + valid expansion. 4. Proper planning at the beginning would have meant revisions would be kept to a minimum. 2 @ 2m (1 + 1) Keep each response distinct and credit it only once. Complete original guidance: He should have regular meetings from the beginning of the project to make sure that everyone is clear on all aspects of the job.",
+    "quoteCandidates": [
+      "What could Dermot have done to reduce Tom’s stress levels on this particular project? 4 marks 1. He should have regular meetings from the beginning of the project to make sure that everyone is clear on all aspects of the job. 2. He could have provided proper IT training from the outset + valid expansion. 3. He should have made sure the schedule was more realistic + valid expansion. 4. Proper planning at the beginning would have meant revisions would be kept to a minimum. 2 @ 2m (1 + 1)",
+      "He should have regular meetings from the beginning of the project to make sure that everyone is clear on all aspects of the job."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:",
+      "Keep each response distinct and credit it only once."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 63,
+    "cardId": "lcvp-2012-cl-a7",
+    "pages": [
+      6
+    ],
+    "originalFragment": "Why is it necessary for managers like Dermot to have good communication skills? Explain your answer. 6 marks 1. Because he has to deal with lots of different people, eg line workers, supervisors,clients. He also-need to control and manage teams on site. 2. He has to deal with employee issues such as: conflicts, individuals whose work may be below standard. 3. As a manager he must appear confident in order to show his authority. 4. He needs to talk to his workers, become aware of problems before they get out of control/affect the work being done. 5. He needs to listen to his workers, to tap into the expertise of the workforce, identify training needs. 3 @ 2m (1 + 1) Keep each response distinct and credit it only once. Complete original guidance: Because he has to deal with lots of different people, eg line workers, supervisors,clients. He also-need to control and manage teams on site.",
+    "quoteCandidates": [
+      "Why is it necessary for managers like Dermot to have good communication skills? Explain your answer. 6 marks 1. Because he has to deal with lots of different people, eg line workers, supervisors,clients. He also-need to control and manage teams on site. 2. He has to deal with employee issues such as: conflicts, individuals whose work may be below standard. 3. As a manager he must appear confident in order to show his authority. 4. He needs to talk to his workers, become aware of problems before they get out of control/affect the work being done. 5. He needs to listen to his workers, to tap into the expertise of the workforce, identify training needs. 3 @ 2m (1 + 1)",
+      "Because he has to deal with lots of different people, eg line workers, supervisors,clients. He also-need to control and manage teams on site."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:",
+      "Keep each response distinct and credit it only once."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 64,
+    "cardId": "lcvp-2012-cl-a8",
+    "pages": [
+      6
+    ],
+    "originalFragment": "Dermot has shown a good aptitude/ability for managment. Do you agree with this statement? Explain your answer. 6 marks 1. He is good at self reflection, admits his own faults e.g bad scheduling. 2. He recognised the value of good employees such as Tom. 3. He has concern for his clients. He listens to clients and is anxious to keep them informed and up to date with developments on site so that they are not concerned. 4. He is good at his job, he has a calm manner,he kept written notes and documentation on the complaints against Tom. He is pleasant but firm. 5. He has good problem solving skills/deals with problems. *Candidates may also present a ‘No’ answer. 3 @ 2m (1 + 1) Keep each response distinct and credit it only once. Complete original guidance: He is good at self reflection, admits his own faults e.g bad scheduling.",
+    "quoteCandidates": [
+      "Dermot has shown a good aptitude/ability for managment. Do you agree with this statement? Explain your answer. 6 marks 1. He is good at self reflection, admits his own faults e.g bad scheduling. 2. He recognised the value of good employees such as Tom. 3. He has concern for his clients. He listens to clients and is anxious to keep them informed and up to date with developments on site so that they are not concerned. 4. He is good at his job, he has a calm manner,he kept written notes and documentation on the complaints against Tom. He is pleasant but firm. 5. He has good problem solving skills/deals with problems. *Candidates may also present a ‘No’ answer. 3 @ 2m (1 + 1)",
+      "He is good at self reflection, admits his own faults e.g bad scheduling."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:",
+      "Keep each response distinct and credit it only once."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 65,
+    "cardId": "lcvp-2012-cl-b1",
+    "pages": [
+      7
+    ],
+    "originalFragment": "Explain the benefits the community resource centre will bring to the people of Glencar. 6 Marks 1. It is a good facility for community groups, crèche, clubs, and local organisations to meet. 2. It provides a social outlet for retired groups, young and older people. 3. It could encourage a good community/entrepreneurial spirit in the area. 4. It may encourage the setting up of new clubs. 5. The resource centre/seasonal tourist office will benefit many local businesses/spin off business/indirect employment- cafes, tourist attractions, B & B’s and hotels. 6. Provide employment in the centre/direct employment. 7. Provides training/up skilling. 3 @ 2marks (1m for stating + 1m for description) Keep each response distinct and credit it only once. Complete original guidance: It is a good facility for community groups, crèche, clubs, and local organisations to meet.",
+    "quoteCandidates": [
+      "Explain the benefits the community resource centre will bring to the people of Glencar. 6 Marks 1. It is a good facility for community groups, crèche, clubs, and local organisations to meet. 2. It provides a social outlet for retired groups, young and older people. 3. It could encourage a good community/entrepreneurial spirit in the area. 4. It may encourage the setting up of new clubs. 5. The resource centre/seasonal tourist office will benefit many local businesses/spin off business/indirect employment- cafes, tourist attractions, B & B’s and hotels. 6. Provide employment in the centre/direct employment. 7. Provides training/up skilling. 3 @ 2marks (1m for stating + 1m for description)",
+      "It is a good facility for community groups, crèche, clubs, and local organisations to meet."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:",
+      "Keep each response distinct and credit it only once."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 66,
+    "cardId": "lcvp-2012-cl-b2i",
+    "pages": [
+      7
+    ],
+    "originalFragment": "1. The County Council needs to know what the local community and business groups want from the centre/involve them in making decisions about the development. 2. The large range of skills and talents within these groups will benefit the committee/costs reduced due to services provided by local people. 3. Business people have the business management and finance skills needed to ensure the success of the project. 4. Business groups may invest in the development of the centre/may sponsor activities in the centre/boost public relations. 5. Generates a better community spirit because if local people are involved from the outset they will be more positive about the community centre and their involvement/running of the centre. 2 @ 2 marks (1 + 1) Keep each response distinct and credit it only once. Complete original guidance: The County Council needs to know what the local community and business groups want from the centre/involve them in making decisions about the development.",
+    "quoteCandidates": [
+      "1. The County Council needs to know what the local community and business groups want from the centre/involve them in making decisions about the development. 2. The large range of skills and talents within these groups will benefit the committee/costs reduced due to services provided by local people. 3. Business people have the business management and finance skills needed to ensure the success of the project. 4. Business groups may invest in the development of the centre/may sponsor activities in the centre/boost public relations. 5. Generates a better community spirit because if local people are involved from the outset they will be more positive about the community centre and their involvement/running of the centre. 2 @ 2 marks (1 + 1)",
+      "The County Council needs to know what the local community and business groups want from the centre/involve them in making decisions about the development."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:",
+      "Keep each response distinct and credit it only once."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 67,
+    "cardId": "lcvp-2012-cl-b2ii",
+    "pages": [
+      7
+    ],
+    "originalFragment": "1. To identify the needs of different groups in society so that they can focus their planning. 2. Make sure money is not wasted in providing services not demanded/already provided in the local area. 3. Consulting local people shows that their opinions matter and they are more likely to support centre when it is operational. 2 @ 2marks (1 + 1) Keep each response distinct and credit it only once. Complete original guidance: To identify the needs of different groups in society so that they can focus their planning.",
+    "quoteCandidates": [
+      "1. To identify the needs of different groups in society so that they can focus their planning. 2. Make sure money is not wasted in providing services not demanded/already provided in the local area. 3. Consulting local people shows that their opinions matter and they are more likely to support centre when it is operational. 2 @ 2marks (1 + 1)",
+      "To identify the needs of different groups in society so that they can focus their planning."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:",
+      "Keep each response distinct and credit it only once."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 68,
+    "cardId": "lcvp-2012-cl-c1d",
+    "pages": [
+      11
+    ],
+    "originalFragment": "Describe how to leave a lasting impression at an interview in order to improve your chances of success. 8 Marks 1. Turn up on time/be punctual. 2. Neat dress, portray a professional image/dressed appropriately/well groomed. 3. Be well prepared/know the facts about the company/review your CV/show that research on the job has been done. 4. Portray positive body language/shake hands/sit correctly/make eye contact/be courteous. 5. Speak clearly and slowly to ensure that the interviewer hears and understands all your answers. Appear confident. 6. Answer all the questions asked, ask for clarification if you do not understand what is being asked/have a intelligent question prepared. 4 @2 m (1 + 1) Keep each response distinct and credit it only once. Complete original guidance: Turn up on time/be punctual.",
+    "quoteCandidates": [
+      "Describe how to leave a lasting impression at an interview in order to improve your chances of success. 8 Marks 1. Turn up on time/be punctual. 2. Neat dress, portray a professional image/dressed appropriately/well groomed. 3. Be well prepared/know the facts about the company/review your CV/show that research on the job has been done. 4. Portray positive body language/shake hands/sit correctly/make eye contact/be courteous. 5. Speak clearly and slowly to ensure that the interviewer hears and understands all your answers. Appear confident. 6. Answer all the questions asked, ask for clarification if you do not understand what is being asked/have a intelligent question prepared. 4 @2 m (1 + 1)",
+      "Turn up on time/be punctual."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:",
+      "Keep each response distinct and credit it only once."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 69,
+    "cardId": "lcvp-2012-cl-c2a",
+    "pages": [
+      11
+    ],
+    "originalFragment": "Outline the reasons why people volunteer for community/charity organisations. 4 marks 1. They want to make a difference and contribute to the community or society/provide better amenities/services for a group of people/improve life for a group of people. 2. People want to do something positive with their freetime/unemployment. 3. It can improve personal skills. 4. Individuals might want to take on a personal challenge or improve self esteem/personal satisfaction/Gaisce. 5. Family members may have benefited from this organisation. 6. Can improve CV/gain experience. 7. Social aspect/meeting new people/making friends. 2 @ 2m (1 + 1) Keep each response distinct and credit it only once. Complete original guidance: They want to make a difference and contribute to the community or society/provide better amenities/services for a group of people/improve life for a group of people.",
+    "quoteCandidates": [
+      "Outline the reasons why people volunteer for community/charity organisations. 4 marks 1. They want to make a difference and contribute to the community or society/provide better amenities/services for a group of people/improve life for a group of people. 2. People want to do something positive with their freetime/unemployment. 3. It can improve personal skills. 4. Individuals might want to take on a personal challenge or improve self esteem/personal satisfaction/Gaisce. 5. Family members may have benefited from this organisation. 6. Can improve CV/gain experience. 7. Social aspect/meeting new people/making friends. 2 @ 2m (1 + 1)",
+      "They want to make a difference and contribute to the community or society/provide better amenities/services for a group of people/improve life for a group of people."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:",
+      "Keep each response distinct and credit it only once."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 70,
+    "cardId": "lcvp-2012-cl-c2b",
+    "pages": [
+      11
+    ],
+    "originalFragment": "State and explain the responsibilities a volunteer has towards the community/charity organisation. 6 marks 1. To respect the aims and values of the organisation. To behave at all times to uphold these values 2. To be committed to the work and do the work to a high standard/fundraising. 3. To attend all training sessions and put information received into practice at work. 4. To respect the confidentiality of the clients of the organisation. 5. Treat members/clients with respect and dignity. 6. Work well with other volunteers/team members. 7. Be trustworthy/reliable/punctual/dependable. Relevant valid expansion required 3 @ 2m (1 + 1) Keep each response distinct and credit it only once. Complete original guidance: To respect the aims and values of the organisation. To behave at all times to uphold these values",
+    "quoteCandidates": [
+      "State and explain the responsibilities a volunteer has towards the community/charity organisation. 6 marks 1. To respect the aims and values of the organisation. To behave at all times to uphold these values 2. To be committed to the work and do the work to a high standard/fundraising. 3. To attend all training sessions and put information received into practice at work. 4. To respect the confidentiality of the clients of the organisation. 5. Treat members/clients with respect and dignity. 6. Work well with other volunteers/team members. 7. Be trustworthy/reliable/punctual/dependable. Relevant valid expansion required 3 @ 2m (1 + 1)",
+      "To respect the aims and values of the organisation. To behave at all times to uphold these values"
+    ],
+    "separatedControlText": [
+      "Complete original guidance:",
+      "Keep each response distinct and credit it only once."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 71,
+    "cardId": "lcvp-2012-cl-c2c",
+    "pages": [
+      12
+    ],
+    "originalFragment": "Describe the issues the community/charity organisation must consider before recruiting volunteers. 6 marks 1. Have they proper policies, procedures and job descriptions in place? 2. Have they correct vetting procedures in place and who checks this? 3. They must provide proper insurance cover and safe working conditions. 4. They must ensure that there is adequate supervision, support/training and resources for volunteers. 5. What areas/jobs are the volunteers needed for and the skill set requires/numbers required. 3 @ 2m (1 + 1) Keep each response distinct and credit it only once. Complete original guidance: Have they proper policies, procedures and job descriptions in place?",
+    "quoteCandidates": [
+      "Describe the issues the community/charity organisation must consider before recruiting volunteers. 6 marks 1. Have they proper policies, procedures and job descriptions in place? 2. Have they correct vetting procedures in place and who checks this? 3. They must provide proper insurance cover and safe working conditions. 4. They must ensure that there is adequate supervision, support/training and resources for volunteers. 5. What areas/jobs are the volunteers needed for and the skill set requires/numbers required. 3 @ 2m (1 + 1)",
+      "Have they proper policies, procedures and job descriptions in place?"
+    ],
+    "separatedControlText": [
+      "Complete original guidance:",
+      "Keep each response distinct and credit it only once."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 72,
+    "cardId": "lcvp-2012-cl-c2d",
+    "pages": [
+      12
+    ],
+    "originalFragment": "Describe how the community/charity organisation can evaluate the success of its use of volunteers. 9 marks 1. Review if the aims of organisation are being met e.g. are the needs of the organisation being met by the volunteers/is the organisation run effectively. They can check the level of volunteer involvement. 2. Check the retention level of volunteers. Do volunteers stay for a long-term and do they remain loyal to the organisation? 3. Survey the volunteers and see if they are satisified with the work and feel valued by the management of the organisation. Ascertain whether or not they feel supported and whether they are benefiting from volunteering for the organisation. 4. Have a group discussion of volunteers so that everyone can contribute. Ensure their opinions and feedback are spontaneous and honest. 5. Survey the clients/local community; are their clients satisfied with the services provided? What would they change? 3 @ 3m (1 + 2) Complete original guidance: Review if the aims of organisation are being met e.g. are the needs of the organisation being met by the volunteers/is the organisation run effectively. They can check the level of volunteer involvement.",
+    "quoteCandidates": [
+      "Describe how the community/charity organisation can evaluate the success of its use of volunteers. 9 marks 1. Review if the aims of organisation are being met e.g. are the needs of the organisation being met by the volunteers/is the organisation run effectively. They can check the level of volunteer involvement. 2. Check the retention level of volunteers. Do volunteers stay for a long-term and do they remain loyal to the organisation? 3. Survey the volunteers and see if they are satisified with the work and feel valued by the management of the organisation. Ascertain whether or not they feel supported and whether they are benefiting from volunteering for the organisation. 4. Have a group discussion of volunteers so that everyone can contribute. Ensure their opinions and feedback are spontaneous and honest. 5. Survey the clients/local community; are their clients satisfied with the services provided? What would they change? 3 @ 3m (1 + 2)",
+      "Review if the aims of organisation are being met e.g. are the needs of the organisation being met by the volunteers/is the organisation run effectively. They can check the level of volunteer involvement."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 73,
+    "cardId": "lcvp-2012-cl-c3b",
+    "pages": [
+      12
+    ],
+    "originalFragment": "Outline three benefits of teamwork in this LCVP activity. 6 marks 1. Goals are achieved faster and the work is shared/more work is done. 2. Decisions can be made or problems solved more quickly. 3. The responsibility is shared so no one person is under too much pressure/everyone takes ownership of the part of the task they are responsible for. 4. Members of a team will have a variety of strengths/skills or ideas/ Experience, skills shared/more ideas. 5. Disputes are avoided as communication is essential in team work/everyone has a say. 6. Pupils can work closely with those who have a common interest. 7. Communication/interpersonal skills are improved. 8. Pupils are more contented, as relationships with class members improve, better motivation. 3 @ 2m (1 + 1) Keep each response distinct and credit it only once. Complete original guidance: Goals are achieved faster and the work is shared/more work is done.",
+    "quoteCandidates": [
+      "Outline three benefits of teamwork in this LCVP activity. 6 marks 1. Goals are achieved faster and the work is shared/more work is done. 2. Decisions can be made or problems solved more quickly. 3. The responsibility is shared so no one person is under too much pressure/everyone takes ownership of the part of the task they are responsible for. 4. Members of a team will have a variety of strengths/skills or ideas/ Experience, skills shared/more ideas. 5. Disputes are avoided as communication is essential in team work/everyone has a say. 6. Pupils can work closely with those who have a common interest. 7. Communication/interpersonal skills are improved. 8. Pupils are more contented, as relationships with class members improve, better motivation. 3 @ 2m (1 + 1)",
+      "Goals are achieved faster and the work is shared/more work is done."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:",
+      "Keep each response distinct and credit it only once."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 74,
+    "cardId": "lcvp-2012-cl-c4a",
+    "pages": [
+      14
+    ],
+    "originalFragment": "Outline why planning is so important in setting up and running an enterprise activity. 4 Marks 1. Aims and activities are established clearly. 2. Everyone knows what they are working towards. 3. You can check the progress of the activity against the plan/to see if any changes are needed/make decisions. 4. It allows a time frame and deadlines which keeps everyone on track. 5. To draw up budgets/schedule of costs/be aware of financial requirements/resources needed/required when applying for a loan or a grant. 6. Carry out SWOT analysis, look at competition, identify weaknesses/anticipate problems. 2 @ 2m (1 + 1) Keep each response distinct and credit it only once. Complete original guidance: Aims and activities are established clearly.",
+    "quoteCandidates": [
+      "Outline why planning is so important in setting up and running an enterprise activity. 4 Marks 1. Aims and activities are established clearly. 2. Everyone knows what they are working towards. 3. You can check the progress of the activity against the plan/to see if any changes are needed/make decisions. 4. It allows a time frame and deadlines which keeps everyone on track. 5. To draw up budgets/schedule of costs/be aware of financial requirements/resources needed/required when applying for a loan or a grant. 6. Carry out SWOT analysis, look at competition, identify weaknesses/anticipate problems. 2 @ 2m (1 + 1)",
+      "Aims and activities are established clearly."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:",
+      "Keep each response distinct and credit it only once."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 75,
+    "cardId": "lcvp-2012-cl-c6b",
+    "pages": [
+      18
+    ],
+    "originalFragment": "Explain the benefits that diversity in the workplace might bring. 6 Marks 1. Younger employees can learn from older employees, vice versa. 2. Employees come from different backgrounds so will have a different outlook/viewpoint, which may help in decision making. 3. You learn tolerance /no one person is better than another. 4. Different work attitudes will have a positive affect on others. 5. Improve a variety of skills eg languages. 2 @ 3m (2 + 1) Complete original guidance: Younger employees can learn from older employees, vice versa.",
+    "quoteCandidates": [
+      "Explain the benefits that diversity in the workplace might bring. 6 Marks 1. Younger employees can learn from older employees, vice versa. 2. Employees come from different backgrounds so will have a different outlook/viewpoint, which may help in decision making. 3. You learn tolerance /no one person is better than another. 4. Different work attitudes will have a positive affect on others. 5. Improve a variety of skills eg languages. 2 @ 3m (2 + 1)",
+      "Younger employees can learn from older employees, vice versa."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:"
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 76,
+    "cardId": "lcvp-2012-cl-c6d",
+    "pages": [
+      18
+    ],
+    "originalFragment": "State and explain the responsibilities of workers with regard to Health and Safety in the workplace. 8 Marks 1. To follow all safety instructions/guidelines/procedures. 2. Use machinery & equipment correctly. 3. Wear all protective clothing etc.. 4. Report all accidents and safety hazards to management. 5. Attend all safety training and practice skills/knowledge in work. 6. Treat all others with respect. Do not bully in the workplace. 7. Read the safety statement/notices and adhere to them. 4 @ 2m (1 + 1) Keep each response distinct and credit it only once. Complete original guidance: To follow all safety instructions/guidelines/procedures.",
+    "quoteCandidates": [
+      "State and explain the responsibilities of workers with regard to Health and Safety in the workplace. 8 Marks 1. To follow all safety instructions/guidelines/procedures. 2. Use machinery & equipment correctly. 3. Wear all protective clothing etc.. 4. Report all accidents and safety hazards to management. 5. Attend all safety training and practice skills/knowledge in work. 6. Treat all others with respect. Do not bully in the workplace. 7. Read the safety statement/notices and adhere to them. 4 @ 2m (1 + 1)",
+      "To follow all safety instructions/guidelines/procedures."
+    ],
+    "separatedControlText": [
+      "Complete original guidance:",
+      "Keep each response distinct and credit it only once."
+    ],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 77,
+    "cardId": "lcvp-2013-cl-b1",
+    "pages": [
+      6
+    ],
+    "originalFragment": "Smartphones: This is a mobile phone/device which has more advanced computing ablity. Some applications which previously were only possible to do on a computer can now be carried out on a smart phone e.g. emails, internet. It can also be used to access phone apps.",
+    "quoteCandidates": [
+      "Smartphones",
+      "This is a mobile phone/device which has more advanced computing ablity. Some applications which previously were only possible to do on a computer can now be carried out on a smart phone e.g. emails, internet. It can also be used to access phone apps."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 78,
+    "cardId": "lcvp-2013-cl-b1",
+    "pages": [
+      6
+    ],
+    "originalFragment": "Plan of Action: An outline of what needs to be done and by when/by who in order to achieve a particular goal.",
+    "quoteCandidates": [
+      "Plan of Action",
+      "An outline of what needs to be done and by when/by who in order to achieve a particular goal."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 79,
+    "cardId": "lcvp-2013-cl-b1",
+    "pages": [
+      6
+    ],
+    "originalFragment": "Redundancy: A financial settlement paid to compensate employees when they lose their jobs. The payment is based on how long the employee has been working in the firm.",
+    "quoteCandidates": [
+      "Redundancy",
+      "A financial settlement paid to compensate employees when they lose their jobs. The payment is based on how long the employee has been working in the firm."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 80,
+    "cardId": "lcvp-2013-cl-b1",
+    "pages": [
+      6
+    ],
+    "originalFragment": "Curriculum Vitae: It is a document used to apply for a job/it gives job seeker’s details such as educational qualifications, work experience, skills, interest/hobbies, referees.",
+    "quoteCandidates": [
+      "Curriculum Vitae",
+      "It is a document used to apply for a job/it gives job seeker’s details such as educational qualifications, work experience, skills, interest/hobbies, referees."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 81,
+    "cardId": "lcvp-2013-cl-b2ii",
+    "pages": [
+      6,
+      7
+    ],
+    "originalFragment": "IDA Ireland: Provides advice for attracting other overseas investment into Ireland.",
+    "quoteCandidates": [
+      "IDA Ireland",
+      "Provides advice for attracting other overseas investment into Ireland."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 82,
+    "cardId": "lcvp-2013-cl-b2ii",
+    "pages": [
+      6,
+      7
+    ],
+    "originalFragment": "Enterprise Ireland: Funding supports for start-ups, expansion and research and development.",
+    "quoteCandidates": [
+      "Enterprise Ireland",
+      "Funding supports for start-ups, expansion and research and development."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 83,
+    "cardId": "lcvp-2013-cl-b2ii",
+    "pages": [
+      6,
+      7
+    ],
+    "originalFragment": "County Enterprise Board: They provide grants for start-ups, feasibility grants and business expansion grants.",
+    "quoteCandidates": [
+      "County Enterprise Board",
+      "They provide grants for start-ups, feasibility grants and business expansion grants."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 84,
+    "cardId": "lcvp-2013-cl-b2ii",
+    "pages": [
+      6,
+      7
+    ],
+    "originalFragment": "FAS (SOLAS): FÁS provides help and advice for those seeking employment to find suitable job opportunities.",
+    "quoteCandidates": [
+      "FAS (SOLAS)",
+      "FÁS provides help and advice for those seeking employment to find suitable job opportunities."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 85,
+    "cardId": "lcvp-2013-cl-b2ii",
+    "pages": [
+      6,
+      7
+    ],
+    "originalFragment": "Department of Social Protection: The Community Employment programme benefits the local community and voluntary organisations as those who are unemployed can work for these organisations and receive social welfare payments.",
+    "quoteCandidates": [
+      "Department of Social Protection",
+      "The Community Employment programme benefits the local community and voluntary organisations as those who are unemployed can work for these organisations and receive social welfare payments."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 86,
+    "cardId": "lcvp-2013-cl-b2ii",
+    "pages": [
+      6,
+      7
+    ],
+    "originalFragment": "Leader: To stimulate new and innovative ideas. Support the development and creation of rural business.",
+    "quoteCandidates": [
+      "Leader",
+      "To stimulate new and innovative ideas. Support the development and creation of rural business."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": true,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 87,
+    "cardId": "lcvp-2022-cl-deferred-a5",
+    "pages": [
+      4,
+      5
+    ],
+    "originalFragment": "Give examples of CSR in action in one of the four areas named below. 2 x 2 marks (0/2) Community: Kilabbey Supermarket sponsors jerseys for the local football teams Fundraisers for the homeless. Autism/Age friendly times for shopping. Age‐friendly parking. Provide local employment that is diverse and inclusive. Workplace: Staff are all local Different ages, abilities and cultural backgrounds It is very diverse and inclusive They work hard Seem very happy There’s a great atmosphere in the place Environment: Compostable fruit and veg bags/environmentally friendly products Electric delivery trucks Putting in charging points for electric cars in the car park Energy efficient/reduce, reuse, recycle ‘the three Rs’ Lack of pollution Market place: Is about customers Sourcing of products Looking after suppliers by treating them fairly Paying suppliers on time They’re not spending as much on supplies or energy Ensuring high safety standards for consumers",
+    "quoteCandidates": [
+      "Give examples of CSR in action in one of the four areas named below. 2 x 2 marks (0/2) Community: Kilabbey Supermarket sponsors jerseys for the local football teams Fundraisers for the homeless. Autism/Age friendly times for shopping. Age‐friendly parking. Provide local employment that is diverse and inclusive. Workplace: Staff are all local Different ages, abilities and cultural backgrounds It is very diverse and inclusive They work hard Seem very happy There’s a great atmosphere in the place Environment: Compostable fruit and veg bags/environmentally friendly products Electric delivery trucks Putting in charging points for electric cars in the car park Energy efficient/reduce, reuse, recycle ‘the three Rs’ Lack of pollution Market place: Is about customers Sourcing of products Looking after suppliers by treating them fairly Paying suppliers on time They’re not spending as much on supplies or energy Ensuring high safety standards for consumers"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 88,
+    "cardId": "lcvp-2022-cl-deferred-c4d",
+    "pages": [
+      14,
+      15
+    ],
+    "originalFragment": "(i) Describe three challenges that a student may experience during their work experience/ work shadowing. Describe three difficulties 3 x 2 marks (1+1) 1. Not having meaningful work to do/boredom/trying to fill the time. 2. Lack of training for tasks/no instructions given/finding the work difficult. 3. Not being treated well by the organisation/being overworked/exploited/long hours. 4. Practical issues/transport/timekeeping/dress code. 5. Being excluded/employees not interested in helping the student. (ii) Outline how these challenges might be overcome. 3 x 1 mark 1. Speak to the employer and explain that you do not have enough to do, watch and learn from what others are doing. 2. Ask other employees for help and/or speak to the employer and explain the difficulties. 3. Speak to your LCVP teacher and explain the difficulties. 4. Speak to the employer and give reasons for these difficulties – offer solutions/alternatives. 5. Try not to see this as personal, do the work, be friendly and polite – you are there to learn.",
+    "quoteCandidates": [
+      "(i) Describe three challenges that a student may experience during their work experience/ work shadowing. Describe three difficulties 3 x 2 marks (1+1) 1. Not having meaningful work to do/boredom/trying to fill the time. 2. Lack of training for tasks/no instructions given/finding the work difficult. 3. Not being treated well by the organisation/being overworked/exploited/long hours. 4. Practical issues/transport/timekeeping/dress code. 5. Being excluded/employees not interested in helping the student. (ii) Outline how these challenges might be overcome. 3 x 1 mark 1. Speak to the employer and explain that you do not have enough to do, watch and learn from what others are doing. 2. Ask other employees for help and/or speak to the employer and explain the difficulties. 3. Speak to your LCVP teacher and explain the difficulties. 4. Speak to the employer and give reasons for these difficulties – offer solutions/alternatives. 5. Try not to see this as personal, do the work, be friendly and polite – you are there to learn."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 89,
+    "cardId": "lcvp-2022-cl-deferred-c6c",
+    "pages": [
+      16,
+      17
+    ],
+    "originalFragment": "State four sources of information used to investigate the position. Outline how each source was relevant. Four valid sources 4 x 2 marks (1+1) 1. Career Guidance Teacher: book an appointment to review DAT’s results/suitability for career/ course options. 2. Research: internet/websites e.g. Careers Portal, Qualifax, CAO, college websites. 3. Open Day/Career fairs: college open day/get to see facilities/ speak to students and lecturers/careers exhibition e.g. Higher Options variety of third level institutions in one place. 4. Work Experience/shadowing: get to experience the day to day duties involved in the career. 5. Interview: talking to someone doing this job allows you to ask questions e.g. salary, advantages and disadvantages of the job. 6. College prospectus/brochures/newspaper articles/pamphlets/library.",
+    "quoteCandidates": [
+      "State four sources of information used to investigate the position. Outline how each source was relevant. Four valid sources 4 x 2 marks (1+1) 1. Career Guidance Teacher: book an appointment to review DAT’s results/suitability for career/ course options. 2. Research: internet/websites e.g. Careers Portal, Qualifax, CAO, college websites. 3. Open Day/Career fairs: college open day/get to see facilities/ speak to students and lecturers/careers exhibition e.g. Higher Options variety of third level institutions in one place. 4. Work Experience/shadowing: get to experience the day to day duties involved in the career. 5. Interview: talking to someone doing this job allows you to ask questions e.g. salary, advantages and disadvantages of the job. 6. College prospectus/brochures/newspaper articles/pamphlets/library."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 90,
+    "cardId": "lcvp-2023-cl-deferred-b3iii",
+    "pages": [
+      7,
+      8
+    ],
+    "originalFragment": "Outline the advantages and disadvantages of remote working for the employer. 6 marks 3 x 2m (1+1) Advantages 1. Workers are happier/flextime/less time travelling leads more/better quality of work/better job satisfaction/retainment of staff 2. Decrease in overhead costs/less office space required/increase in profits 3. Many individuals thrive working on their own as they are less distractions/this can lead to innovation and/or higher productivity 4. Greater pool of talent/no geographical limitations 5. May extend the businesses operational hours 6. CSR aspect/may assist employees with disabilities/lowers the carbon foot print/less parking/office space needed 7. Maybe able to work from home when the employee is ill Disadvantages 1. Extra cost involved in providing office equipment and computer software 2. Not meeting on a daily basis may make trouble shooting/coordinating projects to be more difficult 3. Monitoring of employee’s work/ productivity is a challenge/internet issues 4. Loss of new ideas/lack of innovation as people not meeting regularly 5. Collegiality/team building/learning from and with colleagues lost as not meeting in person",
+    "quoteCandidates": [
+      "Outline the advantages and disadvantages of remote working for the employer. 6 marks 3 x 2m (1+1) Advantages 1. Workers are happier/flextime/less time travelling leads more/better quality of work/better job satisfaction/retainment of staff 2. Decrease in overhead costs/less office space required/increase in profits 3. Many individuals thrive working on their own as they are less distractions/this can lead to innovation and/or higher productivity 4. Greater pool of talent/no geographical limitations 5. May extend the businesses operational hours 6. CSR aspect/may assist employees with disabilities/lowers the carbon foot print/less parking/office space needed 7. Maybe able to work from home when the employee is ill Disadvantages 1. Extra cost involved in providing office equipment and computer software 2. Not meeting on a daily basis may make trouble shooting/coordinating projects to be more difficult 3. Monitoring of employee’s work/ productivity is a challenge/internet issues 4. Loss of new ideas/lack of innovation as people not meeting regularly 5. Collegiality/team building/learning from and with colleagues lost as not meeting in person"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 91,
+    "cardId": "lcvp-2023-cl-deferred-c3c",
+    "pages": [
+      13,
+      14
+    ],
+    "originalFragment": "Prepare a SWOT/SCOT analysis of your local area. 8 marks 4 x 2m (1 + 1) 2 points under each heading No marks for headings No repetition of points SWOT analysis: A relevant statement for each point Strengths: Location Historical points of interest Amenities Infrastructure Community Spirit/people/availability of volunteers with skills Weaknesses/Challenges: Parking and traffic management/infrastructure Lack of accommodation for tourists Lack of volunteers Opportunities: Develop of the tourism industry Exploit the areas natural resources New business opportunities Provide more employment to local people Threats: Competition from other similar towns/villages Securing financial support Other communities applying for the same grants Seasonal and weather dependent activities Lack of community interest",
+    "quoteCandidates": [
+      "Prepare a SWOT/SCOT analysis of your local area. 8 marks 4 x 2m (1 + 1) 2 points under each heading No marks for headings No repetition of points SWOT analysis: A relevant statement for each point Strengths: Location Historical points of interest Amenities Infrastructure Community Spirit/people/availability of volunteers with skills Weaknesses/Challenges: Parking and traffic management/infrastructure Lack of accommodation for tourists Lack of volunteers Opportunities: Develop of the tourism industry Exploit the areas natural resources New business opportunities Provide more employment to local people Threats: Competition from other similar towns/villages Securing financial support Other communities applying for the same grants Seasonal and weather dependent activities Lack of community interest"
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  },
+  {
+    "index": 92,
+    "cardId": "lcvp-2023-cl-deferred-c4c",
+    "pages": [
+      15,
+      16
+    ],
+    "originalFragment": "Explain the obligations of volunteers when working for a voluntary organisation. 8 marks 4 x 2m (1+1) 1. Volunteers must be reliable and committed to the voluntary body when needed/aspire to do the tasks assigned to them to the best of their ability/act according to the voluntary body’s goals. 2. Confidentiality - volunteers should agree not to disclose information acquired while volunteering. 3. Refusal to accept items of monetary value - volunteers should not benefit in any way from the voluntary bodies’ clients or any other person. 4. Avoid a conflict of interest - between their activity, position within the voluntary body in which they are engaged. 5. Reporting unethical behavior - including misappropriation of funds/unlawful conduct. 6. Obligations to the client/members - respect/treat them with dignity/be responsible/patient/tolerant/refrain from discrimination/respect individual difference. 7. Be trustworthy/respect the voluntary body’s property/protect the voluntary body’s good standing/punctual/honest/dependable. 8. Ensure they have the necessary skills to the job/to attend all training sessions and to put information received into practice.",
+    "quoteCandidates": [
+      "Explain the obligations of volunteers when working for a voluntary organisation. 8 marks 4 x 2m (1+1) 1. Volunteers must be reliable and committed to the voluntary body when needed/aspire to do the tasks assigned to them to the best of their ability/act according to the voluntary body’s goals. 2. Confidentiality - volunteers should agree not to disclose information acquired while volunteering. 3. Refusal to accept items of monetary value - volunteers should not benefit in any way from the voluntary bodies’ clients or any other person. 4. Avoid a conflict of interest - between their activity, position within the voluntary body in which they are engaged. 5. Reporting unethical behavior - including misappropriation of funds/unlawful conduct. 6. Obligations to the client/members - respect/treat them with dignity/be responsible/patient/tolerant/refrain from discrimination/respect individual difference. 7. Be trustworthy/respect the voluntary body’s property/protect the voluntary body’s good standing/punctual/honest/dependable. 8. Ensure they have the necessary skills to the job/to attend all training sessions and to put information received into practice."
+    ],
+    "separatedControlText": [],
+    "visualLayoutRequired": false,
+    "operations": [],
+    "completeCardApproved": false
+  }
+]

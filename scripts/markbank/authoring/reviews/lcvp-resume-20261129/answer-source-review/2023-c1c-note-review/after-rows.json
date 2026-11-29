@@ -1,0 +1,50 @@
+[
+  {
+    "id": "responses",
+    "kind": "criterion",
+    "verbatim": "Outline the benefits that entrepreneurs can bring to the local economy. No repetitions of expansions 6 marks 3 x 2 marks (1+1)",
+    "marks": 6,
+    "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Outline the benefits that entrepreneurs can bring to the local economy. No repetitions of expansions 6 marks 3 x 2 marks (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Employment/ Improved standard of living | 2. Tax Revenue – e.g. commercial rates | 3. Improves local economy/community spirit | 4. Competition/Greater choice of goods and services | 5. Spin-off business- e.g. construction of housing for employees | 6. Encourage an enterprise culture – encourage others to set up businesses | 7. Sponsorship of local teams, events/invest in community projects | 8. Preparation for employment/work experience | 9. May lead to improved infrastructure in local area | 10. Provides a product or service to the local community No repetitions of expansions",
+    "parts": [
+      {
+        "id": "response-1",
+        "verbatim": "Response 1",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "response-2",
+        "verbatim": "Response 2",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "response-3",
+        "verbatim": "Response 3",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  }
+]

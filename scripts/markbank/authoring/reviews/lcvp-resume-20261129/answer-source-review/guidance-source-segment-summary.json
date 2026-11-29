@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-29T20:48:05.508288+00:00",
+  "uniqueFragments": 93,
+  "declaredSegments": 167,
+  "segmentsLocated": 166,
+  "uniqueFragmentsWithAllDeclaredSegmentsLocated": 92,
+  "fragmentsWithNoDeclaredSourceQuote": 2,
+  "unlocatedSegments": 1,
+  "applicationChanged": false,
+  "limits": [
+    "Quote location only; separated controls, scoring, completeness and linkage require their own checks.",
+    "Trailing full-stop differences are explicitly flagged, not silently represented as exact typography.",
+    "Table pairings and 2011 checkbox extraction are recorded in separate original-page visual evidence.",
+    "This supplements the original screen; it does not erase its results or declare cards complete."
+  ]
+}

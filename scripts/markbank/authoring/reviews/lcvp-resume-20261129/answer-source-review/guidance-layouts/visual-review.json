@@ -1,0 +1,64 @@
+{
+  "at": "2026-11-29T20:50:17.603297+00:00",
+  "applicationChanged": false,
+  "readings": [
+    {
+      "images": [
+        "2024-scheme-page-10.png"
+      ],
+      "cardIds": [
+        "lcvp-2024-cl-c3d",
+        "lcvp-2024-cl-c3d-2"
+      ],
+      "verified": "All seven challenge/example pairings and the table header match the original rows; arrows join printed columns."
+    },
+    {
+      "images": [
+        "2015-scheme-page-9.png"
+      ],
+      "cardIds": [
+        "lcvp-2015-cl-c2b"
+      ],
+      "verified": "Six voluntary-body/commercial-business row pairings match, including the final row without a period."
+    },
+    {
+      "images": [
+        "2014-scheme-page-14.png"
+      ],
+      "cardIds": [
+        "lcvp-2014-cl-c6d"
+      ],
+      "verified": "Six entrepreneur/manager row pairings match; original spellings and number are retained."
+    },
+    {
+      "images": [
+        "2013-scheme-page-6.png",
+        "2013-scheme-page-7.png"
+      ],
+      "cardIds": [
+        "lcvp-2013-cl-b1",
+        "lcvp-2013-cl-b2ii"
+      ],
+      "verified": "Four definitions and six agency heading/first-description pairings match their original layout. The FAS (SOLAS) heading and FÁS in its body retain their distinct print forms."
+    },
+    {
+      "images": [
+        "2011-scheme-page-21.png"
+      ],
+      "cardIds": [
+        "lcvp-2011-cl-c5c"
+      ],
+      "verified": "All six model questions, eleven empty boxes, five year choices, two answer lines and the printed presentation/question allocations are present. The native Ƒ glyph is a drawn empty square. The page visually places the questionnaire before the scoring grid despite extraction order."
+    },
+    {
+      "images": [
+        "2023-scheme-page-9.png"
+      ],
+      "cardIds": [
+        "lcvp-2023-cl-c1c"
+      ],
+      "verified": "The printed note is exactly No repetitions of expansions, plural. The final duplicate in the card uses singular repetition; the original plural is already present earlier in the row. A literal-copy proposal is separate and awaits coordinator review."
+    }
+  ],
+  "scope": "Printed words and layout relationships only. No approval of scoring implementation, notices, controls, final headings or live completion."
+}
