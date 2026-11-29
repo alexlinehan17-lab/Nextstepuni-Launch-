@@ -12,6 +12,7 @@ import React from 'react';
 import { Images, ListChecks, Mic, SpellCheck, Stamp } from 'lucide-react';
 import PageHeader from './ui/PageHeader';
 import { List, Row } from './ui/List';
+import { isLeavingTool } from './launchpad/leavingTools';
 import './launchpad/workshop-7.css';
 
 /** The tools currently parked in the workshop. Keep ids in sync with
@@ -41,7 +42,8 @@ const WipTools: React.FC<WipToolsProps> = ({ onBack, onOpenTool }) => (
         and expect them to get better week by week.
       </p>
       <List label="Workshop tools">
-        {WIP_TOOLS.map(t => {
+        {/* The Workshop's tools have left the app (leavingTools.ts): its own rows were their doors. */}
+        {WIP_TOOLS.filter(t => !isLeavingTool(t.id)).map(t => {
           const Icon = t.icon;
           return <Row key={t.id} icon={<Icon size={20} />} over="In progress" title={t.title} meta={t.description} onPress={() => onOpenTool(t.id)} />;
         })}

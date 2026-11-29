@@ -50,6 +50,7 @@ import InnovationZone from '@/components/InnovationZone';
 import { ToolJumpCard } from '@/components/ModuleShared';
 import { getLastVisit, recordVisit } from '@/components/lastVisited';
 import { LEAVING_TOOL_IDS, isLeavingTool } from '@/components/launchpad/leavingTools';
+import WipTools from '@/components/WipTools';
 import { createDevStudentProfile, createDevStudentSession } from '@/data/devStudent';
 
 const LEAVING_TITLES = ['Catch-Up Lane', 'War Room', 'Your Possible Life', 'Academic Journey Simulator'];
@@ -58,9 +59,11 @@ const TODAY_ORDER = [
   'Comeback Engine', 'Points Passport', 'College Compass', 'Topic Atlas', 'Command-Word Reflex', 'How They Did It',
 ];
 
-function renderLaunchpad() {
+function renderLaunchpad(cycle: 'senior' | 'junior' = 'senior') {
   // A sixth-year senior: College Compass shows only to active senior years.
-  const user = { ...createDevStudentSession(), yearGroup: '6th' as const, curriculumLevel: 'senior' as const };
+  const user = cycle === 'junior'
+    ? { ...createDevStudentSession(), yearGroup: '3rd' as const, curriculumLevel: 'junior' as const }
+    : { ...createDevStudentSession(), yearGroup: '6th' as const, curriculumLevel: 'senior' as const };
   return render(
     <InnovationZone
       onBack={vi.fn()}
@@ -180,7 +183,8 @@ describe('the four tools that are leaving have no door', () => {
     expect(palette).toMatch(/Object\.entries\(TOOL_TITLES\)\.filter\(\(\[id\]\) => !isLeavingTool\(id\)\)/);
     const shell = readFileSync(join(process.cwd(), 'components/InnovationZone.tsx'), 'utf8');
     expect(shell).not.toMatch(/onOpenCareerPaths=/);
-    expect([...LEAVING_TOOL_IDS].sort()).toEqual(['career-paths', 'catch-up-lane', 'journey', 'syllabus-xray', 'war-room', 'your-possible-life']);
+    expect([...LEAVING_TOOL_IDS].sort()).toEqual(['answer-architect', 'career-paths', 'catch-up-lane', 'definition-drill', 'diagram-vault',
+      'examiners-chair', 'future-finder', 'journey', 'oral-trainer', 'syllabus-xray', 'war-room', 'your-possible-life']);
     expect(isLeavingTool('planner')).toBe(false);
   });
 
@@ -201,6 +205,35 @@ describe('the four tools that are leaving have no door', () => {
     navigation.activeTool = 'career-paths';
     renderLaunchpad();
     expect(navigation.setActiveTool).toHaveBeenCalledWith('your-possible-life');
+  });
+});
+
+/* The Workshop's six tools left on 29 Nov 2026 ("These are just not going to be a part of the new app"),
+   the Junior Cycle Subject Explorer with them ("JC students are not currently using the app"). */
+describe('the Workshop tools and the Junior Cycle Subject Explorer have no door', () => {
+  const WORKSHOP = ['diagram-vault', 'answer-architect', 'definition-drill', 'oral-trainer', 'examiners-chair'];
+  test('the Workshop page lists none of them', () => {
+    render(<WipTools onBack={vi.fn()} onOpenTool={vi.fn()} />);
+    expect(within(screen.getByRole('list', { name: 'Workshop tools' })).queryAllByRole('button')).toHaveLength(0);
+  });
+
+  test('a Junior Cycle student has no Subject Explorer on the Launchpad', () => {
+    renderLaunchpad('junior');
+    expect(screen.queryByRole('button', { name: 'Open Subject Explorer' })).not.toBeInTheDocument();
+  });
+
+  test('not in the command palette or on Home\'s "Pick up where you left off"', () => {
+    for (const id of [...WORKSHOP, 'future-finder']) {
+      expect(isLeavingTool(id)).toBe(true);
+      recordVisit('student-b', { kind: 'tool', id, label: id });
+      expect(getLastVisit('student-b')).toBeNull();
+    }
+  });
+
+  test.each(WORKSHOP)('its own address still opens it: %s', id => {
+    navigation.activeTool = id;
+    renderLaunchpad();
+    expect(document.querySelector(`main[data-tool="${id}"]`)).not.toBeNull();
   });
 });
 
