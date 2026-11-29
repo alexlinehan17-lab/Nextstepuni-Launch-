@@ -1,6 +1,7 @@
 import { markBankCurriculumMenu, cardsForMenuTopic } from './curriculumMenu';
 import { consumeInitialPracticeLink } from './markBankDeepLink';
 import { linkOpenedInPlace } from '../../utils/inPlaceLink';
+import { listSavedQuestions, toggleSavedQuestion } from './savedQuestions';
 import { useOptionalNavigation } from '../../contexts/NavigationContext';
 import { loadAtlasModel } from '../PaperTrail/atlasModel';
 import { resolveSubjectId } from '../../curriculumRegistry';
@@ -212,6 +213,15 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   const deckId = `${subjectId}-${level}`;
   const [deck, setDeck] = useState<DeckState>(() => readLocal(uid, deckId));
   const [screen, setScreen] = useState<Screen>({ name: 'board' });
+  // Saved questions (the bookmark on the practice card), kept on this device per deck, as Paper Trail keeps
+  // its saved papers (savedQuestions.ts). Most recently saved first.
+  const [savedIds, setSavedIds] = useState<string[]>(() => listSavedQuestions(uid, deckId).map(entry => entry.id));
+  useEffect(() => { setSavedIds(listSavedQuestions(uid, deckId).map(entry => entry.id)); }, [uid, deckId]);
+  const toggleSaved = useCallback((cardId: string) => {
+    toggleSavedQuestion(uid, deckId, cardId, now());
+    setSavedIds(listSavedQuestions(uid, deckId).map(entry => entry.id));
+  }, [uid, deckId, now]);
+  const isSaved = useCallback((cardId: string) => savedIds.includes(cardId), [savedIds]);
   // The library's page (a strand, a topic), held here so a practice run returns
   // the student to where they started it; a new subject or level opens on its home.
   const [libraryPlace, setLibraryPlace] = useState<{ deckId: string; pages: LibraryPage[] }>({ deckId, pages: [{ at: 'home' }] });
@@ -370,6 +380,8 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
         onExit={() => { if (screen.byLink && nav) nav.goBack(); else setScreen({ name: 'board' }); }}
         onFinish={results => setScreen({ name: 'close', results, topicId: screen.topicId })}
         away={away}
+        isSaved={isSaved}
+        onToggleSaved={toggleSaved}
       />
     );
   }
@@ -489,7 +501,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
     pages={libraryPages} onPagesChange={setLibraryPages} mySubjectIds={mySubjectIds}
     chooseSubject={chooseSubject} chooseLevel={chooseLevel} canSelectSubject={canSelectSubject}
     onStartingPoint={() => setScreen({ name: 'starting-point' })}
-    onStart={startSession} busy={launchingTopicId!==null} ready={loaded&&!cardsLoading&&!cardsError}
+    onStart={startSession} busy={launchingTopicId!==null} ready={loaded&&!cardsLoading&&!cardsError} savedIds={savedIds}
     loading={cardsLoading} error={cardsError} onRetry={()=>setCardsAttempt(value=>value+1)} online={online}/>;
 };
 export default MarkBank;

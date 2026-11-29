@@ -12,6 +12,8 @@
  *   a topic            Practise in charcoal and Browse white with a line, then
  *                      where it comes up on the paper
  *   browse             every question of the topic; one starts the practice with it
+ *   saved              the questions saved from the practice card (its bookmark), most
+ *                      recently saved first; one starts a practice of them with it first
  *   search             from the bar: topics across every strand
  *
  * A subject with one unit (Mathematics, Geography, Politics and Society) has no
@@ -25,7 +27,7 @@
  */
 
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
-import { ChevronDown } from 'lucide-react';
+import { Bookmark, ChevronDown } from 'lucide-react';
 import SubjectAvatar from '../SubjectAvatar';
 import { Button, Glyph, TextButton } from '../ui/Button';
 import { ChoiceTile, SelectionBar, Switch } from '../ui/Choice';
@@ -58,6 +60,7 @@ export type LibraryPage =
   | { at: 'strand'; strandId: string; topicId?: string; y?: number }
   | { at: 'topic'; topicId: string; y?: number }
   | { at: 'browse'; topicId: string; y?: number }
+  | { at: 'saved'; y?: number }
   | { at: 'search'; y?: number };
 const HOME: LibraryPage[] = [{ at: 'home' }];
 
@@ -109,9 +112,11 @@ interface Props {
  /** The subjects the student takes (Your setup), as Mark Bank subject ids: the only ones the
   *  subject button offers. None set: every subject. */
  mySubjectIds?:string[];
+ /** This deck's saved questions (the practice card's bookmark), most recently saved first. */
+ savedIds?:string[];
 }
 
-export default function MarkBankLibrary({examDate,subjectId,level,cards,state,now,chooseSubject,chooseLevel,canSelectSubject,onStart,onStartingPoint,busy,ready,loading,error,onRetry,online,listeningCount=0,onOpenListeningStudio,pages:heldPages,onPagesChange,mySubjectIds}:Props){
+export default function MarkBankLibrary({examDate,subjectId,level,cards,state,now,chooseSubject,chooseLevel,canSelectSubject,onStart,onStartingPoint,busy,ready,loading,error,onRetry,online,listeningCount=0,onOpenListeningStudio,pages:heldPages,onPagesChange,mySubjectIds,savedIds}:Props){
   const base = SUBJECTS.find(item => item.id === subjectId) ?? SUBJECTS[0];
   const wide = useWide();
   const menu = useMemo(() => markBankCurriculumMenu(subjectId, level, examDate, cards), [subjectId, level, examDate, cards]);
@@ -222,6 +227,15 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
         ? triedTotal === 0 ? `Start with ${plural(home.n, 'question')} from across ${base.title}.` : `Nothing is due. Here are ${plural(home.n, 'question')} you have not tried yet.`
         : `Nothing is due. Here are the ${plural(home.n, 'question')} you remember least.`;
   const homeAction = home.due > 0 && home.fresh === 0 ? `Practise ${home.n} ${q(home.n)} due` : `Practise ${home.n} ${q(home.n)}`;
+  // The saved questions this deck still holds, most recently saved first.
+  const savedCards = useMemo(() => {
+    const byId = new Map(cards.map(card => [card.id, card]));
+    return (savedIds ?? []).map(id => byId.get(id)).filter((card): card is SecCard => Boolean(card));
+  }, [cards, savedIds]);
+  function beginSaved(index: number) {
+    if (!ready || busy || !savedCards[index]) return;
+    onStart(undefined, completeListeningExercises([savedCards[index], ...savedCards], savedCards, savedCards.length));
+  }
   const recent = useMemo(() => allTopics
     .filter((topic, index, list) => statsOf(topic.id).last > 0 && list.findIndex(other => other.id === topic.id) === index)
     .sort((a, b) => statsOf(b.id).last - statsOf(a.id).last)
@@ -358,11 +372,14 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
           {/* Today's "Where should I start?" check (not on the board): it waits for the questions, as before. */}
           {onStartingPoint && ready && <TextButton tone="quiet" className="mb-start-here" onClick={() => { if (!busy) onStartingPoint(); }}>Where should I start?</TextButton>}
         </section>
-        {settled && recent.length > 0 && <section className="mb-sec" aria-labelledby="mb-recent">
+        {settled && (recent.length > 0 || savedCards.length > 0) && <section className="mb-sec" aria-labelledby="mb-recent">
           <div className="mb-sec-head"><h2 id="mb-recent" className="t-heading">Jump back in</h2></div>
           <List label="Jump back in">{recent.map(topic => { const s = statsOf(topic.id); return (
             <Row key={topic.id} title={topic.title} meta={`${whenWords(s.last, now_)} · ${s.tried} of ${s.count} tried`} onPress={() => openTopic(topic.id)} />
-          ); })}</List>
+          ); })}
+            {/* Saved questions (the boards): the bookmark at the left; not shown when nothing is saved. */}
+            {savedCards.length > 0 && <Row key="saved" icon={<Bookmark />} title="Saved questions" meta={`${savedCards.length.toLocaleString()} you marked to come back to`} onPress={() => push({ at: 'saved' })} />}
+          </List>
         </section>}
       </>
     );
@@ -384,6 +401,22 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
         <List label="Matching topics">{results.map(topic => topicRow(topic, { meta: strands.length > 1 ? unitTitle(topic.strand.title) : undefined }))}</List>
       </section>}
       {needle && !results.length && <div className="mb-sec mb-empty"><h2 className="t-heading">No topics found.</h2><p className="t-sub">Try a different phrase or show every topic.</p><Button onClick={() => { setQuery(''); setAvailableOnly(false); }}>Reset filters</Button></div>}
+    </div>;
+  } else if (page.at === 'saved') {
+    body = <div className="mb-page">
+      <div className="mb-col">
+        <div className="mb-head">
+          <p className="t-label mb-ink3">{base.title}</p>
+          <h1 className="t-name">Saved questions</h1>
+        </div>
+        <section className="mb-sec mb-browse" aria-label="Saved questions">
+          <List label="Saved questions">{savedCards.map((card, index) => (
+            <Row key={card.id} title={card.stem || card.questionText} meta={card.questionRef} value={marksValue(card)}
+              label={`${card.questionRef}: practise this first`} onPress={() => beginSaved(index)} />
+          ))}</List>
+          {copyrightNote}
+        </section>
+      </div>
     </div>;
   } else if (page.at === 'browse') {
     const topic = topicById(page.topicId);

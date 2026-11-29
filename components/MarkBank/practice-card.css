@@ -215,3 +215,5 @@
 
 /* Expand / Contract in the bar: the glyph beside its word. */
 .mb-practice .mb-practice-bar .ui-btn > span { display: inline-flex; align-items: center; gap: 6px; }
+/* Expand and the bookmark at the bar's right end on a laptop (r6 board: Expand, then the bookmark). */
+.mb-practice .mb-practice-acts { display: flex; align-items: center; gap: var(--space-2); }

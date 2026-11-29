@@ -35,10 +35,10 @@
 import { atlasLinkForCard } from '../PaperTrail/atlasModel';
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import ActionButton from '../ui/ActionButton';
-import { LogOut, Maximize2, Minimize2 } from 'lucide-react';
+import { Bookmark, LogOut, Maximize2, Minimize2 } from 'lucide-react';
 import KobraScope from '../approved-ui-runtime';
 import { TopBar } from '../ui/Bars';
-import { Arrow, Button as UiButton, Glyph, TextButton } from '../ui/Button';
+import { Arrow, Button as UiButton, Glyph, IconButton, TextButton } from '../ui/Button';
 import { OverScreen } from '../ui/OverScreen';
 import { inPlaceLinkProps, useOpenInPlace } from '../launchpad/openInPlace';
 import { SelectionMark } from '../ui/Choice';
@@ -256,6 +256,10 @@ export interface SessionScreenProps {
   /** A link on the card opened another tool in place: the run stays mounted, out of sight, exactly as it
    *  is, until Back returns to it (openInPlace.ts). Default false. */
   away?: boolean;
+  /** Saving a question (the agreed boards' bookmark at the right of the practice bar): is this card
+   *  saved, and save or unsave it (MarkBank/savedQuestions.ts). Without them the bar has no bookmark. */
+  isSaved?: (cardId: string) => boolean;
+  onToggleSaved?: (cardId: string) => void;
   /** A finite post-study check using this same question and scoring surface. */
   studyReview?: {
     banner: React.ReactNode;
@@ -2369,6 +2373,7 @@ const useSidebarEdge = (active: boolean) => {
 
 const SessionScreen: React.FC<SessionScreenProps> = ({
   cards, subjectLabel, reviewPoolTotal, reviewPoolLabel, onGrade, onExit, onFinish, paperLayout = false, studyReview, embedded, away = false,
+  isSaved, onToggleSaved,
 }) => {
   // The card's links to the paper and the Topic Atlas open in place inside the app (openInPlace.ts).
   const openInPlace = useOpenInPlace();
@@ -2894,10 +2899,18 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         {/* The practice card's one bar (c-markbank-practice, r5-mark-bank): Close at the top
             left, Mark Bank over the subject. On a laptop, Expand folds the sidebar away and
             Contract brings it back; a phone has no Expand: the card already fills the screen. */}
-        <TopBar tool ruled={!phone || underBar} className="mb-practice-bar" leave={{ kind: 'close', onPress: openExitConfirmation, label: 'Close practice' }}
-          over={studyReview?.barOver ?? 'Mark Bank'} title={subjectLabel}
-          action={phone ? undefined : <UiButton size="sm" aria-label={expanded ? 'Contract to compact view' : 'Expand to full screen'} aria-pressed={expanded}
-            onClick={() => setExpanded(value => !value)}><Glyph icon={expanded ? Minimize2 : Maximize2} size={16} />{expanded ? 'Contract' : 'Expand'}</UiButton>} />
+        {/* The bookmark (c-markbank, r5-mark-bank): at the right end, after Expand on a laptop. It saves
+            and unsaves the card on screen; Saved questions on the subject home lists them. */}
+        {(() => {
+          const saved = Boolean(onToggleSaved && isSaved?.(assessmentCard.id));
+          const bookmark = onToggleSaved ? <IconButton className="mb-save" label="Save this question" aria-pressed={saved} onClick={() => onToggleSaved(assessmentCard.id)}
+            icon={<Bookmark className="ui-icon" width={24} height={24} strokeWidth={1.75} fill={saved ? 'currentColor' : 'none'} aria-hidden="true" focusable="false" />} /> : null;
+          const expand = <UiButton size="sm" aria-label={expanded ? 'Contract to compact view' : 'Expand to full screen'} aria-pressed={expanded}
+            onClick={() => setExpanded(value => !value)}><Glyph icon={expanded ? Minimize2 : Maximize2} size={16} />{expanded ? 'Contract' : 'Expand'}</UiButton>;
+          return <TopBar tool ruled={!phone || underBar} className="mb-practice-bar" leave={{ kind: 'close', onPress: openExitConfirmation, label: 'Close practice' }}
+            over={studyReview?.barOver ?? 'Mark Bank'} title={subjectLabel}
+            action={phone ? bookmark ?? undefined : bookmark ? <span className="mb-practice-acts">{expand}{bookmark}</span> : expand} />;
+        })()}
         {!studyReview?.barOver && studyReview?.banner}
       </> : <div style={{
         position: 'sticky', top: 0, zIndex: 3,
