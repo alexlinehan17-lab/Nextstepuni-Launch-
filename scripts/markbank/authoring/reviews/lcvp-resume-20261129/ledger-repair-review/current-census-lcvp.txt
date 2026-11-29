@@ -1,0 +1,112 @@
+def census_lcvp(subject, year, level):
+    """LCVP's own section walker. See LCVP_HEAD/LCVP_INDEX above for why."""
+    root = PP.papers_dir(subject)
+    files = sorted(os.path.join(root, f) for f in os.listdir(root)
+                   if re.fullmatch(rf'{year}-{level}-paper\.pdf', f))
+    if not files:
+        raise FileNotFoundError(f'no {year} {level} paper for {subject}')
+
+    chunks = [c.strip() for path in files for block in PP._blocks(path)
+              for c in LCVP_SPLIT.split(block) if c.strip()]
+
+    parts, stems, marks = {}, {}, {}
+    section = q = letter = roman = None
+    started = False          # nothing counts before the first priced section
+    index = False            # inside Section C's contents listing
+    if True:
+        if True:
+            for position, chunk in enumerate(chunks):
+                sh = LCVP_SECTION.match(chunk)
+                if sh and 'Section' not in sh.group(2) \
+                        and LCVP_MARKS.search(sh.group(2)):
+                    # 2021 and 2022 head their Section B/C pages "Section B –
+                    # Case Study and Section C – General Questions 100 marks",
+                    # a cover line for both; the second "Section" rejects it.
+                    if section is None or sh.group(1) >= section:
+                        section, q, letter, roman = sh.group(1), None, None, None
+                        started, index = True, False
+                    continue
+                if not started:
+                    continue
+                head = LCVP_HEAD.match(chunk)
+                if head:
+                    index = bool(LCVP_INDEX.search(chunk))
+                    if index:
+                        continue
+                    found = int(head.group(1))
+                    if q is not None and found <= q:
+                        continue          # a repeat, not a new question
+                    q, letter, roman = found, None, None
+                    rest = chunk[head.end():].strip()
+                    # The question's own tariff, wherever the SEC set it: after
+                    # the ask in Sections A and B ("Q.1 Name the manager of the
+                    # charity shop. (1 mark)") and before it in Section C
+                    # ("Q.1 25 marks Marketing is an essential part of
+                    # business."). Leftmost wins, so a part's own marks further
+                    # down the same block never displace the question's.
+                    m = LCVP_MARKS.search(rest)
+                    if m:
+                        marks[(section, q)] = int(m.group(1))
+                        if m.start() == 0:
+                            rest = rest[m.end():].strip()
+                    chunk = rest
+                    if not chunk:
+                        continue
+                if index or q is None:
+                    continue
+                for piece in PP.INLINE_MARKER.split(chunk):
+                    piece = piece.strip()
+                    if not piece or LCVP_FURNITURE.match(piece):
+                        continue
+                    # Sections A and B price the QUESTION and nothing under
+                    # it, so a tariff found anywhere inside one is that
+                    # question's — 2025 sets Q.6's "(6 marks)" on the line
+                    # after its (ii). Section C prices every part, so a token
+                    # found below its head would be a part's and is not taken.
+                    if section in ('A', 'B') and (section, q) not in marks:
+                        m = LCVP_MARKS.search(piece)
+                        if m:
+                            marks[(section, q)] = int(m.group(1))
+                    fl, fr, rest = PP._leading(piece)
+                    if fl or fr:
+                        if fl:
+                            letter, roman = fl, fr
+                        else:
+                            roman = fr
+                        key = (section, q, letter, roman)
+                        parts.setdefault(key, [])
+                        if rest:
+                            parts[key].append(rest)
+                        continue
+                    # 2023 sets the case study's title, "Ballyfert", ABOVE
+                    # its own "Section B Case Study" header, so top-to-bottom
+                    # order hands it to Section A's last question and it
+                    # shipped inside that leaf's text. A short, unpunctuated
+                    # line immediately before a section header belongs to the
+                    # section it names, not to the question it follows.
+                    if len(piece) < 40 and not re.search(r'[.?!:]$', piece) \
+                            and position + 1 < len(chunks) \
+                            and LCVP_SECTION.match(chunks[position + 1]):
+                        continue
+                    stems.setdefault((section, q, letter), []).append(piece)
+
+    parts = {k: v for k, v in parts.items() if any(x.strip() for x in v)}
+    for (section_, q_, letter_), lines in list(stems.items()):
+        if letter_ is not None or not lines:
+            continue
+        if any(k[0] == section_ and k[1] == q_ for k in parts):
+            continue
+        parts[(section_, q_, None, None)] = list(lines)
+    texts = {k: PP.unligature(' '.join(' '.join(v).split()))
+             for k, v in parts.items()}
+    stems = {k: PP.unligature(' '.join(' '.join(v).split()))
+             for k, v in stems.items()}
+    return set(parts), texts, files, marks, stems
+IRISH_DECK = os.path.join(ROOT, 'components', 'MarkBank', 'cards', 'irish')
+
+
+def irish_manifest_files():
+    """Every card manifest the Irish Higher/Ordinary decks ship, in import order.
+
+    authored.json carries the generated 2021-2025 corpus; each reviewed paper
+    component lives in its own *-authored.json that factory.ts imports beside

@@ -1,0 +1,272 @@
+{
+  "pin": "98fe2418c11aea96a560b38b4ea35c7d0a258b35",
+  "scope": "Actual unchanged reconciler with one real deferred card and source question inputs; no full subject run or application change",
+  "card": {
+    "id": "lcvp-2023-cl-deferred-a1",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-3",
+    "conceptId": "deferred-a1-source",
+    "level": "common",
+    "year": 2023,
+    "section": "A",
+    "questionRef": "2023 CL Section A Q1 — Deferred sitting",
+    "questionText": "What is the name of the company where Molly will do her work placement?",
+    "stem": "",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 1,
+    "rows": [
+      {
+        "id": "name",
+        "kind": "point",
+        "verbatim": "Meitheal Ltd",
+        "marks": 1
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2023 deferred marking scheme allocation."
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original deferred question",
+      "pages": [
+        4
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2023 deferred LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+      "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+      "secFileid": "LC462CLP031EV.mov",
+      "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+      "presentationNote": "Watch the original deferred sequence with sound before answering. Follow the printed viewing instructions."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original deferred audiovisual instructions",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  "juneQuestion": {
+    "id": "lcvp-2023-cl-a1",
+    "subjectId": "lcvp",
+    "topicId": "lcvp-link-modules-0-2",
+    "conceptId": "title-job-molly-interested",
+    "level": "common",
+    "year": 2023,
+    "section": "A",
+    "questionRef": "2023 CL Section A Q1",
+    "questionText": "What is the title of the job that Molly is interested in?",
+    "stem": "",
+    "figureKey": "",
+    "labelKey": [],
+    "totalMarks": 1,
+    "rows": [
+      {
+        "id": "job",
+        "kind": "point",
+        "verbatim": "Quantity Surveyor",
+        "marks": 1
+      }
+    ],
+    "tariffModel": {
+      "kind": "fixed",
+      "notation": "Original 2023 allocation; historical universal award retained for A6"
+    },
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        4
+      ],
+      "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    },
+    "videoMaterial": {
+      "kind": "source-video",
+      "label": "OFFICIAL VIDEO",
+      "title": "2023 LCVP audiovisual examination",
+      "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC462CLP031EV.mov",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC462CLP031EV.mov",
+      "secFileid": "LC462CLP031EV.mov",
+      "attribution": "State Examinations Commission — original 2023 Common Level English audiovisual recording.",
+      "presentationNote": "Watch the original Career Investigation sequence with its sound before answering. Follow the original printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "OFFICIAL SOURCE",
+        "title": "Original audiovisual instructions",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+        "presentationNote": "Read the complete original source and question in context."
+      }
+    ]
+  },
+  "parsedDeferredReference": {
+    "year": 2023,
+    "level": "cl",
+    "paper": null,
+    "section": "A",
+    "q": 1,
+    "paths": [
+      [
+        null,
+        null
+      ]
+    ]
+  },
+  "results": [
+    {
+      "case": "june-only",
+      "inputCensus": {
+        "subject": "lcvp",
+        "mode": "sections",
+        "papers": [
+          {
+            "year": 2023,
+            "level": "cl",
+            "paper": null,
+            "leaves": [
+              {
+                "key": [
+                  "A",
+                  1,
+                  null,
+                  null
+                ],
+                "label": "Section A Q1",
+                "text": "What is the title of the job that Molly is interested in?"
+              }
+            ],
+            "flags": []
+          }
+        ]
+      },
+      "actual": {
+        "subject": "lcvp",
+        "mode": "sections",
+        "cards": 1,
+        "leaves": 1,
+        "covered": 1,
+        "excluded": 0,
+        "open": 0,
+        "coveragePct": 100.0,
+        "orphans": [],
+        "unparsed": [],
+        "staleExclusions": [],
+        "papers": [
+          {
+            "year": 2023,
+            "level": "cl",
+            "paper": null,
+            "leaves": 1,
+            "covered": 1,
+            "excluded": 0,
+            "open": []
+          }
+        ],
+        "censusFlags": 0,
+        "unreadPapers": []
+      }
+    },
+    {
+      "case": "both-sittings",
+      "inputCensus": {
+        "subject": "lcvp",
+        "mode": "sections",
+        "papers": [
+          {
+            "year": 2023,
+            "level": "cl",
+            "paper": null,
+            "leaves": [
+              {
+                "key": [
+                  "A",
+                  1,
+                  null,
+                  null
+                ],
+                "label": "Section A Q1",
+                "text": "What is the title of the job that Molly is interested in?"
+              }
+            ],
+            "flags": []
+          },
+          {
+            "year": 2023,
+            "level": "cl",
+            "paper": "Deferred",
+            "leaves": [
+              {
+                "key": [
+                  "A",
+                  1,
+                  null,
+                  null
+                ],
+                "label": "Section A Q1",
+                "text": "What is the name of the company where Molly will do her work placement?"
+              }
+            ],
+            "flags": []
+          }
+        ]
+      },
+      "actual": {
+        "subject": "lcvp",
+        "mode": "sections",
+        "cards": 1,
+        "leaves": 2,
+        "covered": 2,
+        "excluded": 0,
+        "open": 0,
+        "coveragePct": 100.0,
+        "orphans": [],
+        "unparsed": [],
+        "staleExclusions": [],
+        "papers": [
+          {
+            "year": 2023,
+            "level": "cl",
+            "paper": "Deferred",
+            "leaves": 1,
+            "covered": 1,
+            "excluded": 0,
+            "open": []
+          },
+          {
+            "year": 2023,
+            "level": "cl",
+            "paper": null,
+            "leaves": 1,
+            "covered": 1,
+            "excluded": 0,
+            "open": []
+          }
+        ],
+        "censusFlags": 0,
+        "unreadPapers": []
+      }
+    }
+  ],
+  "faultReproduced": true,
+  "expected": "A deferred card covers only its deferred ask, never June; without its deferred paper it must be an orphan."
+}

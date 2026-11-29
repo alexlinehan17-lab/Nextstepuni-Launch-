@@ -1,0 +1,31 @@
+{
+  "at": "2026-11-29T18:43:56.302589+00:00",
+  "russianPR": 434,
+  "russianHead": "2534f0161a8059f58b504612efe4beb2e7c44b93",
+  "lcvpPR": 386,
+  "lcvpHead": "bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+  "submittedHeadsUnchanged": true,
+  "sourceReviewMain": "98fe2418c11aea96a560b38b4ea35c7d0a258b35",
+  "2012CorrectedGenerator": {
+    "cards": 47,
+    "dropped": 0,
+    "marks": 210
+  },
+  "2010Generator": {
+    "built": 44,
+    "dropped": 4,
+    "cvShortQuestionFailureResolved": true
+  },
+  "2013Generator": {
+    "built": 40,
+    "dropped": 1
+  },
+  "ledgerFaultReproduced": {
+    "oneDeferredCardFalseJuneCoverage": 1,
+    "oneDeferredCardFalseBothSittingCoverage": 2
+  },
+  "sourceAsks": 905,
+  "automaticLeaves": 730,
+  "applicationChanges": false,
+  "goalComplete": false
+}

@@ -1,0 +1,155 @@
+{
+  "recordedAt": "2026-11-29T18:35:39.509243+00:00",
+  "sharedCodePin": "98fe2418c11aea96a560b38b4ea35c7d0a258b35",
+  "sourceCount": 905,
+  "oldLedgerCount": 730,
+  "juneSourceCount": 805,
+  "juneDifference": 75,
+  "omittedDeferredAsks": 100,
+  "oldLedgerPapers": 17,
+  "availableSourceSittings": 19,
+  "sourceMeasurementSha256": "812cb68a96706b07a34d90be33d9379a9e893bbc88bc9b179bf25d915bec0ee6",
+  "ledgerSha256": "e786ee54adf41cc79ff558eecbda14013564a18a590033f37b6fed92767f5515",
+  "rows": [
+    {
+      "year": 2010,
+      "sitting": "main",
+      "sourceAsks": 48,
+      "automaticLedgerLeaves": 41,
+      "sourceEvidence": "2010-main-reading.json"
+    },
+    {
+      "year": 2011,
+      "sitting": "main",
+      "sourceAsks": 45,
+      "automaticLedgerLeaves": 39,
+      "sourceEvidence": "2011-main-reading.json"
+    },
+    {
+      "year": 2012,
+      "sitting": "main",
+      "sourceAsks": 47,
+      "automaticLedgerLeaves": 42,
+      "sourceEvidence": "2012-main-reading.json"
+    },
+    {
+      "year": 2013,
+      "sitting": "main",
+      "sourceAsks": 41,
+      "automaticLedgerLeaves": 38,
+      "sourceEvidence": "2013-main-reading.json"
+    },
+    {
+      "year": 2014,
+      "sitting": "main",
+      "sourceAsks": 45,
+      "automaticLedgerLeaves": 39,
+      "sourceEvidence": "scripts/markbank/authoring/lcvp/2014-release-evidence.json"
+    },
+    {
+      "year": 2015,
+      "sitting": "main",
+      "sourceAsks": 47,
+      "automaticLedgerLeaves": 43,
+      "sourceEvidence": "whole-subject-measurement/earlier-full-readings/2015/census-root-frozen.json"
+    },
+    {
+      "year": 2016,
+      "sitting": "main",
+      "sourceAsks": 44,
+      "automaticLedgerLeaves": 40,
+      "sourceEvidence": "whole-subject-measurement/earlier-full-readings/2016/census-root-frozen.json"
+    },
+    {
+      "year": 2017,
+      "sitting": "main",
+      "sourceAsks": 43,
+      "automaticLedgerLeaves": 38,
+      "sourceEvidence": "whole-subject-measurement/earlier-full-readings/2017/census-root-frozen.json"
+    },
+    {
+      "year": 2018,
+      "sitting": "main",
+      "sourceAsks": 48,
+      "automaticLedgerLeaves": 43,
+      "sourceEvidence": "whole-subject-measurement/earlier-full-readings/2018/census-root-frozen.json"
+    },
+    {
+      "year": 2019,
+      "sitting": "main",
+      "sourceAsks": 49,
+      "automaticLedgerLeaves": 45,
+      "sourceEvidence": "whole-subject-measurement/earlier-full-readings/2019/census-root-frozen.json"
+    },
+    {
+      "year": 2020,
+      "sitting": "main",
+      "sourceAsks": 47,
+      "automaticLedgerLeaves": 46,
+      "sourceEvidence": "whole-subject-measurement/earlier-full-readings/2020/census-root-frozen.json"
+    },
+    {
+      "year": 2021,
+      "sitting": "main",
+      "sourceAsks": 49,
+      "automaticLedgerLeaves": 49,
+      "sourceEvidence": "whole-subject-measurement/earlier-full-readings/2021/census-root-frozen.json"
+    },
+    {
+      "year": 2022,
+      "sitting": "main",
+      "sourceAsks": 49,
+      "automaticLedgerLeaves": 46,
+      "sourceEvidence": "whole-subject-measurement/earlier-full-readings/2022/census-root-frozen.json"
+    },
+    {
+      "year": 2022,
+      "sitting": "deferred",
+      "sourceAsks": 48,
+      "automaticLedgerLeaves": null,
+      "sourceEvidence": "2022-deferred-reading.json"
+    },
+    {
+      "year": 2023,
+      "sitting": "main",
+      "sourceAsks": 52,
+      "automaticLedgerLeaves": 43,
+      "sourceEvidence": "2023-june-boundary-review/source-boundary-review.json"
+    },
+    {
+      "year": 2023,
+      "sitting": "deferred",
+      "sourceAsks": 52,
+      "automaticLedgerLeaves": null,
+      "sourceEvidence": "2023-deferred-reading.json"
+    },
+    {
+      "year": 2024,
+      "sitting": "main",
+      "sourceAsks": 52,
+      "automaticLedgerLeaves": 47,
+      "sourceEvidence": "whole-subject-measurement/earlier-full-readings/2024/census-root-frozen.json"
+    },
+    {
+      "year": 2025,
+      "sitting": "main",
+      "sourceAsks": 52,
+      "automaticLedgerLeaves": 46,
+      "sourceEvidence": "2025-june-boundary-review/source-boundary-review.json"
+    },
+    {
+      "year": 2026,
+      "sitting": "main",
+      "sourceAsks": 47,
+      "automaticLedgerLeaves": 45,
+      "sourceEvidence": "whole-subject-measurement/earlier-full-readings/2026/census-root-frozen.json"
+    }
+  ],
+  "applicationChanged": false,
+  "scripts/markbank/authoring/paper_census.py": {
+    "sha256": "fe356d8e2cbe92d7b9448a2e4fb793014ad7aff670a6508e81b46114c5f64d13"
+  },
+  "scripts/markbank/authoring/reconcile.py": {
+    "sha256": "781672f9e346a412f88b4a8163521f434272171aafc2ab36d404d4c880464525"
+  }
+}
