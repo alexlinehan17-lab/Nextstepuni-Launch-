@@ -87,5 +87,19 @@
     "Short answers: scheme PDF page9 gives C12/coherence3 for each of two answers without indicative answer content. Extended writing pages10–11 give prompts and the C12/E12/coherence6 rubric without an answer. Both receive the approved notice.",
     "Mix and Match: scheme PDF page6 permits the two occupation/position answers in either row10/11. Preserve that printed interchange and the already-completed row5.",
     "Listening: scheme PDF pages12–13 give five marks per correct point; SectionII2(ii) gives three for the alternative information-pack answer. Retain that partial credit."
-  ]
+  ],
+  "sources": {
+    "paper": {
+      "pages": 20,
+      "sha256": "fa8c43f85b8c65aa24a0989c22213a548c729106057965052908d8a887107eef"
+    },
+    "aural": {
+      "pages": 8,
+      "sha256": "1e2b3340b53b7ecd8f8e2deeb9ff5ed3b96914f41f3c77aafe21e13f37468720"
+    },
+    "scheme": {
+      "pages": 16,
+      "sha256": "b3186b37ad28e970e617c4c9fc3710628400da21c59a2dd18e51f444799e2d3c"
+    }
+  }
 }

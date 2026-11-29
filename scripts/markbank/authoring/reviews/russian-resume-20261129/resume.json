@@ -2,7 +2,7 @@
   "status": "active",
   "branch": "codex/russian-completion-20261129",
   "base": "ca12634f41ab551ec4774f85835c252c8a854428",
-  "currentSitting": "Batch 5 verified; PR #434 ready after verification commit. Source-only recounts continue.",
+  "currentSitting": "All seventeen source recounts complete; four sitting replays in PR #434. Thirteen replays remain.",
   "remainingSittings": [
     {
       "year": 2016,
@@ -115,7 +115,7 @@
       "sourceReview": 43
     }
   ],
-  "next": "Re-check the next sitting, commit and push it; open a PR after every four sittings. Check shared STATUS.md for MERGES LANDED before taking main once and regenerating. Then resolve both Atlas directions.",
+  "next": "Resolve Russian Atlas mapping evidence while awaiting coordinator queue. After MERGES LANDED refresh Russian and #386 once, regenerate, and post heads. Continue next four replays after batch #434 is landed.",
   "otherActiveWork": "#386 refreshed and pushed at 66244332255d9e2906510dedeaea9d4af3845ad9; 45 approved filings; final main refresh after MERGES LANDED.",
   "constraints": [
     "No main merge or deploy",
@@ -161,17 +161,18 @@
       "checksPassed": 4433
     }
   ],
-  "updatedAt": "2026-11-29T14:24:44.418121+00:00",
+  "updatedAt": "2026-11-29T14:37:03.194865+00:00",
   "pullRequest": {
     "number": 434,
     "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/434",
-    "head": "b3a731afd5cb2c764df8c749b8bfac11bc152839",
-    "status": "batch verified; ready for coordinator after MERGES LANDED refresh"
+    "status": "batch verified; ready for coordinator after MERGES LANDED refresh",
+    "verifiedAppHead": "4f8b92ac97ce319b2c0157c37d279220e4f2523e"
   },
   "verification": "batch-5-checks/summary.json",
   "nextSourceOnlyRecounts": {
-    "sittings": 5,
-    "asksCounted": 228,
-    "notYetReplayed": true
+    "sittings": 13,
+    "asksCounted": 560,
+    "notYetReplayed": true,
+    "remainingSourceRechecks": 0
   }
 }

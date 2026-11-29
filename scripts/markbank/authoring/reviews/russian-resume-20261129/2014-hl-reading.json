@@ -83,5 +83,19 @@
     "The comprehension paper header states forty marks; the scheme explicitly gives 38 + 12 = 50, including LA6 and CA6. Preserve existing card totals from the scheme.",
     "Scheme PDF page 8 accepts alternate structure-of-discourse headings in rows 1, 2, 4, 6 and 9. Preserve all printed alternatives.",
     "Summary writing scheme PDF pages 6–7 permits the Russian-language exception for discretionary marks. Listening pages 15–17 contain one-mark examples and Section III question 4 cross-credit. Preserve these printed conditions."
-  ]
+  ],
+  "sources": {
+    "paper": {
+      "pages": 16,
+      "sha256": "2260a53d30344848d06148108aac814aa7b99616d68dddec815ce79604877b91"
+    },
+    "aural": {
+      "pages": 8,
+      "sha256": "3cf21d1f34576eda4ce0b6bc126152ea7f8b289c105cd5e7e711774bf10f1f66"
+    },
+    "scheme": {
+      "pages": 20,
+      "sha256": "fb5cfc36f2f64fc1a8fc068bbad392ff99eb2ff5792c37267dfcabc0d0ad1f48"
+    }
+  }
 }

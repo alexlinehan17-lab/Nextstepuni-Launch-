@@ -82,5 +82,19 @@
     "The shared listening card stays filed under Work and the listening heading under the coordinator ruling of 19 November; its possible heading refinement belongs to the shared Phase4 work.",
     "Cultural awareness: scheme PDF pages11–12 give the C10/E20 rubric without an answer. Guided writing pages13–14 give C15/E15/coherence10 without an answer. Both receive the approved exact missing-answer notice.",
     "Written reading: thirteen printed parts. Summary: four independently marked ten-mark asks. Scheme PDF page7 permits the printed Russian-language exception for summary discretionary marks; retain it."
-  ]
+  ],
+  "sources": {
+    "paper": {
+      "pages": 16,
+      "sha256": "119308b8b944f4a21dab09cf461ebb94c84cb4289458b38925634cc74ed45e66"
+    },
+    "aural": {
+      "pages": 8,
+      "sha256": "ffc5916d6a67988ce34ebc982b8d10c62e420e01593ae9c953008e0035439dbd"
+    },
+    "scheme": {
+      "pages": 20,
+      "sha256": "210b81b664cfac3107aed4c750d839c70c82777d40b92c805f7f5db60d1c730c"
+    }
+  }
 }

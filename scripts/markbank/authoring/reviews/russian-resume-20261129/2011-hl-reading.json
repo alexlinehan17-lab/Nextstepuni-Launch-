@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-29",
+  "reader": "Codex",
+  "paperPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "auralPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schemePagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "writtenAsks": 19,
+  "listeningAsks": 20,
+  "totalAsks": 39,
+  "countsBySection": {
+    "C1": 8,
+    "LA1": 1,
+    "CA1": 1,
+    "C2": 4,
+    "LA2": 1,
+    "SD": 1,
+    "GR": 1,
+    "SE": 1,
+    "GW": 1,
+    "L1": 5,
+    "L2": 5,
+    "L3": 4,
+    "L4": 6
+  },
+  "changesToReplay": [
+    "ru-2011-hl-c2",
+    "ru-2011-hl-se",
+    "ru-2011-hl-c2-2",
+    "ru-2011-hl-c2-3",
+    "ru-2011-hl-c2-4"
+  ],
+  "approval": "scripts/markbank/authoring/reviews/russian-after-release-20261119/approval.json",
+  "findings": [
+    "Summary writing has four separate printed questions on paper pages 6–9. The current census already counts all four, so separating their cards adds three cards without changing the thirty-nine-ask total. Retain the approved existing c2 identity for the first question.",
+    "Scheme PDF page 8 prints summary total forty-five marks and gives five details at two marks each plus one discretionary mark, or two for a particularly well answered question. The approved proposal carries twelve marks on each separate summary card and retains the printed source discrepancy. Preserve the approved proposal exactly; do not infer an 11/12/11/11 allocation.",
+    "Summary Section 2 limits subject lists to two marks; Section 3 limits one-mark sport examples to four. Both conditions are printed on scheme PDF page 9. Preserve them.",
+    "The short essay scheme PDF pages 13–14 has a full C10/E20 rubric without a model answer; add the approved missing-answer notice.",
+    "Guided writing is unchanged: scheme PDF page 16 gives explicit example content for the discussion (L2 proficiency, self-reliance and awareness of diversity). Under CARD-STANDARD section 10a this is answer content, so do not add a missing-answer notice.",
+    "Structuring discourse scheme PDF page 11 supplies several one-mark alternatives; grammar page 12 gives no credit for inappropriate letter case. Preserve those exceptions.",
+    "Listening scheme PDF pages 18–22 gives two marks per point and explicit one-mark alternatives for biography talent/profession and camp accommodation. Keep these partial-credit cases."
+  ],
+  "sources": {
+    "paper": {
+      "pages": 16,
+      "sha256": "282f90bd9437359bb15917f4254fbd1e2c79b07912d7211abc7272c0be0429d9"
+    },
+    "aural": {
+      "pages": 8,
+      "sha256": "d914563a421a1aeb5dcadcd0a70e5d0e0c4c2c538075452df12be1445645ee1d"
+    },
+    "scheme": {
+      "pages": 24,
+      "sha256": "0e0ba4dc7e9bffee7675b899d8380ed4102c50d5c0c84ffb7decf39362e5979e"
+    }
+  }
+}

@@ -88,5 +88,19 @@
     "Extended writing: scheme PDF pages10–11 give prompts and C12/E12/coherence6, without an answer. Use the approved exact missing-answer notice.",
     "Mix and Match task1 requires the three pictures on paper page9; original source-page material must remain available. Scheme task2 replaces printed headline c with its paraphrase; retain the paper wording for the question.",
     "Listening: scheme PDF pages12–14 give five marks for each correct relevant point, with two details requested for L4 Q3."
-  ]
+  ],
+  "sources": {
+    "paper": {
+      "pages": 20,
+      "sha256": "6ac6846e912d21fb2bb26784c390da98e538e0ca6ec40aabfd43acf23025cd1f"
+    },
+    "aural": {
+      "pages": 8,
+      "sha256": "aef9d92ffb824252084ce34575e43d03ebe224d7840c9c5f27ca3f7732e24064"
+    },
+    "scheme": {
+      "pages": 16,
+      "sha256": "6dab67571e6bf05778257e96590973615860ba212d718eb19742c73cfdf5ef88"
+    }
+  }
 }
