@@ -921,6 +921,179 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2016, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
+    id: "lt-2016-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kuo-zalioji-mokykla-skiriasi-nuo-tradicines",
+    section: "U1", questionRef: "2016 HL Section I Q2",
+    questionText: "Kuo Žalioji mokykla skiriasi nuo tradicinės mokyklos?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Joje nėra įprastų mokyklinių suolų, vadovėlių ir pratybų sąsiuvinių, vaikai nelyginami su bendraamžiais ir mokosi savo tempu. Mokykloje nėra įprasto tradicinei mokyklai direktoriaus, o visi sprendimai priimami kolegialiu valdymo metodu. Labai svarbus yra ryšys su gamta.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 2",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2016 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
+    id: "lt-2016-hl-i-3", topicId: "lithuanian-2-0", conceptId: "zaliosios-mokyklos-kertiniai-akmenys",
+    section: "U1", questionRef: "2016 HL Section I Q3",
+    questionText: "Kokie yra Žaliosios mokyklos kertiniai akmenys?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Mokyklai labai svarbus ryšys su gamta. „Mokyklos idėja gimė, nes norėjome pasiūlyti miesto tėvų vaikams pabūti gamtoje“. Ypatinga mokyklos vieta suteikia galimybę mokiniams kiekvieną dieną būti gamtoje, šis privalumas išnaudojamas ir mokymo procese – bent vieną dieną per savaitę lauke vyksta visi dienos užsiėmimai. „Būdami gamtoje vaikai mokosi ne tik ją stebėti, bet ir suvokia, kad yra jos dalis, randa joje savo vietą“. Kita mokyklos stiprybė – bendruomenė. Visi sprendimai priimami kolegialiu valdymo metodu, tai reiškia, bendruomenės – tėvų ir mokytojų sutarimu. Kiekviena mokyklos bendruomenės šeima dalyvauja mokyklos kūrime. Vaikai taip pat dalyvauja. Žaliosios mokyklos prioritetai: siekti gyventi darnoje su gamta, skatinti bendrystę, savirealizaciją, sąmoningą vartojimą ir ekologišką gyvenimo būdą.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 3",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2016 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
+    id: "lt-2016-hl-i-4", topicId: "lithuanian-2-0", conceptId: "nastaraviciutes-dabartine-svietimo-sistema-privalo-keistis",
+    section: "U1", questionRef: "2016 HL Section I Q4",
+    questionText: "Kodėl, anot B. Nastaravičiūtės, dabartinė švietimo sistema privalo keistis?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Nes dabartinė švietimo sistema yra orientuota į žinių įsiminimą, o ne suvokimą. Taip pat vaikai mokyklose yra nelaimingi, nes abiturientai neatitinka rinkos reikalavimų.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 4",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2016 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
+    id: "lt-2016-hl-i-5", topicId: "lithuanian-2-0", conceptId: "nurodykite-mokyklos-judesio-formas-pateiktas-jas",
+    section: "U1", questionRef: "2016 HL Section I Q5",
+    questionText: "Nurodykite mokyklos judesio formas, pateiktas tekste, ir jas pakomentuokite pateikdami savo nuomonę.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Žalioji mokykla yra gyva. Joje nuolat judama (tiesioginis judesys) – rytiniai kasdieniai vaikų žygiai, pertraukos pievose, klasės žygiai. Žaliojoje mokykloje taip pat vyksta vidinis judesys. Tai mokytojui suteikta laisvė pagal turimas mokymo programas sudaryti ugdymo turinį. Mokytojo kūrybiškumas atsiskleidžia mokymo turinį derinant prie mokinių gyvenimo, parengiant pritaikytus vadovėlius ir pratybas. Ryškiausiai matomas mokyklos judesys yra susijęs su mokyklos statybomis. „Vaikai, stebėdami statybas, girdėdami kalbas apie jas, gauna žinutę, kad niekas neatsiranda be pastangų, viskas mūsų rankose“. Jie „mato visą mokyklos kūrimo procesą: kad reikia statyti mokyklą, iš kažkur gauti pinigų, reikia išvalyti langus“. „Jie mato, kad mokykla statoma savo jėgomis, kad tai procesas, ir tai leidžia jiems labiau pasitikėti savo jėgomis, suteikia drąsos kurti“. Dalyvaudami mokyklos statybose vaikai vertins ir tausos jos materialines vertybes, džiaugsis jų pačių atliktais darbais.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 5",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2016 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
+    id: "lt-2016-hl-i-6", topicId: "lithuanian-2-0", conceptId: "pakomentuokite-posaki-mokykla-siandien-tiek-isore",
+    section: "U1", questionRef: "2016 HL Section I Q6",
+    questionText: "Pakomentuokite posakį „kokia mokykla yra šiandien (tiek išore, tiek vidumi) priklauso nuo mūsų, t.y. nuo manęs“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Šiuo posakiu norima pasakyti, kad mokyklos įvaizdis ir išorė priklauso nuo kiekvieno mokinio, mokytojo ir tėvo. Žaliosios mokyklos vaikai „mato visą mokyklos kūrimo procesą: kad reikia statyti mokyklą ir iš kažkur gauti pinigų, kad reikia išvalyti langus“. Jie gali tiesiogiai prisidėti prie savo mokyklos statybų. Kitose mokyklose taip pat galima pagerinti mokyklos būklę jei netrūksta noro ir nepagailima pastangų. Mokykla – tai tarsi antrieji namai, todėl labai svarbu sukurti jaukią atmosferą, kad kiekvienas joje gerai jaustųsi. Kiekvienas mokyklos bendruomenės narys turi įdėti pastangų, įsiklausyti į kitą ir kartu kurti savo mokyklą.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "QUESTION 6",
+          "title": "Reading text — answer in Lithuanian",
+          "pages": [
+                2,
+                3
+          ],
+          "attribution": "SEC Lithuanian 2016 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the text exactly as the examination printed it, then answer. The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
+    id: "lt-2016-hl-ii", topicId: "lithuanian-2-2", conceptId: "jusu-patirtimi-pakomentuokite-sia-istrauka-savo",
+    section: "II", questionRef: "2016 HL Section II",
+    questionText: "Remdamiesi tekstu ir jūsų patirtimi, pakomentuokite šią ištrauką. Savo teiginius argumentuokite (ne mažiau kaip 100 žodžių). „Nėra universalaus laimės recepto, visi turime patys atrasti, kas mums teikia džiaugsmą“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Žalioji mokykla ieško alternatyvos tradicinės mokyklos modeliui. Ji nenori pateikti universalaus laimės recepto. Žalioji mokykla nori parodyti, kad gali būti kitokių nei tradicinėje mokykloje mokymo ir mokymosi būdų. Ji siekia sudaryti sąlygas vaikams patiems ieškoti, įgyti patirties. Ji padeda jiems atrasti gamtos paslaptis (grybų rinkimas, gamtos stebėjimas). Kiekvienas turime savo laimės sampratą. Vienam ji yra ramybė, saugumas, draugystė. Kitiems laimė yra susijusi su materialinėmis vertybėmis. Jie trokšta turėti daug pinigų, įsigyti vertingų objektų. Kai mes esame vaikai, mūsų laimę kuria mūsų tėvai. Jie mus padaro laimingais dovanodami įvairias dovanas, parodydami savo prisirišimą ir mus mylėdami. Kartais mums net nekyla klausimas, iš kur ateina laimė ir kas man teikia malonumo? Todėl mes turime išmokti džiaugtis paprastais kasdieniais dalykais, mums rodomu dėmesiu. Reikia įsiklausyti į save, kad galėtume suprasti, kas mums teikia džiaugsmo. Tai supratę žinosime, ką turime padaryti patys, kad pasijustume laimingais.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 9, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
+    id: "lt-2016-hl-iii-1", topicId: "lithuanian-2-3", conceptId: "kiekvienas-esame-savo-likimo-kalvis",
+    section: "III", questionRef: "2016 HL Section III Q1",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "„Kiekvienas esame savo likimo kalvis.“",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2016, level: "higher",
+    paperFileid: "LC550ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2016 Higher Level — © State Examinations Commission.",
+    id: "lt-2016-hl-iii-2", topicId: "lithuanian-2-3", conceptId: "pasaulis-gali-buti-bloga-vieta-jei",
+    section: "III", questionRef: "2016 HL Section III Q2",
+    stem: "Samprotavimo rašinys Pasirinkite vieną iš pasiūlytų temų ir parašykite samprotavimo tipo rašinį (apytiksliai 300 žodžių).",
+    questionText: "„Pasaulis gali būti bloga vieta, jei mes kartu nesistengsime jo padaryti lygiaverčiu, demokratišku ir patvariu“. – Fintan O'Toole, The Irish Times, 22-02-2016.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Rišliai parašytas rašinys, atsakantis į pasirinktą temą, atspindintis logišką minties dėstymą, parodantis, jog užduotis suprasta, parašytas aiškia ir taisyklinga kalba (apytiksliai 300 žodžių).", marks: null, contextNote: "The examination prints this question in English and it is answered in English or in Irish, not in Lithuanian." },
+    { id: "r-2", kind: "criterion", verbatim: "1. Temos suvokimas: Kandidatas suvokia temą, pagrindinę mintį ir geba aiškiai jas atskleisti. Tinkamai argumentuojama asmeninio, visuomeninio gyvenimo pavyzdžiais, savo kultūrine patirtimi, argumentai išsamiai paaiškinti ir išplėtoti. 30%", marks: 12, contextNote: "For “PASTABA: Vertinant antrosios ir trečiosios dalių atsakymus, bus atsižvelgiama į šiuos dalykus:”", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-3", kind: "criterion", verbatim: "2. Teksto struktūra ir vientisumas: Rašinio tekstas vientisas, nuoseklus, pastraipos logiškai siejamos, nėra nemotyvuotų pasikartojimų, tikslingai cituojama. Laikomasi teksto struktūros reikalavimų. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-4", kind: "criterion", verbatim: "3. Kalbinė raiška: Kandidatas geba sklandžiai, aiškiai, logiškai, nuosekliai, netuščiažodžiaudamas perteikti savo mintis ir nuomonę. Jo žodynas turtingas, vartojamos įvairios sakinių konstrukcijos. 30%", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "r-5", kind: "criterion", verbatim: "4. Kalbos normų laikymasis: Rašybos, skyrybos, gramatikos, žodyno, taisyklių ir normų laikymasis. 10 %", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2017, level: "higher",
     paperFileid: "LC550ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Lithuanian 2017 Higher Level — © State Examinations Commission.",
