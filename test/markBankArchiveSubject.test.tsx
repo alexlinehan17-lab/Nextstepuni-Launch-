@@ -99,7 +99,7 @@ describe('the attached pages load from where the archive files them', () => {
     if (!card || !isRubricCard(card) || !('schemeFileid' in card.rubric)) throw new Error('no Early Modern essay card');
     const rubric = card.rubric as { schemeFileid: string; schemePages: number[] };
     render(<SourceMaterialReader subjectId={card.subjectId} year={card.year!} paperFileid={rubric.schemeFileid} documentKind="scheme"
-      source={{ kind: 'source-data', label: 'the official scheme', title: card.questionRef, pages: rubric.schemePages }} />);
+      source={{ kind: 'source-data', label: 'the official scheme', title: card.questionRef, pages: rubric.schemePages, attribution: '', presentationNote: '' }} />);
     fireEvent.click(screen.getByRole('button', { name: /the official scheme/ }));
     expect(vi.mocked(vaultPdf).mock.calls[0][0]).toBe(stored('history', card.year!, 'scheme', `${rubric.schemeFileid}.pdf`));
   });
