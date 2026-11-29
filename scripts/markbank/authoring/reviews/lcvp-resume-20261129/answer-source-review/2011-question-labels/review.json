@@ -1,0 +1,36 @@
+{
+  "at": "2026-11-29T20:34:16.392610+00:00",
+  "changes": [
+    {
+      "id": "lcvp-2011-cl-b2ii",
+      "pointer": "/rows/0/verbatim",
+      "before": "Sara will be running this business on her own (sole trader). What impact will Information and Communications Technology (ICT) have on Sweet Dreams?",
+      "after": "Sara will be running this business on her own (sole trader). What impact will Information and Communication Technology (ICT) have on Sweet Dreams?",
+      "totalMarks": 8,
+      "source": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2011/LC462CLP000EV.pdf",
+      "page": 10,
+      "sha256": "29ae5c3837408a0de0881d46a6871d1e0f1dae7c4915049becba3a43537570e4"
+    },
+    {
+      "id": "lcvp-2011-cl-b3ii",
+      "pointer": "/rows/0/verbatim",
+      "before": "Discuss, under relevant headings, the main issues that Sara must consider for in her new enterprise start-up.",
+      "after": "Discuss, under relevant headings, the main issues that Sara must plan for in her new enterprise start-up.",
+      "totalMarks": 6,
+      "source": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2011/LC462CLP000EV.pdf",
+      "page": 11,
+      "sha256": "29ae5c3837408a0de0881d46a6871d1e0f1dae7c4915049becba3a43537570e4"
+    }
+  ],
+  "mainPin": "47fb0f0669d7877e9fd264c2c5b89f0b8b309072",
+  "bothIdsAbsentFromMain": true,
+  "otherCardsIdentical": 903,
+  "onlyChangedPointers": [
+    "/rows/0/verbatim"
+  ],
+  "sameMarks": 14,
+  "candidateSha256": "64e1d0c5de3a66122f1f520fe948e3215324501a61412e53c84bcb01ad2554a2",
+  "answersAndAllOtherFieldsUnchanged": true,
+  "applicationChanged": false,
+  "visualReview": "See separate visual-review.json when available."
+}

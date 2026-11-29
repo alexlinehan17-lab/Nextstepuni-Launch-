@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-29T20:29:52.622041+00:00",
+  "id": "lcvp-2021-cl-b1",
+  "onlyChangedField": "questionText",
+  "marks": 6,
+  "sameIdsConceptsAnswersMarks": true,
+  "otherCardsIdentical": 904,
+  "sourceSha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+  "candidateSha256": "5941959e385f3b60a9619780f6c158a9280208680668ac532232c2b1f36e0d76",
+  "applicationChanged": false,
+  "independentReadingClaimed": false,
+  "report": "Card-faults agent 2, STATUS.md 20:04 UTC; source verification after seeing report.",
+  "visualVerificationPending": false
+}

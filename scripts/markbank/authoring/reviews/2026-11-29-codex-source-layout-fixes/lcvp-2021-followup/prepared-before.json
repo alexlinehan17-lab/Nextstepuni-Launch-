@@ -1,0 +1,91 @@
+{
+  "id": "lcvp-2021-cl-b1",
+  "subjectId": "lcvp",
+  "topicId": "lcvp-link-modules-1-1",
+  "conceptId": "following-terms",
+  "level": "common",
+  "year": 2021,
+  "section": "B",
+  "questionRef": "2021 CL Section B Q1",
+  "questionText": "Explain three of the following terms (i) Market research (iii) Diversification (ii) To invest (iv) Unique selling point",
+  "stem": "Grosvenor Hotel The Grosvenor Hotel is a small family run business situated in a historic town on the Wild Atlantic Way. The hotel has 45 bedrooms, a function room that can hold up to 200 people, a small dining room and a bar which hosts live music. The hotel employs 40 people, many of the staff are local to the town itself and have worked at the hotel for many years. The hotel supports the local community and economy. During the summer tourist season extra part-time staff are employed in the bar, kitchen and housekeeping sections of the hotel. Up until recently the Grosvenor Hotel was the only hotel in the town. However, an international chain of hotels has received planning permission to build a state of the art hotel on the outskirts of the town. This hotel will be open for the coming tourist season. It will have 150 bedrooms, a ballroom which can hold up to 300 people, a restaurant and a bar. It will also have a swimming pool, leisure centre and a spa. The owners of the Grosvenor Hotel are very concerned about the new hotel and the impact it will have on their business. They decided to commission a report from a business consultant who specialises in the travel and tourism sector. He conducted extensive market research to identify their target market and to establish ideas for diversification. Once the data from the market research was analysed the business consultant met with the owners to discuss the report. He reminded them that while they are a small hotel they can use this as their unique selling point. He outlined some of the positives, for example, the character and history of the hotel, the personal attention the guests receive and the location of the hotel. A number of negative factors were also highlighted; the dated décor in some of the rooms and accessibility for guests with disabilities. The owners reflected on the report, prioritised a number of the recommendations and drew up a business plan. They realised they needed to invest money in the hotel to bring all the bedrooms up to the same standard. As the hotel is an old Georgian building they have arranged for a visit from the National Disability Authority to advise them on the changes they need to undertake to make it more accessible for people with disabilities. Rebranding the hotel and creating a new logo was another area that required both attention and investment. The owners decided to update their website and establish a presence on social media. They contacted Fáilte Ireland for advice and assistance with marketing and promoting the hotel. Creating mutually beneficial partnerships with the local community and local businesses was another recommendation from the business consultant. The owners reached out to the local golf club and water sports centre as they realise activity holidays are very popular with tourists. The owners invested their personal savings along with securing a business loan from their local bank to finance the project. With a limited budget and time frame the owners set about safeguarding the future of their hotel.",
+  "figureKey": "",
+  "labelKey": [],
+  "totalMarks": 6,
+  "rows": [
+    {
+      "id": "definitions",
+      "kind": "criterion",
+      "verbatim": "Explain three of the following terms",
+      "marks": 6,
+      "permittedMarks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "contextNote": "Choose THREE of the FOUR printed definitions,1+1 each. Full original models: Market research: Is the process of gathering information and analysing it so that decisions can be made on how best to proceed with the business. Desk Research/Field Research. | To invest: To put money (time/effort) into a financial scheme, shares, property or a commercial venture with the expectation of making a profit. An investment is an asset or item that is purchased with the hope that it will generate income or appreciate in value at some point in the future. | Diversification: Is a business strategy which is designed to reduce risk by increasing or varying the range of products or services offered by a business using their existing skills to offer complimentary services or expanding into a completely different market. | Unique selling point: Is a feature of a product or service that makes it stand out from its competitors e.g. aftersales service, reusable packaging, luxury at affordable prices.",
+      "parts": [
+        {
+          "id": "response-1",
+          "verbatim": "Response 1",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "response-2",
+          "verbatim": "Response 2",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "response-3",
+          "verbatim": "Response 3",
+          "marks": 2,
+          "permittedMarks": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "tariffModel": {
+    "kind": "fixed",
+    "notation": "Original 2021 allocation; complete source guidance retained"
+  },
+  "sourceMaterial": {
+    "kind": "source-text",
+    "label": "OFFICIAL SOURCE",
+    "title": "Grosvenor Hotel — complete case study",
+    "pages": [
+      10
+    ],
+    "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+    "presentationNote": "Read the complete original source and question in context."
+  },
+  "additionalSourceMaterials": [
+    {
+      "kind": "source-question",
+      "label": "OFFICIAL SOURCE",
+      "title": "Original question",
+      "pages": [
+        11
+      ],
+      "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+      "presentationNote": "Read the complete original source and question in context."
+    }
+  ]
+}
