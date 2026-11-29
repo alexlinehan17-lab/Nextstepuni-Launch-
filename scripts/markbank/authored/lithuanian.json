@@ -3036,19 +3036,31 @@
   "questionRef": "2017 HL Section I Q4",
   "questionText": "Kokius gebėjimus turėtume išugdyti ateinančioms kartoms?",
   "tariffModel": {
-   "kind": "fixed"
+   "kind": "questionTotal"
   },
   "totalMarks": 5,
   "rows": [
    {
     "kind": "point",
-    "verbatim": "1. Mes turime išugdyti gebėjimus saugoti iš savo tėvų perimtą tautinio tapatumo turinį. 2. Išsaugoję savo tradicijas ir papročius mes turime juos kūrybiškai papildyti. 3. Mes turime gebėti perduoti ateinančioms kartoms etninės kultūros esmę.",
-    "marks": 5,
+    "verbatim": "Mes turime išugdyti gebėjimus saugoti iš savo tėvų perimtą tautinio tapatumo turinį.",
+    "marks": null,
     "id": "r-1",
-    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer."
+   },
+   {
+    "kind": "point",
+    "verbatim": "Išsaugoję savo tradicijas ir papročius mes turime juos kūrybiškai papildyti.",
+    "marks": null,
+    "id": "r-2"
+   },
+   {
+    "kind": "point",
+    "verbatim": "Mes turime gebėti perduoti ateinančioms kartoms etninės kultūros esmę.",
+    "marks": null,
+    "id": "r-3"
    }
   ],
-  "notes": "The paper prints the tariff as \"(5 taškai)\"; the scheme answers it with one model paragraph (scheme lines 61-64), carded whole at that price (ruling (A), 21 Nov 2026). The paper prints this ask on page 4.",
+  "notes": "The paper prints \"(5 taškai)\" for the question; the scheme answers it with a list of 3 answers (scheme lines 61-64) and prints no mark for each, so the card is scored on the question's 5 marks as a whole (coordinator ruling 29 Nov 2026). The paper prints this ask on page 4.",
   "sourceMaterial": {
    "kind": "source-text",
    "label": "QUESTION 4",
@@ -5375,19 +5387,37 @@
   "questionRef": "2021 HL Section I Q2",
   "questionText": "Kas Akvilinai Australijoje patinka ?",
   "tariffModel": {
-   "kind": "fixed"
+   "kind": "questionTotal"
   },
   "totalMarks": 5,
   "rows": [
    {
     "kind": "point",
-    "verbatim": "1 gamta ‐ krūmokšniai ir raudono smėlio plynės, kengūros. 2 dramatiški sezonai ‐ saulėlydžiai, negailestingos/stiprios sausros, stiprios liūtys. 3 australų humoro jausmas ‐ vyrai apsivilkę marškinėlius su užrašu Grumpy Old Bastard vairuoja visureigius 4 gyvūnai ‐ mėgstu ilgai vaikščioti ir stebėti paukščius, mėgstu sėdėti ant vandenyno kranto ir laukti, kol horizonte pasirodys migruojantys banginiai.",
-    "marks": 5,
+    "verbatim": "gamta ‐ krūmokšniai ir raudono smėlio plynės, kengūros.",
+    "marks": null,
     "id": "r-1",
-    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer."
+   },
+   {
+    "kind": "point",
+    "verbatim": "dramatiški sezonai ‐ saulėlydžiai, negailestingos/stiprios sausros, stiprios liūtys.",
+    "marks": null,
+    "id": "r-2"
+   },
+   {
+    "kind": "point",
+    "verbatim": "australų humoro jausmas ‐ vyrai apsivilkę marškinėlius su užrašu Grumpy Old Bastard vairuoja visureigius",
+    "marks": null,
+    "id": "r-3"
+   },
+   {
+    "kind": "point",
+    "verbatim": "gyvūnai ‐ mėgstu ilgai vaikščioti ir stebėti paukščius, mėgstu sėdėti ant vandenyno kranto ir laukti, kol horizonte pasirodys migruojantys banginiai.",
+    "marks": null,
+    "id": "r-4"
    }
   ],
-  "notes": "The paper prints the tariff as \"(5 taškai)\"; the scheme answers it with one model paragraph (scheme lines 51-57), carded whole at that price (ruling (A), 21 Nov 2026). The paper prints this ask on page 4.",
+  "notes": "The paper prints \"(5 taškai)\" for the question; the scheme answers it with a list of 4 answers (scheme lines 51-57) and prints no mark for each, so the card is scored on the question's 5 marks as a whole (coordinator ruling 29 Nov 2026). The paper prints this ask on page 4.",
   "sourceMaterial": {
    "kind": "source-text",
    "label": "QUESTION 2",
@@ -5411,19 +5441,61 @@
   "questionRef": "2021 HL Section I Q3",
   "questionText": "Anot Akvilinos Cicėnaitės-Charles, žmonės grįžta į Lietuvą dėl kelių skirtingų priežasčių? Išvardinkite penkias priežastis.",
   "tariffModel": {
-   "kind": "fixed"
+   "kind": "questionTotal"
   },
   "totalMarks": 5,
   "rows": [
    {
     "kind": "point",
-    "verbatim": "Skyrybos / Meilė / Vaikų mokslas, išsilavinimas / Artimieji / Bankrotas / Praturtėjimas / Pandemija / noras gyventi vienoje šalyje",
-    "marks": 5,
+    "verbatim": "Skyrybos",
+    "marks": null,
     "id": "r-1",
-    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer."
+   },
+   {
+    "kind": "point",
+    "verbatim": "Meilė",
+    "marks": null,
+    "id": "r-2"
+   },
+   {
+    "kind": "point",
+    "verbatim": "Vaikų mokslas, išsilavinimas",
+    "marks": null,
+    "id": "r-3"
+   },
+   {
+    "kind": "point",
+    "verbatim": "Artimieji",
+    "marks": null,
+    "id": "r-4"
+   },
+   {
+    "kind": "point",
+    "verbatim": "Bankrotas",
+    "marks": null,
+    "id": "r-5"
+   },
+   {
+    "kind": "point",
+    "verbatim": "Praturtėjimas",
+    "marks": null,
+    "id": "r-6"
+   },
+   {
+    "kind": "point",
+    "verbatim": "Pandemija",
+    "marks": null,
+    "id": "r-7"
+   },
+   {
+    "kind": "point",
+    "verbatim": "noras gyventi vienoje šalyje",
+    "marks": null,
+    "id": "r-8"
    }
   ],
-  "notes": "The paper prints the tariff as \"(5 taškai)\"; the scheme answers it with one model paragraph (scheme lines 58-61), carded whole at that price (ruling (A), 21 Nov 2026). The paper prints this ask on page 4.",
+  "notes": "The paper prints \"(5 taškai)\" for the question; the scheme answers it with a list of 8 answers (scheme lines 58-61) and prints no mark for each, so the card is scored on the question's 5 marks as a whole (coordinator ruling 29 Nov 2026). The paper prints this ask on page 4.",
   "sourceMaterial": {
    "kind": "source-text",
    "label": "QUESTION 3",
@@ -5447,19 +5519,43 @@
   "questionRef": "2021 HL Section I Q4",
   "questionText": "Akvilina sako: „Man atiteko ne vientiso gyvenimo, bet dvejopo buvimo, išvykusiųjų laimė.“ Ką šio straipsnio kontekste Akvilina nori pasakyti?",
   "tariffModel": {
-   "kind": "fixed"
+   "kind": "questionTotal"
   },
   "totalMarks": 5,
   "rows": [
    {
     "kind": "point",
-    "verbatim": "• Ji atrado kitokį būdą kurti • Ji suprato, kad pasaulis daug sudėtingesnis, įdomesnis, labiau daugialypis • Ji atrado pasaulio ir savo releatyvumą, tai, kad pasaulyje yra daugiau tiesų, nei viena • Ji gali grožėtis kitokia Australijos gamta • Ji gali garsinti Lietuvą pasaulyje",
-    "marks": 5,
+    "verbatim": "Ji atrado kitokį būdą kurti",
+    "marks": null,
     "id": "r-1",
-    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN."
+    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer."
+   },
+   {
+    "kind": "point",
+    "verbatim": "Ji suprato, kad pasaulis daug sudėtingesnis, įdomesnis, labiau daugialypis",
+    "marks": null,
+    "id": "r-2"
+   },
+   {
+    "kind": "point",
+    "verbatim": "Ji atrado pasaulio ir savo releatyvumą, tai, kad pasaulyje yra daugiau tiesų, nei viena",
+    "marks": null,
+    "id": "r-3"
+   },
+   {
+    "kind": "point",
+    "verbatim": "Ji gali grožėtis kitokia Australijos gamta",
+    "marks": null,
+    "id": "r-4"
+   },
+   {
+    "kind": "point",
+    "verbatim": "Ji gali garsinti Lietuvą pasaulyje",
+    "marks": null,
+    "id": "r-5"
    }
   ],
-  "notes": "The paper prints the tariff as \"(5 taškai)\"; the scheme answers it with one model paragraph (scheme lines 62-69), carded whole at that price (ruling (A), 21 Nov 2026). The paper prints this ask on page 4.",
+  "notes": "The paper prints \"(5 taškai)\" for the question; the scheme answers it with a list of 5 answers (scheme lines 62-69) and prints no mark for each, so the card is scored on the question's 5 marks as a whole (coordinator ruling 29 Nov 2026). The paper prints this ask on page 4.",
   "sourceMaterial": {
    "kind": "source-text",
    "label": "QUESTION 4",

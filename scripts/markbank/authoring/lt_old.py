@@ -41,6 +41,42 @@ PART = re.compile(r'^(I{1,3}) DALIS\s*\((\d+)\s*/\s*(?:100|70)\)')
 UNPRINTED_ANSWER = 'The scheme prints no answer for this part.'   # types/markBank.ts, Alex 28 Oct
 CONNECTOR = re.compile(r'^(arba|or)$', re.I)    # printed between two topics (2020 III, 2021 II)
 PCT = re.compile(r'(\d+)\s*%\s*$')
+BULLET = re.compile(r'^([•\-–])\s*(?=\S)')        # "• Ji atrado …" (2021 Q4), "- „gyvas …" / "-„Daug …" (2011)
+NUMBERED = re.compile(r'^(\d{1,2})(?:[.)]\s*|\s+)(?=\S)')   # "1. Romybė …" (2012), "1 gamta ‐ …" (2021 Q2)
+SLASHED = ' / '                                  # "Skyrybos / Meilė / …" (2021 Q3)
+
+
+def _list_answer(lines):
+    """The scheme's answer to a Section I question when it prints a LIST:
+    (lead, items), else None. A list is two or more lines opening with the
+    same bullet, or items numbered 1, 2, 3 … in order, or one run of three or
+    more short items the scheme separates with " / ". Each item is its printed
+    lines whole, the marker left out; the lines before the first item are the
+    lead (2010 Q5's paragraph, 2011 Q4's "Todėl, kad:")."""
+    marks = []
+    for k, l in enumerate(lines):
+        b, n = BULLET.match(l), NUMBERED.match(l)
+        if b:
+            marks.append((k, 'b' + b.group(1), b.end()))
+        elif n:
+            marks.append((k, int(n.group(1)), n.end()))
+    bullets = [m for m in marks if isinstance(m[1], str)]
+    numbers = [m for m in marks if isinstance(m[1], int)]
+    if len(bullets) >= 2 and len({m[1] for m in bullets}) == 1:
+        items = bullets
+    elif len(numbers) >= 2 and [m[1] for m in numbers] == list(range(1, len(numbers) + 1)):
+        items = numbers
+    else:
+        parts = [_norm(x) for x in _norm(' '.join(lines)).split(SLASHED)]
+        if len(parts) >= 3 and all(x and len(x.split()) <= 6 for x in parts):
+            return '', parts
+        return None
+    starts = [k for k, _, _ in items]
+    out = []
+    for j, (k, _, cut) in enumerate(items):
+        stop = starts[j + 1] if j + 1 < len(starts) else len(lines)
+        out.append(_norm(' '.join([lines[k][cut:]] + lines[k + 1:stop])))
+    return _norm(' '.join(lines[:starts[0]])), out
 
 
 class Refused(Exception):
@@ -229,6 +265,32 @@ def old_cards(year, keys=None):
             continue
         if PRICE.search(model):
             refused.append((a.key, f'a further price inside the answer: {model[:80]!r}'))
+            continue
+        listed = _list_answer(S.lines[p + 1:nxt])
+        if listed:
+            # the scheme prints a LIST under the question's printed total and no
+            # mark for each item (2021 Q2-Q4 and the like): questionTotal, every
+            # printed item a row without marks (coordinator, 29 Nov 2026: the
+            # form of the lane's 20 Nov ruling for a total with no printed split)
+            lead, items = listed
+            last = PRICE.search(items[-1])
+            if last and last.end() == len(items[-1]) and int(last.group(1)) == price:
+                items[-1] = _norm(items[-1][:last.start()])
+            rows = []
+            if lead and not lead.endswith(':'):
+                rows.append({'kind': 'point', 'verbatim': lead, 'marks': None})
+            rows += [{'kind': 'point', 'verbatim': x, 'marks': None} for x in items]
+            if lead.endswith(':'):
+                rows[0]['_lead'] = lead
+            card = _skeleton(P, a, a.key, year, _norm(a.full_text), price, rows,
+                             f'The paper prints "({price} taškai)" for the question; the scheme answers it with a '
+                             f'list of {len(items)} answers (scheme lines {h + 1}-{nxt}) and prints no mark for '
+                             f'each, so the card is scored on the question\'s {price} marks as a whole (coordinator '
+                             f'ruling 29 Nov 2026). The paper prints this ask on page {a.page}.',
+                             'questionTotal', 'U1')
+            card['rows'][0]['contextNote'] += (f' The paper prints {price} marks for the question '
+                                               f'(“({price} taškai)”), and the scheme prints no mark for each answer.')
+            out.append(card)
             continue
         rows = [{'kind': 'point', 'verbatim': model, 'marks': price}]
         out.append(_skeleton(P, a, a.key, year, _norm(a.full_text), price, rows,

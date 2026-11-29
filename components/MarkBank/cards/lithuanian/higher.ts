@@ -1614,9 +1614,11 @@ export const CARDS: SecCard[] = [
     id: "lt-2017-hl-i-4", topicId: "lithuanian-2-0", conceptId: "kokius-gebejimus-turetume-isugdyti-ateinancioms-kartoms",
     section: "U1", questionRef: "2017 HL Section I Q4",
     questionText: "Kokius gebėjimus turėtume išugdyti ateinančioms kartoms?",
-    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1. Mes turime išugdyti gebėjimus saugoti iš savo tėvų perimtą tautinio tapatumo turinį. 2. Išsaugoję savo tradicijas ir papročius mes turime juos kūrybiškai papildyti. 3. Mes turime gebėti perduoti ateinančioms kartoms etninės kultūros esmę.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-1", kind: "point", verbatim: "Mes turime išugdyti gebėjimus saugoti iš savo tėvų perimtą tautinio tapatumo turinį.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Išsaugoję savo tradicijas ir papročius mes turime juos kūrybiškai papildyti.", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Mes turime gebėti perduoti ateinančioms kartoms etninės kultūros esmę.", marks: null },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2726,9 +2728,12 @@ export const CARDS: SecCard[] = [
     id: "lt-2021-hl-i-2", topicId: "lithuanian-2-0", conceptId: "kas-akvilinai-australijoje-patinka",
     section: "U1", questionRef: "2021 HL Section I Q2",
     questionText: "Kas Akvilinai Australijoje patinka ?",
-    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 gamta ‐ krūmokšniai ir raudono smėlio plynės, kengūros. 2 dramatiški sezonai ‐ saulėlydžiai, negailestingos/stiprios sausros, stiprios liūtys. 3 australų humoro jausmas ‐ vyrai apsivilkę marškinėlius su užrašu Grumpy Old Bastard vairuoja visureigius 4 gyvūnai ‐ mėgstu ilgai vaikščioti ir stebėti paukščius, mėgstu sėdėti ant vandenyno kranto ir laukti, kol horizonte pasirodys migruojantys banginiai.", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-1", kind: "point", verbatim: "gamta ‐ krūmokšniai ir raudono smėlio plynės, kengūros.", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "dramatiški sezonai ‐ saulėlydžiai, negailestingos/stiprios sausros, stiprios liūtys.", marks: null },
+    { id: "r-3", kind: "point", verbatim: "australų humoro jausmas ‐ vyrai apsivilkę marškinėlius su užrašu Grumpy Old Bastard vairuoja visureigius", marks: null },
+    { id: "r-4", kind: "point", verbatim: "gyvūnai ‐ mėgstu ilgai vaikščioti ir stebėti paukščius, mėgstu sėdėti ant vandenyno kranto ir laukti, kol horizonte pasirodys migruojantys banginiai.", marks: null },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2750,9 +2755,16 @@ export const CARDS: SecCard[] = [
     id: "lt-2021-hl-i-3", topicId: "lithuanian-2-0", conceptId: "akvilinos-cicenaites-charles-zmones-grizta-lietuva",
     section: "U1", questionRef: "2021 HL Section I Q3",
     questionText: "Anot Akvilinos Cicėnaitės-Charles, žmonės grįžta į Lietuvą dėl kelių skirtingų priežasčių? Išvardinkite penkias priežastis.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Skyrybos / Meilė / Vaikų mokslas, išsilavinimas / Artimieji / Bankrotas / Praturtėjimas / Pandemija / noras gyventi vienoje šalyje", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-1", kind: "point", verbatim: "Skyrybos", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Meilė", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Vaikų mokslas, išsilavinimas", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Artimieji", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Bankrotas", marks: null },
+    { id: "r-6", kind: "point", verbatim: "Praturtėjimas", marks: null },
+    { id: "r-7", kind: "point", verbatim: "Pandemija", marks: null },
+    { id: "r-8", kind: "point", verbatim: "noras gyventi vienoje šalyje", marks: null },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2774,9 +2786,13 @@ export const CARDS: SecCard[] = [
     id: "lt-2021-hl-i-4", topicId: "lithuanian-2-0", conceptId: "akvilina-sako-man-atiteko-vientiso-gyvenimo",
     section: "U1", questionRef: "2021 HL Section I Q4",
     questionText: "Akvilina sako: „Man atiteko ne vientiso gyvenimo, bet dvejopo buvimo, išvykusiųjų laimė.“ Ką šio straipsnio kontekste Akvilina nori pasakyti?",
-    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "• Ji atrado kitokį būdą kurti • Ji suprato, kad pasaulis daug sudėtingesnis, įdomesnis, labiau daugialypis • Ji atrado pasaulio ir savo releatyvumą, tai, kad pasaulyje yra daugiau tiesų, nei viena • Ji gali grožėtis kitokia Australijos gamta • Ji gali garsinti Lietuvą pasaulyje", marks: 5, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN." },
+    { id: "r-1", kind: "point", verbatim: "Ji atrado kitokį būdą kurti", marks: null, contextNote: "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The paper prints 5 marks for the question (“(5 taškai)”), and the scheme prints no mark for each answer." },
+    { id: "r-2", kind: "point", verbatim: "Ji suprato, kad pasaulis daug sudėtingesnis, įdomesnis, labiau daugialypis", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Ji atrado pasaulio ir savo releatyvumą, tai, kad pasaulyje yra daugiau tiesų, nei viena", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Ji gali grožėtis kitokia Australijos gamta", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Ji gali garsinti Lietuvą pasaulyje", marks: null },
     ],
     sourceMaterial: {
           "kind": "source-text",
