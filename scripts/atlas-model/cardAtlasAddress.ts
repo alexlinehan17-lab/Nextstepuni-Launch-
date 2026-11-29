@@ -13,6 +13,7 @@
 import spanishAtlas from '../markbank/authoring/spanish-atlas.json';
 import japaneseAtlas from '../markbank/authoring/japanese-atlas.json';
 import italianAtlas from '../markbank/authoring/italian-atlas.json';
+import irishSectionCredit from './irish-section-credit.json';
 import physicalEducationTasks from '../../data/paperTrail/physicalEducationTasks.json';
 import accountingAuthored from '../../components/MarkBank/cards/accounting/authored.json';
 import agsciRuntime from '../../data/examTopics/agricultural-science-question-runtime.json';
@@ -52,6 +53,9 @@ const agsciByCard = new Map(((agsciRuntime as { markBankCards: Json[] }).markBan
 const englishByCard = new Map([...(englishHigher as { cards: Json[] }).cards, ...(englishOrdinary as { cards: Json[] }).cards].map(c => [String(c.id), c]));
 const frenchByCard = new Map((frenchTasks as Json[]).map(t => [String(t.cardId), t]));
 const irishByCard = new Map(Object.values(irishFiles).flatMap(f => f.cards ?? []).map(c => [String(c.id), c]));
+// Irish rows a card's own row also stands for: whole sections and choices, older whole-question rows, the scheme's
+// language-accuracy rows (scripts/atlas-model/build-irish-section-credit.mjs; coordinator, 21 Nov).
+const irishCredit = (irishSectionCredit as { papers: Record<string, Record<string, string[]>> }).papers;
 const econByCard = new Map<string, { n: string }>();
 for (const review of Object.values(economicsReviews)) for (const q of review.questions) for (const t of q.tasks ?? []) if (t.cardId) econByCard.set(t.cardId, { n: q.n });
 const politicsByCard = new Map((politicsTasks as Json[]).map(t => [String(t.id), t]));
@@ -140,7 +144,8 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
       if (!a?.atlasQuestionId) return { fail: 'no-join-entry', cls: 'join' };
       const parts = a.atlasQuestionId.split('-'); const chain: string[] = [];
       for (let i = parts.length - 1; i > 0; i--) chain.push(parts.slice(0, i).join('-'));
-      return { fileid: fid, cands: [a.atlasQuestionId], cls: 'join', extraCredit: chain };
+      const covering = irishCredit[`${c.year}|${fid}`]?.[a.atlasQuestionId] ?? [];
+      return { fileid: fid, cands: [a.atlasQuestionId], cls: 'join', extraCredit: [...new Set([...chain, ...covering])] };
     }
     case 'economics': {
       const e = econByCard.get(c.id); if (e) return { fileid: fid, cands: [e.n], cls: 'join' };
@@ -172,11 +177,16 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
       // Sections B and C share one booklet and both restart at Q1; the Atlas lists n 1-5 once, so a Section C card
       // has no Atlas question of its own.
       // Since the 19 Nov release some papers list Section C after Section B's five questions (2024: C Q1 is n 6).
+      // The 2010-2019 paper (one booklet, LC098[AG]LP000EV) is listed straight through: Section A 1-12, Section B
+      // 13-17, Section C 18-20. Where the card's own booklet lists row 13, Section B Qk is 12+k and Section C Qk 17+k;
+      // the 2020-2026 Section B and C booklet (…039…) lists no row 13 and keeps the rule above (coordinator, 21 Nov).
+      const k = qnum(ref); if (!k) return { fail: 'unreadable-ref', cls: 'inferred' };
+      const n = Number(k);
+      if (c.section === 'B') return { fileid: fid, cands: [{ ifHas: '13', n: String(12 + n) }, k], cls: 'inferred' };
       if (c.section === 'C') {
-        const k = qnum(ref);
-        return k ? { fileid: fid, cands: [{ ifHas: String(5 + Number(k)), n: String(5 + Number(k)) }], cls: 'inferred' } : { fail: 'unreadable-ref', cls: 'inferred' };
+        return { fileid: fid, cands: [{ ifHas: '13', n: String(17 + n) }, { ifHas: String(5 + n), n: String(5 + n) }], cls: 'inferred' };
       }
-      const q = qnum(ref); return q ? { fileid: fid, cands: [q], cls: 'inferred' } : { fail: 'unreadable-ref', cls: 'inferred' };
+      return { fileid: fid, cands: [k], cls: 'inferred' };
     }
     case 'religious-education': {
       const printed = ctx.reSections.get(`${c.year}|${c.level}|${c.paperFileid}`);
@@ -236,6 +246,16 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
         return { fileid: fid, cands, cls: 'inferred' };
       }
       const q = qnum(ref); return q ? { fileid: fid, cands: [q], cls: 'inferred' } : { fail: 'unreadable-ref', cls: 'inferred' };
+    }
+    case 'maths': {
+      // An option question prints its letter after the number ("Q9A(a)", "Q6B"); the Atlas lists the options as their
+      // own rows (9A, 9B) beside the whole question's row (9), so the card opens its option and also counts toward the
+      // whole question (coordinator, 21 Nov). Without a letter, the number alone.
+      const q = qnum(ref); if (!q) return { fail: 'unreadable-ref', cls: 'inferred' };
+      const option = /\bQ\s*(\d+)([AB])\b/.exec(ref);
+      return option
+        ? { fileid: fid, cands: [`${option[1]}${option[2]}`, q], cls: 'inferred', extraCredit: [q] }
+        : { fileid: fid, cands: [q], cls: 'inferred' };
     }
     default: {
       void atlas;
