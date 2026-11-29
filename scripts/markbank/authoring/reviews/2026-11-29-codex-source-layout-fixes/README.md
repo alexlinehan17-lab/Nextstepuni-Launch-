@@ -7,6 +7,8 @@ The original pages were rendered through heavy.sh and inspected on 29 November. 
 
 The live-before, prepared-before and prepared-after files distinguish these two display corrections from the earlier approved Russian answer/mark changes. The native text, exact PDF hashes, font spans and inspected page images accompany them. The LCVP term order also shows a limit of the earlier segmented-literal question check: every term was literal, but their numbered reading order still needed visual inspection. The new order is now recorded explicitly.
 
-Resume after EVENING MERGES LANDED: apply each correction in its own subject/sitting commit, regenerate using the owned reader, and inspect the resulting live component through heavy.sh. No generator or browser pass for these two proposals is claimed here.
+Resume after EVENING MERGES LANDED: apply each correction in its own subject/sitting commit, regenerate using the owned reader, and inspect the resulting live component through heavy.sh. The original-source and browser results added below are separate from any live application release.
 
 The proposed Russian source reader has now been executed through heavy.sh. It builds all 43 original-source asks with the same 300 offered marks and matches the exact prepared payload. Only ru-2010-hl-gw questionText differs from the earlier approved input; the other 42 cards are unchanged. No source-reader save function or application write was called. See russian-source-reader-result.json.
+
+The six related prompt repairs now pass 24 real-component browser scenarios, plus four focused Russian scroll-end checks. All twenty distinct retained images were inspected. The initial phone view scrolls for the long Russian prompt; its last line and remaining bullets are verified visible above the fixed reveal button. Full evidence and scope limits are in browser/.

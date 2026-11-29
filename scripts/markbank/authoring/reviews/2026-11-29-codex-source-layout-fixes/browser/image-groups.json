@@ -1,0 +1,106 @@
+[
+  {
+    "sha256": "5796ada745f4f1f6ad731cd2f2f7fec71b4e637dc60fe7b78b0be6b1a0318e54",
+    "files": [
+      "lcvp-2020-cl-b1-1440-dark-question.png"
+    ]
+  },
+  {
+    "sha256": "5e064002a1c14b5e4d7245ee18e358846d5b30d89481949fd0e0a0f2b608e1e6",
+    "files": [
+      "lcvp-2020-cl-b1-1440-light-question.png"
+    ]
+  },
+  {
+    "sha256": "d68240b69e153f4bf5029dd89177f9441755174b7f995a2d69a96b31eb53575c",
+    "files": [
+      "lcvp-2020-cl-b1-390-dark-question.png"
+    ]
+  },
+  {
+    "sha256": "64a53189198f633deec2e4fbf242595221589d42bb8b230b742958f4b3105f64",
+    "files": [
+      "lcvp-2020-cl-b1-390-light-question.png"
+    ]
+  },
+  {
+    "sha256": "fdf490db12e96dca57ce6269040322199f8a8ff1a5968ab8cf3956e516af648d",
+    "files": [
+      "lcvp-2022-cl-deferred-b3i-1440-dark-question.png",
+      "lcvp-2022-cl-deferred-b3i-2-1440-dark-question.png"
+    ]
+  },
+  {
+    "sha256": "a6ec3106cedc0a238c4783988b6b5fdf47d58b551f9cc72dd883024816675b6d",
+    "files": [
+      "lcvp-2022-cl-deferred-b3i-1440-light-question.png",
+      "lcvp-2022-cl-deferred-b3i-2-1440-light-question.png"
+    ]
+  },
+  {
+    "sha256": "8cee4b372f0939b2c93f483b392e05d9a9841488470d063cddbe0647bb50e0c0",
+    "files": [
+      "lcvp-2022-cl-deferred-b3i-2-390-dark-question.png",
+      "lcvp-2022-cl-deferred-b3i-390-dark-question.png"
+    ]
+  },
+  {
+    "sha256": "8688280be79b9ce1ede2031041c9ee01b7d191f70e99c8684d8e82b291c90323",
+    "files": [
+      "lcvp-2022-cl-deferred-b3i-2-390-light-question.png",
+      "lcvp-2022-cl-deferred-b3i-390-light-question.png"
+    ]
+  },
+  {
+    "sha256": "3bbd7362c3253409eba30ebb8eb396dc423e7e21b5aa93fad129249eff51611a",
+    "files": [
+      "lcvp-2023-cl-deferred-c6b-1440-dark-question.png",
+      "lcvp-2023-cl-deferred-c6b-2-1440-dark-question.png"
+    ]
+  },
+  {
+    "sha256": "06ca928ee45e563c92b3f74629edeaabcdd311c4756b66f5303617ebaf26197e",
+    "files": [
+      "lcvp-2023-cl-deferred-c6b-1440-light-question.png",
+      "lcvp-2023-cl-deferred-c6b-2-1440-light-question.png"
+    ]
+  },
+  {
+    "sha256": "215f433fd1a4202767b72523da41b3e3b33f11438356a8b42b169e3f4eca96bc",
+    "files": [
+      "lcvp-2023-cl-deferred-c6b-2-390-dark-question.png",
+      "lcvp-2023-cl-deferred-c6b-390-dark-question.png"
+    ]
+  },
+  {
+    "sha256": "fa4e7221065e4a4615d553cf2c498d07f8f6d346a204ee87f081e0bed915a4ae",
+    "files": [
+      "lcvp-2023-cl-deferred-c6b-2-390-light-question.png",
+      "lcvp-2023-cl-deferred-c6b-390-light-question.png"
+    ]
+  },
+  {
+    "sha256": "e801698b597a45cdec86dc22434076bdcb9026797d41549fae84085116c47f16",
+    "files": [
+      "ru-2010-hl-gw-1440-dark-question.png"
+    ]
+  },
+  {
+    "sha256": "c5bd31843056066c4500c0a061e1787d2d6d9fb5fd54369167a604bd7cd0f7df",
+    "files": [
+      "ru-2010-hl-gw-1440-light-question.png"
+    ]
+  },
+  {
+    "sha256": "a60f8cf76b30fee6a487f791ab7ca363d3e56e9ed2c7ae7dc5b152b8e9115d79",
+    "files": [
+      "ru-2010-hl-gw-390-dark-question.png"
+    ]
+  },
+  {
+    "sha256": "beedd4a67e77f65f153dbd0f8be32c3efb921793181e67c18793f7fe595dfce0",
+    "files": [
+      "ru-2010-hl-gw-390-light-question.png"
+    ]
+  }
+]

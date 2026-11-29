@@ -1,0 +1,273 @@
+{
+  "at": "2026-11-29T20:12:27.633Z",
+  "scope": "Question text and reveal availability in the real current local SessionScreen; no scoring, filing, source-hosting or live-deployment claim.",
+  "results": [
+    {
+      "id": "ru-2010-hl-gw",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "ru-2010-hl-gw-390-light-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2020-cl-b1",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2020-cl-b1-390-light-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3i",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2022-cl-deferred-b3i-390-light-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3i-2",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2022-cl-deferred-b3i-2-390-light-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6b",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2023-cl-deferred-c6b-390-light-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6b-2",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2023-cl-deferred-c6b-2-390-light-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "ru-2010-hl-gw",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "ru-2010-hl-gw-390-dark-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2020-cl-b1",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2020-cl-b1-390-dark-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3i",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2022-cl-deferred-b3i-390-dark-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3i-2",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2022-cl-deferred-b3i-2-390-dark-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6b",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2023-cl-deferred-c6b-390-dark-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6b-2",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2023-cl-deferred-c6b-2-390-dark-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "ru-2010-hl-gw",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "ru-2010-hl-gw-1440-light-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2020-cl-b1",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2020-cl-b1-1440-light-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3i",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2022-cl-deferred-b3i-1440-light-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3i-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2022-cl-deferred-b3i-2-1440-light-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6b",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2023-cl-deferred-c6b-1440-light-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6b-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2023-cl-deferred-c6b-2-1440-light-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "ru-2010-hl-gw",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "ru-2010-hl-gw-1440-dark-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2020-cl-b1",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2020-cl-b1-1440-dark-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3i",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2022-cl-deferred-b3i-1440-dark-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2022-cl-deferred-b3i-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2022-cl-deferred-b3i-2-1440-dark-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6b",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2023-cl-deferred-c6b-1440-dark-question.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c6b-2",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "screenshot": "lcvp-2023-cl-deferred-c6b-2-1440-dark-question.png",
+      "revealOpens": true,
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "blocked": [],
+  "ok": true
+}

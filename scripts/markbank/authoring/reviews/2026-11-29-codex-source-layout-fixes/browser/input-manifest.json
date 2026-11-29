@@ -1,0 +1,34 @@
+{
+  "inputs": [
+    {
+      "file": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119/scripts/markbank/authoring/reviews/russian-resume-20261129/replay-inputs/approved-runtime-targets.json",
+      "sha256": "eb0a29056c1d02cedfdab08202bed64815cc2122f7d1085b11471d5eee7eece9"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/components/MarkBank/cards/lcvp/common.ts",
+      "sha256": "ab71baa3ff028729d99420b4e859a6083fde98b1da21d4315577d2c7e27ca460"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/2022-deferred-restored-prompt-check/generated-48.json",
+      "sha256": "6519a560fcd92531be909eff73e969f49328aab50d46438d059e9fc122206e7c"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-29-lcvp-source-counts/2023-deferred-restored-prompt-check/generated-52.json",
+      "sha256": "aa762f156fde6bb0b106d89f4c0ca1a3165b9c2733318034419a5038f858db1f"
+    }
+  ],
+  "component": {
+    "file": "/Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119/components/MarkBank/SessionScreen.tsx",
+    "sha256": "7e6fdefb3d1b61f8de145da1e1b851c665e407b3a5f475f2f72cfa73f2e3b600"
+  },
+  "cards": [
+    "ru-2010-hl-gw",
+    "lcvp-2020-cl-b1",
+    "lcvp-2022-cl-deferred-b3i",
+    "lcvp-2022-cl-deferred-b3i-2",
+    "lcvp-2023-cl-deferred-c6b",
+    "lcvp-2023-cl-deferred-c6b-2"
+  ],
+  "applicationChanged": false,
+  "scope": "Six question-text repairs in the real local component; no shared UI change."
+}

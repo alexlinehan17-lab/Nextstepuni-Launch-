@@ -1,0 +1,106 @@
+{
+  "at": "2026-11-29T20:19:40.738351+00:00",
+  "reader": "Codex",
+  "initialScenarios": 24,
+  "russianScrollScenarios": 4,
+  "distinctInitialImagesActuallyViewed": 16,
+  "initialScreenshotsCoveredByIdenticalHashes": 24,
+  "scrollEndImagesActuallyViewed": 4,
+  "filesActuallyViewed": [
+    {
+      "file": "lcvp-2020-cl-b1-1440-dark-question.png",
+      "sha256": "5796ada745f4f1f6ad731cd2f2f7fec71b4e637dc60fe7b78b0be6b1a0318e54"
+    },
+    {
+      "file": "lcvp-2020-cl-b1-1440-light-question.png",
+      "sha256": "5e064002a1c14b5e4d7245ee18e358846d5b30d89481949fd0e0a0f2b608e1e6"
+    },
+    {
+      "file": "lcvp-2020-cl-b1-390-dark-question.png",
+      "sha256": "d68240b69e153f4bf5029dd89177f9441755174b7f995a2d69a96b31eb53575c"
+    },
+    {
+      "file": "lcvp-2020-cl-b1-390-light-question.png",
+      "sha256": "64a53189198f633deec2e4fbf242595221589d42bb8b230b742958f4b3105f64"
+    },
+    {
+      "file": "lcvp-2022-cl-deferred-b3i-1440-dark-question.png",
+      "sha256": "fdf490db12e96dca57ce6269040322199f8a8ff1a5968ab8cf3956e516af648d"
+    },
+    {
+      "file": "lcvp-2022-cl-deferred-b3i-1440-light-question.png",
+      "sha256": "a6ec3106cedc0a238c4783988b6b5fdf47d58b551f9cc72dd883024816675b6d"
+    },
+    {
+      "file": "lcvp-2022-cl-deferred-b3i-2-390-dark-question.png",
+      "sha256": "8cee4b372f0939b2c93f483b392e05d9a9841488470d063cddbe0647bb50e0c0"
+    },
+    {
+      "file": "lcvp-2022-cl-deferred-b3i-2-390-light-question.png",
+      "sha256": "8688280be79b9ce1ede2031041c9ee01b7d191f70e99c8684d8e82b291c90323"
+    },
+    {
+      "file": "lcvp-2023-cl-deferred-c6b-1440-dark-question.png",
+      "sha256": "3bbd7362c3253409eba30ebb8eb396dc423e7e21b5aa93fad129249eff51611a"
+    },
+    {
+      "file": "lcvp-2023-cl-deferred-c6b-1440-light-question.png",
+      "sha256": "06ca928ee45e563c92b3f74629edeaabcdd311c4756b66f5303617ebaf26197e"
+    },
+    {
+      "file": "lcvp-2023-cl-deferred-c6b-2-390-dark-question.png",
+      "sha256": "215f433fd1a4202767b72523da41b3e3b33f11438356a8b42b169e3f4eca96bc"
+    },
+    {
+      "file": "lcvp-2023-cl-deferred-c6b-2-390-light-question.png",
+      "sha256": "fa4e7221065e4a4615d553cf2c498d07f8f6d346a204ee87f081e0bed915a4ae"
+    },
+    {
+      "file": "ru-2010-hl-gw-1440-dark-question.png",
+      "sha256": "e801698b597a45cdec86dc22434076bdcb9026797d41549fae84085116c47f16"
+    },
+    {
+      "file": "ru-2010-hl-gw-1440-light-question.png",
+      "sha256": "c5bd31843056066c4500c0a061e1787d2d6d9fb5fd54369167a604bd7cd0f7df"
+    },
+    {
+      "file": "ru-2010-hl-gw-390-dark-question.png",
+      "sha256": "a60f8cf76b30fee6a487f791ab7ca363d3e56e9ed2c7ae7dc5b152b8e9115d79"
+    },
+    {
+      "file": "ru-2010-hl-gw-390-light-question.png",
+      "sha256": "beedd4a67e77f65f153dbd0f8be32c3efb921793181e67c18793f7fe595dfce0"
+    },
+    {
+      "file": "ru-2010-hl-gw-390-light-question-end.png",
+      "sha256": "f1b718a7a0bde33903e9bc16ca6c82e039be51aa6638fa4086481a906ee768b6"
+    },
+    {
+      "file": "ru-2010-hl-gw-390-dark-question-end.png",
+      "sha256": "ffb43dd910ec5230fabca2a1c0fa29f111db4e9b0ecec450672d75c96518d934"
+    },
+    {
+      "file": "ru-2010-hl-gw-1440-light-question-end.png",
+      "sha256": "4fead2019e8342f67a91b18718c70736f02ba8055fb22566c233ab2fb6e89bc5"
+    },
+    {
+      "file": "ru-2010-hl-gw-1440-dark-question-end.png",
+      "sha256": "1315012d87a03a2e4ddff8159254bc29313f4ec53dfc0f7265e60c7fb7bdb9c4"
+    }
+  ],
+  "observations": [
+    "LCVP 2020 terms appear as i, ii, iii, iv on separate lines in all four viewport/theme combinations.",
+    "Both 2022 deferred asks retain the complete printed positive/negative sentence; both 2023 asks retain the complete skills/qualities sentence. Each pair has identical question screenshots, verified by exact file hashes.",
+    "All eleven Russian arrowheads are readable Unicode glyphs; desktop question captures show the complete prompt.",
+    "The initial phone question capture intersects the fixed reveal footer because the long prompt scrolls. A separate four-scenario pass scrolls to the end and verifies the final line above the reveal control. The four end images were inspected; the remaining narrative bullets and discussion choices are reachable and readable."
+  ],
+  "noHorizontalOverflow": true,
+  "javascriptErrors": 0,
+  "sharedUiChanged": false,
+  "applicationDeckChanged": false,
+  "limits": [
+    "This previews prepared card bodies in the unchanged local SessionScreen. It does not prove the cards are live.",
+    "Scoring, final Atlas filing, remote paper hosting and recording playback are outside this check.",
+    "Existing colours, typography and page layout were not redesigned."
+  ]
+}

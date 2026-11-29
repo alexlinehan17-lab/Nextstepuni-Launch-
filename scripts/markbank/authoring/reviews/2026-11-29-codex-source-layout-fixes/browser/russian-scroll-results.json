@@ -1,0 +1,81 @@
+{
+  "at": "2026-11-29T20:17:33.693Z",
+  "scope": "Question text and reveal availability in the real current local SessionScreen; no scoring, filing, source-hosting or live-deployment claim.",
+  "results": [
+    {
+      "id": "ru-2010-hl-gw",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "endVisibility": {
+        "lastText": "enough? OR Should animals be kept in confinement for our amusement? OR School holidays are too long!",
+        "top": 593.0078125,
+        "bottom": 615.0078125,
+        "viewportHeight": 844,
+        "revealTop": 755.6796875
+      },
+      "screenshot": "ru-2010-hl-gw-390-light-question-end.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "ru-2010-hl-gw",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "endVisibility": {
+        "lastText": "enough? OR Should animals be kept in confinement for our amusement? OR School holidays are too long!",
+        "top": 593.0078125,
+        "bottom": 615.0078125,
+        "viewportHeight": 844,
+        "revealTop": 755.6796875
+      },
+      "screenshot": "ru-2010-hl-gw-390-dark-question-end.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "ru-2010-hl-gw",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "endVisibility": {
+        "lastText": "enough? OR Should animals be kept in confinement for our amusement? OR School holidays are too long!",
+        "top": 629.46875,
+        "bottom": 651.46875,
+        "viewportHeight": 900,
+        "revealTop": 792
+      },
+      "screenshot": "ru-2010-hl-gw-1440-light-question-end.png",
+      "revealOpens": true,
+      "ok": true
+    },
+    {
+      "id": "ru-2010-hl-gw",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "questionExact": true,
+      "horizontalOverflow": false,
+      "endVisibility": {
+        "lastText": "enough? OR Should animals be kept in confinement for our amusement? OR School holidays are too long!",
+        "top": 629.46875,
+        "bottom": 651.46875,
+        "viewportHeight": 900,
+        "revealTop": 792
+      },
+      "screenshot": "ru-2010-hl-gw-1440-dark-question-end.png",
+      "revealOpens": true,
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "blocked": [],
+  "ok": true
+}
