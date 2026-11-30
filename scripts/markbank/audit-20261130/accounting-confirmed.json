@@ -3584,5 +3584,500 @@
         }
       ]
     }
+  },
+  {
+    "cardId": "acc-2015-hl-q4(e)",
+    "source": "paper-trail-corpus/markingschemes/2015/LC032ALP000EV.pdf",
+    "sourceSha256": "dcbcd9be3fb823933ee4e3115015e03bf713072cc2bad312dbc42c8a0e7b029e",
+    "paperSource": "paper-trail-corpus/exampapers/2015/LC032ALP000EV.pdf",
+    "paperSha256": "f336be500af421c99188f225d6919ab73a8a6723fb9034046453c9251103d0fc",
+    "paperPages": [
+      5
+    ],
+    "reviewedPages": [
+      10
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore both farm-account purposes and all enterprise-analysis advantages through the contribution of each enterprise. The five marks price the whole response; remove the false inferred flag.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(e) (i) Purposes of a general Profit & Loss Account Expenses or gains that cannot be allocated directly to the individual farm enterprises are • included in this account. It is used to ascertain the overall profit or loss of a farm. • (ii) Advantages of preparing farm enterprise analysis accounts This allows better planning and decision making and resources can be diverted elsewhere if necessary. ",
+          "marks": 5,
+          "page": 10,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) Purposes of a general Profit & Loss Account • Expenses or gains that cannot be allocated directly to the individual farm enterprises are included in this account. • It is used to ascertain the overall profit or loss of a farm. (ii) Advantages of preparing farm enterprise analysis accounts This allows better planning and decision making and resources can be diverted elsewhere if necessary. Preparing farm enterprise analysis accounts allows costs to be allocated to the relevant individual activity within the farm. The farmer can find the profit/loss on each individual farm activity. The contribution of an individual enterprise towards total profit can be seen.",
+          "marks": 5,
+          "page": 10,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2015-hl-q8(a)(iii)",
+    "source": "paper-trail-corpus/markingschemes/2015/LC032ALP000EV.pdf",
+    "sourceSha256": "dcbcd9be3fb823933ee4e3115015e03bf713072cc2bad312dbc42c8a0e7b029e",
+    "paperSource": "paper-trail-corpus/exampapers/2015/LC032ALP000EV.pdf",
+    "paperSha256": "f336be500af421c99188f225d6919ab73a8a6723fb9034046453c9251103d0fc",
+    "paperPages": [
+      9
+    ],
+    "reviewedPages": [
+      20
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all five consequences and the remaining printed commentary through stock turnover. Stop before the separate production-overheads task. Keep the whole four-mark allocation.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(iii) Implications of an incorrect stock valuation Incorrect valuation of stock affects: • The Financial Statements of two years or two accounting periods ie. the closing stock of one accounting period and the opening stock of the next accounting period. The figures for cost of sales, gross profit, net profit and subsequently figures in the balance sheet • In the balance sheet it will affect the f",
+          "marks": 4,
+          "page": 20
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Implications of an incorrect stock valuation Incorrect valuation of stock affects: • The Financial Statements of two years or two accounting periods ie. the closing stock of one accounting period and the opening stock of the next accounting period. • The figures for cost of sales, gross profit, net profit and subsequently figures in the balance sheet • In the balance sheet it will affect the figures for current assets and working capital/net assets • In carrying out ratio analysis the figure for stock will affect the stock turnover, percentage mark- up on cost, gross profit percentage, net profit percentage and the current ratio • The opinion of the firm in financial circles, its tax liability, its ability to borrow, public opinion and consequently its share price The mark-up on cost in an industry provides a valuable measure for any firm in that industry. A mark-up that is out of line with the norm is a cause for concern and should lead to immediate investigation to locate the reason and take remedial action Stock turnover determines the total volume of profit. Therefore, the higher the better.",
+          "marks": 4,
+          "page": 20,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2015-hl-q8(b)(iii)",
+    "source": "paper-trail-corpus/markingschemes/2015/LC032ALP000EV.pdf",
+    "sourceSha256": "dcbcd9be3fb823933ee4e3115015e03bf713072cc2bad312dbc42c8a0e7b029e",
+    "paperSource": "paper-trail-corpus/exampapers/2015/LC032ALP000EV.pdf",
+    "paperSha256": "f336be500af421c99188f225d6919ab73a8a6723fb9034046453c9251103d0fc",
+    "paperPages": [
+      9
+    ],
+    "reviewedPages": [
+      21
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore both complete definitions and their commission/local-authority-rates examples. Six marks price the whole explanation, without published prices per definition.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(iii) Controllable Costs: Are costs that can be controlled by the manager of a cost centre. She/he will make the decision about the amount of the cost or if the cost should be incurred and can be held responsible for variances in these costs. E.g. - all variable costs are controllable. Commission to sales personnel can be controlled by the sales manager. Uncontrollable Costs: Are costs over which ",
+          "marks": 6,
+          "page": 21
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Controllable Costs: Are costs that can be controlled by the manager of a cost centre. She/he will make the decision about the amount of the cost or if the cost should be incurred and can be held responsible for variances in these costs. E.g. - all variable costs are controllable. Commission to sales personnel can be controlled by the sales manager. Uncontrollable Costs: Are costs over which the manager of a cost centre has no control and therefore cannot be held responsible for variances in these costs. e.g. - rates to the local authority are uncontrollable.",
+          "marks": 6,
+          "page": 21,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2015-hl-q9(c)(i)",
+    "source": "paper-trail-corpus/markingschemes/2015/LC032ALP000EV.pdf",
+    "sourceSha256": "dcbcd9be3fb823933ee4e3115015e03bf713072cc2bad312dbc42c8a0e7b029e",
+    "paperSource": "paper-trail-corpus/exampapers/2015/LC032ALP000EV.pdf",
+    "paperSha256": "f336be500af421c99188f225d6919ab73a8a6723fb9034046453c9251103d0fc",
+    "paperPages": [
+      10
+    ],
+    "reviewedPages": [
+      23
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the complete cash-surplus and cash-deficit alternatives through longer credit and overdraft accommodation. Stop before the separately priced advice task. Keep the whole four-mark allocation.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) Cash Surplus: This money can be placed in short term investment opportunities in order to gain the most interest. When the company predicts that it will have a cash surplus this allows it to arrange for short-term investment of surplus funds to gain maximum interest. The surplus could be used to pay off any loans or purchase fixed assets Cash Deficit: The business needs to arrange alternative ",
+          "marks": 4,
+          "page": 23
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Cash Surplus: This money can be placed in short term investment opportunities in order to gain the most interest. When the company predicts that it will have a cash surplus this allows it to arrange for short-term investment of surplus funds to gain maximum interest. The surplus could be used to pay off any loans or purchase fixed assets Cash Deficit: The business needs to arrange alternative sources of finance e.g. a bank overdraft to get them over the period of the deficit. When the company predicts that it will experience cash deficits this enables management to arrange for alternative sources of finance, e.g. longer periods of credit or bank overdraft accommodation to cover such deficits.",
+          "marks": 4,
+          "page": 23,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2015-ol-q5(a)",
+    "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+    "sourceSha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+    "paperSource": "paper-trail-corpus/exampapers/2015/LC032GLP000EV.pdf",
+    "paperSha256": "216336c192ab6583d9f4dbc8cab9e7bb180725bc53a42a2ff152844569f7b5b3",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all four calculations through the 80,000 unissued shares. Transcribe the printed fraction layout with explicit division/grouping. The scheme prints forty for this combined task, without separate calculation prices; keep manual whole-task scoring and remove the false inferred flag.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(a) (i) Sales – Cost of Sales = Gross Profit 640,000 –380,000 = 260,000 Gross Profit × 100 260,000 × 100 = 40.63% Sales 1 640,000 1 (ii) Rate of Stock Turnover Opening Stock + Closing Stock Cost of Sales 2 Average Stock 28,000 + 16,000 380,000 = 17.27 times 2 22,000 Return on Capital Employed (iii) Net Profit + Interest × 100 148,000 + 7,200 × 100 = 16.37% Capital Employed 1 948,000 1 How many mor",
+          "marks": 40,
+          "page": 9,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) Sales – Cost of Sales = Gross Profit: 640,000 – 380,000 = 260,000. Gross Profit / Sales × 100 / 1 = 260,000 / 640,000 × 100 / 1 = 40.63%. (ii) Rate of Stock Turnover: (Opening Stock + Closing Stock) / 2 = (28,000 + 16,000) / 2 = 22,000. Cost of Sales / Average Stock = 380,000 / 22,000 = 17.27 times. (iii) Return on Capital Employed: (Net Profit + Interest) / Capital Employed × 100 / 1 = (148,000 + 7,200) / 948,000 × 100 / 1 = 16.37%. (iv) How many more shares can Springfield Ltd issue/sell? Authorised - Issued: 800,000 – 720,000 = 80,000 shares.",
+          "marks": 40,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2015-ol-q5(b)(i)",
+    "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+    "sourceSha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+    "paperSource": "paper-trail-corpus/exampapers/2015/LC032GLP000EV.pdf",
+    "paperSha256": "216336c192ab6583d9f4dbc8cab9e7bb180725bc53a42a2ff152844569f7b5b3",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the definition, repayment years and fixed 9% annual interest before the €80,000 application. The whole definition/application is ten marks.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "a Debenture loan of €80,000",
+          "marks": 10,
+          "page": 9,
+          "figure": "€80,000"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "9% Debenture 2021/2022 Debentures are long term loans. They will be repaid in full during the years 2021/2022. They carry a fixed annual rate of interest of 9%. Springfield Ltd has a Debenture loan of €80,000",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2015-ol-q5(b)(ii)",
+    "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+    "sourceSha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+    "paperSource": "paper-trail-corpus/exampapers/2015/LC032GLP000EV.pdf",
+    "paperSha256": "216336c192ab6583d9f4dbc8cab9e7bb180725bc53a42a2ff152844569f7b5b3",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the complete credit-sale definition and application. Preserve the scheme’s printed trade creditors wording and the existing visible allocation note explaining that the paper and €32,000 refer to debtors. No invented definition/application subprices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "these goods at a later date. Springfield Ltd has trade creditors of €32,000",
+          "marks": 10,
+          "page": 9,
+          "figure": "€32,000"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Trade Debtors: Goods are sold on credit to Debtors and payment is received for these goods at a later date. Springfield Ltd has trade creditors of €32,000",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2015-ol-q5(b)(iii)",
+    "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+    "sourceSha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+    "paperSource": "paper-trail-corpus/exampapers/2015/LC032GLP000EV.pdf",
+    "paperSha256": "216336c192ab6583d9f4dbc8cab9e7bb180725bc53a42a2ff152844569f7b5b3",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the full loss-of-value, wear/time, annual-rate definition and €30,000 application. Ten marks price the complete answer.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "yearly charge. There is depreciation of €30,000",
+          "marks": 10,
+          "page": 9,
+          "figure": "€30,000"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Depreciation: This is the loss in value of a Fixed Asset during the year due to wear and tear or the passage of time. A business will decide a suitable % for the yearly charge. There is depreciation of €30,000 in the above Balance Sheet.",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2015-ol-q5(b)(iv)",
+    "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+    "sourceSha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+    "paperSource": "paper-trail-corpus/exampapers/2015/LC032GLP000EV.pdf",
+    "paperSha256": "216336c192ab6583d9f4dbc8cab9e7bb180725bc53a42a2ff152844569f7b5b3",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the full borrowing-cost definition and application. Preserve the scheme’s printed €9,000 and the existing visible source-discrepancy note that the paper gives €7,200 (9% of €80,000). Ten marks price the whole answer.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "€9,000 interest at a rate of 9% €9,000",
+          "marks": 10,
+          "page": 9,
+          "figure": "€9,000"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Interest Paid: This is the extra money paid to the lender for the use of money borrowed from a bank. It is the cost of borrowing money. Springfield Ltd paid €9,000 interest at a rate of 9%",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2015-ol-q5(c)",
+    "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+    "sourceSha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+    "paperSource": "paper-trail-corpus/exampapers/2015/LC032GLP000EV.pdf",
+    "paperSha256": "216336c192ab6583d9f4dbc8cab9e7bb180725bc53a42a2ff152844569f7b5b3",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the acid-test result and its full liquidity interpretation through the recommended 1:1 benchmark. The existing row stopped at the denominator; ten marks price both calculation and interpretation together.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "partition",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(c) Acid Test Ratio - (74,000 – 16,000) : 46,000",
+          "marks": 10,
+          "page": 9,
+          "figure": "46,000"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Acid Test Ratio - (74,000 – 16,000) : 46,000 = 1.26 : 1. This ratio tells us that for every €1 they owe they have liquid assets of €1.26. This is better than the recommended ratio of 1 : 1.",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2015-ol-q5(d)",
+    "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+    "sourceSha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+    "paperSource": "paper-trail-corpus/exampapers/2015/LC032GLP000EV.pdf",
+    "paperSha256": "216336c192ab6583d9f4dbc8cab9e7bb180725bc53a42a2ff152844569f7b5b3",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Keep the full return comparison and profitability interpretation, remove the printed page number incorrectly included as answer text, and remove the false inferred flag. The printed allocation is ten for the whole comment.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(d) Return on Capital Employed has decreased from 19% in 2013 to 16.37% in 2014. This is a decrease of 2.63%. This is still a good return, the business is profitable and you would only get a return of approx 2/3% from a bank or risk free investments. 7",
+          "marks": 10,
+          "page": 9,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Return on Capital Employed has decreased from 19% in 2013 to 16.37% in 2014. This is a decrease of 2.63%. This is still a good return, the business is profitable and you would only get a return of approx 2/3% from a bank or risk free investments.",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
   }
 ]

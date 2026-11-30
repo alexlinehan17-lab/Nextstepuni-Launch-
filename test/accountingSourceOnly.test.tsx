@@ -34,10 +34,10 @@ describe('Accounting original-source fallback', () => {
     const remainingOriginal = originalScope.filter(id => !repaired.includes(id));
     expect(remainingOriginal).toHaveLength(119);
     const reviewedAdditional = additionalSourceReviews.cards.map(card => card.cardId);
-    expect(reviewedAdditional).toHaveLength(11);
+    expect(reviewedAdditional).toHaveLength(17);
     expect(reviewedAdditional.some(id => originalScope.includes(id))).toBe(false);
     const expected = [...remainingOriginal, ...reviewedAdditional].sort();
-    expect(expected).toHaveLength(130);
+    expect(expected).toHaveLength(136);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
     expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
@@ -107,6 +107,59 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1.5 of 4 marks claimed/)).toBeInTheDocument();
     fireEvent.click(loan);
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
+  });
+
+  it('restores all four 2015 interpretation calculations under the one published forty-mark award', () => {
+    const card = byId('acc-2015-ol-q5(a)');
+    expect(card.rubric.sourceOnlyAssessment).toBe(true);
+    expect(card.rubric.rows).toHaveLength(1);
+    expect(card.rubric.rows![0].marks).toBe(40);
+    for (const result of ['40.63%', '17.27 times', '16.37%', '80,000 shares']) {
+      expect(card.rubric.rows![0].text).toContain(result);
+    }
+    expect(card.rubric.rows![0].inferred).toBeUndefined();
+    expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    expect(rubricMarks(card, { [accountingScoreId]: 18 })).toBe(18);
+  });
+
+  it('completes 2015 definitions and interpretations while keeping printed discrepancies visible', () => {
+    const cases = [
+      ['(b)(i)', 'Debentures are long term loans.', 'a Debenture loan of €80,000'],
+      ['(b)(ii)', 'Goods are sold on credit to Debtors', 'trade creditors of €32,000'],
+      ['(b)(iii)', 'wear and tear or the passage of time', '€30,000 in the above Balance Sheet.'],
+      ['(b)(iv)', 'It is the cost of borrowing money.', '€9,000 interest at a rate of 9%'],
+      ['(c)', '= 1.26 : 1.', 'better than the recommended ratio of 1 : 1.'],
+      ['(d)', 'decreased from 19% in 2013 to 16.37% in 2014', 'bank or risk free investments.'],
+    ];
+    for (const [part, start, end] of cases) {
+      const card = byId(`acc-2015-ol-q5${part}`);
+      expect(card.rubric.rows![0].text).toContain(start);
+      expect(card.rubric.rows![0].text.endsWith(end)).toBe(true);
+      expect(card.rubric.rows![0].marks).toBe(10);
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    }
+    expect(byId('acc-2015-ol-q5(b)(ii)').rubric.allocationNote).toContain('refer to trade debtors');
+    expect(byId('acc-2015-ol-q5(b)(iv)').rubric.allocationNote).toContain('paper specifies €7,200 interest');
+    expect(byId('acc-2015-ol-q5(c)').rubric.rows![0].text).toContain('This ratio tells us that for every €1 they owe');
+  });
+
+  it('preserves the complete 2015 whole-task theory answers and stops at neighbouring task boundaries', () => {
+    const endings = [
+      ['4(e)', 'individual enterprise towards total profit can be seen.'],
+      ['8(a)(iii)', 'Therefore, the higher the better.'],
+      ['8(b)(iii)', 'local authority are uncontrollable.'],
+      ['9(c)(i)', 'bank overdraft accommodation to cover such deficits.'],
+    ];
+    for (const [part, ending] of endings) {
+      const card = byId(`acc-2015-hl-q${part}`);
+      expect(card.rubric.rows![0].text.endsWith(ending)).toBe(true);
+      expect(card.rubric.rows![0].text).not.toContain('Production overheads');
+      expect(card.rubric.rows![0].text).not.toContain('Retro Ltd should');
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+    }
   });
 
   it('restores all four published-account notes without claiming the unrelated task or inventing cell prices', () => {
