@@ -109,6 +109,29 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
   });
 
+  it('restores both parts of the 2021 whole-task answers, including the continuation page', () => {
+    const cases = [
+      ['3(d)', 'Less Selling Expenses Vehicles Depreciation 37,800', 'Add Profit on Disposal 400', 8],
+      ['5(c)', '(ii) Explain two ways to reduce gearing', 'increasing shareholders equity.', 10],
+      ['7(b)', '9. Payments to redeem Debentures, €50,000', '7. To comply with Company Law.', 12],
+      ['9(c)', '2. To compare actual costs and budgeted costs at the same level of activity', '4. To help in controlling costs or planning production levels.', 10],
+    ] as const;
+    for (const [part, restored, ending, marks] of cases) {
+      const card = byId(`acc-2021-hl-q${part}`);
+      expect(card.totalMarks).toBe(marks);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows).toHaveLength(1);
+      expect(card.rubric.rows![0].text).toContain(restored);
+      expect(card.rubric.rows![0].text.endsWith(ending), part).toBe(true);
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+    }
+    const cash = byId('acc-2021-hl-q7(b)').rubric.rows![0].text;
+    expect(cash).toContain('(ii) Outline the reasons why Reid PLC would prepare a cash flow statement.');
+    expect(cash).toContain('6. To assist in applications for loans from financial institutions.');
+    expect(cash).not.toContain('Reconciliation of Net Cash');
+    expect(cash).not.toContain('7 12');
+  });
+
   it('completes 2020 theory and budget advice without importing adjacent accounts or tariffs', () => {
     const cases = [
       ['2(b)', '3. To attract investors', 'whether or not to invest funds.', 9],

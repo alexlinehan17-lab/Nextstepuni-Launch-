@@ -1854,7 +1854,7 @@
     ],
     "sourceEvidence": "accounting-confirmed.json",
     "activeFallbackCards": 131,
-    "note": "Sixteen source-priced resolutions from the frozen 130-card fallback leave 114 original-source assessments. Seventeen additional reviewed whole-task allocations give 131 active source assessments: 51 pending boundaries and 80 reviewed manual tasks."
+    "note": "Sixteen source-priced resolutions from the frozen 130-card fallback leave 114 original-source assessments. Seventeen additional reviewed whole-task allocations give 131 active source assessments: 47 pending boundaries and 84 reviewed manual tasks."
   },
   "expandedReviewedScope": {
     "sourceEvidence": "accounting-additional-source-reviews.json",

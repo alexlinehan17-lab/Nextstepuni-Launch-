@@ -1375,6 +1375,77 @@
       "observation": "Restore the full deficit and later-surplus advice plus the master-budget definition and examples. Exclude the trailing task tariffs; six marks price both parts together.",
       "totalMarks": 6,
       "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2021-hl-q3(d)",
+      "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+      "sourceSha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+      "paperSource": "paper-trail-corpus/exampapers/2021/LC032ALP000EV.pdf",
+      "paperSha256": "7019c3820d26ae092e8347a588967ead0ae6e7f37c8e44e8b94956145e646999",
+      "paperPages": [
+        8
+      ],
+      "reviewedPages": [
+        12
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete depreciation explanation and the missing profit-and-loss extract: less vehicle depreciation 37,800 and add disposal profit 400. Eight marks price both parts together; no invented subdivision.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2021-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+      "sourceSha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+      "paperSource": "paper-trail-corpus/exampapers/2021/LC032ALP000EV.pdf",
+      "paperSha256": "7019c3820d26ae092e8347a588967ead0ae6e7f37c8e44e8b94956145e646999",
+      "paperPages": [
+        10,
+        11
+      ],
+      "reviewedPages": [
+        17
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four high-gearing disadvantages and four acceptable remedies. Preserve the request for two remedies rather than turning all four examples into requirements. The printed ten-mark allocation is explicit and unsplit.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2021-hl-q7(b)",
+      "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+      "sourceSha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+      "paperSource": "paper-trail-corpus/exampapers/2021/LC032ALP000EV.pdf",
+      "paperSha256": "7019c3820d26ae092e8347a588967ead0ae6e7f37c8e44e8b94956145e646999",
+      "paperPages": [
+        14,
+        15
+      ],
+      "reviewedPages": [
+        24,
+        25
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all nine profit-versus-cash explanations and all seven cash-flow-statement purposes from the continuation page. Exclude the preceding net-debt reconciliation and its seven-mark tariff. Twelve marks price both parts together; preserve original wording and figures.",
+      "totalMarks": 12,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2021-hl-q9(c)",
+      "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+      "sourceSha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+      "paperSource": "paper-trail-corpus/exampapers/2021/LC032ALP000EV.pdf",
+      "paperSha256": "7019c3820d26ae092e8347a588967ead0ae6e7f37c8e44e8b94956145e646999",
+      "paperPages": [
+        18
+      ],
+      "reviewedPages": [
+        31
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete sensitivity definition, four variables and four flexible-budget purposes. Ten marks price both parts as a whole; exclude the trailing printed tariff.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
     }
   ]
 }

@@ -187,18 +187,18 @@
   "directClaims": "direct-claim-card-ids.json",
   "accountingDiscovery": {
     "cards": 125,
-    "sourceVerifiedAndFixed": 74,
-    "pendingBoundaryReview": 51,
+    "sourceVerifiedAndFixed": 78,
+    "pendingBoundaryReview": 47,
     "file": "accounting-restored.json",
     "sourceOnlyFallbackCards": 131,
     "additionalWrongTaskCards": 8,
     "fallbackFile": "accounting-source-only.json",
     "additionalSourceEvidence": "accounting-additional-mismatches.json",
-    "boundaryReviewMeaning": "The frozen 125 incomplete-extract candidates now contain 74 reviewed boundaries and 51 pending. Five of eight additional wrong-task cards have reconstructed priced rows; three retain manual assessment. Eleven completed multi-block answers now use their explicit printed prices. Eighty reviewed whole-task allocations retain manual marking, including seventeen additional completed answers outside the original discovery. The 2019 dividend-cover task within the original 125 now has its own complete calculation; its unsplit ten-mark allocation remains manual.",
+    "boundaryReviewMeaning": "The frozen 125 incomplete-extract candidates now contain 78 reviewed boundaries and 47 pending. Five of eight additional wrong-task cards have reconstructed priced rows; three retain manual assessment. Eleven completed multi-block answers now use their explicit printed prices. Eighty-four reviewed whole-task allocations retain manual marking, including seventeen additional completed answers outside the original discovery. The 2019 dividend-cover task within the original 125 now has its own complete calculation; its unsplit ten-mark allocation remains manual.",
     "sourceReconstructedWrongTaskCards": 5,
     "remainingWrongTaskCards": 3,
     "reconstructionFile": "accounting-confirmed.json",
-    "sourceReviewedRetainedManualCards": 80,
+    "sourceReviewedRetainedManualCards": 84,
     "retainedSourceEvidence": "accounting-retained-source.json",
     "sourceCompletedPricedBlockCards": 11,
     "additionalCompletedWholeTaskCards": 17,
@@ -489,7 +489,21 @@
       "changedTypeScriptLint": "passed_no_warnings",
       "testTypecheck": "passed",
       "authoredBuild": "passed; the correspondence fingerprint was refreshed only after checking that the unpriced source-note field is the sole amendment, with source hashes, tasks and bindings unchanged",
-      "visualReview": "Original papers and marking schemes visually reviewed at recorded pages. Shareholder advice retains 2/7/7/7/7/5/5 prices, the be/not-be opening choice and separate unpriced investment guidance. New agreed-frame answer-screen checks remain open."
+      "visualReview": "Original sources read; 2020 Higher Q5(b) revealed at 390×844 in light/dark in retained agreed frame a55347a8. Opening be/not-be award gives 2/40 with agreed selected outline. All seven blocks and unpriced guidance exposed in accessibility tree. Later-block scroll/full-app acceptance remains open after Chrome changed to another active task."
+    },
+    "accounting2021BoundaryReview": {
+      "cards": 4,
+      "originalBoundaryReviewsCompleted": 78,
+      "remainingBoundaryReviews": 47,
+      "sourceRegeneration": "passed; exactly four reviewed row records changed",
+      "tests": 524,
+      "testFiles": 9,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 131,
+      "reviewedManualAssessments": 84,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "visualReview": "Original papers and marking schemes visually reviewed at recorded pages, including the second page of the cash-flow answer. All four printed whole-task allocations remain manual. New agreed-frame answer-screen checks remain open."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",
@@ -518,13 +532,13 @@
     "testFiles": 8,
     "testsPassed": 341,
     "testTypecheck": "passed",
-    "latestLocalReviewCommit": "9f07c9d2863faee4833cbae5280009f757fa1a64",
+    "latestLocalReviewCommit": "a55347a8d4c1d5b402a5554f71352650636e46f0",
     "latestChecks": {
-      "auditDataCommit": "7967c7b5",
+      "auditDataCommit": "3c6219f6",
       "files": 3,
-      "passed": 142,
+      "passed": 153,
       "sharedDesignComponentsUnchanged": true,
-      "visualAcceptance": "pending; source-reader component checks do not replace device/theme review"
+      "visualAcceptance": "2020 Higher Q5(b) opening award checked at 390×844 light/dark: 2/40. Later-block scroll and full-app checks remain open."
     }
   }
 }

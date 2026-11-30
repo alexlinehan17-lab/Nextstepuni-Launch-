@@ -12,7 +12,7 @@
     {
       "id": "accounting",
       "status": "active",
-      "next": "Seventy-four original Accounting boundary candidates are source reviewed; continue the remaining 51, starting with 2021. Seventeen additional tasks are complete. Review new whole-source answers and eleven complete priced multi-block answers in the agreed design."
+      "next": "Seventy-eight original Accounting boundary candidates are source reviewed; continue the remaining 47, starting with 2022. Seventeen additional tasks are complete. Review new whole-source answers and eleven complete priced multi-block answers in the agreed design."
     },
     {
       "id": "original-issues",
@@ -78,6 +78,6 @@
       "next": "Reconcile branch integrations for coordinator review, run appropriate final checks and publish accurate final evidence. No main merge or production app deployment by Codex."
     }
   ],
-  "visualBlocker": "2026-11-30 20:08 UTC: native Chrome access recovered. Browser-extension host remains unavailable; resume isolated native-window review after current tests.",
+  "visualBlocker": "2026-11-30 20:09 UTC: native Chrome recovered and 2020 shareholder opening award passed phone light/dark review. The active Chrome window then changed to another task. Remaining visual checks stay open; owned Vite stopped.",
   "issueLedger": "issue-resolution-ledger.json"
 }

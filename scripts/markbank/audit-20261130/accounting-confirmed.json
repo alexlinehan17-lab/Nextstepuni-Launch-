@@ -6310,5 +6310,190 @@
       "after": "The SEC scheme allocates 40 marks to this task. The source also gives this Investment Policy note without a separate printed allocation: • The firm has investments currently valued at €130,000 which is a fall in value from €200,000. Shareholders would be disappointed with this. This would indicate poor management of those resources by management.",
       "reason": "The complete answer contains an Investment Policy paragraph with no separate printed marks. Preserve it as visible source guidance without adding a score or folding it into another block’s price."
     }
+  },
+  {
+    "cardId": "acc-2021-hl-q3(d)",
+    "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+    "sourceSha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+    "paperSource": "paper-trail-corpus/exampapers/2021/LC032ALP000EV.pdf",
+    "paperSha256": "7019c3820d26ae092e8347a588967ead0ae6e7f37c8e44e8b94956145e646999",
+    "paperPages": [
+      8
+    ],
+    "reviewedPages": [
+      12
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the complete depreciation explanation and the missing profit-and-loss extract: less vehicle depreciation 37,800 and add disposal profit 400. Eight marks price both parts together; no invented subdivision.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) Explain why a company charges depreciation in calculating profit. Depreciation is charged so as to write off the cost of the tangible fixed asset over its useful economic life. Depreciation is an expense in the Income Statement /Profit and Loss Account. Failure to include depreciation in the final accounts causes • the profit to be overstated • the net worth to be overstated The financial stat",
+          "marks": 8,
+          "page": 12,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) Explain why a company charges depreciation in calculating profit. Depreciation is charged so as to write off the cost of the tangible fixed asset over its useful economic life. Depreciation is an expense in the Income Statement /Profit and Loss Account. Failure to include depreciation in the final accounts causes • the profit to be overstated • the net worth to be overstated The financial statements would not show a true and fair view of the business (ii) Show the relevant extract from the profit and loss account year ended 31/12/2020. Profit and loss account for the year ending 31/12/2020 Less Selling Expenses Vehicles Depreciation 37,800 Add Profit on Disposal 400",
+          "marks": 8,
+          "page": 12,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2021-hl-q5(c)",
+    "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+    "sourceSha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+    "paperSource": "paper-trail-corpus/exampapers/2021/LC032ALP000EV.pdf",
+    "paperSha256": "7019c3820d26ae092e8347a588967ead0ae6e7f37c8e44e8b94956145e646999",
+    "paperPages": [
+      10,
+      11
+    ],
+    "reviewedPages": [
+      17
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all four high-gearing disadvantages and four acceptable remedies. Preserve the request for two remedies rather than turning all four examples into requirements. The printed ten-mark allocation is explicit and unsplit.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(c) (i) What are the disadvantages to a business of having a high gearing? When fixed interest debt is a high proportion of overall capital it has the following disadvantages: 1. High interest repayments means less profits are available for investment elsewhere in the business. 2. Shareholders are less likely to get a good dividend when gearing is high. 3. The business would find it more difficult",
+          "marks": 10,
+          "page": 17,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) What are the disadvantages to a business of having a high gearing? When fixed interest debt is a high proportion of overall capital it has the following disadvantages: 1. High interest repayments means less profits are available for investment elsewhere in the business. 2. Shareholders are less likely to get a good dividend when gearing is high. 3. The business would find it more difficult to raise additional loan finance. 4. There is a higher risk of liquidation due to not being able to make interest payments. (ii) Explain two ways to reduce gearing of a company. 1. Sell more ordinary shares to increase shareholders equity as a proportion of capital employed. 2. Reduce or repay loans to reduce fixed interest debt as a proportion of capital employed. 3. Increase reserves/retained profits to increase shareholders equity as a proportion of capital employed. 4. Convert long‐term debt to ordinary shares reducing fixed interest debt and increasing shareholders equity.",
+          "marks": 10,
+          "page": 17,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2021-hl-q7(b)",
+    "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+    "sourceSha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+    "paperSource": "paper-trail-corpus/exampapers/2021/LC032ALP000EV.pdf",
+    "paperSha256": "7019c3820d26ae092e8347a588967ead0ae6e7f37c8e44e8b94956145e646999",
+    "paperPages": [
+      14,
+      15
+    ],
+    "reviewedPages": [
+      24,
+      25
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all nine profit-versus-cash explanations and all seven cash-flow-statement purposes from the continuation page. Exclude the preceding net-debt reconciliation and its seven-mark tariff. Twelve marks price both parts together; preserve original wording and figures.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(b) (i) Explain why earning profit may not always result in a corresponding increase in cash balances. Use figures from this question to support your answer. P. Reid plc’s Profit and Loss a/c and Cash Flow Statement show that an operating profit of €295,600 was made but the increase in cash for the year was only €41,000. Reasons: Profit, but not Cash 1. Credit Sales increase profit, but do not inc",
+          "marks": 12,
+          "page": 24,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) Explain why earning profit may not always result in a corresponding increase in cash balances. Use figures from this question to support your answer. P. Reid plc’s Profit and Loss a/c and Cash Flow Statement show that an operating profit of €295,600 was made but the increase in cash for the year was only €41,000. Reasons: Profit, but not Cash 1. Credit Sales increase profit, but do not increase cash. Debtors increased by €70,000. 2. Profit on disposal of Fixed Assets, increase profit by €18,000 but does not increase cash by the same amount. 3. Depreciation on Fixed Assets of €34,000 reduces profit but does not reduce cash. 4. Patents written off €9,000 reduces profit, but does not reduce cash. 5. Increase in Bad Debts Provision of €3,400 reduces profit but has but does not reduce cash. Cash, but not Profit 6. Receipts from the Sale of Fixed Assets €90,000 increases cash but has no immediate effect on profit. 7. Payments for the Purchase of Fixed Assets €330,000 reduces cash but has no immediate effect on profit. 8. Receipts from Issue of Shares and Premium, €180,000 increase cash but has no immediate effect on profit. 9. Payments to redeem Debentures, €50,000, reduce cash but has no immediate effect on on profit. (ii) Outline the reasons why Reid PLC would prepare a cash flow statement. 1. To show cash inflows and cash outflows during the year. 2. To assist in predicting future cash flows. 3. To aid financial planning. 4. To provide information for assessing liquidity. 5. To highlight that profit does not always equal cash. 6. To assist in applications for loans from financial institutions. 7. To comply with Company Law.",
+          "marks": 12,
+          "page": 24,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2021-hl-q9(c)",
+    "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+    "sourceSha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+    "paperSource": "paper-trail-corpus/exampapers/2021/LC032ALP000EV.pdf",
+    "paperSha256": "7019c3820d26ae092e8347a588967ead0ae6e7f37c8e44e8b94956145e646999",
+    "paperPages": [
+      18
+    ],
+    "reviewedPages": [
+      31
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the complete sensitivity definition, four variables and four flexible-budget purposes. Ten marks price both parts as a whole; exclude the trailing printed tariff.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) What is meant by the term sensitivity analysis. Sensitivity Analysis is also known as ‘what if’ analysis. It is a technique used by management accountants to show the effect on profit brought about by changes in the following: 1. Selling price 2. Sales volume 3. Variable costs 4. Fixed costs The examples in part (b) of the question are examples of sensitivity analysis. (ii) Outline why Henry L",
+          "marks": 10,
+          "page": 31,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) What is meant by the term sensitivity analysis. Sensitivity Analysis is also known as ‘what if’ analysis. It is a technique used by management accountants to show the effect on profit brought about by changes in the following: 1. Selling price 2. Sales volume 3. Variable costs 4. Fixed costs The examples in part (b) of the question are examples of sensitivity analysis. (ii) Outline why Henry Ltd would prepare a flexible budget. 1. To show management the cost levels at different levels of production. It is misleading to compare the budgeted costs at one level of activity with the actual costs at a different level of activity. 2. To compare actual costs and budgeted costs at the same level of activity, in order to determine if actual costs exceeded or were less than budgeted costs. 3. To compare budgeted costs and actual costs in order to identify variances. This allows corrective action to be taken. 4. To help in controlling costs or planning production levels.",
+          "marks": 10,
+          "page": 31,
+          "block": true
+        }
+      ]
+    }
   }
 ]
