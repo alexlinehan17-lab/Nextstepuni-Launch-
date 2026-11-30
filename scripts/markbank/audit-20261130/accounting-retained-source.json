@@ -2018,6 +2018,147 @@
       "observation": "Restore the complete principal-budget-factor definition, all three production constraints and the uncontrollable-cost explanation with local-authority rates. Exclude the preceding trading account and its separate nine-mark allocation. Expand source-font fi/ff/ffi/ti/tt glyphs to ordinary letters, as visually printed; preserve the wording.",
       "totalMarks": 12,
       "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2026-hl-q3(c)",
+      "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+      "sourceSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+      "paperSource": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "paperSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "paperPages": [
+        8,
+        9
+      ],
+      "reviewedPages": [
+        14
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete levy definition and all six advice points, including the would/would-not opening judgment and the final restriction on how levy funds are spent. Exclude the earlier income-and-expenditure account and its 32-mark box.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2026-hl-q4(c)",
+      "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+      "sourceSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+      "paperSource": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "paperSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "paperPages": [
+        10
+      ],
+      "reviewedPages": [
+        16
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all five source-book/ledger references and all three bills-payable points. Exclude earlier control-account tables and their 26-mark boxes. Eight marks price both parts together.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2026-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+      "sourceSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+      "paperSource": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "paperSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "paperPages": [
+        12,
+        13
+      ],
+      "reviewedPages": [
+        20
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all seven company-type comparisons and all five debenture-repayment suggestions. Preserve the request for two differences and the shared ten-mark allocation.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2026-hl-q6(b)",
+      "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+      "sourceSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+      "paperSource": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "paperSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "paperPages": [
+        14,
+        15
+      ],
+      "reviewedPages": [
+        25
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all five regulation reasons and all nine directors’ responsibilities. Exclude the preceding fixed-asset note. Ten marks price both parts together.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2026-hl-q7(e)",
+      "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+      "sourceSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+      "paperSource": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "paperSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "paperPages": [
+        16,
+        17
+      ],
+      "reviewedPages": [
+        28
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full trial-balance purpose and all six error types with their examples. Exclude the earlier balance-sheet table which the text layer places after the answer. Preserve the request for two types and disclose the source’s mismatched example references and compensating-errors illustration.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2026-hl-q8(b)(ii)",
+      "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+      "sourceSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+      "paperSource": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "paperSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "paperPages": [
+        18,
+        19
+      ],
+      "reviewedPages": [
+        29
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the entire explanation through recovery of overheads as production costs. Exclude the preceding allocation/transfer tables and their 26/8-mark boxes. Preserve the single two-mark award.",
+      "totalMarks": 2,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2026-hl-q9(e)",
+      "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+      "sourceSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+      "paperSource": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "paperSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "paperPages": [
+        20
+      ],
+      "reviewedPages": [
+        34
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all nine production, purchasing and cash-budget recommendations plus all five paired accounting comparisons, with explicit column labels. Preserve the request for two differences and the whole-task ten-mark allocation. The original source budgets remain bound.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2026-ol-q7(e)",
+      "source": "paper-trail-corpus/markingschemes/2026/LC032GLP000EV.pdf",
+      "sourceSha256": "2b5523f78708efbcf689b5553945d7d1369cc77dc87f56aaa219facd282cbc5b",
+      "paperSource": "paper-trail-corpus/exampapers/2026/LC032GLP000EV.pdf",
+      "paperSha256": "2084ec0dda44f8b0ee350d21f702f9ba960e464a97e5abfd42d0f55da4474ab5",
+      "paperPages": [
+        14
+      ],
+      "reviewedPages": [
+        17
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete cash-versus-income explanation with the 97,930 and 57,160 balances and the accrual/capital distinctions. Exclude the preceding balance sheet, which the text layer places after the answer. Preserve the whole-task eight-mark award.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
     }
   ]
 }

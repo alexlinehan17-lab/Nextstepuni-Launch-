@@ -8647,5 +8647,671 @@
         }
       ]
     }
+  },
+  {
+    "cardId": "acc-2026-hl-q3(c)",
+    "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+    "sourceSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+    "paperSource": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+    "paperSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+    "paperPages": [
+      8,
+      9
+    ],
+    "reviewedPages": [
+      14
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the complete levy definition and all six advice points, including the would/would-not opening judgment and the final restriction on how levy funds are spent. Exclude the earlier income-and-expenditure account and its 32-mark box.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) This is a payment made to a club by its members to fund a special project such as an extension or floodlights. It must be used for the purpose for which it was collected. It is a capital receipt and is credited to a levy reserve fund. It is due to the members until it is used and therefore it is treated as a long-term liability in the balance sheet. Currently the members pay a levy of €100. (i",
+          "marks": 8,
+          "page": 14,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) This is a payment made to a club by its members to fund a special project such as an extension or floodlights. It must be used for the purpose for which it was collected. It is a capital receipt and is credited to a levy reserve fund. It is due to the members until it is used and therefore it is treated as a long-term liability in the balance sheet. Currently the members pay a levy of €100. (ii) 1. Overall, I would or would not recommend increasing the membership fee as it will still be less than the current fee and levy payable. 2. Club has excess income this year of €69,965 which is very good. 3. Discontinuing the levy would reduce revenue by €25,000. Increasing the subscriptions would increase the revenue income by €12,500. The overall income would be reduced by €12,500. The members would be paying €50 less than previous years. The membership fee will be €50 more and the club may lose members resulting in a drop in revenue income. 4. The annual grant of €12,500, competition profit €5,730 and bar profit of €19,725 are not guaranteed. 5. There is €99,100 in the bank and €33,000 in investments. 6. The levy must be spent on the purpose for which it is intended and is ring fenced whereas the additional revenue income raised by an increase in subscription can be used wherever the committee decides is most beneficial (for revenue expenditure or capital expenditure) to provide more services/facilities which would attract more members.",
+          "marks": 8,
+          "page": 14,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2026-hl-q4(c)",
+    "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+    "sourceSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+    "paperSource": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+    "paperSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+    "paperPages": [
+      10
+    ],
+    "reviewedPages": [
+      16
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all five source-book/ledger references and all three bills-payable points. Exclude earlier control-account tables and their 26-mark boxes. Eight marks price both parts together.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(c) (i) The figures for the creditors control account and the schedule of creditors are taken from. • Credit purchases from purchases day-book • Credit purchases returns from purchases returns day-book. • Payments made to suppliers are posted from analysed cashbook and any discounts received. • General journal for other less common entries (e.g. payment of creditors using fixed assets) • The credi",
+          "marks": 8,
+          "page": 16,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(c) (i) The figures for the creditors control account and the schedule of creditors are taken from. • Credit purchases from purchases day-book • Credit purchases returns from purchases returns day-book. • Payments made to suppliers are posted from analysed cashbook and any discounts received. • General journal for other less common entries (e.g. payment of creditors using fixed assets) • The creditors personal ledger. (ii) A bill payable: • Is a written promise to pay suppliers/creditors a stated sum of money at some future date. • It has the effect of reducing the amount owed to creditors. • It is treated as a liability due within one year in the Balance Sheet.",
+          "marks": 8,
+          "page": 16,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2026-hl-q5(c)",
+    "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+    "sourceSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+    "paperSource": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+    "paperSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+    "paperPages": [
+      12,
+      13
+    ],
+    "reviewedPages": [
+      20
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all seven company-type comparisons and all five debenture-repayment suggestions. Preserve the request for two differences and the shared ten-mark allocation.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) Differences between a public and private limited company: • Limited number of shareholders in a private company compared with no maximum in a public limited company. • Name ends with Ltd./DAC in a private company compared with plc in a public limited company. • Shares cannot be bought on the stock exchange in a private company whereas they are bought on the stock exchange in a public limited c",
+          "marks": 10,
+          "page": 20,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) Differences between a public and private limited company: • Limited number of shareholders in a private company compared with no maximum in a public limited company. • Name ends with Ltd./DAC in a private company compared with plc in a public limited company. • Shares cannot be bought on the stock exchange in a private company whereas they are bought on the stock exchange in a public limited company. • Less reporting requirements in a private company but much stricter rules and reporting requirements in a public limited company. • A private limited company is set up mainly by family businesses and start-ups whereas a public limited company is set up by bigger companies looking to expand or requiring large investment capital. • Much lower initial capital required in a private limited company as compared with a public limited company. • In a private limited company one director is required who can also be the secretary whereas in a public limited company a minimum of 2 directors is required with a qualified company secretary. (ii) Having examined accounts what advice would you give in order to ensure they pay the debenture in full by the due date? • Too much money kept in bank (€75,000). Move some funds to interest generating funds or repay debenture. • Closing stock is very high (€58,000). Need to have better stock control procedures in place. • Sell investments to repay debenture. Currently worth €115,000 and the interest received 6% is less than any interest payable on debenture of 7%. • Sell some ordinary shares. There are 280,000 ordinary shares available and profitability and dividend policy looks good to potential shareholders. • Sell some preference shares. There are 100,000 preference shares available. The 5% dividend is less than interest rate 7%. There is no charge over fixed assets.",
+          "marks": 10,
+          "page": 20,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2026-hl-q6(b)",
+    "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+    "sourceSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+    "paperSource": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+    "paperSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+    "paperPages": [
+      14,
+      15
+    ],
+    "reviewedPages": [
+      25
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all five regulation reasons and all nine directors’ responsibilities. Exclude the preceding fixed-asset note. Ten marks price both parts together.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(b) (i) It is important that financial statements are properly regulated for the following reasons: • To ensure the financial statements are consistent from year to year. • To ensure financial statements can be compared with other businesses. • To ensure financial statements comply with national and international law. • To ensure that the required information is available to all stakeholders and u",
+          "marks": 10,
+          "page": 25,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(b) (i) It is important that financial statements are properly regulated for the following reasons: • To ensure the financial statements are consistent from year to year. • To ensure financial statements can be compared with other businesses. • To ensure financial statements comply with national and international law. • To ensure that the required information is available to all stakeholders and users of financial accounts. • Good regulation makes fraud less likely and helps build trust among the investing public. (ii) The main functions and responsibilities of directors in relation to financial information are: • Keep a proper set of financial records so that financial statements can be prepared. • Safeguard the assets of the firm. • Prepare financial statements. • Select the most suitable policies e.g. depreciation policy. • State that accounting standards have been properly followed. • Present the financial statements to shareholders at the annual general meeting. • Prepare a directors’ report containing specific information. • Ensure accounts are audited • Ensure taxation returns are made.",
+          "marks": 10,
+          "page": 25,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2026-hl-q7(e)",
+    "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+    "sourceSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+    "paperSource": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+    "paperSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+    "paperPages": [
+      16,
+      17
+    ],
+    "reviewedPages": [
+      28
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the full trial-balance purpose and all six error types with their examples. Exclude the earlier balance-sheet table which the text layer places after the answer. Preserve the request for two types and disclose the source’s mismatched example references and compensating-errors illustration.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) A Trial balance is prepared in order to check the accuracy of double entry bookkeeping before preparing final accounts. In a trial balance the total of the debit balances should equal the total of the credit balances as every debit should have a corresponding credit. (ii) Errors not revealed by the trial balance: Error of original entry: errors made in books of first entry e.g. in no (v) purch",
+          "marks": 8,
+          "page": 28,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) A Trial balance is prepared in order to check the accuracy of double entry bookkeeping before preparing final accounts. In a trial balance the total of the debit balances should equal the total of the credit balances as every debit should have a corresponding credit. (ii) Errors not revealed by the trial balance: Error of original entry: errors made in books of first entry e.g. in no (v) purchase of €16,000 entered as €1,600 in correct side of correct accounts. Error of Principle: correct amount, correct side but incorrect class of account e.g. in (i) purchase of trading goods of €6,000 plus VAT entered in equipment account. Error of complete omission: transaction not entered in the accounts e.g. no (iii) and (iv) above. Error of commission: posting to correct side, correct amount, correct class of account but wrong account. e.g. credit sales to M. Murphy debtor posted to M Murray debtor in error. Compensating errors: errors of equal value cancelling each other out: e.g. sales of €1,000 entered as €1,000 on credit side of Purchases account and €1,000 entered on the debit side of the debtors account. Complete reversal of entries: correct account and correct figure but wrong sides e.g. when expenses are paid by cheque and in error one debits the bank account and credits the expenses account.",
+          "marks": 8,
+          "page": 28,
+          "block": true
+        }
+      ]
+    },
+    "allocationNoteCorrection": {
+      "before": "The SEC scheme allocates 8 marks to this task.",
+      "after": "The SEC scheme allocates 8 marks to this task. The source examples contain mismatches: its principle example cites (i), whereas the purchase entered in equipment is (ii); its original-entry example calls the transaction in (v) a purchase, whereas the paper describes a purchase return. Its compensating-errors example credits Purchases instead of Sales, illustrating a wrong-account posting rather than clearly showing two cancelling amount errors. The original source wording is retained.",
+      "reason": "Preserve source-error disclosures or unpriced subtotals without inventing score claims."
+    }
+  },
+  {
+    "cardId": "acc-2026-hl-q8(b)(ii)",
+    "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+    "sourceSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+    "paperSource": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+    "paperSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+    "paperPages": [
+      18,
+      19
+    ],
+    "reviewedPages": [
+      29
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the entire explanation through recovery of overheads as production costs. Exclude the preceding allocation/transfer tables and their 26/8-mark boxes. Preserve the single two-mark award.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(ii) Explain why it is necessary to transfer the service department overheads to the production departments. Service departments cannot recover costs because no production takes place in these departments. They are secondary to production departments. As a result, service departments costs must be transferred to production departments using machine hour/ labour hour/per unit etc. Overheads can onl",
+          "marks": 2,
+          "page": 29,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(ii) Explain why it is necessary to transfer the service department overheads to the production departments. Service departments cannot recover costs because no production takes place in these departments. They are secondary to production departments. As a result, service departments costs must be transferred to production departments using machine hour/ labour hour/per unit etc. Overheads can only be recovered through production so they are included as a cost of production.",
+          "marks": 2,
+          "page": 29,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2026-hl-q9(e)",
+    "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+    "sourceSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+    "paperSource": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+    "paperSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+    "paperPages": [
+      20
+    ],
+    "reviewedPages": [
+      34
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all nine production, purchasing and cash-budget recommendations plus all five paired accounting comparisons, with explicit column labels. Preserve the request for two differences and the whole-task ten-mark allocation. The original source budgets remain bound.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Production Budget • Reduce closing stocks requirements from 30%. Purchases Budget • Reduce closing stocks requirements from 20%. • Shop around and reduce the purchase price for material X to lower than €3 Cash Budget • Need to arrange an overdraft of €43,915 to cover deficit in January and February • Defer payment of purchases in February of €250,704 to March and eliminate need for overdraft in Fe",
+          "marks": 10,
+          "page": 34,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Recommendations to Clarke Ltd: Production Budget • Reduce closing stocks requirements from 30%. Purchases Budget • Reduce closing stocks requirements from 20%. • Shop around and reduce the purchase price for material X to lower than €3 Cash Budget • Need to arrange an overdraft of €43,915 to cover deficit in January and February • Defer payment of purchases in February of €250,704 to March and eliminate need for overdraft in February • Arrange short term investments for some of surplus in March €92,025 and April €230,765. • Shop around for lower fixed overheads like rent and buildings insurance to get better value. • Reduce commission on sales revenue from 5%. • Rent rather than buy equipment. (ii) Differences between Management and Financial Accounting. Users — Management Accounting: Internal: used by managers to help in future planning and decision making. Financial Accounting: External and Internal: used by managers, shareholders and creditors to assess past performance. Focus — Management Accounting: Forward Looking: Concerned with planning for the future and provides information for planning and budgeting. Financial Accounting: Records past Events: concerned with recording past events. Information is in the form of Profit and Loss account, Balance sheet and Cashflow statement. Depth — Management Accounting: Micro – Accounting: providing information to various departments. Information is for cost centers/departments. Financial Accounting: Macro-Accounting: providing information about the performance of the whole business. Frequency — Management Accounting: Prepared regularly, whenever required by managers. Financial Accounting: Prepared on an annual basis. Regulation — Management Accounting: Not governed by any government regulations. Financial Accounting: Governed by Companies Acts and Accounting Standard such as FRS’s.",
+          "marks": 10,
+          "page": 34,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2026-ol-q7(e)",
+    "source": "paper-trail-corpus/markingschemes/2026/LC032GLP000EV.pdf",
+    "sourceSha256": "2b5523f78708efbcf689b5553945d7d1369cc77dc87f56aaa219facd282cbc5b",
+    "paperSource": "paper-trail-corpus/exampapers/2026/LC032GLP000EV.pdf",
+    "paperSha256": "2084ec0dda44f8b0ee350d21f702f9ba960e464a97e5abfd42d0f55da4474ab5",
+    "paperPages": [
+      14
+    ],
+    "reviewedPages": [
+      17
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the complete cash-versus-income explanation with the 97,930 and 57,160 balances and the accrual/capital distinctions. Exclude the preceding balance sheet, which the text layer places after the answer. Preserve the whole-task eight-mark award.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(e) Theory The closing balance in the receipts and payments account is the amount of money the club has in the bank at the end of the year - €97,930, while the balance in the income and expenditure account of €57,160 is the excess income(profit) that the club made this year. The balance in the income and expenditure account includes expenses due and prepaid even though they are not yet paid or rec",
+          "marks": 8,
+          "page": 17
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "The closing balance in the receipts and payments account is the amount of money the club has in the bank at the end of the year - €97,930, while the balance in the income and expenditure account of €57,160 is the excess income(profit) that the club made this year. The balance in the income and expenditure account includes expenses due and prepaid even though they are not yet paid or received and therefore not in the receipts and payments account. The balance in the receipts and payment account includes payment /receipts for purchases/sales of fixed assets which are not entered in the income/expenditure account as they are not regular or day to day income/expenditure.",
+          "marks": 8,
+          "page": 17,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2026-hl-q5(b)",
+    "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+    "sourceSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+    "paperSource": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+    "paperSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+    "paperPages": [
+      12,
+      13
+    ],
+    "reviewedPages": [
+      18,
+      19
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore seven full debenture-holder assessment blocks at printed 7/5/6/8/6/5/3 prices. Replace the dividend-heading placeholder. Preserve the liquidity alternatives, full interest-cover detail, source asset-value alternatives, and both short-term and long-term sector arguments.",
+    "kind": "complete-priced-blocks",
+    "assessmentMode": "rows",
+    "preservedRowIds": [
+      "r1",
+      "r3",
+      "r4",
+      "r5",
+      "r6",
+      "r7"
+    ],
+    "retiredRowIds": [
+      "r2"
+    ],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Profitability Power plc is a profitable company. The return on capital employed in 2025 is 15.27%. Profitability has improved compared to 2024 when the return was 14%. This is well above the return from risk-free investments of 1% - 3% and the cost of borrowing of 7%. Above/better than return of 5% to preference shareholders. This indicates a more efficient use of its resources this year.",
+          "marks": 7,
+          "page": 18
+        },
+        {
+          "id": "r2",
+          "text": "Dividend Policy",
+          "marks": 5,
+          "page": 18
+        },
+        {
+          "id": "r3",
+          "text": "Liquidity The acid test/quick ratio in 2025 is 2.33:1. The acid Test ratio in 2024 was 1.80:1. This is an improving trend. May be a disimproving trend and may be too conservative and business should consider investing funds in fixed/ financial assets that would generate a return. The company is liquid/above the ideal ratio 1:1",
+          "marks": 6,
+          "page": 18
+        },
+        {
+          "id": "r4",
+          "text": "Gearing Gearing ratio in 2025 is 40.18% (debt to capital employed)/67.18% (debt to equity) The company is lowly geared as this is below 50%/100% (debt to equity). This means the business is financed more by equity than debt and is not reliant on outside investors. Gearing in 2024 was 36%, the trend is dis-improving. Power plc is becoming more reliant on debt, but the company is still lowly geared.",
+          "marks": 8,
+          "page": 18
+        },
+        {
+          "id": "r5",
+          "text": "Security Debentures are €250,000 and are secured against the fixed assets and are due for repayment in 2028. There is no evidence of any fund to repay debenture due to be repaid in full in three years. Tangible fixed assets are valued at €602,000/€652,000/€752,000. There is sufficient security to cover the existing debentures. The debenture holders should question the depreciation policy of the bu",
+          "marks": 6,
+          "page": 19
+        },
+        {
+          "id": "r6",
+          "text": "Sector Power plc manufactures medical weight loss products. Short term prospects are good as: Scientifically developed injections/ products are very popular at moment with several high- profile personalities displaying results of these products. Medical weight loss products are being prescribed by medical professionals, so people are more inclined to trust them. The cost is covered/part covered by",
+          "marks": 5,
+          "page": 19
+        },
+        {
+          "id": "r7",
+          "text": "Conclusion Overall debenture holders should be satisfied with the company. It is profitable, liquid and has low gearing.",
+          "marks": 3,
+          "page": 19
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Performance. Profitability Power plc is a profitable company. The return on capital employed in 2025 is 15.27%. Profitability has improved compared to 2024 when the return was 14%. This is well above the return from risk-free investments of 1% - 3% and the cost of borrowing of 7%. Above/better than return of 5% to preference shareholders. This indicates a more efficient use of its resources this year. The earnings per share has increased from 22 cent in 2024 to 27.74 cent in 2025. All very positive trends.",
+          "marks": 7,
+          "page": 18,
+          "block": true
+        },
+        {
+          "id": "dividend-policy",
+          "text": "Dividend Policy In 2025 the dividend cover is 3.24 times. (30.89% of the profits are paid out to the ordinary shareholders). In 2024 the dividend cover was 3.14 times. (31.82% of the profits are paid out to the ordinary shareholders). This is an improving trend. Debenture holders would be happy that Power plc is retaining more of the profits for future expansion and repayment of loans.",
+          "marks": 5,
+          "page": 18,
+          "block": true
+        },
+        {
+          "id": "r3",
+          "text": "State of Affairs. Liquidity The acid test/quick ratio in 2025 is 2.33:1. The acid Test ratio in 2024 was 1.80:1. This is an improving trend. May be a disimproving trend and may be too conservative and business should consider investing funds in fixed/ financial assets that would generate a return. The company is liquid/above the ideal ratio 1:1 This means that for every €1 of short-term debt the firm has €2.33 in liquid assets to cover that debt. There should be no issue meeting interest repayments.",
+          "marks": 6,
+          "page": 18,
+          "block": true
+        },
+        {
+          "id": "r4",
+          "text": "Gearing Gearing ratio in 2025 is 40.18% (debt to capital employed)/67.18% (debt to equity) The company is lowly geared as this is below 50%/100% (debt to equity). This means the business is financed more by equity than debt and is not reliant on outside investors. Gearing in 2024 was 36%, the trend is dis-improving. Power plc is becoming more reliant on debt, but the company is still lowly geared. The interest cover in 2025 is 7.6 times. The interest cover in 2024 was 3.5 times, so this is an improving trend. This indicates that the company has sufficient profits to meet interest payments.",
+          "marks": 8,
+          "page": 18,
+          "block": true
+        },
+        {
+          "id": "r5",
+          "text": "Security Debentures are €250,000 and are secured against the fixed assets and are due for repayment in 2028. There is no evidence of any fund to repay debenture due to be repaid in full in three years. Tangible fixed assets are valued at €602,000/€652,000/€752,000. There is sufficient security to cover the existing debentures. The debenture holders should question the depreciation policy of the business to ascertain the real value of the fixed assets. Power plc also has investments which cost €100,000 and are now worth €115,000. This would indicate good investment decisions/efficient management. Investments are generating €6,000 in interest every year.",
+          "marks": 6,
+          "page": 19,
+          "block": true
+        },
+        {
+          "id": "r6",
+          "text": "Prospects. Sector Power plc manufactures medical weight loss products. Short term prospects are good as: Scientifically developed injections/ products are very popular at moment with several high- profile personalities displaying results of these products. Medical weight loss products are being prescribed by medical professionals, so people are more inclined to trust them. The cost is covered/part covered by private health insurance/government medical card in some circumstances. Long term prospects are mixed as: There are no studies into the long-term effects of taking the medication. The price is very expensive and not available to all so a large part of market is priced out. There will be more companies producing their version of product, so there will be intense national and international competition.",
+          "marks": 5,
+          "page": 19,
+          "block": true
+        },
+        {
+          "id": "r7",
+          "text": "Conclusion Overall debenture holders should be satisfied with the company. It is profitable, liquid and has low gearing.",
+          "marks": 3,
+          "page": 19,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2026-hl-q8(d)",
+    "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+    "sourceSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+    "paperSource": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+    "paperSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+    "paperPages": [
+      18,
+      19
+    ],
+    "reviewedPages": [
+      30
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Rebuild the selling price with all four separately priced material/labour components and the five existing overhead/cost/profit/price claims. Retire claims taken from the service-cost explanation and later actual-overhead table. Preserve the four one-mark amounts and 3/3/3/2/3 follow-on prices; unpriced subtotals remain separate guidance.",
+    "kind": "complete-priced-blocks",
+    "assessmentMode": "rows",
+    "preservedRowIds": [
+      "r2",
+      "r3",
+      "r4",
+      "r5",
+      "r6"
+    ],
+    "retiredRowIds": [
+      "r1",
+      "r7",
+      "r8"
+    ],
+    "before": {
+      "how": "partition",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(ii) Explain why it is necessary to transfer the service department overheads to the production departments. Service departments cannot recover costs because no production takes place in these departments. They are secondary to production departments. As a result, service departments costs must be transferred to production departments using machine hour/ labour hour/per unit etc. Overheads can onl",
+          "marks": 2,
+          "page": 29,
+          "block": true
+        },
+        {
+          "id": "r2",
+          "text": "Production department 380.40",
+          "marks": 3,
+          "page": 30,
+          "figure": "380.40"
+        },
+        {
+          "id": "r3",
+          "text": "Production department 580.80",
+          "marks": 3,
+          "page": 30,
+          "figure": "580.80"
+        },
+        {
+          "id": "r4",
+          "text": "Production Cost 80% 37,361.20",
+          "marks": 3,
+          "page": 30,
+          "figure": "37,361.20"
+        },
+        {
+          "id": "r5",
+          "text": "Profit 20% 9,340.30",
+          "marks": 2,
+          "page": 30,
+          "figure": "9,340.30"
+        },
+        {
+          "id": "r6",
+          "text": "Selling Price 100% 46,701.50",
+          "marks": 3,
+          "page": 30,
+          "figure": "46,701.50"
+        },
+        {
+          "id": "r7",
+          "text": "Actual overhead incurred €599,320",
+          "marks": 1,
+          "page": 30,
+          "figure": "€599,320"
+        },
+        {
+          "id": "r8",
+          "text": "Actual overhead incurred €489,200",
+          "marks": 1,
+          "page": 30,
+          "figure": "€489,200"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "materials-production-1",
+          "text": "Materials — Production department 1: 18,000",
+          "marks": 1,
+          "page": 30,
+          "figure": "18,000"
+        },
+        {
+          "id": "materials-production-2",
+          "text": "Materials — Production department 2: 3,900",
+          "marks": 1,
+          "page": 30,
+          "figure": "3,900"
+        },
+        {
+          "id": "labour-production-1",
+          "text": "Labour — Production department 1: 4,000",
+          "marks": 1,
+          "page": 30,
+          "figure": "4,000"
+        },
+        {
+          "id": "labour-production-2",
+          "text": "Labour — Production department 2: 10,500",
+          "marks": 1,
+          "page": 30,
+          "figure": "10,500"
+        },
+        {
+          "id": "r2",
+          "text": "Overheads — Production department 1: 60 mh × €6.34 = 380.40",
+          "marks": 3,
+          "page": 30,
+          "figure": "380.40"
+        },
+        {
+          "id": "r3",
+          "text": "Overheads — Production department 2: 120 lh × €4.84 = 580.80",
+          "marks": 3,
+          "page": 30,
+          "figure": "580.80"
+        },
+        {
+          "id": "r4",
+          "text": "Production Cost 80%: 37,361.20",
+          "marks": 3,
+          "page": 30,
+          "figure": "37,361.20"
+        },
+        {
+          "id": "r5",
+          "text": "Profit 20%: 9,340.30",
+          "marks": 2,
+          "page": 30,
+          "figure": "9,340.30"
+        },
+        {
+          "id": "r6",
+          "text": "Selling Price 100%: 46,701.50",
+          "marks": 3,
+          "page": 30,
+          "figure": "46,701.50"
+        }
+      ]
+    },
+    "allocationNoteCorrection": {
+      "before": "The SEC scheme allocates 18 marks to this task.",
+      "after": "The SEC scheme allocates 18 marks to this task. The source prices each of the four materials/labour component amounts at one mark. Its materials subtotal 21,900.00, labour subtotal 14,500.00 and prime cost 36,400.00 have no separate printed awards.",
+      "reason": "Preserve source-error disclosures or unpriced subtotals without inventing score claims."
+    }
   }
 ]
