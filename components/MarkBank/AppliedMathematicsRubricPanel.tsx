@@ -6,6 +6,7 @@ import CropView from '../PaperTrail/CropView';
 import { paperStoragePath, paperUrl } from '../PaperTrail/storage';
 import { vaultPdf } from '../PaperTrail/vaultDocs';
 import { archiveSubjectId } from '../PaperTrail/atlasModel';
+import { studentNote } from './studentNotes';
 
 export type AppliedMathematicsScoreId = `applied:${string}:${'credit' | 'errors' | 'slips'}`;
 export type AppliedMathematicsScores = Partial<Record<AppliedMathematicsScoreId, number>>;
@@ -70,7 +71,7 @@ const AppliedMathematicsRubricPanel: React.FC<{
         year={card.year}
         paperFileid={card.rubric.solution.sourceFileid ?? card.paperFileid!}
       />
-      <p>{card.rubric.markingGuideNote}</p>
+      <p>{studentNote(card.rubric.markingGuideNote)}</p>
       {card.rubric.allocations.map(item => (
         <fieldset key={item.id}>
           <legend>{item.label} · {Math.max(...item.credit)} marks</legend>

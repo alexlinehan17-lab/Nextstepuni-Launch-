@@ -1,6 +1,7 @@
 import React, { useRef, useState } from 'react';
 import type { CardFigure } from '../../types/markBank';
 import { figureUrl } from '../../utils/figureUrl';
+import { studentNote } from './studentNotes';
 
 /** Preserve the SEC's typeset equations, diagrams and working at their natural
  * proportions. Tall solutions must never shrink to a fixed-height thumbnail. */
@@ -18,7 +19,7 @@ const MathematicsWorkedSolution: React.FC<{ figure: CardFigure }> = ({ figure })
         setZoomed(false);
         dialog.current?.showModal();
       }}>Enlarge worked solution</button>
-      {figure.sourceNote && <p className="mb-maths-source-note">{figure.sourceNote}</p>}
+      {studentNote(figure.sourceNote) && <p className="mb-maths-source-note">{studentNote(figure.sourceNote)}</p>}
       <figure>
         <img src={src} alt={figure.alt} />
         <figcaption>{figure.attribution}</figcaption>
@@ -34,7 +35,7 @@ const MathematicsWorkedSolution: React.FC<{ figure: CardFigure }> = ({ figure })
           {zoomed && <small>Scroll across and down to follow the working.</small>}
         </div>
         <div className="mb-maths-solution-scroll" tabIndex={0} aria-label="Solution image; scroll to read all working">
-          {figure.sourceNote && <p className="mb-maths-source-note">{figure.sourceNote}</p>}
+          {studentNote(figure.sourceNote) && <p className="mb-maths-source-note">{studentNote(figure.sourceNote)}</p>}
           <img src={src} alt={figure.alt} className={zoomed ? 'is-zoomed' : ''} />
         </div>
       </dialog>

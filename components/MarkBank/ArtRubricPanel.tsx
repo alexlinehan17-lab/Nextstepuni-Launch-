@@ -14,6 +14,7 @@ import type { ArtAllocationRow, ArtCriterion, ArtRubric, SecRubricCard } from '.
 import { ClaimPart, ClaimRow, MarkStrip, marksChip } from './ClaimRows';
 import { artCriterionMarks, artMarks, artPlaced, artRowScoreId, artScoreId, type ArtScoreId, type ArtScores } from './artScoring';
 import './art-rubric.css';
+import { studentNote } from './studentNotes';
 
 /** Up to this many marks a row offers step buttons; above it, a slider. */
 const STEP_MAX = 15;
@@ -159,7 +160,7 @@ export default function ArtRubricPanel({ card, scores, requirementChecks, onScor
             return (
               <button key={`${index}-${requirement}`} type="button" className="mb-art-requirement" aria-pressed={checked} onClick={() => onRequirement(index)}>
                 <span className="mb-art-tick" aria-hidden="true" />
-                <span>{requirement}</span>
+                <span>{studentNote(requirement) ?? ''}</span>
               </button>
             );
           })}
@@ -193,7 +194,7 @@ export default function ArtRubricPanel({ card, scores, requirementChecks, onScor
       {rubric.markingGuideNote && (
         <aside className="mb-art-scheme-note">
           <strong>From the SEC marking scheme</strong>
-          <p>{rubric.markingGuideNote}</p>
+          <p>{studentNote(rubric.markingGuideNote)}</p>
         </aside>
       )}
 
@@ -201,7 +202,7 @@ export default function ArtRubricPanel({ card, scores, requirementChecks, onScor
         <section className="mb-art-practice" aria-label="NextStepUni practice notes">
           <span className="mb-art-eyebrow">NextStepUni practice notes</span>
           <p>Our guidance for using this card. Not part of the SEC marking scheme.</p>
-          <ul>{rubric.practiceNotes.map((note, index) => <li key={`practice-${index}`}>{note}</li>)}</ul>
+          <ul>{rubric.practiceNotes.map((note, index) => <li key={`practice-${index}`}>{studentNote(note)}</li>)}</ul>
         </section>
       )}
     </div>

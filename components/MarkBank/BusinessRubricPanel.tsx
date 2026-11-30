@@ -6,6 +6,7 @@ import { BUSINESS_OTHER_RESPONSE, businessExpectedId, businessExpectedLayout, bu
   type BusinessScoreId, type BusinessScores } from './businessRubric';
 import { ClaimRow } from './ClaimRows';
 import SourceMaterialReader from './SourceMaterialReader';
+import { studentNote } from './studentNotes';
 
 interface Props {
   card: SecRubricCard & { rubric: BusinessRubric };
@@ -43,7 +44,7 @@ export default function BusinessRubricPanel({ card, scores, onScore }: Props) {
     <div style={{ color: 'var(--mb-ink)', fontFamily: 'inherit' }}>
       <p style={HEAD}>SEC Business marking scheme</p>
       {rubric.taskRequirements.map(requirement => (
-        <p key={requirement} style={{ fontSize: 13, lineHeight: 1.5 }}>{requirement}</p>
+        <p key={requirement} style={{ fontSize: 13, lineHeight: 1.5 }}>{studentNote(requirement)}</p>
       ))}
       <SourceMaterialReader
         source={{
@@ -57,7 +58,7 @@ export default function BusinessRubricPanel({ card, scores, onScore }: Props) {
         paperFileid={rubric.schemeFileid} documentKind="scheme" inline labelNamesMaterial
       />
       {rubric.guidance.map(note => (
-        <p key={note} style={{ fontSize: 12, lineHeight: 1.5, color: 'var(--mb-muted)' }}>{note}</p>
+        <p key={note} style={{ fontSize: 12, lineHeight: 1.5, color: 'var(--mb-muted)' }}>{studentNote(note)}</p>
       ))}
       {layout?.kind === 'pool' && (
         <section aria-label={`Scheme responses, page ${rubric.expected!.page}`} style={{ margin: '14px 0' }}>
@@ -114,7 +115,7 @@ export default function BusinessRubricPanel({ card, scores, onScore }: Props) {
       <p style={{ display: 'flex', justifyContent: 'space-between', gap: 12, borderTop: '1px solid var(--mb-border)', paddingTop: 14 }}>
         <span>Your placement</span><strong>{businessMarks(card, scores)} / {card.totalMarks}</strong>
       </p>
-      <p style={{ fontSize: 12, lineHeight: 1.5, color: 'var(--mb-muted)' }}>{rubric.markingGuideNote}</p>
+      <p style={{ fontSize: 12, lineHeight: 1.5, color: 'var(--mb-muted)' }}>{studentNote(rubric.markingGuideNote)}</p>
     </div>
   );
 }

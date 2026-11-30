@@ -28,6 +28,7 @@ import {
 } from './frenchRubric';
 import { ClaimDirections, ClaimPart, ClaimRow, MarkStrip } from './ClaimRows';
 import './french-rubric.css';
+import { studentNote } from './studentNotes';
 
 /** A list marker on a lifted scheme line, for the fallback list only. */
 const MARKER = /^[•\-–−‑*∗➢]\s*/;
@@ -194,7 +195,7 @@ export default function FrenchRubricPanel({ card, scores, onScore }: {
     <p className="mb-french-eyebrow">SEC {rubricLanguage(card.subjectId)} marking scheme</p>
     <h3>{allocation ? 'Claim each answer you gave, as the scheme prices it.' : 'Assess your response'}</h3>
     {!guided && rubric.taskRequirements.length > 0 && <ul className="mb-french-requirements">
-      {rubric.taskRequirements.map((text, index) => <li key={index}>{text}</li>)}
+      {rubric.taskRequirements.map((text, index) => <li key={index}>{studentNote(text)}</li>)}
     </ul>}
     {allocation && <FrenchAnswerRows allocation={allocation} scores={scores} onScore={onScore} />}
     {!allocation && rubric.answerGuide && <section className="mb-french-answer-guide" aria-label="Accepted answers and partial credit">
@@ -268,15 +269,15 @@ export default function FrenchRubricPanel({ card, scores, onScore }: {
     })}
     {guided && rubric.taskRequirements.length > 0 && <details className="mb-french-rules">
       <summary>Scheme rules for this section</summary>
-      <ul>{rubric.taskRequirements.map((text, index) => <li key={index}>{text}</li>)}</ul>
+      <ul>{rubric.taskRequirements.map((text, index) => <li key={index}>{studentNote(text)}</li>)}</ul>
     </details>}
     <div className="mb-french-total"><span>Your placement</span><strong>{frenchMarks(card, scores)} / {card.totalMarks}</strong></div>
-    {rubric.markingGuideNote && <p className="mb-french-note">{rubric.markingGuideNote}</p>}
+    {studentNote(rubric.markingGuideNote) && <p className="mb-french-note">{studentNote(rubric.markingGuideNote)}</p>}
     {rubric.practiceNotes && rubric.practiceNotes.length > 0 &&
       <section className="mb-french-practice" aria-label="NextStepUni practice notes">
         <p className="mb-french-eyebrow">NextStepUni practice notes</p>
         <p className="mb-french-practice-source">Our guidance for using this card. Not part of the SEC marking scheme.</p>
-        <ul>{rubric.practiceNotes.map((text, index) => <li key={index}>{text}</li>)}</ul>
+        <ul>{rubric.practiceNotes.map((text, index) => <li key={index}>{studentNote(text)}</li>)}</ul>
       </section>}
   </div>;
 }

@@ -34,6 +34,7 @@ import {
   type ReligiousEducationScores,
 } from './religiousEducationScoring';
 import './religious-education-rubric.css';
+import { studentNote } from './studentNotes';
 
 export type { ReligiousEducationScoreId };
 
@@ -196,7 +197,7 @@ const ReligiousEducationRubricPanel: React.FC<{
       <div className="mb-re-total" aria-live="polite">
         <span>Your placement</span><strong>{religiousEducationMarks(card, scores)} / {card.totalMarks}</strong>
       </div>
-      <p className="mb-re-note">{rubric.markingGuideNote}</p>
+      <p className="mb-re-note">{studentNote(rubric.markingGuideNote)}</p>
       <SourceMaterialReader
         subjectId={card.subjectId}
         year={card.year}

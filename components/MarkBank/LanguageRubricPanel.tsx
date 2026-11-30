@@ -3,6 +3,7 @@ import type { LanguageWritingRubric, LanguageWritingCriterion, LanguagePointsRub
 import { ClaimRow, MarkStrip } from './ClaimRows';
 import { languageMarks, languagePointsAllocation, languageScoreId, languageLengthId, languageFlagId, languageGroupId, languageRowId, languageCriterionPlacement, languageCriterionValue, languageAlternativeConflicts, languageAllocationMaximum, languageCategoryCompensation, languageOtherLanguageId, languageCreditAriaLabel, languageCreditCondition, type LanguageScoreId, type LanguageScores, type LanguageScoringContext } from './languageScoring';
 import './language-rubric.css';
+import { studentNote } from './studentNotes';
 
 export default function LanguageRubricPanel({ card, scores, onScore }: {
   card: SecRubricCard & { rubric: LanguageWritingRubric | LanguagePointsRubric };
@@ -78,7 +79,7 @@ export default function LanguageRubricPanel({ card, scores, onScore }: {
   </label>;
   return <div className="mb-language-rubric">
     <h3>Assess your response</h3>
-    <ul>{rubric.taskRequirements.map((text, index) => <li key={index}>{text}</li>)}</ul>
+    <ul>{rubric.taskRequirements.map((text, index) => <li key={index}>{studentNote(text)}</li>)}</ul>
     {lengths.map(unit => <label className="mb-language-length" key={unit}>
       Response length ({unit})
       <input type="number" min="0" step="1" value={(scores[languageLengthId(unit)] ?? -1) < 0 ? '' : scores[languageLengthId(unit)]}
@@ -155,7 +156,7 @@ export default function LanguageRubricPanel({ card, scores, onScore }: {
       })}
     </>}
     <div className="mb-language-total"><span>Your placement</span><strong>{languageMarks(card, scores)} / {card.totalMarks}</strong></div>
-    <p>{rubric.markingGuideNote}</p>
+    <p>{studentNote(rubric.markingGuideNote)}</p>
     {card.answerLanguageRule && <p>{card.answerLanguageRule.sourceText}</p>}
   </div>;
 }

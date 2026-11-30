@@ -83,6 +83,7 @@ import { anyNHeading, marksWord, menuLabel, unclaimedName, uniformSplit } from '
 import RouteHeading from './RouteHeading';
 import FigureZoom from './FigureZoom';
 import { cardRoutes, routeDisplayOrder, routeHeadAt, routeSelection } from './routes';
+import { studentNote, studentRow, studentRows, studentText } from './studentNotes';
 import WaysInPanel, {
   WaysInAttemptReview,
   emptyWaysInWork,
@@ -1325,7 +1326,7 @@ const PclmRubricPanel: React.FC<{
                     }} />
                   ) : null}
                 </span>
-                <span>{requirement}</span>
+                <span>{studentText(requirement)}</span>
               </button>
             );
           })}
@@ -1684,7 +1685,7 @@ const IrishRubricPanel: React.FC<{
                     borderBottom: '2px solid currentColor', transform: 'rotate(45deg) translate(-1px, -1px)',
                   }} /> : null}
                 </span>
-                <span>{requirement}</span>
+                <span>{studentText(requirement)}</span>
               </button>
             );
           })}
@@ -1758,14 +1759,14 @@ const IrishRubricPanel: React.FC<{
         </div>
       </div>
 
-      <aside style={{ marginTop: 12, padding: '12px', borderRadius: 11, background: 'var(--mb-raised)', border: `1px solid ${MUTED_BORDER}` }}>
+      {studentNote(rubric.markingGuideNote) && <aside style={{ marginTop: 12, padding: '12px', borderRadius: 11, background: 'var(--mb-raised)', border: `1px solid ${MUTED_BORDER}` }}>
         <strong style={{ display: 'block', font: `700 10px/1.4 ${SANS}`, letterSpacing: '.08em', textTransform: 'uppercase', color: INK_2 }}>
           How to use this guide
         </strong>
         <p style={{ margin: '5px 0 0', font: `400 11.5px/1.5 ${SANS}`, color: MUTED }}>
-          {rubric.markingGuideNote}
+          {studentNote(rubric.markingGuideNote)}
         </p>
-      </aside>
+      </aside>}
     </div>
   );
 };
@@ -1881,7 +1882,7 @@ const GeographyRubricPanel: React.FC<{
                       borderBottom: '2px solid currentColor', transform: 'rotate(45deg) translate(-1px, -1px)',
                     }} /> : null}
                   </span>
-                  <span>{requirement}</span>
+                  <span>{studentText(requirement)}</span>
                 </button>
               );
             })}
@@ -1967,14 +1968,14 @@ const GeographyRubricPanel: React.FC<{
         </strong>
       </div>
 
-      <aside style={{ marginTop: 12, padding: '12px', borderRadius: 11, background: 'var(--mb-raised)', border: `1px solid ${MUTED_BORDER}` }}>
+      {studentNote(rubric.markingGuideNote) && <aside style={{ marginTop: 12, padding: '12px', borderRadius: 11, background: 'var(--mb-raised)', border: `1px solid ${MUTED_BORDER}` }}>
         <strong style={{ display: 'block', font: `700 10px/1.4 ${SANS}`, letterSpacing: '.08em', textTransform: 'uppercase', color: INK_2 }}>
           How to use this guide
         </strong>
         <p style={{ margin: '5px 0 0', font: `400 11.5px/1.5 ${SANS}`, color: MUTED }}>
-          {rubric.markingGuideNote}
+          {studentNote(rubric.markingGuideNote)}
         </p>
-      </aside>
+      </aside>}
     </div>
   );
 };
@@ -3323,8 +3324,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                  Music stem keeps the paper's own line breaks. See stemText. */
               <p style={{ margin: '10px 0 0', font: `400 14.5px/1.6 ${SANS}`, color: INK_2, whiteSpace: 'pre-line' }}>
                 {stemKeepsPrintedBreaks(assessmentCard.subjectId)
-                  ? stemWithPrintedBreaks(assessmentCard.stem)
-                  : stemWithListBreaks(assessmentCard.stem)}
+                  ? stemWithPrintedBreaks(studentText(assessmentCard.stem))
+                  : stemWithListBreaks(studentText(assessmentCard.stem))}
               </p>
             )}
 
@@ -3555,8 +3556,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                         This question cannot be scored here: there is no answer and no marking to check yours against.
                         {' '}On the paper it is worth {assessmentCard.totalMarks} marks.
                       </p>
-                      {isPointCard(assessmentCard) && assessmentCard.rows[0]?.contextNote && (
-                        <p style={{ margin: 0, font: `400 12px/1.5 ${SANS}`, color: MUTED }}>{assessmentCard.rows[0].contextNote}</p>
+                      {isPointCard(assessmentCard) && studentNote(assessmentCard.rows[0]?.contextNote) && (
+                        <p style={{ margin: 0, font: `400 12px/1.5 ${SANS}`, color: MUTED }}>{studentNote(assessmentCard.rows[0].contextNote)}</p>
                       )}
                     </section>
                   ) : mathematicsCard ? (
@@ -3593,8 +3594,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                             </h3>
                           )}
                           {routeHead && <RouteHeading head={routeHead} taken={routeTaken} onSelectAll={claimRoute} />}
-                          {isNoticeRow(row, assessmentCard.rows) ? <SchemeNotice row={row} /> : <MarkRowView
-                            row={row} id={id} index={i}
+                          {isNoticeRow(row, assessmentCard.rows) ? <SchemeNotice row={studentRows(assessmentCard)[i]} /> : <MarkRowView
+                            row={studentRows(assessmentCard)[i]} id={id} index={i}
                             wholeResponse={wholeResponseAssessment}
                             keepLines={assessmentCard.subjectId === 'history'}
                             claim={claimOf(id)}
@@ -3627,7 +3628,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                         <div style={{ marginTop: 18, paddingTop: 12, borderTop: `1px solid ${HAIRLINE_2}` }}>
                           <h3 style={{ margin: '0 0 8px', font: `600 16px/1.4 ${SERIF}`, color: INK }}>Question bonus</h3>
                           <MarkRowView
-                            row={assessmentCard.questionBonus}
+                            row={studentRow(assessmentCard.questionBonus)}
                             id={assessmentCard.questionBonus.id}
                             index={assessmentCard.rows.length}
                             claim={claimOf(assessmentCard.questionBonus.id)}

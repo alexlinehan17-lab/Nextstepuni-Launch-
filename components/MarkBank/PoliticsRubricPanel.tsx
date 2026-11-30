@@ -22,6 +22,7 @@ import {
   politicsRowScoreId,
 } from './politicsScoring';
 import './politicsRubric.css';
+import { studentNote, studentText } from './studentNotes';
 
 export type PoliticsScoreId = `politics:${string}`;
 export type PoliticsScores = Partial<Record<PoliticsScoreId, number>>;
@@ -169,7 +170,7 @@ const PoliticsRubricPanel: React.FC<{
     <div className="mb-politics-rubric">
       <p className="mb-politics-eyebrow">SEC Politics and Society marking scheme</p>
       <h3>{allocation ? (claimable ? 'Claim your answers and place the rest on the scheme’s bands.' : 'Place your answer on the scheme’s bands.') : 'Compare your answer with the published criteria.'}</h3>
-      {rubric.taskRequirements.length > 0 && <p className="mb-politics-task">{rubric.taskRequirements.join(' · ')}</p>}
+      {rubric.taskRequirements.length > 0 && <p className="mb-politics-task">{rubric.taskRequirements.map(studentText).join(' · ')}</p>}
       {allocation ? (
         <StructuredPanel allocation={allocation} scores={scores} onScore={onScore} />
       ) : (
@@ -199,7 +200,7 @@ const PoliticsRubricPanel: React.FC<{
       <div className="mb-politics-total" aria-live="polite">
         <span>Your placement</span><strong>{politicsMarks(card, scores)} / {card.totalMarks}</strong>
       </div>
-      <p className="mb-politics-note">{rubric.markingGuideNote}</p>
+      <p className="mb-politics-note">{studentNote(rubric.markingGuideNote)}</p>
       <SourceMaterialReader
         subjectId={card.subjectId}
         year={card.year}

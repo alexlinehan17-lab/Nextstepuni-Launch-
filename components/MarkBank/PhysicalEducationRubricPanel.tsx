@@ -24,6 +24,7 @@ import {
   type PhysicalEducationScores,
 } from './physicalEducationScoring';
 import './physical-education-rubric.css';
+import { studentNote } from './studentNotes';
 
 interface Props {
   card: SecRubricCard & { rubric: PhysicalEducationRubric };
@@ -40,7 +41,7 @@ const CriterionBody: React.FC<{ criterion: Criterion; scores: PhysicalEducationS
   if (!allocation) {
     return (
       <>
-        {criterion.guidance.map((text, index) => <p key={index} className="mb-pe-guidance">{text}</p>)}
+        {criterion.guidance.map((text, index) => <p key={index} className="mb-pe-guidance">{studentNote(text)}</p>)}
         <MarkStrip label={criterion.label} marks={criterion.permittedMarks} selected={criterion.permittedMarks.includes(placed) ? placed : 0} onSelect={mark => onScore(id, mark)} />
       </>
     );
@@ -97,7 +98,7 @@ export default function PhysicalEducationRubricPanel({ card, scores, onScore }: 
         year={card.year}
         paperFileid={schemeFileid}
       />}
-      {rubric.taskRequirements.map((requirement, index) => <p key={index} className="mb-pe-requirement">{requirement}</p>)}
+      {rubric.taskRequirements.map((requirement, index) => <p key={index} className="mb-pe-requirement">{studentNote(requirement)}</p>)}
       {rubric.criteria.map(criterion => (
         <section className="mb-pe-criterion" key={criterion.id} aria-label={criterion.label}>
           <div className="mb-pe-criterion-title">
@@ -108,7 +109,7 @@ export default function PhysicalEducationRubricPanel({ card, scores, onScore }: 
         </section>
       ))}
       <div className="mb-pe-total"><span>Your placement</span><strong>{physicalEducationMarks(card, scores)} / {card.totalMarks}</strong></div>
-      <p className="mb-pe-note">{rubric.markingGuideNote}</p>
+      <p className="mb-pe-note">{studentNote(rubric.markingGuideNote)}</p>
     </div>
   );
 }
