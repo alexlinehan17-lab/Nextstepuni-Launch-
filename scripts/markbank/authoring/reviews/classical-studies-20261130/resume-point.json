@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:59:47.165726+00:00",
+  "updatedAt": "2026-11-30T17:13:21.593931+00:00",
   "goalStatus": "Work resumed by Alex; goal controller still reports blocked and must not be claimed active without confirmation.",
   "subject": {
     "branch": "codex/classical-studies-20261130",
@@ -130,7 +130,16 @@
         "record": "2019-ol/reading.json",
         "manualReadingHead": "7b569fc43518ef3e11611b4e482b29a74c08f053",
         "manualReadingPushed": true,
-        "commit": "Comparison/integrity completed in this sitting verification commit; exact pushed head is recorded in the plans checkpoint."
+        "commit": "Comparison/integrity completed in this sitting verification commit; exact pushed head is recorded in the plans checkpoint.",
+        "head": "69023b4b4ca85b90881daed6e9def4d7184c1886",
+        "pushed": true
+      },
+      {
+        "year": 2018,
+        "level": "hl",
+        "asks": 93,
+        "record": "2018-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push."
       }
     ],
     "newCards": 0,
@@ -141,13 +150,13 @@
     "questionPapersLocal": 33,
     "schemesLocal": 33,
     "missingIllustrations": 0,
-    "next": "Read/count 2018 Higher, then remaining available papers before authoring. Fifteen readings / 1069 asks, 18 unread. Independent boundary/source-conflict review and current archive verification remain. Alex offered logged-in Studyclix and existing Paper Trail sources on 30 November.",
-    "head": "f5425603a78f6583e9ff199a29ffb49fc613ca5e",
-    "asksCountedSoFar": 1069,
+    "next": "Read/count 2018 Ordinary, then remaining available papers before authoring. Sixteen readings / 1162 asks, 17 unread. Independent boundary/source-conflict review and current archive verification remain. Logged-in Studyclix and existing Paper Trail sources are available for gaps.",
+    "head": "69023b4b4ca85b90881daed6e9def4d7184c1886",
+    "asksCountedSoFar": 1162,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
-    "prHeadAtRecord": "f5425603a78f6583e9ff199a29ffb49fc613ca5e",
-    "papersStillUnread": 18,
+    "prHeadAtRecord": "69023b4b4ca85b90881daed6e9def4d7184c1886",
+    "papersStillUnread": 17,
     "hostedSourceRecovery": "hosted-source-recovery.json"
   },
   "applicationDataChanged": false,

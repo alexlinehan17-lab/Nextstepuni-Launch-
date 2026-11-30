@@ -195,3 +195,23 @@ all fourteen earlier ledgers and application/shared-reader bytes are unchanged.
 Next: 2018 Higher. The separate archive-access record is not evidence of any
 paper's publication or absence. Alex's logged-in Studyclix session and existing
 Paper Trail sources are available for missing source discovery.
+
+## 2018 Higher source reading
+
+`2018-hl/` records 93 first-reader asks across 78 printed parts. All marks and
+paper pages match the unchanged reader. Nine response boundaries add fifteen
+asks, including five theatre labels and five Trier labels. The two statue
+periods retain a shared ten, and the sculpture-development comparison retains
+a shared thirty. Both need independent boundary review, alongside the simile
+award mapping and the high/low-relief commentary kept together.
+
+The vase-origin point line prints ten beside five; the scheme apparently refers
+to a different Titus panel, reverses an agreement/disagreement argument, gives
+inconsistent Dido place names and broadens an Aeneid prompt to Odyssey. These
+source issues and two reader footer captures are preserved without rewriting
+the paper or scheme. All illustrated pages and the actual appendix are inspected.
+
+Current measurement: **1,162 asks from sixteen of 33 available papers**, **zero
+new cards**, **17 unread**. All 48 complete-reading PDF hashes and question totals
+pass. All fifteen earlier ledgers and application/shared-reader bytes are unchanged.
+Next: 2018 Ordinary, then the remaining source readings before authoring.
