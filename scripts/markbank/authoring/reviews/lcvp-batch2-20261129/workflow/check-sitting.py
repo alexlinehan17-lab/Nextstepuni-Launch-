@@ -36,9 +36,16 @@ def capture(name):
     run(name, ['node', '-e', js, str(scratch / (name + '.cjs')), str(OUT / (name + '.json'))])
     return read(OUT / (name + '.json'))
 
-before = capture('runtime-before')
-run('deck', ['node', 'scripts/markbank/build-deck.mjs', 'scripts/markbank/authored/lcvp.json'])
-after = capture('runtime-after')
+if len(sys.argv) == 4 and sys.argv[2] == '--resume':
+    initial = EVIDENCE / sys.argv[3]
+    assert initial.is_dir() and initial.parent == EVIDENCE
+    before, after = read(initial / 'runtime-before.json'), read(initial / 'runtime-after.json')
+    for name in ['runtime-before.json', 'runtime-after.json', 'deck.log.txt']:
+        shutil.copyfile(initial / name, OUT / name)
+else:
+    before = capture('runtime-before')
+    run('deck', ['node', 'scripts/markbank/build-deck.mjs', 'scripts/markbank/authored/lcvp.json'])
+    after = capture('runtime-after')
 old = {c['id']:c for c in before}
 new = {c['id']:c for c in after}
 assert len(new) == len(after) == len(before) + PREPARED['newCards']
@@ -46,10 +53,16 @@ assert all(new[cid] == c for cid, c in old.items()), 'An existing runtime card c
 patch = read(EVIDENCE / 'patch.json')
 assert set(new) - set(old) == set(patch['newIds'])
 binding = {b['cardId']:b for b in read(EVIDENCE / 'bindings.json')}
+empty_context_notes = []
 for authored in patch['after']:
     c = new[authored['id']]
     for field in ['id', 'subjectId', 'year', 'level', 'topicId', 'conceptId', 'questionRef', 'questionText', 'totalMarks', 'rows', 'tariffModel', 'sourceMaterial']:
-        assert c[field] == authored[field], (c['id'], field)
+        expected = authored[field]
+        if field == 'rows':
+            expected = [{k:v for k,v in row.items() if not (k == 'contextNote' and v == '')} for row in expected]
+            empty_context_notes.extend({'cardId':c['id'], 'rowId':row['id']}
+                for row in authored['rows'] if row.get('contextNote') == '')
+        assert c[field] == expected, (c['id'], field)
     for field in ['stem', 'videoMaterial', 'additionalSourceMaterials']:
         assert c.get(field, '') == authored.get(field, ''), (c['id'], field)
     assert c['paperFileid'] == 'LC462CLP000EV', (c['id'], c['paperFileid'])
@@ -108,6 +121,7 @@ result = dict(at=datetime.datetime.now(datetime.timezone.utc).isoformat(), base=
     sourceAsks=sitting['asks'], coveredAsks=sitting['covered'], newCards=PREPARED['newCards'],
     existingRuntimeCardsByteIdentical=len(before), allExistingIdsConceptsMarksPreserved=True,
     exactReviewedQuestionAnswerAndMarkFieldsPreserved=True, newFilings=PREPARED['newFilings'],
+    emptyOptionalContextNotesOmitted=empty_context_notes,
     sourceAskOpen=0, allNewCardsReachSameHeadingAtlasQuestion=True, otherSubjectFilesByteIdentical=True,
     sourceAskAudit=coverage['coveredAsks'], sourceAskTotal=coverage['sourceAsks'],
     remainingWholeSubjectSourceAsks=coverage['openAsks'],
