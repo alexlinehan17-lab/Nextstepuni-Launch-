@@ -1,6 +1,6 @@
 {
   "goalStarted": "2026-11-30T17:44:26Z",
-  "objective": "Complete all required Mark Bank audit fixes and verification using Claude\u2019s agreed design; continue across batch checkpoints.",
+  "objective": "Complete all required Mark Bank audit fixes and verification using Claude’s agreed design; continue across batch checkpoints.",
   "scope": {
     "originalIssues": 203,
     "distinctIssueExamples": 211,
@@ -17,7 +17,7 @@
     {
       "id": "original-issues",
       "status": "active",
-      "next": "Four original Mathematics issues and two Business issues have source/component evidence, with full visual acceptance still open. Continue reconciling all 203 issues against sources and subject PRs."
+      "next": "Four original Mathematics, three Applied Maths and two Business issues have source/component evidence, with full visual acceptance still open. Continue reconciling all 203 issues against sources and subject PRs."
     },
     {
       "id": "source-dependencies",

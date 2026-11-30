@@ -163,7 +163,7 @@
       "categories": [
         "S4"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "am-2021-hl-1-a-i",
@@ -172,8 +172,13 @@
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "applied-maths-original-issues.json",
+        "test/appliedMathsAuditSources.test.tsx",
+        "test/appliedMathsSteps.test.tsx",
+        "test/markBankSourceMaterialReader.test.tsx"
+      ],
+      "remaining": "Actual phone/laptop themes, crop zoom and vector glyph rendering remain open. No font-fault resolution is claimed from DOM tests. Separate paper-faithful i/j context PR #443 awaits coordinator integration."
     },
     {
       "id": "applied-maths-issue-2",
@@ -183,7 +188,7 @@
         "S3",
         "S12"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "am-2024-ol-7-vi",
@@ -192,8 +197,13 @@
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "applied-maths-original-issues.json",
+        "test/appliedMathsAuditSources.test.tsx",
+        "test/appliedMathsSteps.test.tsx",
+        "test/markBankSourceMaterialReader.test.tsx"
+      ],
+      "remaining": "Actual phone/laptop themes, crop zoom and vector glyph rendering remain open. No font-fault resolution is claimed from DOM tests. Separate paper-faithful i/j context PR #443 awaits coordinator integration."
     },
     {
       "id": "applied-maths-issue-3",
@@ -202,7 +212,7 @@
       "categories": [
         "O1"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "am-2019-ol-3-iii",
@@ -211,8 +221,13 @@
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "applied-maths-original-issues.json",
+        "test/appliedMathsAuditSources.test.tsx",
+        "test/appliedMathsSteps.test.tsx",
+        "test/markBankSourceMaterialReader.test.tsx"
+      ],
+      "remaining": "Actual phone/laptop themes, crop zoom and vector glyph rendering remain open. No font-fault resolution is claimed from DOM tests. Separate paper-faithful i/j context PR #443 awaits coordinator integration."
     },
     {
       "id": "construction-studies-issue-1",

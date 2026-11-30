@@ -1,0 +1,158 @@
+{
+  "scope": "Three examples behind the three original Applied Maths issues. Current original-print regions visually inspected, with source-reader component checks passed. No new runtime content repair or final device/font acceptance is claimed.",
+  "cards": [
+    {
+      "cardId": "am-2021-hl-1-a-i",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "source": "paper-trail-corpus/exampapers/2021/LC020ALP000EV.pdf",
+          "sha256": "cc6c64b6286a212f4060478ffe54e6dae9d8d26663d11a03a28839e83e17b1df",
+          "visuallyReadRegions": [
+            [
+              2,
+              [
+                0.05,
+                0.061,
+                0.96,
+                0.35
+              ]
+            ]
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/markingschemes/2021/LC020ALP000EV.pdf",
+          "sha256": "1b75cf75dcb011cc688e9dc80690ceee8d6fe64a662d082601949df23d7a7ca0",
+          "visuallyReadRegions": [
+            [
+              4,
+              [
+                0.05,
+                0.204,
+                0.96,
+                0.431
+              ]
+            ]
+          ]
+        }
+      ],
+      "finding": "The question reader’s exact bound region contains the building, downward launch, first half in 1.2 seconds and remaining half in 0.8 seconds. The bare ask can be answered using this in-card reader before reveal. The scheme region contains all three five-mark steps ending h=47.04. No source context is absent from the current reader.",
+      "runtimeContentChange": false,
+      "remaining": "Verify actual phone and laptop themes, crop zoom and vector glyph rendering inside Claude’s agreed frame."
+    },
+    {
+      "cardId": "am-2024-ol-7-vi",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "source": "paper-trail-corpus/exampapers/2024/LC020GLP000EV.pdf",
+          "sha256": "aee7ec318f290818393f0a7adc4b7487682f41f631e6ec25ed565fa514724761",
+          "visuallyReadRegions": [
+            [
+              24,
+              [
+                0.05,
+                0.06,
+                0.97,
+                0.915
+              ]
+            ],
+            [
+              26,
+              [
+                0.05,
+                0.06,
+                0.97,
+                0.915
+              ]
+            ]
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/markingschemes/2024/LC020GLP000EV.pdf",
+          "sha256": "b649b56b4ade9968d6675392db74a18e09a19a927be3417c3150355364092cd9",
+          "visuallyReadRegions": [
+            [
+              12,
+              [
+                0.05,
+                0.515,
+                0.96,
+                0.575
+              ]
+            ]
+          ]
+        }
+      ],
+      "finding": "The bound question pages contain the complete sphere setup and requested part (vi). The scheme crop contains the entire five-mark answer: equal in magnitude and opposite in direction. Its fitted phone appearance needs visual checking, but the original worked-solution reader exposes the same content with zoom. The allocation remains 0/2/5.",
+      "runtimeContentChange": false,
+      "remaining": "Verify actual phone and laptop themes, crop zoom and vector glyph rendering inside Claude’s agreed frame."
+    },
+    {
+      "cardId": "am-2019-ol-3-iii",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "source": "paper-trail-corpus/exampapers/2019/LC020GLP000EV.pdf",
+          "sha256": "51a2550ac5d725bb2f50f0ef744fdfddba991171a3496d0b32729d1d2049b2ca",
+          "visuallyReadRegions": [
+            [
+              3,
+              [
+                0.05,
+                0.056,
+                0.96,
+                0.461
+              ]
+            ]
+          ]
+        },
+        {
+          "source": "paper-trail-corpus/markingschemes/2019/LC020GLP000EV.pdf",
+          "sha256": "98dc3da1f1214bfabddd3c08f263eb364c2b00b46e98a48e03b5bccb09a9902f",
+          "visuallyReadRegions": [
+            [
+              6,
+              [
+                0.05,
+                0.7,
+                0.96,
+                0.751
+              ]
+            ],
+            [
+              7,
+              [
+                0.05,
+                0.078,
+                0.96,
+                0.13
+              ]
+            ]
+          ]
+        }
+      ],
+      "finding": "The original question region retains the projectile diagram, initial speed, angle, Q at the highest point and the i/j vector arrows. The two scheme regions retain t=8 and displacement 144i+320j, each at five marks. Current typed wording contains the combining arrows rather than replacement characters. Font rendering remains a browser check, so no font-fault resolution is claimed.",
+      "runtimeContentChange": false,
+      "remaining": "Verify actual phone and laptop themes, crop zoom and vector glyph rendering inside Claude’s agreed frame."
+    }
+  ],
+  "relatedPR": {
+    "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/443",
+    "statusAtReview": "OPEN",
+    "head": "3a3313d425c1a2f80625d8b827b4828a758295b8",
+    "scope": "447 paper-faithful i/j context sentences; coordinator integration remains separate from the current printed-source checks."
+  },
+  "componentChecks": {
+    "files": 3,
+    "passed": 11,
+    "testFiles": [
+      "test/appliedMathsAuditSources.test.tsx",
+      "test/appliedMathsSteps.test.tsx",
+      "test/markBankSourceMaterialReader.test.tsx"
+    ],
+    "typecheck": "passed",
+    "changedFileLint": "passed_no_warnings",
+    "limit": "DOM/component checks with PDF canvas mocked. Exact original source regions were separately rendered and visually read. Font/device acceptance remains open."
+  }
+}

@@ -404,6 +404,17 @@
       "testTypecheck": "passed",
       "changedFileLint": "passed_no_warnings",
       "visualReview": "Original source pages and existing image assets independently read. Actual phone/laptop themes, enlargement and full-app acceptance remain open."
+    },
+    "appliedMathematicsOriginalIssues": {
+      "issues": 3,
+      "uniqueCards": 3,
+      "runtimeContentChanges": 0,
+      "evidence": "applied-maths-original-issues.json",
+      "componentTests": 11,
+      "testFiles": 3,
+      "testTypecheck": "passed",
+      "changedFileLint": "passed_no_warnings",
+      "visualReview": "Exact bound original question and solution regions independently rendered and visually read. Actual phone/laptop themes, reader zoom and vector glyph rendering remain open."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",
