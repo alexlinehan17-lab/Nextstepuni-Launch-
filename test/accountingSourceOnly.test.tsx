@@ -30,14 +30,14 @@ describe('Accounting original-source fallback', () => {
     const originalScope = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
     expect(originalScope).toHaveLength(130);
     const repaired = reconstructed.map(item => item.cardId);
-    expect(repaired).toHaveLength(8);
+    expect(repaired).toHaveLength(11);
     const remainingOriginal = originalScope.filter(id => !repaired.includes(id));
-    expect(remainingOriginal).toHaveLength(122);
+    expect(remainingOriginal).toHaveLength(119);
     const reviewedAdditional = additionalSourceReviews.cards.map(card => card.cardId);
     expect(reviewedAdditional).toHaveLength(11);
     expect(reviewedAdditional.some(id => originalScope.includes(id))).toBe(false);
     const expected = [...remainingOriginal, ...reviewedAdditional].sort();
-    expect(expected).toHaveLength(133);
+    expect(expected).toHaveLength(130);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
     expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
@@ -107,6 +107,56 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1.5 of 4 marks claimed/)).toBeInTheDocument();
     fireEvent.click(loan);
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
+  });
+
+  it('restores all four published-account notes without claiming the unrelated task or inventing cell prices', () => {
+    const card = byId('acc-2014-hl-q3(a)-notes');
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(card.rubric.rows!.map(row => [row.id, row.marks])).toEqual([
+      ['r3', 4], ['r4', 2], ['financial-fixed-assets', 2], ['tangible-fixed-assets', 7],
+    ]);
+    expect(card.rubric.rows![0].text).toMatch(/lower of cost and net realisable value\.$/);
+    expect(card.rubric.rows![2].text).toContain('280,000; 280,000');
+    expect(card.rubric.rows![2].text).toContain('€60,000.');
+    expect(card.rubric.allocationNote).toContain('correct arithmetic 320,000');
+    expect(card.rubric.rows![3].text).toMatch(/900,000; 167,000; 1,067,000\.$/);
+    expect(card.rubric.rows!.every(row => row.page === 10 && row.block)).toBe(true);
+    expect(card.rubric.rows!.some(row => /Exceptional Item|Dep\. Vehicles/.test(row.text))).toBe(false);
+    expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1, [accountingRowScoreId('r2')]: 1 })).toBe(0);
+    expect(rubricMarks(card, { [accountingRowScoreId('financial-fixed-assets')]: 1, [accountingRowScoreId('tangible-fixed-assets')]: 1 })).toBe(9);
+  });
+
+  it('keeps complete 2014 loan advice and the two independently priced ratio definitions', () => {
+    const advice = byId('acc-2014-hl-q5(b)');
+    expect(advice.rubric.rows!.map(row => row.marks)).toEqual([6, 6, 6, 6, 5, 5, 4, 2]);
+    expect(advice.rubric.rows![0].text).toMatch(/only 8\.21%\.$/);
+    expect(advice.rubric.rows![1].text).toMatch(/€31,500$/);
+    expect(advice.rubric.rows![2].text).toMatch(/€350,000 is given\.$/);
+    expect(advice.rubric.rows![5].text).toMatch(/demand is\/will be greater than supply\.$/);
+    const definitions = byId('acc-2014-hl-q5(c)');
+    expect(definitions.rubric.rows!.map(row => [row.id, row.marks])).toEqual([['liquidity', 5], ['solvency', 5]]);
+    expect(definitions.rubric.rows![0].text).toMatch(/^Liquidity measures.*cash and debtors\.$/);
+    expect(definitions.rubric.rows![1].text).toMatch(/^Solvency is the ability.*total assets are good guides\.$/);
+    expect(rubricMarks(definitions, { [accountingRowScoreId('r1')]: 1, [accountingRowScoreId('r2')]: 1 })).toBe(0);
+    expect(rubricMarks(definitions, { [accountingRowScoreId('liquidity')]: 1 })).toBe(5);
+  });
+
+  it('ends the 2014 whole-task answers at the source boundary and retains their unsplit awards', () => {
+    const cases = [
+      ['2(b)(ii)', 'as well as the published accounts.', 3],
+      ['3(b)(i)', 'share holdings and dealings during the year.', 3],
+      ['6(e)', 'Its return on capital employed is 17.1%.', 6],
+    ] as const;
+    for (const [part, ending, marks] of cases) {
+      const card = byId(`acc-2014-hl-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows![0].text.endsWith(ending)).toBe(true);
+      expect(card.rubric.rows![0].text).not.toContain('Workings');
+      expect(card.rubric.rows![0].text).not.toContain('Exceptional Item');
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(card.rubric.rows![0].marks).toBe(marks);
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    }
   });
 
   it('keeps both loan-advice alternatives within the one published five-mark allocation', () => {

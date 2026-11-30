@@ -3162,5 +3162,427 @@
         }
       ]
     }
+  },
+  {
+    "cardId": "acc-2014-hl-q2(b)(ii)",
+    "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+    "sourceSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+    "paperSource": "paper-trail-corpus/exampapers/2014/LC032ALP000EV.pdf",
+    "paperSha256": "d97085be7186b19cdd47f80fdc53b8b1f9cdee5560164f693dae47404b678b06",
+    "paperPages": [
+      3
+    ],
+    "reviewedPages": [
+      8
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all five obligations, including the complete annual-report sentence. Stop before the separate cash-flow workings. The paper requests three obligations and the scheme prices the task at three without per-example prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(ii) Accounting Obligations of a large public company Provide a full set of accounts, balance sheet and a cash flow statement to shareholders at AGM File/register a full set of accounts and balance sheet with the registrar of companies Provide explanatory notes to these accounts Must have its accounts audited They must also present an annual report to the company shareholders at its AGM. This repo",
+          "marks": 3,
+          "page": 8
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Accounting Obligations of a large public company Provide a full set of accounts, balance sheet and a cash flow statement to shareholders at AGM File/register a full set of accounts and balance sheet with the registrar of companies Provide explanatory notes to these accounts Must have its accounts audited They must also present an annual report to the company shareholders at its AGM. This report should include a director’s report, an auditor’s report as well as the published accounts.",
+          "marks": 3,
+          "page": 8,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2014-hl-q3(b)(i)",
+    "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+    "sourceSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+    "paperSource": "paper-trail-corpus/exampapers/2014/LC032ALP000EV.pdf",
+    "paperSha256": "d97085be7186b19cdd47f80fdc53b8b1f9cdee5560164f693dae47404b678b06",
+    "paperPages": [
+      4
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all twelve permitted directors-report items through share holdings and dealings. Stop before the separately priced Exceptional Item task. Keep the whole three-mark allocation.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "grid",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) A Director’s Report must include the following: • The amount to be transferred to reserves. • A report of any changes in the nature of the company’s business during the year. A fair review of the development of the business of the company during the year and of the position at the end of the year. • The principal activities of the company and any changes therein. • Details of any important eve",
+          "marks": 3,
+          "page": 9
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "A Director’s Report must include the following:  The amount to be transferred to reserves.  A report of any changes in the nature of the company’s business during the year.  A fair review of the development of the business of the company during the year and of the position at the end of the year.  The principal activities of the company and any changes therein.  Details of any important events affecting the company since the end of the year.  Any likely future developments in the business.  An indication of activities in the field of research and development.  Significant changes in fixed assets.  Details of own shares purchased.  A list of the company’s subsidiaries and affiliates.  Evaluation of company’s compliance with its safety statement.  Details of directors’ share holdings and dealings during the year.",
+          "marks": 3,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2014-hl-q6(e)",
+    "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+    "sourceSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+    "paperSource": "paper-trail-corpus/exampapers/2014/LC032ALP000EV.pdf",
+    "paperSha256": "d97085be7186b19cdd47f80fdc53b8b1f9cdee5560164f693dae47404b678b06",
+    "paperPages": [
+      7
+    ],
+    "reviewedPages": [
+      15
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the complete argument against the fee increase through the surplus and 17.1% ROCE. Stop before Workings. The six-mark whole-task allocation is explicit, so remove the false inferred flag.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(e) The Centre is profitable and is generating enough cash to clear the overdraft without taking any remedial action that could have negative effects on profitability. The proposed increase of 15% in clients’ fees would raise only €49,620 based on this year’s figures. This is only one third of the overdraft of €135,000 and so would not be adequate. This increase in fees could however cause a drop ",
+          "marks": 6,
+          "page": 15,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "The Centre is profitable and is generating enough cash to clear the overdraft without taking any remedial action that could have negative effects on profitability. The proposed increase of 15% in clients’ fees would raise only €49,620 based on this year’s figures. This is only one third of the overdraft of €135,000 and so would not be adequate. This increase in fees could however cause a drop in membership with loss of income. Based on this year’s figures the overdraft will have been cleared by the end of next year without taking any remedial action now. The Centre this year has repaid a loan of €50,000 plus interest €6,000 and had capital expenditure of €295,000 (Equipment €15,000, Extension €230,000, Vehicles €50,000). This is all non-recurring expenditure. The Centre had a surplus of €157,040 this year and is clearly being run profitably and will continue to be profitable. Its return on capital employed is 17.1%.",
+          "marks": 6,
+          "page": 15,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2014-hl-q5(b)",
+    "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+    "sourceSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+    "paperSource": "paper-trail-corpus/exampapers/2014/LC032ALP000EV.pdf",
+    "paperSha256": "d97085be7186b19cdd47f80fdc53b8b1f9cdee5560164f693dae47404b678b06",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      13
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all eight complete loan-advice blocks and preserve their original row IDs and prices: 6/6/6/6/5/5/4/2. Keep the gearing interest-cover sentences and the sector long-term-demand sentence, as well as the complete profitability and dividend paragraphs.",
+    "kind": "complete-priced-blocks",
+    "assessmentMode": "rows",
+    "preservedRowIds": [
+      "r1",
+      "r2",
+      "r3",
+      "r4",
+      "r5",
+      "r6",
+      "r7",
+      "r8"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Profitability",
+          "marks": 6,
+          "page": 13
+        },
+        {
+          "id": "r2",
+          "text": "Liquidity The acid test of 0.45:1 is very poor. It has worsened from 0.90:1 in 2012. Shannon plc has a serious liquidity problem. It has only 45c of liquid assets available for each €1 owed in the short term. The liquidity problem will worsen if the loan is granted. The company will have difficulty in making interest repayments if the current trend continues. Annual interest on loan would be €31,5",
+          "marks": 6,
+          "page": 13
+        },
+        {
+          "id": "r3",
+          "text": "Gearing The company is just above the neutral gearing point at 50.5% [1.02 to 1] and now can be termed highly geared. This gearing has become less favourable after rising from 48% to 50.5%. The gearing will get worse if a loan of €350,000 is given. The gearing with the loan would rise to 65.67% [1.91 to 1].",
+          "marks": 6,
+          "page": 13
+        },
+        {
+          "id": "r4",
+          "text": "Security The fixed assets are valued at cost €790,000 but one should question the depreciation policy to ascertain the real value of the tangible assets. One should also question the value of the intangible assets. The",
+          "marks": 6,
+          "page": 13
+        },
+        {
+          "id": "r5",
+          "text": "Dividend Cover/Policy",
+          "marks": 5,
+          "page": 13
+        },
+        {
+          "id": "r6",
+          "text": "Sector Shannon plc is in the Construction Industry. There is grave concern about the industry in the current economic climate and prospects are not encouraging in the medium term. Property developers are finding it hard to sell properties and this has a knock on effect on the building industry and building has almost come to a standstill. In the short term prospects are not good due to lack of fin",
+          "marks": 5,
+          "page": 13
+        },
+        {
+          "id": "r7",
+          "text": "Purpose of Loan The loan is required for future expansion. This expansion should be more specific. It is questionable whether Shannon plc could generate extra income to service the loan.",
+          "marks": 4,
+          "page": 13
+        },
+        {
+          "id": "r8",
+          "text": "Conclusion The bank manager should not grant the loan based on the above figures. The company has a falling profit and a serious liquidity problem. The company is highly geared making it vulnerable to outside investors. It has a very generous dividend policy and not enough profits are being retained in the business.",
+          "marks": 2,
+          "page": 13
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Profitability The company is profitable but less profitable in 2013 than in 2012. The ROCE has disimproved from 10.1% to 8.21%. This is less than the interest of 9% to be charged on the loan. The manager would have to question why the company would borrow at 9% if the ROCE in the company was only 8.21%.",
+          "marks": 6,
+          "page": 13,
+          "block": true
+        },
+        {
+          "id": "r2",
+          "text": "Liquidity The acid test of 0.45:1 is very poor. It has worsened from 0.90:1 in 2012. Shannon plc has a serious liquidity problem. It has only 45c of liquid assets available for each €1 owed in the short term. The liquidity problem will worsen if the loan is granted. The company will have difficulty in making interest repayments if the current trend continues. Annual interest on loan would be €31,500",
+          "marks": 6,
+          "page": 13,
+          "block": true
+        },
+        {
+          "id": "r3",
+          "text": "Gearing The company is just above the neutral gearing point at 50.5% [1.02 to 1] and now can be termed highly geared. This gearing has become less favourable after rising from 48% to 50.5%. The gearing will get worse if a loan of €350,000 is given. The gearing with the loan would rise to 65.67% [1.91 to 1]. The interest cover has disimproved from 4 times to 3.61 times. This cover will get much worse if a loan of €350,000 is given.",
+          "marks": 6,
+          "page": 13,
+          "block": true
+        },
+        {
+          "id": "r4",
+          "text": "Security The fixed assets are valued at cost €790,000 but one should question the depreciation policy to ascertain the real value of the tangible assets. One should also question the value of the intangible assets. The investments have a market value of €200,000 but cost €210,000. Already, €300,000 is committed to securing the debentures. The balance sheet value of tangible fixed assets is €480,000 leaving €180,000 after security committed to debentures. The security is not adequate.",
+          "marks": 6,
+          "page": 13,
+          "block": true
+        },
+        {
+          "id": "r5",
+          "text": "Dividend Cover/Policy The dividend cover is 1.2 times. This has worsened from 1.25 times in 2012. The dividend cover is low and will get worse. Not enough of the company’s earnings are being retained. This would jeopardise repayment of the loan.",
+          "marks": 5,
+          "page": 13,
+          "block": true
+        },
+        {
+          "id": "r6",
+          "text": "Sector Shannon plc is in the Construction Industry. There is grave concern about the industry in the current economic climate and prospects are not encouraging in the medium term. Property developers are finding it hard to sell properties and this has a knock on effect on the building industry and building has almost come to a standstill. In the short term prospects are not good due to lack of finance Long term prospects are better as demand is/will be greater than supply.",
+          "marks": 5,
+          "page": 13,
+          "block": true
+        },
+        {
+          "id": "r7",
+          "text": "Purpose of Loan The loan is required for future expansion. This expansion should be more specific. It is questionable whether Shannon plc could generate extra income to service the loan.",
+          "marks": 4,
+          "page": 13,
+          "block": true
+        },
+        {
+          "id": "r8",
+          "text": "Conclusion The bank manager should not grant the loan based on the above figures. The company has a falling profit and a serious liquidity problem. The company is highly geared making it vulnerable to outside investors. It has a very generous dividend policy and not enough profits are being retained in the business.",
+          "marks": 2,
+          "page": 13,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2014-hl-q5(c)",
+    "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+    "sourceSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+    "paperSource": "paper-trail-corpus/exampapers/2014/LC032ALP000EV.pdf",
+    "paperSha256": "d97085be7186b19cdd47f80fdc53b8b1f9cdee5560164f693dae47404b678b06",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      13
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the two complete definitions and their relevant ratios at five marks each. Retire the conflated r1 and tail-only r2 saved claims; use separate stable liquidity and solvency identities.",
+    "kind": "complete-priced-blocks",
+    "assessmentMode": "rows",
+    "preservedRowIds": [],
+    "retiredRowIds": [
+      "r1",
+      "r2"
+    ],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "ratio is a good indicator of liquidity as it includes only liquid assets i.e. cash and debtors. Solvency is the ability of a company to pay all of its debts as they fall due for payment (long term). Solvency is the most important indicator of a business’s ability to survive in the long term. A business is solvent if its total assets exceed its outside liabilities. Debt to equity or total debt to t",
+          "marks": 5,
+          "page": 13
+        },
+        {
+          "id": "r2",
+          "text": "guides.",
+          "marks": 5,
+          "page": 13
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "liquidity",
+          "text": "Liquidity measures the ability of the company to pay its short term debts as they fall due. The acid test ratio is a good indicator of liquidity as it includes only liquid assets i.e. cash and debtors.",
+          "marks": 5,
+          "page": 13,
+          "block": true
+        },
+        {
+          "id": "solvency",
+          "text": "Solvency is the ability of a company to pay all of its debts as they fall due for payment (long term). Solvency is the most important indicator of a business’s ability to survive in the long term. A business is solvent if its total assets exceed its outside liabilities. Debt to equity or total debt to total assets are good guides.",
+          "marks": 5,
+          "page": 13,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2014-hl-q3(a)-notes",
+    "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+    "sourceSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+    "paperSource": "paper-trail-corpus/exampapers/2014/LC032ALP000EV.pdf",
+    "paperSha256": "d97085be7186b19cdd47f80fdc53b8b1f9cdee5560164f693dae47404b678b06",
+    "paperPages": [
+      4
+    ],
+    "reviewedPages": [
+      10
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Replace two wrong-task claims (vehicle-depreciation workings and Exceptional Item definition) with the actual financial and tangible asset notes. Preserve the valid policy and operating-profit claims. The four complete source blocks are 4/2/2/7, with no invented cell prices. Table transcription preserves the source column order and its printed 280,000 totals; the existing visible allocation note explains the arithmetic discrepancy (250,000 + 70,000 = 320,000).",
+    "kind": "complete-priced-blocks",
+    "assessmentMode": "rows",
+    "preservedRowIds": [
+      "r3",
+      "r4"
+    ],
+    "retiredRowIds": [
+      "r1",
+      "r2"
+    ],
+    "before": {
+      "how": "grid",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Dep. Vehicles 7.",
+          "marks": 3,
+          "page": 9,
+          "figure": "7."
+        },
+        {
+          "id": "r2",
+          "text": "(ii) Exceptional Item: This is a material item of significant size. It is a profit or loss that must be shown separately in the profit and loss account because of size. Example: Profit or loss on sale of fixed asset or large bad debt. Notes to the Accounts",
+          "marks": 6,
+          "page": 9
+        },
+        {
+          "id": "r3",
+          "text": "1. Accounting policy notes. Tangible Fixed Assets Buildings were re-valued at the end of 2013 and have been included in the accounts at their re- valued amount. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life as follows: Buildings 2% per annum straight line Delivery vans 20% of cost Stocks - Stocks are valued on ",
+          "marks": 4,
+          "page": 10
+        },
+        {
+          "id": "r4",
+          "text": "2. Operating Profit The operating profit is arrived at after charging: Depreciation on tangible fixed assets 63,000 Patent amortised 12,000 Directors remuneration 50,000 Auditors fees 15,000",
+          "marks": 2,
+          "page": 10
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r3",
+          "text": "Accounting policy notes. Tangible Fixed Assets Buildings were re-valued at the end of 2013 and have been included in the accounts at their re- valued amount. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life as follows: Buildings 2% per annum straight line Delivery vans 20% of cost Stocks - Stocks are valued on a first in first out basis at the lower of cost and net realisable value.",
+          "marks": 4,
+          "page": 10,
+          "block": true
+        },
+        {
+          "id": "r4",
+          "text": "Operating Profit The operating profit is arrived at after charging: Depreciation on tangible fixed assets 63,000 Patent amortised 12,000 Directors remuneration 50,000 Auditors fees 15,000",
+          "marks": 2,
+          "page": 10,
+          "block": true
+        },
+        {
+          "id": "financial-fixed-assets",
+          "text": "Financial Fixed Assets. 1/1/2013; 31/12/2013. Quoted investments: 250,000; 250,000. Unquoted Investments: 70,000; 70,000. 280,000; 280,000. The market value of the quoted investments on 31/12/2013 was €110,000. The director’s valuation of the unquoted investments on 31/12/2013 was €60,000.",
+          "marks": 2,
+          "page": 10,
+          "block": true
+        },
+        {
+          "id": "tangible-fixed-assets",
+          "text": "Tangible Fixed Assets. Land & Buildings; Vehicles cost; Total. Assets. Value 1/1/2013: 860,000; 240,000; 1,100,000. Disposal: (110,000); ----; (110,000). Revaluation surplus: 150,000; ----; 150,000. Value at 31/12/2013: 900,000; 240,000; 1,140,000. Depreciation. Balance 1/1/2013: 81,000; 25,000; 106,000. Depreciation charge for the year: 15,000; 48,000; 63,000. 96,000; 73,000; 169,000. Transfer on revaluation: (96,000); ----; (96,000). Depreciation: ----; 73,000; 73,000. Net book value 1/1/2013: 779,000; 215,000; 994,000. Net book value 31/12/2013: 900,000; 167,000; 1,067,000.",
+          "marks": 7,
+          "page": 10,
+          "block": true
+        }
+      ]
+    }
   }
 ]
