@@ -394,3 +394,26 @@ new cards**, **9 unread**. All 72 complete-reading source PDF hashes and questio
 totals pass. All twenty-three earlier ledgers and application/shared-reader bytes
 are unchanged. Next: 2014 Ordinary, then remaining readings before authoring.
 The full automatic goal remains active.
+
+## 2014 Ordinary source reading
+
+`2014-ol/` records 105 first-reader asks across 95 printed parts. All marks and
+paper pages match the unchanged reader, including both any-two pools as single
+fifty-mark rows. Five boundaries add ten asks. Poses/drapery share fifteen with
+unequal awards unassigned; four qualities share thirty where only three have
+scheme allocations. Justice remains unallocated, never zero or an invented ten;
+the separate justice definition keeps its own tariff.
+
+The first choice pool has Brasidas/Nicias in the paper but Cleon/Agis in the
+scheme. Preserve all printed options and the missing guidance. The Medea account
+remains whole under ambiguous both-deaths wording; other retained narratives,
+open poem treatments and compound judgments need independent boundary review.
+Five footer captures, cross-part/Photograph H context and source issues are
+recorded. The two mosaic figures need positional verification; duplicated plan
+label c counts once. All question and illustrated pages were inspected.
+
+Current measurement: **2,079 asks from twenty-five of 33 available papers**, **zero
+new cards**, **8 unread**. All 75 complete-reading source PDF hashes and question
+totals pass. All twenty-four earlier ledgers and application/shared-reader bytes
+are unchanged. Next: 2013 Higher, then remaining readings before authoring.
+The full automatic goal remains active.
