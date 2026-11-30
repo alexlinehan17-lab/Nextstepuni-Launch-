@@ -32,6 +32,17 @@ no answer, score, figure, full context, choice handling or topic correctness.
 The 50 multi-task references require source-boundary review; preserve existing
 IDs and concept IDs through any later split.
 
+The [first focused boundary review](boundary-review/README.md) now checks all
+eleven such references in 2024 and 2025, using 24 visually inspected paper,
+scheme and illustration pages. It proposes six factual splits, four retained
+open responses and one retained diagram task. Those 31 first-reader candidate
+tasks would form 24 practice units; no denominator or card count has been
+changed. Thirty-nine references from 2021–2023 remain for this focused recheck,
+and independent boundary review remains outstanding for all proposals.
+The review also confirms that 2024 Ordinary Q8(c), which asks about Crito,
+currently carries an unrelated Horace passage. See the before object and
+page-12 evidence in [2024-2025.json](boundary-review/2024-2025.json).
+
 ## Source-confirmed issues in three existing card records
 
 Current card objects were manually compared with their paper and correct

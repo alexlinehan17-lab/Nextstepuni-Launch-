@@ -1,0 +1,2001 @@
+{
+  "sourceReviewBase": "093dd553fe95d997c1f18c4aaf0f3ae12de6de98",
+  "applicationBase": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "method": "Same-reader manual recheck of full paper, scheme and relevant illustration pages. The original first-reading ledgers remain frozen. No independent second review claimed.",
+  "reviewedAt": "2026-11-30",
+  "scope": "All eleven multi-task card references in 2024 and 2025; remaining 39 are from 2021-2023.",
+  "policyBasis": [
+    "PLAN R7/R12",
+    "CARD-STANDARD sections 2,5,7,10a,10f and 10c matching clarification",
+    "AGENTS.md required headings and open choices rule"
+  ],
+  "records": [
+    {
+      "id": "clas-2025-hl-q3a",
+      "sitting": "2025-hl",
+      "before": {
+        "id": "clas-2025-hl-q3a",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-0-4",
+        "conceptId": "who-speaker-passage-who-being-addressed",
+        "questionRef": "2025 HL Q3(a)",
+        "questionText": "Who is the speaker of this passage and who is being addressed? Speaker: Addressee:",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 2,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Jupiter, Venus",
+            "marks": 2
+          }
+        ],
+        "notes": "The scheme prints '1 mark each: Jupiter, Venus (2 marks)' for this ask.",
+        "stem": "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid. Since this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar wil",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            5
+          ],
+          "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2025-hl:Q3(a-speaker)",
+          "sitting": "2025-hl",
+          "address": "Q3(a-speaker)",
+          "key": [
+            "2025-hl",
+            "Q3",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 5,
+          "schemePage": 6,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-hl-q3a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2025-hl:Q3(a-addressee)",
+          "sitting": "2025-hl",
+          "address": "Q3(a-addressee)",
+          "key": [
+            "2025-hl",
+            "Q3",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 5,
+          "schemePage": 6,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-hl-q3a"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "split-separately-answered-facts",
+        "unitCount": 2,
+        "reason": "The paper explicitly asks who speaks and who is addressed, with separate Speaker and Addressee fields. The scheme gives one mark to each fact; neither is an open-choice heading or a matching option.",
+        "parts": [
+          {
+            "focus": "Speaker:",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Jupiter",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "Addressee:",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Venus",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          }
+        ],
+        "retainExistingIdFor": "Speaker:",
+        "preserveConceptId": "who-speaker-passage-who-being-addressed",
+        "notes": [
+          "Carry the complete Book 1 passage on both tasks; PR462 restores the original 648-character stem.",
+          "The current one two-mark row prevents independent one-mark credit."
+        ]
+      },
+      "paperPages": [
+        5
+      ],
+      "schemePages": [
+        6
+      ],
+      "illustrationPages": [],
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 5,
+          "text": "Question 3                                                                       (20 marks)\n\nRead the passage below, which is taken from Book 1 of Virgil’s Aeneid.\n\n   Since this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this\n  son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and\n   city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the\n   Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months,\n  and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of\n   Alba Longa… From this glorious source a Trojan Caesar will be born, who will bound the\n  empire with Ocean…\n\n(a)  Who is the speaker of this passage and who is being addressed?\n\n Speaker:                                  Addressee:\n\n\n(b)  Why is Augustan propaganda important for understanding Virgil’s Aeneid?\n\n\n\n\n\n(c)   Give one other example of where Virgil uses propaganda in the Aeneid. Explain the\n      significance of this propaganda to Augustan policy.\n\n\n\n\n\nLeaving Certificate Examination 2025\nClassical Studies – Higher Level                   5"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 6,
+          "text": "                                 2025 Leaving Certificate\n                                          Classical Studies - Higher Level\n                                      Marking Scheme\n\n\nGeneral Information: 0 marks given if an answer is not attempted or not valid according to\n                    marking scheme.\nSection A                         Stimulus Questions                    200 MARKS\n    1.   (a)   1 mark each: true, false, false. (3 marks)\n        (b)   May agree or disagree. Discussion of both the text and the image for full marks.\n               (7 marks)\n      7 marks – full, detailed answer, specific points, refers to image and Aeneid\n      4 marks – partial, general points\n      2 marks – basic, generic answer.\n      1 mark – only a yes or no answer, no other valid point made.\n\n         (c)    Any one moment of divine intervention in the Odyssey. (10 marks)\n      10 marks – full, very detailed answer.\n      8 marks – partial, detailed answer.\n      4 marks – basic, generic answer.\n\n2.      (a)    2 marks: Ring composition\n        (b)    1 mark each: 2, 4, 1, 3. (4 marks)\n         (c)    Can choose any one device from part (a) or (b) and explain how it contributes to\n               Homer’s/Virgil’s storytelling. (14 marks)\n      12-14 marks – full; well-developed with evidence.\n       9-11 marks – partial; good development, some evidence\n       6-8 marks – incomplete; some development or evidence, mostly generic points\n       1-5 marks – basic; one valid point\n\n3.      (a)    1 mark each: Jupiter, Venus   (2 marks)\n        (b)   One well-developed point or two developed points for full marks. (6 marks)\n      6 marks – full, very detailed answer.\n      4 marks – partial, detailed answer.\n      2 marks – basic, generic answer.\n\n         (c) One other example explained with specific significance to Augustan policy. (12 marks)\n     11- 12 marks: full, valid example, very good explanation, clear understanding of significance.\n      8 - 10 marks: partial, valid example, good explanation, significance addressed .\n       5-7 marks: incomplete, valid example, some explanation, significance not addressed.\n       1- 4 marks: valid example of propaganda\n\n                                           4"
+        }
+      ],
+      "preservesAggregateMarks": true,
+      "sourceImages": [
+        "pages/2025-hl-paper-05.png",
+        "pages/2025-hl-scheme-06.png"
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q1a",
+      "sitting": "2025-ol",
+      "before": {
+        "id": "clas-2025-ol-q1a",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-3-0",
+        "conceptId": "complete-grid-information-god-image-greek",
+        "questionRef": "2025 OL Q1(a)",
+        "questionText": "Complete the grid below with information about the god in Image A. Greek Name Roman Name Symbol",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Greek name: Zeus Roman Name: Jupiter Symbol: throne, eagle (any valid symbol)",
+            "marks": 6
+          }
+        ],
+        "notes": "The scheme prints '6 marks, 2 marks each' for this ask.",
+        "stem": "Image A shows a statue of an ancient Greek god.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 1",
+          "title": "Paper X — the printed images",
+          "pages": [
+            1
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2025 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2025-ol:Q1(a-greek-name)",
+          "sitting": "2025-ol",
+          "address": "Q1(a-greek-name)",
+          "key": [
+            "2025-ol",
+            "Q1",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 3,
+          "schemePage": 6,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-ol-q1a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2025-ol:Q1(a-roman-name)",
+          "sitting": "2025-ol",
+          "address": "Q1(a-roman-name)",
+          "key": [
+            "2025-ol",
+            "Q1",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 3,
+          "schemePage": 6,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-ol-q1a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2025-ol:Q1(a-symbol)",
+          "sitting": "2025-ol",
+          "address": "Q1(a-symbol)",
+          "key": [
+            "2025-ol",
+            "Q1",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 3,
+          "schemePage": 6,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-ol-q1a"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "split-separately-answered-facts",
+        "unitCount": 3,
+        "reason": "Three blank fact cells ask for different information about one pictured god. Each is separately answerable and receives two marks. This is free recall, not a supplied-options matching or tick grid; the two names and a symbol are not essay-development headings.",
+        "parts": [
+          {
+            "focus": "Greek Name",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "Zeus",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "focus": "Roman Name",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "Jupiter",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "focus": "Symbol",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "throne, eagle (any valid symbol)",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          }
+        ],
+        "retainExistingIdFor": "Greek Name",
+        "preserveConceptId": "complete-grid-information-god-image-greek",
+        "notes": [
+          "All three tasks retain Image A and the printed instruction.",
+          "Any valid symbol is one answer slot; throne and eagle are alternatives, never two two-mark claims.",
+          "Independent review must explicitly check the identification-grid versus matching-grid distinction."
+        ]
+      },
+      "paperPages": [
+        3
+      ],
+      "schemePages": [
+        6
+      ],
+      "illustrationPages": [
+        1
+      ],
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 3,
+          "text": "Section A                 Stimulus Questions             300 marks\n\n\nAnswer all ten of the following questions. Each question carries thirty marks.\nRefer to the images on Paper X as indicated for Questions 1‐6 and Questions 8 and 9.\n\nQuestion 1                                                                      (30 marks)\n\nImage A shows a statue of an ancient Greek god.\n\n(a)   Complete the grid below with information about the god in Image A.\n\n\n         Greek Name              Roman Name                 Symbol\n\n\n\n\n\n(b)   Give three other facts about the god in Image A.\n\n\n\n\n\n(c)   Write about a myth that involves any ancient Greek or Roman god/goddess. You may write\n     about the god in Image A.\n\n\n\n\n\nLeaving Certificate Examination 2025\nClassical Studies – Ordinary Level                 3"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 6,
+          "text": "                       2025 Leaving Certificate Classical Studies\n                              Ordinary Level Marking Scheme\n\nGeneral Information:\n- 0 marks given if an answer is not attempted or not valid according to marking scheme.\n\nSection A: 300 marks\n     1.  30 marks\n\n        (a) 6 marks, 2 marks each\n            Greek name: Zeus\n          Roman Name: Jupiter\n             Symbol: throne, eagle (any valid symbol)\n\n        (b) 12 marks, 4 marks each, any valid facts about Zeus.\n\n\n         (c) 12 marks banded, write about a myth in any style, e.g. summary, discussion,\n       description, an account.\n\n      12 marks: partial/full (based on level of detail)\n      10 marks: basic/incomplete\n      6 marks: very basic\n\n     2.  30 marks\n\n     (a) 8 marks, 2 marks each (any valid location)\n       Image B:\n      Name: Erechtheion\n        Location: Greece, Athens, Acropolis\n       Image A\n      Name: Pantheon\n        Location: Rome, Campus Martius\n\n     (b) 12 marks banded, comment on the unusual shape using details from image\n\n          •  based on level of understanding/ engagement shown in comment, supported\n             by details\n\n      12 marks: partial/full\n      10 marks: basic/incomplete\n      6 marks: very basic\n\n     (c) 10 marks, banded\n      10 marks: partial/full (specific)\n      5 marks: very basic/basic (general)\n\n                                           4"
+        }
+      ],
+      "preservesAggregateMarks": true,
+      "sourceImages": [
+        "pages/2025-ol-paper-03.png",
+        "pages/2025-ol-scheme-06.png",
+        "pages/2025-ol-illustrations-01.png"
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q2a",
+      "sitting": "2025-ol",
+      "before": {
+        "id": "clas-2025-ol-q2a",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-3-1",
+        "conceptId": "temple-its-location-location-image-image",
+        "questionRef": "2025 OL Q2(a)",
+        "questionText": "Give the name of each temple and its location. Name Location Image B Image C",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "(any valid location) Image B: Name: Erechtheion Location: Greece, Athens, Acropolis Image A Name: Pantheon Location: Rome, Campus Martius",
+            "marks": 8
+          }
+        ],
+        "notes": "The scheme prints '8 marks, 2 marks each (any valid location)' for this ask.",
+        "stem": "Image B and Image C show two different temples.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 2",
+          "title": "Paper X — the printed images",
+          "pages": [
+            2
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2025 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2025-ol:Q2(a-image-b-name)",
+          "sitting": "2025-ol",
+          "address": "Q2(a-image-b-name)",
+          "key": [
+            "2025-ol",
+            "Q2",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 6,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-ol-q2a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2025-ol:Q2(a-image-b-location)",
+          "sitting": "2025-ol",
+          "address": "Q2(a-image-b-location)",
+          "key": [
+            "2025-ol",
+            "Q2",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 6,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-ol-q2a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2025-ol:Q2(a-image-c-name)",
+          "sitting": "2025-ol",
+          "address": "Q2(a-image-c-name)",
+          "key": [
+            "2025-ol",
+            "Q2",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 6,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-ol-q2a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2025-ol:Q2(a-image-c-location)",
+          "sitting": "2025-ol",
+          "address": "Q2(a-image-c-location)",
+          "key": [
+            "2025-ol",
+            "Q2",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 6,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-ol-q2a"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "split-separately-answered-facts",
+        "unitCount": 4,
+        "reason": "The paper requests a name and a location for each of two images in four blank cells; the scheme gives two marks each. There is no supplied list to match or fixed response to develop under required essay headings.",
+        "parts": [
+          {
+            "focus": "Image B — Name",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "Erechtheion",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "focus": "Image B — Location",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "Greece, Athens, Acropolis",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "focus": "Image C — Name",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "Pantheon",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "focus": "Image C — Location",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "Rome, Campus Martius",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          }
+        ],
+        "retainExistingIdFor": "Image B — Name",
+        "preserveConceptId": "temple-its-location-location-image-image",
+        "notes": [
+          "Preserve the image letter and Name/Location table heading as printed context.",
+          "Scheme PDF6 says Image A for the Pantheon while the paper and Paper X show Image C. Preserve the source wording and disclose both labels after reveal under CARD-STANDARD 10f; never bind the Pantheon answer to the Zeus image.",
+          "Locations are alternative accepted answers, not cumulative two-mark points.",
+          "Independent review must explicitly check the identification-grid versus matching-grid distinction."
+        ]
+      },
+      "paperPages": [
+        4
+      ],
+      "schemePages": [
+        6
+      ],
+      "illustrationPages": [
+        2
+      ],
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 4,
+          "text": "Question 2                                                                       (30 marks)\n\nImage B and Image C show two different temples.\n\n(a)   Give the name of each temple and its location.\n\n                     Name                                  Location\n\n Image B\n\n\n Image C\n\n\n\n(b)  Comment on the unusual shape of one of these temples, using details shown in the image.\n\n Chosen Image:\n\n\n\n\n\n(c)   Which temple do you consider more beautiful? Give reasons for your answer.\n\n\n\n\n\nLeaving Certificate Examination 2025\nClassical Studies – Ordinary Level                 4"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 6,
+          "text": "                       2025 Leaving Certificate Classical Studies\n                              Ordinary Level Marking Scheme\n\nGeneral Information:\n- 0 marks given if an answer is not attempted or not valid according to marking scheme.\n\nSection A: 300 marks\n     1.  30 marks\n\n        (a) 6 marks, 2 marks each\n            Greek name: Zeus\n          Roman Name: Jupiter\n             Symbol: throne, eagle (any valid symbol)\n\n        (b) 12 marks, 4 marks each, any valid facts about Zeus.\n\n\n         (c) 12 marks banded, write about a myth in any style, e.g. summary, discussion,\n       description, an account.\n\n      12 marks: partial/full (based on level of detail)\n      10 marks: basic/incomplete\n      6 marks: very basic\n\n     2.  30 marks\n\n     (a) 8 marks, 2 marks each (any valid location)\n       Image B:\n      Name: Erechtheion\n        Location: Greece, Athens, Acropolis\n       Image A\n      Name: Pantheon\n        Location: Rome, Campus Martius\n\n     (b) 12 marks banded, comment on the unusual shape using details from image\n\n          •  based on level of understanding/ engagement shown in comment, supported\n             by details\n\n      12 marks: partial/full\n      10 marks: basic/incomplete\n      6 marks: very basic\n\n     (c) 10 marks, banded\n      10 marks: partial/full (specific)\n      5 marks: very basic/basic (general)\n\n                                           4"
+        }
+      ],
+      "preservesAggregateMarks": true,
+      "sourceImages": [
+        "pages/2025-ol-paper-04.png",
+        "pages/2025-ol-scheme-06.png",
+        "pages/2025-ol-illustrations-02.png"
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q8a",
+      "sitting": "2025-ol",
+      "before": {
+        "id": "clas-2025-ol-q8a",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-2-0",
+        "conceptId": "events-shown-images-buildings-where-took",
+        "questionRef": "2025 OL Q8(a)",
+        "questionText": "Give the name of the events shown in Images K and L and the buildings where they took place in ancient Rome. Name of event Name of building Image K Image L",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Image K: Gladiator fight",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Colosseum Image L: Chariot racing",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "Circus Maximus",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints '8 marks, 2 marks for each.' for this ask.",
+        "stem": "Image K and Image L show different types of Roman entertainment.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 8",
+          "title": "Paper X — the printed images",
+          "pages": [
+            6
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2025 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2025-ol:Q8(a-image-k-event)",
+          "sitting": "2025-ol",
+          "address": "Q8(a-image-k-event)",
+          "key": [
+            "2025-ol",
+            "Q8",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 10,
+          "schemePage": 10,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-ol-q8a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2025-ol:Q8(a-image-k-building)",
+          "sitting": "2025-ol",
+          "address": "Q8(a-image-k-building)",
+          "key": [
+            "2025-ol",
+            "Q8",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 10,
+          "schemePage": 10,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-ol-q8a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2025-ol:Q8(a-image-l-event)",
+          "sitting": "2025-ol",
+          "address": "Q8(a-image-l-event)",
+          "key": [
+            "2025-ol",
+            "Q8",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 10,
+          "schemePage": 10,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-ol-q8a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2025-ol:Q8(a-image-l-building)",
+          "sitting": "2025-ol",
+          "address": "Q8(a-image-l-building)",
+          "key": [
+            "2025-ol",
+            "Q8",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 10,
+          "schemePage": 10,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-ol-q8a"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "split-separately-answered-facts",
+        "unitCount": 4,
+        "reason": "The paper asks for two distinct event names and two building names in separate cells; the scheme gives two marks for each. The current questionTotal card and mixed middle row lose that allocation.",
+        "parts": [
+          {
+            "focus": "Image K — Name of event",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "Gladiator fight",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "focus": "Image K — Name of building",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "Colosseum",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "focus": "Image L — Name of event",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "Chariot racing",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "focus": "Image L — Name of building",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "Circus Maximus",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          }
+        ],
+        "retainExistingIdFor": "Image K — Name of event",
+        "preserveConceptId": "events-shown-images-buildings-where-took",
+        "notes": [
+          "Keep the correct K/L image context on every task.",
+          "Retire the mixed Colosseum/Image L saved answer row when implementing; do not carry a wrong-task row claim into a new answer.",
+          "Independent review must explicitly check the identification-grid versus matching-grid distinction."
+        ]
+      },
+      "paperPages": [
+        10
+      ],
+      "schemePages": [
+        10
+      ],
+      "illustrationPages": [
+        6
+      ],
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 10,
+          "text": "Question 8                                                                      (30 marks)\n\nImage K and Image L show different types of Roman entertainment.\n\n(a)   Give the name of the events shown in Images K and L and the buildings where they took\n     place in ancient Rome.\n\n                  Name of event                  Name of building\n\n Image K\n\n  Image L\n\n\n(b)  Were the audience experiences at these two events different? Explain your answer.\n\n\n\n\n\n(c)  Do you think that these types of entertainment were popular in ancient Rome?\n     Give reasons for your answer.\n\n\n\n\n\n(d)   In your opinion, which type of event was more dangerous? Give a reason for your answer.\n\n\n\n\n\nLeaving Certificate Examination 2025\nClassical Studies – Ordinary Level                 10"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 10,
+          "text": "8. 30 marks\n  (a) 8 marks, 2 marks for each.\n Image K: Gladiator fight; Colosseum\n Image L: Chariot racing; Circus Maximus\n\n  (b) 8 marks, banded\n    8 marks: partial/full (specific details)\n    4 marks very basic/basic (general)\n Indicative Material: Scale of building, number of people, types of entertainment they\n watched, colours of teams, favourite teams, gladiators, level of noise, revulsion.\n\n\n  (c) 8 marks, banded\n    8 marks: partial/full (specific details)\n    4 marks: very basic/ basic (general)\n Indicative Material: how often games took place, size of buildings and numbers attending,\n betting, written sources explaining popularity.\n\n\n  (d) 6 marks\n      •  Based on level of understanding\n    6 marks: partial/full (specific details)\n    4 marks: very basic/ basic (general)\n\n   Indicative Material: gladiator - death or reprieve, fight to death;\n   charioteer – speed, vicious competition, cutting off reigns to escape crash.\n\n9. 30 marks\n(a) 10 marks, any two valid reasons (7+3)\n   7 marks: full             +                   3 marks: full\n   3 marks: partial                              1 mark: partial\n\nIndicative Material: exaggerate expressions, easy to see, hide actors, actors can play more\nthan one-part, different genders, part of the dramatic impact.\n\n(b) 10 marks, name and description of any valid feature (7+3, in any order)\n\n   7 marks: full             +                  3 marks: full\n   3 marks: partial                             1 mark: partial\n\n                                       8"
+        }
+      ],
+      "preservesAggregateMarks": true,
+      "sourceImages": [
+        "pages/2025-ol-paper-10.png",
+        "pages/2025-ol-scheme-10.png",
+        "pages/2025-ol-illustrations-06.png"
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q9c",
+      "sitting": "2025-ol",
+      "before": {
+        "id": "clas-2025-ol-q9c",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-1-1",
+        "conceptId": "who-dionysos-his-connection-greek-tragedy",
+        "questionRef": "2025 OL Q9(c)",
+        "questionText": "Who was Dionysos and what was his connection to Greek Tragedy in ancient Athens?",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "(5+5) 5 marks: what Dionysos was god of and",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "god of wine, drama and theatre; religious festival in his honour, City Dionysia, altar to Dionysus, wanted to impress the god of drama",
+            "marks": null,
+            "openList": true
+          }
+        ],
+        "notes": "The scheme prints '10 marks (5+5)' for this ask. Partial credit: 5 marks: full - connection to Greek Tragedy using specific points 1 mark: partial/basic - connection to Greek Tragedy using general points",
+        "stem": "Image M shows a selection of ancient Greek theatre masks.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 9",
+          "title": "Paper X — the printed images",
+          "pages": [
+            7
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2025 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2025-ol:Q9(c-god)",
+          "sitting": "2025-ol",
+          "address": "Q9(c-god)",
+          "key": [
+            "2025-ol",
+            "Q9",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 11,
+          "schemePage": 11,
+          "marks": 5,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-ol-q9c"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2025-ol:Q9(c-connection)",
+          "sitting": "2025-ol",
+          "address": "Q9(c-connection)",
+          "key": [
+            "2025-ol",
+            "Q9",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 11,
+          "schemePage": 11,
+          "marks": 5,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-ol-q9c"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "split-separately-answered-facts",
+        "unitCount": 2,
+        "reason": "The two interrogative clauses ask a factual divine domain and a separately assessed connection to Greek tragedy. The scheme explicitly gives 5+5, including a one-mark partial answer for the connection.",
+        "parts": [
+          {
+            "focus": "Who was Dionysos",
+            "marks": 5,
+            "schemeAnswerOrGuidance": "what Dionysos was god of",
+            "allowedMarks": [
+              0,
+              5
+            ]
+          },
+          {
+            "focus": "what was his connection to Greek Tragedy in ancient Athens?",
+            "marks": 5,
+            "schemeAnswerOrGuidance": "connection to Greek Tragedy",
+            "allowedMarks": [
+              0,
+              1,
+              5
+            ]
+          }
+        ],
+        "retainExistingIdFor": "Who was Dionysos",
+        "preserveConceptId": "who-dionysos-his-connection-greek-tragedy",
+        "notes": [
+          "Keep the full printed wording as context and lift each clause without inventing question prose.",
+          "The semicolon-delimited Indicative Material stays indicative: god of wine, drama and theatre; religious festival in his honour, City Dionysia, altar to Dionysus, wanted to impress the god of drama. It is not a checklist of separately priced points.",
+          "Connection scoring must expose exactly 0,1,5; 2,3,4 are not printed steps.",
+          "The shared rubric treatment must retain both printed descriptors and their source page."
+        ]
+      },
+      "paperPages": [
+        11
+      ],
+      "schemePages": [
+        11
+      ],
+      "illustrationPages": [
+        7
+      ],
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 11,
+          "text": "Question 9                                                                       (30 marks)\n\nImage M shows a selection of ancient Greek theatre masks.\n\n(a)   Give two reasons why ancient Greek actors wore masks like those shown in Image M.\n\n\n\n\n\n(b)   Describe two other features of ancient Greek theatre that would have had a dramatic\n     impact on the audience’s experience.\n\n\n\n\n\n(c)  Who was Dionysos and what was his connection to Greek Tragedy in ancient Athens?\n\n\n\n\n\nLeaving Certificate Examination 2025\nClassical Studies – Ordinary Level                 11"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 11,
+          "text": "    Indicative Material: layout of the theatre, acoustics, music, the Chorus, entrance of\n    characters, skene, deus ex machina, costumes, death off-stage\n\n    (c) 10 marks (5+5)\n           5 marks: what Dionysos was god of\n        and\n           5 marks: full - connection to Greek Tragedy using specific points\n           1 mark: partial/basic - connection to Greek Tragedy using general points\n    Indicative Material: god of wine, drama and theatre; religious festival in his honour, City\n    Dionysia, altar to Dionysus, wanted to impress the god of drama.\n\n\n10. 30 marks\n\n    (a) 4 marks: Medea or Philoctetes.\n\n    (b) 8 marks: banded\n     8 marks: partial/full (specific details)\n     4 marks: very basic/ basic (general)\n\n    (c) 8 marks (3+5)\n\n       3 marks for any valid theme or message\n        2-5 marks for importance\n           5 marks: partial/full\n           2 marks: very basic/ basic\n\n\n    Indicative Material: suffering, isolation, pain, betrayal; importance for plot to develop,\n   understand character(s).\n\n    (d) 10 marks: banded\n         •  based on development of opinion or amount of knowledge, at least one clear\n            example\n\n      10 marks: partial/full\n      5 marks: very basic\n       Indicative Material: How chosen character is treated by others, relationship with the\n      Chorus, why did they act as they did.\n\n\n                                          9"
+        }
+      ],
+      "preservesAggregateMarks": true,
+      "sourceImages": [
+        "pages/2025-ol-paper-11.png",
+        "pages/2025-ol-scheme-11.png",
+        "pages/2025-ol-illustrations-07.png"
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q10c",
+      "sitting": "2025-ol",
+      "before": {
+        "id": "clas-2025-ol-q10c",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-1-2",
+        "conceptId": "theme-message-chosen-important-play-theme",
+        "questionRef": "2025 OL Q10(c)",
+        "questionText": "Name a theme or message in your chosen extract and explain why it is important in the play. Theme/ Message: Importance:",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "any valid theme or message",
+            "marks": 3,
+            "contextNote": "Indicative Material: suffering, isolation, pain, betrayal"
+          },
+          {
+            "id": "r-2",
+            "kind": "criterion",
+            "verbatim": "importance",
+            "marks": 5,
+            "contextNote": "5 marks: partial/full 2 marks: very basic/ basic. Indicative Material: importance for plot to develop, understand character(s)",
+            "permittedMarks": [
+              0,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "notes": "The scheme prints '8 marks (3+5)' for this ask. Partial credit: 5 marks: partial/full 2 marks: very basic/ basic",
+        "stem": "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, aba",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Classical Studies 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2025-ol:Q10(c-theme)",
+          "sitting": "2025-ol",
+          "address": "Q10(c-theme)",
+          "key": [
+            "2025-ol",
+            "Q10",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 12,
+          "schemePage": 11,
+          "marks": 3,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-ol-q10c"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2025-ol:Q10(c-importance)",
+          "sitting": "2025-ol",
+          "address": "Q10(c-importance)",
+          "key": [
+            "2025-ol",
+            "Q10",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 12,
+          "schemePage": 11,
+          "marks": 5,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2025-ol-q10c"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "retain-open-response",
+        "unitCount": 1,
+        "reason": "The student selects one extract and supplies a theme/message with an explanation of that same choice. The labelled fields scaffold one developed response, not independently selectable themes or questions.",
+        "parts": [
+          {
+            "focus": "Name a theme or message in your chosen extract and explain why it is important in the play.",
+            "marks": 8,
+            "components": [
+              {
+                "focus": "any valid theme or message",
+                "marks": 3,
+                "allowedMarks": [
+                  0,
+                  3
+                ]
+              },
+              {
+                "focus": "importance",
+                "marks": 5,
+                "allowedMarks": [
+                  0,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "retainExistingIdFor": "Name a theme or message in your chosen extract and explain why it is important in the play.",
+        "preserveConceptId": "theme-message-chosen-important-play-theme",
+        "notes": [
+          "Retain the one existing card and its open extract/theme choice. Do not create a card per possible theme or separate the explanation from the student’s chosen theme.",
+          "The printed 2-5 range licenses 3 and 4 even though the descriptors name endpoints 2 and 5. Preserve that range and both descriptors.",
+          "Existing manual rows already retain 3 plus 0/2/3/4/5; do not overwrite them with legacy generator output. PR462 restores both full extracts.",
+          "The four examples suffering, isolation, pain, betrayal are indicative alternatives, not four scored rows."
+        ]
+      },
+      "paperPages": [
+        12
+      ],
+      "schemePages": [
+        11
+      ],
+      "illustrationPages": [],
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 12,
+          "text": "Question 10                                                                      (30 marks)\n\nExtract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes.\nAnswer the questions about either Extract A or Extract B.\nTick the box to indicate which extract you have chosen.\n\n   Extract A: Euripides’ Medea\n   This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no\n   pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well.\n  Now he has proved himself the most contemptible of men.\n\n   Extract B: Sophocles’ Philoctetes\n  Do not be frightened and shrink\n  Away because of my wild appearance. No,\n   Pity a miserable wretch – alone, abandoned,\n   Severely injured, without a friend to help.\n     I think you have come as friends. Say something to me.\n\n(a)   Give the name of the character who is speaking in your chosen extract.\n\n\n\n(b)  What do you learn about this character from your chosen extract? Explain your answer.\n\n\n\n\n\n(c)  Name a theme or message in your chosen extract and explain why it is important in the play.\n\n Theme/ Message:\n\n\n\n Importance:\n\n\n\n\n\nLeaving Certificate Examination 2025\nClassical Studies – Ordinary Level                 12"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 11,
+          "text": "    Indicative Material: layout of the theatre, acoustics, music, the Chorus, entrance of\n    characters, skene, deus ex machina, costumes, death off-stage\n\n    (c) 10 marks (5+5)\n           5 marks: what Dionysos was god of\n        and\n           5 marks: full - connection to Greek Tragedy using specific points\n           1 mark: partial/basic - connection to Greek Tragedy using general points\n    Indicative Material: god of wine, drama and theatre; religious festival in his honour, City\n    Dionysia, altar to Dionysus, wanted to impress the god of drama.\n\n\n10. 30 marks\n\n    (a) 4 marks: Medea or Philoctetes.\n\n    (b) 8 marks: banded\n     8 marks: partial/full (specific details)\n     4 marks: very basic/ basic (general)\n\n    (c) 8 marks (3+5)\n\n       3 marks for any valid theme or message\n        2-5 marks for importance\n           5 marks: partial/full\n           2 marks: very basic/ basic\n\n\n    Indicative Material: suffering, isolation, pain, betrayal; importance for plot to develop,\n   understand character(s).\n\n    (d) 10 marks: banded\n         •  based on development of opinion or amount of knowledge, at least one clear\n            example\n\n      10 marks: partial/full\n      5 marks: very basic\n       Indicative Material: How chosen character is treated by others, relationship with the\n      Chorus, why did they act as they did.\n\n\n                                          9"
+        }
+      ],
+      "preservesAggregateMarks": true,
+      "sourceImages": [
+        "pages/2025-ol-paper-12.png",
+        "pages/2025-ol-scheme-11.png"
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q3a",
+      "sitting": "2024-hl",
+      "before": {
+        "id": "clas-2024-hl-q3a",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2024,
+        "section": "A",
+        "topicId": "classical-studies-3-1",
+        "conceptId": "architectural-features-numbered-image",
+        "questionRef": "2024 HL Q3(a)",
+        "questionText": "Name the three architectural features numbered on Image D. 1. 2. 3.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "1: frieze, 2: capital; 3: caryatid",
+            "marks": 3
+          }
+        ],
+        "notes": "The scheme prints '1 mark each: 1: frieze, 2: capital; 3: caryatid.' for this ask.",
+        "stem": "Image D is a reconstruction of a Greek temple.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 3",
+          "title": "Paper X — the printed images",
+          "pages": [
+            2
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2024 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2024-hl:Q3(a-label-1)",
+          "sitting": "2024-hl",
+          "address": "Q3(a-label-1)",
+          "key": [
+            "2024-hl",
+            "Q3",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 5,
+          "schemePage": 7,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2024-hl-q3a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2024-hl:Q3(a-label-2)",
+          "sitting": "2024-hl",
+          "address": "Q3(a-label-2)",
+          "key": [
+            "2024-hl",
+            "Q3",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 5,
+          "schemePage": 7,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2024-hl-q3a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2024-hl:Q3(a-label-3)",
+          "sitting": "2024-hl",
+          "address": "Q3(a-label-3)",
+          "key": [
+            "2024-hl",
+            "Q3",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 5,
+          "schemePage": 7,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2024-hl-q3a"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "retain-diagram",
+        "unitCount": 1,
+        "reason": "This is one labelled-figure identification task. CARD-STANDARD section 2 requires one diagram card with figure and every numbered label, not a card per diagram label.",
+        "parts": [
+          {
+            "focus": "Name the three architectural features numbered on Image D.",
+            "marks": 3,
+            "labels": [
+              {
+                "focus": "1",
+                "marks": 1,
+                "schemeAnswerOrGuidance": "frieze",
+                "allowedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "focus": "2",
+                "marks": 1,
+                "schemeAnswerOrGuidance": "capital",
+                "allowedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "focus": "3",
+                "marks": 1,
+                "schemeAnswerOrGuidance": "caryatid",
+                "allowedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "retainExistingIdFor": "Name the three architectural features numbered on Image D.",
+        "preserveConceptId": "architectural-features-numbered-image",
+        "notes": [
+          "Current single three-mark point row loses one-mark-per-label scoring and the required diagram treatment.",
+          "Paper X page2 has exactly three numbered callouts on Image D. Include all three in labelKey and retain an undamaged source figure.",
+          "The figure must show the source numbers and no revealed answers before recall. No new diagram artwork is needed."
+        ]
+      },
+      "paperPages": [
+        5
+      ],
+      "schemePages": [
+        7
+      ],
+      "illustrationPages": [
+        2
+      ],
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 5,
+          "text": "Question 3                                                                       (20 marks)\n\nImage D is a reconstruction of a Greek temple.\n\n(a)  Name the three architectural features numbered on Image D.\n\n  1.\n\n  2.\n\n  3.\n\n\n(b)  Name three deities worshipped in this temple.\n\n  1.\n\n  2.\n\n  3.\n\n\n(c)   Explain the significance of this temple in Athenian society.\n\n\n\n\n\nLeaving Certificate Examination 2024\nClassical Studies – Higher Level                   5"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 7,
+          "text": "                             Leaving Certificate Classical Studies 2024\n                                         Higher Level\n                                    Marking Scheme\n\n3.       (a)                                                                       3          1 mark each: 1: frieze, 2: capital; 3: caryatid.\n\n        (b)                                                                       3          1 mark each: Athena, Poseidon, Zeus, Hephaestus, Erechtheus, Cecrops, Boutes,\n           Pandrosus\n\n         (c)  14 marks, banded                                                      14\n         A coherent explanation of significance for Athens.\n            12-14: full – very good knowledge of temple’s role in Athens, good analysis of\n             significance (at least 2 points)\n             9-11: partial - very good knowledge of temple’s role in Athens, some analysis of\n              significance.\n             6-8: incomplete - good knowledge, lacking analysis\n             1-5: basic - at least one accurate point\n\n            Indicative Material\n                - role in the Panathenaic Festival and housing of cult statue of Athena\n                - the site of the quarrel for patronage of Athens\n                - sacred tree and trident mark\n                - sacred snake of Erechtheus housed there\n                - impressive symbol of Athens power, rebuilding of temple after destruction\n\n\n4.      (a)                                                                       6          6 marks, 1 mark each name of temple, 2 marks each name of patron.\n                     E: Parthenon, Pericles    F: Pantheon, Hadrian or Trajan\n        (b)                                                                      14          14 marks, banded\n         A coherent explanation of why the building’s architecture makes it a masterpiece\n            12-14: full – very good knowledge of architecture, good analysis of why it is a\n            masterpiece (at least 2 points)\n             9-11: partial - very good knowledge of architecture, some analysis.\n             6-8: incomplete - good knowledge, lacking analysis\n             1-5: basic - at least one accurate point\n\n            Indicative Material\n           Parthenon:\n          Knowledge: entasis, golden ratio 9:4, tapering, leaning inward of stylobate, doric and\n            Ionic orders.\n            Analysis: symmetry, optical illusion, perfection of ratio, feat of engineering, blend of\n             ionic and doric, beauty of carvings/sculptures, impressive scale of building.\n\n\n                                             2"
+        }
+      ],
+      "preservesAggregateMarks": true,
+      "sourceImages": [
+        "pages/2024-hl-paper-05.png",
+        "pages/2024-hl-scheme-07.png",
+        "pages/2024-hl-illustrations-02.png"
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q4a",
+      "sitting": "2024-hl",
+      "before": {
+        "id": "clas-2024-hl-q4a",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2024,
+        "section": "A",
+        "topicId": "classical-studies-3-1",
+        "conceptId": "temple-person-who-commissioned-image-temple",
+        "questionRef": "2024 HL Q4(a)",
+        "questionText": "Give the name of each temple and the person who commissioned it. Image Name of temple Name of person who commissioned temple E F",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "E: Parthenon, Pericles F: Pantheon, Hadrian or Trajan",
+            "marks": 6
+          }
+        ],
+        "notes": "The scheme prints '6 marks, 1 mark each name of temple, 2 marks each name of patron.' for this ask.",
+        "stem": "Image E and Image F show two different temples.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 4",
+          "title": "Paper X — the printed images",
+          "pages": [
+            3
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2024 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2024-hl:Q4(a-image-e-name)",
+          "sitting": "2024-hl",
+          "address": "Q4(a-image-e-name)",
+          "key": [
+            "2024-hl",
+            "Q4",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 7,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2024-hl-q4a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2024-hl:Q4(a-image-e-patron)",
+          "sitting": "2024-hl",
+          "address": "Q4(a-image-e-patron)",
+          "key": [
+            "2024-hl",
+            "Q4",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 7,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2024-hl-q4a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2024-hl:Q4(a-image-f-name)",
+          "sitting": "2024-hl",
+          "address": "Q4(a-image-f-name)",
+          "key": [
+            "2024-hl",
+            "Q4",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 7,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2024-hl-q4a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2024-hl:Q4(a-image-f-patron)",
+          "sitting": "2024-hl",
+          "address": "Q4(a-image-f-patron)",
+          "key": [
+            "2024-hl",
+            "Q4",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 7,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2024-hl-q4a"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "split-separately-answered-facts",
+        "unitCount": 4,
+        "reason": "The free-recall table asks separately for each temple and its commissioner, with one mark per temple and two per patron. This is four fact cells, not a supplied-options matching grid or a single developed discussion.",
+        "parts": [
+          {
+            "focus": "Image E — Name of temple",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Parthenon",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "Image E — Name of person who commissioned temple",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "Pericles",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "focus": "Image F — Name of temple",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Pantheon",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "Image F — Name of person who commissioned temple",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "Hadrian or Trajan",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          }
+        ],
+        "retainExistingIdFor": "Image E — Name of temple",
+        "preserveConceptId": "temple-person-who-commissioned-image-temple",
+        "notes": [
+          "Preserve the 1+2+1+2 allocation; no equal redistribution of the six marks.",
+          "Hadrian or Trajan are alternatives for the same two marks.",
+          "Preserve both source image letters and the complete printed instruction.",
+          "Independent review must explicitly check the identification-grid versus matching-grid distinction."
+        ]
+      },
+      "paperPages": [
+        6
+      ],
+      "schemePages": [
+        7
+      ],
+      "illustrationPages": [
+        3
+      ],
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 6,
+          "text": "Question 4                                                                       (20 marks)\n\nImage E and Image F show two different temples.\n\n(a)   Give the name of each temple and the person who commissioned it.\n\n Image         Name of temple          Name of person who commissioned temple\n\n   E\n\n   F\n\n\n(b)  Choose Image E or Image F and explain why the temple is considered to be an architectural\n     masterpiece.\n\n Chosen Image:\n\n\n\n\n\nLeaving Certificate Examination 2024\nClassical Studies – Higher Level                   6"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 7,
+          "text": "                             Leaving Certificate Classical Studies 2024\n                                         Higher Level\n                                    Marking Scheme\n\n3.       (a)                                                                       3          1 mark each: 1: frieze, 2: capital; 3: caryatid.\n\n        (b)                                                                       3          1 mark each: Athena, Poseidon, Zeus, Hephaestus, Erechtheus, Cecrops, Boutes,\n           Pandrosus\n\n         (c)  14 marks, banded                                                      14\n         A coherent explanation of significance for Athens.\n            12-14: full – very good knowledge of temple’s role in Athens, good analysis of\n             significance (at least 2 points)\n             9-11: partial - very good knowledge of temple’s role in Athens, some analysis of\n              significance.\n             6-8: incomplete - good knowledge, lacking analysis\n             1-5: basic - at least one accurate point\n\n            Indicative Material\n                - role in the Panathenaic Festival and housing of cult statue of Athena\n                - the site of the quarrel for patronage of Athens\n                - sacred tree and trident mark\n                - sacred snake of Erechtheus housed there\n                - impressive symbol of Athens power, rebuilding of temple after destruction\n\n\n4.      (a)                                                                       6          6 marks, 1 mark each name of temple, 2 marks each name of patron.\n                     E: Parthenon, Pericles    F: Pantheon, Hadrian or Trajan\n        (b)                                                                      14          14 marks, banded\n         A coherent explanation of why the building’s architecture makes it a masterpiece\n            12-14: full – very good knowledge of architecture, good analysis of why it is a\n            masterpiece (at least 2 points)\n             9-11: partial - very good knowledge of architecture, some analysis.\n             6-8: incomplete - good knowledge, lacking analysis\n             1-5: basic - at least one accurate point\n\n            Indicative Material\n           Parthenon:\n          Knowledge: entasis, golden ratio 9:4, tapering, leaning inward of stylobate, doric and\n            Ionic orders.\n            Analysis: symmetry, optical illusion, perfection of ratio, feat of engineering, blend of\n             ionic and doric, beauty of carvings/sculptures, impressive scale of building.\n\n\n                                             2"
+        }
+      ],
+      "preservesAggregateMarks": true,
+      "sourceImages": [
+        "pages/2024-hl-paper-06.png",
+        "pages/2024-hl-scheme-07.png",
+        "pages/2024-hl-illustrations-03.png"
+      ]
+    },
+    {
+      "id": "clas-2024-ol-q1c",
+      "sitting": "2024-ol",
+      "before": {
+        "id": "clas-2024-ol-q1c",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2024,
+        "section": "A",
+        "topicId": "classical-studies-3-0",
+        "conceptId": "role-another-god-goddess-text-studied",
+        "questionRef": "2024 OL Q1(c)",
+        "questionText": "Briefly explain the role of another god / goddess in any text you studied on your course. Name of god / goddess: Name of text: Role of god / goddess in text:",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "name of god/goddess",
+            "marks": 2
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "name of text",
+            "marks": 2
+          },
+          {
+            "id": "r-3",
+            "kind": "criterion",
+            "verbatim": "role",
+            "marks": 6,
+            "contextNote": "1-3 general comment; 4-6 specific role in text",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "notes": "The scheme prints '10 marks, 2 marks name of god/goddess, 2 marks name of text, 6 marks role (1-3' for this ask.",
+        "stem": "Image A shows an Olympian god and Image B shows an Olympian goddess.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 1",
+          "title": "Paper X — the printed images",
+          "pages": [
+            1
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2024 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2024-ol:Q1(c-god-name)",
+          "sitting": "2024-ol",
+          "address": "Q1(c-god-name)",
+          "key": [
+            "2024-ol",
+            "Q1",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 3,
+          "schemePage": 6,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2024-ol-q1c"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2024-ol:Q1(c-text-name)",
+          "sitting": "2024-ol",
+          "address": "Q1(c-text-name)",
+          "key": [
+            "2024-ol",
+            "Q1",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 3,
+          "schemePage": 6,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2024-ol-q1c"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2024-ol:Q1(c-role)",
+          "sitting": "2024-ol",
+          "address": "Q1(c-role)",
+          "key": [
+            "2024-ol",
+            "Q1",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 3,
+          "schemePage": 6,
+          "marks": 6,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2024-ol-q1c"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "retain-open-response",
+        "unitCount": 1,
+        "reason": "The deity and text names establish the student’s open choice for a single explanation of the deity’s role. These are required headings of the same response, not a finite choice pool or separate factual recall prompts.",
+        "parts": [
+          {
+            "focus": "Briefly explain the role of another god / goddess in any text you studied on your course.",
+            "marks": 10,
+            "components": [
+              {
+                "focus": "name of god/goddess",
+                "marks": 2,
+                "allowedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "focus": "name of text",
+                "marks": 2,
+                "allowedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "focus": "role",
+                "marks": 6,
+                "allowedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          }
+        ],
+        "retainExistingIdFor": "Briefly explain the role of another god / goddess in any text you studied on your course.",
+        "preserveConceptId": "role-another-god-goddess-text-studied",
+        "notes": [
+          "Keep one card and preserve the existing 2+2+6 manual score components.",
+          "Role bands are 1-3 general comment and 4-6 specific role in text. Retain the complete wording, not the truncated legacy notes.",
+          "Carry the paper’s another restriction and both supplied deity images as context. Do not enumerate a card per deity or set text.",
+          "The scheme gives criteria but no named deity/text model for this open choice. Current official archive/R4 verification remains outstanding; no model answer may be invented."
+        ]
+      },
+      "paperPages": [
+        3
+      ],
+      "schemePages": [
+        6
+      ],
+      "illustrationPages": [
+        1
+      ],
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 3,
+          "text": "Section A                 Stimulus Questions             300 marks\n\n\nAnswer all ten of the following questions. Each question carries thirty marks.\nRefer to the images on Paper X as indicated for Questions 1-6.\n\nQuestion 1                                                                       (30 marks)\n\nImage A shows an Olympian god and Image B shows an Olympian goddess.\n\n(a)   Complete the table below based on Image A and Image B.\n\n   Image                Greek Name          Roman Name               Symbol\n\n    A                                         Mercury\n\n    B\n\n\n(b)  Which image do you like more? Give reasons for your answer based on details from Image A\n     or Image B.\n\n\n\n\n\n(c)    Briefly explain the role of another god / goddess in any text you studied on your course.\n\n Name of god / goddess:\n\n Name of text:\n\n Role of god / goddess in text:\n\n\n\n\n\nLeaving Certificate Examination 2024\nClassical Studies – Ordinary Level                 3"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 6,
+          "text": "                           Leaving Certificate Classical Studies 2024\n                                      Ordinary Level\n                                   Marking Scheme\n\nSection A: 300 marks\n    1.  30 marks\n        (a) 10 marks, 2 marks each\n        (b) 10 marks, banded:\n               1-5: very basic/basic (general); 6-10: partial/full (specific details).\n         (c) 10 marks, 2 marks name of god/goddess, 2 marks name of text, 6 marks role (1-3\n       general comment; 4-6 specific role in text).\n\n    2.  30 marks\n    (a) 10 marks, 1 mark for each feature, 1-4 marks for each description (based on level of detail)\n    (b) 8 marks, 2 marks for each fact\n    (c) 12 marks, banded:\n         1-6: very basic; 7-10: basic/incomplete; 11-12: partial/full (based on level of detail,\n       amount of evidence, quality of reasons)\n          •   Indicative Material: religious or civic importance of temple; sense of community,\n                 festivals, at least one temple must be referenced for full marks.\n\n    3. 30 marks\n      (a) 1-4 marks (based on level of detail): any one valid point\n      (b) 2 marks (1+1): Corinthian Women or Greek sailors; also accept perspective of audience/\n     community.\n       (c) 12 marks, banded:\n         1-6: very basic; 7-10: basic/incomplete; 11-12: partial/full (based on level of detail,\n       amount of evidence, quality of analysis/development)\n          •   Indicative Material: sense of one voice is powerful, remain on stage for most of the\n               play, group of masks is dramatic; tension that they cannot change the outcome of\n             the play; makes audience feel they are part of performance, address key questions,\n            dance and sing.\n       (d) 12 marks, banded:\n         1-6: very basic; 7-10: basic/incomplete; 11-12: partial/full (based on level of detail,\n       amount of evidence, quality of reasons)\n\n          •   Indicative Material: narrator/ commentator of TV shows/ sports matches; chorus in\n             a musical/ panto production.\n\n\n\n\n\n                                           1"
+        }
+      ],
+      "preservesAggregateMarks": true,
+      "sourceImages": [
+        "pages/2024-ol-paper-03.png",
+        "pages/2024-ol-scheme-06.png",
+        "pages/2024-ol-illustrations-01.png"
+      ]
+    },
+    {
+      "id": "clas-2024-ol-q8b",
+      "sitting": "2024-ol",
+      "before": {
+        "id": "clas-2024-ol-q8b",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2024,
+        "section": "A",
+        "topicId": "classical-studies-3-3",
+        "conceptId": "key-message-another-ode-epode-horace",
+        "questionRef": "2024 OL Q8(b)",
+        "questionText": "Discuss the key message(s) of another ode or epode by Horace. Name of ode / epode: Key message(s):",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 12,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Language, message(s), connection, direct referencing needed for top marks but quotation not essential for a well-developed answered references scenes/messages from chosen poem",
+            "marks": 12
+          }
+        ],
+        "notes": "The scheme prints '12 marks, 2 marks for name of poem + 10 marks banded for discussion:' for this ask. Partial credit: 1-5: very basic/basic (general); 6-10: partial/full (specific points, quality of analysis/ use of",
+        "stem": "Read this extract from Horace’s Odes 1.11: Be truthful, strain the wine, and scale back your long hopes to a short period. While we speak, envious time will have already fled: seize the day, trusting as little as possible in the next day.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Classical Studies 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2024-ol:Q8(b-title)",
+          "sitting": "2024-ol",
+          "address": "Q8(b-title)",
+          "key": [
+            "2024-ol",
+            "Q8",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 12,
+          "schemePage": 8,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2024-ol-q8b"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2024-ol:Q8(b-discussion)",
+          "sitting": "2024-ol",
+          "address": "Q8(b-discussion)",
+          "key": [
+            "2024-ol",
+            "Q8",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 12,
+          "schemePage": 8,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2024-ol-q8b"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "retain-open-response",
+        "unitCount": 1,
+        "reason": "The title names the student’s chosen poem for the requested discussion. It is one open response with a required title field and a discussion component, not a separate question for each possible poem or a detached title-recall task.",
+        "parts": [
+          {
+            "focus": "Discuss the key message(s) of another ode or epode by Horace.",
+            "marks": 12,
+            "components": [
+              {
+                "focus": "name of poem",
+                "marks": 2,
+                "allowedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "focus": "discussion",
+                "marks": 10,
+                "allowedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "retainExistingIdFor": "Discuss the key message(s) of another ode or epode by Horace.",
+        "preserveConceptId": "key-message-another-ode-epode-horace",
+        "notes": [
+          "Keep the another restriction and the printed Odes 1.11 extract as context.",
+          "Discussion bands are 1-5 very basic/basic (general) and 6-10 partial/full, with the full printed qualification about specific points, quality of analysis/use of examples.",
+          "Current single twelve-mark indicative-material row must become a two-mark title component plus the proper ten-mark banded discussion; indicative guidance is not itself a claimable answer.",
+          "Needs the shared Classical rubric treatment; do not label it as another subject or approximate the printed bands with one binary row."
+        ]
+      },
+      "paperPages": [
+        12
+      ],
+      "schemePages": [
+        8
+      ],
+      "illustrationPages": [],
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 12,
+          "text": "Question 8                                                                       (30 marks)\n\nRead this extract from Horace’s Odes 1.11:\n\n         Be truthful, strain the wine, and scale back your long hopes to a short period.\n          While we speak, envious time will have already fled:\n            seize the day, trusting as little as possible in the next day.\n\n(a)    List three pieces of advice that Horace gives in this extract.\n\n  1.\n\n  2.\n\n  3.\n\n(b)   Discuss the key message(s) of another ode or epode by Horace.\n\n Name of ode / epode:\n\n Key message(s):\n\n\n\n\n\n(c)   In your opinion, what is Socrates’ key message in Plato’s Crito? Explain your answer.\n\n\n\n\n\nLeaving Certificate Examination 2024\nClassical Studies – Ordinary Level                 12"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 8,
+          "text": "                       Leaving Certificate Classical Studies 2024\n                                   Ordinary Level\n                                Marking Scheme\n\n  (c) 10 marks, banded:\n    1-5: very basic/basic (general); 6-10: partial/full (specific points, level of detail, quality of\n   information)\n\n       •   Indicative Material: Priam’s death, Sinon’s deception, dream of Hector, Creusa\n           ghost, Aeneas almost kills Helen, Anchises omen about Ascanius and Troy burning.\n\n\n7. 30 marks\n(a) 12 marks, banded:\n    1-6: very basic; 7-10: basic/incomplete; 11-12: partial/full (quality of analysis/ use of\n   evidence from Text A and Text B).\n\n       •   Indicative Material: big change in tone from beginning to end; from love to hate.\n(b) 8 marks, banded:\n    1-4: very basic/basic (general); 5-8: partial/full (specific details, link to wider context of\n    Aeneid).\n\n       •   Indicative Material: Duty to Rome, stayed in Carthage making Dido think he would\n            stay, Dido’s role as Queen before Aeneas arrived, role of gods/fate.\n          o  Blame can be one sided, must be supported by reference not simply\n                 personal response.\n(c) 10 marks, 2 marks each.\n\n8. 30 marks\n  (a) 6 marks, 2 marks each\n  (b) 12 marks, 2 marks for name of poem + 10 marks banded for discussion:\n    1-5: very basic/basic (general); 6-10: partial/full (specific points, quality of analysis/ use of\n   examples from text)\n\n     •   Indicative Material: Language, message(s), connection, direct referencing needed for\n        top marks but quotation not essential for a well-developed answered references\n        scenes/messages from chosen poem.\n   (c) 12 marks, 2 marks for key message + 10 marks banded for explanation:\n    1-5: very basic/basic (general); 6-10: partial/full (specific points, quality of analysis/ use of\n   examples from text)\n\n     •   Indicative Material: Key Message - duty to one’s-beliefs, duty of citizen to follow the\n         law, good life means doing what is just.\n\n                                       3"
+        }
+      ],
+      "preservesAggregateMarks": true,
+      "sourceImages": [
+        "pages/2024-ol-paper-12.png",
+        "pages/2024-ol-scheme-08.png"
+      ]
+    },
+    {
+      "id": "clas-2024-ol-q8c",
+      "sitting": "2024-ol",
+      "before": {
+        "id": "clas-2024-ol-q8c",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2024,
+        "section": "A",
+        "topicId": "classical-studies-3-3",
+        "conceptId": "opinion-socrates-key-message-plato-crito",
+        "questionRef": "2024 OL Q8(c)",
+        "questionText": "In your opinion, what is Socrates’ key message in Plato’s Crito? Explain your answer.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 12,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Key Message - duty to one’s-beliefs, duty of citizen to follow the law, good life means doing what is just",
+            "marks": 12
+          }
+        ],
+        "notes": "The scheme prints '12 marks, 2 marks for key message + 10 marks banded for explanation:' for this ask. Partial credit: 1-5: very basic/basic (general); 6-10: partial/full (specific points, quality of analysis/ use of",
+        "stem": "Read this extract from Horace’s Odes 1.11: Be truthful, strain the wine, and scale back your long hopes to a short period. While we speak, envious time will have already fled: seize the day, trusting as little as possible in the next day.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Classical Studies 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2024-ol:Q8(c-message)",
+          "sitting": "2024-ol",
+          "address": "Q8(c-message)",
+          "key": [
+            "2024-ol",
+            "Q8",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 12,
+          "schemePage": 8,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2024-ol-q8c"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2024-ol:Q8(c-explanation)",
+          "sitting": "2024-ol",
+          "address": "Q8(c-explanation)",
+          "key": [
+            "2024-ol",
+            "Q8",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 12,
+          "schemePage": 8,
+          "marks": 10,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2024-ol-q8c"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "retain-open-response",
+        "unitCount": 1,
+        "reason": "The message is the thesis of the student’s explanation of Crito. The instruction asks for one supported opinion; the two marking components remain within that developed response.",
+        "parts": [
+          {
+            "focus": "In your opinion, what is Socrates’ key message in Plato’s Crito? Explain your answer.",
+            "marks": 12,
+            "components": [
+              {
+                "focus": "key message",
+                "marks": 2,
+                "allowedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "focus": "explanation",
+                "marks": 10,
+                "allowedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "retainExistingIdFor": "In your opinion, what is Socrates’ key message in Plato’s Crito? Explain your answer.",
+        "preserveConceptId": "opinion-socrates-key-message-plato-crito",
+        "notes": [
+          "Keep one card with 2+10 scoring; retain the complete 1-5 and 6-10 descriptors.",
+          "Current single twelve-mark indicative-material row wrongly makes thesis examples an all-or-nothing answer. Preserve Indicative Material as examples only.",
+          "The Horace extract on the same page is not the text being assessed in this Crito question. Do not present it as a required Crito source passage.",
+          "Needs the shared Classical rubric treatment, without generic subject-label fallbacks."
+        ]
+      },
+      "paperPages": [
+        12
+      ],
+      "schemePages": [
+        8
+      ],
+      "illustrationPages": [],
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperText": [
+        {
+          "pdfPage": 12,
+          "text": "Question 8                                                                       (30 marks)\n\nRead this extract from Horace’s Odes 1.11:\n\n         Be truthful, strain the wine, and scale back your long hopes to a short period.\n          While we speak, envious time will have already fled:\n            seize the day, trusting as little as possible in the next day.\n\n(a)    List three pieces of advice that Horace gives in this extract.\n\n  1.\n\n  2.\n\n  3.\n\n(b)   Discuss the key message(s) of another ode or epode by Horace.\n\n Name of ode / epode:\n\n Key message(s):\n\n\n\n\n\n(c)   In your opinion, what is Socrates’ key message in Plato’s Crito? Explain your answer.\n\n\n\n\n\nLeaving Certificate Examination 2024\nClassical Studies – Ordinary Level                 12"
+        }
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 8,
+          "text": "                       Leaving Certificate Classical Studies 2024\n                                   Ordinary Level\n                                Marking Scheme\n\n  (c) 10 marks, banded:\n    1-5: very basic/basic (general); 6-10: partial/full (specific points, level of detail, quality of\n   information)\n\n       •   Indicative Material: Priam’s death, Sinon’s deception, dream of Hector, Creusa\n           ghost, Aeneas almost kills Helen, Anchises omen about Ascanius and Troy burning.\n\n\n7. 30 marks\n(a) 12 marks, banded:\n    1-6: very basic; 7-10: basic/incomplete; 11-12: partial/full (quality of analysis/ use of\n   evidence from Text A and Text B).\n\n       •   Indicative Material: big change in tone from beginning to end; from love to hate.\n(b) 8 marks, banded:\n    1-4: very basic/basic (general); 5-8: partial/full (specific details, link to wider context of\n    Aeneid).\n\n       •   Indicative Material: Duty to Rome, stayed in Carthage making Dido think he would\n            stay, Dido’s role as Queen before Aeneas arrived, role of gods/fate.\n          o  Blame can be one sided, must be supported by reference not simply\n                 personal response.\n(c) 10 marks, 2 marks each.\n\n8. 30 marks\n  (a) 6 marks, 2 marks each\n  (b) 12 marks, 2 marks for name of poem + 10 marks banded for discussion:\n    1-5: very basic/basic (general); 6-10: partial/full (specific points, quality of analysis/ use of\n   examples from text)\n\n     •   Indicative Material: Language, message(s), connection, direct referencing needed for\n        top marks but quotation not essential for a well-developed answered references\n        scenes/messages from chosen poem.\n   (c) 12 marks, 2 marks for key message + 10 marks banded for explanation:\n    1-5: very basic/basic (general); 6-10: partial/full (specific points, quality of analysis/ use of\n   examples from text)\n\n     •   Indicative Material: Key Message - duty to one’s-beliefs, duty of citizen to follow the\n         law, good life means doing what is just.\n\n                                       3"
+        }
+      ],
+      "preservesAggregateMarks": true,
+      "confirmedContextIssue": {
+        "currentStem": "Read this extract from Horace’s Odes 1.11: Be truthful, strain the wine, and scale back your long hopes to a short period. While we speak, envious time will have already fled: seize the day, trusting as little as possible in the next day.",
+        "requiredSubject": "Plato’s Crito",
+        "unrelatedStemSubject": "Horace’s Odes 1.11",
+        "paperPage": 12,
+        "proposedAction": "Remove the unrelated Horace instruction/passage from this card; preserve the printed Crito question and question-page binding. Review a source-question binding rather than calling Horace the required extract.",
+        "implementationStatus": "not applied"
+      },
+      "sourceImages": [
+        "pages/2024-ol-paper-12.png",
+        "pages/2024-ol-scheme-08.png"
+      ]
+    }
+  ],
+  "remainingCardIds": [
+    "clas-2021-hl-t10ia",
+    "clas-2021-hl-t10ib",
+    "clas-2021-hl-t10iia",
+    "clas-2021-hl-t10iiia",
+    "clas-2021-hl-t10ivc",
+    "clas-2021-hl-t5iiic",
+    "clas-2021-hl-t8iia",
+    "clas-2021-hl-t8iib",
+    "clas-2021-hl-t8iiia",
+    "clas-2021-ol-t10ic",
+    "clas-2021-ol-t4iib",
+    "clas-2021-ol-t5ia",
+    "clas-2021-ol-t5iib",
+    "clas-2021-ol-t9iia",
+    "clas-2021-ol-t9iiia",
+    "clas-2022-hl-t10ia",
+    "clas-2022-hl-t5iiia",
+    "clas-2022-hl-t6ia",
+    "clas-2022-hl-t6iia",
+    "clas-2022-hl-t8iva",
+    "clas-2022-hl-t9ia",
+    "clas-2022-hl-t9ib",
+    "clas-2022-hl-t9iiia",
+    "clas-2022-ol-t2ivb",
+    "clas-2022-ol-t5iiic",
+    "clas-2022-ol-t6iia",
+    "clas-2022-ol-t8iiid",
+    "clas-2022-ol-t8iva",
+    "clas-2023-hl-q1a",
+    "clas-2023-hl-q10b",
+    "clas-2023-hl-q2a",
+    "clas-2023-hl-q2c",
+    "clas-2023-hl-q5a",
+    "clas-2023-hl-q6a",
+    "clas-2023-hl-q9a",
+    "clas-2023-ol-q3e",
+    "clas-2023-ol-q4a",
+    "clas-2023-ol-q9a",
+    "clas-2023-ol-q9c"
+  ],
+  "summary": {
+    "multiTaskReferences": 50,
+    "reviewedReferences": 11,
+    "remainingReferences": 39,
+    "proposedSplitReferences": 6,
+    "proposedRetainedOpenResponses": 4,
+    "proposedRetainedDiagram": 1,
+    "firstReaderCandidateTasksAtReviewedReferences": 31,
+    "proposedPracticeUnitsAtReviewedReferences": 24,
+    "appliedCardChanges": 0,
+    "independentReviewComplete": false,
+    "completionClaim": false
+  },
+  "releaseConstraints": [
+    "Preserve every existing ID and concept; assign original ID to the first reviewed task only after independent boundary approval.",
+    "New tasks require exact source wording, figures and same-heading Atlas filings in the same commit.",
+    "Existing marks changes require the live-card rule to be resolved before release.",
+    "No automatic change to frozen first-reader counts, census, coverage baseline or application files from these proposals."
+  ],
+  "sourcePageManifest": "source-pages.json"
+}
