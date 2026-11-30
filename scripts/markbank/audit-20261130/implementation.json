@@ -16,7 +16,7 @@
     "lt-2024-hl-a-1-c",
     "maths-2026-hl-p2-q1-a"
   ],
-  "status": "persistent_goal_active_accounting_2019_verified_full_audit_open",
+  "status": "persistent_goal_active_history_source_verified_full_audit_open",
   "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
   "categories": [
     {
@@ -645,6 +645,22 @@
       ],
       "visualReview": "2018 Higher flooring question, original paper reader at 125%, single two-page scheme table and 5/18 scoring visibly checked in Chrome at 390 × 844 in both themes. Other repaired cards, laptop review and signed-in navigation remain open.",
       "finalFollowup": "42 Engineering/shared-reader checks pass after removing duplicated question figures already included in the complete source crops. All 181 final fingerprint/Engineering checks pass; exact runtime comparison confirms only the six Engineering and four Home Economics cards change, with all counts, IDs and references retained."
+    },
+    "historyOriginalIssues": {
+      "cards": 4,
+      "originalIssues": 4,
+      "tests": 403,
+      "testFiles": 8,
+      "finalFollowup": "87 tests across five History/shared-reader files pass after correcting the read-only assessment footer. Configured test type checking and changed-TypeScript lint pass.",
+      "reconciliation": "4943/4943 asks, 4943 cards, zero excluded, open, orphan or unparsed tasks. Eight pre-existing census flags remain.",
+      "authoring": "The full original author reproduces all 4943 current authored cards exactly. Eight PDF hashes and three exact source crops replay; conflicting edits are rejected.",
+      "preservation": "Exactly four runtime records change. All card IDs, references, question text, complete stems and task totals remain. All fourteen unpriced reference-row IDs and answer texts survive; the conflated Ricci r-1 whole-answer claim is retired.",
+      "sourceEvidence": "history-original-issues.json",
+      "sourceRoutes": "The 2016 Early Modern paper, 2016 scheme, 2013 Later Modern paper and 2022 deferred scheme return HTTP 200 application/pdf at their exact reader URLs.",
+      "agreedFrame": "75 distinct checks across four History, stem, essay and Home Economics files pass; the final 30-test repeat verifies the corrected footer and manual confidence grading.",
+      "visualReview": "Picture Y appears complete, without Picture X or neighbouring questions, in both 390 × 844 phone themes. The 2022 deferred model paragraphs are plain reading material in both themes; its published scale opens in the light reader, and the corrected whole-response footer is visible in both themes. Final Calvin-reader, Ricci scoring, laptop and signed-in checks remain open after ScreenCaptureKit failure -3811.",
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings"
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",
@@ -673,15 +689,17 @@
     "testFiles": 8,
     "testsPassed": 341,
     "testTypecheck": "passed",
-    "latestLocalReviewCommit": "ceeb13445f65c8a629fa4ab9088380955c5e20d4",
+    "latestLocalReviewCommit": "382575e29c07e1cd51fa8a68e5f7fb071544245a",
     "latestChecks": {
-      "auditDataCommit": "69012382 plus five reviewed CS/Business changes in this commit",
+      "auditDataCommit": "dcabee219a703ffa1679b5d0f91572b2613a52c9",
       "files": 5,
-      "passed": 232,
-      "sharedDesignComponentsUnchanged": false,
-      "designChange": "Only the optional printedOutput block was inserted in SessionScreen; the three other shared components retain their reviewed hashes.",
-      "visualAcceptance": "2023 OL question/output checked in both phone themes; final answer, reader and laptop acceptance open."
+      "passed": 48,
+      "finalEngineeringFollowup": 14,
+      "designChange": "Source-reader reveal guard only; unchanged SourceMaterialReader, AccountingAssessment and BusinessRubricPanel. History integration is the next checkpoint.",
+      "visualAcceptance": "Home Economics 2018 flooring question, reader, answer and 5/18 scoring pass in both phone themes; other combinations remain open."
     },
-    "printedOutputPatch": "printed-output-integration.patch"
+    "printedOutputPatch": "printed-output-integration.patch",
+    "answerReaderPatch": "answer-reader-integration.patch",
+    "referenceAnswerPatch": "reference-answer-integration.patch"
   }
 }

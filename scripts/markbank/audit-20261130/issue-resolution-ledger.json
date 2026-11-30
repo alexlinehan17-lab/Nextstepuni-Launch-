@@ -1471,12 +1471,12 @@
         "S1",
         "S4"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "hist-2016-hl-em-s1-q3a",
           "snapshotFingerprint": "3dcdc6507ffe920b2d4ada8e4f5ff19375b4cd7791430bf0a58347f2f54e0517",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -1495,8 +1495,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "history-original-issues.json",
+        "test/historyAuditSources.test.tsx",
+        "reference-answer-integration.patch",
+        "design-review.md"
+      ],
+      "remaining": "Complete the remaining card/device/theme and signed-in review in Claude’s frame. Picture Y and read-only objectivity guidance have phone light/dark checks; the remaining Calvin-reader and Ricci scoring visual checks were interrupted by the macOS capture failure."
     },
     {
       "id": "history-issue-2",
@@ -1505,17 +1510,22 @@
       "categories": [
         "S2"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "hist-2013-ol-lm-s3t6a-q4",
           "snapshotFingerprint": "73bf7b504c6782a4d87097ba5ab8231d0c0654e7568c04e3ca8d70e3ea99b894",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "history-original-issues.json",
+        "test/historyAuditSources.test.tsx",
+        "reference-answer-integration.patch",
+        "design-review.md"
+      ],
+      "remaining": "Complete the remaining card/device/theme and signed-in review in Claude’s frame. Picture Y and read-only objectivity guidance have phone light/dark checks; the remaining Calvin-reader and Ricci scoring visual checks were interrupted by the macOS capture failure."
     },
     {
       "id": "history-issue-3",
@@ -1525,12 +1535,12 @@
         "S8",
         "S11"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "hist-2010-ol-em-s3t2a-q2",
           "snapshotFingerprint": "67cc8e5de453c8337c080a13f13af1c1169e3ab41b2739d29a4e76983746cc24",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -1543,8 +1553,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "history-original-issues.json",
+        "test/historyAuditSources.test.tsx",
+        "reference-answer-integration.patch",
+        "design-review.md"
+      ],
+      "remaining": "Complete the remaining card/device/theme and signed-in review in Claude’s frame. Picture Y and read-only objectivity guidance have phone light/dark checks; the remaining Calvin-reader and Ricci scoring visual checks were interrupted by the macOS capture failure."
     },
     {
       "id": "history-issue-4",
@@ -1553,12 +1568,12 @@
       "categories": [
         "S11"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "hist-2022-hl-deferred-lm-s1-q3b",
           "snapshotFingerprint": "2ba03a80a6332902a4fd1064e7467551f2de05e1fadeb4b2e2d12f2ee735c525",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -1569,8 +1584,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "history-original-issues.json",
+        "test/historyAuditSources.test.tsx",
+        "reference-answer-integration.patch",
+        "design-review.md"
+      ],
+      "remaining": "Complete the remaining card/device/theme and signed-in review in Claude’s frame. Picture Y and read-only objectivity guidance have phone light/dark checks; the remaining Calvin-reader and Ricci scoring visual checks were interrupted by the macOS capture failure."
     },
     {
       "id": "politics-and-society-issue-1",

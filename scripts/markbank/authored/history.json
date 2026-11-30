@@ -25381,11 +25381,23 @@
   "totalMarks": 6,
   "rows": [
    {
-    "id": "r-1",
-    "kind": "point",
+    "id": "novelties",
+    "kind": "anyN",
     "verbatim": "Venetian prisms / European books / Paintings and engravings / Sundials / Clocks / Maps",
     "marks": 6,
-    "contextNote": "Any three 2M x 3"
+    "contextNote": "Any three 2M x 3",
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "options": [
+      "Venetian prisms",
+      "European books",
+      "Paintings and engravings",
+      "Sundials",
+      "Clocks",
+      "Maps"
+     ]
+    }
    }
   ],
   "notes": "Early Modern field of study. The scheme prints '6M' for this ask.",
@@ -104064,22 +104076,33 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "Positive: Praises the “brave crew” of the helicopter Negative: Suggests that helicopters are “vulnerable” and losing a “deadly fight”",
+    "verbatim": "Positive: Praises the “brave crew” of the helicopter\n\nNegative: Suggests that helicopters are “vulnerable” and losing a “deadly fight”",
     "marks": 6
    }
   ],
   "notes": "Later Modern field of study. The scheme prints '6M' for this ask.",
   "stem": "Picture Y on page 15 is the cover of the U.S. magazine Life (16/4/1965). It shows a helicopter crew in action during the Vietnam War. Study it and answer the following questions.",
   "sourceMaterial": {
-   "kind": "source-text",
-   "label": "OFFICIAL EXTRACT",
-   "title": "The extract",
+   "kind": "source-illustration",
+   "label": "Original magazine cover",
+   "title": "Picture Y · Life magazine",
    "pages": [
-    14,
     15
    ],
    "attribution": "SEC History 2013 Ordinary Level examination paper, Later Modern — © State Examinations Commission.",
-   "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+   "presentationNote": "Use Picture Y to answer the question above.",
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.24024732,
+      0.40973872,
+      0.76610333,
+      0.91211401
+     ]
+    }
+   ],
+   "displayInline": true
   }
  },
  {
@@ -173106,7 +173129,34 @@
    ],
    "attribution": "SEC History 2016 Higher Level examination paper, Early Modern — © State Examinations Commission.",
    "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
-  }
+  },
+  "answerPresentation": "reference",
+  "additionalSourceMaterials": [
+   {
+    "kind": "marking-scheme",
+    "label": "Published marking scale",
+    "title": "Quality scale for the complete response",
+    "pages": [
+     22
+    ],
+    "regions": [
+     {
+      "p": 22,
+      "r": [
+       0.26204394,
+       0.35989168,
+       0.85668211,
+       0.43234512
+      ]
+     }
+    ],
+    "sourceFileid": "LC004ALP000EV",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "attribution": "SEC History 2016 Higher Level marking scheme — © State Examinations Commission.",
+    "presentationNote": "Assess the complete response using the printed scale and any stated limit."
+   }
+  ]
  },
  {
   "id": "hist-2016-hl-em-s1-q3b",
@@ -455379,7 +455429,8 @@
     "kind": "point",
     "verbatim": "The candidate may attempt to define what he/she understands by objectivity, e.g. to give a fair account of events/ to try to take all sides into consideration/ freedom from bias/ not one-sided or personal/ exclusion of personal feelings or beliefs, etc.",
     "marks": null,
-    "openList": true
+    "openList": true,
+    "contextNote": "Answers may include points such as the following:"
    },
    {
     "id": "r-3",
@@ -455428,7 +455479,34 @@
    ],
    "attribution": "SEC History 2022 Higher Level deferred examination paper, Later Modern — © State Examinations Commission.",
    "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
-  }
+  },
+  "answerPresentation": "reference",
+  "additionalSourceMaterials": [
+   {
+    "kind": "marking-scheme",
+    "label": "Published marking scale",
+    "title": "Quality scale for the complete response",
+    "pages": [
+     9
+    ],
+    "regions": [
+     {
+      "p": 9,
+      "r": [
+       0.23352711,
+       0.66152019,
+       0.8702665,
+       0.72209026
+      ]
+     }
+    ],
+    "sourceFileid": "LC004ALP000EV-deferred",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "attribution": "SEC History 2022 Higher Level deferred marking scheme — © State Examinations Commission.",
+    "presentationNote": "Assess the complete response using the printed scale and any stated limit."
+   }
+  ]
  },
  {
   "id": "hist-2022-hl-deferred-lm-s1-q4",

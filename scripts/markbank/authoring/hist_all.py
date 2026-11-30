@@ -80,6 +80,7 @@ from hist_scheme import HistScheme, GRID_WORDS, NOTE_CAP      # noqa: E402
 from hist_topics import topic_for, concept_for, TITLES        # noqa: E402
 from hist_rows import split_priced, step_counted             # noqa: E402
 from hist_figures import figure_key                          # noqa: E402
+import hist_audit_20261130                                    # noqa: E402
 from align import bag, score                                  # noqa: E402
 
 LEVELS = ('hl', 'ol')
@@ -1094,6 +1095,7 @@ def build():
                             row['verbatim'] = document_lines(row['verbatim'])
                     printed_lines(card)
                     cards.append(card)
+    hist_audit_20261130.apply(cards)
     return (cards, exclusions, refused, examples, title_pairs, tariff_checks,
             extra_topic_checks, title_variants)
 

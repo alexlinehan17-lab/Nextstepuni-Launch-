@@ -96,6 +96,15 @@
       "before": "5568efefaf99e3e7",
       "after": "31192cc2c1a85f17",
       "followup": "Exactly four reviewed cards change: source answer tables once behind reveal and plain student instructions. Every row identity, price, partial-mark choice, group, task total and original question binding is preserved."
+    },
+    {
+      "subject": "history",
+      "cardsUnchanged": 4943,
+      "refsHashUnchanged": "1a23027de607a73b",
+      "before": "8802fc867bca0910",
+      "after": "e0ba39675f198b90",
+      "sourceEvidence": "history-original-issues.json",
+      "change": "Exactly four original-source cards change: isolate Picture Y, price any three novelties at two marks each, present two whole-response models as reference guidance and restore their original quality scales. All question identities, complete stems, task totals and reference fingerprints remain."
     }
   ]
 }

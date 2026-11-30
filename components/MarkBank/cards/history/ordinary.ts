@@ -4873,7 +4873,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name three novelties shown by Matteo Ricci to people in China.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Venetian prisms / European books / Paintings and engravings / Sundials / Clocks / Maps", marks: 6, contextNote: "Any three 2M x 3" },
+    { id: "novelties", kind: "anyN", verbatim: "Venetian prisms / European books / Paintings and engravings / Sundials / Clocks / Maps", marks: 6, contextNote: "Any three 2M x 3", group: {"claimMax":3,"perOption":2,"options":["Venetian prisms","European books","Paintings and engravings","Sundials","Clocks","Maps"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -14647,18 +14647,29 @@ export const CARDS: SecCard[] = [
     questionText: "From the evidence of its cover, does Life take a positive or negative view of the American war effort? Briefly explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Positive: Praises the “brave crew” of the helicopter Negative: Suggests that helicopters are “vulnerable” and losing a “deadly fight”", marks: 6 },
+    { id: "r-1", kind: "point", verbatim: "Positive: Praises the “brave crew” of the helicopter\n\nNegative: Suggests that helicopters are “vulnerable” and losing a “deadly fight”", marks: 6 },
     ],
     sourceMaterial: {
-          "kind": "source-text",
-          "label": "OFFICIAL EXTRACT",
-          "title": "The extract",
+          "kind": "source-illustration",
+          "label": "Original magazine cover",
+          "title": "Picture Y · Life magazine",
           "pages": [
-                14,
                 15
           ],
           "attribution": "SEC History 2013 Ordinary Level examination paper, Later Modern — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Use Picture Y to answer the question above.",
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.24024732,
+                            0.40973872,
+                            0.76610333,
+                            0.91211401
+                      ]
+                }
+          ],
+          "displayInline": true
     },
   } as SecCard,
   {
