@@ -1,0 +1,8 @@
+{
+  "failure": "Initial count-bridge assertion failed before writing comparison report.",
+  "cause": "Expected the raw reader to match the earlier 44-key census. Actual output has 45 rows: its duplicate Q9(b)(i) direction is collapsed in the census.",
+  "retainedIndependentCount": 41,
+  "correction": "Record 45 raw rows, 44 unique keys and the exact duplicate separately. Independent source reading unchanged.",
+  "commitSequence": "Source-reading commit 1a2241e6a was pushed after the comparison assertion failed because the shell did not stop; this follow-up preserves and completes the diagnostic.",
+  "automaticChecksClaimed": false
+}
