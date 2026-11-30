@@ -577,3 +577,29 @@ Ordinary while recovering the actual 2011 scheme. Current official archive
 verification, independent review, authoring, card/Atlas coverage and live
 release remain. Neither the source counts nor passing integrity establish
 subject completion.
+
+## 2010 Ordinary source reading
+
+`2010-ol/` records 101 first-reader asks across 94 printed parts. All 94 marks
+and pages match the unchanged reader. Six boundaries add seven asks: Catullus'
+three roles, Tiberius' two relationships, temple identity/location, statue
+period/reasons, relief variety/depth and two mosaic figures. Relationships
+retain shared fifteen with unassigned 8/7. Both any-two-of-three pools remain
+single tasks; named-poem and three-men responses without separate prices stay
+whole. Three partial-credit routes, Athena's unquantified full-mark requirement,
+five sparse-guidance flags, footer captures and dependent contexts are retained.
+
+The separate 2010 source note distinguishes Anaxarchus' argument from the
+seers' consolation and explains why Sulpicius' hypothetical future should not
+be converted into a claim that Tullia had never married. Frozen ledgers and
+literal SEC wording are unchanged.
+
+Measurement is **32 complete first readings / 2,750 asks / 2,509 raw reader
+rows / 2,508 unique reader keys / 96 verified PDF hashes / zero new cards**.
+All thirty-one earlier ledgers and application/shared-reader bytes are
+unchanged; the required three-file 259-pass evidence is retained. The sole
+incomplete reading among the 33 saved papers is 2011 Ordinary, whose nominal
+scheme is a question paper. Actual scheme recovery, current official archive
+verification, independent review, whole-subject reconciliation, card authoring,
+Atlas coverage and coordinator release remain. The saved listing still cannot
+establish nonpublication of 2020 Ordinary or deferred sittings.

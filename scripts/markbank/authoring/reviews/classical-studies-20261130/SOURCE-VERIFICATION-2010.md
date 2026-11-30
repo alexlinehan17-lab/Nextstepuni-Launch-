@@ -38,3 +38,33 @@ historian assessment, and the vase's identity/use/scene. The Cicero examples
 allocation mismatch, missing printed tariff and Classical partial-credit
 ambiguity are directly visible source issues, not resolved by these ancient
 text checks. Independent boundary review is still required.
+
+## Ordinary Topic 2(ii)(b): the consolation argument belongs to Anaxarchus
+
+Scheme PDF page 5 attributes the argument that the king is above right and
+wrong to a seer. Arrian, *Anabasis* IV.9, distinguishes the soothsayers' account
+of Dionysus' anger from the subsequent consolation by Anaxarchus the Sophist.
+It is Anaxarchus who argues that the king's actions should be regarded as just.
+Plutarch, *Alexander* 52, likewise distinguishes Aristander's appeal to fate
+from Anaxarchus' argument about justice. This supports an attribution
+clarification after the reveal; retain the literal scheme passage.
+[Arrian, Anabasis IV.9](https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_IV/Chapter_IX),
+[Plutarch, Alexander 52](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Alexander%2A/8.html).
+
+## Ordinary Topic 3(iii)(a): read the marriage passage as a lost future
+
+Scheme PDF page 7 compresses Sulpicius' hypothetical discussion of marriage
+and children. *Letters to Friends* IV.5.3 asks what future Tullia could have
+expected through marriage or sons' public careers under the changed political
+conditions. IV.5.5 then explicitly recalls her previous marriages. Thus the
+counterfactual does not establish that she had never married. Do not label
+the scheme's hypothetical itself a proven factual error, and do not turn it
+into a biographical assertion that she was unmarried. The exact prescribed
+extract's translation remains to be compared if wording clarification is used.
+[Sulpicius to Cicero, Letters to Friends IV.5.3 and IV.5.5](https://en.wikisource.org/wiki/Letters_to_his_Friends/Book_4).
+
+The Higher Plato check above also informs Ordinary T9(i)(a): the text supports
+assignment of children between classes by nature, not unrestricted adult
+occupational mobility. Ordinary Germanicus interpretation, figure mappings,
+sparse guidance/current archive checks and all independent boundaries remain
+open. Neither first-reader ledger has been changed by these source checks.

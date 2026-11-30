@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:10:22.614971+00:00",
+  "updatedAt": "2026-11-30T20:20:29.583268+00:00",
   "goalStatus": "Active: confirmed by get_goal after Alex resumed on 30 November 2026.",
   "subject": {
     "branch": "codex/classical-studies-20261130",
@@ -275,6 +275,15 @@
         "level": "hl",
         "asks": 92,
         "record": "2010-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head recorded in plans checkpoint after push.",
+        "head": "ef5cfe6d202acf51e69052d600adc628135acce8",
+        "pushed": true
+      },
+      {
+        "year": 2010,
+        "level": "ol",
+        "asks": 101,
+        "record": "2010-ol/reading.json",
         "commit": "This sitting commit; exact pushed head recorded in plans checkpoint after push."
       }
     ],
@@ -285,13 +294,13 @@
     "sourceFilesLocal": 99,
     "questionPapersLocal": 33,
     "missingIllustrations": 0,
-    "next": "Read 2010 Ordinary; recover 2011 Ordinary actual scheme and complete its reading. Thirty-one complete first readings / 2649 asks; two incomplete. Nominal 2011 OL local/live Paper Trail scheme is an alternate question paper; SOURCE-ISSUE.md records evidence. No absence-of-scheme claim. Current archive verification, independent review, authoring and release remain.",
-    "head": "6792fc66d1843130846192cad76550343e165189",
-    "asksCountedSoFar": 2649,
+    "next": "Recover 2011 Ordinary actual scheme and complete its reading; thirty-two complete first readings / 2750 asks, one incomplete among saved papers. Current archive checks for 2020 Ordinary/deferred sittings and sparse scheme guidance, independent review and whole-subject reconciliation precede authoring. No absence-of-scheme claim.",
+    "head": "ef5cfe6d202acf51e69052d600adc628135acce8",
+    "asksCountedSoFar": 2750,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
-    "prHeadAtRecord": "6792fc66d1843130846192cad76550343e165189",
-    "papersStillUnread": 2,
+    "prHeadAtRecord": "ef5cfe6d202acf51e69052d600adc628135acce8",
+    "papersStillUnread": 1,
     "hostedSourceRecovery": "hosted-source-recovery.json",
     "nominalSchemesLocal": 33,
     "knownMislabelledSchemes": [
