@@ -87,6 +87,7 @@ from cl_scheme import (ClScheme, BAND, KEYLIKE, SEAM,         # noqa: E402
                        SHAPE_WORDS)
 from cl_topics import legacy_topic, current_topic             # noqa: E402
 from hist_topics import concept_for                           # noqa: E402
+from cl_source_corrections import apply_source_corrections     # noqa: E402
 
 YEARS = (2021, 2022, 2023, 2024, 2025)
 LEVELS = ('hl', 'ol')
@@ -700,7 +701,7 @@ def build():
                 card['coversAsks'] = len(asks)
                 cards.append(card)
                 stats['carded'] += 1
-    return cards, exclusions, refused, examples, stats, joins
+    return apply_source_corrections(cards), exclusions, refused, examples, stats, joins
 
 
 def _joined_question(asks):

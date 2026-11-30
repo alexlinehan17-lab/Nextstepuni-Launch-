@@ -5487,12 +5487,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Ordinary Level — © State Examinations Commission.",
     id: "clas-2025-ol-q10a", topicId: "classical-studies-1-2", conceptId: "character-who-speaking-chosen",
     section: "A", questionRef: "2025 OL Q10(a)",
-    stem: "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, aba",
+    stem: "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, abandoned, Severely injured, without a friend to help. I think you have come as friends. Say something to me.",
     questionText: "Give the name of the character who is speaking in your chosen extract.",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Medea or Philoctetes", marks: null },
-    { id: "r-2", kind: "point", verbatim: "for any valid lines", marks: null },
+    { id: "r-1", kind: "point", verbatim: "Medea or Philoctetes.", marks: 4 },
     ],
     sourceMaterial: {
           "kind": "source-text",
