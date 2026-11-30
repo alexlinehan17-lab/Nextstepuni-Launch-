@@ -509,3 +509,28 @@ new cards**, **4 unread**. All 87 complete-reading source PDF hashes and questio
 totals pass. All twenty-eight earlier ledgers and application/shared-reader bytes
 are unchanged. Next: 2011 Higher, then remaining readings before authoring.
 The full automatic goal remains active.
+
+## 2011 Higher source reading
+
+`2011-hl/` records 92 first-reader asks across 84 printed parts. All marks and
+paper pages match the unchanged reader. Three boundaries add eight asks: vase
+type/function, four theatre terms and five fixed plan labels. No shared unassigned
+group or any-N pool occurs. The better-ruler choice remains one judgment requiring
+both emperors under one grid/topic.
+
+Mantinea's named 10/20/10 stages stay inside one battle account. The vase description
+and artistic comment, awning evidence, comparisons and essays remain whole with
+written reasons for independent review. Six partial-credit routes and the unusual
+voyage-comparison grid are preserved. Five footer captures and cross-part/Photograph
+A/D contexts are recorded. The Prometheus scheme heading repeats iii, while the
+paper reader retains iv. All question and illustrated pages were inspected.
+SOURCE-VERIFICATION-2011.md confirms the Aegospotami fleet-identity discrepancy
+and Alexander/Darius encounter mismatch against ancient texts. Other source flags,
+figure mappings and independent boundary review remain open; SEC wording and
+frozen ledgers are unchanged.
+
+Current measurement: **2,557 asks from thirty of 33 available papers**, **zero
+new cards**, **3 unread**. All 90 complete-reading source PDF hashes and question
+totals pass. All twenty-nine earlier ledgers and application/shared-reader bytes
+are unchanged. Next: 2011 Ordinary, then remaining readings before authoring.
+The full automatic goal remains active.
