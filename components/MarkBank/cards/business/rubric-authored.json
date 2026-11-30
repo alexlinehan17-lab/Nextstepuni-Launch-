@@ -42363,18 +42363,6 @@
      "page": 9,
      "items": [
       {
-       "id": "e1",
-       "text": "Social Needs"
-      },
-      {
-       "id": "e2",
-       "text": "Security/Safety Needs"
-      },
-      {
-       "id": "e3",
-       "text": "Physiological/Physical Needs 3 Three reasons why a person would consider becoming an entrepreneur:"
-      },
-      {
        "id": "e4",
        "text": "Own boss / self‐employed / independent / own decisions"
       },
@@ -42402,7 +42390,8 @@
        "id": "e10",
        "text": "To continue family tradition."
       }
-     ]
+     ],
+     "presentation": "reference"
     }
    }
   },
@@ -197102,18 +197091,10 @@
      "page": 60,
      "items": [
       {
-       "id": "e1",
-       "text": "Calculations:"
-      },
-      {
        "id": "e2",
-       "text": "Break Even Point ="
-      },
-      {
-       "id": "e3",
-       "text": "Fixed Costs/Contribution per unit Calculations",
+       "text": "Break Even Point = Fixed Costs/Contribution per unit",
        "detail": [
-        "= 40,000/10 = 4,000 units only:"
+        "= 40,000/10 = 4,000 units"
        ]
       },
       {
@@ -197126,46 +197107,9 @@
        "detail": [
         "= €160,000 – €120,000 = €40,000"
        ]
-      },
-      {
-       "id": "e6",
-       "text": "Chart:"
-      },
-      {
-       "id": "e7",
-       "text": "Chart:",
-       "detail": [
-        "The table below contains information about annotations used for marking throughout the",
-        "exam paper"
-       ]
-      },
-      {
-       "id": "e8",
-       "text": "Annotation Use"
-      },
-      {
-       "id": "e9",
-       "text": "Correct element (n marks)",
-       "detail": [
-        "No marks awarded. Answer incorrect or insufficient.",
-        "Page seen by examiner / Information not valid.",
-        "Candidate’s own figure earns marks.",
-        "Surplus answer or part of answer.",
-        "Marks awarded elsewhere.",
-        "L2 2 Marks awarded for linking to text.",
-        "L3 3 Marks awarded for linking to text.",
-        "L4 4 Marks awarded for linking to text."
-       ]
-      },
-      {
-       "id": "e10",
-       "text": "Evaluation"
-      },
-      {
-       "id": "e11",
-       "text": "EVAL"
       }
-     ]
+     ],
+     "presentation": "reference"
     }
    }
   },
