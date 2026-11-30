@@ -88,6 +88,7 @@ LIVE = frozenset((y, l) for y in (2021, 2022, 2023, 2024, 2025)
 # as rubric cards on the scheme's own three rows. Grows one sitting a commit.
 LANE_SITTINGS = (
     (2026, 'hl'),
+    (2026, 'ol'),
 ) + tuple(
     # A review build may name more ("2026-hl,2026-ol"); never committed so.
     (int(y), l) for y, l in (x.split('-') for x in
