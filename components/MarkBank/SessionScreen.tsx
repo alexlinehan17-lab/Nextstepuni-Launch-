@@ -50,6 +50,7 @@ import {
   groupMarks,
   isNoSchemeCard,
   isConfidenceReviewCard,
+  isNoticeRow,
   isPointCard,
   isRubricCard,
   isUnpricedSectionCard,
@@ -254,6 +255,8 @@ export function selectAllClaims(card: SecPointCard, route?: string): {
   }
   card.rows.forEach((r, i) => {
     const id = rowId(r, i);
+    // A notice is information, never ticked (isNoticeRow).
+    if (isNoticeRow(r, card.rows)) claims[id] = 'no';
     for (const part of r.parts ?? []) claims[partClaimId(id, part.id)] = claims[id] === 'yes' ? part.marks : 'no';
   });
   if (card.questionBonus) claims[card.questionBonus.id] = 'yes';
@@ -460,6 +463,8 @@ export function marksClaimed(
   const bonus = card.questionBonus;
   return card.rows.reduce((n, r, i) => {
     const id = rowId(r, i);
+    // A notice adds nothing, whatever a saved claim says (isNoticeRow).
+    if (isNoticeRow(r, card.rows)) return n;
     // Points from an abandoned route earn nothing: the scheme forbids taking a
     // partial answer from one side of a // together with one from the other.
     if (r.route && route && r.route !== route) return n;
@@ -535,18 +540,22 @@ export function suggestGrade(
     // it". Only the chosen route counts, so a branch answered in full is not
     // marked down for the branch the paper offered instead.
     const route = committedRoute(card, claims, picks);
+    // A notice is not part of the answer (isNoticeRow): ticking it used to
+    // turn Shaky into Got it on a whole-response card, and leaving it unticked
+    // kept a complete answer from reading as complete.
     const state = card.rows.map((r, i) => {
       const id = rowId(r, i);
+      if (isNoticeRow(r, card.rows)) return 'notice';
       if (r.kind === 'anyN' && r.group) {
         const n = menuPicks(r, picks, id);
         return n === 0 ? 'none' : n >= Math.min(r.group.claimMax, r.group.options.length) ? 'full' : 'part';
       }
       return isClaimed(claims, id) ? 'full' : 'none';
     });
-    if (state.every(st => st === 'none')) return 'missed';
+    if (state.every(st => st === 'none' || st === 'notice')) return 'missed';
     const routed = card.rows.some(r => r.route);
     const complete = (!routed || route !== null)
-      && card.rows.every((r, i) => (r.route && r.route !== route) || state[i] === 'full');
+      && card.rows.every((r, i) => (r.route && r.route !== route) || state[i] === 'full' || state[i] === 'notice');
     return complete ? 'got' : 'shaky';
   }
   if (got <= 0) return 'missed';
@@ -1205,6 +1214,27 @@ const MarkRowView: React.FC<{
     </MotionDiv>
   );
 };
+
+/**
+ * A notice row (isNoticeRow): the fixed line and what the scheme prints
+ * instead, laid on the page under a hairline with a small label, as a notice
+ * is. No box and no checkbox: it adds no marks and the card completes without
+ * it. It used to be a checkbox row with a "0m" chip that a student could tick.
+ */
+const SchemeNotice: React.FC<{ row: MarkRow }> = ({ row }) => (
+  <section aria-label="Scheme notice" data-testid="mark-bank-scheme-notice"
+    style={{ margin: '12px 0 8px', padding: '10px 0 0', borderTop: `1px solid ${HAIRLINE_2}` }}>
+    <span style={{ font: `700 9.5px/1.5 ${SANS}`, letterSpacing: '.12em', textTransform: 'uppercase', color: LABEL }}>
+      Scheme notice · no marks added here
+    </span>
+    <p style={{ margin: '4px 0 0', font: `600 13px/1.45 ${SANS}`, color: INK }}>{UNPRINTED_ANSWER}</p>
+    {row.contextNote ? (
+      <p style={{ margin: '4px 0 0', font: `400 12px/1.5 ${SANS}`, color: MUTED, whiteSpace: printedLines(row.contextNote) }}>
+        {row.contextNote}
+      </p>
+    ) : null}
+  </section>
+);
 
 /* ---------------------------------------------------------- PCLM rubric ---- */
 
@@ -2749,6 +2779,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     return assessmentCard.rows
       .filter((r, i) => {
         if (r.route && route && r.route !== route) return false;
+        // A notice is not something to tick (isNoticeRow).
+        if (isNoticeRow(r, assessmentCard.rows)) return false;
         // An anyN group is partially claimable, so it is never simply "unclaimed".
         if (r.kind === 'anyN') return false;
         if (r.parts) return partsMarksClaimed(r, rowId(r, i), rowClaims) === 0;
@@ -3561,7 +3593,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                             </h3>
                           )}
                           {routeHead && <RouteHeading head={routeHead} taken={routeTaken} onSelectAll={claimRoute} />}
-                          <MarkRowView
+                          {isNoticeRow(row, assessmentCard.rows) ? <SchemeNotice row={row} /> : <MarkRowView
                             row={row} id={id} index={i}
                             wholeResponse={wholeResponseAssessment}
                             keepLines={assessmentCard.subjectId === 'history'}
@@ -3586,7 +3618,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                             languageClaims={rowClaims}
                             onClaim={setClaim}
                             onPick={togglePick}
-                          />
+                          />}
                           </React.Fragment>
                         );
                       })}
