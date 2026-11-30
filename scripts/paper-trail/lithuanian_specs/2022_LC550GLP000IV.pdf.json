@@ -1,0 +1,52 @@
+{
+ "year": 2022,
+ "paperFileid": "LC550GLP000IV.pdf",
+ "schemeFileid": "LC550GLP000IV.pdf",
+ "questions": [
+  {
+   "label": "Léamhthuiscint 1",
+   "paperPage": 4,
+   "paperY": 0.1548,
+   "schemeStartPage": 4,
+   "schemeStartY": 0.1833,
+   "schemeEndPage": 6,
+   "schemeEndY": 1.0
+  },
+  {
+   "label": "Léamhthuiscint 2",
+   "paperPage": 7,
+   "paperY": 0.0702,
+   "schemeStartPage": 7,
+   "schemeStartY": 0.0706,
+   "schemeEndPage": 8,
+   "schemeEndY": 1.0
+  },
+  {
+   "label": "Léamhthuiscint 3",
+   "paperPage": 10,
+   "paperY": 0.0971,
+   "schemeStartPage": 9,
+   "schemeStartY": 0.0706,
+   "schemeEndPage": 10,
+   "schemeEndY": 1.0
+  },
+  {
+   "label": "Ceist 4",
+   "paperPage": 13,
+   "paperY": 0.1214,
+   "schemeStartPage": 11,
+   "schemeStartY": 0.0711,
+   "schemeEndPage": 12,
+   "schemeEndY": 0.504
+  },
+  {
+   "label": "Ceist 5",
+   "paperPage": 16,
+   "paperY": 0.0702,
+   "schemeStartPage": 12,
+   "schemeStartY": 0.504,
+   "schemeEndPage": 13,
+   "schemeEndY": 1.0
+  }
+ ]
+}

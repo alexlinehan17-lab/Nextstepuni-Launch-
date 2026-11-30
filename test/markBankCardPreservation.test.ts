@@ -1580,18 +1580,32 @@ const portugueseAddedTotal = [...Object.values(PORTUGUESE_ADDED), ...Object.valu
 /* Lithuanian (the languages-q3 lane, from 2026-11-20): additions on top of
  * the frozen 306 cards of every sitting, never a replacement: each sitting's
  * Listening Comprehension Test (sections LA-LE, CARD-STANDARD 10g), and then
- * the asks the shared generator refused, each named. */
+ * the asks the shared generator refused, each named; the old examination
+ * (2010-2021 Higher: Section I Q2-Q6, Section II, Section III) by its ids. */
 const LITHUANIAN_ADDED_TO_FROZEN: Record<number, { higher: number; ordinary: number }> = {
   2026: { higher: 41, ordinary: 47 },
   2025: { higher: 37, ordinary: 40 },
   2024: { higher: 36, ordinary: 41 },
   2023: { higher: 35, ordinary: 32 },
   2022: { higher: 34, ordinary: 32 },
+  2021: { higher: 7, ordinary: 0 },
+  2020: { higher: 8, ordinary: 0 },
+  2019: { higher: 8, ordinary: 0 },
+  2018: { higher: 8, ordinary: 0 },
+  2017: { higher: 8, ordinary: 0 },
+  2016: { higher: 8, ordinary: 0 },
+  2015: { higher: 8, ordinary: 0 },
+  2014: { higher: 8, ordinary: 0 },
+  2013: { higher: 8, ordinary: 0 },
+  2012: { higher: 8, ordinary: 0 },
+  2011: { higher: 7, ordinary: 0 },
+  2010: { higher: 8, ordinary: 0 },
 };
 /* The listening booklet (sections LA-LE) and Section B's written tasks, which
  * have no live card, by their ids; the reading asks the generator refused, by
  * name, since their ids share the live cards' form. */
-const LITHUANIAN_ADDED_TO_FROZEN_ID = /^lt-202[2-6]-(?:hl|ol)-(?:l[a-e]-|b-)/;
+const LITHUANIAN_ADDED_TO_FROZEN_ID =
+  /^lt-(?:202[2-6]-(?:hl|ol)-(?:l[a-e]-|b-)|20(?:1\d|2[01])-hl-(?:i-[2-6]|ii|ii-[12]|iii-[12])$)/;
 const LITHUANIAN_ADDED_TO_FROZEN_READING = new Set<string>([
   'lt-2022-ol-a-1-h',
   'lt-2022-ol-a-3-f',
