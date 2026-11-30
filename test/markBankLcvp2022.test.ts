@@ -10,7 +10,7 @@ import { curriculumNodeIdsForExamTopic } from '../data/examTopics/registry';
 // Large review JSON is read at run time, not imported, so the test typecheck stays within its heap.
 const local = JSON.parse(readFileSync(`${__dirname}/../data/examTopics/link-modules-local-crosswalk.json`, 'utf8'));
 
-const all = CARDS.filter(c => c.id.startsWith('lcvp-2022-cl-'));
+const all = CARDS.filter(c => c.id.startsWith('lcvp-2022-cl-') && !c.id.includes('-deferred-'));
 const get = (suffix: string) => {
   const card = all.find(c => c.id === `lcvp-2022-cl-${suffix}`);
   if (!card || card.kind !== 'question') throw new Error(suffix);
