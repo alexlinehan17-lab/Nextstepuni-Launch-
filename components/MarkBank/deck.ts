@@ -23,6 +23,7 @@
 import { MARK_BANK_LEVEL_LABELS, type MarkBankLevel, type SecCard, type SecDiagramCard } from '../../types/markBank';
 import { CURRICULUM } from '../../curriculum';
 import DECK_SIZES from './cards/sizes.json';
+import { loadOpenAt, withOpenAt } from './openAt';
 
 
 export interface TopicRef {
@@ -2247,8 +2248,10 @@ export const builtDecks = (): { subjectId: string; level: Level; label: string }
 export async function loadCards(subjectId: string, level: Level): Promise<SecCard[]> {
   const load = DECKS[subjectId]?.[level];
   if (!load) return [];
-  const mod = await load();
-  if (subjectId !== 'biology') return mod.CARDS;
+  // Where each card's attached page opens is joined on here (openAt.ts): it is
+  // worked out from the paper, not written on the card.
+  const [mod, openAt] = await Promise.all([load(), loadOpenAt(subjectId)]);
+  if (subjectId !== 'biology') return withOpenAt(mod.CARDS, openAt);
   // The five hand-built Biology cards predate the build script. A generated card
   // for the same question supersedes one, because that one went through
   // independent verification and these were written while the model was settling.

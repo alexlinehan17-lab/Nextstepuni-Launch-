@@ -16,6 +16,7 @@ import { lockBodyScroll } from '../../utils/bodyScrollLock';
 import React, {
   useCallback,
   useEffect,
+  useLayoutEffect,
   useMemo,
   useRef,
   useState,
@@ -128,16 +129,23 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
   // the label already names the document, it is not named twice.
   const headingNamesMaterial = labelNamesMaterial
     || (isIllustration && source.label.toLowerCase().includes(materialLabel.toLowerCase()));
+  // Where the reader opens (openAt.ts): the page that holds the card's own
+  // question, never a cover, and how far down that page the question begins.
+  // Without it, the top of the first page, as before.
+  const startIndex = Math.max(0, source.openAt ? source.pages.indexOf(source.openAt.page) : 0);
+  const startY = source.pageRotations?.[source.pages[startIndex]] ? undefined : source.openAt?.y;
   const [open, setOpen] = useState(false);
   const [pdf, setPdf] = useState<PDFDocumentProxy | null>(null);
   const [failed, setFailed] = useState(false);
-  const [pageIndex, setPageIndex] = useState(0);
+  const [pageIndex, setPageIndex] = useState(startIndex);
   const [zoom, setZoom] = useState(1);
   const [measuring, setMeasuring] = useState(false);
   const [measurement, setMeasurement] = useState<number | null>(null);
   const triggerRef = useRef<HTMLButtonElement | null>(null);
   const closeRef = useRef<HTMLButtonElement | null>(null);
   const trackRef = useRef<HTMLDivElement | null>(null);
+  const startPanRef = useRef<HTMLDivElement | null>(null);
+  const landed = useRef(false);
   const scrollFrame = useRef<number | null>(null);
   const requestedPage = useRef<number | null>(null);
   const swipeStart = useRef<{ x: number; y: number; pointerId: number } | null>(null);
@@ -172,12 +180,53 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
   const show = useCallback(() => {
     setFailed(false);
     requestedPage.current = null;
-    setPageIndex(0);
+    landed.current = false;
+    setPageIndex(startIndex);
     setZoom(1);
     setMeasuring(false);
     setMeasurement(null);
     setOpen(true);
-  }, []);
+  }, [startIndex]);
+
+  // Open on the card's own page: move the page strip there at once, before it
+  // is painted, so the student never sees the cover slide past.
+  useLayoutEffect(() => {
+    const track = trackRef.current;
+    if (!open || startIndex === 0 || !track) return;
+    requestedPage.current = startIndex;
+    const smooth = track.style.scrollBehavior;
+    track.style.scrollBehavior = 'auto';
+    track.scrollLeft = startIndex * track.clientWidth;
+    track.style.scrollBehavior = smooth;
+    if (track.clientWidth === 0) requestedPage.current = null;
+  }, [open, startIndex]);
+
+  // ...and at the question's own height on that page, once the page has been
+  // drawn and has a height. Once only: a student who has already scrolled, or
+  // who zooms later, is never moved again.
+  useEffect(() => {
+    const pan = startPanRef.current;
+    if (!open || startY === undefined || !pan || typeof ResizeObserver === 'undefined') return;
+    const stop = () => { landed.current = true; };
+    const land = () => {
+      if (landed.current) return;
+      const canvas = pan.querySelector('canvas');
+      const box = canvas?.getBoundingClientRect();
+      if (!box || box.height < 40) return;
+      landed.current = true;
+      pan.scrollTop = Math.max(0, box.top - pan.getBoundingClientRect().top + pan.scrollTop + startY * box.height);
+    };
+    const observer = new ResizeObserver(land);
+    observer.observe(pan.firstElementChild ?? pan);
+    pan.addEventListener('wheel', stop, { passive: true });
+    pan.addEventListener('touchstart', stop, { passive: true });
+    land();
+    return () => {
+      observer.disconnect();
+      pan.removeEventListener('wheel', stop);
+      pan.removeEventListener('touchstart', stop);
+    };
+  }, [open, pdf, startY]);
 
   useEffect(() => {
     if (!open || isImage || isSupplementary || isLinked) return;
@@ -425,10 +474,12 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
                 <span>PDF page {page}</span>
                 <span>{index + 1} / {source.pages.length}</span>
               </div>
-              <div className="mb-source-reader-page-pan">
+              <div className="mb-source-reader-page-pan" ref={index === startIndex ? startPanRef : undefined}>
                 <div
                   className="mb-source-reader-paper"
-                  style={{ width: `${zoom * 100}%` }}
+                  // Enlarged, the page is wider than the reader and pans; the 900px
+                  // reading width is for the fitted page only.
+                  style={{ width: `${zoom * 100}%`, ...(zoom > 1 ? { maxWidth: 'none' } : null) }}
                 >
                   {isImage ? (
                     failed ? (
@@ -454,7 +505,7 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
                       region={regions[index]}
                       rotation={source.pageRotations?.[page] ?? 0}
                       ariaLabel={pageAriaLabel}
-                      maxWidth={isAccounting ? 3300 : isMathematicsPage ? 2400 : 900}
+                      maxWidth={isAccounting ? 3300 : isMathematicsPage ? 2400 : Math.min(2400, Math.round(900 * zoom))}
                       failText="This printed page could not be rendered. Open the original paper below."
                     />
                       {measuring && pageIndex === index && (
@@ -468,7 +519,7 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
                       region={regions[index]}
                       rotation={source.pageRotations?.[page] ?? 0}
                       ariaLabel={pageAriaLabel}
-                      maxWidth={isAccounting ? 3300 : isMathematicsPage ? 2400 : 900}
+                      maxWidth={isAccounting ? 3300 : isMathematicsPage ? 2400 : Math.min(2400, Math.round(900 * zoom))}
                       failText="This printed page could not be rendered. Open the original paper below."
                     />
                     )

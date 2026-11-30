@@ -3,8 +3,8 @@
 
 A card that attaches whole printed pages (no box cut to its question) used to open its reader at the top of the
 first attached page. This script works out, from the paper itself, the page and the height on that page where the
-card's own question begins, so the reader can open there. It writes one small file per subject, read when a deck
-loads (components/MarkBank/openAt.ts); no card file is touched.
+card's own question begins, so the reader can open there. It writes one small file per subject (and index.ts,
+which names them), read when a deck loads (components/MarkBank/openAt.ts); no card file is touched.
 
   python3 scripts/markbank/attach_open_at.py --measure [--subjects a,b]     counts only, nothing written
   python3 scripts/markbank/attach_open_at.py --write   [--subjects a,b]     write the sidecar files
@@ -18,10 +18,17 @@ How a position is found (evidence, never a guess):
 A card with none of these keeps today's behaviour (the top of its first attached page) and gets no entry.
 
 The rule for the height, so a landing is never worse than the top of the page:
-  the reader lands just above the first line of the card's own numbered question on the opening page (the first
-  line any card of that question was lifted from), and only when the paper prints another question's words above
-  that line. Words between the two that no card accounts for (a passage, a heading) are kept in view: the reader
-  lands on them instead. If nothing of another question is found above, the page opens at its top as before.
+  the reader lands just above the first line of the card's own numbered question on the opening page (its printed
+  "Question N" heading where the paper prints one, else the first line any card of that question was lifted from),
+  and only when the paper prints another question's words above that line. A line counts only where it is found
+  once on the page (a phrase a later question quotes from a passage is found twice and is not used). If words that
+  no card accounts for sit between the two questions and no heading says where the card's question begins, the
+  card is held back: it opens at the top as before. If nothing of another question is found above, the page opens
+  at its top as before.
+
+Which subjects: those whose attached pages are question pages (QUESTION_PAGES below). Language papers attach a
+passage or a listening sheet and open at its top as before; their turn is step 2, when boxes are cut per subject.
+The cover rule applies to every subject.
 """
 import collections, glob, json, os, re, subprocess as sp, sys, unicodedata
 
@@ -30,7 +37,11 @@ import fitz  # PyMuPDF
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 OUT = os.path.join(ROOT, 'components', 'MarkBank', 'openAt')
 WHOLE = {'source-question', 'exam-material', 'source-data', 'source-text', 'source-table', 'source-illustration', 'source-paper'}
-LEAD = 0.035      # how far above the first own line the reader lands (a line or two of lead-in)
+LEAD = 0.04       # how far above the first own line the reader lands (a line or two of lead-in)
+# Subjects whose attached pages are the question's own pages, each numbered question standing on its own.
+QUESTION_PAGES = {'economics', 'business', 'agricultural-science', 'construction-studies', 'home-economics', 'maths',
+                  'physical-education', 'politics-and-society', 'lcvp', 'geography', 'art', 'accounting', 'physics',
+                  'classical-studies'}
 MIN_Y = 0.10      # a landing nearer the top than this is the top
 
 
@@ -159,9 +170,10 @@ def group_of(card):
 
 
 def attachment(card):
-    for m in [card.get('sourceMaterial')] + (card.get('additionalSourceMaterials') or []):
-        if isinstance(m, dict) and m.get('kind') in WHOLE and m.get('pages'):
-            return m
+    """The card's own attachment, when it is whole printed pages (the reader the question row opens)."""
+    m = card.get('sourceMaterial')
+    if isinstance(m, dict) and m.get('kind') in WHOLE and m.get('pages'):
+        return m
     return None
 
 
@@ -232,12 +244,17 @@ def main():
                 for p in m['pages']:
                     toks = corpus.page(pdf, p)
                     at = find(toks, nd)
-                    if at:
+                    if len(at) == 1:          # found once: a line found twice on a page says nothing about where
                         offset = next(i for i in range(len(all_toks)) if all_toks[i:i + len(nd)] == nd)
                         end = extent(toks, at[0], all_toks[offset:])
-                        spans[(pdf, p)].append((r['group'], c['id'], at[0], end))
-                        r['own'][p] = min(r['own'].get(p, at[0]), at[0])
+                        # A window further into the text was the one found (the opening words are symbols or a
+                        # formula): step back the same number of words so the landing is the text's first line.
+                        begin = max(0, at[0] - offset)
+                        spans[(pdf, p)].append((r['group'], c['id'], begin, end))
+                        r['own'][p] = min(r['own'].get(p, begin), begin)
                         hit = True
+                    elif at:
+                        stats['(a line found more than once on a page, not used)'] += 1
                 if hit:
                     break
     # 2. the landing
@@ -254,7 +271,7 @@ def main():
         # The opening page stays the first attached page (after a cover): earlier pages were attached on purpose.
         here = spans.get((r['pdf'], first), [])
         mine = [s for s in here if s[0] == r['group']]
-        if mine:
+        if mine and c['_subject'] in QUESTION_PAGES:
             toks = corpus.page(r['pdf'], first)
             start = min(s[2] for s in mine)                  # the first line of the card's own numbered question
             others = [s for s in here if s[0] != r['group'] and s[2] < start]
@@ -263,21 +280,36 @@ def main():
                 stats['  ... with another question printed above it'] += 1
                 last_other = max(min(s[3], start - 1) for s in others)
                 between = [i for i in range(last_other + 1, start) if not FILLER.match(toks[i][0])]
-                land = start
-                if len(between) > 12:                         # words nobody's card accounts for: keep them in view
-                    land = between[0]; note = 'unclaimed words kept in view'
-                top = toks[land][1] - LEAD
-                if top > MIN_Y:
-                    how, page, y = 'words', first, round(top, 3)
+                qn = re.search(r'Q(?:uestion)?\.?\s*(\d+)', c.get('questionRef') or '')
+                head = None
+                if qn:   # the printed heading of the card's question, between the two
+                    head = next((i for i in range(last_other + 1, start - 1)
+                                 if toks[i][0] in ('question', 'ceist') and toks[i + 1][0] == qn.group(1)), None)
+                land = head if head is not None else start
+                if head is None and len(between) > 12:
+                    stats['  ... held back: words no card accounts for sit above, and no heading'] += 1
+                else:
+                    top = toks[land][1] - LEAD
+                    if top > MIN_Y:
+                        how, page, y = 'words', first, round(top, 3)
+                        note = 'heading' if head is not None else ''
+                    else:
+                        stats['  ... the question starts at the top of the page anyway'] += 1
+        elif mine:
+            stats['own question found, language or other passage subject (left as it is)'] += 1
         elif r['own']:
             stats['own words only on a later attached page'] += 1
         elif r['pdf']:
             stats['own words not found'] += 1
             qn = re.search(r'Q(?:uestion)?\.?\s*(\d+)', c.get('questionRef') or '')
             fid = (c.get('paperFileid') or '').replace('.pdf', '').replace('-deferred', '')
-            anc = A.get((str(c.get('year')), fid), {}).get(qn.group(1)) if qn and r['own_paper'] else None
-            if anc and anc.get('pP') == first and anc.get('pY') and anc['pY'][0] > MIN_Y + LEAD:
-                how, page, y = 'anchor', first, round(anc['pY'][0] - 0.01, 3)
+            paper = A.get((str(c.get('year')), fid), {}) if qn and r['own_paper'] else {}
+            anc = paper.get(qn.group(1)) if qn else None
+            if c['_subject'] in QUESTION_PAGES and anc and anc.get('pP') == first and anc.get('pY') and anc['pY'][0] > MIN_Y + LEAD:
+                # the same test as for words: only when another question is printed above it on that page
+                above = [q for n, q in paper.items() if n != qn.group(1) and q.get('pP') == first and q.get('pY') and q['pY'][0] < anc['pY'][0] - 0.02]
+                if above:
+                    how, page, y = 'anchor', first, round(anc['pY'][0] - 0.01, 3)
         if how:
             stats['entries: ' + how] += 1
             out[c['_subject']][cid] = [page] if y is None else [page, y]
@@ -291,17 +323,36 @@ def main():
         json.dump(dump, open(arg('--dump'), 'w'), ensure_ascii=False)
     if '--write' in sys.argv or '--check' in sys.argv:
         os.makedirs(OUT, exist_ok=True)
-        bad = 0
+        files = {s + '.json': json.dumps(dict(sorted(out[s].items())), separators=(',', ':')) + '\n' for s in sorted(out)}
+        # Cards whose first attached page is page 1 of their own paper and that still open there: page 1 holds
+        # their own words (a paper with no cover), or it is the only page attached. Listed so the automatic check
+        # can tell them from a card that would open on a cover.
+        kept = sorted(cid for cid, r in rec.items() if r['m']['pages'][0] == 1 and r['own_paper'] and len(r['m']['pages']) > 1
+                      and cid not in out.get(r['card']['_subject'], {}))
+        files['_page-one-kept.json'] = json.dumps(kept, separators=(',', ':')) + '\n'
+        lines = ['/**', ' * @license', ' * SPDX-License-Identifier: Apache-2.0', ' *',
+                 ' * GENERATED by scripts/markbank/attach_open_at.py. Do not edit by hand.',
+                 ' * One file per subject: card id to [PDF page] or [PDF page, height on the page (0 top, 1 foot)].',
+                 ' */', '', 'export type OpenAtTable = Record<string, number[]>;', '',
+                 'export const OPEN_AT_FILES: Record<string, () => Promise<{ default: OpenAtTable }>> = {']
         for s in sorted(out):
-            text = json.dumps(dict(sorted(out[s].items())), separators=(',', ':')) + '\n'
-            path = os.path.join(OUT, s + '.json')
+            lines.append(f"  '{s}': () => import('./{s}.json'),")
+        lines += ['};', '']
+        files['index.ts'] = '\n'.join(lines)
+        bad = 0
+        for name, text in files.items():
+            path = os.path.join(OUT, name)
             if '--check' in sys.argv:
                 if not os.path.exists(path) or open(path).read() != text:
                     print('DIFFERS:', path); bad += 1
             else:
                 open(path, 'w').write(text)
+        stale = [f for f in os.listdir(OUT) if f not in files]
+        for f in stale:
+            print('STALE (no longer produced):', os.path.join(OUT, f)); bad += 1
         if '--check' in sys.argv:
             sys.exit(1 if bad else 0)
+        print('written:', len(files), 'files in', os.path.relpath(OUT, ROOT), '| entries', sum(len(d) for d in out.values()), '| page-one kept', len(kept))
 
 
 if __name__ == '__main__':

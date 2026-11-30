@@ -339,6 +339,14 @@ export interface CardSourceMaterial {
   /** Additional clockwise rotation for sideways material printed inside a
    * portrait page. Applied to the PDF viewport, preserving the source bytes. */
   pageRotations?: Record<number, 90 | 180 | 270>;
+  /**
+   * Where the reader opens: one of `pages`, and how far down that page (0 its
+   * top, 1 its foot) the card's own numbered question begins. Never written on
+   * a card: components/MarkBank/openAt.ts joins it on when a deck loads, from
+   * what scripts/markbank/attach_open_at.py reads in the paper. Absent, the
+   * reader opens at the top of the first page.
+   */
+  openAt?: { page: number; y?: number };
   /** Optional inspected crops, one per page; coordinates are PDF fractions. */
   regions?: Array<[number, number, number, number] | { p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270 }>;
   /** Attributed reading editions for named studied works absent from the paper. */

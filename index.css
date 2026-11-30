@@ -1874,14 +1874,6 @@ html:not(.dark) [class*="text-[#A0978D]"] {
   to { opacity: 1; }
 }
 
-@media (min-width: 860px) {
-  .mb-source-reader-tools {
-    display: none;
-  }
-  .mb-source-reader-accounting .mb-source-reader-tools {
-    display: grid;
-  }
-}
 
 .mb-source-reader-accounting .mb-source-reader-paper {
   max-width: none;
