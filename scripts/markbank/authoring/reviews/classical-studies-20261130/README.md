@@ -138,4 +138,10 @@ At that checkpoint: **568 asks from ten of 33 available papers**, zero new cards
 
 Five printed paper/scheme mark conflicts are retained: T1(i)(a)/(b), T4(ii)(b)/(c), T4(iii)(b). The actual appendix and all illustration pages are inspected. The review-only helper checks a source block with some assigned and some unassigned requests without inventing a zero or adding to its printed total. All earlier ledgers and application/shared-reader bytes remain unchanged.
 
-Current measurement: **668 asks from eleven of 33 available papers**, **zero new cards**, **22 unread**. All 33 source PDF hashes, source addresses, count differences and question-total checks pass. All 99 listed source PDFs remain local. Next: 2021 Ordinary, then remaining papers before authoring. Independent second review, current archive verification and Russian/LCVP release/shared repairs remain.
+At that checkpoint: **668 asks from eleven of 33 available papers**, **zero new cards**, **22 unread**. All 33 source PDF hashes, source addresses, count differences and question-total checks pass. All 99 listed source PDFs remain local. Next: 2021 Ordinary, then remaining papers before authoring. Independent second review, current archive verification and Russian/LCVP release/shared repairs remain.
+
+## 2021 Ordinary source reading
+
+`2021-ol/` records 113 first-reader asks across 104 printed parts. All 104 marks/pages match the unchanged reader; six response boundaries add nine asks. Named people and qualities retain shared unequal marks without invented allocations. The food/housing/property mapping and description/portrait boundary require independent review, alongside the supported-identity questions kept together. The Parthenon scheme prints 7+6+6 beside twenty; both source figures are retained. One reader row absorbs the page footer.
+
+Current measurement: **781 asks from twelve of 33 available papers**, **zero new cards**, **21 unread**. All 36 source PDF hashes, source addresses, count differences and question totals pass. All eleven earlier reading ledgers and application/shared-reader bytes are unchanged. Next: 2020 Higher, then the remaining source readings before authoring. The saved archive has no 2020 Ordinary entry; current archive verification is still required.

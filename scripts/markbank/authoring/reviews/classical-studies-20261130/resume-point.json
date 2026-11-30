@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T14:02:07.678297+00:00",
+  "updatedAt": "2026-11-30T15:02:26.298256+00:00",
   "goalStatus": "active",
   "subject": {
     "branch": "codex/classical-studies-20261130",
@@ -92,6 +92,15 @@
         "level": "hl",
         "asks": 100,
         "record": "2021-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "6049f3c08d0e3cfa1b50415f9723f897bcf084e2",
+        "pushed": true
+      },
+      {
+        "year": 2021,
+        "level": "ol",
+        "asks": 113,
+        "record": "2021-ol/reading.json",
         "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push."
       }
     ],
@@ -103,13 +112,13 @@
     "questionPapersLocal": 33,
     "schemesLocal": 33,
     "missingIllustrations": 0,
-    "next": "Read/count 2021 Ordinary, then remaining available papers before authoring. Eleven readings/668 asks; all 99 listed sources local. Independent second review, current archive verification and earlier-subject release/shared repairs remain.",
-    "head": "72745fc358692a1012db75bb995f9ad20a94b16e",
-    "asksCountedSoFar": 668,
+    "next": "Read/count 2020 Higher, then remaining available papers before authoring. Twelve readings/781 asks; all 99 listed sources local. Independent second review and current archive verification remain. Russian/LCVP release/shared repairs remain open.",
+    "head": "6049f3c08d0e3cfa1b50415f9723f897bcf084e2",
+    "asksCountedSoFar": 781,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
-    "prHeadAtRecord": "72745fc358692a1012db75bb995f9ad20a94b16e",
-    "papersStillUnread": 22,
+    "prHeadAtRecord": "6049f3c08d0e3cfa1b50415f9723f897bcf084e2",
+    "papersStillUnread": 21,
     "hostedSourceRecovery": "hosted-source-recovery.json"
   },
   "applicationDataChanged": false,
