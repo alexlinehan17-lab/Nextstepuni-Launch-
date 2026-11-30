@@ -16,7 +16,7 @@
     "lt-2024-hl-a-1-c",
     "maths-2026-hl-p2-q1-a"
   ],
-  "status": "confirmed_batch_accounting_fallback_and_physics_partial_applied_final_checks_pending",
+  "status": "accounting_three_wrong_task_reconstructions_verified_locally",
   "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
   "categories": [
     {
@@ -183,11 +183,14 @@
     "sourceVerifiedAndFixed": 3,
     "pendingBoundaryReview": 122,
     "file": "accounting-restored.json",
-    "sourceOnlyFallbackCards": 130,
+    "sourceOnlyFallbackCards": 127,
     "additionalWrongTaskCards": 8,
     "fallbackFile": "accounting-source-only.json",
     "additionalSourceEvidence": "accounting-additional-mismatches.json",
-    "boundaryReviewMeaning": "Broken extracts are suppressed in all 130 scoped cards; full reconstruction of the 122 discovery candidates remains open."
+    "boundaryReviewMeaning": "Original discovery scope retained: 122 truncated extracts and five other wrong-task extracts remain suppressed; three of the eight additional wrong-task cards now have source-priced reconstructed rows.",
+    "sourceReconstructedWrongTaskCards": 3,
+    "remainingWrongTaskCards": 5,
+    "reconstructionFile": "accounting-confirmed.json"
   },
   "pullRequest": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/461",
   "validation": {
@@ -198,7 +201,7 @@
     "changedTypeScriptLint": "passed_no_warnings",
     "generatorReproduction": "passed_zero_differences",
     "requiredPreservationChecks": "passed_baseline_unchanged",
-    "remoteCI": "Recovered head 4883f68e: functions, lint, both type checks, tests, web and Android builds passed (run 46450042493); browser review and CodeQL passed. Production deploy jobs skipped. Physics follow-up awaits its own remote checks.",
+    "remoteCI": "Head 511351f175b9fcfee8db6203cbab9dcdac6538af passed Verify and deploy (46461287043), browser review (46461287042) and CodeQL (46461287061). Subsequent Accounting reconstruction awaits its own checks.",
     "accountingFallback": {
       "files": 9,
       "passed": 345,
@@ -226,6 +229,17 @@
       "browserWorkflowAtRecoveredHead": "passed: run 46450042446",
       "checks": "passed: 607 tests across six files after targeted 14-test rerun; test typecheck; two changed-test ESLint check; source replay and three invalid-route checks; git diff --check",
       "approvedDesignReference": "README.md#approved-design-reference; design PR #432 supplies the frame; audit-branch screenshots are not design acceptance."
+    },
+    "accountingReconstruction": {
+      "cards": 3,
+      "activeFallbackCards": 127,
+      "testFiles": 8,
+      "testsPassed": 510,
+      "testTypecheck": "passed after narrowing optional figure field in new test",
+      "changedTestLint": "passed_no_warnings",
+      "sourceRegeneration": "passed; exactly the three reviewed generated cards changed",
+      "sourceReconciliation": "20820 checks; 70 editions; 1442 tasks; zero open issues or orphan tasks",
+      "visualReview": "All three cards reviewed at 390x844 in light and dark in the retained approved-design integration. Joint allocation plus half mark = 1.5/4; restored club profit entries = 3/34; complete trading account = 13/13. Club account also inspected on dark laptop. Full-app acceptance remains open."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",

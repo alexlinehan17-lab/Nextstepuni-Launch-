@@ -87,5 +87,360 @@
         }
       ]
     }
+  },
+  {
+    "cardId": "acc-2020-hl-q4(d)",
+    "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+    "sourceSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+    "paperSource": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+    "paperSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+    "paperPages": [
+      7
+    ],
+    "reviewedPages": [
+      13
+    ],
+    "reviewedAt": "2026-11-30",
+    "kind": "wrong-task-row-reconstruction",
+    "observation": "PDF page 13, part (d): each of Milk 650 and Lamb 470 shares one merged [1] cell; the two depreciation entries share another [1] cell. Loan interest, light and heat, health insurance and repairs each carry [.5]. Keep each shared allocation together. Balance c/d 7,403 and the account totals are unpriced; the boxed 6 belongs to part (e). Retire all three page-11 journal rows.",
+    "preservedRowIds": [],
+    "retiredRowIds": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "before": {
+      "how": "grid",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Drawings milk Capital 650",
+          "marks": 1,
+          "page": 11,
+          "figure": "650"
+        },
+        {
+          "id": "r2",
+          "text": "Drawings milk Capital 650",
+          "marks": 2,
+          "page": 11,
+          "figure": "650"
+        },
+        {
+          "id": "r3",
+          "text": "Drawings milk Capital 650",
+          "marks": 1,
+          "page": 11,
+          "figure": "650"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "drawings-milk-lamb",
+          "text": "Milk 650; Lamb 470",
+          "marks": 1,
+          "page": 13,
+          "block": true
+        },
+        {
+          "id": "drawings-loan-interest",
+          "text": "Loan interest 175",
+          "marks": 0.5,
+          "page": 13,
+          "figure": "175"
+        },
+        {
+          "id": "drawings-light-heat",
+          "text": "Light and heat 468",
+          "marks": 0.5,
+          "page": 13,
+          "figure": "468"
+        },
+        {
+          "id": "drawings-health-insurance",
+          "text": "Health insurance 1,260",
+          "marks": 0.5,
+          "page": 13,
+          "figure": "1,260"
+        },
+        {
+          "id": "drawings-repairs",
+          "text": "Repairs 460",
+          "marks": 0.5,
+          "page": 13,
+          "figure": "460"
+        },
+        {
+          "id": "drawings-depreciation",
+          "text": "Depreciation – machinery 3,400; Depreciation - buildings 520",
+          "marks": 1,
+          "page": 13,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2022-ol-q7(c)",
+    "source": "paper-trail-corpus/markingschemes/2022/LC032GLP000EV.pdf",
+    "sourceSha256": "f4c863c68cd49c798e4df73d0c0afd6c38c104784885657f37cf3a146bd822f6",
+    "paperSource": "paper-trail-corpus/exampapers/2022/LC032GLP000EV.pdf",
+    "paperSha256": "23d8863fcc958ea2d7ad02ebbe47386c300e215d0687150e9b69bc7dc2b67aeb",
+    "paperPages": [
+      14
+    ],
+    "reviewedPages": [
+      14
+    ],
+    "reviewedAt": "2026-11-30",
+    "kind": "wrong-task-row-reconstruction",
+    "observation": "PDF page 14, part (c): restore Bar profit 19,400 [2] and Excess Income over Expenditure 66,900 [1]; remove Boathouse 680,000 [3], which belongs to the next task on page 15. The eight correct priced entries retain their row IDs. Visually correct the subscription calculation plus sign decoded as Cyrillic н. Unpriced totals 118,300 and (51,400) gain no claim.",
+    "preservedRowIds": [
+      "r1",
+      "r2",
+      "r3",
+      "r4",
+      "r5",
+      "r6",
+      "r7",
+      "r8"
+    ],
+    "retiredRowIds": [
+      "r9"
+    ],
+    "before": {
+      "how": "partition",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Subscriptions (64,200н2,100-3,600) 62,700",
+          "marks": 7,
+          "page": 14,
+          "figure": "62,700"
+        },
+        {
+          "id": "r2",
+          "text": "Investment interest 1,200",
+          "marks": 3,
+          "page": 14,
+          "figure": "1,200"
+        },
+        {
+          "id": "r3",
+          "text": "Annual sponsorship 18,000",
+          "marks": 3,
+          "page": 14,
+          "figure": "18,000"
+        },
+        {
+          "id": "r4",
+          "text": "Lotto (42,000 – 25,000) 17,000",
+          "marks": 4,
+          "page": 14,
+          "figure": "17,000"
+        },
+        {
+          "id": "r5",
+          "text": "General expense 26,200",
+          "marks": 2,
+          "page": 14,
+          "figure": "26,200"
+        },
+        {
+          "id": "r6",
+          "text": "Insurance (4,800 - 1,200) 3,600",
+          "marks": 4,
+          "page": 14,
+          "figure": "3,600"
+        },
+        {
+          "id": "r7",
+          "text": "Depreciation of boathouse 13,600",
+          "marks": 4,
+          "page": 14,
+          "figure": "13,600"
+        },
+        {
+          "id": "r8",
+          "text": "Depreciation of equipment 8,000",
+          "marks": 4,
+          "page": 14,
+          "figure": "8,000"
+        },
+        {
+          "id": "r9",
+          "text": "Boathouse 680,000",
+          "marks": 3,
+          "page": 15,
+          "figure": "680,000"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "income-bar-profit",
+          "text": "Bar profit 19,400",
+          "marks": 2,
+          "page": 14,
+          "figure": "19,400"
+        },
+        {
+          "id": "r1",
+          "text": "Subscriptions (64,200+2,100-3,600) 62,700",
+          "marks": 7,
+          "page": 14,
+          "figure": "62,700"
+        },
+        {
+          "id": "r2",
+          "text": "Investment interest 1,200",
+          "marks": 3,
+          "page": 14,
+          "figure": "1,200"
+        },
+        {
+          "id": "r3",
+          "text": "Annual sponsorship 18,000",
+          "marks": 3,
+          "page": 14,
+          "figure": "18,000"
+        },
+        {
+          "id": "r4",
+          "text": "Lotto (42,000 – 25,000) 17,000",
+          "marks": 4,
+          "page": 14,
+          "figure": "17,000"
+        },
+        {
+          "id": "r5",
+          "text": "General expense 26,200",
+          "marks": 2,
+          "page": 14,
+          "figure": "26,200"
+        },
+        {
+          "id": "r6",
+          "text": "Insurance (4,800 - 1,200) 3,600",
+          "marks": 4,
+          "page": 14,
+          "figure": "3,600"
+        },
+        {
+          "id": "r7",
+          "text": "Depreciation of boathouse 13,600",
+          "marks": 4,
+          "page": 14,
+          "figure": "13,600"
+        },
+        {
+          "id": "r8",
+          "text": "Depreciation of equipment 8,000",
+          "marks": 4,
+          "page": 14,
+          "figure": "8,000"
+        },
+        {
+          "id": "excess-income-expenditure",
+          "text": "Excess Income over Expenditure 66,900",
+          "marks": 1,
+          "page": 14,
+          "figure": "66,900"
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2024-hl-q8(b)(ii)",
+    "source": "paper-trail-corpus/markingschemes/2024/LC032ALP000EV.pdf",
+    "sourceSha256": "0a37ff4e3f89a02681473d4fab5d5d9e0f91c08b871ea7f82710221e40a21816",
+    "paperSource": "paper-trail-corpus/exampapers/2024/LC032ALP000EV.pdf",
+    "paperSha256": "b330b8ee2a25018b803072b1d8e33d8c19afde3feac5e13328d7f1290de2c625",
+    "paperPages": [
+      18
+    ],
+    "reviewedPages": [
+      30
+    ],
+    "reviewedAt": "2026-11-30",
+    "kind": "wrong-task-row-reconstruction",
+    "observation": "PDF page 30, part (b)(ii): five priced entries are Sales [3], Opening Stock [2], Purchases [3], Closing Stock [2] and Gross Profit [3]. Retain the existing Sales row ID. Retire the page-28 unit cost and page-29 heading. The cost of sales subtotal (119,400) is unpriced; closing-stock workings above and FIFO explanation below belong to adjacent tasks.",
+    "preservedRowIds": [
+      "r3"
+    ],
+    "retiredRowIds": [
+      "r1",
+      "r2"
+    ],
+    "before": {
+      "how": "partition",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "per unit €7.80",
+          "marks": 6,
+          "page": 28,
+          "figure": "€7.80"
+        },
+        {
+          "id": "r2",
+          "text": "the sales manager. (b) (i) Stock Valuation",
+          "marks": 4,
+          "page": 29
+        },
+        {
+          "id": "r3",
+          "text": "Sales 179,800",
+          "marks": 3,
+          "page": 30,
+          "figure": "179,800"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r3",
+          "text": "Sales 179,800",
+          "marks": 3,
+          "page": 30,
+          "figure": "179,800"
+        },
+        {
+          "id": "trading-opening-stock",
+          "text": "Opening Stock 40,000",
+          "marks": 2,
+          "page": 30,
+          "figure": "40,000"
+        },
+        {
+          "id": "trading-purchases",
+          "text": "Purchases 131,000",
+          "marks": 3,
+          "page": 30,
+          "figure": "131,000"
+        },
+        {
+          "id": "trading-closing-stock",
+          "text": "Closing Stock (51,600)",
+          "marks": 2,
+          "page": 30,
+          "figure": "(51,600)"
+        },
+        {
+          "id": "trading-gross-profit",
+          "text": "Gross Profit 60,400",
+          "marks": 3,
+          "page": 30,
+          "figure": "60,400"
+        }
+      ]
+    }
   }
 ]

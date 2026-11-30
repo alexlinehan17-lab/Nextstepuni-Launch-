@@ -42158,28 +42158,49 @@
    ]
   },
   "acc-2020-hl-q4(d)": {
-   "how": "grid",
+   "how": "visual-review-20261130",
    "rows": [
     {
-     "id": "r1",
-     "text": "Drawings milk Capital 650",
+     "id": "drawings-milk-lamb",
+     "text": "Milk 650; Lamb 470",
      "marks": 1,
-     "page": 11,
-     "figure": "650"
+     "page": 13,
+     "block": true
     },
     {
-     "id": "r2",
-     "text": "Drawings milk Capital 650",
-     "marks": 2,
-     "page": 11,
-     "figure": "650"
+     "id": "drawings-loan-interest",
+     "text": "Loan interest 175",
+     "marks": 0.5,
+     "page": 13,
+     "figure": "175"
     },
     {
-     "id": "r3",
-     "text": "Drawings milk Capital 650",
+     "id": "drawings-light-heat",
+     "text": "Light and heat 468",
+     "marks": 0.5,
+     "page": 13,
+     "figure": "468"
+    },
+    {
+     "id": "drawings-health-insurance",
+     "text": "Health insurance 1,260",
+     "marks": 0.5,
+     "page": 13,
+     "figure": "1,260"
+    },
+    {
+     "id": "drawings-repairs",
+     "text": "Repairs 460",
+     "marks": 0.5,
+     "page": 13,
+     "figure": "460"
+    },
+    {
+     "id": "drawings-depreciation",
+     "text": "Depreciation – machinery 3,400; Depreciation - buildings 520",
      "marks": 1,
-     "page": 11,
-     "figure": "650"
+     "page": 13,
+     "block": true
     }
    ]
   },
@@ -56066,11 +56087,18 @@
    ]
   },
   "acc-2022-ol-q7(c)": {
-   "how": "partition",
+   "how": "visual-review-20261130",
    "rows": [
     {
+     "id": "income-bar-profit",
+     "text": "Bar profit 19,400",
+     "marks": 2,
+     "page": 14,
+     "figure": "19,400"
+    },
+    {
      "id": "r1",
-     "text": "Subscriptions (64,200н2,100-3,600) 62,700",
+     "text": "Subscriptions (64,200+2,100-3,600) 62,700",
      "marks": 7,
      "page": 14,
      "figure": "62,700"
@@ -56125,11 +56153,11 @@
      "figure": "8,000"
     },
     {
-     "id": "r9",
-     "text": "Boathouse 680,000",
-     "marks": 3,
-     "page": 15,
-     "figure": "680,000"
+     "id": "excess-income-expenditure",
+     "text": "Excess Income over Expenditure 66,900",
+     "marks": 1,
+     "page": 14,
+     "figure": "66,900"
     }
    ]
   },
@@ -63555,27 +63583,42 @@
    ]
   },
   "acc-2024-hl-q8(b)(ii)": {
-   "how": "partition",
+   "how": "visual-review-20261130",
    "rows": [
-    {
-     "id": "r1",
-     "text": "per unit €7.80",
-     "marks": 6,
-     "page": 28,
-     "figure": "€7.80"
-    },
-    {
-     "id": "r2",
-     "text": "the sales manager. (b) (i) Stock Valuation",
-     "marks": 4,
-     "page": 29
-    },
     {
      "id": "r3",
      "text": "Sales 179,800",
      "marks": 3,
      "page": 30,
      "figure": "179,800"
+    },
+    {
+     "id": "trading-opening-stock",
+     "text": "Opening Stock 40,000",
+     "marks": 2,
+     "page": 30,
+     "figure": "40,000"
+    },
+    {
+     "id": "trading-purchases",
+     "text": "Purchases 131,000",
+     "marks": 3,
+     "page": 30,
+     "figure": "131,000"
+    },
+    {
+     "id": "trading-closing-stock",
+     "text": "Closing Stock (51,600)",
+     "marks": 2,
+     "page": 30,
+     "figure": "(51,600)"
+    },
+    {
+     "id": "trading-gross-profit",
+     "text": "Gross Profit 60,400",
+     "marks": 3,
+     "page": 30,
+     "figure": "60,400"
     }
    ]
   },

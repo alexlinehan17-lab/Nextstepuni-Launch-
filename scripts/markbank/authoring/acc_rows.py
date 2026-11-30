@@ -530,15 +530,43 @@ for item in review['tasks']:
             reasons[cid]=item['observation']+' '+item['nextAction']
     else:
         raise ValueError(f'{cid}: unknown review status')
-# Source-verified completions of parser-truncated blocks. Keep the reviewed
-# whole allocation and refuse a stale override if either source or parser changes.
+# Source-verified block completions and wrong-task row reconstructions. Keep
+# the printed allocations and refuse stale overrides if source or parser changes.
+confirmed_ids=set()
 for item in json.load(open('scripts/markbank/audit-20261130/accounting-confirmed.json')):
     cid=item['cardId']
+    if cid in confirmed_ids or cid not in by_id:
+        raise ValueError(f'{cid}: duplicate or unknown confirmed task')
+    confirmed_ids.add(cid)
+    c=by_id[cid]
+    if item['source']!=scheme_path(c['year'], c['paperFileid']):
+        raise ValueError(f'{cid}: wrong confirmed source')
     with open(item['source'], 'rb') as source:
         if hashlib.sha256(source.read()).hexdigest()!=item['sourceSha256']:
             raise ValueError(f'{cid}: reviewed completion source changed')
     if sidecar.get(cid)!=item['before']:
         raise ValueError(f'{cid}: parser changed; reconcile the reviewed completion')
+    rows=item['after']['rows']
+    if not rows or sum(r['marks'] for r in rows)!=c['totalMarks']:
+        raise ValueError(f'{cid}: confirmed rows do not sum to the task total')
+    if len({r['id'] for r in rows})!=len(rows) or any(
+        not r['text'].strip() or r['marks']<=0 or r['page'] not in {region['p'] for region in c['schemeRegions']}
+        for r in rows
+    ):
+        raise ValueError(f'{cid}: invalid confirmed row')
+    if item.get('kind')=='wrong-task-row-reconstruction':
+        expected_paper=f"paper-trail-corpus/exampapers/{c['year']}/{c['paperFileid']}"
+        if item['paperSource']!=expected_paper or item['paperPages']!=c['paperPages']:
+            raise ValueError(f'{cid}: wrong reviewed question source')
+        with open(expected_paper, 'rb') as paper:
+            if hashlib.sha256(paper.read()).hexdigest()!=item['paperSha256']:
+                raise ValueError(f'{cid}: question source changed; repeat the visual review')
+        if any(r['page'] not in item['reviewedPages'] or r.get('inferred') for r in rows):
+            raise ValueError(f'{cid}: unreviewed or inferred reconstructed row')
+        before_ids={r['id'] for r in item['before']['rows']}
+        after_ids={r['id'] for r in rows}
+        if (before_ids & after_ids)!=set(item['preservedRowIds']) or before_ids-after_ids!=set(item['retiredRowIds']):
+            raise ValueError(f'{cid}: saved row claims must preserve meaning or be retired')
     sidecar[cid]=item['after']
 sidecar=dict(sorted(sidecar.items()))
 residue=[{'id':cid,'reason':reasons[cid]} for cid in sorted(reasons)]

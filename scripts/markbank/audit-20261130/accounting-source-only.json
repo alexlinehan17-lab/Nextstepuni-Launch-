@@ -1831,5 +1831,16 @@
       "bindingCheck": "Original task scheme page and published task total visually checked on 30 November 2026. Existing source bindings retained.",
       "sourceReview": "The official benefits-of-cash-budget block on PDF page 20 carries 5 marks. The extract instead repeats Rent 6000 for five one-mark rows from page 19. The scheme labels the benefits block (b); the original paper task remains (c)."
     }
-  ]
+  ],
+  "reconstructed": {
+    "reviewedAt": "2026-11-30",
+    "cardIds": [
+      "acc-2020-hl-q4(d)",
+      "acc-2022-ol-q7(c)",
+      "acc-2024-hl-q8(b)(ii)"
+    ],
+    "sourceEvidence": "accounting-confirmed.json",
+    "activeFallbackCards": 127,
+    "note": "The original 130-card inventory below is retained as discovery evidence. These three tasks now use visually reconstructed, source-priced rows; all other scoped tasks remain on the original-source fallback."
+  }
 }

@@ -4,7 +4,7 @@ Design authority: https://claude.ai/artifact/1yieYFcSvhfh1eJsW3n3au#agreed, with
 
 ## Reconciliation
 
-An isolated checkout at `~/Nextstepuni-MarkBank-Audit-Design-QA-20261130/` combines design/screens `c975e6b7` with audit commit `692cdb1b`. The reviewed local merge is `16bd6efdd10ccb576c89c7cb600b94bf5bca0edb`, retained on local branch `codex/markbank-audit-design-review-20261130`. Claude’s original design checkout and branch were not changed. Eight conflict regions in four files were resolved:
+The isolated review at `~/Nextstepuni-MarkBank-Audit-Design-QA-20261130/` combines design/screens `c975e6b7` with audit commit `692cdb1b`. The reviewed local merge is `16bd6efdd10ccb576c89c7cb600b94bf5bca0edb`, retained on local branch `codex/markbank-audit-design-review-20261130`. Claude’s original design checkout and branch were not changed. Eight conflict regions in four files were resolved:
 
 - `AccountingAssessment.tsx`: keep the design’s shared text classes, step buttons and mark field; retain source-only scoring, complete embedded scheme and assessed-task label.
 - `SessionScreen.tsx`: retain the shared OverScreen, TopBar, SelectionMark, practice layout, save/expand behaviour and phone scrolling. Keep the audit’s complete source placement, solution reveal and source-fidelity treatment.
@@ -34,3 +34,15 @@ Remaining visual work includes the other repaired context/scoring cases, remaini
 - No new dependencies were installed. The owned preview server and temporary QA window were stopped after inspection. The live progress page remains available separately.
 
 Live checkpoint: https://mark-bank-fix-progress.nextstepuniinfo.chatgpt.site
+
+The temporary checkout was removed after the first review to reclaim disk space; its integration commit and branch were retained. It has since been recreated as a sparse checkout at that same commit for the Accounting follow-up, mounting existing dependencies, source PDFs and figures. Claude’s working checkout remains untouched.
+
+## Accounting reconstruction check
+
+The same combined frame, with only the reviewed Accounting `rows.json` and `source-only.json` replaced by this batch, was inspected in Chrome at 390 × 844 in both themes:
+
+- 2020 Higher Q4(d): the joint milk/lamb claim plus the 0.5-mark loan-interest claim produces 1.5/4. Both joint one-mark blocks remain intact, all four half-mark lines are readable, and the selected ink outline and tick are clear.
+- 2022 Ordinary Q7(c): restored bar profit and excess income claims produce 3/34. The ten scheme lines remain readable when wrapping and scrolling. The dark laptop retains the separate question and answer columns, including the corrected subscription calculation.
+- 2024 Higher Q8(b)(ii): the five claims produce exactly 13/13 in both themes; closing stock retains its parentheses and the unpriced subtotal has no claim.
+
+The follow-up passes 510 tests across eight files, test type checking and changed-test lint. Accounting source reconciliation passes all 20,820 checks for 70 editions and 1,442 tasks. The type check first caught an optional-property access in the new evidence-based test; the test now narrows that field explicitly. No production merge or full-app acceptance is claimed.

@@ -8,7 +8,8 @@
       "cardsUnchanged": 1442,
       "refsHashUnchanged": "0c04e43bb9cfd03e",
       "before": "d70537129a79e4be",
-      "after": "922f732a8d4d6ec1"
+      "after": "9c7e128a4b0af4ae",
+      "followup": "Three visually reconstructed wrong-task answers; three IDs removed from the 130-card runtime fallback. The original frozen discovery inventory remains. Card IDs, task totals, source bindings and reference hash are unchanged."
     },
     {
       "subject": "agricultural-science",
