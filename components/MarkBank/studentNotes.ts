@@ -235,6 +235,9 @@ export const NOTE_SHAPES: readonly NoteShape[] = [
     find: /The scheme prints (?:each price|no notes|no sample|no band)/,
     edits: [
       [/The scheme prints each price whole\b/g, 'The scheme gives each mark as one total'],
+      // On cards that also carry the approved "no answer" line (the detector lists those under keep).
+      [/The scheme prints each price, and some splits,/g, 'The scheme gives the marks for each part, and some splits,'],
+      [/claimed at its printed price\b/g, 'marked at the marks printed for it'],
       [/The scheme prints no notes, band table or grade table for\b/g, 'The scheme gives no notes or grade bands for'],
       [/The scheme prints no band for this part, only an example, /g, 'The scheme gives no bands for this part, only an example: '],
       [/The scheme prints no (sample|band)\b/g, 'The scheme gives no $1'],
@@ -271,6 +274,10 @@ export const NOTE_SHAPES: readonly NoteShape[] = [
       [/(?:,? and|;) the card follows (?:the paper(?:\u2019s pairs)?|it)/g, ''],
       [/Each printed alternative(?: of \([a-z]\) and of \([a-z]\))? is one route of this card[^.]*\./g, ''],
       [/, claimed whole:/g, ', marked as a whole:'],
+      // Irish listening and reading cards that also carry the approved "no answer" line.
+      [/does not split the price between them, so the question is claimed whole/g, 'does not split the marks between them, so the question is marked as a whole'],
+      [/is claimed whole at its own printed price/g, 'is marked as a whole, at the marks printed for it'],
+      [/is claimed whole at its\b/g, 'is marked as a whole at its'],
     ],
   },
 ];
