@@ -78,10 +78,11 @@
       "checksPassed": 4450
     }
   ],
-  "updatedAt": "2026-11-29T23:23:54.058508+00:00",
+  "updatedAt": "2026-11-30T10:08:35.632628+00:00",
   "pullRequest": {
-    "number": null,
-    "status": "Final sitting; open after its separate commit and checks."
+    "number": 452,
+    "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/452",
+    "status": "Refreshed on late main; local verification complete, commit/push next."
   },
   "verification": "batch-5-checks/summary.json",
   "nextSourceOnlyRecounts": {
@@ -251,5 +252,13 @@
       ],
       "state": "Submitted separately; not part of this worktree yet."
     }
-  ]
+  ],
+  "lateMainRefresh": {
+    "main": "25d2478fbf5d3c701cecac163d6b3fd86e104821",
+    "preMergeHead": "cc1661775ea14c162fc3957479db733de80d3e62",
+    "checksPassed": 4855,
+    "testFiles": 54,
+    "verifiedAt": "2026-11-30T10:08:12.618457+00:00",
+    "reviewPath": "scripts/markbank/authoring/reviews/russian-late-refresh-batch9-20261129"
+  }
 }

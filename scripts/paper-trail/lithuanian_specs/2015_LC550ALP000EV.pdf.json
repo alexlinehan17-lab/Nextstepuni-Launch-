@@ -1,0 +1,79 @@
+{
+ "year": 2015,
+ "paperFileid": "LC550ALP000EV.pdf",
+ "schemeFileid": "LC550ALP000EV.pdf",
+ "questions": [
+  {
+   "label": "I DALIS · Q1",
+   "paperPage": 3,
+   "paperY": 0.7309,
+   "schemeStartPage": 3,
+   "schemeStartY": 0.1581,
+   "schemeEndPage": 3,
+   "schemeEndY": 0.4449
+  },
+  {
+   "label": "I DALIS · Q2",
+   "paperPage": 4,
+   "paperY": 0.0918,
+   "schemeStartPage": 3,
+   "schemeStartY": 0.4449,
+   "schemeEndPage": 3,
+   "schemeEndY": 0.5833
+  },
+  {
+   "label": "I DALIS · Q3",
+   "paperPage": 4,
+   "paperY": 0.1578,
+   "schemeStartPage": 3,
+   "schemeStartY": 0.5833,
+   "schemeEndPage": 3,
+   "schemeEndY": 0.6877
+  },
+  {
+   "label": "I DALIS · Q4",
+   "paperPage": 4,
+   "paperY": 0.2113,
+   "schemeStartPage": 3,
+   "schemeStartY": 0.6877,
+   "schemeEndPage": 3,
+   "schemeEndY": 0.8415
+  },
+  {
+   "label": "I DALIS · Q5",
+   "paperPage": 4,
+   "paperY": 0.2668,
+   "schemeStartPage": 3,
+   "schemeStartY": 0.8415,
+   "schemeEndPage": 4,
+   "schemeEndY": 0.1168
+  },
+  {
+   "label": "I DALIS · Q6",
+   "paperPage": 4,
+   "paperY": 0.316,
+   "schemeStartPage": 4,
+   "schemeStartY": 0.1168,
+   "schemeEndPage": 4,
+   "schemeEndY": 0.3129
+  },
+  {
+   "label": "II DALIS",
+   "paperPage": 4,
+   "paperY": 0.5131,
+   "schemeStartPage": 4,
+   "schemeStartY": 0.6165,
+   "schemeEndPage": 5,
+   "schemeEndY": 0.1815
+  },
+  {
+   "label": "III DALIS",
+   "paperPage": 4,
+   "paperY": 0.6938,
+   "schemeStartPage": 5,
+   "schemeStartY": 0.1815,
+   "schemeEndPage": 5,
+   "schemeEndY": 1.0
+  }
+ ]
+}
