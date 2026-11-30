@@ -42,8 +42,9 @@ export interface NoteShape {
   edits: ReadonlyArray<readonly [RegExp, Replacer]>;
 }
 
-/** Marks a removal so only the seam around it is tidied, never the words either side. */
-const CUT = '\u0000';
+/** Marks a removal so only the seam around it is tidied, never the words either side (a private-use
+ *  character: no card text holds one). */
+const CUT = '\uE000';
 
 export const NOTE_SHAPES: readonly NoteShape[] = [
   {
@@ -110,11 +111,11 @@ export const NOTE_SHAPES: readonly NoteShape[] = [
     edits: [
       // The sentences about what the card "retains", only in a note that carries the label.
       [/^[\s\S]*(?:Source discrepancy|Source wording differs|descriptor conflict)[\s\S]*$/g, (note: string) => note
-        .replace(/(?:This|The) (?:published typo|third-row answers?|original paper label|address|printed question)[^.]*\b(?:retained|retains|preserved in place)[^.]*\./g, '\u0000')
-        .replace(/This (?:task|card) retains [^.]*\./g, '\u0000')
-        .replace(/(?:Both|All) (?:literals|exact versions|original (?:spellings|options|versions|statements)|four original options)[^.]*\b(?:retained|remain(?:s)? (?:above|visible))[^.]*\./g, '\u0000')
-        .replace(/This explicitly source-bound reading correction[^.]*\./g, '\u0000')
-        .replace(/\s*it has not been silently replaced with [^.]*/g, '\u0000')],
+        .replace(/(?:This|The) (?:published typo|third-row answers?|original paper label|address|printed question)[^.]*\b(?:retained|retains|preserved in place)[^.]*\./g, '\uE000')
+        .replace(/This (?:task|card) retains [^.]*\./g, '\uE000')
+        .replace(/(?:Both|All) (?:literals|exact versions|original (?:spellings|options|versions|statements)|four original options)[^.]*\b(?:retained|remain(?:s)? (?:above|visible))[^.]*\./g, '\uE000')
+        .replace(/This explicitly source-bound reading correction[^.]*\./g, '\uE000')
+        .replace(/\s*it has not been silently replaced with [^.]*/g, '\uE000')],
       [/Source discrepancy in item\(([^)]+)\):/g, 'In item ($1) the paper and the scheme differ:'],
       [/(?:Source discrepancy|Source wording differs|Source descriptor conflict):/g, 'The printed papers differ here:'],
       [/Source discrepancy\./g, ''],
@@ -133,7 +134,7 @@ export const NOTE_SHAPES: readonly NoteShape[] = [
       [/,? (?:with|and|but) no [^.;]*?\binvented\b[^.;,]*/g, ''],
       [/,? and none (?:is|are|has been|have been) invented/g, ''],
       [/;\s*(?:it supplies )?(?:no|none|nothing)\b[^.;]*?\binvented\b[^.;]*/g, ''],
-      [/(?<=^|[.!?;:]\s+|\u0000\s*)(?:[Nn]o|[Nn]one|[Nn]othing)\b[^.;]*?\binvented\b[^.;]*(?:[.;]|$)/g, ''],
+      [/(?<=^|[.!?;:]\s+|\uE000\s*)(?:[Nn]o|[Nn]one|[Nn]othing)\b[^.;]*?\binvented\b[^.;]*(?:[.;]|$)/g, ''],
     ],
   },
   {
@@ -168,7 +169,7 @@ export const NOTE_SHAPES: readonly NoteShape[] = [
       [/;\s*[^.;]*\bsilently repaired\b[^.;]*/g, ''],
       [/,? so no [^.;]*?\binferred\b/g, ''],
       [/;\s*(?:no|none)\b[^.;]*?\binferred\b(?! but not stated)(?! in correct)[^.;]*/g, ''],
-      [/(?<=^|[.!?;:]\s+|\u0000\s*)[Nn]o\b[^.;]*?\binferred\b(?! but not stated)(?! in correct)[^.;]*(?:[.;]|$)/g, ''],
+      [/(?<=^|[.!?;:]\s+|\uE000\s*)[Nn]o\b[^.;]*?\binferred\b(?! but not stated)(?! in correct)[^.;]*(?:[.;]|$)/g, ''],
     ],
   },
   {
@@ -281,11 +282,12 @@ const upperFirst = (s: string) => s.replace(/^\p{Ll}/u, c => c.toUpperCase());
 
 /** Tidy only the seams left by removals: the words either side are never changed. */
 function tidy(text: string): string {
-  let s = text.replace(/[ \t]*(?:\u0000[ \t]*)+/g, CUT);
-  s = s.replace(/\u0000(?=[.,;:!?)\]])/g, '');
+  let s = text.replace(/[ \t]*(?:\uE000[ \t]*)+/g, CUT);
+  s = s.replace(/([.!?][\u201d"\u2019])\uE000\./g, '$1');
+  s = s.replace(/\uE000(?=[.,;:!?)\]])/g, '');
   // A removed sentence opened the note, or followed a full stop: the next clause opens a sentence.
-  s = s.replace(/(^|[.!?]\s*)\u0000([^\u0000]*)/g, (_m, before: string, rest: string) => `${before}${before ? ' ' : ''}${upperFirst(rest)}`);
-  s = s.replace(/\u0000/g, ' ');
+  s = s.replace(/(^|[.!?]\s*)\uE000([^\uE000]*)/g, (_m, before: string, rest: string) => `${before}${before ? ' ' : ''}${upperFirst(rest)}`);
+  s = s.replace(/\uE000/g, ' ');
   return s.replace(/^[\s;,]+|[\s;,]+$/g, '').replace(/^[—–-]\s+(?=\S)/, '');
 }
 
@@ -297,7 +299,7 @@ export function studentNote(text: string | null | undefined): string | null {
     for (const [rx, to] of shape.edits) {
       s = typeof to === 'string'
         ? s.replace(rx, to === '' ? CUT : to)
-        : s.replace(rx, (...args: unknown[]) => to(...(args as string[])) || CUT);
+        : s.replace(rx, (match: string, ...groups: string[]) => to(match, ...groups) || CUT);
     }
   }
   if (s === text) return text;
