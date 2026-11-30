@@ -1847,6 +1847,8 @@
       "acc-2019-hl-q5(b)",
       "acc-2020-hl-q4(d)",
       "acc-2020-hl-q5(b)",
+      "acc-2022-hl-deferred-q4(a)-notes",
+      "acc-2022-hl-deferred-q5(b)",
       "acc-2022-hl-q5(b)",
       "acc-2022-hl-q7(b)",
       "acc-2022-ol-q7(c)",
@@ -1854,8 +1856,8 @@
       "acc-2024-hl-q8(b)(ii)"
     ],
     "sourceEvidence": "accounting-confirmed.json",
-    "activeFallbackCards": 130,
-    "note": "Seventeen source-priced resolutions from the frozen 130-card fallback leave 113 original-source assessments. Seventeen additional reviewed whole-task allocations give 130 active source assessments: 38 pending boundaries and 92 reviewed manual tasks."
+    "activeFallbackCards": 128,
+    "note": "Nineteen source-priced resolutions from the frozen 130-card fallback leave 111 original-source assessments. Seventeen additional reviewed whole-task allocations give 128 active source assessments: 32 pending boundaries and 96 reviewed manual tasks."
   },
   "expandedReviewedScope": {
     "sourceEvidence": "accounting-additional-source-reviews.json",

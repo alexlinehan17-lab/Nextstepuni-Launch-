@@ -50910,41 +50910,42 @@
    ]
   },
   "acc-2022-hl-deferred-q4(a)-notes": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "Tangible Fixed Assets Buildings were revalued at the end of this year and have been included in the accounts at their revalued amount. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life, as follows: Buildings 2% per annum straight line basis o Delivery vans 20% per annum straight line basis Stocks are valued on a fi",
+     "text": "Accounting Policy Notes Tangible Fixed Assets Buildings were revalued at the end of this year and have been included in the accounts at their revalued amount. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life, as follows: o Buildings 2% per annum straight line basis o Delivery vans 20% per annum straight line basis Stocks are valued on a first in first out basis at the lower of cost and net realisable value.",
      "marks": 4,
-     "page": 14
+     "page": 14,
+     "block": true
     },
     {
-     "id": "r2",
-     "text": "2. Operating Profit 2.",
+     "id": "operating-profit-note",
+     "text": "2. Operating Profit The operating profit is arrived at after charging: € Depreciation on tangible fixed assets 49,000 Patent amortised 5,000 Directors fees 60,000 Auditors fees 6,500",
      "marks": 3,
      "page": 14,
-     "figure": "2."
+     "block": true
     },
     {
-     "id": "r3",
-     "text": "3. Interest payable 3.",
+     "id": "interest-payable-note",
+     "text": "3. Interest payable Interest payable on 8% debentures €160,000 (Repayable by 2026) €10,400",
      "marks": 2,
      "page": 14,
-     "figure": "3."
+     "block": true
     },
     {
-     "id": "r4",
-     "text": "4. Tangible Fixed Assets 4.",
+     "id": "tangible-fixed-assets-note",
+     "text": "Tangible Fixed Assets. Columns: Buildings; Vehicles; Total. Cost or valuation 01/01/2021: 900,000; 180,000; 1,080,000. Disposal: (100,000); —; (100,000). Value at 31/12/2021: 800,000; 180,000; 980,000. Depreciation at 01/01/2021: —; 70,000; 70,000. Depreciation charge for year: 13,000; 36,000; 49,000. Accumulated depreciation: 13,000; 106,000; 119,000. Net book value 01/01/2021: 900,000; 110,000; 1,010,000. Net book value 31/12/2021: 787,000; 74,000; 861,000.",
      "marks": 5,
      "page": 14,
-     "figure": "4."
+     "block": true
     },
     {
-     "id": "r5",
-     "text": "5. Dividends 5.",
+     "id": "dividends-note",
+     "text": "5. Dividends Ordinary dividends 5c per share €18,000 Preference dividends 6c per share €6,000",
      "marks": 2,
      "page": 14,
-     "figure": "5."
+     "block": true
     }
    ]
   },
@@ -51038,15 +51039,14 @@
    ]
   },
   "acc-2022-hl-deferred-q4(b)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(b) (i) The Auditor's report. The purpose of the auditor's report is to provide independent verification on the reliability of the Trading profit and loss account and balance sheet that are presented to shareholders and others who rely on the accounts. The auditor must state whether in his or her opinion that the accounts give a true and fair view of the financial state of affairs of the business.",
+     "text": "(i) The Auditor's report. The purpose of the auditor's report is to provide independent verification on the reliability of the Trading profit and loss account and balance sheet that are presented to shareholders and others who rely on the accounts. The auditor must state whether in his or her opinion that the accounts give a true and fair view of the financial state of affairs of the business. (ii) Items in a directors report 1. Directors’ own shares purchased. 2. Brief description of last year’s results. 3. A statement of future developments. 4. The principal activities of the company and changes therein. 5. Significant changes in fixed assets 6. The amount to be transferred to reserves 7. A report of any changes in the nature of the company’s business during the year. 8. A fair review of how the business developed during the year and of the position at the end of the year. 9. A list of the companies associates and affiliates. 10. Details of activities in the area of research and development. 11. Any events affecting the company since the balance sheet date.",
      "marks": 8,
      "page": 15,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -51111,58 +51111,65 @@
    ]
   },
   "acc-2022-hl-deferred-q5(b)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "of the company for the following reasons:",
+     "text": "The Shareholders would not satisfied with the performance, state of affairs and prospects of the company for the following reasons:",
      "marks": 2,
-     "page": 17
+     "page": 17,
+     "block": true
     },
     {
      "id": "r2",
-     "text": "Profitability",
+     "text": "Profitability The return on capital employed for 2021 is 9.09%. It has dis-improved by 0.91%, from 2020 when the return was 10%. The Return on shareholders funds is also very good at 9.19%. The company is profitable .The return of 9.09/9.19% is much better than the return from risk free investments of 0-1% & the Preference Capital rate of 7%. However it is below the Debenture rate of 10% .Why borrow money if the return is less than the cost of borrowing. The company is not making efficient use of its resources this year.",
      "marks": 7,
-     "page": 17
+     "page": 17,
+     "block": true
     },
     {
      "id": "r3",
-     "text": "Dividend Policy The dividend per share is 9.86c in 2021, disimproved from last year’s 12c. The dividend yield 6.16% is slightly down on last year's 6.32% but still higher than risk-free investment of 0-1%. The dividend cover is 1.15 times, the firm is paying out 86.96% of its available profits in Dividends. Last year’s dividend cover was 2.5 times meaning the firm was paying out 40% of available p",
+     "text": "Dividend Policy The dividend per share is 9.86c in 2021, disimproved from last year’s 12c. The dividend yield 6.16% is slightly down on last year's 6.32% but still higher than risk-free investment of 0-1%. The dividend cover is 1.15 times, the firm is paying out 86.96% of its available profits in Dividends. Last year’s dividend cover was 2.5 times meaning the firm was paying out 40% of available profits to shareholders. This would worry shareholders that not enough is being retained for expansion and repayment of loans.",
      "marks": 7,
-     "page": 17
+     "page": 17,
+     "block": true
     },
     {
      "id": "r4",
-     "text": "Liquidity",
+     "text": "State of Affairs. Liquidity The Acid Test (Quick Ratio) is improved slightly from 0.95:1 in 2020 to 1:1 in 2021, and equals the ideal of 1:1. Ash ltd does not have liquidity problems and is able to pay its bills as they arise. They have 1 euro available in Liquid Assets for every Euro they owe in the short run which means they will have no trouble paying interest and if the trend continues allows for future improved dividends.",
      "marks": 7,
-     "page": 17
+     "page": 17,
+     "block": true
     },
     {
      "id": "r5",
-     "text": "Gearing Gearing has dis-improved. It has gone from being low geared in 2019 at 45% up to 51.14% in 2020, which is highly geared. This is a negative trend, Ash plc are now more dependent on outside borrowing than before but there would appear to be a significant risk to the firm from outside investors. They are more financed by debt than equity this year.",
+     "text": "Gearing Gearing has dis-improved. It has gone from being low geared in 2019 at 45% up to 51.14% in 2020, which is highly geared. This is a negative trend, Ash plc are now more dependent on outside borrowing than before but there would appear to be a significant risk to the firm from outside investors. They are more financed by debt than equity this year. Interest cover has worsened from 8 times in 2019 to 2.67 times in 2020. The firm could have trouble making their interest payments in the future if this trend continues. These figures mean that the firm may not have more money available for paying dividends, or reinvesting for expansion purposes, or paying off debt. The Debentures are not listed for repayment until 2026. Ash Ltd has enough time to put aside resources to be able to repay these when the time comes. The bank account is overdrawn yet Debtors owe €100,000. Ash should follow up on this.",
      "marks": 7,
-     "page": 17
+     "page": 17,
+     "block": true
     },
     {
      "id": "r6",
-     "text": "Sector Ash Ltd is in the food processing industry. Although the long-term prospects are good because world population is exploding, the short term is unfavourable due to the effect of the current difficulties with Brexit etc.",
+     "text": "Prospects. Sector Ash Ltd is in the food processing industry. Although the long-term prospects are good because world population is exploding, the short term is unfavourable due to the effect of the current difficulties with Brexit etc.",
      "marks": 5,
-     "page": 18
+     "page": 18,
+     "block": true
     },
     {
      "id": "r7",
-     "text": "Share Performance",
+     "text": "Share Performance The earnings per share have dis-improved by 18.71 cent per share from 30 cent in 2020 to 11.29 cent in 2021 The Price Earnings Ratio has increased slightly in the same period from 6.33 years to 14.17 years, meaning it will take a longer time to earn back the Market Price of the share at current performance levels. The share price has disimproved from €1.90 in 2020 to €1.60 since 2019. This indicates that the stock market has reduced confidence in the company.",
      "marks": 5,
-     "page": 18
+     "page": 18,
+     "block": true
     }
    ]
   },
   "acc-2022-hl-deferred-q5(c)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "Limitations of Ratio Analysis 1. Ratio Analysis is based on historical data only. These figures can become out of date very quickly, even by the time they are being used. They are of limited use in predicting future values. 2. Ratios do not show seasonal fluctuations within the accounting period. 3. Ratios do not take account of external factors such as the strength of the economy or the relative ",
+     "text": "Limitations of Ratio Analysis 1. Ratio Analysis is based on historical data only. These figures can become out of date very quickly, even by the time they are being used. They are of limited use in predicting future values. 2. Ratios do not show seasonal fluctuations within the accounting period. 3. Ratios do not take account of external factors such as the strength of the economy or the relative impact of global pandemics. 4. Figures requiring the Share Price for calculation, (PER, period to recoup and Dividend Yield) can be impacted by the mood of the markets and the irrationality of public investors. Share prices change based on levels of optimism, or panic in the market. 5. Different firms use different accounting bases making comparisons questionable. The comparison of one company to another may not be either accurate nor meaningful. 6. Financial Statements give a limited picture of a business. Many important aspects of a company are not revealed in the Financial Statements. These include a. The firms market position, e.g. Monopoly, dominant, niche. b. External changes within the market, e.g. technology, legislation or public attitudes. c. Staff morale and management/staff relationships. Staff turnover.",
      "marks": 10,
      "page": 18,
      "block": true
@@ -51493,15 +51500,14 @@
    ]
   },
   "acc-2022-hl-deferred-q6(d)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(d) (i) Explain why some clubs charge levies. This is a charge made by a club to its members to fund a special project such as a clubhouse extension where the club does not wish to borrow. It must be used for the purpose for which it is collected. (ii) Why are levies treated differently to annual subscriptions in the accounts? A Levy receipt is a capital receipt (on a once off basis or for a speci",
+     "text": "(i) Explain why some clubs charge levies. This is a charge made by a club to its members to fund a special project such as a clubhouse extension where the club does not wish to borrow. It must be used for the purpose for which it is collected. (ii) Why are levies treated differently to annual subscriptions in the accounts? A Levy receipt is a capital receipt (on a once off basis or for a specific number of years) and is credited to a Levy reserve fund. It is due to the members until it is used so it is treated as a long-term liability in the balance sheet until it has been used for the purpose it was intended. Subscriptions is a revenue income (received annually) charged to members for the use of facilities provided by the club and is entered as income in the Income and Expenditure Account.",
      "marks": 10,
      "page": 21,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -52111,11 +52117,11 @@
    ]
   },
   "acc-2022-hl-deferred-q9(c)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "Other examples include: • The output capacity of the machinery. • The amount of the raw-materials available. • The availability of skilled labour. • The ability to dispose of by-product. • The carbon emission of the firm may become important limiting factors in the future I would advise the business to arrange an overdraft facility, to a maximum of €63,690 for the months where they will have a def",
+     "text": "The principal budget factor is that aspect of the business that limits or constraints the activity of the firm. Sales volume is the most common principal budget factor and is usually the starting point in the budgeting process. Other examples include: • The output capacity of the machinery. • The amount of the raw-materials available. • The availability of skilled labour. • The ability to dispose of by-product. • The carbon emission of the firm may become important limiting factors in the future I would advise the business to arrange an overdraft facility, to a maximum of €63,690 for the months where they will have a deficit . I would advise them to hire rather than buy the equipment until cashflow builds up. I would advise the firm to attempt to encourage more cash sales, greater than 30%, and debtors to pay within 1 month to increase cashflow in July and August. I would examine my fixed and variable overheads along with wages to see if they can be reduced further.",
      "marks": 6,
      "page": 29,
      "block": true

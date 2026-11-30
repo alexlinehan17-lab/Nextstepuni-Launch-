@@ -30,14 +30,14 @@ describe('Accounting original-source fallback', () => {
     const originalScope = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
     expect(originalScope).toHaveLength(130);
     const repaired = reconstructed.map(item => item.cardId);
-    expect(repaired).toHaveLength(17);
+    expect(repaired).toHaveLength(19);
     const remainingOriginal = originalScope.filter(id => !repaired.includes(id));
-    expect(remainingOriginal).toHaveLength(113);
+    expect(remainingOriginal).toHaveLength(111);
     const reviewedAdditional = additionalSourceReviews.cards.map(card => card.cardId);
     expect(reviewedAdditional).toHaveLength(17);
     expect(reviewedAdditional.some(id => originalScope.includes(id))).toBe(false);
     const expected = [...remainingOriginal, ...reviewedAdditional].sort();
-    expect(expected).toHaveLength(130);
+    expect(expected).toHaveLength(128);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
     expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
@@ -107,6 +107,59 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1.5 of 4 marks claimed/)).toBeInTheDocument();
     fireEvent.click(loan);
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
+  });
+
+  it('completes the deferred 2022 notes and replaces four numbered-heading claims with their priced notes', () => {
+    const card = byId('acc-2022-hl-deferred-q4(a)-notes');
+    const rows = card.rubric.rows!;
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(rows.map(row => [row.id, row.marks])).toEqual([
+      ['r1', 4], ['operating-profit-note', 3], ['interest-payable-note', 2],
+      ['tangible-fixed-assets-note', 5], ['dividends-note', 2],
+    ]);
+    expect(rows[0].text.endsWith('at the lower of cost and net realisable value.')).toBe(true);
+    expect(rows[1].text).toContain('Directors fees 60,000 Auditors fees 6,500');
+    expect(rows[2].text).toContain('(Repayable by 2026) €10,400');
+    expect(rows[3].text).toContain('Disposal: (100,000); —; (100,000).');
+    expect(rows[3].text.endsWith('787,000; 74,000; 861,000.')).toBe(true);
+    expect(rows[4].text).toContain('Preference dividends 6c per share €6,000');
+    expect(card.rubric.allocationNote).toContain('revaluation of buildings that the paper does not describe');
+    expect(rubricMarks(card, Object.fromEntries(['r2', 'r3', 'r4', 'r5'].map(id => [accountingRowScoreId(id), 1])))).toBe(0);
+    expect(rubricMarks(card, Object.fromEntries(rows.map(row => [accountingRowScoreId(row.id), 1])))).toBe(16);
+  });
+
+  it('retains deferred 2022 shareholder prices and visibly separates unpriced guidance and source-date conflicts', () => {
+    const card = byId('acc-2022-hl-deferred-q5(b)');
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(card.rubric.rows!.map(row => row.marks)).toEqual([2, 7, 7, 7, 7, 5, 5]);
+    expect(card.rubric.rows![0].text).toContain('The Shareholders would not satisfied');
+    expect(card.rubric.rows![4].text.endsWith('Ash should follow up on this.')).toBe(true);
+    expect(card.rubric.rows![6].text.endsWith('reduced confidence in the company.')).toBe(true);
+    expect(card.rubric.rows![6].text).not.toContain('Investment Policy');
+    expect(card.rubric.allocationNote).toContain('debentures due in 2023');
+    expect(card.rubric.allocationNote).toContain('the paper gives that price at 31/12/2021');
+    expect(card.rubric.allocationNote).toContain('without a separate printed allocation');
+    expect(card.rubric.allocationNote).toContain('Shareholders will not be pleased with this.');
+    expect(rubricMarks(card, Object.fromEntries(card.rubric.rows!.map(row => [accountingRowScoreId(row.id), 1])))).toBe(40);
+  });
+
+  it('restores complete deferred 2022 explanations while excluding adjacent workings', () => {
+    const cases = [
+      ['4(b)', '11. Any events affecting the company since the balance sheet date.'],
+      ['5(c)', 'Staff turnover.'],
+      ['6(d)', 'Income and Expenditure Account.'],
+      ['9(c)', 'see if they can be reduced further.'],
+    ];
+    for (const [part, ending] of cases) {
+      const card = byId(`acc-2022-hl-deferred-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows![0].text.endsWith(ending), part).toBe(true);
+      expect(card.rubric.rows![0].text).not.toContain('Workings');
+    }
+    const advice = byId('acc-2022-hl-deferred-q9(c)').rubric.rows![0].text;
+    expect(advice).toContain('maximum of €63,690');
+    expect(advice).toContain('debtors to pay within 1 month');
+    expect(advice).not.toContain('Budgeted profit and loss account');
   });
 
   it('retains the complete 2022 loan analysis and retires incomplete or misbound figure claims', () => {

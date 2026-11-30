@@ -1595,6 +1595,77 @@
       "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
       "totalMarks": 8,
       "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-deferred-q4(b)",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+      "paperSource": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+      "paperSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+      "paperPages": [
+        8,
+        9
+      ],
+      "reviewedPages": [
+        15
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete audit-report purpose and all eleven possible directors-report items. Preserve the paper’s request for three items without turning the reference list into compulsory requirements. Eight marks price both parts together.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-deferred-q5(c)",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+      "paperSource": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+      "paperSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+      "paperPages": [
+        10,
+        11
+      ],
+      "reviewedPages": [
+        18
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all six ratio-analysis limitations and the three examples under the final limitation, through staff turnover. Ten marks price the whole response.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-deferred-q6(d)",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+      "paperSource": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+      "paperSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+      "paperPages": [
+        12,
+        13
+      ],
+      "reviewedPages": [
+        21
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete levy-purpose and levy/subscription accounting distinction. Exclude the earlier club-account workings. Ten marks price both parts together.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-deferred-q9(c)",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+      "paperSource": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+      "paperSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+      "paperPages": [
+        18
+      ],
+      "reviewedPages": [
+        29
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the principal-budget-factor definition, all five examples and all four cash-budget advice points, including the 63,690 overdraft limit. Exclude the earlier budgeted profit-and-loss table which the PDF text layer places after this paragraph. Six marks price both parts together.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
     }
   ]
 }
