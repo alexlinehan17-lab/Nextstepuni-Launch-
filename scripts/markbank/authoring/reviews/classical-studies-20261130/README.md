@@ -461,3 +461,27 @@ new cards**, **6 unread**. All 81 complete-reading source PDF hashes and questio
 totals pass. All twenty-six earlier ledgers and application/shared-reader bytes
 are unchanged. Next: 2012 Higher, then remaining readings before authoring.
 The full automatic goal remains active.
+
+## 2012 Higher source reading
+
+`2012-hl/` records 89 first-reader asks across 82 printed parts. All marks and
+paper pages match the unchanged reader. Four boundaries add seven asks: two
+speeches, vase type/use, five plan labels and two stages of Lepcis development.
+The latter share twenty-five with unequal 13/12 values unassigned. The two a
+labels identify one aa street, not extra targets.
+
+The Olympia designer/date question stays one ten-mark task because the scheme
+awards full marks for either answer, with seven for the broader Classical period.
+Frogs's named criteria, supported identities and the sculptural-decoration account
+stay whole with explicit reasons requiring independent boundary review. Three
+scheme heading errors do not misaddress the paper reader. Five footer captures
+and cross-part/Photograph A/H context are recorded. All question and illustrated
+pages were inspected. SOURCE-VERIFICATION-2012.md records four primary-text
+checks on Aemilia, temple restorations, Crassus's survivors and building patrons;
+other source flags remain open. SEC wording and frozen ledgers are preserved.
+
+Current measurement: **2,367 asks from twenty-eight of 33 available papers**, **zero
+new cards**, **5 unread**. All 84 complete-reading source PDF hashes and question
+totals pass. All twenty-seven earlier ledgers and application/shared-reader bytes
+are unchanged. Next: 2012 Ordinary, then remaining readings before authoring.
+The full automatic goal remains active.

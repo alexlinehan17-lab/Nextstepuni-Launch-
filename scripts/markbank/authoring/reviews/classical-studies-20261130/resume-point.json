@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:16:48.994635+00:00",
+  "updatedAt": "2026-11-30T19:31:08.979441+00:00",
   "goalStatus": "Active: confirmed by get_goal after Alex resumed on 30 November 2026.",
   "subject": {
     "branch": "codex/classical-studies-20261130",
@@ -238,6 +238,16 @@
         "level": "ol",
         "asks": 97,
         "record": "2013-ol/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "711e5ea745ec9c3edefdbca992772dc0d111ea81",
+        "pushed": true,
+        "sourceVerificationHead": "680d0b5741f2350a32b54926596dd65eb4be9bd7"
+      },
+      {
+        "year": 2012,
+        "level": "hl",
+        "asks": 89,
+        "record": "2012-hl/reading.json",
         "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push."
       }
     ],
@@ -249,13 +259,13 @@
     "questionPapersLocal": 33,
     "schemesLocal": 33,
     "missingIllustrations": 0,
-    "next": "Read/count 2012 Higher, then remaining available papers before authoring. Twenty-seven readings / 2278 asks, 6 unread. Independent boundary/source review and current archive verification remain. Logged-in Studyclix and Paper Trail sources are available for gaps.",
-    "head": "58221284a102b1170014e14595b8b40982811a82",
-    "asksCountedSoFar": 2278,
+    "next": "Read/count 2012 Ordinary, then remaining available papers before authoring. Twenty-eight readings / 2367 asks, 5 unread. Independent boundary/source review and current archive verification remain. Logged-in Studyclix and Paper Trail sources are available for gaps.",
+    "head": "680d0b5741f2350a32b54926596dd65eb4be9bd7",
+    "asksCountedSoFar": 2367,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
-    "prHeadAtRecord": "58221284a102b1170014e14595b8b40982811a82",
-    "papersStillUnread": 6,
+    "prHeadAtRecord": "680d0b5741f2350a32b54926596dd65eb4be9bd7",
+    "papersStillUnread": 5,
     "hostedSourceRecovery": "hosted-source-recovery.json"
   },
   "applicationDataChanged": false,
