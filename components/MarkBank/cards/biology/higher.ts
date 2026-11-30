@@ -1285,6 +1285,38 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "alt", verbatim: "(An enzyme) that has lost its shape or is no longer functional", marks: 3 },
     { id: "r2", kind: "alt", verbatim: "By pH changes or extreme heat or by agitation……….", marks: 3 },
     ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "displayInline": true,
+          "label": "2025 HL Q13(c)(iii)",
+          "title": "Question and required context",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.1344040924996134,
+                            0.4513064133016627,
+                            0.9156278801536164,
+                            0.47007125890736345
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.1814455248744781,
+                            0.5546318289786223,
+                            0.7593831226228158,
+                            0.6104513064133017
+                      ]
+                }
+          ],
+          "sourceFileid": "LC025ALP040EV.pdf",
+          "attribution": "© State Examinations Commission",
+          "presentationNote": "Original examination wording and required context. Enlarge to inspect the print."
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -9414,9 +9446,11 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q3(d)",
     stem: "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
     questionText: "Explain the term diploid.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    practiceFocus: "Q3(d) only. The published allocation is shared across Q3.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme"},
     rows: [
-    { id: "r1", kind: "alt", verbatim: "Two copies of each chromosome (in the nucleus) or chromosomes in pairs or two sets of chromosomes", marks: null },
+    { id: "r1", kind: "point", verbatim: "Two copies of each chromosome (in the nucleus) or chromosomes in pairs or two sets of chromosomes", marks: null, contextNote: "Published allocation for Q3: 6(3) + 2." },
     ],
     figure: {
           "candId": "biology-2021-hl-q3-mitosis",
@@ -9436,9 +9470,11 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q3(f)",
     stem: "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
     questionText: "Outline one function of mitosis in humans.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    practiceFocus: "Q3(f) only. The published allocation is shared across Q3.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme"},
     rows: [
-    { id: "r1", kind: "alt", verbatim: "Growth or repair tissue or replace tissue (cells)", marks: null },
+    { id: "r1", kind: "point", verbatim: "Growth or repair tissue or replace tissue (cells)", marks: null, contextNote: "Published allocation for Q3: 6(3) + 2." },
     ],
     figure: {
           "candId": "biology-2021-hl-q3-mitosis",
@@ -9458,9 +9494,11 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q3(g)",
     stem: "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
     questionText: "Give one example of a human cell not produced by mitosis.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    practiceFocus: "Q3(g) only. The published allocation is shared across Q3.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme"},
     rows: [
-    { id: "r1", kind: "alt", verbatim: "Sperm or egg or gamete or sex cell", marks: null },
+    { id: "r1", kind: "point", verbatim: "Sperm or egg or gamete or sex cell", marks: null, contextNote: "Published allocation for Q3: 6(3) + 2." },
     ],
     figure: {
           "candId": "biology-2021-hl-q3-mitosis",
@@ -11378,9 +11416,11 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q3(a)",
     stem: "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
     questionText: "Name the stage of mitosis shown in the diagram.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    practiceFocus: "Q3(a) only. The published allocation is shared across Q3.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "Anaphase", marks: null },
+    { id: "r1", kind: "point", verbatim: "Anaphase", marks: null, contextNote: "Published allocation for Q3: 6(3) + 2." },
     ],
     figure: {
           "candId": "biology-2021-hl-q3-mitosis",
@@ -11400,9 +11440,11 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q3(b)",
     stem: "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis. (a) Name the stage of mitosis shown in the diagram.",
     questionText: "Justify your answer at part (a) above.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    practiceFocus: "Q3(b) only. The published allocation is shared across Q3.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme"},
     rows: [
-    { id: "r1", kind: "alt", verbatim: "Spindle (or X) shortening or spindle contracting or chromosomes pulled apart or chromosomes moving to the poles", marks: null },
+    { id: "r1", kind: "point", verbatim: "Spindle (or X) shortening or spindle contracting or chromosomes pulled apart or chromosomes moving to the poles", marks: null, contextNote: "Published allocation for Q3: 6(3) + 2." },
     ],
     figure: {
           "candId": "biology-2021-hl-q3-mitosis",
@@ -11422,9 +11464,11 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q3(c)",
     stem: "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
     questionText: "Identify the part labelled X in the diagram.",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    practiceFocus: "Q3(c) only. The published allocation is shared across Q3.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "Spindle", marks: null },
+    { id: "r1", kind: "point", verbatim: "Spindle", marks: null, contextNote: "Published allocation for Q3: 6(3) + 2." },
     ],
     figure: {
           "candId": "biology-2021-hl-q3-mitosis",
@@ -11447,9 +11491,11 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2021 HL Q3(e)",
     stem: "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
     questionText: "What is the diploid number of this cell?",
-    tariffModel: {"kind":"orderedSplit","notation":"6(3) + 2"}, totalMarks: 3,
+    practiceFocus: "Q3(e) only. The published allocation is shared across Q3.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q3","totalMarks":20,"allocationSource":"scheme"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "Four", marks: null },
+    { id: "r1", kind: "point", verbatim: "Four", marks: null, contextNote: "Published allocation for Q3: 6(3) + 2." },
     ],
     figure: {
           "candId": "biology-2021-hl-q3-mitosis",
@@ -27360,10 +27406,12 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q12-b-i", topicId: "bio-1-5", conceptId: "natural-selection",
     section: "C", questionRef: "2017 HL Q12(b)(i)",
     questionText: "In the context of natural selection, explain how numbers in a population remain relatively constant despite the production of many offspring.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 12,
+    practiceFocus: "Q12(b)(i) only. The published allocation is shared across Q12(b)(i) and (ii).",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(b)(i) and (ii)","totalMarks":27,"allocationSource":"scheme"},
     rows: [
-    { id: "r1", kind: "alt", verbatim: "Competition or struggle for scarce resources", marks: null },
-    { id: "r2", kind: "alt", verbatim: "Best adapted (best suited) survive or non-suited don’t survive", marks: null },
+    { id: "r1", kind: "point", verbatim: "Competition or struggle for scarce resources", marks: null, contextNote: "Published allocation for Q12(b)(i) and (ii): 3(4) + 3(3) + 3(2)." },
+    { id: "r2", kind: "point", verbatim: "Best adapted (best suited) survive or non-suited don’t survive", marks: null },
     { id: "r3", kind: "point", verbatim: "Death rate equals reproduction rate (or described)", marks: null },
     ],
   } as SecCard,
@@ -27375,11 +27423,13 @@ export const CARDS: SecCard[] = [
     id: "bio-2017-hl-q12-b-ii", topicId: "bio-1-4", conceptId: "sex-linkage",
     section: "C", questionRef: "2017 HL Q12(b)(ii)",
     questionText: "The son of a haemophiliac father was not haemophiliac. Explain in detail how this situation might have arisen.",
-    tariffModel: {"kind":"orderedSplit","notation":"3(4) + 3(3) + 3(2)"}, totalMarks: 24,
+    practiceFocus: "Q12(b)(ii) only. The published allocation is shared across Q12(b)(i) and (ii).",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 0,
+    unpricedSection: {"label":"Q12(b)(i) and (ii)","totalMarks":27,"allocationSource":"scheme"},
     rows: [
-    { id: "r1", kind: "point", verbatim: "Haemophilia gene recessive and sex-linked", marks: null },
+    { id: "r1", kind: "point", verbatim: "Haemophilia gene recessive and sex-linked", marks: null, contextNote: "Published allocation for Q12(b)(i) and (ii): 3(4) + 3(3) + 3(2)." },
     { id: "r2", kind: "point", verbatim: "Son — XNY-", marks: null },
-    { id: "r3", kind: "alt", verbatim: "Mother — XNXN or XNXn", marks: null },
+    { id: "r3", kind: "point", verbatim: "Mother — XNXN or XNXn", marks: null },
     { id: "r4", kind: "point", verbatim: "Father — XnY_", marks: null },
     { id: "r5", kind: "point", verbatim: "Son gets XN from egg (or from mother)", marks: null },
     { id: "r6", kind: "point", verbatim: "Son gets Y_ from sperm (or from father)", marks: null, contextNote: "Award a maximum of two unit marks for an otherwise correct cross that has no indication of gender" },

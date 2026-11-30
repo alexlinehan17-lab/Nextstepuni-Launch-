@@ -39,6 +39,8 @@ interface SourceMaterialReaderProps {
   documentKind?: 'paper' | 'scheme';
   /** The trigger sits between paragraphs rather than at a card's foot. */
   inline?: boolean;
+  /** Show every required printed page on the card, with the reader for enlargement. */
+  embedded?: boolean;
   /** The label already names the document ("OFFICIAL MARKING SCHEME"), so the
    *  reader's heading does not repeat the material name after it. */
   labelNamesMaterial?: boolean;
@@ -104,11 +106,11 @@ const CloseIcon = () => (
 const SOURCE_NOTES_FULL = new Set(['maths', 'physics', 'home-economics', 'japanese', 'russian', 'lcvp']);
 
 const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
-  source, subjectId, questionRef, year, paperFileid, documentKind = 'paper', inline = false, labelNamesMaterial = false,
+  source, subjectId, questionRef, year, paperFileid, documentKind = 'paper', inline = false, embedded = false, labelNamesMaterial = false,
 }) => {
   const isIllustration = source.kind === 'source-illustration';
   const isMathematicsPage = subjectId === 'maths' && (source.kind === 'source-question' || source.kind === 'source-scheme');
-  const isImage = IMAGE_FILE.test(paperFileid);
+  const isImage = IMAGE_FILE.test(source.sourceFileid ?? paperFileid);
   const isScheme = documentKind === 'scheme' || source.documentKind === 'scheme' || source.kind === 'marking-scheme' || source.kind === 'source-scheme';
   const isAccounting = subjectId === 'accounting';
   const maxZoom = isAccounting ? 3 : 2;
@@ -131,6 +133,8 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
   const [open, setOpen] = useState(false);
   const [pdf, setPdf] = useState<PDFDocumentProxy | null>(null);
   const [failed, setFailed] = useState(false);
+  const [loadAttempt, setLoadAttempt] = useState(0);
+  const [pageTexts, setPageTexts] = useState<string[]>([]);
   const [pageIndex, setPageIndex] = useState(0);
   const [zoom, setZoom] = useState(1);
   const [measuring, setMeasuring] = useState(false);
@@ -170,6 +174,7 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
   }, []);
 
   const show = useCallback(() => {
+    if (failed) setLoadAttempt(value => value + 1);
     setFailed(false);
     requestedPage.current = null;
     setPageIndex(0);
@@ -177,10 +182,11 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
     setMeasuring(false);
     setMeasurement(null);
     setOpen(true);
-  }, []);
+  }, [failed]);
 
+  const needsPdf = open || embedded;
   useEffect(() => {
-    if (!open || isImage || isSupplementary || isLinked) return;
+    if (!needsPdf || isImage || isSupplementary || isLinked) return;
     let cancelled = false;
     setFailed(false);
     setPdf(null);
@@ -188,7 +194,18 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
       .then(document => { if (!cancelled) setPdf(document); })
       .catch(() => { if (!cancelled) setFailed(true); });
     return () => { cancelled = true; };
-  }, [open, url, isImage, isSupplementary, isLinked]);
+  }, [needsPdf, url, isImage, isSupplementary, isLinked, loadAttempt]);
+
+  useEffect(() => {
+    setPageTexts([]);
+    if (!pdf || !embedded) return;
+    let cancelled = false;
+    Promise.all(source.pages.map(async page => {
+      const content = await (await pdf.getPage(page)).getTextContent();
+      return content.items.map(item => 'str' in item ? item.str + (item.hasEOL ? '\n' : ' ') : '').join('');
+    })).then(texts => { if (!cancelled) setPageTexts(texts); }).catch(() => {});
+    return () => { cancelled = true; };
+  }, [pdf, embedded, source.pages]);
 
   useEffect(() => {
     if (!open) return;
@@ -535,13 +552,36 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
 
   return (
     <>
+      {embedded && !isSupplementary && !isLinked && (
+        <section className="mb-printed-source" aria-label={`${source.title} — original print`}>
+          {source.pages.map((page, index) => (
+            <div key={page} className="mb-printed-source-page">
+              {source.pages.length > 1 && <p>PDF page {page} · {index + 1} of {source.pages.length}</p>}
+              {failed ? <p role="status">The printed page could not load. Use Enlarge printed pages to retry.</p>
+                : isImage ? <img key={loadAttempt} src={url} alt={pageAriaLabel(page)} style={{ width: '100%', height: 'auto' }} onError={() => setFailed(true)} />
+                : pdf ? <CropView pdf={pdf} region={regions[index]} rotation={source.pageRotations?.[page] ?? 0}
+                    ariaLabel={pageAriaLabel} responsive maxWidth={1200}
+                    failText="This page could not be rendered. Use Enlarge printed pages to retry." />
+                : <p role="status">Loading printed page…</p>}
+              {pageTexts[index] && <details className="mb-printed-source-transcript">
+                <summary>Read page {page} as text</summary>
+                <p style={{ whiteSpace: 'pre-wrap' }}>{pageTexts[index]}</p>
+              </details>}
+            </div>
+          ))}
+          <p className="mb-printed-source-attribution">{source.attribution}</p>
+        </section>
+      )}
       {source.recordingUnpublished && (
         <p data-testid="mb-recording-unpublished"
           style={{ margin: '12px 0 0', font: "400 14px/1.5 'DM Sans', system-ui, sans-serif", color: 'var(--mb-muted)' }}>
           {RECORDING_UNPUBLISHED}
         </p>
       )}
-      <button type="button" ref={triggerRef}
+      {embedded ? <button type="button" ref={triggerRef} className="mb-printed-source-enlarge"
+        aria-expanded={open} aria-haspopup="dialog" onClick={show}>
+        <PageStackIcon /> Enlarge printed pages
+      </button> : <button type="button" ref={triggerRef}
         className={`mb-source-material-trigger${inline ? ' mb-source-material-trigger-inline' : ''}`}
         onClick={show}>
         <span className="mb-source-material-icon"><PageStackIcon /></span>
@@ -556,7 +596,7 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
         <span className="mb-source-material-open" aria-hidden="true">
           <ArrowIcon direction="right" />
         </span>
-      </button>
+      </button>}
       {modal}
     </>
   );

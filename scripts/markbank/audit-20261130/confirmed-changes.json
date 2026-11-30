@@ -1,0 +1,328 @@
+[
+  {
+    "cardId": "chem-2023-hl-q2-b-iii",
+    "change": "original question and complete required context inline",
+    "sources": [
+      {
+        "src": "i/audit-bank-chem-tests-question-1.png",
+        "alt": "Q2(b), including both chemical tests in (i) and (ii), followed by the assessed part (iii).",
+        "width": 1173,
+        "height": 213,
+        "source": "paper-trail-corpus/exampapers/2023/LC022ALP000EV.pdf",
+        "pdf_page": 3,
+        "rect": [
+          79,
+          149,
+          548,
+          234
+        ],
+        "source_sha256": "707a8980bc93d34cc273645208fed0fc4a6cbbe10c3af225dce366c29321ee9a"
+      }
+    ]
+  },
+  {
+    "cardId": "agr-2024-hl-b-q3-ii-g",
+    "change": "original question and complete required context inline",
+    "sources": [
+      {
+        "src": "i/audit-bank-greek-passage-question-1.png",
+        "alt": "Complete Greek passage and its printed A World of Heroes attribution.",
+        "width": 943,
+        "height": 780,
+        "source": "paper-trail-corpus/exampapers/2024/LC007ALP000EV.pdf",
+        "pdf_page": 8,
+        "rect": [
+          155,
+          108,
+          532,
+          420
+        ],
+        "source_sha256": "ea43f19370b479d72812984cfebe911c5fce98e1aed98989f08043fdc58bed42"
+      },
+      {
+        "src": "i/audit-bank-greek-passage-question-2.png",
+        "alt": "The exact part (g) instruction: scan the first line, mark quantities and name the metre.",
+        "width": 1073,
+        "height": 53,
+        "source": "paper-trail-corpus/exampapers/2024/LC007ALP000EV.pdf",
+        "pdf_page": 8,
+        "rect": [
+          66,
+          656,
+          495,
+          677
+        ],
+        "source_sha256": "ea43f19370b479d72812984cfebe911c5fce98e1aed98989f08043fdc58bed42"
+      }
+    ]
+  },
+  {
+    "cardId": "bio-2025-hl-q13-c-iii",
+    "change": "original question and complete required context inline",
+    "sources": [
+      {
+        "src": "i/audit-bank-biology-underline-question-1.png",
+        "alt": "The original enzyme context sentence.",
+        "width": 1163,
+        "height": 40,
+        "source": "paper-trail-corpus/exampapers/2025/LC025ALP040EV.pdf",
+        "pdf_page": 4,
+        "rect": [
+          80,
+          380,
+          545,
+          395.8
+        ],
+        "source_sha256": "d56e7550c86a92f8d9285d7265fd6b0c316f266d1a5d74e75cae425684d9044b"
+      },
+      {
+        "src": "i/audit-bank-biology-underline-question-2.png",
+        "alt": "Part (iii) with denatured underlined exactly as printed, followed by both requested tasks.",
+        "width": 860,
+        "height": 118,
+        "source": "paper-trail-corpus/exampapers/2025/LC025ALP040EV.pdf",
+        "pdf_page": 4,
+        "rect": [
+          108,
+          467,
+          452,
+          514
+        ],
+        "source_sha256": "d56e7550c86a92f8d9285d7265fd6b0c316f266d1a5d74e75cae425684d9044b"
+      }
+    ]
+  },
+  {
+    "cardId": "agsci-2021-hl-q8b",
+    "change": "original question and complete required context inline",
+    "sources": [
+      {
+        "src": "i/audit-bank-agriculture-table-question-1.png",
+        "alt": "Original kill out sheet introduction and complete cattle table with every header and column.",
+        "width": 1250,
+        "height": 346,
+        "source": "paper-trail-corpus/exampapers/2021/LC024ALP000EV.pdf",
+        "pdf_page": 13,
+        "rect": [
+          50,
+          77,
+          550,
+          215
+        ],
+        "source_sha256": "d60e656eff0863123d5c8152f114bcd323ed0cf81144676becf1f367c2b9d4e3"
+      },
+      {
+        "src": "i/audit-bank-agriculture-table-question-2.png",
+        "alt": "Original Q8(b) and factory base price and heifer-total table.",
+        "width": 1250,
+        "height": 270,
+        "source": "paper-trail-corpus/exampapers/2021/LC024ALP000EV.pdf",
+        "pdf_page": 13,
+        "rect": [
+          50,
+          294,
+          550,
+          402
+        ],
+        "source_sha256": "d60e656eff0863123d5c8152f114bcd323ed0cf81144676becf1f367c2b9d4e3"
+      }
+    ]
+  },
+  {
+    "cardId": "agsci-2026-hl-q16av",
+    "change": "original question and complete required context inline",
+    "sources": [
+      {
+        "src": "i/audit-bank-agriculture-position-question-1.png",
+        "alt": "Exact Q16(a)(v) position-and-reason prompt.",
+        "width": 1138,
+        "height": 86,
+        "source": "paper-trail-corpus/exampapers/2026/LC024ALP000EV.pdf",
+        "pdf_page": 32,
+        "rect": [
+          80,
+          251,
+          535,
+          285
+        ],
+        "source_sha256": "900dc33c639e740c3e50079caa34400ff62ada89418cc677142eec53335fd990"
+      }
+    ]
+  },
+  {
+    "cardId": "bio-2021-hl-q3-d",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q3",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "6(3) + 2"
+  },
+  {
+    "cardId": "bio-2021-hl-q3-f",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q3",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "6(3) + 2"
+  },
+  {
+    "cardId": "bio-2021-hl-q3-g",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q3",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "6(3) + 2"
+  },
+  {
+    "cardId": "bio-2021-hl-q3-a-fig",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q3",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "6(3) + 2"
+  },
+  {
+    "cardId": "bio-2021-hl-q3-b-fig",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q3",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "6(3) + 2"
+  },
+  {
+    "cardId": "bio-2021-hl-q3-c-fig",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q3",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "6(3) + 2"
+  },
+  {
+    "cardId": "bio-2021-hl-q3-e-fig",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q3",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "6(3) + 2"
+  },
+  {
+    "cardId": "bio-2020-ol-q5-a",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q5",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "7+7+2+4(1)"
+  },
+  {
+    "cardId": "bio-2020-ol-q5-b",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q5",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "7+7+2+4(1)"
+  },
+  {
+    "cardId": "bio-2020-ol-q5-c",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q5",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "7+7+2+4(1)"
+  },
+  {
+    "cardId": "bio-2020-ol-q5-d",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q5",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "7+7+2+4(1)"
+  },
+  {
+    "cardId": "bio-2020-ol-q5-e",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q5",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "7+7+2+4(1)"
+  },
+  {
+    "cardId": "bio-2020-ol-q5-f",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q5",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "7+7+2+4(1)"
+  },
+  {
+    "cardId": "bio-2020-ol-q5-g",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q5",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "7+7+2+4(1)"
+  },
+  {
+    "cardId": "bio-2017-hl-q12-b-i",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q12(b)(i) and (ii)",
+      "totalMarks": 27,
+      "allocationSource": "scheme"
+    },
+    "notation": "3(4) + 3(3) + 3(2)"
+  },
+  {
+    "cardId": "bio-2017-hl-q12-b-ii",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q12(b)(i) and (ii)",
+      "totalMarks": 27,
+      "allocationSource": "scheme"
+    },
+    "notation": "3(4) + 3(3) + 3(2)"
+  },
+  {
+    "cardId": "agsci-2021-hl-q8b",
+    "change": "published final-answer-only route earns four marks; routes do not add"
+  },
+  {
+    "cardId": "agsci-2026-hl-q16av",
+    "change": "position and one matching reason earn three marks each; two reasons alone cannot earn six"
+  },
+  {
+    "cardId": "dcg-2018-ol-a4a",
+    "change": "standalone part is fifteen marks; whole-question presentation allocation stays outside"
+  },
+  {
+    "cardId": "lt-2024-hl-a-1-c",
+    "change": "retain whole four-mark total and source deductions; remove invented two marks per profession"
+  }
+]

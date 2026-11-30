@@ -1,0 +1,91 @@
+[
+  {
+    "cardId": "acc-2010-hl-q6(e)",
+    "source": "paper-trail-corpus/markingschemes/2010/LC032ALP000EV.pdf",
+    "sourceSha256": "e466b34661c2ede96101139379be3de5ae6a24687337bfda84a553d95751a602",
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "A 10% increase in clients’ fees would increase income by €33,950. There is no need to increase fees for viability or profitability purposes. The company is profitable as its return on capital employed is 18.4% particularly in the current climate. The company is generating ample cash. It has repaid a loan of €40,000, purchased equipment €15,000, contributed €35,000 towards a new mini bus and has fi",
+          "marks": 6,
+          "page": 18,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "A 10% increase in clients’ fees would increase income by €33,950. There is no need to increase fees for viability or profitability purposes. The company is profitable as its return on capital employed is 18.4% particularly in the current climate. The company is generating ample cash. It has repaid a loan of €40,000, purchased equipment €15,000, contributed €35,000 towards a new mini bus and has financed about 58% of a €200,000 extension from cash receipts. In the current climate costs are dropping, there is increased competition and consequently charges should not be increasing. 17",
+          "marks": 6,
+          "page": 18,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2011-hl-q2(c)",
+    "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+    "sourceSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(c) Books of first entry (i) Sales Sales Returns General Journal Cash Book – Receipts and Payments (ii) They act as a check on the accuracy of the ledgers by comparing the balance of the control account with the total as per the schedule. They locate errors quickly and narrow searching for errors to confined areas They are useful when a firm needs to find credit sales or credit purchases from inco",
+          "marks": 8,
+          "page": 7,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(c) Books of first entry (i) Sales Sales Returns General Journal Cash Book – Receipts and Payments (ii) They act as a check on the accuracy of the ledgers by comparing the balance of the control account with the total as per the schedule. They locate errors quickly and narrow searching for errors to confined areas They are useful when a firm needs to find credit sales or credit purchases from incomplete records. They allow amounts owed by Debtors and amounts owed to Creditors to be ascertained quickly by simply balancing the control accounts. 5",
+          "marks": 8,
+          "page": 7,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2019-hl-q2(c)",
+    "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+    "sourceSha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) • They are prepared to check the accuracy of the ledgers by comparing the balance in the control account to the balance in the list of creditors. • Mistakes are noticed more easily and more quickly when using a creditor control account system because it narrows searching for errors to confined areas. • When preparing final accounts from incomplete records, creditor control accounts are used to",
+          "marks": 8,
+          "page": 6,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) • They are prepared to check the accuracy of the ledgers by comparing the balance in the control account to the balance in the list of creditors. • Mistakes are noticed more easily and more quickly when using a creditor control account system because it narrows searching for errors to confined areas. • When preparing final accounts from incomplete records, creditor control accounts are used to find the amount of credit purchases. • The amount owed by the company to the creditors can be easily found. (ii) A contra entry can arise when a customer is also a supplier of the business instead of the customer paying us for goods supplied their balance is offset against the amount owing to them for goods or services supplied. 6",
+          "marks": 8,
+          "page": 6,
+          "block": true
+        }
+      ]
+    }
+  }
+]

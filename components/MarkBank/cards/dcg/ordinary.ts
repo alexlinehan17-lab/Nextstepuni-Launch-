@@ -6388,13 +6388,12 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 OL Section A Q4(a)",
     stem: "The image below shows a concertina. The instrument is hexagonal in cross-section. The plan, elevation and the partially completed end view of the instrument are also shown.",
     questionText: "Complete the end view.",
-    tariffModel: {"kind":"fixed","notation":"(17)"}, totalMarks: 17,
+    tariffModel: {"kind":"fixed","notation":"(15)"}, totalMarks: 15,
     rows: [
-    { id: "dcg-2018-ol-a4a-r1", kind: "point", verbatim: "Projections from plan", marks: 8 },
+    { id: "dcg-2018-ol-a4a-r1", kind: "point", verbatim: "Projections from plan", marks: 8, contextNote: "The 2 presentation marks belong to the complete Q4, not to this standalone 15-mark part (a)." },
     { id: "dcg-2018-ol-a4a-r2", kind: "point", verbatim: "Points defined in end view", marks: 3 },
     { id: "dcg-2018-ol-a4a-r3", kind: "point", verbatim: "Complete visible end", marks: 2 },
     { id: "dcg-2018-ol-a4a-r4", kind: "point", verbatim: "Complete end view….(incl. hidden detail)", marks: 2 },
-    { id: "dcg-2018-ol-a4a-r5", kind: "point", verbatim: "Presentation", marks: 2, contextNote: "The scheme prices Presentation on the whole question, not on one part: claim it once, here, for the finished drawing." },
     ],
     questionFigure: {
           "candId": "dcg-2018-OL-paper-secA-q4-art",

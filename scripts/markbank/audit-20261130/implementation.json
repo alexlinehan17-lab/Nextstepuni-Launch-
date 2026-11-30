@@ -1,0 +1,182 @@
+{
+  "baseline": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "confirmedSourceCases": [
+    "acc-2010-hl-q6(e)",
+    "acc-2011-hl-q2(c)",
+    "acc-2019-hl-q2(c)",
+    "agr-2024-hl-b-q3-ii-g",
+    "agsci-2021-hl-q8b",
+    "agsci-2026-hl-q16av",
+    "bio-2017-hl-q12-b-ii",
+    "bio-2020-ol-q5-d",
+    "bio-2021-hl-q3-f",
+    "bio-2025-hl-q13-c-iii",
+    "chem-2023-hl-q2-b-iii",
+    "dcg-2018-ol-a4a",
+    "lt-2024-hl-a-1-c",
+    "maths-2026-hl-p2-q1-a"
+  ],
+  "status": "confirmed_batch_applied_validation_in_progress",
+  "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
+  "categories": [
+    {
+      "id": "S1",
+      "cardsInAuditScope": 49909,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S2",
+      "cardsInAuditScope": 46828,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S3",
+      "cardsInAuditScope": 8450,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S4",
+      "cardsInAuditScope": 2933,
+      "disposition": "source_repairs_applied_candidates_still_require_review",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S5",
+      "cardsInAuditScope": 3394,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S6",
+      "cardsInAuditScope": 186,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S7",
+      "cardsInAuditScope": 327,
+      "disposition": "source_repairs_applied_candidates_still_require_review",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S8",
+      "cardsInAuditScope": 6751,
+      "disposition": "confirmed_cases_fixed; candidates_require_source_review",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S9",
+      "cardsInAuditScope": 2062,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S10",
+      "cardsInAuditScope": 11415,
+      "disposition": "confirmed_cases_fixed; candidates_require_source_review",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S11",
+      "cardsInAuditScope": 5720,
+      "disposition": "source_repairs_applied_candidates_still_require_review",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S12",
+      "cardsInAuditScope": 4938,
+      "disposition": "shared_renderer_applied; source-specific_candidates_remain_open",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S13",
+      "cardsInAuditScope": 3893,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S14",
+      "cardsInAuditScope": 939,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S15",
+      "cardsInAuditScope": 1112,
+      "disposition": "source_repairs_applied_candidates_still_require_review",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S16",
+      "cardsInAuditScope": 528,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "MATHS",
+      "cardsInAuditScope": 734,
+      "disposition": "shared_renderer_applied; source-specific_candidates_remain_open",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "O1",
+      "cardsInAuditScope": 1593,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "O2",
+      "cardsInAuditScope": 1442,
+      "disposition": "shared_renderer_applied; source-specific_candidates_remain_open",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "O3",
+      "cardsInAuditScope": 1526,
+      "disposition": "shared_renderer_applied; source-specific_candidates_remain_open",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "O4",
+      "cardsInAuditScope": 71873,
+      "disposition": "shared_renderer_applied; source-specific_candidates_remain_open",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "T1",
+      "cardsInAuditScope": 12645,
+      "disposition": "source_repairs_applied_candidates_still_require_review",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "T2",
+      "cardsInAuditScope": 1,
+      "disposition": "confirmed_card_fixed; scoring_regression_and_phone_UI_verified",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "T3",
+      "cardsInAuditScope": 612,
+      "disposition": "source_repairs_applied_candidates_still_require_review",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "T4",
+      "cardsInAuditScope": 0,
+      "disposition": "structural_check_empty; not_a_semantic_marking_signoff",
+      "candidateScopeIsNotErrorCount": true
+    }
+  ],
+  "sourceEvidence": "source-evidence.json",
+  "completeCategoryMembership": "category-card-ids.json.gz",
+  "directClaims": "direct-claim-card-ids.json",
+  "accountingDiscovery": {
+    "cards": 125,
+    "sourceVerifiedAndFixed": 3,
+    "pendingBoundaryReview": 122,
+    "file": "accounting-restored.json"
+  }
+}

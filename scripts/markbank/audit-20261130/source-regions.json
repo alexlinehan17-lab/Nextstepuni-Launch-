@@ -1,0 +1,797 @@
+[
+  {
+    "id": "chem-2023-hl-q2-b-iii",
+    "questionRef": "2023 HL Q2(b)(iii)",
+    "subject": "chemistry",
+    "scope": "Only (iii) is assessed for 6 marks. Parts (i) and (ii) supply context; their marks are not added.",
+    "totalMarks": 6,
+    "before_kind": "current_source_data_not_screenshot",
+    "before_source_commit": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+    "before": {
+      "questionText": "What information do the results of these tests give about ethyne?",
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "point",
+          "verbatim": "unsaturated / multiple bond / undergoes addition reaction",
+          "marks": 6,
+          "contextNote": "The scheme adds: [Allow double/triple bond; allow oxidised.]",
+          "openList": true
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed"
+      }
+    },
+    "question": [
+      {
+        "src": "i/audit-bank-chem-tests-question-1.png",
+        "alt": "Q2(b), including both chemical tests in (i) and (ii), followed by the assessed part (iii).",
+        "width": 1173,
+        "height": 213,
+        "source": "paper-trail-corpus/exampapers/2023/LC022ALP000EV.pdf",
+        "pdf_page": 3,
+        "rect": [
+          79,
+          149,
+          548,
+          234
+        ],
+        "source_sha256": "707a8980bc93d34cc273645208fed0fc4a6cbbe10c3af225dce366c29321ee9a"
+      }
+    ],
+    "answer": [
+      {
+        "src": "i/audit-bank-chem-tests-answer-1.png",
+        "alt": "Official answer to Q2(b)(iii), six marks, including accepted alternatives and the allow note.",
+        "width": 1170,
+        "height": 91,
+        "source": "paper-trail-corpus/markingschemes/2023/LC022ALP000EV.pdf",
+        "pdf_page": 8,
+        "rect": [
+          80,
+          427,
+          548,
+          463
+        ],
+        "source_sha256": "9351253bdd55281f2ebbc65638bd698b6bb3a749f496370c64e65ac8101f7108"
+      }
+    ],
+    "source_packet": {
+      "src": "evidence/audit-bank-chem-tests.pdf",
+      "pages": [
+        {
+          "file": "exampapers/2023/LC022ALP000EV.pdf",
+          "pdf_page": 3
+        },
+        {
+          "file": "markingschemes/2023/LC022ALP000EV.pdf",
+          "pdf_page": 8
+        }
+      ]
+    },
+    "attribution": "© State Examinations Commission. Exact source regions; no wording or marks changed.",
+    "visual_check": "All question and answer crops visually checked on 30 November 2026; crop edges corrected for five images and rechecked."
+  },
+  {
+    "id": "agr-2024-hl-b-q3-ii-g",
+    "questionRef": "2024 HL Section B Q3(ii)(g)",
+    "subject": "ancient-greek",
+    "scope": "Part (g) only, 10 marks. The original paper says each selected question in (ii) carries ten marks. The passage is context, not an extra translation task.",
+    "totalMarks": 10,
+    "before_kind": "current_source_data_not_screenshot",
+    "before_source_commit": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+    "before": {
+      "stem": "Answer any three of the following questions. They carry ten marks each.",
+      "questionText": "Scan the first line in the passage above. Mark the quantities and name the metre.",
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "point",
+          "verbatim": "Dactylic hexameter. - v v / - v v / - v v / - v v / - v v / - -",
+          "marks": 10
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed"
+      }
+    },
+    "question": [
+      {
+        "src": "i/audit-bank-greek-passage-question-1.png",
+        "alt": "Complete Greek passage and its printed A World of Heroes attribution.",
+        "width": 943,
+        "height": 780,
+        "source": "paper-trail-corpus/exampapers/2024/LC007ALP000EV.pdf",
+        "pdf_page": 8,
+        "rect": [
+          155,
+          108,
+          532,
+          420
+        ],
+        "source_sha256": "ea43f19370b479d72812984cfebe911c5fce98e1aed98989f08043fdc58bed42"
+      },
+      {
+        "src": "i/audit-bank-greek-passage-question-2.png",
+        "alt": "The exact part (g) instruction: scan the first line, mark quantities and name the metre.",
+        "width": 1073,
+        "height": 53,
+        "source": "paper-trail-corpus/exampapers/2024/LC007ALP000EV.pdf",
+        "pdf_page": 8,
+        "rect": [
+          66,
+          656,
+          495,
+          677
+        ],
+        "source_sha256": "ea43f19370b479d72812984cfebe911c5fce98e1aed98989f08043fdc58bed42"
+      }
+    ],
+    "answer": [
+      {
+        "src": "i/audit-bank-greek-passage-answer-1.png",
+        "alt": "Official part (g) answer: dactylic hexameter and the scansion.",
+        "width": 490,
+        "height": 81,
+        "source": "paper-trail-corpus/markingschemes/2024/LC007ALP000EV.pdf",
+        "pdf_page": 6,
+        "rect": [
+          86,
+          335.8,
+          282,
+          368
+        ],
+        "source_sha256": "5118a9b2f6ab1eb03ab8017c61fc46f04dd2cc78c674886dbc76b42d1417dfff"
+      }
+    ],
+    "source_packet": {
+      "src": "evidence/audit-bank-greek-passage.pdf",
+      "pages": [
+        {
+          "file": "exampapers/2024/LC007ALP000EV.pdf",
+          "pdf_page": 8
+        },
+        {
+          "file": "markingschemes/2024/LC007ALP000EV.pdf",
+          "pdf_page": 6
+        }
+      ]
+    },
+    "attribution": "© State Examinations Commission. Exact source regions; no wording or marks changed.",
+    "visual_check": "All question and answer crops visually checked on 30 November 2026; crop edges corrected for five images and rechecked."
+  },
+  {
+    "id": "acc-2010-hl-q6(e)",
+    "questionRef": "2010 HL Q6(e)",
+    "subject": "accounting",
+    "scope": "Part (e) only, 6 marks. Earlier parts and their allocations are printed context; their marks are not part of this card.",
+    "totalMarks": 6,
+    "before_kind": "current_source_data_not_screenshot",
+    "before_source_commit": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+    "before": {
+      "stem": "Advice on increasing nursing home fees",
+      "questionText": "The management of the nursing home is considering an increase of 10% in the clients’ fees. What advice would you give? Explain your answer.",
+      "rubric": {
+        "system": "accounting",
+        "solution": {
+          "kind": "marking-scheme",
+          "label": "Question 6(e)",
+          "title": "Worked solution and mark allocation",
+          "sourceFileid": "LC032ALP000EV.pdf",
+          "pages": [
+            18,
+            17,
+            16,
+            4
+          ],
+          "regions": [
+            {
+              "p": 18,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 17,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 16,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "attribution": "© State Examinations Commission",
+          "presentationNote": "Original SEC marking scheme, including the workings associated with this task. Page numbers refer to the PDF."
+        },
+        "allocationNote": "The SEC scheme allocates 6 marks to this task.",
+        "rows": [
+          {
+            "id": "r1",
+            "text": "A 10% increase in clients’ fees would increase income by €33,950. There is no need to increase fees for viability or profitability purposes. The company is profitable as its return on capital employed is 18.4% particularly in the current climate. The company is generating ample cash. It has repaid a loan of €40,000, purchased equipment €15,000, contributed €35,000 towards a new mini bus and has fi",
+            "marks": 6,
+            "page": 18,
+            "block": true
+          }
+        ]
+      },
+      "sourceMaterial": {
+        "kind": "source-table",
+        "label": "Question 6(e)",
+        "title": "Figures, tables and instructions",
+        "pages": [
+          6
+        ],
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Original Accounting examination pages. All figures and adjustments remain in their printed layout."
+      }
+    },
+    "question": [
+      {
+        "src": "i/audit-bank-accounting-fees-question-1.png",
+        "alt": "Complete Q6 with its financial information, adjustments, and part (e) advice task. The whole page is retained because its figures underpin the advice.",
+        "width": 1258,
+        "height": 1903,
+        "source": "paper-trail-corpus/exampapers/2010/LC032ALP000EV.pdf",
+        "pdf_page": 6,
+        "rect": [
+          45,
+          40,
+          548,
+          801
+        ],
+        "source_sha256": "78ac0597dbd597e7393c817d9dcfaf329c9a44305ae3df75c31647d1d3cfb6fa"
+      }
+    ],
+    "answer": [
+      {
+        "src": "i/audit-bank-accounting-fees-answer-1.png",
+        "alt": "Complete Q6(e) official scheme answer and its whole-part six-mark allocation, including the continuation lost from the current row.",
+        "width": 1211,
+        "height": 513,
+        "source": "paper-trail-corpus/markingschemes/2010/LC032ALP000EV.pdf",
+        "pdf_page": 18,
+        "rect": [
+          79,
+          522,
+          563,
+          727
+        ],
+        "source_sha256": "e466b34661c2ede96101139379be3de5ae6a24687337bfda84a553d95751a602"
+      }
+    ],
+    "source_packet": {
+      "src": "evidence/audit-bank-accounting-fees.pdf",
+      "pages": [
+        {
+          "file": "exampapers/2010/LC032ALP000EV.pdf",
+          "pdf_page": 6
+        },
+        {
+          "file": "markingschemes/2010/LC032ALP000EV.pdf",
+          "pdf_page": 18
+        }
+      ]
+    },
+    "attribution": "© State Examinations Commission. Exact source regions; no wording or marks changed.",
+    "visual_check": "All question and answer crops visually checked on 30 November 2026; crop edges corrected for five images and rechecked."
+  },
+  {
+    "id": "bio-2025-hl-q13-c-iii",
+    "questionRef": "2025 HL Q13(c)(iii)",
+    "subject": "biology",
+    "scope": "Q13(c)(iii), 6 marks: 3 for the definition and 3 for one accepted method.",
+    "totalMarks": 6,
+    "before_kind": "current_source_data_not_screenshot",
+    "before_source_commit": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+    "before": {
+      "stem": "Enzymes control metabolic reactions, such as respiration and photosynthesis.",
+      "questionText": "Enzymes can be denatured. Explain the underlined term and state one way in which an enzyme can be denatured.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "alt",
+          "verbatim": "(An enzyme) that has lost its shape or is no longer functional",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "alt",
+          "verbatim": "By pH changes or extreme heat or by agitation……….",
+          "marks": 3
+        }
+      ],
+      "tariffModel": {
+        "kind": "fixed"
+      }
+    },
+    "question": [
+      {
+        "src": "i/audit-bank-biology-underline-question-1.png",
+        "alt": "The original enzyme context sentence.",
+        "width": 1163,
+        "height": 40,
+        "source": "paper-trail-corpus/exampapers/2025/LC025ALP040EV.pdf",
+        "pdf_page": 4,
+        "rect": [
+          80,
+          380,
+          545,
+          395.8
+        ],
+        "source_sha256": "d56e7550c86a92f8d9285d7265fd6b0c316f266d1a5d74e75cae425684d9044b"
+      },
+      {
+        "src": "i/audit-bank-biology-underline-question-2.png",
+        "alt": "Part (iii) with denatured underlined exactly as printed, followed by both requested tasks.",
+        "width": 860,
+        "height": 118,
+        "source": "paper-trail-corpus/exampapers/2025/LC025ALP040EV.pdf",
+        "pdf_page": 4,
+        "rect": [
+          108,
+          467,
+          452,
+          514
+        ],
+        "source_sha256": "d56e7550c86a92f8d9285d7265fd6b0c316f266d1a5d74e75cae425684d9044b"
+      }
+    ],
+    "answer": [
+      {
+        "src": "i/audit-bank-biology-underline-answer-1.png",
+        "alt": "Q13(c)(iii) official answer: definition for three marks and one denaturing method for three marks.",
+        "width": 1166,
+        "height": 183,
+        "source": "paper-trail-corpus/markingschemes/2025/LC025ALP000EV.pdf",
+        "pdf_page": 23,
+        "rect": [
+          79,
+          238,
+          545,
+          311
+        ],
+        "source_sha256": "f3417b27f2446080891b3f05444eaeccc06a7b820992a2d371662f2e6ec93843"
+      }
+    ],
+    "source_packet": {
+      "src": "evidence/audit-bank-biology-underline.pdf",
+      "pages": [
+        {
+          "file": "exampapers/2025/LC025ALP040EV.pdf",
+          "pdf_page": 4
+        },
+        {
+          "file": "markingschemes/2025/LC025ALP000EV.pdf",
+          "pdf_page": 23
+        }
+      ]
+    },
+    "attribution": "© State Examinations Commission. Exact source regions; no wording or marks changed.",
+    "visual_check": "All question and answer crops visually checked on 30 November 2026; crop edges corrected for five images and rechecked."
+  },
+  {
+    "id": "maths-2026-hl-p2-q1-a",
+    "questionRef": "2026 HL Paper 2 Q1(a)",
+    "subject": "maths",
+    "scope": "Part (a), 10 marks. Retain the printed scale 0,2,5,8,10 and the source-defined full-credit-minus-one rule; the source packet also includes general notes.",
+    "totalMarks": 10,
+    "before_kind": "current_source_data_not_screenshot",
+    "before_source_commit": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+    "before": {
+      "stem": "A shop records the number of sales that it makes each hour over a period of time. Some of the results are shown in the stem-and-leaf graph below: 5 | 4 4 5 5 7 7 8; 6 | 2 3 3 4 5 7 9 9; 7 | 0 3 7; 8 | 0 5. Key: 5|7 = 57 sales.",
+      "questionText": "Work out the following statistics for the data above: the median, the range and the interquartile range. (The table already gives n, the number of observations, as 20.)",
+      "rows": [
+        {
+          "id": "maths-2026-hl-p2-q1-a-solution-1",
+          "kind": "point",
+          "verbatim": "so = 63·5",
+          "marks": null,
+          "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
+        },
+        {
+          "id": "maths-2026-hl-p2-q1-a-solution-2",
+          "kind": "point",
+          "verbatim": "Range: 85 − 54 = 31",
+          "marks": null,
+          "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
+        },
+        {
+          "id": "maths-2026-hl-p2-q1-a-solution-3",
+          "kind": "point",
+          "verbatim": "Then IQR = 69·5 − 57 = 12·5",
+          "marks": null,
+          "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
+        },
+        {
+          "id": "maths-2026-hl-p2-q1-a-solution-4",
+          "kind": "point",
+          "verbatim": "Uses 5th, 10th, 15th value, otherwise correct",
+          "marks": null,
+          "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL QUESTION PAGES",
+        "title": "Question, diagrams and working space",
+        "pages": [
+          4
+        ],
+        "sourceFileid": "LC003ALP200EV.pdf",
+        "attribution": "SEC Mathematics 2026 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+      },
+      "mathematicsScale": {
+        "code": "10D",
+        "marks": [
+          0,
+          2,
+          5,
+          8,
+          10
+        ],
+        "fullCreditMinusOne": true,
+        "schemeFileid": "LC003ALP000EV.pdf",
+        "schemePages": [
+          45
+        ],
+        "generalNotesPages": [
+          3,
+          4,
+          44
+        ]
+      },
+      "tariffModel": {
+        "kind": "questionTotal"
+      }
+    },
+    "question": [
+      {
+        "src": "i/audit-bank-maths-stem-leaf-question-1.png",
+        "alt": "Original setup, stem-and-leaf graph and key.",
+        "width": 1058,
+        "height": 435,
+        "source": "paper-trail-corpus/exampapers/2026/LC003ALP200EV.pdf",
+        "pdf_page": 4,
+        "rect": [
+          50,
+          142,
+          473,
+          316
+        ],
+        "source_sha256": "15dc629eb04c0b751e218b5dfa8324eab688fc75ae4d804cc414dfb241b90dba"
+      },
+      {
+        "src": "i/audit-bank-maths-stem-leaf-question-2.png",
+        "alt": "Part (a) instruction and the printed statistic table, including the given number of observations 20.",
+        "width": 880,
+        "height": 483,
+        "source": "paper-trail-corpus/exampapers/2026/LC003ALP200EV.pdf",
+        "pdf_page": 4,
+        "rect": [
+          50,
+          334,
+          402,
+          527
+        ],
+        "source_sha256": "15dc629eb04c0b751e218b5dfa8324eab688fc75ae4d804cc414dfb241b90dba"
+      }
+    ],
+    "answer": [
+      {
+        "src": "i/audit-bank-maths-stem-leaf-answer-1.png",
+        "alt": "Complete part (a) model solution and 10D marking notes, including the interval exception.",
+        "width": 1228,
+        "height": 938,
+        "source": "paper-trail-corpus/markingschemes/2026/LC003ALP000EV.pdf",
+        "pdf_page": 45,
+        "rect": [
+          59,
+          91,
+          550,
+          466
+        ],
+        "source_sha256": "4855c3b6f5672316c570a084bb835955e8fea2dbbb492a18e7520b882e0fa701"
+      }
+    ],
+    "source_packet": {
+      "src": "evidence/audit-bank-maths-stem-leaf.pdf",
+      "pages": [
+        {
+          "file": "exampapers/2026/LC003ALP200EV.pdf",
+          "pdf_page": 4
+        },
+        {
+          "file": "markingschemes/2026/LC003ALP000EV.pdf",
+          "pdf_page": 45
+        },
+        {
+          "file": "markingschemes/2026/LC003ALP000EV.pdf",
+          "pdf_page": 3
+        },
+        {
+          "file": "markingschemes/2026/LC003ALP000EV.pdf",
+          "pdf_page": 4
+        },
+        {
+          "file": "markingschemes/2026/LC003ALP000EV.pdf",
+          "pdf_page": 44
+        }
+      ]
+    },
+    "attribution": "© State Examinations Commission. Exact source regions; no wording or marks changed.",
+    "visual_check": "All question and answer crops visually checked on 30 November 2026; crop edges corrected for five images and rechecked."
+  },
+  {
+    "id": "agsci-2021-hl-q8b",
+    "questionRef": "2021 HL Q8(b)",
+    "subject": "agricultural-science",
+    "scope": "Q8(b), 4 marks. A final answer of €1523.05 alone earns all 4; working is not compulsory for full marks.",
+    "totalMarks": 4,
+    "before_kind": "current_source_data_not_screenshot",
+    "before_source_commit": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+    "before": {
+      "stem": "Kill out sheet (lairage docket) — Tag number / Breed / Conformation / Fat / Carcase Weight (kg): 217981261073, AA, O+, 3+, 308 | 235207471646, AA, R‐, 4‐, 321 | 215038714153, LM, R+, 3+, 367 | 214346622696, LM, U‐, 3+, 385. Factory Base Price (cent / kg): U‐ 3+ = 395, R+ 3+ = 395, R‐ 4‐ = 380, O+ 3+ = 375. Total amount / heifer (€): 1597.75, ?, 1284.00, 1216.60.",
+      "questionText": "As part of the Bord Bia quality assurance scheme John gets a 20c bonus per kg for each animal in addition to the factory base price. Calculate the total amount John obtained for tag number 215038714153.",
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "point",
+          "verbatim": "395 + 20 = 415c/kg / (395 x 367 ) + (20 x 367)",
+          "marks": 2
+        },
+        {
+          "id": "r-2",
+          "kind": "point",
+          "verbatim": "367 x 415 = €1523.05",
+          "marks": 2,
+          "contextNote": "The scheme adds: (If candidate just gives €1523.05 then award full marks (4m)) — the correct final answer alone takes all 4 marks, so working is not required."
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          13
+        ],
+        "attribution": "SEC Agricultural Science 2021 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "2 + 2"
+      }
+    },
+    "question": [
+      {
+        "src": "i/audit-bank-agriculture-table-question-1.png",
+        "alt": "Original kill out sheet introduction and complete cattle table with every header and column.",
+        "width": 1250,
+        "height": 346,
+        "source": "paper-trail-corpus/exampapers/2021/LC024ALP000EV.pdf",
+        "pdf_page": 13,
+        "rect": [
+          50,
+          77,
+          550,
+          215
+        ],
+        "source_sha256": "d60e656eff0863123d5c8152f114bcd323ed0cf81144676becf1f367c2b9d4e3"
+      },
+      {
+        "src": "i/audit-bank-agriculture-table-question-2.png",
+        "alt": "Original Q8(b) and factory base price and heifer-total table.",
+        "width": 1250,
+        "height": 270,
+        "source": "paper-trail-corpus/exampapers/2021/LC024ALP000EV.pdf",
+        "pdf_page": 13,
+        "rect": [
+          50,
+          294,
+          550,
+          402
+        ],
+        "source_sha256": "d60e656eff0863123d5c8152f114bcd323ed0cf81144676becf1f367c2b9d4e3"
+      }
+    ],
+    "answer": [
+      {
+        "src": "i/audit-bank-agriculture-table-answer-1.png",
+        "alt": "Complete Q8(b) marking scheme with two 2-mark steps and the explicit four marks for the correct final answer alone.",
+        "width": 1023,
+        "height": 180,
+        "source": "paper-trail-corpus/markingschemes/2021/LC024ALP000EV.pdf",
+        "pdf_page": 16,
+        "rect": [
+          120,
+          454,
+          529,
+          526
+        ],
+        "source_sha256": "6a1ad8c18dcabcd40f63f9b10f28ea23089a29bf4c34cd22ce097c8e988e99a8"
+      }
+    ],
+    "source_packet": {
+      "src": "evidence/audit-bank-agriculture-table.pdf",
+      "pages": [
+        {
+          "file": "exampapers/2021/LC024ALP000EV.pdf",
+          "pdf_page": 13
+        },
+        {
+          "file": "markingschemes/2021/LC024ALP000EV.pdf",
+          "pdf_page": 16
+        }
+      ]
+    },
+    "attribution": "© State Examinations Commission. Exact source regions; no wording or marks changed.",
+    "visual_check": "All question and answer crops visually checked on 30 November 2026; crop edges corrected for five images and rechecked."
+  },
+  {
+    "id": "agsci-2026-hl-q16av",
+    "questionRef": "2026 HL Q16(a)(v)",
+    "subject": "agricultural-science",
+    "scope": "Q16(a)(v), 6 marks: a position plus one matching reason, not any two reasons.",
+    "totalMarks": 6,
+    "before_kind": "current_source_data_not_screenshot",
+    "before_source_commit": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+    "before": {
+      "stem": "Silage is a key winter feed for dairy cows in Ireland. High-quality silage depends on grass variety, growth stage at cutting, and proper storage.",
+      "questionText": "State with reason if farmers should graze grass in spring to 4cm prior to closing grass for silage.",
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "anyN",
+          "verbatim": "No / Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis / slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth / increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface",
+          "marks": 6,
+          "contextNote": "The position and one matching reason, 2(3). The scheme credits either position when the reason matches it.",
+          "group": {
+            "claimMax": 2,
+            "perOption": 3,
+            "options": [
+              "No",
+              "Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis",
+              "slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth",
+              "increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface"
+            ]
+          }
+        }
+      ],
+      "answerVariants": [
+        {
+          "id": "no",
+          "label": "No",
+          "rows": [
+            {
+              "kind": "anyN",
+              "verbatim": "No / Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis / slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth / increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface",
+              "marks": 6,
+              "contextNote": "The position and one matching reason, 2(3). The scheme credits either position when the reason matches it.",
+              "group": {
+                "claimMax": 2,
+                "perOption": 3,
+                "options": [
+                  "No",
+                  "Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis",
+                  "slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth",
+                  "increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface"
+                ]
+              },
+              "id": "r-1"
+            }
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "Yes",
+          "rows": [
+            {
+              "kind": "anyN",
+              "verbatim": "Yes / To remove dead (winter damaged) vegetation / increase light penetration / increased tillering / promotes rapid leafy (uniform) growth",
+              "marks": 6,
+              "contextNote": "The position and one matching reason, 2(3). The scheme credits either position when the reason matches it.",
+              "group": {
+                "claimMax": 2,
+                "perOption": 3,
+                "options": [
+                  "Yes",
+                  "To remove dead (winter damaged) vegetation",
+                  "increase light penetration",
+                  "increased tillering",
+                  "promotes rapid leafy (uniform) growth"
+                ]
+              },
+              "id": "r-1"
+            }
+          ]
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Agricultural Science 2026 Higher — Q16(a)(v)",
+        "pages": [
+          32
+        ],
+        "attribution": "SEC Agricultural Science 2026 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the original page for the published wording, photographs, tables and examination context."
+      },
+      "tariffModel": {
+        "kind": "fixed"
+      }
+    },
+    "question": [
+      {
+        "src": "i/audit-bank-agriculture-position-question-1.png",
+        "alt": "Exact Q16(a)(v) position-and-reason prompt.",
+        "width": 1138,
+        "height": 86,
+        "source": "paper-trail-corpus/exampapers/2026/LC024ALP000EV.pdf",
+        "pdf_page": 32,
+        "rect": [
+          80,
+          251,
+          535,
+          285
+        ],
+        "source_sha256": "900dc33c639e740c3e50079caa34400ff62ada89418cc677142eec53335fd990"
+      }
+    ],
+    "answer": [
+      {
+        "src": "i/audit-bank-agriculture-position-answer-1.png",
+        "alt": "Full official No and Yes routes, all matching reasons, and the 2(3) tariff.",
+        "width": 1033,
+        "height": 543,
+        "source": "paper-trail-corpus/markingschemes/2026/LC024ALP000EV.pdf",
+        "pdf_page": 27,
+        "rect": [
+          104,
+          57,
+          517,
+          274
+        ],
+        "source_sha256": "efc3a2aa5656657aaec9364c23caf927f47078ecd622976e97b10628f8ecf6a6"
+      }
+    ],
+    "source_packet": {
+      "src": "evidence/audit-bank-agriculture-position.pdf",
+      "pages": [
+        {
+          "file": "exampapers/2026/LC024ALP000EV.pdf",
+          "pdf_page": 32
+        },
+        {
+          "file": "markingschemes/2026/LC024ALP000EV.pdf",
+          "pdf_page": 27
+        }
+      ]
+    },
+    "attribution": "© State Examinations Commission. Exact source regions; no wording or marks changed.",
+    "visual_check": "All question and answer crops visually checked on 30 November 2026; crop edges corrected for five images and rechecked."
+  }
+]

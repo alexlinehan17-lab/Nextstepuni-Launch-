@@ -1,0 +1,4065 @@
+[
+  {
+    "id": "mathematics-issue-1",
+    "title": "Question is an image crop with tiny print on the phone",
+    "subject": "Mathematics",
+    "categories": [
+      "S3"
+    ],
+    "example_ids": [
+      "maths-2017-ol-p1-q1-a"
+    ],
+    "guidance": [
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      }
+    ],
+    "review_anchor": "mathematics-issue-1"
+  },
+  {
+    "id": "mathematics-issue-2",
+    "title": "No marking scheme visible after reveal",
+    "subject": "Mathematics",
+    "categories": [
+      "S10",
+      "S12"
+    ],
+    "example_ids": [
+      "maths-2019-hl-p2-q9-a"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      },
+      {
+        "category": "S12",
+        "rule": "Source answer images belong in revealed answer content. Current-main already hides solution figures before reveal; historical placement does not prove answer leakage. Preserve every official method and relevant credit note."
+      }
+    ],
+    "review_anchor": "mathematics-issue-2"
+  },
+  {
+    "id": "mathematics-issue-3",
+    "title": "Attached page opens on a different question or part",
+    "subject": "Mathematics",
+    "categories": [
+      "S2"
+    ],
+    "example_ids": [
+      "maths-2011-hl-p2-q6-a",
+      "maths-2012-ol-p2-q4-a"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      }
+    ],
+    "review_anchor": "mathematics-issue-3"
+  },
+  {
+    "id": "mathematics-issue-4",
+    "title": "Worked-solution image unreadable on phone",
+    "subject": "Mathematics",
+    "categories": [
+      "S3",
+      "S12"
+    ],
+    "example_ids": [
+      "maths-2012-hl-p2-q6b",
+      "maths-2012-ol-p2-q4-a"
+    ],
+    "guidance": [
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      },
+      {
+        "category": "S12",
+        "rule": "Source answer images belong in revealed answer content. Current-main already hides solution figures before reveal; historical placement does not prove answer leakage. Preserve every official method and relevant credit note."
+      }
+    ],
+    "review_anchor": "mathematics-issue-4"
+  },
+  {
+    "id": "applied-maths-issue-1",
+    "title": "Question text has no setup; card cannot be answered as shown",
+    "subject": "Applied Maths",
+    "categories": [
+      "S4"
+    ],
+    "example_ids": [
+      "am-2021-hl-1-a-i"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      }
+    ],
+    "review_anchor": "applied-maths-issue-1"
+  },
+  {
+    "id": "applied-maths-issue-2",
+    "title": "Scheme-line crops collapse to an unreadable strip on phone",
+    "subject": "Applied Maths",
+    "categories": [
+      "S3",
+      "S12"
+    ],
+    "example_ids": [
+      "am-2024-ol-7-vi"
+    ],
+    "guidance": [
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      },
+      {
+        "category": "S12",
+        "rule": "Source answer images belong in revealed answer content. Current-main already hides solution figures before reveal; historical placement does not prove answer leakage. Preserve every official method and relevant credit note."
+      }
+    ],
+    "review_anchor": "applied-maths-issue-2"
+  },
+  {
+    "id": "applied-maths-issue-3",
+    "title": "Vector arrows render as box glyphs or blanks",
+    "subject": "Applied Maths",
+    "categories": [
+      "O1"
+    ],
+    "example_ids": [
+      "am-2019-ol-3-iii"
+    ],
+    "guidance": [],
+    "review_anchor": "applied-maths-issue-3"
+  },
+  {
+    "id": "construction-studies-issue-1",
+    "title": "Part cards show the whole question, never the asked part as text",
+    "subject": "Construction Studies",
+    "categories": [
+      "S3"
+    ],
+    "example_ids": [
+      "cons-2017-hl-q9-c"
+    ],
+    "guidance": [
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      }
+    ],
+    "review_anchor": "construction-studies-issue-1"
+  },
+  {
+    "id": "construction-studies-issue-2",
+    "title": "Attached page opens on the exam cover page",
+    "subject": "Construction Studies",
+    "categories": [
+      "S2"
+    ],
+    "example_ids": [
+      "cons-2017-hl-q9-c"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      }
+    ],
+    "review_anchor": "construction-studies-issue-2"
+  },
+  {
+    "id": "construction-studies-issue-3",
+    "title": "Question crop is too small to read on a phone",
+    "subject": "Construction Studies",
+    "categories": [
+      "S3"
+    ],
+    "example_ids": [
+      "cons-2014-hl-q3-b",
+      "cons-2020-hl-q3-complete"
+    ],
+    "guidance": [
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      }
+    ],
+    "review_anchor": "construction-studies-issue-3"
+  },
+  {
+    "id": "construction-studies-issue-4",
+    "title": "Scheme sketch sits in the question column and is tiny on a phone",
+    "subject": "Construction Studies",
+    "categories": [
+      "S11",
+      "S12"
+    ],
+    "example_ids": [
+      "cons-2017-hl-q9-c",
+      "cons-2020-hl-q3-complete"
+    ],
+    "guidance": [
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      },
+      {
+        "category": "S12",
+        "rule": "Source answer images belong in revealed answer content. Current-main already hides solution figures before reveal; historical placement does not prove answer leakage. Preserve every official method and relevant credit note."
+      }
+    ],
+    "review_anchor": "construction-studies-issue-4"
+  },
+  {
+    "id": "design-and-communication-graphics-issue-1",
+    "title": "Asked part is never typed; whole question shown as one image",
+    "subject": "Design and Communication Graphics",
+    "categories": [
+      "S3",
+      "S7"
+    ],
+    "example_ids": [
+      "dcg-2025-hl-b2d"
+    ],
+    "guidance": [
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      },
+      {
+        "category": "S7",
+        "rule": "Keep exact table headings, units, rows, columns, keys and totals. A source crop is acceptable. Pipe detection misses unpunctuated flattened tables; not every slash/pipe is a table."
+      }
+    ],
+    "review_anchor": "design-and-communication-graphics-issue-1"
+  },
+  {
+    "id": "design-and-communication-graphics-issue-2",
+    "title": "Question text inside the crop is unreadable on a phone",
+    "subject": "Design and Communication Graphics",
+    "categories": [
+      "S3"
+    ],
+    "example_ids": [
+      "dcg-2017-hl-c5a-7"
+    ],
+    "guidance": [
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      }
+    ],
+    "review_anchor": "design-and-communication-graphics-issue-2"
+  },
+  {
+    "id": "design-and-communication-graphics-issue-3",
+    "title": "No image of the official drawn solution",
+    "subject": "Design and Communication Graphics",
+    "categories": [
+      "S12"
+    ],
+    "example_ids": [
+      "dcg-2010-ol-c1c",
+      "dcg-2025-hl-b2d"
+    ],
+    "guidance": [
+      {
+        "category": "S12",
+        "rule": "Source answer images belong in revealed answer content. Current-main already hides solution figures before reveal; historical placement does not prove answer leakage. Preserve every official method and relevant credit note."
+      }
+    ],
+    "review_anchor": "design-and-communication-graphics-issue-3"
+  },
+  {
+    "id": "design-and-communication-graphics-issue-4",
+    "title": "Sibling parts visible on almost every card",
+    "subject": "Design and Communication Graphics",
+    "categories": [
+      "S3"
+    ],
+    "example_ids": [
+      "dcg-2018-ol-a4a",
+      "dcg-2024-hl-c2d"
+    ],
+    "guidance": [
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      }
+    ],
+    "review_anchor": "design-and-communication-graphics-issue-4"
+  },
+  {
+    "id": "chemistry-issue-1",
+    "title": "Question shown only as a paper crop, unreadable on a phone",
+    "subject": "Chemistry",
+    "categories": [
+      "S3",
+      "S4"
+    ],
+    "example_ids": [
+      "chem-2012-hl-q1-a"
+    ],
+    "guidance": [
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      },
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      }
+    ],
+    "review_anchor": "chemistry-issue-1"
+  },
+  {
+    "id": "chemistry-issue-2",
+    "title": "Scheme text is slash-joined alternatives and raw examiner shorthand",
+    "subject": "Chemistry",
+    "categories": [
+      "S8",
+      "S11"
+    ],
+    "example_ids": [
+      "chem-2024-ol-q9-a-i"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      },
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "chemistry-issue-2"
+  },
+  {
+    "id": "chemistry-issue-3",
+    "title": "Bracket mark arithmetic and no marks on points",
+    "subject": "Chemistry",
+    "categories": [
+      "S8",
+      "S11"
+    ],
+    "example_ids": [
+      "chem-2026-hl-q2-b-i-iv"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      },
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "chemistry-issue-3"
+  },
+  {
+    "id": "chemistry-issue-4",
+    "title": "Official scheme image sits in the question column, away from the scheme",
+    "subject": "Chemistry",
+    "categories": [
+      "S12"
+    ],
+    "example_ids": [
+      "chem-2015-ol-q11-b-kc"
+    ],
+    "guidance": [
+      {
+        "category": "S12",
+        "rule": "Source answer images belong in revealed answer content. Current-main already hides solution figures before reveal; historical placement does not prove answer leakage. Preserve every official method and relevant credit note."
+      }
+    ],
+    "review_anchor": "chemistry-issue-4"
+  },
+  {
+    "id": "agricultural-science-issue-1",
+    "title": "Each tick point repeats the whole pool of alternative answers",
+    "subject": "Agricultural Science",
+    "categories": [
+      "S8",
+      "S9"
+    ],
+    "example_ids": [
+      "agsci-2021-hl-q14civ"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      },
+      {
+        "category": "S9",
+        "rule": "Deduplicate only identical shared guidance while retaining all source conditions, alternatives and component scoring. Similar prose does not establish an interchangeable answer pool."
+      }
+    ],
+    "review_anchor": "agricultural-science-issue-1"
+  },
+  {
+    "id": "agricultural-science-issue-2",
+    "title": "Attached page shows other questions and parts",
+    "subject": "Agricultural Science",
+    "categories": [
+      "S2"
+    ],
+    "example_ids": [
+      "agsci-2020-hl-q5ai"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      }
+    ],
+    "review_anchor": "agricultural-science-issue-2"
+  },
+  {
+    "id": "agricultural-science-issue-3",
+    "title": "Data table flattened into pipes and run-on text",
+    "subject": "Agricultural Science",
+    "categories": [
+      "S5",
+      "S7"
+    ],
+    "example_ids": [
+      "agsci-2021-hl-q14civ"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      },
+      {
+        "category": "S7",
+        "rule": "Keep exact table headings, units, rows, columns, keys and totals. A source crop is acceptable. Pipe detection misses unpunctuated flattened tables; not every slash/pipe is a table."
+      }
+    ],
+    "review_anchor": "agricultural-science-issue-3"
+  },
+  {
+    "id": "agricultural-science-issue-4",
+    "title": "Figure crops include sibling parts and answer boxes",
+    "subject": "Agricultural Science",
+    "categories": [
+      "S3",
+      "S4"
+    ],
+    "example_ids": [
+      "agsci-2025-hl-q1a"
+    ],
+    "guidance": [
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      },
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      }
+    ],
+    "review_anchor": "agricultural-science-issue-4"
+  },
+  {
+    "id": "economics-issue-1",
+    "title": "Attached page opens on a different question",
+    "subject": "Economics",
+    "categories": [
+      "S2"
+    ],
+    "example_ids": [
+      "econ-2018-ol-sa-q9"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      }
+    ],
+    "review_anchor": "economics-issue-1"
+  },
+  {
+    "id": "economics-issue-2",
+    "title": "Fill-in-the-blank question flattened, blanks lost",
+    "subject": "Economics",
+    "categories": [
+      "S6"
+    ],
+    "example_ids": [
+      "econ-2018-ol-sa-q9"
+    ],
+    "guidance": [
+      {
+        "category": "S6",
+        "rule": "Keep every printed gap, word-bank option and label; match answers to the same gap and source tariff. Do not infer numbers or replace an exercise with answer text."
+      }
+    ],
+    "review_anchor": "economics-issue-2"
+  },
+  {
+    "id": "economics-issue-3",
+    "title": "Attached page shows sibling parts and multi-page spreads",
+    "subject": "Economics",
+    "categories": [
+      "S2"
+    ],
+    "example_ids": [
+      "econ-2026-ol-q14-c-i"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      }
+    ],
+    "review_anchor": "economics-issue-3"
+  },
+  {
+    "id": "economics-issue-4",
+    "title": "Bullets and sub-parts run into one paragraph",
+    "subject": "Economics",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "econ-2011-ol-sb-q2-b"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "economics-issue-4"
+  },
+  {
+    "id": "business-issue-1",
+    "title": "Junk rows in the 'What the scheme printed' tick list",
+    "subject": "Business",
+    "categories": [
+      "S12",
+      "S15"
+    ],
+    "example_ids": [
+      "bus-2023-hl-s3-q8c"
+    ],
+    "guidance": [
+      {
+        "category": "S12",
+        "rule": "Source answer images belong in revealed answer content. Current-main already hides solution figures before reveal; historical placement does not prove answer leakage. Preserve every official method and relevant credit note."
+      },
+      {
+        "category": "S15",
+        "rule": "Re-lift from the exact source, including continuation pages and alternatives. Mechanical truncation/label candidates require adjudication; do not force the detector to zero by deleting punctuation or legitimate headings. Wrong-question semantic contamination needs separate review."
+      }
+    ],
+    "review_anchor": "business-issue-1"
+  },
+  {
+    "id": "business-issue-2",
+    "title": "Scheme lists answers to a different question",
+    "subject": "Business",
+    "categories": [
+      "S15"
+    ],
+    "example_ids": [
+      "bus-2013-ol-s1-q3"
+    ],
+    "guidance": [
+      {
+        "category": "S15",
+        "rule": "Re-lift from the exact source, including continuation pages and alternatives. Mechanical truncation/label candidates require adjudication; do not force the detector to zero by deleting punctuation or legitimate headings. Wrong-question semantic contamination needs separate review."
+      }
+    ],
+    "review_anchor": "business-issue-2"
+  },
+  {
+    "id": "business-issue-3",
+    "title": "Table and chart flattened into raw text",
+    "subject": "Business",
+    "categories": [
+      "S4",
+      "S7"
+    ],
+    "example_ids": [
+      "bus-2012-hl-s1-q10ii"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      },
+      {
+        "category": "S7",
+        "rule": "Keep exact table headings, units, rows, columns, keys and totals. A source crop is acceptable. Pipe detection misses unpunctuated flattened tables; not every slash/pipe is a table."
+      }
+    ],
+    "review_anchor": "business-issue-3"
+  },
+  {
+    "id": "business-issue-4",
+    "title": "Attached page opens on a different question",
+    "subject": "Business",
+    "categories": [
+      "S2"
+    ],
+    "example_ids": [
+      "bus-2010-ol-s2-q3ai",
+      "bus-2015-hl-s1-q7a"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      }
+    ],
+    "review_anchor": "business-issue-4"
+  },
+  {
+    "id": "accounting-issue-1",
+    "title": "Raw escape code printed on every card",
+    "subject": "Accounting",
+    "categories": [
+      "O2"
+    ],
+    "example_ids": [
+      "acc-2015-ol-q6(a)"
+    ],
+    "guidance": [],
+    "review_anchor": "accounting-issue-1"
+  },
+  {
+    "id": "accounting-issue-2",
+    "title": "Written and calculation answers flattened into one run-on box",
+    "subject": "Accounting",
+    "categories": [
+      "S8",
+      "S15"
+    ],
+    "example_ids": [
+      "acc-2011-hl-q2(c)"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      },
+      {
+        "category": "S15",
+        "rule": "Re-lift from the exact source, including continuation pages and alternatives. Mechanical truncation/label candidates require adjudication; do not force the detector to zero by deleting punctuation or legitimate headings. Wrong-question semantic contamination needs separate review."
+      }
+    ],
+    "review_anchor": "accounting-issue-2"
+  },
+  {
+    "id": "accounting-issue-3",
+    "title": "Scheme text cut off or starting mid-sentence",
+    "subject": "Accounting",
+    "categories": [
+      "S15"
+    ],
+    "example_ids": [
+      "acc-2019-hl-q2(c)"
+    ],
+    "guidance": [
+      {
+        "category": "S15",
+        "rule": "Re-lift from the exact source, including continuation pages and alternatives. Mechanical truncation/label candidates require adjudication; do not force the detector to zero by deleting punctuation or legitimate headings. Wrong-question semantic contamination needs separate review."
+      }
+    ],
+    "review_anchor": "accounting-issue-3"
+  },
+  {
+    "id": "accounting-issue-4",
+    "title": "Scheme line has no answer in it",
+    "subject": "Accounting",
+    "categories": [
+      "S15"
+    ],
+    "example_ids": [
+      "acc-2016-ol-q5(a)(i)"
+    ],
+    "guidance": [
+      {
+        "category": "S15",
+        "rule": "Re-lift from the exact source, including continuation pages and alternatives. Mechanical truncation/label candidates require adjudication; do not force the detector to zero by deleting punctuation or legitimate headings. Wrong-question semantic contamination needs separate review."
+      }
+    ],
+    "review_anchor": "accounting-issue-4"
+  },
+  {
+    "id": "home-economics-issue-1",
+    "title": "Attached page fails to load on every card that has one",
+    "subject": "Home Economics",
+    "categories": [
+      "S1"
+    ],
+    "example_ids": [
+      "he-2018-hl-sc-q1bii"
+    ],
+    "guidance": [
+      {
+        "category": "S1",
+        "rule": "Routing/media failures need a real resource check. The 29 Nov handoff says #441 fixed storage routing; recheck current state rather than reopening every historical routing defect. Test-harness audio failure is not production evidence."
+      }
+    ],
+    "review_anchor": "home-economics-issue-1"
+  },
+  {
+    "id": "home-economics-issue-2",
+    "title": "Whole answer pool repeated as a wall of text under every criterion",
+    "subject": "Home Economics",
+    "categories": [
+      "S7",
+      "S9"
+    ],
+    "example_ids": [
+      "he-2018-hl-sc-q1bii"
+    ],
+    "guidance": [
+      {
+        "category": "S7",
+        "rule": "Keep exact table headings, units, rows, columns, keys and totals. A source crop is acceptable. Pipe detection misses unpunctuated flattened tables; not every slash/pipe is a table."
+      },
+      {
+        "category": "S9",
+        "rule": "Deduplicate only identical shared guidance while retaining all source conditions, alternatives and component scoring. Similar prose does not establish an interchangeable answer pool."
+      }
+    ],
+    "review_anchor": "home-economics-issue-2"
+  },
+  {
+    "id": "home-economics-issue-3",
+    "title": "Author working notes shown to the student as scheme text",
+    "subject": "Home Economics",
+    "categories": [
+      "S10",
+      "S11"
+    ],
+    "example_ids": [
+      "he-2014-ol-sa-q2",
+      "he-2020-ol-sc-q1aiii"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      },
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "home-economics-issue-3"
+  },
+  {
+    "id": "home-economics-issue-4",
+    "title": "Answer-table questions flattened or shown only as a tiny picture",
+    "subject": "Home Economics",
+    "categories": [
+      "S3",
+      "S5",
+      "S7"
+    ],
+    "example_ids": [
+      "he-2010-ol-sa-q7"
+    ],
+    "guidance": [
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      },
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      },
+      {
+        "category": "S7",
+        "rule": "Keep exact table headings, units, rows, columns, keys and totals. A source crop is acceptable. Pipe detection misses unpunctuated flattened tables; not every slash/pipe is a table."
+      }
+    ],
+    "review_anchor": "home-economics-issue-4"
+  },
+  {
+    "id": "link-modules-issue-1",
+    "title": "Whole case study pasted as one paragraph above the question",
+    "subject": "Link Modules",
+    "categories": [
+      "S16"
+    ],
+    "example_ids": [
+      "lcvp-2020-cl-b1"
+    ],
+    "guidance": [
+      {
+        "category": "S16",
+        "rule": "Length alone is not permission to hide required context. Put long sources in an inline, accessible reading region with the task nearby. The student must be able to attempt the question without opening the paper."
+      }
+    ],
+    "review_anchor": "link-modules-issue-1"
+  },
+  {
+    "id": "link-modules-issue-2",
+    "title": "Audiovisual video does not play",
+    "subject": "Link Modules",
+    "categories": [
+      "S1"
+    ],
+    "example_ids": [
+      "lcvp-2026-cl-a6"
+    ],
+    "guidance": [
+      {
+        "category": "S1",
+        "rule": "Routing/media failures need a real resource check. The 29 Nov handoff says #441 fixed storage routing; recheck current state rather than reopening every historical routing defect. Test-harness audio failure is not production evidence."
+      }
+    ],
+    "review_anchor": "link-modules-issue-2"
+  },
+  {
+    "id": "link-modules-issue-3",
+    "title": "Scheme is a pipe-separated wall of grey text",
+    "subject": "Link Modules",
+    "categories": [
+      "S7",
+      "S8"
+    ],
+    "example_ids": [
+      "lcvp-2020-cl-b1",
+      "lcvp-2021-cl-c6d"
+    ],
+    "guidance": [
+      {
+        "category": "S7",
+        "rule": "Keep exact table headings, units, rows, columns, keys and totals. A source crop is acceptable. Pipe detection misses unpunctuated flattened tables; not every slash/pipe is a table."
+      },
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      }
+    ],
+    "review_anchor": "link-modules-issue-3"
+  },
+  {
+    "id": "link-modules-issue-4",
+    "title": "Author working notes and examiner shorthand shown to students",
+    "subject": "Link Modules",
+    "categories": [
+      "S10",
+      "S11"
+    ],
+    "example_ids": [
+      "lcvp-2023-cl-a6"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      },
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "link-modules-issue-4"
+  },
+  {
+    "id": "geography-issue-1",
+    "title": "Question refers to a figure that is not on the card",
+    "subject": "Geography",
+    "categories": [
+      "S4"
+    ],
+    "example_ids": [
+      "geography-2013-ol-p1-q3"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      }
+    ],
+    "review_anchor": "geography-issue-1"
+  },
+  {
+    "id": "geography-issue-2",
+    "title": "Attached page shows other parts and a different question",
+    "subject": "Geography",
+    "categories": [
+      "S2"
+    ],
+    "example_ids": [
+      "geography-2013-ol-p1-q3"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      }
+    ],
+    "review_anchor": "geography-issue-2"
+  },
+  {
+    "id": "geography-issue-3",
+    "title": "Scheme shows no answer, only a mark counter",
+    "subject": "Geography",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "geography-2011-ol-p2-q10a-ii"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "geography-issue-3"
+  },
+  {
+    "id": "geography-issue-4",
+    "title": "Raw examiner shorthand and stray characters in scheme rows",
+    "subject": "Geography",
+    "categories": [
+      "S8",
+      "S11"
+    ],
+    "example_ids": [
+      "geography-2010-hl-p2-q7a-iii",
+      "geography-2024-hl-deferred-p2-q5b"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      },
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "geography-issue-4"
+  },
+  {
+    "id": "history-issue-1",
+    "title": "Attached page fails to load on Early Modern cards",
+    "subject": "History",
+    "categories": [
+      "S1",
+      "S4"
+    ],
+    "example_ids": [
+      "hist-2016-hl-em-s1-q3a"
+    ],
+    "guidance": [
+      {
+        "category": "S1",
+        "rule": "Routing/media failures need a real resource check. The 29 Nov handoff says #441 fixed storage routing; recheck current state rather than reopening every historical routing defect. Test-harness audio failure is not production evidence."
+      },
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      }
+    ],
+    "review_anchor": "history-issue-1"
+  },
+  {
+    "id": "history-issue-2",
+    "title": "'The extract' attachment is the whole exam page with other questions",
+    "subject": "History",
+    "categories": [
+      "S2"
+    ],
+    "example_ids": [
+      "hist-2013-ol-lm-s3t6a-q4"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      }
+    ],
+    "review_anchor": "history-issue-2"
+  },
+  {
+    "id": "history-issue-3",
+    "title": "Short-answer scheme strings joined with slashes / run together",
+    "subject": "History",
+    "categories": [
+      "S8",
+      "S11"
+    ],
+    "example_ids": [
+      "hist-2010-ol-em-s3t2a-q2"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      },
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "history-issue-3"
+  },
+  {
+    "id": "history-issue-4",
+    "title": "Examiner-facing wording shown as student tick boxes",
+    "subject": "History",
+    "categories": [
+      "S11"
+    ],
+    "example_ids": [
+      "hist-2022-hl-deferred-lm-s1-q3b"
+    ],
+    "guidance": [
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "history-issue-4"
+  },
+  {
+    "id": "politics-and-society-issue-1",
+    "title": "Hard line breaks from the PDF left inside the question",
+    "subject": "Politics and Society",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "politics-2026-hl-q3-a"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "politics-and-society-issue-1"
+  },
+  {
+    "id": "politics-and-society-issue-2",
+    "title": "Attached page shows other questions, often before this one",
+    "subject": "Politics and Society",
+    "categories": [
+      "S2"
+    ],
+    "example_ids": [
+      "politics-2020-hl-q4"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      }
+    ],
+    "review_anchor": "politics-and-society-issue-2"
+  },
+  {
+    "id": "politics-and-society-issue-3",
+    "title": "Scheme is bands with no content",
+    "subject": "Politics and Society",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "politics-2021-hl-q2-e",
+      "politics-2024-ol-q3-e"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "politics-and-society-issue-3"
+  },
+  {
+    "id": "politics-and-society-issue-4",
+    "title": "Card 8: answer missing and wrong directions shown",
+    "subject": "Politics and Society",
+    "categories": [
+      "S4",
+      "S15"
+    ],
+    "example_ids": [
+      "politics-2018-ol-q1-e-i"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      },
+      {
+        "category": "S15",
+        "rule": "Re-lift from the exact source, including continuation pages and alternatives. Mechanical truncation/label candidates require adjudication; do not force the detector to zero by deleting punctuation or legitimate headings. Wrong-question semantic contamination needs separate review."
+      }
+    ],
+    "review_anchor": "politics-and-society-issue-4"
+  },
+  {
+    "id": "english-issue-1",
+    "title": "Scheme has no question-specific content",
+    "subject": "English",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "english-2020-ol-p2-prescribed-b-q1-b"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "english-issue-1"
+  },
+  {
+    "id": "english-issue-2",
+    "title": "Bulleted sub-tasks flattened into a dash-joined paragraph",
+    "subject": "English",
+    "categories": [
+      "S5",
+      "S13"
+    ],
+    "example_ids": [
+      "english-2025-ol-p2-single-h-q3"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      },
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "english-issue-2"
+  },
+  {
+    "id": "english-issue-3",
+    "title": "Older grade grid has overlapping bands and no zero",
+    "subject": "English",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "english-2014-ol-p2-prescribed-b-q1-b",
+      "english-2015-ol-p1-t1-a-iii-a"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "english-issue-3"
+  },
+  {
+    "id": "english-issue-4",
+    "title": "Confusing boilerplate inside the scheme",
+    "subject": "English",
+    "categories": [
+      "S10",
+      "S13"
+    ],
+    "example_ids": [
+      "english-2018-ol-p2-single-f-q3-iii"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      },
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "english-issue-4"
+  },
+  {
+    "id": "irish-issue-1",
+    "title": "Grade tables and band descriptors flattened into run-on paragraphs",
+    "subject": "Irish",
+    "categories": [
+      "S7",
+      "S13"
+    ],
+    "example_ids": [
+      "irish-2016-hl-p1-composition-c-b"
+    ],
+    "guidance": [
+      {
+        "category": "S7",
+        "rule": "Keep exact table headings, units, rows, columns, keys and totals. A source crop is acceptable. Pipe detection misses unpunctuated flattened tables; not every slash/pipe is a table."
+      },
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "irish-issue-1"
+  },
+  {
+    "id": "irish-issue-2",
+    "title": "Essay cards have no scheme content, only the question repeated",
+    "subject": "Irish",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "irish-2022-hl-p2-literature-4-d"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "irish-issue-2"
+  },
+  {
+    "id": "irish-issue-3",
+    "title": "Attached page shows other questions",
+    "subject": "Irish",
+    "categories": [
+      "S2"
+    ],
+    "example_ids": [
+      "irish-2010-hl-listening-c-p3",
+      "irish-2011-fl-a-10a"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      }
+    ],
+    "review_anchor": "irish-issue-3"
+  },
+  {
+    "id": "irish-issue-4",
+    "title": "Multi-part questions run together in one paragraph",
+    "subject": "Irish",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "irish-2011-hl-p1-reading-a-q3",
+      "irish-2022-hl-p2-reading-b-q5"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "irish-issue-4"
+  },
+  {
+    "id": "french-issue-1",
+    "title": "OL message/diary scheme repeated three times with slash-split lines",
+    "subject": "French",
+    "categories": [
+      "S7",
+      "S9"
+    ],
+    "example_ids": [
+      "fr-2025-ol-writing-b2a"
+    ],
+    "guidance": [
+      {
+        "category": "S7",
+        "rule": "Keep exact table headings, units, rows, columns, keys and totals. A source crop is acceptable. Pipe detection misses unpunctuated flattened tables; not every slash/pipe is a table."
+      },
+      {
+        "category": "S9",
+        "rule": "Deduplicate only identical shared guidance while retaining all source conditions, alternatives and component scoring. Similar prose does not establish an interchangeable answer pool."
+      }
+    ],
+    "review_anchor": "french-issue-1"
+  },
+  {
+    "id": "french-issue-2",
+    "title": "Whole-letter cloze printed as one run-on paragraph",
+    "subject": "French",
+    "categories": [
+      "S6"
+    ],
+    "example_ids": [
+      "fr-2023-ol-b-1-a"
+    ],
+    "guidance": [
+      {
+        "category": "S6",
+        "rule": "Keep every printed gap, word-bank option and label; match answers to the same gap and source tariff. Do not infer numbers or replace an exercise with answer text."
+      }
+    ],
+    "review_anchor": "french-issue-2"
+  },
+  {
+    "id": "french-issue-3",
+    "title": "Single-gap cloze does not show clearly which gap is asked",
+    "subject": "French",
+    "categories": [
+      "S6"
+    ],
+    "example_ids": [
+      "fr-2010-ol-cloze-b1a-gap-5"
+    ],
+    "guidance": [
+      {
+        "category": "S6",
+        "rule": "Keep every printed gap, word-bank option and label; match answers to the same gap and source tariff. Do not infer numbers or replace an exercise with answer text."
+      }
+    ],
+    "review_anchor": "french-issue-3"
+  },
+  {
+    "id": "french-issue-4",
+    "title": "Attached page shows neighbouring questions",
+    "subject": "French",
+    "categories": [
+      "S2"
+    ],
+    "example_ids": [
+      "fr-2022-hl-writing-b5",
+      "fr-2024-hl-writing-b3"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      }
+    ],
+    "review_anchor": "french-issue-4"
+  },
+  {
+    "id": "german-issue-1",
+    "title": "Question-area picture is a crop of the marking scheme, not the advertisement",
+    "subject": "German",
+    "categories": [
+      "S4",
+      "S12"
+    ],
+    "example_ids": [
+      "de-2014-ol-at-b"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      },
+      {
+        "category": "S12",
+        "rule": "Source answer images belong in revealed answer content. Current-main already hides solution figures before reveal; historical placement does not prove answer leakage. Preserve every official method and relevant credit note."
+      }
+    ],
+    "review_anchor": "german-issue-1"
+  },
+  {
+    "id": "german-issue-2",
+    "title": "Question refers to a grid, box or letter that the card does not show",
+    "subject": "German",
+    "categories": [
+      "S4",
+      "S6",
+      "S7"
+    ],
+    "example_ids": [
+      "de-2015-ol-t2-3"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      },
+      {
+        "category": "S6",
+        "rule": "Keep every printed gap, word-bank option and label; match answers to the same gap and source tariff. Do not infer numbers or replace an exercise with answer text."
+      },
+      {
+        "category": "S7",
+        "rule": "Keep exact table headings, units, rows, columns, keys and totals. A source crop is acceptable. Pipe detection misses unpunctuated flattened tables; not every slash/pipe is a table."
+      }
+    ],
+    "review_anchor": "german-issue-2"
+  },
+  {
+    "id": "german-issue-3",
+    "title": "Higher Level letter scheme is a wall of text",
+    "subject": "German",
+    "categories": [
+      "S5",
+      "S9",
+      "S11"
+    ],
+    "example_ids": [
+      "de-2026-hl-sp-a"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      },
+      {
+        "category": "S9",
+        "rule": "Deduplicate only identical shared guidance while retaining all source conditions, alternatives and component scoring. Similar prose does not establish an interchangeable answer pool."
+      },
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "german-issue-3"
+  },
+  {
+    "id": "german-issue-4",
+    "title": "Multiple-choice options and note template run into the question",
+    "subject": "German",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "de-2011-hl-l2-1",
+      "de-2017-ol-l3-4"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "german-issue-4"
+  },
+  {
+    "id": "italian-issue-1",
+    "title": "Scheme sentence shredded into tick-box fragments",
+    "subject": "Italian",
+    "categories": [
+      "S8"
+    ],
+    "example_ids": [
+      "it-2018-hl-lb3-8"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      }
+    ],
+    "review_anchor": "italian-issue-1"
+  },
+  {
+    "id": "italian-issue-2",
+    "title": "Reading questions with no passage attached",
+    "subject": "Italian",
+    "categories": [
+      "S4"
+    ],
+    "example_ids": [
+      "it-2018-hl-a-1-b"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      }
+    ],
+    "review_anchor": "italian-issue-2"
+  },
+  {
+    "id": "italian-issue-3",
+    "title": "Scheme notes misplaced or muddled on listening cards",
+    "subject": "Italian",
+    "categories": [
+      "S11",
+      "S15"
+    ],
+    "example_ids": [
+      "it-2025-hl-lb1-4"
+    ],
+    "guidance": [
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      },
+      {
+        "category": "S15",
+        "rule": "Re-lift from the exact source, including continuation pages and alternatives. Mechanical truncation/label candidates require adjudication; do not force the detector to zero by deleting punctuation or legitimate headings. Wrong-question semantic contamination needs separate review."
+      }
+    ],
+    "review_anchor": "italian-issue-3"
+  },
+  {
+    "id": "italian-issue-4",
+    "title": "Writing rubric: duplicated headings, broken lines, missing appendix",
+    "subject": "Italian",
+    "categories": [
+      "S5",
+      "S13"
+    ],
+    "example_ids": [
+      "it-2018-hl-c-3-b"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      },
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "italian-issue-4"
+  },
+  {
+    "id": "japanese-issue-1",
+    "title": "Internal authoring notes shown to the student",
+    "subject": "Japanese",
+    "categories": [
+      "S10"
+    ],
+    "example_ids": [
+      "ja-2011-ol-3b-1"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      }
+    ],
+    "review_anchor": "japanese-issue-1"
+  },
+  {
+    "id": "japanese-issue-2",
+    "title": "Question shown only as a tiny page crop on phones",
+    "subject": "Japanese",
+    "categories": [
+      "S3",
+      "S5"
+    ],
+    "example_ids": [
+      "ja-2010-ol-3d"
+    ],
+    "guidance": [
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      },
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "japanese-issue-2"
+  },
+  {
+    "id": "japanese-issue-3",
+    "title": "Option rows flattened and answers given as bare labels",
+    "subject": "Japanese",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "ja-2010-ol-3d"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "japanese-issue-3"
+  },
+  {
+    "id": "japanese-issue-4",
+    "title": "Writing rubric repeated seven times",
+    "subject": "Japanese",
+    "categories": [
+      "S9",
+      "S13"
+    ],
+    "example_ids": [
+      "ja-2015-ol-5"
+    ],
+    "guidance": [
+      {
+        "category": "S9",
+        "rule": "Deduplicate only identical shared guidance while retaining all source conditions, alternatives and component scoring. Similar prose does not establish an interchangeable answer pool."
+      },
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "japanese-issue-4"
+  },
+  {
+    "id": "russian-issue-1",
+    "title": "Guided-writing question and scheme flattened into one paragraph",
+    "subject": "Russian",
+    "categories": [
+      "S5",
+      "S9"
+    ],
+    "example_ids": [
+      "ru-2010-hl-gw"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      },
+      {
+        "category": "S9",
+        "rule": "Deduplicate only identical shared guidance while retaining all source conditions, alternatives and component scoring. Similar prose does not establish an interchangeable answer pool."
+      }
+    ],
+    "review_anchor": "russian-issue-1"
+  },
+  {
+    "id": "russian-issue-2",
+    "title": "Marker-only general instructions and author notes shown as the scheme",
+    "subject": "Russian",
+    "categories": [
+      "S10"
+    ],
+    "example_ids": [
+      "ru-2021-hl-gw"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      }
+    ],
+    "review_anchor": "russian-issue-2"
+  },
+  {
+    "id": "russian-issue-3",
+    "title": "Card 1: slash-and-plus answer string printed four times",
+    "subject": "Russian",
+    "categories": [
+      "S8",
+      "S9",
+      "S11"
+    ],
+    "example_ids": [
+      "ru-2012-hl-c1-3-ii"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      },
+      {
+        "category": "S9",
+        "rule": "Deduplicate only identical shared guidance while retaining all source conditions, alternatives and component scoring. Similar prose does not establish an interchangeable answer pool."
+      },
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "russian-issue-3"
+  },
+  {
+    "id": "russian-issue-4",
+    "title": "Scheme answers shown in pale, disabled-looking text",
+    "subject": "Russian",
+    "categories": [
+      "O3"
+    ],
+    "example_ids": [
+      "ru-2023-hl-c1-4-ii",
+      "ru-2026-ol-l3-2-iii"
+    ],
+    "guidance": [],
+    "review_anchor": "russian-issue-4"
+  },
+  {
+    "id": "art-issue-1",
+    "title": "Scheme only restates the question",
+    "subject": "Art",
+    "categories": [
+      "S7",
+      "S13"
+    ],
+    "example_ids": [
+      "art-2013-hl-q15-a-cubism"
+    ],
+    "guidance": [
+      {
+        "category": "S7",
+        "rule": "Keep exact table headings, units, rows, columns, keys and totals. A source crop is acceptable. Pipe detection misses unpunctuated flattened tables; not every slash/pipe is a table."
+      },
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "art-issue-1"
+  },
+  {
+    "id": "art-issue-2",
+    "title": "Generic descriptor wall on 4-mark questions",
+    "subject": "Art",
+    "categories": [
+      "S9",
+      "S13"
+    ],
+    "example_ids": [
+      "art-2023-hl-q6-b"
+    ],
+    "guidance": [
+      {
+        "category": "S9",
+        "rule": "Deduplicate only identical shared guidance while retaining all source conditions, alternatives and component scoring. Similar prose does not establish an interchangeable answer pool."
+      },
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "art-issue-2"
+  },
+  {
+    "id": "art-issue-3",
+    "title": "Illustration sheet shows every other question's artwork",
+    "subject": "Art",
+    "categories": [
+      "S2",
+      "S4"
+    ],
+    "example_ids": [
+      "art-2016-hl-q6-task1",
+      "art-2022-ol-q21-b"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      },
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      }
+    ],
+    "review_anchor": "art-issue-3"
+  },
+  {
+    "id": "art-issue-4",
+    "title": "Needed artwork is small inside a landscape sheet",
+    "subject": "Art",
+    "categories": [
+      "S2",
+      "S3"
+    ],
+    "example_ids": [
+      "art-2020-hl-q3-task2"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      },
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      }
+    ],
+    "review_anchor": "art-issue-4"
+  },
+  {
+    "id": "music-issue-1",
+    "title": "Question is a picture that is unreadable on a phone",
+    "subject": "Music",
+    "categories": [
+      "S3",
+      "S5",
+      "S8"
+    ],
+    "example_ids": [
+      "mus-2017-hl-l-q5-a-x1-iii"
+    ],
+    "guidance": [
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      },
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      },
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      }
+    ],
+    "review_anchor": "music-issue-1"
+  },
+  {
+    "id": "music-issue-2",
+    "title": "Composing questions flattened into run-on text",
+    "subject": "Music",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "mus-2014-ol-c-b-q4"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "music-issue-2"
+  },
+  {
+    "id": "music-issue-3",
+    "title": "Attached page repeats the question and omits what the stem promises",
+    "subject": "Music",
+    "categories": [
+      "S4"
+    ],
+    "example_ids": [
+      "mus-2010-ol-l-q2-i"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      }
+    ],
+    "review_anchor": "music-issue-3"
+  },
+  {
+    "id": "music-issue-4",
+    "title": "No scheme, just 41 number buttons",
+    "subject": "Music",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "mus-2023-hl-deferred-c-a-q2"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "music-issue-4"
+  },
+  {
+    "id": "physical-education-issue-1",
+    "title": "Attached page opens on other questions",
+    "subject": "Physical Education",
+    "categories": [
+      "S2"
+    ],
+    "example_ids": [
+      "pe-2023-ol-q7b"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      }
+    ],
+    "review_anchor": "physical-education-issue-1"
+  },
+  {
+    "id": "physical-education-issue-2",
+    "title": "Scheme rows give the standard, not the answer",
+    "subject": "Physical Education",
+    "categories": [
+      "S9",
+      "S13"
+    ],
+    "example_ids": [
+      "pe-2024-hl-q18a"
+    ],
+    "guidance": [
+      {
+        "category": "S9",
+        "rule": "Deduplicate only identical shared guidance while retaining all source conditions, alternatives and component scoring. Similar prose does not establish an interchangeable answer pool."
+      },
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "physical-education-issue-2"
+  },
+  {
+    "id": "physical-education-issue-3",
+    "title": "Cloze passage dumped as a wall of text for one blank",
+    "subject": "Physical Education",
+    "categories": [
+      "S6",
+      "S16"
+    ],
+    "example_ids": [
+      "pe-2025-ol-q18ai-blank-4"
+    ],
+    "guidance": [
+      {
+        "category": "S6",
+        "rule": "Keep every printed gap, word-bank option and label; match answers to the same gap and source tariff. Do not infer numbers or replace an exercise with answer text."
+      },
+      {
+        "category": "S16",
+        "rule": "Length alone is not permission to hide required context. Put long sources in an inline, accessible reading region with the task nearby. The student must be able to attempt the question without opening the paper."
+      }
+    ],
+    "review_anchor": "physical-education-issue-3"
+  },
+  {
+    "id": "physical-education-issue-4",
+    "title": "Tick-box options run into the sentence",
+    "subject": "Physical Education",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "pe-2024-ol-q6a"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "physical-education-issue-4"
+  },
+  {
+    "id": "classical-studies-issue-1",
+    "title": "Paper footer and underscore rule pasted into the question",
+    "subject": "Classical Studies",
+    "categories": [
+      "S4",
+      "S5"
+    ],
+    "example_ids": [
+      "clas-2022-hl-t10ivc"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      },
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "classical-studies-issue-1"
+  },
+  {
+    "id": "classical-studies-issue-2",
+    "title": "Source text truncated and answer labels left in",
+    "subject": "Classical Studies",
+    "categories": [
+      "S4",
+      "S15"
+    ],
+    "example_ids": [
+      "clas-2023-hl-q10b"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      },
+      {
+        "category": "S15",
+        "rule": "Re-lift from the exact source, including continuation pages and alternatives. Mechanical truncation/label candidates require adjudication; do not force the detector to zero by deleting punctuation or legitimate headings. Wrong-question semantic contamination needs separate review."
+      }
+    ],
+    "review_anchor": "classical-studies-issue-2"
+  },
+  {
+    "id": "classical-studies-issue-3",
+    "title": "Paper X opens on another question's photograph",
+    "subject": "Classical Studies",
+    "categories": [
+      "S2",
+      "S4"
+    ],
+    "example_ids": [
+      "clas-2021-ol-t8iid"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      },
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      }
+    ],
+    "review_anchor": "classical-studies-issue-3"
+  },
+  {
+    "id": "classical-studies-issue-4",
+    "title": "Question depends on a part that is not shown",
+    "subject": "Classical Studies",
+    "categories": [
+      "S4"
+    ],
+    "example_ids": [
+      "clas-2022-ol-t3ivb"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      }
+    ],
+    "review_anchor": "classical-studies-issue-4"
+  },
+  {
+    "id": "ancient-greek-issue-1",
+    "title": "Question refers to a passage that is not on the card",
+    "subject": "Ancient Greek",
+    "categories": [
+      "S4"
+    ],
+    "example_ids": [
+      "agr-2022-hl-b-q3-ii-g"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      }
+    ],
+    "review_anchor": "ancient-greek-issue-1"
+  },
+  {
+    "id": "ancient-greek-issue-2",
+    "title": "Photograph attachment opens on a page of other questions",
+    "subject": "Ancient Greek",
+    "categories": [
+      "S2"
+    ],
+    "example_ids": [
+      "agr-2023-hl-q4-viii"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      }
+    ],
+    "review_anchor": "ancient-greek-issue-2"
+  },
+  {
+    "id": "arabic-issue-1",
+    "title": "Vowel marks lost, so the options are indistinguishable",
+    "subject": "Arabic",
+    "categories": [
+      "S3",
+      "S15"
+    ],
+    "example_ids": [
+      "ara-2021-ol-q10-d"
+    ],
+    "guidance": [
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      },
+      {
+        "category": "S15",
+        "rule": "Re-lift from the exact source, including continuation pages and alternatives. Mechanical truncation/label candidates require adjudication; do not force the detector to zero by deleting punctuation or legitimate headings. Wrong-question semantic contamination needs separate review."
+      }
+    ],
+    "review_anchor": "arabic-issue-1"
+  },
+  {
+    "id": "arabic-issue-2",
+    "title": "Underlined word not shown",
+    "subject": "Arabic",
+    "categories": [
+      "S4"
+    ],
+    "example_ids": [
+      "ara-2023-ol-q12-b"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      }
+    ],
+    "review_anchor": "arabic-issue-2"
+  },
+  {
+    "id": "bulgarian-issue-1",
+    "title": "Grey commentary about the scheme crowds out the scheme",
+    "subject": "Bulgarian",
+    "categories": [
+      "S10",
+      "S13",
+      "S14"
+    ],
+    "example_ids": [
+      "bul-2014-hl-ii-1"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      },
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      },
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "bulgarian-issue-1"
+  },
+  {
+    "id": "bulgarian-issue-2",
+    "title": "'No answer' essay card looks broken",
+    "subject": "Bulgarian",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "bul-2014-hl-iii-2"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "bulgarian-issue-2"
+  },
+  {
+    "id": "croatian-issue-1",
+    "title": "Sample answers pasted in as giant tick boxes",
+    "subject": "Croatian",
+    "categories": [
+      "S14"
+    ],
+    "example_ids": [
+      "hrv-2019-hl-i-6"
+    ],
+    "guidance": [
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "croatian-issue-1"
+  },
+  {
+    "id": "croatian-issue-2",
+    "title": "'No answer' essay card",
+    "subject": "Croatian",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "hrv-2016-hl-iii-2"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "croatian-issue-2"
+  },
+  {
+    "id": "finnish-issue-1",
+    "title": "Essay guidance flattened into a grey wall of quoted fragments",
+    "subject": "Finnish",
+    "categories": [
+      "S10",
+      "S13",
+      "S14"
+    ],
+    "example_ids": [
+      "fin-2010-hl-iii-2"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      },
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      },
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "finnish-issue-1"
+  },
+  {
+    "id": "finnish-issue-2",
+    "title": "'Scheme prints no answer' essay card",
+    "subject": "Finnish",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "fin-2011-hl-iii-2"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "finnish-issue-2"
+  },
+  {
+    "id": "maltese-issue-1",
+    "title": "Scheme bullet points merged into one paragraph",
+    "subject": "Maltese",
+    "categories": [
+      "S8",
+      "S14"
+    ],
+    "example_ids": [
+      "mlt-2025-hl-i-6"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      },
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "maltese-issue-1"
+  },
+  {
+    "id": "maltese-issue-2",
+    "title": "Essay card has no marking content",
+    "subject": "Maltese",
+    "categories": [
+      "S5",
+      "S13"
+    ],
+    "example_ids": [
+      "mlt-2018-hl-iii-1"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      },
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "maltese-issue-2"
+  },
+  {
+    "id": "slovakian-issue-1",
+    "title": "Question is a bare phrase with no instruction",
+    "subject": "Slovakian",
+    "categories": [
+      "S4"
+    ],
+    "example_ids": [
+      "slk-2026-hl-i-1-e"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      }
+    ],
+    "review_anchor": "slovakian-issue-1"
+  },
+  {
+    "id": "slovakian-issue-2",
+    "title": "Essay card with no criteria and a 0-40 grid",
+    "subject": "Slovakian",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "slk-2019-hl-iii-1"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "slovakian-issue-2"
+  },
+  {
+    "id": "swedish-issue-1",
+    "title": "Scheme answer cut off mid-sentence",
+    "subject": "Swedish",
+    "categories": [
+      "S14"
+    ],
+    "example_ids": [
+      "swe-2012-hl-i-4"
+    ],
+    "guidance": [
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "swedish-issue-1"
+  },
+  {
+    "id": "swedish-issue-2",
+    "title": "Essay cards inconsistent; one has no marking content",
+    "subject": "Swedish",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "swe-2013-hl-iii-1"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "swedish-issue-2"
+  },
+  {
+    "id": "small-physics-1",
+    "title": "Data tables flattened into a run of numbers",
+    "subject": "Physics",
+    "categories": [
+      "S7"
+    ],
+    "example_ids": [
+      "phys-2026-hl-q4-vi-b",
+      "phys-2026-ol-q1-vi"
+    ],
+    "guidance": [
+      {
+        "category": "S7",
+        "rule": "Keep exact table headings, units, rows, columns, keys and totals. A source crop is acceptable. Pipe detection misses unpunctuated flattened tables; not every slash/pipe is a table."
+      }
+    ],
+    "review_anchor": "sub-physics"
+  },
+  {
+    "id": "small-physics-2",
+    "title": "Attached page shows a different question with the same wording",
+    "subject": "Physics",
+    "categories": [
+      "S2"
+    ],
+    "example_ids": [
+      "phys-2023-ol-q2-i"
+    ],
+    "guidance": [
+      {
+        "category": "S2",
+        "rule": "Show the correct question and all necessary shared context. Do not crop away a stem, earlier part, figure, legend or scoring rule to isolate a part. A reader link supplements a self-contained card; it must not be the only way to obtain essential context."
+      }
+    ],
+    "review_anchor": "sub-physics"
+  },
+  {
+    "id": "small-physics-3",
+    "title": "Reading passage shown as one wall of text",
+    "subject": "Physics",
+    "categories": [
+      "S5",
+      "S16"
+    ],
+    "example_ids": [
+      "phys-2017-ol-q11-h"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      },
+      {
+        "category": "S16",
+        "rule": "Length alone is not permission to hide required context. Put long sources in an inline, accessible reading region with the task nearby. The student must be able to attempt the question without opening the paper."
+      }
+    ],
+    "review_anchor": "sub-physics"
+  },
+  {
+    "id": "small-physics-4",
+    "title": "Stem refers to something not on the card",
+    "subject": "Physics",
+    "categories": [
+      "S4"
+    ],
+    "example_ids": [
+      "phys-2026-hl-q1-iv",
+      "phys-2026-ol-q1-vi"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      }
+    ],
+    "review_anchor": "sub-physics"
+  },
+  {
+    "id": "small-biology-1",
+    "title": "Whole-question mark shorthand shown under single-part schemes",
+    "subject": "Biology",
+    "categories": [
+      "S11"
+    ],
+    "example_ids": [
+      "bio-2017-hl-q12-b-ii",
+      "bio-2021-hl-q3-f"
+    ],
+    "guidance": [
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "sub-biology"
+  },
+  {
+    "id": "small-biology-2",
+    "title": "Question shown only as a tiny crop of the whole Q5 grid",
+    "subject": "Biology",
+    "categories": [
+      "S3"
+    ],
+    "example_ids": [
+      "bio-2020-ol-q5-d"
+    ],
+    "guidance": [
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      }
+    ],
+    "review_anchor": "sub-biology"
+  },
+  {
+    "id": "small-biology-3",
+    "title": "Part hierarchy inverted and alternatives listed as separate ticks on whole-question cards",
+    "subject": "Biology",
+    "categories": [
+      "S5",
+      "S8"
+    ],
+    "example_ids": [
+      "bio-2012-ol-q1"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      },
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      }
+    ],
+    "review_anchor": "sub-biology"
+  },
+  {
+    "id": "small-biology-4",
+    "title": "Genotype notation flattened",
+    "subject": "Biology",
+    "categories": [
+      "S12"
+    ],
+    "example_ids": [
+      "bio-2017-hl-q12-b-ii"
+    ],
+    "guidance": [
+      {
+        "category": "S12",
+        "rule": "Source answer images belong in revealed answer content. Current-main already hides solution figures before reveal; historical placement does not prove answer leakage. Preserve every official method and relevant credit note."
+      }
+    ],
+    "review_anchor": "sub-biology"
+  },
+  {
+    "id": "small-technology-1",
+    "title": "Multi-part schemes are one flat list with no part headings or marks",
+    "subject": "Technology",
+    "categories": [
+      "S8",
+      "S11"
+    ],
+    "example_ids": [
+      "tech-2012-ol-c3d"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      },
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "sub-technology"
+  },
+  {
+    "id": "small-technology-2",
+    "title": "Several required answers squeezed into one comma-joined row",
+    "subject": "Technology",
+    "categories": [
+      "S7",
+      "S8"
+    ],
+    "example_ids": [
+      "tech-2019-hl-c3d-i"
+    ],
+    "guidance": [
+      {
+        "category": "S7",
+        "rule": "Keep exact table headings, units, rows, columns, keys and totals. A source crop is acceptable. Pipe detection misses unpunctuated flattened tables; not every slash/pipe is a table."
+      },
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      }
+    ],
+    "review_anchor": "sub-technology"
+  },
+  {
+    "id": "small-technology-3",
+    "title": "Drawing answers: tick row repeats the question plus an internal note",
+    "subject": "Technology",
+    "categories": [
+      "S10",
+      "S12"
+    ],
+    "example_ids": [
+      "tech-2016-hl-c1b-i"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      },
+      {
+        "category": "S12",
+        "rule": "Source answer images belong in revealed answer content. Current-main already hides solution figures before reveal; historical placement does not prove answer leakage. Preserve every official method and relevant credit note."
+      }
+    ],
+    "review_anchor": "sub-technology"
+  },
+  {
+    "id": "small-technology-4",
+    "title": "Bullet list flattened into the stem paragraph",
+    "subject": "Technology",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "tech-2016-hl-c1b-i"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "sub-technology"
+  },
+  {
+    "id": "small-engineering-1",
+    "title": "Internal authoring notes shown to the student in the scheme",
+    "subject": "Engineering",
+    "categories": [
+      "S10"
+    ],
+    "example_ids": [
+      "eng-2017-ol-q6-c-ii"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      }
+    ],
+    "review_anchor": "sub-engineering"
+  },
+  {
+    "id": "small-engineering-2",
+    "title": "Stress-strain graph cropped without axis values or curve labels",
+    "subject": "Engineering",
+    "categories": [
+      "S4"
+    ],
+    "example_ids": [
+      "eng-2022-hl-q3-b-iii"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      }
+    ],
+    "review_anchor": "sub-engineering"
+  },
+  {
+    "id": "small-engineering-3",
+    "title": "Heading glued to its sentence in scheme options",
+    "subject": "Engineering",
+    "categories": [
+      "S8"
+    ],
+    "example_ids": [
+      "eng-2014-ol-q5-a-ii",
+      "eng-2020-hl-q8-c-ii"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      }
+    ],
+    "review_anchor": "sub-engineering"
+  },
+  {
+    "id": "small-engineering-4",
+    "title": "Either/or questions run together with a bare 'OR'",
+    "subject": "Engineering",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "eng-2017-ol-q6-c-ii"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "sub-engineering"
+  },
+  {
+    "id": "small-computer-science-1",
+    "title": "Expected program output flattened into the sentence",
+    "subject": "Computer Science",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "cs-2020-hl-q16-b-ii",
+      "cs-2023-ol-q16-a-ii"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "sub-computer-science"
+  },
+  {
+    "id": "small-computer-science-2",
+    "title": "Band-descriptor rubric printed as a run-on string",
+    "subject": "Computer Science",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "cs-2023-ol-q16-a-ii"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "sub-computer-science"
+  },
+  {
+    "id": "small-computer-science-3",
+    "title": "Scheme crops sit in the question column and can show other parts' answers",
+    "subject": "Computer Science",
+    "categories": [
+      "S12"
+    ],
+    "example_ids": [
+      "cs-2020-hl-q16-b-ii",
+      "cs-2023-ol-q16-a-ii"
+    ],
+    "guidance": [
+      {
+        "category": "S12",
+        "rule": "Source answer images belong in revealed answer content. Current-main already hides solution figures before reveal; historical placement does not prove answer leakage. Preserve every official method and relevant credit note."
+      }
+    ],
+    "review_anchor": "sub-computer-science"
+  },
+  {
+    "id": "small-computer-science-4",
+    "title": "Code listings too small on a phone",
+    "subject": "Computer Science",
+    "categories": [
+      "S3"
+    ],
+    "example_ids": [
+      "cs-2020-hl-q16-b-ii"
+    ],
+    "guidance": [
+      {
+        "category": "S3",
+        "rule": "Maths keeps exact printed source. Do not unhide retold or flattened stored Maths text. Other subjects may use typed wording only after exact source verification; retain all notation and diagrams. S3 old words-first headline is obsolete for Maths."
+      }
+    ],
+    "review_anchor": "sub-computer-science"
+  },
+  {
+    "id": "small-religious-education-1",
+    "title": "Band descriptors are repeated walls of shorthand",
+    "subject": "Religious Education",
+    "categories": [
+      "S7",
+      "S13"
+    ],
+    "example_ids": [
+      "re-2022-ol-j-b-i"
+    ],
+    "guidance": [
+      {
+        "category": "S7",
+        "rule": "Keep exact table headings, units, rows, columns, keys and totals. A source crop is acceptable. Pipe detection misses unpunctuated flattened tables; not every slash/pipe is a table."
+      },
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "sub-religious-education"
+  },
+  {
+    "id": "small-religious-education-2",
+    "title": "Enormous scroll on phone, grid printed twice for 20 x 2",
+    "subject": "Religious Education",
+    "categories": [
+      "S9",
+      "S13"
+    ],
+    "example_ids": [
+      "re-2025-ol-i-b-ii"
+    ],
+    "guidance": [
+      {
+        "category": "S9",
+        "rule": "Deduplicate only identical shared guidance while retaining all source conditions, alternatives and component scoring. Similar prose does not establish an interchangeable answer pool."
+      },
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "sub-religious-education"
+  },
+  {
+    "id": "small-religious-education-3",
+    "title": "Inconsistent and confusing band labels",
+    "subject": "Religious Education",
+    "categories": [
+      "S11"
+    ],
+    "example_ids": [
+      "re-2012-ol-a-1-a",
+      "re-2016-hl-d-b"
+    ],
+    "guidance": [
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "sub-religious-education"
+  },
+  {
+    "id": "small-religious-education-4",
+    "title": "Bands with no descriptor at all",
+    "subject": "Religious Education",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "re-2012-ol-d-b"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "sub-religious-education"
+  },
+  {
+    "id": "small-spanish-1",
+    "title": "Alternative answers merged into one tick box",
+    "subject": "Spanish",
+    "categories": [
+      "S8",
+      "S15"
+    ],
+    "example_ids": [
+      "es-2017-ol-a-5-g"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      },
+      {
+        "category": "S15",
+        "rule": "Re-lift from the exact source, including continuation pages and alternatives. Mechanical truncation/label candidates require adjudication; do not force the detector to zero by deleting punctuation or legitimate headings. Wrong-question semantic contamination needs separate review."
+      }
+    ],
+    "review_anchor": "sub-spanish"
+  },
+  {
+    "id": "small-spanish-2",
+    "title": "General exam rules pasted into the first answer row",
+    "subject": "Spanish",
+    "categories": [
+      "S10"
+    ],
+    "example_ids": [
+      "es-2014-ol-a-1-b"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      }
+    ],
+    "review_anchor": "sub-spanish"
+  },
+  {
+    "id": "small-spanish-3",
+    "title": "Examiner marks left in answers",
+    "subject": "Spanish",
+    "categories": [
+      "S11"
+    ],
+    "example_ids": [
+      "es-2016-ol-l-1-c"
+    ],
+    "guidance": [
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "sub-spanish"
+  },
+  {
+    "id": "small-spanish-4",
+    "title": "Written-production scheme is a text block plus empty pickers",
+    "subject": "Spanish",
+    "categories": [
+      "S7",
+      "S9"
+    ],
+    "example_ids": [
+      "es-2010-hl-c-1-b",
+      "es-2022-hl-deferred-c-1-a"
+    ],
+    "guidance": [
+      {
+        "category": "S7",
+        "rule": "Keep exact table headings, units, rows, columns, keys and totals. A source crop is acceptable. Pipe detection misses unpunctuated flattened tables; not every slash/pipe is a table."
+      },
+      {
+        "category": "S9",
+        "rule": "Deduplicate only identical shared guidance while retaining all source conditions, alternatives and component scoring. Similar prose does not establish an interchangeable answer pool."
+      }
+    ],
+    "review_anchor": "sub-spanish"
+  },
+  {
+    "id": "small-polish-1",
+    "title": "Language-rule boilerplate inside the answer box on nearly every card",
+    "subject": "Polish",
+    "categories": [
+      "S10"
+    ],
+    "example_ids": [
+      "pl-2026-ol-le-6"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      }
+    ],
+    "review_anchor": "sub-polish"
+  },
+  {
+    "id": "small-polish-2",
+    "title": "Card 6: scheme is a wall of quoted sample text",
+    "subject": "Polish",
+    "categories": [
+      "S14"
+    ],
+    "example_ids": [
+      "pl-2019-hl-ii-1"
+    ],
+    "guidance": [
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "sub-polish"
+  },
+  {
+    "id": "small-polish-3",
+    "title": "Card 1: slash-joined answer as one all-or-nothing tick",
+    "subject": "Polish",
+    "categories": [
+      "S8"
+    ],
+    "example_ids": [
+      "pl-2022-ol-ld-2-ii"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      }
+    ],
+    "review_anchor": "sub-polish"
+  },
+  {
+    "id": "small-polish-4",
+    "title": "Multiple-choice and table questions flattened into a sentence",
+    "subject": "Polish",
+    "categories": [
+      "S5",
+      "S6"
+    ],
+    "example_ids": [
+      "pl-2026-hl-a-2-j"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      },
+      {
+        "category": "S6",
+        "rule": "Keep every printed gap, word-bank option and label; match answers to the same gap and source tariff. Do not infer numbers or replace an exercise with answer text."
+      }
+    ],
+    "review_anchor": "sub-polish"
+  },
+  {
+    "id": "small-portuguese-1",
+    "title": "Gap-fill sentences broken: blanks missing or overflowing",
+    "subject": "Portuguese",
+    "categories": [
+      "S6"
+    ],
+    "example_ids": [
+      "por-2023-ol-la-2"
+    ],
+    "guidance": [
+      {
+        "category": "S6",
+        "rule": "Keep every printed gap, word-bank option and label; match answers to the same gap and source tariff. Do not infer numbers or replace an exercise with answer text."
+      }
+    ],
+    "review_anchor": "sub-portuguese"
+  },
+  {
+    "id": "small-portuguese-2",
+    "title": "Corrupted characters in the scheme",
+    "subject": "Portuguese",
+    "categories": [
+      "S15"
+    ],
+    "example_ids": [
+      "por-2015-hl-ii-1"
+    ],
+    "guidance": [
+      {
+        "category": "S15",
+        "rule": "Re-lift from the exact source, including continuation pages and alternatives. Mechanical truncation/label candidates require adjudication; do not force the detector to zero by deleting punctuation or legitimate headings. Wrong-question semantic contamination needs separate review."
+      }
+    ],
+    "review_anchor": "sub-portuguese"
+  },
+  {
+    "id": "small-portuguese-3",
+    "title": "Long commentary cards: one paragraph, one tick box, no criteria",
+    "subject": "Portuguese",
+    "categories": [
+      "S13",
+      "S14"
+    ],
+    "example_ids": [
+      "por-2018-hl-ii-1"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      },
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "sub-portuguese"
+  },
+  {
+    "id": "small-portuguese-4",
+    "title": "Language-rule boilerplate inside the first answer box",
+    "subject": "Portuguese",
+    "categories": [
+      "S10"
+    ],
+    "example_ids": [
+      "por-2024-hl-lc-5",
+      "por-2025-ol-la-3"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      }
+    ],
+    "review_anchor": "sub-portuguese"
+  },
+  {
+    "id": "small-czech-1",
+    "title": "'No answer' essay card",
+    "subject": "Czech",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "cs-2024-hl-iii-1"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "sub-czech"
+  },
+  {
+    "id": "small-czech-2",
+    "title": "Grey English note repeated above every answer",
+    "subject": "Czech",
+    "categories": [
+      "S10"
+    ],
+    "example_ids": [
+      "cs-2024-hl-i-1"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      }
+    ],
+    "review_anchor": "sub-czech"
+  },
+  {
+    "id": "small-czech-3",
+    "title": "Five sub-parts flattened into one line",
+    "subject": "Czech",
+    "categories": [
+      "S5",
+      "S15"
+    ],
+    "example_ids": [
+      "cs-2016-hl-i-1"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      },
+      {
+        "category": "S15",
+        "rule": "Re-lift from the exact source, including continuation pages and alternatives. Mechanical truncation/label candidates require adjudication; do not force the detector to zero by deleting punctuation or legitimate headings. Wrong-question semantic contamination needs separate review."
+      }
+    ],
+    "review_anchor": "sub-czech"
+  },
+  {
+    "id": "small-czech-4",
+    "title": "Sample answer shown as one tick box with no marks",
+    "subject": "Czech",
+    "categories": [
+      "S14"
+    ],
+    "example_ids": [
+      "cs-2011-hl-i-2",
+      "cs-2018-hl-i-5"
+    ],
+    "guidance": [
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "sub-czech"
+  },
+  {
+    "id": "small-danish-1",
+    "title": "Grey language-rule note under answers",
+    "subject": "Danish",
+    "categories": [
+      "S10"
+    ],
+    "example_ids": [
+      "dan-2011-hl-iii-1",
+      "dan-2022-hl-i-1-d"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      }
+    ],
+    "review_anchor": "sub-danish"
+  },
+  {
+    "id": "small-danish-2",
+    "title": "Five-part question repeats the full sentence five times",
+    "subject": "Danish",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "dan-2015-hl-i-1"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "sub-danish"
+  },
+  {
+    "id": "small-danish-3",
+    "title": "Sample answer in a single all-or-nothing box",
+    "subject": "Danish",
+    "categories": [
+      "S14"
+    ],
+    "example_ids": [
+      "dan-2023-hl-i-5"
+    ],
+    "guidance": [
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "sub-danish"
+  },
+  {
+    "id": "small-danish-4",
+    "title": "Footer strip shows a meaningless fragment",
+    "subject": "Danish",
+    "categories": [
+      "S11"
+    ],
+    "example_ids": [
+      "dan-2011-hl-i-5"
+    ],
+    "guidance": [
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "sub-danish"
+  },
+  {
+    "id": "small-dutch-1",
+    "title": "'Scheme prints no answer' cards",
+    "subject": "Dutch",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "nld-2023-hl-iii-1",
+      "nld-2026-hl-i-6"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "sub-dutch"
+  },
+  {
+    "id": "small-dutch-2",
+    "title": "Grey language-rule note inside the scheme",
+    "subject": "Dutch",
+    "categories": [
+      "S10"
+    ],
+    "example_ids": [
+      "nld-2015-hl-i-1-a"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      }
+    ],
+    "review_anchor": "sub-dutch"
+  },
+  {
+    "id": "small-dutch-3",
+    "title": "Quotation and task run together",
+    "subject": "Dutch",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "nld-2019-hl-i-6",
+      "nld-2026-hl-i-6"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "sub-dutch"
+  },
+  {
+    "id": "small-dutch-4",
+    "title": "No marks on scheme points; leftover punctuation",
+    "subject": "Dutch",
+    "categories": [
+      "S11",
+      "S13"
+    ],
+    "example_ids": [
+      "nld-2016-hl-ii-1"
+    ],
+    "guidance": [
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      },
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "sub-dutch"
+  },
+  {
+    "id": "small-estonian-1",
+    "title": "30-mark commentary scheme is a bare keyword list",
+    "subject": "Estonian",
+    "categories": [
+      "S13",
+      "S14"
+    ],
+    "example_ids": [
+      "est-2025-hl-ii-1"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      },
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "sub-estonian"
+  },
+  {
+    "id": "small-estonian-2",
+    "title": "One long paragraph worth all 5 marks",
+    "subject": "Estonian",
+    "categories": [
+      "S14"
+    ],
+    "example_ids": [
+      "est-2013-hl-i-5"
+    ],
+    "guidance": [
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "sub-estonian"
+  },
+  {
+    "id": "small-estonian-3",
+    "title": "Grey language-rule note in every scheme",
+    "subject": "Estonian",
+    "categories": [
+      "S10"
+    ],
+    "example_ids": [
+      "est-2012-hl-i-1-b"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      }
+    ],
+    "review_anchor": "sub-estonian"
+  },
+  {
+    "id": "small-estonian-4",
+    "title": "Term or title run onto the instruction",
+    "subject": "Estonian",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "est-2015-hl-iii-2"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "sub-estonian"
+  },
+  {
+    "id": "small-hungarian-1",
+    "title": "Scheme lead-in and A/B/C structure pushed into a grey note",
+    "subject": "Hungarian",
+    "categories": [
+      "S10",
+      "S14"
+    ],
+    "example_ids": [
+      "hun-2023-hl-i-6"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      },
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "sub-hungarian"
+  },
+  {
+    "id": "small-hungarian-2",
+    "title": "One long paragraph worth all 5 marks",
+    "subject": "Hungarian",
+    "categories": [
+      "S14",
+      "S15"
+    ],
+    "example_ids": [
+      "hun-2024-hl-i-5"
+    ],
+    "guidance": [
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      },
+      {
+        "category": "S15",
+        "rule": "Re-lift from the exact source, including continuation pages and alternatives. Mechanical truncation/label candidates require adjudication; do not force the detector to zero by deleting punctuation or legitimate headings. Wrong-question semantic contamination needs separate review."
+      }
+    ],
+    "review_anchor": "sub-hungarian"
+  },
+  {
+    "id": "small-hungarian-3",
+    "title": "Grey language-rule note under every answer",
+    "subject": "Hungarian",
+    "categories": [
+      "S10"
+    ],
+    "example_ids": [
+      "hun-2026-hl-i-1-b"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      }
+    ],
+    "review_anchor": "sub-hungarian"
+  },
+  {
+    "id": "small-hungarian-4",
+    "title": "Opinion placeholder shown as a scheme point",
+    "subject": "Hungarian",
+    "categories": [
+      "S14"
+    ],
+    "example_ids": [
+      "hun-2023-hl-i-6"
+    ],
+    "guidance": [
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "sub-hungarian"
+  },
+  {
+    "id": "small-latin-1",
+    "title": "Question ends with a dangling 'OR'",
+    "subject": "Latin",
+    "categories": [
+      "S5",
+      "S15"
+    ],
+    "example_ids": [
+      "lat-2023-ol-a-q3-iif"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      },
+      {
+        "category": "S15",
+        "rule": "Re-lift from the exact source, including continuation pages and alternatives. Mechanical truncation/label candidates require adjudication; do not force the detector to zero by deleting punctuation or legitimate headings. Wrong-question semantic contamination needs separate review."
+      }
+    ],
+    "review_anchor": "sub-latin"
+  },
+  {
+    "id": "small-latin-2",
+    "title": "Examiner slashes left in scheme text",
+    "subject": "Latin",
+    "categories": [
+      "S8"
+    ],
+    "example_ids": [
+      "lat-2024-hl-b-q1-iv"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      }
+    ],
+    "review_anchor": "sub-latin"
+  },
+  {
+    "id": "small-latin-3",
+    "title": "Short-note scheme lacks grouping and clear marks",
+    "subject": "Latin",
+    "categories": [
+      "S11"
+    ],
+    "example_ids": [
+      "lat-2024-hl-a-q3-iie"
+    ],
+    "guidance": [
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "sub-latin"
+  },
+  {
+    "id": "small-latin-4",
+    "title": "Scheme sentences chopped into fragments",
+    "subject": "Latin",
+    "categories": [
+      "S15"
+    ],
+    "example_ids": [
+      "lat-2023-ol-a-q3-iif"
+    ],
+    "guidance": [
+      {
+        "category": "S15",
+        "rule": "Re-lift from the exact source, including continuation pages and alternatives. Mechanical truncation/label candidates require adjudication; do not force the detector to zero by deleting punctuation or legitimate headings. Wrong-question semantic contamination needs separate review."
+      }
+    ],
+    "review_anchor": "sub-latin"
+  },
+  {
+    "id": "small-latvian-1",
+    "title": "Essay card has no marking content",
+    "subject": "Latvian",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "lv-2022-hl-ii-1"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "sub-latvian"
+  },
+  {
+    "id": "small-latvian-2",
+    "title": "Lettered sub-parts flattened into one run-on line",
+    "subject": "Latvian",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "lv-2010-hl-i-1",
+      "lv-2014-hl-i-1"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "sub-latvian"
+  },
+  {
+    "id": "small-latvian-3",
+    "title": "Repeated boilerplate note on every scheme point",
+    "subject": "Latvian",
+    "categories": [
+      "S10"
+    ],
+    "example_ids": [
+      "lv-2010-hl-i-1"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      }
+    ],
+    "review_anchor": "sub-latvian"
+  },
+  {
+    "id": "small-latvian-4",
+    "title": "Stray punctuation and inline numbering in scheme answers",
+    "subject": "Latvian",
+    "categories": [
+      "S8"
+    ],
+    "example_ids": [
+      "lv-2010-hl-i-1",
+      "lv-2014-hl-i-1"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      }
+    ],
+    "review_anchor": "sub-latvian"
+  },
+  {
+    "id": "small-lithuanian-1",
+    "title": "Multiple-choice options run into the question",
+    "subject": "Lithuanian",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "lt-2025-ol-a-1-c"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "sub-lithuanian"
+  },
+  {
+    "id": "small-lithuanian-2",
+    "title": "Orange underline starts and stops mid-sentence",
+    "subject": "Lithuanian",
+    "categories": [
+      "O4"
+    ],
+    "example_ids": [
+      "lt-2024-hl-a-1-c"
+    ],
+    "guidance": [],
+    "review_anchor": "sub-lithuanian"
+  },
+  {
+    "id": "small-lithuanian-3",
+    "title": "Slash-separated alternatives in the scheme",
+    "subject": "Lithuanian",
+    "categories": [
+      "S8"
+    ],
+    "example_ids": [
+      "lt-2026-hl-a-1-j"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      }
+    ],
+    "review_anchor": "sub-lithuanian"
+  },
+  {
+    "id": "small-lithuanian-4",
+    "title": "Part-mark rule hidden in a grey note",
+    "subject": "Lithuanian",
+    "categories": [
+      "S10",
+      "S11"
+    ],
+    "example_ids": [
+      "lt-2024-ol-a-2-g"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      },
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "sub-lithuanian"
+  },
+  {
+    "id": "small-mandarin-chinese-1",
+    "title": "List answer collapsed into one slash-joined line",
+    "subject": "Mandarin Chinese",
+    "categories": [
+      "S8"
+    ],
+    "example_ids": [
+      "man-2024-hl-a-2-c"
+    ],
+    "guidance": [
+      {
+        "category": "S8",
+        "rule": "Split only source-authorised answer units. Preserve alternatives within a unit, AND/OR logic, dependent position/reason pairs, unequal first/subsequent awards, caps and deductions. Never assign marks merely because text was split."
+      }
+    ],
+    "review_anchor": "sub-mandarin-chinese"
+  },
+  {
+    "id": "small-mandarin-chinese-2",
+    "title": "Three sub-questions run together and answers not labelled",
+    "subject": "Mandarin Chinese",
+    "categories": [
+      "S5",
+      "S11"
+    ],
+    "example_ids": [
+      "man-2023-hl-a-2-c"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      },
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "sub-mandarin-chinese"
+  },
+  {
+    "id": "small-mandarin-chinese-3",
+    "title": "Matching question cannot be read without the attachment",
+    "subject": "Mandarin Chinese",
+    "categories": [
+      "S4",
+      "S12"
+    ],
+    "example_ids": [
+      "man-2024-ol-a-1"
+    ],
+    "guidance": [
+      {
+        "category": "S4",
+        "rule": "Required context must be available on the card without opening the exam paper. Preserve underlining, emphasis, labels and earlier-part dependencies. English referent scans are incomplete and produce false positives."
+      },
+      {
+        "category": "S12",
+        "rule": "Source answer images belong in revealed answer content. Current-main already hides solution figures before reveal; historical placement does not prove answer leakage. Preserve every official method and relevant credit note."
+      }
+    ],
+    "review_anchor": "sub-mandarin-chinese"
+  },
+  {
+    "id": "small-mandarin-chinese-4",
+    "title": "Orange underline cuts off mid-phrase",
+    "subject": "Mandarin Chinese",
+    "categories": [
+      "O4"
+    ],
+    "example_ids": [
+      "man-2025-hl-a-4-c"
+    ],
+    "guidance": [],
+    "review_anchor": "sub-mandarin-chinese"
+  },
+  {
+    "id": "small-modern-greek-1",
+    "title": "Comprehension scheme is one block paragraph with one tick",
+    "subject": "Modern Greek",
+    "categories": [
+      "S14"
+    ],
+    "example_ids": [
+      "mgr-2022-hl-1-4"
+    ],
+    "guidance": [
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "sub-modern-greek"
+  },
+  {
+    "id": "small-modern-greek-2",
+    "title": "Examiner leftovers and typing slips in scheme text",
+    "subject": "Modern Greek",
+    "categories": [
+      "S15"
+    ],
+    "example_ids": [
+      "mgr-2017-hl-1-5"
+    ],
+    "guidance": [
+      {
+        "category": "S15",
+        "rule": "Re-lift from the exact source, including continuation pages and alternatives. Mechanical truncation/label candidates require adjudication; do not force the detector to zero by deleting punctuation or legitimate headings. Wrong-question semantic contamination needs separate review."
+      }
+    ],
+    "review_anchor": "sub-modern-greek"
+  },
+  {
+    "id": "small-modern-greek-3",
+    "title": "Essay scheme is a sample sentence, not criteria",
+    "subject": "Modern Greek",
+    "categories": [
+      "S5",
+      "S14"
+    ],
+    "example_ids": [
+      "mgr-2013-hl-3-2"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      },
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "sub-modern-greek"
+  },
+  {
+    "id": "small-modern-greek-4",
+    "title": "Vocabulary answers not tied to their phrases",
+    "subject": "Modern Greek",
+    "categories": [
+      "S10"
+    ],
+    "example_ids": [
+      "mgr-2024-hl-1-1"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      }
+    ],
+    "review_anchor": "sub-modern-greek"
+  },
+  {
+    "id": "small-romanian-1",
+    "title": "Wall of small grey text in the commentary scheme",
+    "subject": "Romanian",
+    "categories": [
+      "S14"
+    ],
+    "example_ids": [
+      "ron-2012-hl-ii-1"
+    ],
+    "guidance": [
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "sub-romanian"
+  },
+  {
+    "id": "small-romanian-2",
+    "title": "Phrase to explain is buried in the instruction",
+    "subject": "Romanian",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "ron-2026-hl-i-1-c"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "sub-romanian"
+  },
+  {
+    "id": "small-romanian-3",
+    "title": "Mark pickers hard to relate to the percentages",
+    "subject": "Romanian",
+    "categories": [
+      "S11"
+    ],
+    "example_ids": [
+      "ron-2014-hl-iii-1"
+    ],
+    "guidance": [
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      }
+    ],
+    "review_anchor": "sub-romanian"
+  },
+  {
+    "id": "small-romanian-4",
+    "title": "Grey language note attached to the answer box",
+    "subject": "Romanian",
+    "categories": [
+      "S10"
+    ],
+    "example_ids": [
+      "ron-2022-hl-i-1-b"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      }
+    ],
+    "review_anchor": "sub-romanian"
+  },
+  {
+    "id": "small-slovenian-1",
+    "title": "Essay card with no criteria and a 0-40 grid",
+    "subject": "Slovenian",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "slv-2019-hl-iii-1"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "sub-slovenian"
+  },
+  {
+    "id": "small-slovenian-2",
+    "title": "Mismatched quotation marks around terms",
+    "subject": "Slovenian",
+    "categories": [
+      "S5"
+    ],
+    "example_ids": [
+      "slv-2018-hl-i-1"
+    ],
+    "guidance": [
+      {
+        "category": "S5",
+        "rule": "Preserve exact wording, options and meaningful formatting. Only fix extraction/layout against source. Do not drop OR, printed instructions or punctuation by broad cleanup regex. Decorative command highlighting is separate from source underlining."
+      }
+    ],
+    "review_anchor": "sub-slovenian"
+  },
+  {
+    "id": "small-slovenian-3",
+    "title": "Long grey note in the first scheme box",
+    "subject": "Slovenian",
+    "categories": [
+      "S10"
+    ],
+    "example_ids": [
+      "slv-2018-hl-i-1"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      }
+    ],
+    "review_anchor": "sub-slovenian"
+  },
+  {
+    "id": "small-slovenian-4",
+    "title": "Unscored card with a confusing marks badge",
+    "subject": "Slovenian",
+    "categories": [
+      "S11",
+      "S14"
+    ],
+    "example_ids": [
+      "slv-2019-hl-i-1-a"
+    ],
+    "guidance": [
+      {
+        "category": "S11",
+        "rule": "Exact source marks and tariff govern every control. Preserve alternative routes and full-answer awards. Explain lifted shorthand without rewriting official answers; keep compact mark chips. A shorthand selector is not a scoring-correctness audit."
+      },
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "sub-slovenian"
+  },
+  {
+    "id": "small-ukrainian-1",
+    "title": "Whole sample answer in one paragraph with one tick",
+    "subject": "Ukrainian",
+    "categories": [
+      "S14"
+    ],
+    "example_ids": [
+      "ukr-2025-hl-i-6"
+    ],
+    "guidance": [
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "sub-ukrainian"
+  },
+  {
+    "id": "small-ukrainian-2",
+    "title": "Essay card with no criteria and a 0-40 grid",
+    "subject": "Ukrainian",
+    "categories": [
+      "S13"
+    ],
+    "example_ids": [
+      "ukr-2026-hl-iii-2"
+    ],
+    "guidance": [
+      {
+        "category": "S13",
+        "rule": "Use only this question/part/year’s applicable scheme guidance and criteria. Never borrow or scale another essay’s rubric. If guidance is missing, flag verification rather than inventing marks or model answers. Generic-grid candidates do not prove no source guidance exists."
+      }
+    ],
+    "review_anchor": "sub-ukrainian"
+  },
+  {
+    "id": "small-ukrainian-3",
+    "title": "Long grey editorial note before the first point",
+    "subject": "Ukrainian",
+    "categories": [
+      "S10"
+    ],
+    "example_ids": [
+      "ukr-2025-hl-i-4",
+      "ukr-2025-hl-i-5"
+    ],
+    "guidance": [
+      {
+        "category": "S10",
+        "rule": "Classify note content before hiding it. Builder wording can contain indispensable accepted answers, exceptions or language penalties. Keep the source rule and remove only verified editorial packaging."
+      }
+    ],
+    "review_anchor": "sub-ukrainian"
+  },
+  {
+    "id": "small-ukrainian-4",
+    "title": "Very long phone scroll and no marks per point",
+    "subject": "Ukrainian",
+    "categories": [
+      "S14"
+    ],
+    "example_ids": [
+      "ukr-2025-hl-ii-1"
+    ],
+    "guidance": [
+      {
+        "category": "S14",
+        "rule": "Preserve official sample answers and their paragraph structure. Unpriced sample sentences are reading, not invented independently scored rows. Do not write bold summaries that replace official wording."
+      }
+    ],
+    "review_anchor": "sub-ukrainian"
+  }
+]

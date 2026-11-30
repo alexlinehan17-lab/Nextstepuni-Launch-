@@ -4128,10 +4128,34 @@ export const CARDS: SecCard[] = [
     id: "chem-2023-hl-q2-b-iii", topicId: "chem-2-4", conceptId: "ethyne-unsaturation-inference",
     section: "A", questionRef: "2023 HL Q2(b)(iii)",
     questionText: "What information do the results of these tests give about ethyne?",
+    practiceFocus: "Q2(b)(iii) only — 6 marks. Parts (i) and (ii) provide the context.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "unsaturated / multiple bond / undergoes addition reaction", marks: 6, contextNote: "The scheme adds: [Allow double/triple bond; allow oxidised.]", openList: true },
     ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "displayInline": true,
+          "label": "2023 HL Q2(b)(iii)",
+          "title": "Question and required context",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.13272404134336824,
+                            0.17695961995249407,
+                            0.920668033622352,
+                            0.27790973871733965
+                      ]
+                }
+          ],
+          "sourceFileid": "LC022ALP000EV.pdf",
+          "attribution": "© State Examinations Commission",
+          "presentationNote": "Original examination wording and required context. Enlarge to inspect the print."
+    },
   } as SecCard,
   {
     ...base, kind: "question",

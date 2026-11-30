@@ -22975,26 +22975,16 @@
   "questionRef": "2024 HL Section A Q1(c)",
   "questionText": "Kokių profesijų žmonės gyveno pasakotojos name? Parašykite dvi profesijas. (2 dalis)",
   "tariffModel": {
-   "kind": "fixed"
+   "kind": "questionTotal"
   },
   "totalMarks": 4,
   "rows": [
    {
     "id": "r-1",
-    "kind": "anyN",
-    "verbatim": "The answers the scheme accepts in full",
+    "kind": "point",
     "marks": null,
-    "contextNote": "The examination prints this question in Lithuanian and it is answered in LITHUANIAN. The scheme awards half marks for an answer given in the wrong language.",
-    "group": {
-     "claimMax": 2,
-     "perOption": 2,
-     "options": [
-      "Pilotas",
-      "Gestų kalbos mokytojas",
-      "Jogos mokytoja",
-      "Mechanikas"
-     ]
-    }
+    "verbatim": "Any two of: Pilotas / Gestų kalbos mokytojas / Jogos mokytoja / Mechanikas",
+    "contextNote": "4 marks for the complete response. Answers given in the wrong language e.g. answers in Irish/English when Lithuanian is required or answers in Lithuanian when Irish/English is required – award 50% of the marks. Excess material -1 mark."
    }
   ],
   "notes": "The scheme prints the tariff as '4 marks'; the paper prints this ask on page 5 of the question booklet. Paper/scheme wording agreement 1.00.",

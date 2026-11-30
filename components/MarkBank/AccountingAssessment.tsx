@@ -54,7 +54,7 @@ const AccountingAssessment: React.FC<{
       <section aria-label="Accounting assessment">
         <p style={{ fontWeight: 700, margin: '0 0 4px' }}>Claim each figure the scheme prices.</p>
         <p style={{ color: 'var(--mb-muted)', margin: '0 0 12px', fontSize: 13 }}>
-          The scheme\u2019s own lines with their marks, as printed; {claimed} of {card.totalMarks} marks claimed.
+          The scheme’s own lines with their marks, as printed; {claimed} of {card.totalMarks} marks claimed.
         </p>
         <div role="list" aria-label="Scheme rows">
           {rows.map(row => {
