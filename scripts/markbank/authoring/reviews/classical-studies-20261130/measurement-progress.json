@@ -1,0 +1,48 @@
+{
+  "at": "2026-11-30T12:54:16.840675+00:00",
+  "sittings": [
+    {
+      "sitting": "2026-hl",
+      "asks": 33,
+      "readerRows": 34,
+      "readerUniqueKeys": 34
+    },
+    {
+      "sitting": "2026-ol",
+      "asks": 41,
+      "readerRows": 45,
+      "readerUniqueKeys": 44
+    },
+    {
+      "sitting": "2025-hl",
+      "asks": 33,
+      "readerRows": 37,
+      "readerUniqueKeys": 37
+    },
+    {
+      "sitting": "2025-ol",
+      "asks": 49,
+      "readerRows": 43,
+      "readerUniqueKeys": 43
+    },
+    {
+      "sitting": "2024-hl",
+      "asks": 39,
+      "readerRows": 37,
+      "readerUniqueKeys": 37
+    }
+  ],
+  "asksCounted": 195,
+  "readerRows": 196,
+  "readerUniqueKeys": 195,
+  "sourcePdfHashesVerified": 15,
+  "newCardsAuthored": 0,
+  "availablePapersUnread": 28,
+  "reportingCorrection": {
+    "previousIncorrectTotal": 193,
+    "correctTotal": 195,
+    "individualReadingLedgersChanged": false,
+    "reason": "Progress prose added the fifth sitting incorrectly; 156 + 39 = 195."
+  },
+  "scope": "Sum and integrity of independent first-reader ledgers, not proof of application coverage or completed independent second review."
+}

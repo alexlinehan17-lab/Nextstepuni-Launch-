@@ -67,5 +67,9 @@ architectural targets and four temple/patron facts have separate printed
 marks; the two matching-table alternatives and three leadership prompts
 remain choices. Full source evidence and the exact count difference are in
 `2024-hl/`. Q14/Q16 each share 80 marks between two printed parts without
-an allocation. This brings measurement to five of 33 papers, 193 asks,
+an allocation. This brings measurement to five of 33 papers, 195 asks,
 zero new cards, with 28 papers still unread. Next: 2024 Ordinary.
+
+`measurement-progress.json` calculates the cumulative total from the saved
+ledgers. It records the correction of a progress-only arithmetic error:
+156 + 39 = 195; no individual paper ledger changed.
