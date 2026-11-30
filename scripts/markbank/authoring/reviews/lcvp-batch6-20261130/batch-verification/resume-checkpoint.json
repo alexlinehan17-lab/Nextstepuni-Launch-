@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:01:08.622007+00:00",
+  "updatedAt": "2026-11-30T12:11:52.022059+00:00",
   "status": "active",
   "russian": {
     "pullRequest": 434,
@@ -1446,7 +1446,7 @@
     "batch6": {
       "branch": "codex/lcvp-batch6-20261130",
       "base": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
-      "head": "0592e4084cf156c11f24e26f4bf4b6c42e0a43c6",
+      "head": "9b938558653d91e2c63d5e04c956b813cec90c85",
       "years": [
         2025,
         2026
@@ -1477,7 +1477,7 @@
           "checksPassed": 4362
         }
       ],
-      "next": "Continue next sitting, or open final two-sitting PR after 2026.",
+      "next": "Finish PR459 ready transition and coordinator handoff; begin Classical Studies source measurement while shared/release items remain tracked.",
       "currentSitting": null,
       "coveredSourceAsks": 525,
       "totalSourceAsks": 905,
@@ -1486,7 +1486,12 @@
       "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/459",
       "draft": true,
       "combinedSubmittedSourceAsks": 905,
-      "combinedOpenSourceAsks": 0
+      "combinedOpenSourceAsks": 0,
+      "testFiles": 34,
+      "checksPassed": 4503,
+      "typesAndBuildPassed": true,
+      "wholeSubjectR3Passed": false,
+      "wholeSubjectR3Failures": 12
     }
   },
   "review": "scripts/markbank/authoring/reviews/russian-resume-20261129/",
@@ -1550,16 +1555,7 @@
     "files": 582,
     "remoteVerified": true
   },
-  "activeChecks": [
-    {
-      "session": 4868,
-      "purpose": "LCVP final batch full tests/types/build"
-    },
-    {
-      "session": 25956,
-      "purpose": "Required actual R3 predicate check"
-    }
-  ],
+  "activeChecks": [],
   "previousGoalTurnClassification": "progress",
   "sourcePromptBrowser": {
     "scenariosPassed": 28,

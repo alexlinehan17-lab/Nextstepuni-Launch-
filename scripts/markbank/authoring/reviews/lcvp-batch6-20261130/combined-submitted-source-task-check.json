@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-30T12:08:45.073363+00:00",
+  "at": "2026-11-30T12:11:52.019154+00:00",
   "approvedCandidateComparison": {
     "candidateSha256": "8a081ca7dec242405589a5e489611ce92cbd1e9dcccc1d05e72341a29471eac0",
     "cardsCompared": 905,
@@ -542,7 +542,7 @@
   "scope": "Read-only combination of exact submitted runtime exports. Task fields only; not merged/live/answer/scoring/navigation/media completion.",
   "inputs": [
     {
-      "head": "0592e4084cf156c11f24e26f4bf4b6c42e0a43c6",
+      "head": "9b938558653d91e2c63d5e04c956b813cec90c85",
       "path": "scripts/markbank/authoring/reviews/lcvp-batch6-20261130/2025-main/checks-20261130T115446Z/runtime-before.json",
       "sha256": "dedb36beea538cb04ab93626d03886a6cec43d4e16e29a3b3d4217daf3f601a5"
     },
@@ -567,7 +567,7 @@
       "sha256": "7657c2c4375d55a54a43ddcaf25f0381251c286da1b42c65718d80c685e39a64"
     },
     {
-      "head": "0592e4084cf156c11f24e26f4bf4b6c42e0a43c6",
+      "head": "9b938558653d91e2c63d5e04c956b813cec90c85",
       "path": "scripts/markbank/authoring/reviews/lcvp-batch6-20261130/2026-main/checks-20261130T115708Z/runtime-after.json",
       "sha256": "1a1cc88b8b6e1d6f564d8a8f2ddab93346c5177544a58cc390988b26d4a4857d"
     },
