@@ -1,0 +1,12 @@
+
+> nextstepuni-app@0.0.0 test
+> vitest run test/markBankCoverage.test.ts test/mobileFeedbackDelivery.test.tsx test/paperIslandAuth.test.ts test/legalAgreements.test.ts test/signInFailure.test.ts test/classicalStudiesSourceCorrection.test.tsx
+
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130
+
+
+ Test Files  6 passed (6)
+      Tests  197 passed (197)
+   Start at  21:41:37
+   Duration  9.67s (transform 2.23s, setup 141ms, import 6.71s, tests 1.11s, environment 1.42s)

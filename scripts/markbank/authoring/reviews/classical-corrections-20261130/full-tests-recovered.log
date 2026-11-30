@@ -1,0 +1,125 @@
+
+> nextstepuni-app@0.0.0 test
+> vitest run --maxWorkers=1
+
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130
+
+Not implemented: Window's scrollTo() method
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: navigation to another Document
+Not implemented: navigation to another Document
+Not implemented: navigation to another Document
+ ❯ test/markBankCoverage.test.ts (167 tests | 1 failed) 581ms
+     × classical-studies deck content matches its measured baseline 3ms
+Not implemented: Window's focus() method
+ ❯ test/mobileFeedbackDelivery.test.tsx (0 test)
+held: 2
+held: 2
+held: 3
+Not implemented: Window's scrollTo() method
+Not implemented: Window's scrollTo() method
+Not implemented: Window's scrollTo() method
+Not implemented: Window's scrollTo() method
+Not implemented: Window's scrollTo() method
+Not implemented: Window's scrollTo() method
+Not implemented: Window's scrollTo() method
+ ❯ test/paperIslandAuth.test.ts (0 test)
+ ❯ test/legalAgreements.test.ts (0 test)
+ ❯ test/signInFailure.test.ts (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 4 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/legalAgreements.test.ts [ test/legalAgreements.test.ts ]
+Error: Failed to resolve import "firebase-functions/v2/https" from "functions/src/legalAgreements.ts". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/functions/src/legalAgreements.ts:1:57
+  1  |  import { HttpsError, onCall } from "firebase-functions/v2/https";
+     |                                      ^
+  2  |  import { FieldValue, getFirestore } from "firebase-admin/firestore";
+  3  |  import { CALLABLE_OPTIONS, assertUnrevokedAuth, isVerifiedAdminToken } from "./security";
+ ❯ TransformPluginContext._formatLog ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/chunks/dep-3O3b9SCF.js:42846:41
+ ❯ TransformPluginContext.error ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/chunks/dep-3O3b9SCF.js:42843:16
+ ❯ normalizeUrl ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/chunks/dep-3O3b9SCF.js:40820:23
+ ❯ ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/chunks/dep-3O3b9SCF.js:40939:37
+ ❯ TransformPluginContext.transform ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/chunks/dep-3O3b9SCF.js:40866:7
+ ❯ EnvironmentPluginContainer.transform ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/chunks/dep-3O3b9SCF.js:42641:18
+ ❯ loadAndTransform ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/chunks/dep-3O3b9SCF.js:36053:27
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+
+ FAIL  test/mobileFeedbackDelivery.test.tsx [ test/mobileFeedbackDelivery.test.tsx ]
+Error: Cannot find module 'firebase-admin'
+Require stack:
+- /Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/functions/package.json
+ ❯ test/mobileFeedbackDelivery.test.tsx:17:40
+     15|   const { dirname, resolve } = await import('node:path');
+     16|   const require = createRequire(resolve(process.cwd(), 'functions/pack…
+     17|   const root = resolve(dirname(require.resolve('firebase-admin')), '..…
+       |                                        ^
+     18|   return resolve(root, require(resolve(root, 'package.json')).exports[…
+     19| });
+ ❯ test/mobileFeedbackDelivery.test.tsx:13:23
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/5]⎯
+
+ FAIL  test/paperIslandAuth.test.ts [ test/paperIslandAuth.test.ts ]
+Error: Cannot find module 'firebase-admin'
+Require stack:
+- /Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/functions/package.json
+ ❯ test/paperIslandAuth.test.ts:10:45
+      8|   const { dirname, resolve } = await import('node:path');
+      9|   const require = createRequire(resolve(process.cwd(), 'functions/pack…
+     10|   const adminRoot = resolve(dirname(require.resolve('firebase-admin'))…
+       |                                             ^
+     11|   const admin = require(resolve(adminRoot, 'package.json'));
+     12|   return {
+ ❯ test/paperIslandAuth.test.ts:1:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/5]⎯
+
+ FAIL  test/signInFailure.test.ts [ test/signInFailure.test.ts ]
+Error: Failed to resolve import "firebase-functions/v2/https" from "functions/src/signInDiagnostics.ts". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/functions/src/signInDiagnostics.ts:17:23
+  14 |   * log line. No free text, no email, no account id, no Firestore write.
+  15 |   */
+  16 |  import { onCall } from "firebase-functions/v2/https";
+     |                          ^
+  17 |  import { logger } from "firebase-functions/v2";
+  18 |  import { CALLABLE_OPTIONS } from "./security";
+ ❯ TransformPluginContext._formatLog ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/chunks/dep-3O3b9SCF.js:42846:41
+ ❯ TransformPluginContext.error ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/chunks/dep-3O3b9SCF.js:42843:16
+ ❯ normalizeUrl ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/chunks/dep-3O3b9SCF.js:40820:23
+ ❯ ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/chunks/dep-3O3b9SCF.js:40939:37
+ ❯ TransformPluginContext.transform ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/chunks/dep-3O3b9SCF.js:40866:7
+ ❯ EnvironmentPluginContainer.transform ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/chunks/dep-3O3b9SCF.js:42641:18
+ ❯ loadAndTransform ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/vite/dist/node/chunks/dep-3O3b9SCF.js:36053:27
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/5]⎯
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/markBankCoverage.test.ts > Mark Bank paper-coverage ratchet > classical-studies deck content matches its measured baseline
+AssertionError: classical-studies: deck content changed since coverage was measured — python3 scripts/markbank/authoring/reconcile.py --all --baseline write: expected 'cb16196bdea4645b' to be '5329cf932e3d9e7c' // Object.is equality
+
+Expected: "5329cf932e3d9e7c"
+Received: "cb16196bdea4645b"
+
+ ❯ test/markBankCoverage.test.ts:388:7
+    386|       `${subject}: deck content changed since coverage was measured — …
+    387|       `python3 scripts/markbank/authoring/reconcile.py --all --baselin…
+    388|     ).toBe((baseline[subject] as { contentHash?: string }).contentHash…
+       |       ^
+    389|   });
+    390| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/5]⎯
+
+
+ Test Files  5 failed | 663 passed (668)
+      Tests  1 failed | 12448 passed | 6 skipped (12455)
+   Start at  21:18:54
+   Duration  879.65s (transform 30.48s, setup 10.90s, import 317.16s, tests 384.90s, environment 133.49s)

@@ -43,14 +43,31 @@ bash /Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/heav
 The source-correction regression tests exercise the real session: reveal,
 one answer, 0/4 or 4/4 scoring, and no credit for a restored obsolete r-2 claim.
 The required preservation, curriculum and deck tests plus Classical topic tests
-passed: five files, 270 tests. No preservation or coverage baseline changed.
-Lint and type checking also passed. The full production build failed with
-`ENOSPC` while copying existing public images; its partial output was removed.
-The full-suite attempt reported widespread collection failures during disk
-exhaustion and was interrupted, not passed. Native Safari confirmed reveal
-and 4/4 selection through accessibility controls. Visual sign-off remains open:
-the local preview could not serve the shared symlinked PDF worker. These
-limitations are recorded in the integrity report and retained logs.
+passed: five files, 270 tests. Lint and application type checking also passed.
+After recovering disk space, the full production build passed. The subsequent
+full suite completed with 663 passing files, 12,448 passing tests and six skips;
+its five failing files had one stale Classical content-fingerprint assertion
+and four collection failures caused by missing local Functions dependencies.
+After installing the locked dependencies and acknowledging the reviewed content
+change, all five failed files plus the correction regression passed: six files,
+197 tests. See [recovery-tests.log](recovery-tests.log). The full-suite run is
+retained as a failed run, not relabelled as green.
+
+The preservation baseline, every coverage measurement and every other subject
+remain unchanged. Only Classical's content fingerprint changed, from
+`5329cf932e3d9e7c` to `cb16196bdea4645b`, after verifying all 516 IDs/references
+and the unchanged 515 other cards. [content-fingerprint.json](content-fingerprint.json)
+records that scoped change. The old paper scope and coverage counts have not
+been remeasured and are not evidence of whole-subject completeness.
+
+Native Safari confirmed one four-mark answer row and a 4/4 selection through
+accessibility controls. With a temporary local Vite allow-list configuration,
+the page-12 source reader cleared its loading state without the earlier worker
+error. Visual sign-off remains open: native captures showed the header/footer
+but omitted the main card and source modal. No visual acceptance is claimed.
+The owned tab and preview server were closed. The integrity report retains
+these limitations and the earlier disk-exhaustion failures alongside the
+successful recovery logs.
 
 This is one proposed live-card correction, not subject completion. The broader
 source review, other card issues, missing 2011 Ordinary scheme and uncarded

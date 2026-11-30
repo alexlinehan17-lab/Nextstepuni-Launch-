@@ -34,20 +34,66 @@
   "lint": "passed",
   "typecheck": "passed",
   "productionBuild": {
-    "status": "failed",
-    "reason": "ENOSPC while copying public/exam-figures into dist",
-    "partialOutputRemoved": true
+    "status": "passed",
+    "log": "build-recovered.log",
+    "durationSeconds": 86,
+    "modules": 11277,
+    "ownedDistRemovedAfterSuccess": true
   },
   "fullTestSuite": {
-    "status": "interrupted after widespread collection failures during disk exhaustion",
-    "exitCode": 130,
-    "passed": false
+    "status": "completed; all five failing files subsequently pass in recovery run",
+    "filesPassed": 663,
+    "filesFailed": 5,
+    "testsPassed": 12448,
+    "testsFailed": 1,
+    "testsSkipped": 6,
+    "durationSeconds": 879.65,
+    "log": "full-tests-recovered.log",
+    "failures": [
+      "Classical content fingerprint changed by the reviewed correction",
+      "Four test files could not import missing local functions dependencies"
+    ],
+    "fullRunPassed": false
   },
   "browser": {
-    "nativeSafari": "reveal and 4/4 selection confirmed in accessibility state",
+    "nativeSafari": "reveal showed exactly one 4-mark alternative row; selection claimed 4 of 4",
     "visualSignoff": false,
-    "originalExtractReader": "page 12 binding confirmed; local Vite rejected symlinked pdf.worker.mjs outside serve allow list",
+    "originalExtractReader": "page 12 binding confirmed; loading state cleared without the earlier worker error after temporary Vite allow-list configuration; rendered page not visually verified",
+    "screenshotLimitation": "header/footer visible but the main card and source modal were absent in native Safari captures; no visual acceptance claimed",
+    "previewConfiguration": "temporary /tmp configuration only, allowing the repo and shared pdfjs-dist; no app configuration change",
     "ownedTabClosed": true,
     "ownedPreviewStopped": true
-  }
+  },
+  "priorEnvironmentFailures": {
+    "productionBuild": {
+      "status": "failed",
+      "reason": "ENOSPC while copying public/exam-figures into dist",
+      "partialOutputRemoved": true
+    },
+    "fullTestSuite": {
+      "status": "interrupted after widespread collection failures during disk exhaustion",
+      "exitCode": 130,
+      "passed": false
+    },
+    "browser": {
+      "nativeSafari": "reveal and 4/4 selection confirmed in accessibility state",
+      "visualSignoff": false,
+      "originalExtractReader": "page 12 binding confirmed; local Vite rejected symlinked pdf.worker.mjs outside serve allow list",
+      "ownedTabClosed": true,
+      "ownedPreviewStopped": true
+    }
+  },
+  "recoveryTests": {
+    "status": "passed",
+    "files": 6,
+    "tests": 197,
+    "log": "recovery-tests.log",
+    "includesEveryFailedFile": true,
+    "includesCorrectionRegression": true,
+    "changesBeforeRerun": [
+      "Only Classical contentHash refreshed; no coverage measurements changed",
+      "Installed functions dependencies from the existing package lock using an isolated npm cache after the shared cache returned EACCES"
+    ]
+  },
+  "contentFingerprint": "content-fingerprint.json"
 }

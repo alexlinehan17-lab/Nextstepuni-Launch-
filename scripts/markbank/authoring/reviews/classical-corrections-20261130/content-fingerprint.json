@@ -1,0 +1,23 @@
+{
+  "oldContentHash": "5329cf932e3d9e7c",
+  "reviewedContentHash": "cb16196bdea4645b",
+  "refsHashUnchanged": true,
+  "preservationBaselineUnchanged": true,
+  "coverageMeasurementsToPreserve": {
+    "cards": 516,
+    "coveragePct": 100.0,
+    "covered": 525,
+    "excluded": 115,
+    "leaves": 640,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 20,
+      "hash": "c9ca46e8bf1480bc"
+    },
+    "refsHash": "d22e9502e212efb6"
+  },
+  "reason": "Source-verified one-card correction; all 516 IDs and references retained, other515 card objects unchanged. Only the content fingerprint is proposed for refresh; no coverage measurement or paper scope is changed.",
+  "status": "applied after one-card preservation verification; existing coverage measurements retained, not remeasured",
+  "notACompletenessClaim": true
+}
