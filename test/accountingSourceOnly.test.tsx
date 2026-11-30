@@ -30,14 +30,14 @@ describe('Accounting original-source fallback', () => {
     const originalScope = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
     expect(originalScope).toHaveLength(130);
     const repaired = reconstructed.map(item => item.cardId);
-    expect(repaired).toHaveLength(11);
+    expect(repaired).toHaveLength(12);
     const remainingOriginal = originalScope.filter(id => !repaired.includes(id));
-    expect(remainingOriginal).toHaveLength(119);
+    expect(remainingOriginal).toHaveLength(118);
     const reviewedAdditional = additionalSourceReviews.cards.map(card => card.cardId);
     expect(reviewedAdditional).toHaveLength(17);
     expect(reviewedAdditional.some(id => originalScope.includes(id))).toBe(false);
     const expected = [...remainingOriginal, ...reviewedAdditional].sort();
-    expect(expected).toHaveLength(136);
+    expect(expected).toHaveLength(135);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
     expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
@@ -107,6 +107,40 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1.5 of 4 marks claimed/)).toBeInTheDocument();
     fireEvent.click(loan);
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
+  });
+
+  it('restores complete 2017 explanations without creating item tariffs', () => {
+    const cases = [
+      ['hl-q2(b)', 'A Financial Reporting Standard', 'additional loan finance.', 8],
+      ['hl-q3(b)', 'Factors that influence the price of property', 'credit from financial institutions.', 8],
+      ['hl-q5(c)', 'To assess pension security.', 'the revenue, competitors, directors.', 10],
+      ['hl-q6(e)', 'or €150,000 from shares and €75,000 from investments', 'higher future profits.', 10],
+      ['hl-q9(e)', 'Adverse variances can be investigated', 'it does not happen again.', 6],
+      ['ol-q7(e)', 'expenses due/prepaid', 'the receipts and payments account.', 8],
+    ] as const;
+    for (const [part, middle, end, marks] of cases) {
+      const card = byId(`acc-2017-${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows).toHaveLength(1);
+      expect(card.rubric.rows![0].text).toContain(middle);
+      expect(card.rubric.rows![0].text.endsWith(end)).toBe(true);
+      expect(card.rubric.rows![0].text).not.toContain('Workings');
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(card.rubric.rows![0].marks).toBe(marks);
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    }
+  });
+
+  it('keeps eight complete 2017 loan-assessment blocks at their printed prices', () => {
+    const card = byId('acc-2017-hl-q5(b)');
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(card.rubric.rows!.map(row => row.marks)).toEqual([7, 6, 6, 6, 5, 5, 3, 2]);
+    const endings = ['on the loan.', 'interest of €18,000.', '8.1 times in 2016.',
+      'security for the new loan is adequate.', 'more easily repaid.', 'good health.',
+      'repay and service the loan.', 'should grant the loan.'];
+    card.rubric.rows!.forEach((row, i) => expect(row.text.endsWith(endings[i])).toBe(true));
+    expect(card.rubric.rows!.map(row => row.text).join(' ')).not.toContain('As an employee');
+    expect(rubricMarks(card, { [accountingRowScoreId('r2')]: 1, [accountingRowScoreId('r8')]: 1 })).toBe(8);
   });
 
   it('restores all 2016 Higher explanations at their whole-task boundaries', () => {

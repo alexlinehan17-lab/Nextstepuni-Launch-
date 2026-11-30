@@ -12,7 +12,7 @@
     {
       "id": "accounting",
       "status": "active",
-      "next": "Forty-one original Accounting boundary candidates are source reviewed; continue the remaining 84. Seventeen additional tasks are complete. Review new whole-source answers and six complete priced multi-block answers in the agreed design."
+      "next": "Forty-eight original Accounting boundary candidates are source reviewed; continue the remaining 77, starting with 2018. Seventeen additional tasks are complete. Review new whole-source answers and seven complete priced multi-block answers in the agreed design."
     },
     {
       "id": "original-issues",
@@ -78,6 +78,6 @@
       "next": "Reconcile branch integrations for coordinator review, run appropriate final checks and publish accurate final evidence. No main merge or production app deployment by Codex."
     }
   ],
-  "visualBlocker": null,
+  "visualBlocker": "2026-11-30 19:45 UTC: browser host unavailable and Chrome returns cgWindowNotFound. Source and component work continues; no new visual success is claimed.",
   "issueLedger": "issue-resolution-ledger.json"
 }

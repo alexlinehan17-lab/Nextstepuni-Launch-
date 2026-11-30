@@ -16,7 +16,7 @@
     "lt-2024-hl-a-1-c",
     "maths-2026-hl-p2-q1-a"
   ],
-  "status": "persistent_goal_active_accounting_2016_hl_verified_full_audit_open",
+  "status": "persistent_goal_active_accounting_2017_verified_full_audit_open",
   "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
   "categories": [
     {
@@ -187,20 +187,20 @@
   "directClaims": "direct-claim-card-ids.json",
   "accountingDiscovery": {
     "cards": 125,
-    "sourceVerifiedAndFixed": 41,
-    "pendingBoundaryReview": 84,
+    "sourceVerifiedAndFixed": 48,
+    "pendingBoundaryReview": 77,
     "file": "accounting-restored.json",
-    "sourceOnlyFallbackCards": 136,
+    "sourceOnlyFallbackCards": 135,
     "additionalWrongTaskCards": 8,
     "fallbackFile": "accounting-source-only.json",
     "additionalSourceEvidence": "accounting-additional-mismatches.json",
-    "boundaryReviewMeaning": "The frozen 125 incomplete-extract candidates now contain 41 reviewed boundaries and 84 pending. Five of eight additional wrong-task cards have reconstructed priced rows; three retain manual assessment. Six completed multi-block answers now use their explicit printed prices. Fifty-two reviewed whole-task allocations retain manual marking, including seventeen additional completed answers outside the original discovery.",
+    "boundaryReviewMeaning": "The frozen 125 incomplete-extract candidates now contain 48 reviewed boundaries and 77 pending. Five of eight additional wrong-task cards have reconstructed priced rows; three retain manual assessment. Seven completed multi-block answers now use their explicit printed prices. Fifty-eight reviewed whole-task allocations retain manual marking, including seventeen additional completed answers outside the original discovery.",
     "sourceReconstructedWrongTaskCards": 5,
     "remainingWrongTaskCards": 3,
     "reconstructionFile": "accounting-confirmed.json",
-    "sourceReviewedRetainedManualCards": 52,
+    "sourceReviewedRetainedManualCards": 58,
     "retainedSourceEvidence": "accounting-retained-source.json",
-    "sourceCompletedPricedBlockCards": 6,
+    "sourceCompletedPricedBlockCards": 7,
     "additionalCompletedWholeTaskCards": 17,
     "additionalCompletedWholeTaskEvidence": "accounting-additional-source-reviews.json"
   },
@@ -213,7 +213,7 @@
     "changedTypeScriptLint": "passed_no_warnings",
     "generatorReproduction": "passed_zero_differences",
     "requiredPreservationChecks": "passed_baseline_unchanged",
-    "remoteCI": "All three GitHub workflows passed for b3f36ddd (including Verify run 46487882525). Browser review also passed for 20b7e000; newer heads need their own results.",
+    "remoteCI": "All three GitHub workflows passed for 20b7e000 (Verify run 46490646397). Browser review passed through 121f1621. Newer heads need their own results.",
     "accountingFallback": {
       "files": 9,
       "passed": 345,
@@ -415,6 +415,20 @@
       "testTypecheck": "passed",
       "changedFileLint": "passed_no_warnings",
       "visualReview": "Exact bound original question and solution regions independently rendered and visually read. Actual phone/laptop themes, reader zoom and vector glyph rendering remain open."
+    },
+    "accounting2017BoundaryReview": {
+      "cards": 7,
+      "originalBoundaryReviewsCompleted": 48,
+      "remainingBoundaryReviews": 77,
+      "sourceRegeneration": "passed; exactly seven reviewed row records changed",
+      "tests": 480,
+      "testFiles": 7,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 135,
+      "reviewedManualAssessments": 58,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "visualReview": "Original papers and marking schemes visually reviewed at recorded pages. Eight loan-advice blocks retain 7/6/6/6/5/5/3/2 marks and existing identities. New agreed-frame answer-screen checks remain open."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",

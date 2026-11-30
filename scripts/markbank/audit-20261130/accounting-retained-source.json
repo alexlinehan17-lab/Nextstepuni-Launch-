@@ -884,6 +884,111 @@
       "observation": "Restore all five reasons and the complete European Union/directives explanation through the fourth-directive example. Twelve marks price the whole response with no subpart prices; remove the false inferred flag.",
       "totalMarks": 12,
       "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2017-hl-q2(b)",
+      "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+      "sourceSha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+      "paperSource": "paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+      "paperSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "paperPages": [
+        4,
+        5
+      ],
+      "reviewedPages": [
+        7
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete solvency and Financial Reporting Standard definitions and all four implications of reduced gearing. Stop before Workings. Eight marks price the whole response; remove the false inferred flag.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2017-hl-q3(b)",
+      "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+      "sourceSha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+      "paperSource": "paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+      "paperSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four reasons for revaluation and all five property-price factors. Eight marks price the whole response; remove the false inferred flag.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2017-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+      "sourceSha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+      "paperSource": "paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+      "paperSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "paperPages": [
+        8,
+        9
+      ],
+      "reviewedPages": [
+        12
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all five employee-interest reasons and all six examples for the two other users requested. Ten marks price the whole response without individual item prices.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2017-hl-q6(e)",
+      "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+      "sourceSha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+      "paperSource": "paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+      "paperSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "paperPages": [
+        10,
+        11
+      ],
+      "reviewedPages": [
+        15
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full equipment-funding advice through the resulting higher future profits. Both alternative investment/share funding routes remain. Stop before Workings; ten marks price the complete answer.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2017-hl-q9(e)",
+      "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+      "sourceSha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+      "paperSource": "paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+      "paperSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "paperPages": [
+        15
+      ],
+      "reviewedPages": [
+        21
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four budgeting reasons, including investigation and correction of adverse variances. Keep the explicit six-mark whole-task allocation without invented item tariffs.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2017-ol-q7(e)",
+      "source": "paper-trail-corpus/markingschemes/2017/LC032GLP000EV.pdf",
+      "sourceSha256": "b889d3c056fc38cce9b3ce76a83e4f24773ff2ef3316ce57ed3d461d22fdd473",
+      "paperSource": "paper-trail-corpus/exampapers/2017/LC032GLP000EV.pdf",
+      "paperSha256": "90dc9f095c047ef126eacaa52cb0affbb90e44052437e4db9c021f126aa2152a",
+      "paperPages": [
+        12
+      ],
+      "reviewedPages": [
+        13
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore both complete differences between the cash balance and income/expenditure balance, including expenses due/prepaid. The complete setup and requested part are on paper page 12. Eight marks price the whole explanation.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
     }
   ]
 }

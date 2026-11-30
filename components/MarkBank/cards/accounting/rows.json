@@ -28980,15 +28980,14 @@
    ]
   },
   "acc-2017-hl-q2(b)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(b) (i) Solvency is the ability of the company to pay all its debts as they fall due for payment (long term). A firm is solvent if total assets are greater than total external liabilities. (ii) A Financial Reporting Standard is a rule that must be applied to all financial statements in order to give a true and fair view of the company’s financial position. It sets out best practice in accounting t",
+     "text": "(i) Solvency is the ability of the company to pay all its debts as they fall due for payment (long term). A firm is solvent if total assets are greater than total external liabilities. (ii) A Financial Reporting Standard is a rule that must be applied to all financial statements in order to give a true and fair view of the company’s financial position. It sets out best practice in accounting that allows accounts to be compared from year to year and from company to company. (iii) Implications of reduced gearing. 1. Low interest repayments increase the amount of profits available for investment elsewhere in the business. 2. Shareholders are more likely to get a dividend when gearing is low. 3. The business has greater financial stability as it is less affected by rises in interest rates. 4. The business should find it easier to raise additional loan finance.",
      "marks": 8,
      "page": 7,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -29297,15 +29296,14 @@
    ]
   },
   "acc-2017-hl-q3(b)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(b) (i) Importance of revaluation: 1. The accounts will show fixed assets at their true market value and thereby show a true and fair view of the financial position of the company. 2. It provides useful information to users of the accounts (lenders, takeover bidders etc.). 3. It enables ratios to be calculated more accurately (e.g. ROCE). 4. Depreciation will not be understated and therefore profi",
+     "text": "(i) Importance of revaluation: 1. The accounts will show fixed assets at their true market value and thereby show a true and fair view of the financial position of the company. 2. It provides useful information to users of the accounts (lenders, takeover bidders etc.). 3. It enables ratios to be calculated more accurately (e.g. ROCE). 4. Depreciation will not be understated and therefore profits will not be overstated. (ii) Factors that influence the price of property on the market: 1. The use of the land – zoning, commercial or private. 2. New investments and projects nearby – for example a new Luas line. 3. Overall state of the property market – boom, recession. 4. Tax rates/breaks etc. to encouragement development. 5. The overall levels of supply and demand and the availability of credit from financial institutions.",
      "marks": 8,
      "page": 9,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -29687,68 +29685,75 @@
    ]
   },
   "acc-2017-hl-q5(b)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
      "text": "Profitability The company is profitable. The return on capital employed has improved from 12% in 2015 to 14.79% in 2016. This is well above the return from risk free investments of 2% and the company’s present cost of borrowing of 8%. It is also well above the 6% interest being charged on the loan.",
      "marks": 7,
-     "page": 11
+     "page": 11,
+     "block": true
     },
     {
      "id": "r2",
-     "text": "Liquidity",
+     "text": "Liquidity The company is liquid. The acid test ratio has improved from 0.8:1 in 2015 to 1.11:1 in 2016. It has €1.11 in liquid assets to cover each €1 owed in the short term. There should be no difficulty paying short term debts as they fall due. If the loan is granted the company should be able to pay the interest of €18,000.",
      "marks": 6,
-     "page": 11
+     "page": 11,
+     "block": true
     },
     {
      "id": "r3",
-     "text": "Gearing",
+     "text": "Gearing The company is lowly geared. The gearing position has improved from 45% in 2015 to 39.82% in 2016 (or if using the debt/equity ratio it has disimproved from 45% to 66.16%). If the €300,000 loan is granted, the gearing will worsen to 55.13% (122.87%). This means the business will become highly geared. The business will be financed, on a long‐term basis, more by debt than by equity. The interest cover has improved from 6 times in 2015 to 8.1 times in 2016.",
      "marks": 6,
-     "page": 12
+     "page": 12,
+     "block": true
     },
     {
      "id": "r4",
-     "text": "Security The total value of fixed assets at cost is €830,000/€580,000/€680,000. The lender should question the depreciation policy of the company, to ascertain the real value of the fixed assets. The investments",
+     "text": "Security The total value of fixed assets at cost is €830,000/€580,000/€680,000. The lender should question the depreciation policy of the company, to ascertain the real value of the fixed assets. The investments cost €100,000 but now have a market value of €120,000. There is already €200,000 of the fixed assets committed to securing the existing debenture. The value of tangible fixed assets is €580,000 leaving €380,000 as security against the new loan. The security for the new loan is adequate.",
      "marks": 6,
-     "page": 12
+     "page": 12,
+     "block": true
     },
     {
      "id": "r5",
-     "text": "Dividend Policy",
+     "text": "Dividend Policy The dividend cover has improved from 2.25 times in 2015 to 2.51 times in 2016. This indicates that sufficient profits are being retained while shareholders are receiving a reasonable dividend. This high retention of profits will ensure that the new loan is more easily repaid.",
      "marks": 5,
-     "page": 12
+     "page": 12,
+     "block": true
     },
     {
      "id": "r6",
-     "text": "Sector JB plc is a health food manufacturer. This is currently a growth industry. People are more health conscious and are more careful about what they eat. Many people take a variety of supplements as part of their diet. Future prospects are good as our population starts to age. There are a few notes of caution. Health foods tend to be ‘faddy’ by nature. What is fashionable now can go out of fash",
+     "text": "Sector JB plc is a health food manufacturer. This is currently a growth industry. People are more health conscious and are more careful about what they eat. Many people take a variety of supplements as part of their diet. Future prospects are good as our population starts to age. There are a few notes of caution. Health foods tend to be ‘faddy’ by nature. What is fashionable now can go out of fashion very quickly. There is also a view that taking enough exercise and avoiding processed food is the best way to good health.",
      "marks": 5,
-     "page": 12
+     "page": 12,
+     "block": true
     },
     {
      "id": "r7",
      "text": "Purpose of the loan The loan is required for the modernisation of the manufacturing facility. This is specific and is for a productive purpose which will help to reduce the unit cost of production and make the company more competitive. The extra production will generate more income to repay and service the loan.",
      "marks": 3,
-     "page": 12
+     "page": 12,
+     "block": true
     },
     {
      "id": "r8",
      "text": "Conclusion – Yes the bank manager should grant the loan.",
      "marks": 2,
-     "page": 12
+     "page": 12,
+     "block": true
     }
    ]
   },
   "acc-2017-hl-q5(c)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(c) As an employee I would be interested in the financial information for the following reasons: To assess job security. To see if shareholder dividends are increasing which could be used as a negotiation strategy. To see if the company can continue to pay existing wage rates or can it afford a pay rise. To see if the company plans to expand and thereby assess the prospects for promotion. To asses",
+     "text": "As an employee I would be interested in the financial information for the following reasons: To assess job security. To see if shareholder dividends are increasing which could be used as a negotiation strategy. To see if the company can continue to pay existing wage rates or can it afford a pay rise. To see if the company plans to expand and thereby assess the prospects for promotion. To assess pension security. Identify two other users of financial information: Lending institutions, trade creditors, shareholders, the revenue, competitors, directors.",
      "marks": 10,
      "page": 12,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -30165,15 +30170,14 @@
    ]
   },
   "acc-2017-hl-q6(e)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(e) Fitpro Ltd can afford the new gym equipment. It can finance the cost of €225,000 by selling the investments and receive €90,000 cash and issuing extra ordinary shares and collect €135,000 in cash (or €150,000 from shares and €75,000 from investments). It has just repaid a loan including interest of €63,000 and spent a net €152,000 on fixed assets both of which are of a non‐ recurring nature. T",
+     "text": "Fitpro Ltd can afford the new gym equipment. It can finance the cost of €225,000 by selling the investments and receive €90,000 cash and issuing extra ordinary shares and collect €135,000 in cash (or €150,000 from shares and €75,000 from investments). It has just repaid a loan including interest of €63,000 and spent a net €152,000 on fixed assets both of which are of a non‐ recurring nature. The company made a profit this year of €117,040 and has cash in the bank of €2,240. The company has no need to borrow to fund the project which will eliminate interest payments and result in higher future profits.",
      "marks": 10,
      "page": 15,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -31101,15 +31105,14 @@
    ]
   },
   "acc-2017-hl-q9(e)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(e) The importance of budgeting: 1. Budgeting is part of the planning process. It is a financial road map for a business. 2. Budgeting helps define areas of responsibility for staff and motivates staff to achieve targets, improves communication and builds teamwork. 3. The resources of the organisation are used as efficiently as possible and it can adapt quickly to changing circumstances. 4. Budget",
+     "text": "The importance of budgeting: 1. Budgeting is part of the planning process. It is a financial road map for a business. 2. Budgeting helps define areas of responsibility for staff and motivates staff to achieve targets, improves communication and builds teamwork. 3. The resources of the organisation are used as efficiently as possible and it can adapt quickly to changing circumstances. 4. Budgeted figures can be compared with actual performance. Adverse variances can be investigated and action taken to ensure it does not happen again.",
      "marks": 6,
      "page": 21,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -32610,15 +32613,14 @@
    ]
   },
   "acc-2017-ol-q7(e)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(e) • The closing balance in the receipts and payments account is the amount of money the club has at the end of the year, while the balance in the income and expenditure a/c is the profit or loss for the year. • The balance can be different because expenses due/prepaid are included in the income/expenditure account even though they are not yet paid and therefore not in the receipts and payments a",
+     "text": "• The closing balance in the receipts and payments account is the amount of money the club has at the end of the year, while the balance in the income and expenditure a/c is the profit or loss for the year. • The balance can be different because expenses due/prepaid are included in the income/expenditure account even though they are not yet paid and therefore not in the receipts and payments account.",
      "marks": 8,
      "page": 13,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
