@@ -257,3 +257,26 @@ Current measurement: **1,375 asks from eighteen of 33 available papers**, **zero
 new cards**, **15 unread**. All 54 complete-reading source PDF hashes and question
 totals pass. All seventeen earlier ledgers and application/shared-reader bytes
 are unchanged. Next: 2017 Ordinary, then remaining readings before authoring.
+
+## 2017 Ordinary source reading
+
+`2017-ol/` records 105 first-reader asks across 100 printed parts. All marks and
+paper pages match the unchanged reader. Five boundaries add five asks. The two
+printed any-two pools stay intact. The names and roles of Plato's three classes
+form two tasks with three answer slots each, against the labelled 15/25 scheme
+allocation, not six invented fixed targets. Venus's how/why responses retain a
+shared twenty-five with the unequal points unassigned. These decisions and the
+retained Granicus narrative guidelines, Gordian Knot versions, two-episode
+character response and twice-lost-wife account require independent review.
+
+The Nike answers have shifted labels after an empty (b), but map to the four
+printed parts by content and marks. The scheme's one-point/two-episode wording,
+apparent missing rescue account and missing explicit Bore example are preserved
+for source review. Seven reader rows absorb footers; cross-part pronouns and the
+last temple parts require their full source context when authored.
+
+Current measurement: **1,480 asks from nineteen of 33 available papers**, **zero
+new cards**, **14 unread**. All 57 complete-reading source PDF hashes and question
+totals pass. All eighteen earlier ledgers and application/shared-reader bytes are
+unchanged. Next: 2016 Higher. Alex resumed the goal; its controller now reports
+active, superseding the earlier blocked-status checkpoint.
