@@ -7252,13 +7252,13 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2023 Common Level — © State Examinations Commission.",
     id: "lcvp-2023-cl-b3i", topicId: "lcvp-link-modules-1-3", conceptId: "different-types-research-may-have-been",
-    section: "B", questionRef: "2023 CL Section B Q3(i)",
+    section: "B", questionRef: "2023 CL Section B Q3(i) — Two research types",
     stem: "Ballyfert Ballyfert is a small, picturesque town with a population of approximately 1,200 people. It is situated on the popular Wild Atlantic Way tourist route and it is very dependent on its tourism trade. In recent years it has suffered from rural depopulation. A large number of young people have left to attend third level education in other parts of the country. Upon graduation they have moved to big cities to secure employment and have not returned to live in Ballyfert. The town is now hosting 320 refugees and the local people have extended a very warm welcome to them. The local community held a family festival to help increase visitors to the local area and integrate the refugees. One of the main events at the festival was an open‐air market, where local producers showcased their produce and the refugees performed cookery demonstrations of their country’s cuisine. Locals and tourists sampled the produce on show. The event was a great success. A local Community Development Committee has been in existence for a number of years. They noticed a change in the demographics of Ballyfert. They undertook some research which identified two key areas that needed to be focused on. Firstly, in order to make it more attractive for locals to stay, and to encourage people to relocate to Ballyfert, suitable work spaces would have to be available. The committee is aware that future trends in the workplace include more employees working remotely and support for new innovations. The Covid‐19 pandemic has shown the benefits of remote working and having a better work life balance. Secondly, the research also found that to support the integration of the refugees in the local community, a number of initiatives needed to be set up. Suggestions made included English language classes, Start Your Own Business programmes and also clothing and toy appeals. The Community Development Committee must plan continuously so that they can capitalise on their findings. To do this, they requested advice from the Western Development Commission on different types of remote working facilities and Innovation Centres. They were informed that there are numerous options available, for which suitable vacant properties have been identified. It also learned that one of the key areas to the success of the plan is broadband provision. The committee is relieved that Ballyfert has recently benefitted from the National Broadband Plan and the town now has access to high‐speed broadband. The Community Development Committee had a lot of work to do to put their plan into action, all suggestions made are now up and running. A public meeting was called by the chairperson to outline the plans to the community and everyone was invited to become involved. The Community Development Committee plan has now been in operation for six months. A recent evaluation of the plan showed that Ballyfert’s population is growing, bringing back life, activity, enterprise and innovation to the town. The capacity of the community is increasing, leading it to be more sustainable in the long term.",
     questionText: "Identify two different types of research that may have been used by the Community Development Committee and give an example of each. Give an advantage of each method.",
-    tariffModel: {"kind":"fixed","notation":"Original 2023 allocation; historical universal award retained for A6"}, totalMarks: 6,
+    tariffModel: {"kind":"fixed","notation":"2 x 3 mark (1+1+1) | 1m for type | 1m for example | 1m for advantage | Any relevant advantage – no repetition"}, totalMarks: 2,
     rows: [
-    { id: "research-1", kind: "criterion", verbatim: "Primary/Field", marks: 3, contextNote: "TWO DIFFERENT types of research are required. This profile: type 1 + matching example 1 + relevant advantage 1. Do not repeat the advantage. Complete original example pool: Survey/questionnaire | Face to face interviews | Focus groups | Suggestion boxes | Visit to other locations/observation | Telephone interviews | Postal surveys. The source gives no completed model advantage; none is invented.", permittedMarks: [0,1,2,3], parts: [{"id":"type","verbatim":"type","marks":1,"permittedMarks":[0,1]},{"id":"example","verbatim":"example","marks":1,"permittedMarks":[0,1]},{"id":"advantage","verbatim":"advantage","marks":1,"permittedMarks":[0,1]}] },
-    { id: "research-2", kind: "criterion", verbatim: "Secondary/Desk", marks: 3, contextNote: "TWO DIFFERENT types of research are required. This profile: type 1 + matching example 1 + relevant advantage 1. Do not repeat the advantage. Complete original example pool: Publications/census | Internet | Case studies | Press releases etc.. The source gives no completed model advantage; none is invented.", permittedMarks: [0,1,2,3], parts: [{"id":"type","verbatim":"type","marks":1,"permittedMarks":[0,1]},{"id":"example","verbatim":"example","marks":1,"permittedMarks":[0,1]},{"id":"advantage","verbatim":"advantage","marks":1,"permittedMarks":[0,1]}] },
+    { id: "research-1", kind: "criterion", verbatim: "Primary/Field", marks: 1, contextNote: "Practice scope: Two research types. Two types at one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Primary/Field. Complete original example pool: Survey/questionnaire | Face to face interviews | Focus groups | Suggestion boxes | Visit to other locations/observation | Telephone interviews | Postal surveys. The source gives no completed model advantage; none is invented.", permittedMarks: [0,1] },
+    { id: "research-2", kind: "criterion", verbatim: "Secondary/Desk", marks: 1, contextNote: "Practice scope: Two research types. Two types at one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Secondary/Desk. Complete original example pool: Publications/census | Internet | Case studies | Press releases etc.. The source gives no completed model advantage; none is invented.", permittedMarks: [0,1] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7489,6 +7489,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"Original 2023 allocation; historical universal award retained for A6"}, totalMarks: 6,
     rows: [
     { id: "responses", kind: "criterion", verbatim: "Identify the skills of a good secretary, explaining why these skills are important. 6 marks 3 x 2 (1+1)", marks: 6, contextNote: "Choose any 3 distinct responses across the full pool. Original allocation: Identify the skills of a good secretary, explaining why these skills are important. 6 marks 3 x 2 (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Organisational skills – organises the venue/equipment etc., send notice and agenda | 2. IT skills – emails etc. | 3. Planning skills – planning for AGM etc. | 4. Communication skills – liaise with chairperson re organizing meeting | 5. Listening skills for writing up accurate minutes | 6. Writing skills – writing up minutes/composing emails | 7. Time Management skills – ensure meeting organised on time and minutes completed for next meeting | 8. Interpersonal skills | 9. Confidentiality – Tact/discretion/diplomacy Etc.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: Options 8 (Interpersonal skills) and 9 (Confidentiality – Tact/discretion/diplomacy) name skills or qualities but give no explanation of why they are important. All nine printed options remain.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -7513,6 +7514,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"Original 2023 allocation; historical universal award retained for A6"}, totalMarks: 6,
     rows: [
     { id: "responses", kind: "criterion", verbatim: "Discuss three benefits of working as a team when organising the exhibition. 6 marks Three benefits explained 3 x 2 marks (1+1)", marks: 6, contextNote: "Choose any 3 distinct responses across the full pool. Original allocation: Discuss three benefits of working as a team when organising the exhibition. 6 marks Three benefits explained 3 x 2 marks (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Work is shared/job gets done quicker/better quality work | 2. You have students with different skills which make the exhibition more successful | 3. Variety of ideas/ easier to solve problems quicker/better decisions made | 4. The Exhibition is run well when students are happier and working well together with students who have a common interest/makes new friendships | 5. In case of absenteeism of another student it is easier to take over as you have been working closely together | 6. No one person has too much responsibility/is under too much pressure/everyone takes ownership of the parts of the task they are responsible for/no duplication of roles | 7. Skills learned", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: Option 7 (Skills learned) has no explanation of the benefit. All seven printed options remain, including the explanations supplied for the other options.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -7701,15 +7703,13 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2023 Common Level — © State Examinations Commission.",
     id: "lcvp-2023-cl-c4c", topicId: "lcvp-link-modules-1-1", conceptId: "apply-marketing-mix-product-price-promotion",
-    section: "C", questionRef: "2023 CL Section C Q4(c)",
+    section: "C", questionRef: "2023 CL Section C Q4(c) — Product/service",
     stem: "A business requires many elements to be successful.",
     questionText: "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
-    tariffModel: {"kind":"fixed","notation":"Original 2023 allocation; historical universal award retained for A6"}, totalMarks: 8,
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: Product/service."}, totalMarks: 2,
     rows: [
-    { id: "marketing-p-1", kind: "criterion", verbatim: "Product/service", marks: 2, contextNote: "TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Product/service Name of product USP Description Packaging Quality Good design", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}] },
-    { id: "marketing-p-2", kind: "criterion", verbatim: "Price", marks: 2, contextNote: "TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Price Pricing/price strategy/Premium penetration/skimming/high price strategy/low price You will be able to sell at a price which customers are willing to pay You can cover your costs (raw materials/staff) as well as make a profit Be in line with competitors", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}] },
-    { id: "marketing-p-3", kind: "criterion", verbatim: "Place", marks: 2, contextNote: "TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Place Where to sell your product Channels of distribution – how the product gets to market/ wholesalers/retailer/internet/telesales Logistics/transportation of product", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}] },
-    { id: "marketing-p-4", kind: "criterion", verbatim: "Promotion", marks: 2, contextNote: "TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Promotion Advertise the product/target market Sales promotion Personal selling Public Relations – sponsorship/celebrity endorsement/influencer/giving back to local community", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}] },
+    { id: "marketing-p-1", kind: "criterion", verbatim: "Product/service", marks: 2, contextNote: "Practice scope: Product/service. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Product/service Name of product USP Description Packaging Quality Good design", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: The scheme gives generic Product/service guidance but no specific application to the chosen business. All printed guidance above remains.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -7728,14 +7728,14 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2023 Common Level — © State Examinations Commission.",
     id: "lcvp-2023-cl-c4d", topicId: "lcvp-link-modules-1-1", conceptId: "methods-business-may-use-evaluate-its",
-    section: "C", questionRef: "2023 CL Section C Q4(d)",
+    section: "C", questionRef: "2023 CL Section C Q4(d) — Explain three evaluation methods",
     stem: "A business requires many elements to be successful.",
-    questionText: "Explain three methods a business may use to evaluate its success. Give reasons why the business may have chosen these methods.",
-    tariffModel: {"kind":"fixed","notation":"Original 2023 allocation; historical universal award retained for A6"}, totalMarks: 9,
+    questionText: "Explain three methods a business may use to evaluate its success.",
+    tariffModel: {"kind":"fixed","notation":"Three methods explained | 3 x 3 marks (1+1+1) | No repetition of reasons | 1 for Method | 1 for Explanation of Method | 1 for reason of choosing Method"}, totalMarks: 6,
     rows: [
-    { id: "profile-1", kind: "criterion", verbatim: "Method", marks: 3, contextNote: "THREE matched method/explanation/reason profiles. NO repetition of reasons. Complete original models: Profits/turnover/sales - increased from previous years. Meeting targeted profits/Improved share price | Comparisons with competitors/market share/being the dominant business in a particular industry or for a particular product | Winning awards/recognition from the industry/ISO awards | Good staff relations/no strikes/low staff turnover/committed hardworking staff | Customer loyalty/customers stay with the business, keep coming back/customer feedback | Size of the business/expansion/gaining new markets/new products/diversification | Continuity/length of time in business | Evaluate the success by comparing your business plan to your progress/achieving aims", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"Method","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Explanation of Method","marks":1,"permittedMarks":[0,1]},{"id":"component-3","verbatim":"reason of choosing Method","marks":1,"permittedMarks":[0,1]}] },
-    { id: "profile-2", kind: "criterion", verbatim: "Method", marks: 3, contextNote: "Use a different complete profile with its matching components.", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"Method","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Explanation of Method","marks":1,"permittedMarks":[0,1]},{"id":"component-3","verbatim":"reason of choosing Method","marks":1,"permittedMarks":[0,1]}] },
-    { id: "profile-3", kind: "criterion", verbatim: "Method", marks: 3, contextNote: "Use a different complete profile with its matching components.", permittedMarks: [0,1,2,3], parts: [{"id":"component-1","verbatim":"Method","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Explanation of Method","marks":1,"permittedMarks":[0,1]},{"id":"component-3","verbatim":"reason of choosing Method","marks":1,"permittedMarks":[0,1]}] },
+    { id: "profile-1", kind: "criterion", verbatim: "Method", marks: 2, contextNote: "Practice scope: Explain three evaluation methods. Three method-and-explanation responses at 2 marks, 1+1. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context. Complete original guidance: Profits/turnover/sales - increased from previous years. Meeting targeted profits/Improved share price | Comparisons with competitors/market share/being the dominant business in a particular industry or for a particular product | Winning awards/recognition from the industry/ISO awards | Good staff relations/no strikes/low staff turnover/committed hardworking staff | Customer loyalty/customers stay with the business, keep coming back/customer feedback | Size of the business/expansion/gaining new markets/new products/diversification | Continuity/length of time in business | Evaluate the success by comparing your business plan to your progress/achieving aims", permittedMarks: [0,1,2], parts: [{"id":"component-1","verbatim":"Method","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Explanation of Method","marks":1,"permittedMarks":[0,1]}] },
+    { id: "profile-2", kind: "criterion", verbatim: "Method", marks: 2, contextNote: "Practice scope: Explain three evaluation methods. Three method-and-explanation responses at 2 marks, 1+1. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context.", permittedMarks: [0,1,2], parts: [{"id":"component-1","verbatim":"Method","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Explanation of Method","marks":1,"permittedMarks":[0,1]}] },
+    { id: "profile-3", kind: "criterion", verbatim: "Method", marks: 2, contextNote: "Practice scope: Explain three evaluation methods. Three method-and-explanation responses at 2 marks, 1+1. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context.", permittedMarks: [0,1,2], parts: [{"id":"component-1","verbatim":"Method","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Explanation of Method","marks":1,"permittedMarks":[0,1]}] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -7852,12 +7852,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2023 Common Level — © State Examinations Commission.",
     id: "lcvp-2023-cl-c5d", topicId: "lcvp-link-modules-0-1", conceptId: "many-employers-having-problems-recruiting-employees",
-    section: "C", questionRef: "2023 CL Section C Q5(d)",
+    section: "C", questionRef: "2023 CL Section C Q5(d) — Statements",
     stem: "The workplace and its environment are constantly changing and evolving.",
     questionText: "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
-    tariffModel: {"kind":"fixed","notation":"Original 2023 allocation; historical universal award retained for A6"}, totalMarks: 9,
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: Statements."}, totalMarks: 3,
     rows: [
-    { id: "responses", kind: "criterion", verbatim: "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers. 9 marks 3 answers 3 x 3 marks (1+1+1) Statement & 2 expansions", marks: 9, contextNote: "Choose any 3 distinct responses across the full pool. Original allocation: Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers. 9 marks 3 answers 3 x 3 marks (1+1+1) Statement & 2 expansions Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. Flexible working hours/4 day working week | 5. Holidays | 6. Training / upskilling of existing staff to fill in house positions | 7. Promotion Prospects | 8. Opportunities to travel | 9. Advertise the positions available | 10. recruit from abroad | 11. Head hunt | 12. Offer incentivised work experience/funded courses to 3rd level students | 13. Wellbeing, gym, subsidised canteen, therapists, free food, Yoga sessions | 14. Allow people to work from home | 15. Having a diverse/ inclusive work force", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"response-1","verbatim":"Response 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"response-2","verbatim":"Response 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"response-3","verbatim":"Response 3","marks":3,"permittedMarks":[0,1,2,3]}] },
+    { id: "responses", kind: "criterion", verbatim: "Statement", marks: 3, contextNote: "Practice scope: Statements. The scheme gives marks for three statements, one each. Printed full allocation: 3 answers; 3 x 3 marks (1+1+1); Statement & 2 expansions. Use the same three choices in both asks. Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. Flexible working hours/4 day working week | 5. Holidays | 6. Training / upskilling of existing staff to fill in house positions | 7. Promotion Prospects | 8. Opportunities to travel | 9. Advertise the positions available | 10. recruit from abroad | 11. Head hunt | 12. Offer incentivised work experience/funded courses to 3rd level students | 13. Wellbeing, gym, subsidised canteen, therapists, free food, Yoga sessions | 14. Allow people to work from home | 15. Having a diverse/ inclusive work force", permittedMarks: [0,1,2,3], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]},{"id":"response-3","verbatim":"Response 3","marks":1,"permittedMarks":[0,1]}] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -7876,13 +7876,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2023 Common Level — © State Examinations Commission.",
     id: "lcvp-2023-cl-c6a", topicId: "lcvp-link-modules-1-1", conceptId: "c6a",
-    section: "C", questionRef: "2023 CL Section C Q6(a)",
+    section: "C", questionRef: "2023 CL Section C Q6(a) — Name two Leaving Certificate subjects",
     stem: "The visit out and visit in activities in Link Modules can provide many learning opportunities.",
     questionText: "Name two Leaving Certificate subjects you are studying and outline how both would be useful in helping you to understand the operation of a business.",
-    tariffModel: {"kind":"fixed","notation":"Original 2023 allocation; historical universal award retained for A6"}, totalMarks: 4,
+    tariffModel: {"kind":"fixed","notation":"1m for subject, 1m for operation of business | Two subjects named (1 +1) | How the subject was useful in understanding the operation of the business (1+1)"}, totalMarks: 2,
     rows: [
-    { id: "profile-1", kind: "criterion", verbatim: "subject", marks: 2, contextNote: "TWO subjects you study, each paired with how THAT subject helps you understand the operation of a business. Subject 1 + matching application 1. The source supplies criteria, not personal model answers; none is invented. Original guidance: 1m for subject, 1m for operation of business Two subjects named (1 +1) How the subject was useful in understanding the operation of the business (1+1)", permittedMarks: [0,1,2], parts: [{"id":"component-1","verbatim":"subject","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"operation of business","marks":1,"permittedMarks":[0,1]}] },
-    { id: "profile-2", kind: "criterion", verbatim: "subject", marks: 2, contextNote: "Use a different complete profile with its matching components.", permittedMarks: [0,1,2], parts: [{"id":"component-1","verbatim":"subject","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"operation of business","marks":1,"permittedMarks":[0,1]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Practice scope: Name two Leaving Certificate subjects. Two subjects at one mark each. Retain the full visit-out/visit-in stem and the same two chosen subjects on the second part. The scheme gives only criteria; do not invent subjects or usefulness examples. Two subjects named is a criterion with no example subject. Original marking directions: 1m for subject, 1m for operation of business | Two subjects named (1 +1) | How the subject was useful in understanding the operation of the business (1+1)", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -7907,6 +7906,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"Original 2023 allocation; historical universal award retained for A6"}, totalMarks: 6,
     rows: [
     { id: "responses", kind: "criterion", verbatim: "Explain three skills you learned/improved as a result of planning your visit out/visit in. 6 marks 3 x 2 marks (1 + 1) 1m for skill, 1m for expansion", marks: 6, contextNote: "Choose any 3 distinct responses across the full pool. Original allocation: Explain three skills you learned/improved as a result of planning your visit out/visit in. 6 marks 3 x 2 marks (1 + 1) 1m for skill, 1m for expansion Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Communication | 2. Organisation | 3. Planning | 4. Teamwork | 5. Interpersonal | 6. Financial skills | 7. Research skills List is not exhaustive", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: The seven printed skill names have no expansions. All seven names and the original marking instructions remain.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -7997,13 +7997,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2023 Common Level — © State Examinations Commission.",
     id: "lcvp-2023-cl-c7b", topicId: "lcvp-link-modules-1-1", conceptId: "c7b",
-    section: "C", questionRef: "2023 CL Section C Q7(b)",
+    section: "C", questionRef: "2023 CL Section C Q7(b) — Identify one responsible enterprise",
     stem: "Corporate Social Responsibility plays a valuable role in society.",
     questionText: "Identify an enterprise that has an active CSR policy and explain how this policy impacts on the stakeholders (e.g. employees, suppliers etc.) of this enterprise.",
-    tariffModel: {"kind":"fixed","notation":"Original 2023 allocation; historical universal award retained for A6"}, totalMarks: 7,
+    tariffModel: {"kind":"fixed","notation":"1m for enterprise e.g. Fast food restaurant | 3 X 2 marks (1 + 1) impacts on stakeholders | Statement & expansion"}, totalMarks: 1,
     rows: [
-    { id: "enterprise", kind: "point", verbatim: "1m for enterprise e.g. Fast food restaurant", marks: 1, contextNote: "Identify ONE enterprise with an active CSR policy, 1 mark. All three impacts must concern this SAME enterprise; the printed fast-food restaurant is illustrative." },
-    { id: "stakeholder-impacts", kind: "criterion", verbatim: "impacts on stakeholders", marks: 6, contextNote: "THREE stakeholder impacts, statement + matching expansion, 1+1 each. Complete original models: Customers – More fruit and vegetables on their menu/less salt/low fat dairy/calorie count given Employees – Training/apprenticeships/promotion of diversity/gender equality/ageism Suppliers – Human rights/Ethical practices/Carbon footprint/Sustainable resources/production Community - Charities/ disaster relief/ donations /sponsorship Environment - Waste reduction/recycling/electric vehicles Government – Pay taxes on time/ providing employment Shareholders – receive higher dividend", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "enterprise", kind: "point", verbatim: "1m for enterprise e.g. Fast food restaurant", marks: 1, contextNote: "Practice scope: Identify one responsible enterprise. One enterprise at one mark. Retain the chosen enterprise on the second part. Keep the printed Fast food restaurant example; do not replace it with an invented named company or call the entire answer absent. Preserve all seven stakeholder models. Identify ONE enterprise with an active CSR policy, 1 mark. All three impacts must concern this SAME enterprise; the printed fast-food restaurant is illustrative." },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -17458,6 +17457,248 @@ export const CARDS: SecCard[] = [
                 37
           ],
           "attribution": "SEC LCVP Link Modules 2022 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2023 Common Level — © State Examinations Commission.",
+    id: "lcvp-2023-cl-b3i-2", topicId: "lcvp-link-modules-1-3", conceptId: "different-types-research-may-have-been-r7-part-2",
+    section: "B", questionRef: "2023 CL Section B Q3(i) — Example of each type",
+    stem: "Ballyfert Ballyfert is a small, picturesque town with a population of approximately 1,200 people. It is situated on the popular Wild Atlantic Way tourist route and it is very dependent on its tourism trade. In recent years it has suffered from rural depopulation. A large number of young people have left to attend third level education in other parts of the country. Upon graduation they have moved to big cities to secure employment and have not returned to live in Ballyfert. The town is now hosting 320 refugees and the local people have extended a very warm welcome to them. The local community held a family festival to help increase visitors to the local area and integrate the refugees. One of the main events at the festival was an open‐air market, where local producers showcased their produce and the refugees performed cookery demonstrations of their country’s cuisine. Locals and tourists sampled the produce on show. The event was a great success. A local Community Development Committee has been in existence for a number of years. They noticed a change in the demographics of Ballyfert. They undertook some research which identified two key areas that needed to be focused on. Firstly, in order to make it more attractive for locals to stay, and to encourage people to relocate to Ballyfert, suitable work spaces would have to be available. The committee is aware that future trends in the workplace include more employees working remotely and support for new innovations. The Covid‐19 pandemic has shown the benefits of remote working and having a better work life balance. Secondly, the research also found that to support the integration of the refugees in the local community, a number of initiatives needed to be set up. Suggestions made included English language classes, Start Your Own Business programmes and also clothing and toy appeals. The Community Development Committee must plan continuously so that they can capitalise on their findings. To do this, they requested advice from the Western Development Commission on different types of remote working facilities and Innovation Centres. They were informed that there are numerous options available, for which suitable vacant properties have been identified. It also learned that one of the key areas to the success of the plan is broadband provision. The committee is relieved that Ballyfert has recently benefitted from the National Broadband Plan and the town now has access to high‐speed broadband. The Community Development Committee had a lot of work to do to put their plan into action, all suggestions made are now up and running. A public meeting was called by the chairperson to outline the plans to the community and everyone was invited to become involved. The Community Development Committee plan has now been in operation for six months. A recent evaluation of the plan showed that Ballyfert’s population is growing, bringing back life, activity, enterprise and innovation to the town. The capacity of the community is increasing, leading it to be more sustainable in the long term.",
+    questionText: "Identify two different types of research that may have been used by the Community Development Committee and give an example of each. Give an advantage of each method.",
+    tariffModel: {"kind":"fixed","notation":"2 x 3 mark (1+1+1) | 1m for type | 1m for example | 1m for advantage | Any relevant advantage – no repetition"}, totalMarks: 2,
+    rows: [
+    { id: "research-1", kind: "criterion", verbatim: "Primary/Field", marks: 1, contextNote: "Practice scope: Example of each type. One example for each of the same two types, one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Primary/Field. Complete original example pool: Survey/questionnaire | Face to face interviews | Focus groups | Suggestion boxes | Visit to other locations/observation | Telephone interviews | Postal surveys. The source gives no completed model advantage; none is invented.", permittedMarks: [0,1] },
+    { id: "research-2", kind: "criterion", verbatim: "Secondary/Desk", marks: 1, contextNote: "Practice scope: Example of each type. One example for each of the same two types, one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed research type: Secondary/Desk. Complete original example pool: Publications/census | Internet | Case studies | Press releases etc.. The source gives no completed model advantage; none is invented.", permittedMarks: [0,1] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Ballyfert — complete case study",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "OFFICIAL SOURCE",
+                "title": "Original question",
+                "pages": [
+                      12
+                ],
+                "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+                "presentationNote": "Read the complete original source and question in context."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2023 Common Level — © State Examinations Commission.",
+    id: "lcvp-2023-cl-b3i-3", topicId: "lcvp-link-modules-1-3", conceptId: "different-types-research-may-have-been-r7-part-3",
+    section: "B", questionRef: "2023 CL Section B Q3(i) — Advantage of each type",
+    stem: "Ballyfert Ballyfert is a small, picturesque town with a population of approximately 1,200 people. It is situated on the popular Wild Atlantic Way tourist route and it is very dependent on its tourism trade. In recent years it has suffered from rural depopulation. A large number of young people have left to attend third level education in other parts of the country. Upon graduation they have moved to big cities to secure employment and have not returned to live in Ballyfert. The town is now hosting 320 refugees and the local people have extended a very warm welcome to them. The local community held a family festival to help increase visitors to the local area and integrate the refugees. One of the main events at the festival was an open‐air market, where local producers showcased their produce and the refugees performed cookery demonstrations of their country’s cuisine. Locals and tourists sampled the produce on show. The event was a great success. A local Community Development Committee has been in existence for a number of years. They noticed a change in the demographics of Ballyfert. They undertook some research which identified two key areas that needed to be focused on. Firstly, in order to make it more attractive for locals to stay, and to encourage people to relocate to Ballyfert, suitable work spaces would have to be available. The committee is aware that future trends in the workplace include more employees working remotely and support for new innovations. The Covid‐19 pandemic has shown the benefits of remote working and having a better work life balance. Secondly, the research also found that to support the integration of the refugees in the local community, a number of initiatives needed to be set up. Suggestions made included English language classes, Start Your Own Business programmes and also clothing and toy appeals. The Community Development Committee must plan continuously so that they can capitalise on their findings. To do this, they requested advice from the Western Development Commission on different types of remote working facilities and Innovation Centres. They were informed that there are numerous options available, for which suitable vacant properties have been identified. It also learned that one of the key areas to the success of the plan is broadband provision. The committee is relieved that Ballyfert has recently benefitted from the National Broadband Plan and the town now has access to high‐speed broadband. The Community Development Committee had a lot of work to do to put their plan into action, all suggestions made are now up and running. A public meeting was called by the chairperson to outline the plans to the community and everyone was invited to become involved. The Community Development Committee plan has now been in operation for six months. A recent evaluation of the plan showed that Ballyfert’s population is growing, bringing back life, activity, enterprise and innovation to the town. The capacity of the community is increasing, leading it to be more sustainable in the long term.\n\nIdentify two different types of research that may have been used by the Community Development Committee and give an example of each.",
+    questionText: "Give an advantage of each method.",
+    tariffModel: {"kind":"fixed","notation":"2 x 3 mark (1+1+1) | 1m for type | 1m for example | 1m for advantage | Any relevant advantage – no repetition"}, totalMarks: 2,
+    rows: [
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Practice scope: Advantage of each type. One advantage per same method at one mark each. Keep both selected types visible for examples and advantages; do not invent an automatic cross-card deduction. Retain Primary/Field and Secondary/Desk, seven primary examples and four secondary examples plus etc. No repetition of advantages. Keep complete Ballyfert case. Printed direction: Any relevant advantage – no repetition. The scheme supplies no advantage model.", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Ballyfert — complete case study",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "OFFICIAL SOURCE",
+                "title": "Original question",
+                "pages": [
+                      12
+                ],
+                "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+                "presentationNote": "Read the complete original source and question in context."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2023 Common Level — © State Examinations Commission.",
+    id: "lcvp-2023-cl-c4c-2", topicId: "lcvp-link-modules-1-1", conceptId: "apply-marketing-mix-product-price-promotion-r7-part-2",
+    section: "C", questionRef: "2023 CL Section C Q4(c) — Price",
+    stem: "A business requires many elements to be successful.",
+    questionText: "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: Price."}, totalMarks: 2,
+    rows: [
+    { id: "marketing-p-2", kind: "criterion", verbatim: "Price", marks: 2, contextNote: "Practice scope: Price. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Price Pricing/price strategy/Premium penetration/skimming/high price strategy/low price You will be able to sell at a price which customers are willing to pay You can cover your costs (raw materials/staff) as well as make a profit Be in line with competitors", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                26
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2023 Common Level — © State Examinations Commission.",
+    id: "lcvp-2023-cl-c4c-3", topicId: "lcvp-link-modules-1-1", conceptId: "apply-marketing-mix-product-price-promotion-r7-part-3",
+    section: "C", questionRef: "2023 CL Section C Q4(c) — Promotion",
+    stem: "A business requires many elements to be successful.",
+    questionText: "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: Promotion."}, totalMarks: 2,
+    rows: [
+    { id: "marketing-p-4", kind: "criterion", verbatim: "Promotion", marks: 2, contextNote: "Practice scope: Promotion. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Promotion Advertise the product/target market Sales promotion Personal selling Public Relations – sponsorship/celebrity endorsement/influencer/giving back to local community", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                26
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2023 Common Level — © State Examinations Commission.",
+    id: "lcvp-2023-cl-c4c-4", topicId: "lcvp-link-modules-1-1", conceptId: "apply-marketing-mix-product-price-promotion-r7-part-4",
+    section: "C", questionRef: "2023 CL Section C Q4(c) — Place",
+    stem: "A business requires many elements to be successful.",
+    questionText: "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: Place."}, totalMarks: 2,
+    rows: [
+    { id: "marketing-p-3", kind: "criterion", verbatim: "Place", marks: 2, contextNote: "Practice scope: Place. TWO valid applications for this P to the SAME familiar business, 1 mark each. NO marks for headings. All FOUR Ps are required. Complete original application pool: Place Where to sell your product Channels of distribution – how the product gets to market/ wholesalers/retailer/internet/telesales Logistics/transportation of product", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                26
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2023 Common Level — © State Examinations Commission.",
+    id: "lcvp-2023-cl-c4d-2", topicId: "lcvp-link-modules-1-1", conceptId: "methods-business-may-use-evaluate-its-r7-part-2",
+    section: "C", questionRef: "2023 CL Section C Q4(d) — Reasons for those choices",
+    stem: "A business requires many elements to be successful.\n\nExplain three methods a business may use to evaluate its success.",
+    questionText: "Give reasons why the business may have chosen these methods.",
+    tariffModel: {"kind":"fixed","notation":"Three methods explained | 3 x 3 marks (1+1+1) | No repetition of reasons | 1 for Method | 1 for Explanation of Method | 1 for reason of choosing Method"}, totalMarks: 3,
+    rows: [
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 3, contextNote: "Practice scope: Reasons for those choices. Three distinct reasons at one mark each, matched to the same methods. Preserve all eight printed indicator/method models, including full slash alternatives. No repetition of reasons; retain the same three methods as preceding context. The eight models describe success indicators or comparisons, but print no separate reason for selecting each method. Preserve them as method guidance; do not invent the missing justifications. Original marking directions: Three methods explained | 3 x 3 marks (1+1+1) | No repetition of reasons | 1 for Method | 1 for Explanation of Method | 1 for reason of choosing Method Method guidance retained for context: Profits/turnover/sales - increased from previous years. Meeting targeted profits/Improved share price | Comparisons with competitors/market share/being the dominant business in a particular industry or for a particular product | Winning awards/recognition from the industry/ISO awards | Good staff relations/no strikes/low staff turnover/committed hardworking staff | Customer loyalty/customers stay with the business, keep coming back/customer feedback | Size of the business/expansion/gaining new markets/new products/diversification | Continuity/length of time in business | Evaluate the success by comparing your business plan to your progress/achieving aims", permittedMarks: [0,1,2,3], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]},{"id":"response-3","verbatim":"Response 3","marks":1,"permittedMarks":[0,1]}], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                27
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2023 Common Level — © State Examinations Commission.",
+    id: "lcvp-2023-cl-c5d-2", topicId: "lcvp-link-modules-0-1", conceptId: "many-employers-having-problems-recruiting-employees-r7-part-2",
+    section: "C", questionRef: "2023 CL Section C Q5(d) — Expansions",
+    stem: "The workplace and its environment are constantly changing and evolving.",
+    questionText: "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: Expansions."}, totalMarks: 6,
+    rows: [
+    { id: "responses", kind: "criterion", verbatim: "2 expansions", marks: 6, contextNote: "Practice scope: Expansions. The scheme gives marks for two expansions for each of the same three statements, one mark per expansion. Printed full allocation: 3 answers; 3 x 3 marks (1+1+1); Statement & 2 expansions. The statements are assessed in the companion ask. Complete original guidance: 1. Attractive remuneration/pay | 2. Rewards/Good bonuses/share options/health insurance/accommodation/company car/fuel card | 3. Good working conditions/healthy work environment | 4. Flexible working hours/4 day working week | 5. Holidays | 6. Training / upskilling of existing staff to fill in house positions | 7. Promotion Prospects | 8. Opportunities to travel | 9. Advertise the positions available | 10. recruit from abroad | 11. Head hunt | 12. Offer incentivised work experience/funded courses to 3rd level students | 13. Wellbeing, gym, subsidised canteen, therapists, free food, Yoga sessions | 14. Allow people to work from home | 15. Having a diverse/ inclusive work force", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: Unprinted explanations of how the selected actions attract employees. All fifteen action options remain; option 6 prints the purpose “to fill in house positions”, which is retained and is not two developed expansions.", unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                30
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2023 Common Level — © State Examinations Commission.",
+    id: "lcvp-2023-cl-c6a-2", topicId: "lcvp-link-modules-1-1", conceptId: "c6a-r7-part-2",
+    section: "C", questionRef: "2023 CL Section C Q6(a) — Outline their usefulness in business",
+    stem: "The visit out and visit in activities in Link Modules can provide many learning opportunities.",
+    questionText: "Name two Leaving Certificate subjects you are studying and outline how both would be useful in helping you to understand the operation of a business.",
+    tariffModel: {"kind":"fixed","notation":"1m for subject, 1m for operation of business | Two subjects named (1 +1) | How the subject was useful in understanding the operation of the business (1+1)"}, totalMarks: 2,
+    rows: [
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Practice scope: Outline their usefulness in business. One usefulness statement for each named subject, one mark each. Retain the full visit-out/visit-in stem and the same two chosen subjects on the second part. The scheme gives only criteria; do not invent subjects or usefulness examples. How the subject was useful is a criterion with no model usefulness answer. Original marking directions: 1m for subject, 1m for operation of business | Two subjects named (1 +1) | How the subject was useful in understanding the operation of the business (1+1)", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                31
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2023 Common Level — © State Examinations Commission.",
+    id: "lcvp-2023-cl-c7b-2", topicId: "lcvp-link-modules-1-1", conceptId: "c7b-r7-part-2",
+    section: "C", questionRef: "2023 CL Section C Q7(b) — Outline stakeholder effects",
+    stem: "Corporate Social Responsibility plays a valuable role in society.",
+    questionText: "Identify an enterprise that has an active CSR policy and explain how this policy impacts on the stakeholders (e.g. employees, suppliers etc.) of this enterprise.",
+    tariffModel: {"kind":"fixed","notation":"1m for enterprise e.g. Fast food restaurant | 3 X 2 marks (1 + 1) impacts on stakeholders | Statement & expansion"}, totalMarks: 6,
+    rows: [
+    { id: "stakeholder-impacts", kind: "criterion", verbatim: "impacts on stakeholders", marks: 6, contextNote: "Practice scope: Outline stakeholder effects. Three stakeholder impacts at 2 marks each, 1+1. Retain the chosen enterprise on the second part. Keep the printed Fast food restaurant example; do not replace it with an invented named company or call the entire answer absent. Preserve all seven stakeholder models. THREE stakeholder impacts, statement + matching expansion, 1+1 each. Complete original models: Customers – More fruit and vegetables on their menu/less salt/low fat dairy/calorie count given Employees – Training/apprenticeships/promotion of diversity/gender equality/ageism Suppliers – Human rights/Ethical practices/Carbon footprint/Sustainable resources/production Community - Charities/ disaster relief/ donations /sponsorship Environment - Waste reduction/recycling/electric vehicles Government – Pay taxes on time/ providing employment Shareholders – receive higher dividend", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                34
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
           "presentationNote": "Read the complete original source and question in context."
     },
   } as SecCard,

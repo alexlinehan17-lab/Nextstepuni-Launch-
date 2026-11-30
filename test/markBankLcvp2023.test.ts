@@ -10,7 +10,7 @@ import { curriculumNodeIdsForExamTopic } from '../data/examTopics/registry';
 // Large review JSON is read at run time, not imported, so the test typecheck stays within its heap.
 const local = JSON.parse(readFileSync(`${__dirname}/../data/examTopics/link-modules-local-crosswalk.json`, 'utf8'));
 
-const all = CARDS.filter(c => c.id.startsWith('lcvp-2023-cl-'));
+const all = CARDS.filter(c => c.id.startsWith('lcvp-2023-cl-') && !c.id.includes('-deferred-'));
 const get = (suffix: string) => {
   const card = all.find(c => c.id === `lcvp-2023-cl-${suffix}`);
   if (!card || card.kind !== 'question') throw new Error(suffix);
@@ -18,13 +18,13 @@ const get = (suffix: string) => {
 };
 
 describe('LCVP 2023: complete tasks and source-specific allocations', () => {
-  it('covers all 43 independent source leaves and restores both missing profiles', () => {
+  it('preserves the original review and covers all 52 independently counted June asks', () => {
     expect(review.manualOriginalLeaves).toBe(43);
     expect(review.manualSectionLeaves).toEqual({ A: 8, B: 6, C: 29 });
-    expect(all).toHaveLength(43);
+    expect(all).toHaveLength(52);
     expect(all.reduce((sum, c) => sum + c.totalMarks, 0)).toBe(235);
-    expect(all.map(c => c.id).sort()).toEqual(review.tasks.map(c => c.id).sort());
-    expect([get('c6a').totalMarks, get('c7b').totalMarks]).toEqual([4, 7]);
+    expect(all.map(c => c.id).sort()).toEqual([...review.tasks.map(c => c.id), 'lcvp-2023-cl-b3i-2', 'lcvp-2023-cl-b3i-3', 'lcvp-2023-cl-c4c-2', 'lcvp-2023-cl-c4c-3', 'lcvp-2023-cl-c4c-4', 'lcvp-2023-cl-c4d-2', 'lcvp-2023-cl-c5d-2', 'lcvp-2023-cl-c6a-2', 'lcvp-2023-cl-c7b-2'].sort());
+    expect([get('c6a').totalMarks, get('c7b').totalMarks]).toEqual([2, 1]);
     for (const c of all) {
       if (c.kind !== 'question') throw new Error(c.id);
       expect(tariffReconciles(c), c.id).toBe(true);
@@ -84,12 +84,15 @@ describe('LCVP 2023: complete tasks and source-specific allocations', () => {
   it('keeps both distinct research profiles and the complete original table columns', () => {
     const c = get('b3i');
     expect(c.rows.map(r => r.verbatim)).toEqual(['Primary/Field', 'Secondary/Desk']);
-    expect(c.rows.map(r => r.parts?.map(p => [p.verbatim, p.marks]))).toEqual(Array(2).fill([['type', 1], ['example', 1], ['advantage', 1]]));
+    expect(['b3i', 'b3i-2', 'b3i-3'].map(s => get(s).totalMarks)).toEqual([2, 2, 2]);
+    for (const suffix of ['b3i', 'b3i-2']) expect(get(suffix).rows.map(r => r.marks)).toEqual([1, 1]);
+    expect(get('b3i-3').rows[0]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 2, unprinted: true });
+    expect(get('b3i-3').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 1], [0, 1]]);
     expect(c.rows[0].contextNote).toContain('Postal surveys');
     expect(c.rows[0].contextNote).not.toContain('Publications/census');
     expect(c.rows[1].contextNote).toContain('Press releases etc.');
     expect(c.rows[1].contextNote).not.toContain('Postal surveys');
-    expect(c.rows[0].contextNote).toContain('Do not repeat the advantage');
+    expect(c.rows[0].contextNote).toContain('No repetition of advantages');
     expect(get('b3ii').rows[0].contextNote).toContain('No marks for headings');
     expect(get('b3ii').rows[0].contextNote).toContain('Infrastructure/facilities');
   });
@@ -98,15 +101,19 @@ describe('LCVP 2023: complete tasks and source-specific allocations', () => {
     expect(get('c2d').rows).toHaveLength(3);
     expect(get('c2d').rows.map(r => r.verbatim.split(' –')[0])).toEqual(['Storming', 'Norming', 'Performing']);
     expect(get('c2d').rows.every(r => r.marks === 3)).toBe(true);
-    const marketing = get('c4c');
-    expect(marketing.rows).toHaveLength(4);
-    expect(marketing.rows.map(r => r.parts?.map(p => p.marks))).toEqual(Array(4).fill([1, 1]));
-    expect(marketing.rows.every(r => r.contextNote?.includes('NO marks for headings'))).toBe(true);
-    expect(marketing.rows[0].contextNote).toContain('Good design');
-    expect(marketing.rows[1].contextNote).toContain('Be in line with competitors');
-    expect(marketing.rows[3].contextNote).toContain('giving back to local community');
-    expect(get('c4d').rows.map(r => r.parts?.map(p => p.marks))).toEqual(Array(3).fill([1, 1, 1]));
-    expect(get('c4d').rows[0].contextNote).toContain('NO repetition of reasons');
+    const marketing = ['c4c', 'c4c-2', 'c4c-4', 'c4c-3'].map(s => get(s));
+    expect(marketing.map(c => c.totalMarks)).toEqual([2, 2, 2, 2]);
+    expect(marketing.map(c => c.rows[0].parts?.map(p => p.marks))).toEqual(Array(4).fill([1, 1]));
+    expect(marketing.every(c => c.rows[0].contextNote?.includes('NO marks for headings'))).toBe(true);
+    expect(marketing[0].rows[0].contextNote).toContain('Good design');
+    expect(marketing[1].rows[0].contextNote).toContain('Be in line with competitors');
+    expect(marketing[3].rows[0].contextNote).toContain('giving back to local community');
+    expect(marketing[0].rows.at(-1)).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 0, unprinted: true });
+    expect(get('c4d').rows.map(r => r.parts?.map(p => p.marks))).toEqual(Array(3).fill([1, 1]));
+    expect(get('c4d-2').totalMarks).toBe(3);
+    expect(get('c4d-2').rows[0].parts?.map(p => p.marks)).toEqual([1, 1, 1]);
+    expect(get('c4d-2').rows[0]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', unprinted: true });
+    expect(get('c4d').rows[0].contextNote).toContain('No repetition of reasons');
   });
 
   it('preserves separate contract components and coherent subject and CSR profiles', () => {
@@ -114,13 +121,13 @@ describe('LCVP 2023: complete tasks and source-specific allocations', () => {
     expect(get('c5ci').rows[1].verbatim).toContain('between the employer and the employee');
     expect(get('c5cii').rows[0].group?.options).toHaveLength(13);
     expect(get('c5cii').rows[0].group?.claimMax).toBe(3);
-    expect(get('c6a').rows.map(r => r.parts?.map(p => p.marks))).toEqual([[1, 1], [1, 1]]);
-    expect(get('c6a').rows[0].contextNote).toContain('THAT subject');
+    expect(['c6a', 'c6a-2'].map(s => get(s).rows[0].parts?.map(p => p.marks))).toEqual([[1, 1], [1, 1]]);
+    expect(get('c6a').rows[0].contextNote).toContain('the same two chosen subjects on the second part');
     expect(get('c7a').rows[0].parts).toHaveLength(4);
-    expect(get('c7b').rows.map(r => r.marks)).toEqual([1, 6]);
+    expect(['c7b', 'c7b-2'].map(s => get(s).totalMarks)).toEqual([1, 6]);
     expect(get('c7b').rows[0].contextNote).toContain('SAME enterprise');
     for (const stakeholder of ['Customers', 'Employees', 'Suppliers', 'Community', 'Environment', 'Government', 'Shareholders']) {
-      expect(get('c7b').rows[1].contextNote).toContain(stakeholder);
+      expect(get('c7b-2').rows[0].contextNote).toContain(stakeholder);
     }
   });
 
