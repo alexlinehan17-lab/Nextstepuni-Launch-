@@ -1375,6 +1375,562 @@
       "observation": "Restore the full deficit and later-surplus advice plus the master-budget definition and examples. Exclude the trailing task tariffs; six marks price both parts together.",
       "totalMarks": 6,
       "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2021-hl-q3(d)",
+      "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+      "sourceSha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+      "paperSource": "paper-trail-corpus/exampapers/2021/LC032ALP000EV.pdf",
+      "paperSha256": "7019c3820d26ae092e8347a588967ead0ae6e7f37c8e44e8b94956145e646999",
+      "paperPages": [
+        8
+      ],
+      "reviewedPages": [
+        12
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete depreciation explanation and the missing profit-and-loss extract: less vehicle depreciation 37,800 and add disposal profit 400. Eight marks price both parts together; no invented subdivision.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2021-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+      "sourceSha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+      "paperSource": "paper-trail-corpus/exampapers/2021/LC032ALP000EV.pdf",
+      "paperSha256": "7019c3820d26ae092e8347a588967ead0ae6e7f37c8e44e8b94956145e646999",
+      "paperPages": [
+        10,
+        11
+      ],
+      "reviewedPages": [
+        17
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four high-gearing disadvantages and four acceptable remedies. Preserve the request for two remedies rather than turning all four examples into requirements. The printed ten-mark allocation is explicit and unsplit.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2021-hl-q7(b)",
+      "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+      "sourceSha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+      "paperSource": "paper-trail-corpus/exampapers/2021/LC032ALP000EV.pdf",
+      "paperSha256": "7019c3820d26ae092e8347a588967ead0ae6e7f37c8e44e8b94956145e646999",
+      "paperPages": [
+        14,
+        15
+      ],
+      "reviewedPages": [
+        24,
+        25
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all nine profit-versus-cash explanations and all seven cash-flow-statement purposes from the continuation page. Exclude the preceding net-debt reconciliation and its seven-mark tariff. Twelve marks price both parts together; preserve original wording and figures.",
+      "totalMarks": 12,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2021-hl-q9(c)",
+      "source": "paper-trail-corpus/markingschemes/2021/LC032ALP000EV.pdf",
+      "sourceSha256": "f17fe7a03fd8768deec36dc872bc2425715a47730f217830446265a440e732a9",
+      "paperSource": "paper-trail-corpus/exampapers/2021/LC032ALP000EV.pdf",
+      "paperSha256": "7019c3820d26ae092e8347a588967ead0ae6e7f37c8e44e8b94956145e646999",
+      "paperPages": [
+        18
+      ],
+      "reviewedPages": [
+        31
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete sensitivity definition, four variables and four flexible-budget purposes. Ten marks price both parts as a whole; exclude the trailing printed tariff.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-q2(b)",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+      "paperSource": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "paperSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "paperPages": [
+        6,
+        7
+      ],
+      "reviewedPages": [
+        12
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete Financial Reporting Standard definition and both cash/non-cash definitions with their investment-income 3,700 and asset-disposal 1,000 examples. Exclude the preceding net-debt account. Eight marks price the whole task.",
+      "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-q3(c)",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+      "paperSource": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "paperSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "paperPages": [
+        8
+      ],
+      "reviewedPages": [
+        14
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore both trial-balance purposes and all four error types. Exclude the preceding corrected-profit account and trailing tariffs. The printed eight-mark award is explicit and unsplit.",
+      "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-q4(b)",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+      "paperSource": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "paperSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "paperPages": [
+        9
+      ],
+      "reviewedPages": [
+        18
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full straight-line and diminishing-balance explanations, their examples and the final method-choice/consistency explanation. Eight marks price both parts together.",
+      "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+      "paperSource": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "paperSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "paperPages": [
+        10,
+        11
+      ],
+      "reviewedPages": [
+        22
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the 28.21% gross-profit answer, 7.79% deterioration, all eight possible causes and all five improvement suggestions. Exclude the preceding loan recommendation. Ten marks price the whole task.",
+      "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-q7(d)",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+      "paperSource": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "paperSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "paperPages": [
+        14,
+        15
+      ],
+      "reviewedPages": [
+        32
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full special-purpose account explanation/examples and all subscription-reduction arguments through the concluding affordability statement. The PDF text layer places the heading after the body; restore its visual order and exclude the tariff. Ten marks price both parts together.",
+      "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-q8(e)",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+      "paperSource": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "paperSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "paperPages": [
+        16,
+        17
+      ],
+      "reviewedPages": [
+        35
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete budgeted-cost explanation and all nine under-absorption reasons, ending with fixed-asset depreciation. Exclude the preceding Job 310 cost table. Ten marks price both parts together.",
+      "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-q9(e)",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+      "paperSource": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "paperSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "paperPages": [
+        18
+      ],
+      "reviewedPages": [
+        38,
+        39
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all seven budget-control purposes and the favourable-variance definition plus all four examples from the continuation page. Exclude the preceding budgeted trading account and tariff. Ten marks price both parts together.",
+      "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-ol-q7(e)",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032GLP000EV.pdf",
+      "sourceSha256": "f4c863c68cd49c798e4df73d0c0afd6c38c104784885657f37cf3a146bd822f6",
+      "paperSource": "paper-trail-corpus/exampapers/2022/LC032GLP000EV.pdf",
+      "paperSha256": "23d8863fcc958ea2d7ad02ebbe47386c300e215d0687150e9b69bc7dc2b67aeb",
+      "paperPages": [
+        14
+      ],
+      "reviewedPages": [
+        15
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all three cash-balance versus income/expenditure explanations, including the complete prepaid-expense and capital-asset distinctions. Exclude the preceding balance sheet. Eight marks price the whole task.",
+      "textNormalization": "Decoded the existing 2022 font-family glyph map, checked against rendered source pages; restored printed punctuation and spaces where the PDF has unmapped codepoints. No wording or numeric rule was inferred.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-deferred-q4(b)",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+      "paperSource": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+      "paperSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+      "paperPages": [
+        8,
+        9
+      ],
+      "reviewedPages": [
+        15
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete audit-report purpose and all eleven possible directors-report items. Preserve the paper’s request for three items without turning the reference list into compulsory requirements. Eight marks price both parts together.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-deferred-q5(c)",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+      "paperSource": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+      "paperSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+      "paperPages": [
+        10,
+        11
+      ],
+      "reviewedPages": [
+        18
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all six ratio-analysis limitations and the three examples under the final limitation, through staff turnover. Ten marks price the whole response.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-deferred-q6(d)",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+      "paperSource": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+      "paperSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+      "paperPages": [
+        12,
+        13
+      ],
+      "reviewedPages": [
+        21
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete levy-purpose and levy/subscription accounting distinction. Exclude the earlier club-account workings. Ten marks price both parts together.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2022-hl-deferred-q9(c)",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+      "sourceSha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+      "paperSource": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+      "paperSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+      "paperPages": [
+        18
+      ],
+      "reviewedPages": [
+        29
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the principal-budget-factor definition, all five examples and all four cash-budget advice points, including the 63,690 overdraft limit. Exclude the earlier budgeted profit-and-loss table which the PDF text layer places after this paragraph. Six marks price both parts together.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-q2(b)",
+      "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+      "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+      "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        10
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all eight additional-information items and the complete record-keeping advice. Exclude the earlier account workings and preserve the whole-task eight-mark award.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-q3(c)",
+      "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+      "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+      "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+      "paperPages": [
+        7
+      ],
+      "reviewedPages": [
+        12
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four purposes of creditors control accounts and the complete restocking-charge explanation, including each slash-separated possible cause. Eight marks price both parts together.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+      "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+      "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+      "paperPages": [
+        10,
+        11
+      ],
+      "reviewedPages": [
+        18
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete liquidity and solvency distinction and both sides of the rising-liquidity discussion, including the warning about too much capital tied up in liquid assets. Ten marks price the whole task.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-q6(b)",
+      "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+      "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+      "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+      "paperPages": [
+        12,
+        13
+      ],
+      "reviewedPages": [
+        22
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete audit definition and all seven factors in the auditor’s opinion. Exclude the preceding dividends and contingent-liability notes. Ten marks price the whole task.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-q7(e)",
+      "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+      "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+      "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+      "paperPages": [
+        14,
+        15
+      ],
+      "reviewedPages": [
+        26
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full fee-increase advice with its profit, bank, repaid loan, net equipment expenditure, investment and return figures. Exclude earlier workings. The complete explanation carries one ten-mark award.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-q9(c)",
+      "source": "paper-trail-corpus/markingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "16fe9daa5704df676be10db014580e093464a61503fb95f010c94891f970452a",
+      "paperSource": "paper-trail-corpus/exampapers/2023/LC032ALP000EV.pdf",
+      "paperSha256": "beef25a4def353c4a77983fe6382a368cf9d7518eb24b2c8e4e8cc2ffe4cd65a",
+      "paperPages": [
+        18
+      ],
+      "reviewedPages": [
+        32,
+        30
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all six forecasting factors and the full cash-shortage advice through the June surplus. Verify the 69,525 maximum overdraft against the original cash budget on page 30. Keep the six-mark whole-task award and the existing rotated budget binding.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-deferred-q5(c)",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+      "paperSource": "paper-trail-corpus/deferredexams/2023/LC032ALP000EV.pdf",
+      "paperSha256": "ebbabf5da1d4d5d19a497acedde06446b88d369276dd2b61d74cccb90a964c29",
+      "paperPages": [
+        12,
+        13
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete employee explanation and all three other stakeholder references. Preserve the existing disclosure that the scheme asks why all four are interested, whereas the paper asks the employee explanation and identification of two others. Do not turn the four references into required separate claims.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-deferred-q6(b)",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+      "paperSource": "paper-trail-corpus/deferredexams/2023/LC032ALP000EV.pdf",
+      "paperSha256": "ebbabf5da1d4d5d19a497acedde06446b88d369276dd2b61d74cccb90a964c29",
+      "paperPages": [
+        14,
+        15
+      ],
+      "reviewedPages": [
+        13
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four regulatory reasons and all twelve possible directors-report items. Preserve the request for three items and the whole-task ten-mark allocation; exclude the earlier contingent-liability note.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2023-hl-deferred-q8(b)(iii)",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+      "sourceSha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+      "paperSource": "paper-trail-corpus/deferredexams/2023/LC032ALP000EV.pdf",
+      "paperSha256": "ebbabf5da1d4d5d19a497acedde06446b88d369276dd2b61d74cccb90a964c29",
+      "paperPages": [
+        19
+      ],
+      "reviewedPages": [
+        18
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all six stock-valuation consequences including the final paragraph below the table border. Reorder the heading from the PDF text layer to its printed position. Preserve the paper’s request for two implications and the whole-task four-mark award.",
+      "totalMarks": 4,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2024-hl-q2(b)",
+      "source": "paper-trail-corpus/markingschemes/2024/LC032ALP000EV.pdf",
+      "sourceSha256": "0a37ff4e3f89a02681473d4fab5d5d9e0f91c08b871ea7f82710221e40a21816",
+      "paperSource": "paper-trail-corpus/exampapers/2024/LC032ALP000EV.pdf",
+      "paperSha256": "b330b8ee2a25018b803072b1d8e33d8c19afde3feac5e13328d7f1290de2c625",
+      "paperPages": [
+        6,
+        7
+      ],
+      "reviewedPages": [
+        12
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete exceptional-item definition with the 60,000 example and all four publication-regulation references. Eight marks price both parts together.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2024-hl-q3(d)",
+      "source": "paper-trail-corpus/markingschemes/2024/LC032ALP000EV.pdf",
+      "sourceSha256": "0a37ff4e3f89a02681473d4fab5d5d9e0f91c08b871ea7f82710221e40a21816",
+      "paperSource": "paper-trail-corpus/exampapers/2024/LC032ALP000EV.pdf",
+      "paperSha256": "b330b8ee2a25018b803072b1d8e33d8c19afde3feac5e13328d7f1290de2c625",
+      "paperPages": [
+        8,
+        9
+      ],
+      "reviewedPages": [
+        14
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore complete solar-panel advice, including both printed annual savings alternatives, the approximate six-year recovery, bank and investment figures and repaid loan. Exclude the earlier sheep and profit-and-loss accounts and their 12-mark box.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2024-hl-q4(d)",
+      "source": "paper-trail-corpus/markingschemes/2024/LC032ALP000EV.pdf",
+      "sourceSha256": "0a37ff4e3f89a02681473d4fab5d5d9e0f91c08b871ea7f82710221e40a21816",
+      "paperSource": "paper-trail-corpus/exampapers/2024/LC032ALP000EV.pdf",
+      "paperSha256": "b330b8ee2a25018b803072b1d8e33d8c19afde3feac5e13328d7f1290de2c625",
+      "paperPages": [
+        10
+      ],
+      "reviewedPages": [
+        17
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full reason for charging depreciation and useful-economic-life explanation with the five-year vehicle example. Exclude the earlier depreciation table. Eight marks price both explanations together.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2024-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2024/LC032ALP000EV.pdf",
+      "sourceSha256": "0a37ff4e3f89a02681473d4fab5d5d9e0f91c08b871ea7f82710221e40a21816",
+      "paperSource": "paper-trail-corpus/exampapers/2024/LC032ALP000EV.pdf",
+      "paperSha256": "b330b8ee2a25018b803072b1d8e33d8c19afde3feac5e13328d7f1290de2c625",
+      "paperPages": [
+        12,
+        13
+      ],
+      "reviewedPages": [
+        21
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full ordinary/preference share distinction and both investment choices, including the risk qualification and each dividend figure. Keep the whole-task ten-mark allocation.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2024-hl-q6(b)",
+      "source": "paper-trail-corpus/markingschemes/2024/LC032ALP000EV.pdf",
+      "sourceSha256": "0a37ff4e3f89a02681473d4fab5d5d9e0f91c08b871ea7f82710221e40a21816",
+      "paperSource": "paper-trail-corpus/exampapers/2024/LC032ALP000EV.pdf",
+      "paperSha256": "b330b8ee2a25018b803072b1d8e33d8c19afde3feac5e13328d7f1290de2c625",
+      "paperPages": [
+        14,
+        15
+      ],
+      "reviewedPages": [
+        24
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete cash-flow purpose, all six benefits and all eleven profit-versus-cash examples with their figures. The source accounts on pages 22–23 remain available. Ten marks price the whole explanation.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2024-hl-q9(e)",
+      "source": "paper-trail-corpus/markingschemes/2024/LC032ALP000EV.pdf",
+      "sourceSha256": "0a37ff4e3f89a02681473d4fab5d5d9e0f91c08b871ea7f82710221e40a21816",
+      "paperSource": "paper-trail-corpus/exampapers/2024/LC032ALP000EV.pdf",
+      "paperSha256": "b330b8ee2a25018b803072b1d8e33d8c19afde3feac5e13328d7f1290de2c625",
+      "paperPages": [
+        19
+      ],
+      "reviewedPages": [
+        33
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete variance-analysis explanation and both favourable-variance examples, including commission under 10%. Exclude the earlier budgeted profit-and-loss account and its 12-mark box.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
     }
   ]
 }

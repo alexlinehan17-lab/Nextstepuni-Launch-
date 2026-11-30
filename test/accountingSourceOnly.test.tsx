@@ -30,14 +30,14 @@ describe('Accounting original-source fallback', () => {
     const originalScope = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
     expect(originalScope).toHaveLength(130);
     const repaired = reconstructed.map(item => item.cardId);
-    expect(repaired).toHaveLength(16);
+    expect(repaired).toHaveLength(21);
     const remainingOriginal = originalScope.filter(id => !repaired.includes(id));
-    expect(remainingOriginal).toHaveLength(114);
+    expect(remainingOriginal).toHaveLength(109);
     const reviewedAdditional = additionalSourceReviews.cards.map(card => card.cardId);
     expect(reviewedAdditional).toHaveLength(17);
     expect(reviewedAdditional.some(id => originalScope.includes(id))).toBe(false);
     const expected = [...remainingOriginal, ...reviewedAdditional].sort();
-    expect(expected).toHaveLength(131);
+    expect(expected).toHaveLength(126);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
     expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
@@ -107,6 +107,213 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1.5 of 4 marks claimed/)).toBeInTheDocument();
     fireEvent.click(loan);
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
+  });
+
+  it('restores 2024 loan advice while preserving eight prices and retiring a heading-only claim', () => {
+    const card = byId('acc-2024-hl-q5(b)');
+    const rows = card.rubric.rows!;
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(rows.map(row => row.marks)).toEqual([2, 7, 4, 5, 9, 7, 5, 1]);
+    expect(rows[1].text).toContain('27.1 cent in 2023');
+    expect(rows[2].id).toBe('dividend-policy');
+    expect(rows[2].text.endsWith('future repayments of loans and interest.')).toBe(true);
+    expect(rows[4].text).toContain('4.06 times');
+    expect(rows[5].text).toContain('€480,000/€530,000/€630,000');
+    expect(rows[6].text.endsWith('energy bills due to volatile economic conditions.')).toBe(true);
+    expect(card.rubric.allocationNote).toContain('refers once to Goodwin plc');
+    expect(rubricMarks(card, { [accountingRowScoreId('r3')]: 1 })).toBe(0);
+    expect(rubricMarks(card, { [accountingRowScoreId('dividend-policy')]: 1 })).toBe(4);
+  });
+
+  it('keeps the five priced 2024 cash-flow headings distinct from nine numerical awards', () => {
+    const card = byId('acc-2024-ol-q6(b)');
+    const rows = card.rubric.rows!;
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(rows).toHaveLength(14);
+    expect(rows.filter(row => row.id.endsWith('-heading')).map(row => row.marks)).toEqual([2, 2, 2, 2, 2]);
+    expect(rows.filter(row => row.figure).map(row => [row.figure, row.marks])).toEqual([
+      ['166,000', 6], ['(9,000)', 6], ['(46,000)', 8], ['(150,000)', 8], ['(32,000)', 6],
+      ['100,000', 6], ['10,000', 6], ['80,000', 6], ['9,000', 3],
+    ]);
+    expect(rows.find(row => row.id === 'debentures-financing')?.text).toContain('Debentures (30,000); net financing 80,000');
+    expect(card.rubric.allocationNote).toContain('the paper names Davy Ltd');
+    expect(card.rubric.allocationNote).toContain('(71,000), without a separate allocation');
+    expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    expect(rubricMarks(card, { [accountingRowScoreId('operating-heading')]: 1, [accountingRowScoreId('operating-inflow')]: 1 })).toBe(8);
+    expect(rubricMarks(card, Object.fromEntries(rows.map(row => [accountingRowScoreId(row.id), 1])))).toBe(65);
+  });
+
+  it('completes the six 2024 explanations and excludes neighbouring account allocations', () => {
+    const endings = [
+      ['2(b)', 'The Stock Exchange-Listing Rules'],
+      ['3(d)', 'has just repaid a loan of €30,000.'],
+      ['4(d)', 'over the 5 year period.'],
+      ['5(c)', 'a better return on their investment.'],
+      ['6(b)', '€8,000 was spent on government securities.'],
+      ['9(e)', 'per month.'],
+    ];
+    for (const [part, ending] of endings) {
+      const card = byId(`acc-2024-hl-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment, part).toBe(true);
+      expect(card.rubric.rows![0].text.endsWith(ending), part).toBe(true);
+      expect(card.rubric.rows![0].inferred, part).toBeUndefined();
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 }), part).toBe(0);
+    }
+    expect(byId('acc-2024-hl-q3(d)').rubric.rows![0].text).toContain('€16,747/€18,608');
+    expect(byId('acc-2024-hl-q5(c)').rubric.rows![0].text).toContain('if they are prepared to take a risk');
+    expect(byId('acc-2024-hl-q6(b)').rubric.rows![0].text).toContain('Cash but not Profit:');
+  });
+
+  it('restores all nine 2023 explanation boundaries without inventing separate awards', () => {
+    const cases = [
+      ['acc-2023-hl-q2(b)', 'to determine profit.'],
+      ['acc-2023-hl-q3(c)', 'customer’s premises etc.'],
+      ['acc-2023-hl-q5(c)', 'enhancing the productive capacity of the business.'],
+      ['acc-2023-hl-q6(b)', 'financial state of affairs the business.'],
+      ['acc-2023-hl-q7(e)', 'healthy return.'],
+      ['acc-2023-hl-q9(c)', 'business of €45,135.'],
+      ['acc-2023-hl-deferred-q5(c)', 'see if a takeover is possible.'],
+      ['acc-2023-hl-deferred-q6(b)', 'Details of directors’ share holdings and dealings during the year.'],
+      ['acc-2023-hl-deferred-q8(b)(iii)', 'Therefore, the higher the better.'],
+    ];
+    for (const [id, ending] of cases) {
+      const card = byId(id);
+      expect(card.rubric.sourceOnlyAssessment, id).toBe(true);
+      expect(card.rubric.rows, id).toHaveLength(1);
+      expect(card.rubric.rows![0].text.endsWith(ending), id).toBe(true);
+      expect(card.rubric.rows![0].text, id).not.toContain('Workings');
+      expect(card.rubric.rows![0].inferred, id).toBeUndefined();
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 }), id).toBe(0);
+    }
+    expect(byId('acc-2023-hl-q5(c)').rubric.rows![0].text).toContain('However, if the ratio is much higher than 1:1');
+    expect(byId('acc-2023-hl-q7(e)').rubric.rows![0].text).toContain('net non-recurring expenditure on equipment of €22,100');
+    expect(byId('acc-2023-hl-q9(c)').rubric.rows![0].text).toContain('Arrange a maximum bank overdraft of €69,525');
+    expect(byId('acc-2023-hl-deferred-q5(c)').rubric.allocationNote).toContain('different wording');
+    expect(byId('acc-2023-hl-deferred-q6(b)').questionText).toContain('State three items');
+    expect(byId('acc-2023-hl-deferred-q8(b)(iii)').questionText).toContain('Outline two implications');
+  });
+
+  it('completes the deferred 2022 notes and replaces four numbered-heading claims with their priced notes', () => {
+    const card = byId('acc-2022-hl-deferred-q4(a)-notes');
+    const rows = card.rubric.rows!;
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(rows.map(row => [row.id, row.marks])).toEqual([
+      ['r1', 4], ['operating-profit-note', 3], ['interest-payable-note', 2],
+      ['tangible-fixed-assets-note', 5], ['dividends-note', 2],
+    ]);
+    expect(rows[0].text.endsWith('at the lower of cost and net realisable value.')).toBe(true);
+    expect(rows[1].text).toContain('Directors fees 60,000 Auditors fees 6,500');
+    expect(rows[2].text).toContain('(Repayable by 2026) €10,400');
+    expect(rows[3].text).toContain('Disposal: (100,000); —; (100,000).');
+    expect(rows[3].text.endsWith('787,000; 74,000; 861,000.')).toBe(true);
+    expect(rows[4].text).toContain('Preference dividends 6c per share €6,000');
+    expect(card.rubric.allocationNote).toContain('revaluation of buildings that the paper does not describe');
+    expect(rubricMarks(card, Object.fromEntries(['r2', 'r3', 'r4', 'r5'].map(id => [accountingRowScoreId(id), 1])))).toBe(0);
+    expect(rubricMarks(card, Object.fromEntries(rows.map(row => [accountingRowScoreId(row.id), 1])))).toBe(16);
+  });
+
+  it('retains deferred 2022 shareholder prices and visibly separates unpriced guidance and source-date conflicts', () => {
+    const card = byId('acc-2022-hl-deferred-q5(b)');
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(card.rubric.rows!.map(row => row.marks)).toEqual([2, 7, 7, 7, 7, 5, 5]);
+    expect(card.rubric.rows![0].text).toContain('The Shareholders would not satisfied');
+    expect(card.rubric.rows![4].text.endsWith('Ash should follow up on this.')).toBe(true);
+    expect(card.rubric.rows![6].text.endsWith('reduced confidence in the company.')).toBe(true);
+    expect(card.rubric.rows![6].text).not.toContain('Investment Policy');
+    expect(card.rubric.allocationNote).toContain('debentures due in 2023');
+    expect(card.rubric.allocationNote).toContain('the paper gives that price at 31/12/2021');
+    expect(card.rubric.allocationNote).toContain('without a separate printed allocation');
+    expect(card.rubric.allocationNote).toContain('Shareholders will not be pleased with this.');
+    expect(rubricMarks(card, Object.fromEntries(card.rubric.rows!.map(row => [accountingRowScoreId(row.id), 1])))).toBe(40);
+  });
+
+  it('restores complete deferred 2022 explanations while excluding adjacent workings', () => {
+    const cases = [
+      ['4(b)', '11. Any events affecting the company since the balance sheet date.'],
+      ['5(c)', 'Staff turnover.'],
+      ['6(d)', 'Income and Expenditure Account.'],
+      ['9(c)', 'see if they can be reduced further.'],
+    ];
+    for (const [part, ending] of cases) {
+      const card = byId(`acc-2022-hl-deferred-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows![0].text.endsWith(ending), part).toBe(true);
+      expect(card.rubric.rows![0].text).not.toContain('Workings');
+    }
+    const advice = byId('acc-2022-hl-deferred-q9(c)').rubric.rows![0].text;
+    expect(advice).toContain('maximum of €63,690');
+    expect(advice).toContain('debtors to pay within 1 month');
+    expect(advice).not.toContain('Budgeted profit and loss account');
+  });
+
+  it('retains the complete 2022 loan analysis and retires incomplete or misbound figure claims', () => {
+    const card = byId('acc-2022-hl-q5(b)');
+    const rows = card.rubric.rows!;
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(rows.map(row => [row.id, row.marks])).toEqual([
+      ['r1', 7], ['dividend-assessment', 5], ['liquidity-assessment', 7], ['r4', 6],
+      ['security-assessment', 6], ['r6', 5], ['r7', 2], ['r8', 2],
+    ]);
+    expect(rows[0].text).toContain('profitable/not very profitable');
+    expect(rows[2].text.endsWith('The Current Ratio is also an extremely safe 3.43 to 1.')).toBe(true);
+    expect(rows[3].text).toContain('71.16%/246.78%');
+    expect(rows[4].text).toContain('€737,000/€787,000/487,000/1,037,000');
+    expect(rows[5].text.endsWith('the reduction in the real income of consumers.')).toBe(true);
+    expect(rows[7].text).toContain('The bank manager should not grant the loan');
+    expect(rows[7].text.endsWith('it would be insolvent if the loan is granted.')).toBe(true);
+    expect(rows[7].text).not.toContain('gross profit');
+    expect(rubricMarks(card, { [accountingRowScoreId('r2')]: 1, [accountingRowScoreId('r3')]: 1, [accountingRowScoreId('r5')]: 1 })).toBe(0);
+    expect(rubricMarks(card, { [accountingRowScoreId('liquidity-assessment')]: 1, [accountingRowScoreId('security-assessment')]: 1 })).toBe(13);
+    expect(rubricMarks(card, Object.fromEntries(rows.map(row => [accountingRowScoreId(row.id), 1])))).toBe(40);
+  });
+
+  it('restores 2022 whole-task examples through their final source lines without adjacent accounts or annotation keys', () => {
+    const cases = [
+      ['hl-q2(b)', 'investment income €3,700', 'profit on sale of fixed asset €1,000.'],
+      ['hl-q3(c)', '3. Entering one figure', 'Mathematical Errors/errors of calculation, addition, subtraction in totalling or closing off.'],
+      ['hl-q4(b)', 'percentage figure is often an approximation', 'preparing accounts.'],
+      ['hl-q5(c)', '28.21% a disimprovement of 7.79%', 'Avail of cash discount rather than relying on credit.'],
+      ['hl-q7(d)', 'reduce to €294,291', 'reduction in the subscription fee of 10%.'],
+      ['hl-q8(e)', '8- Transport costs have increased', '9- Depreciation expenses have increased due to higher expenditure on fixed assets.'],
+      ['hl-q9(e)', '(ii) Explain what is meant by a favourable variance', 'patents coming close to their retirement date.'],
+      ['ol-q7(e)', 'expenses due/prepaid', 'not regular or day to day income/expenditure.'],
+    ];
+    for (const [part, middle, ending] of cases) {
+      const card = byId(`acc-2022-${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows).toHaveLength(1);
+      const row = card.rubric.rows![0];
+      expect(row.inferred).toBeUndefined();
+      expect(row.text, part).toContain(middle);
+      expect(row.text.endsWith(ending), part).toBe(true);
+      expect(row.text).not.toMatch(/Annotation|Correct element/);
+      expect(row.text).not.toContain(String.fromCharCode(3));
+    }
+    expect(byId('acc-2022-hl-q7(d)').rubric.rows![0].text).toContain('Examples Running a bar, a restaurant, a lotto, a dance.');
+    expect(byId('acc-2022-hl-q9(e)').rubric.rows![0].text).toContain('7 To compare budgeted figures with actual figures and to identify variances.');
+  });
+
+  it('restores both parts of the 2021 whole-task answers, including the continuation page', () => {
+    const cases = [
+      ['3(d)', 'Less Selling Expenses Vehicles Depreciation 37,800', 'Add Profit on Disposal 400', 8],
+      ['5(c)', '(ii) Explain two ways to reduce gearing', 'increasing shareholders equity.', 10],
+      ['7(b)', '9. Payments to redeem Debentures, €50,000', '7. To comply with Company Law.', 12],
+      ['9(c)', '2. To compare actual costs and budgeted costs at the same level of activity', '4. To help in controlling costs or planning production levels.', 10],
+    ] as const;
+    for (const [part, restored, ending, marks] of cases) {
+      const card = byId(`acc-2021-hl-q${part}`);
+      expect(card.totalMarks).toBe(marks);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows).toHaveLength(1);
+      expect(card.rubric.rows![0].text).toContain(restored);
+      expect(card.rubric.rows![0].text.endsWith(ending), part).toBe(true);
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+    }
+    const cash = byId('acc-2021-hl-q7(b)').rubric.rows![0].text;
+    expect(cash).toContain('(ii) Outline the reasons why Reid PLC would prepare a cash flow statement.');
+    expect(cash).toContain('6. To assist in applications for loans from financial institutions.');
+    expect(cash).not.toContain('Reconciliation of Net Cash');
+    expect(cash).not.toContain('7 12');
   });
 
   it('completes 2020 theory and budget advice without importing adjacent accounts or tariffs', () => {
