@@ -47,6 +47,7 @@ import os
 import re
 import sys
 import unicodedata
+import hashlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 AUTHORED = os.path.join(ROOT, 'components/MarkBank/cards/business/rubric-authored.json')
@@ -1091,6 +1092,35 @@ def main():
             lifted += 1
         else:
             review.append({'id': card['id'], 'questionRef': card['questionRef'], 'schemePages': card['rubric']['schemePages'], 'reason': why})
+    # Exact, visually reviewed task boundaries. Fail if either the source or
+    # raw extraction changes, rather than silently reapplying a stale repair.
+    audit_path=os.path.join(ROOT, 'scripts/markbank/audit-20261130/business-confirmed.json')
+    seen=set()
+    for item in json.load(open(audit_path, encoding='utf-8')):
+        cid=item['cardId']
+        if cid in seen or cid not in _by_id:
+            raise ValueError(f'{cid}: duplicate or unknown reviewed Business task')
+        seen.add(cid)
+        card=_by_id[cid]
+        expected_source=f"paper-trail-corpus/markingschemes/{card['year']}/{card['rubric']['schemeFileid']}.pdf"
+        expected_paper=f"paper-trail-corpus/exampapers/{card['year']}/{card['paperFileid']}.pdf"
+        if item['source']!=expected_source or item['paperSource']!=expected_paper:
+            raise ValueError(f'{cid}: wrong reviewed source identity')
+        for path, digest in [(item['source'], item['sourceSha256']), (item['paperSource'], item['paperSha256'])]:
+            with open(os.path.join(ROOT, path), 'rb') as source:
+                if hashlib.sha256(source.read()).hexdigest()!=digest:
+                    raise ValueError(f'{cid}: source changed; repeat visual review')
+        if card['rubric'].get('expected')!=item['before']:
+            raise ValueError(f'{cid}: parser changed; reconcile reviewed boundary')
+        if item['after']['page'] not in card['rubric']['schemePages'] or item['paperPages']!=card['paperPages']:
+            raise ValueError(f'{cid}: reviewed pages disagree with task source')
+        old_ids={row['id'] for row in item['before']['items']}
+        new_ids={row['id'] for row in item['after']['items']}
+        if old_ids & new_ids != set(item['preservedItemIds']) or old_ids-new_ids != set(item['retiredItemIds']):
+            raise ValueError(f'{cid}: saved item identities must retain their meaning')
+        if len(new_ids)!=len(item['after']['items']) or not all(row['text'].strip() for row in item['after']['items']):
+            raise ValueError(f'{cid}: invalid reviewed items')
+        card['rubric']['expected']=item['after']
     print(f'{geometry} of them from the page geometry, {sliced} from a hand-checked slice', file=sys.stderr)
     print(f'{lifted} cards lifted, {len(review)} left for review', file=sys.stderr)
     if '--report' in sys.argv:

@@ -814,7 +814,7 @@
         "S12",
         "S15"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "bus-2023-hl-s3-q8c",
@@ -836,8 +836,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "business-confirmed.json",
+        "test/businessExpected.test.tsx",
+        "test/markBankAnswerClarity.test.ts",
+        "design-review.md"
+      ],
+      "remaining": "Coordinator integration and signed-in full-app acceptance remain open. This disposition covers the named examples; the broader Business cumulative-allocation candidate review remains open."
     },
     {
       "id": "business-issue-2",
@@ -846,7 +851,7 @@
       "categories": [
         "S15"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "bus-2013-ol-s1-q3",
@@ -868,8 +873,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "business-confirmed.json",
+        "test/businessExpected.test.tsx",
+        "test/markBankAnswerClarity.test.ts",
+        "design-review.md"
+      ],
+      "remaining": "Coordinator integration and signed-in full-app acceptance remain open. This disposition covers the named examples; the broader Business cumulative-allocation candidate review remains open."
     },
     {
       "id": "business-issue-3",

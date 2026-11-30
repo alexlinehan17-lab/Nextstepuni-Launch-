@@ -37,6 +37,8 @@ export const businessExpectedId = (item: string): BusinessScoreId => `business:e
 export const BUSINESS_OTHER_RESPONSE = 'other';
 
 export type BusinessExpectedLayout =
+  /** Source text whose items are not independently priced response claims. */
+  | { kind: 'reference'; items: BusinessExpectedItem[] }
   /** Every response names one printed item ("Gross pay", "PAYE"): the item sits under its response. */
   | { kind: 'per-response'; items: Map<string, BusinessExpectedItem> }
   /** One printed pool the responses draw from ("Benefit 1", "Benefit 2" over five bullets). */
@@ -48,6 +50,7 @@ const compact = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, ''
 export function businessExpectedLayout(rubric: BusinessRubric): BusinessExpectedLayout | null {
   const expected = rubric.expected;
   if (!expected?.items.length) return null;
+  if (expected.presentation === 'reference') return { kind: 'reference', items: expected.items };
   const perResponse = new Map<string, BusinessExpectedItem>();
   const taken = new Set<string>();
   for (const response of rubric.responses) {

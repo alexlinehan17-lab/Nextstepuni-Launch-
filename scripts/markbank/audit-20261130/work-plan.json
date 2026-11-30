@@ -17,7 +17,7 @@
     {
       "id": "original-issues",
       "status": "active",
-      "next": "203 issues indexed against all 211 current examples; confirm Business boundary defects, then reconcile each issue against source evidence and the existing subject PRs."
+      "next": "Two Business boundary defects source-verified and repaired; continue reconciling all 203 issues against original sources and existing subject PRs."
     },
     {
       "id": "source-dependencies",
@@ -60,7 +60,7 @@
         "T3",
         "T4"
       ],
-      "next": "Resolve inferred and pooled allocations against the actual schemes, beginning with the 608 unreviewed T3 candidates and the Japanese source conflict."
+      "next": "Resolve inferred and pooled allocations against source. Business review also exposed unsafe auto-claims when examples map to cumulative or chart allocations: two source-reviewed cards fixed; inspect the wider mapping scope before generalizing."
     },
     {
       "id": "shared-ui",
@@ -70,7 +70,7 @@
         "O3",
         "O4"
       ],
-      "next": "Finish representative phone/laptop light/dark checks in the current agreed design, including the pending Accounting answers; preserve source/scoring behavior."
+      "next": "Business reference answers and five rebuilt Accounting answers have representative phone light/dark checks; continue the remaining repaired cases, laptop themes and signed-in navigation in the agreed frame."
     },
     {
       "id": "final-verification",
@@ -78,6 +78,6 @@
       "next": "Reconcile branch integrations for coordinator review, run appropriate final checks and publish accurate final evidence. No main merge or production app deployment by Codex."
     }
   ],
-  "visualBlocker": "Native Chrome is shared with other active work; isolated browser host was unavailable at the last check. Continue independent source and code work and recheck access later.",
+  "visualBlocker": null,
   "issueLedger": "issue-resolution-ledger.json"
 }

@@ -18,6 +18,25 @@ index 78c31b01..9b4463ff 100644
 @@ -81 +89 @@ const AccountingAssessment: React.FC<{
 -        year={card.year} paperFileid={card.paperFileid!} />
 +        year={card.year} paperFileid={card.paperFileid!} embedded={card.rubric.sourceOnlyAssessment} />
+diff --git a/components/MarkBank/BusinessRubricPanel.tsx b/components/MarkBank/BusinessRubricPanel.tsx
+index 4d6fac8e..6ff8f474 100644
+--- a/components/MarkBank/BusinessRubricPanel.tsx
++++ b/components/MarkBank/BusinessRubricPanel.tsx
+@@ -61,0 +62,14 @@ export default function BusinessRubricPanel({ card, scores, onScore }: Props) {
++      {layout?.kind === 'reference' && (
++        <section aria-label={`Scheme responses, page ${rubric.expected!.page}`} style={{ marginBlock: 'var(--space-4)' }}>
++          <p style={HEAD}>What the scheme printed · page {rubric.expected!.page}</p>
++          <ul style={{ display: 'grid', gap: 'var(--space-3)', paddingInlineStart: 'var(--space-6)' }}>
++            {layout.items.map(item => (
++              <li key={item.id}>
++                {item.text}
++                {item.detail?.map((detail, index) => <p key={index}>{detail}</p>)}
++              </li>
++            ))}
++          </ul>
++          <p style={MUTED}>Compare your answer with the scheme, then use the published mark allocations below.</p>
++        </section>
++      )}
 diff --git a/components/MarkBank/SessionScreen.tsx b/components/MarkBank/SessionScreen.tsx
 index 79156201..dc1b64da 100644
 --- a/components/MarkBank/SessionScreen.tsx

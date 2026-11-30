@@ -59,6 +59,20 @@ export default function BusinessRubricPanel({ card, scores, onScore }: Props) {
       {rubric.guidance.map(note => (
         <p key={note} style={{ fontSize: 12, lineHeight: 1.5, color: 'var(--mb-muted)' }}>{note}</p>
       ))}
+      {layout?.kind === 'reference' && (
+        <section aria-label={`Scheme responses, page ${rubric.expected!.page}`} style={{ marginBlock: 'var(--space-4)' }}>
+          <p style={HEAD}>What the scheme printed · page {rubric.expected!.page}</p>
+          <ul style={{ display: 'grid', gap: 'var(--space-3)', paddingInlineStart: 'var(--space-6)' }}>
+            {layout.items.map(item => (
+              <li key={item.id}>
+                {item.text}
+                {item.detail?.map((detail, index) => <p key={index}>{detail}</p>)}
+              </li>
+            ))}
+          </ul>
+          <p style={MUTED}>Compare your answer with the scheme, then use the published mark allocations below.</p>
+        </section>
+      )}
       {layout?.kind === 'pool' && (
         <section aria-label={`Scheme responses, page ${rubric.expected!.page}`} style={{ margin: '14px 0' }}>
           <p style={HEAD}>What the scheme printed · page {rubric.expected!.page}</p>
