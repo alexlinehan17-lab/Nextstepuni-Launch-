@@ -3095,7 +3095,7 @@ export const CARDS: SecCard[] = [
     id: "lcvp-2020-cl-b1", topicId: "lcvp-link-modules-1-1", conceptId: "following-terms-6-marks-i-mentor",
     section: "B", questionRef: "2020 CL Section B Q1",
     stem: "Climate Entrepreneur In June 2019, the Government of Ireland launched the Climate Action Plan to address the impacts of the climate emergency on Ireland’s environment, society, economic and natural resources. Jim, a resident of Ballyglas, recently attended a meeting of his Local Community Group which has recently joined the Sustainable Energy Community Network and is working on an Energy Master Plan in partnership with Sustainable Energy Authority Ireland (SEAI). While sitting at this meeting, Jim realised that there were business opportunities involved in increasing the energy efficiency in homes. He learned that a key aim of the Climate Action Plan is to reduce Ireland’s dependency on fossil fuels. To achieve this, the installation of oil boilers will be banned by 2022 and gas boilers by 2025. In order to move from fossil fuels to renewable energy heating systems, 600,000 heat pumps will be installed by 2030, of which 400,000 will be retrofitted into existing buildings. Jim has worked as a qualified plumber for the last ten years. He enjoyed the job security that came with being an employee but has always aspired to setting up his own business one day. He believes he has the necessary skills to become an entrepreneur. After the meeting, he researched the new air to water heat pumps. He researched their sources, costs and installation criteria. He discovered he would need to upskill himself in order to meet the SEAI criteria to register as someone who can install heat pumps. He visited a house that had recently installed an air to water heat pump and spoke with the owners regarding their experience of this heating system. He met with a Technical Advisor from SEAI who recommended that Jim would attend a SEAI workshop on renewable energy heating systems. Jim made an appointment with the Local Enterprise Office to discuss the risks, challenges and benefits of setting up his own company. He was assigned a business mentor who discussed the different options for establishing himself as a sole-trader, a partnership or setting up a public limited company. He learned about professional indemnity; employers insurance; health and safety legislation. They discussed location, staff requirements and promoting his business. Jim’s mentor made him realise that preparation is the single most important thing he could do to ensure his business gets off the ground. His mentor suggested that Jim should sign up to the Local Enterprise Office Start Your Own Business programme. This programme guides potential entrepreneurs through the various aspects of business planning. In particular, Jim should attend the module dealing with basic bookkeeping as this is something he is not familiar with. Jim decided he was willing to take a risk and launched Jim’s Green Heating. He invested his personal savings in the business along with securing a small business loan from his local bank. Initially, he decided that he would set up as a sole-trader with a view to expansion if the business grows.",
-    questionText: "Explain three of the following terms. (i) mentor (iii) sole trader (ii) bookkeeping (iv) upskill",
+    questionText: "Explain three of the following terms.\n(i) mentor\n(ii) bookkeeping\n(iii) sole trader\n(iv) upskill",
     tariffModel: {"kind":"fixed","notation":"Original 2020 allocation; conflicting quotas explicitly held"}, totalMarks: 6,
     rows: [
     { id: "definitions", kind: "criterion", verbatim: "Explain three of the following terms", marks: 6, contextNote: "Choose THREE of FOUR original terms,1+1each; all four labels/models remain available. Complete original models: Mentor: A mentor is a person who provides advice, guidance and support to a person while they are setting up and running their business. Where the knowledge, skills, insights and entrepreneurial capability of experienced business practitioners is matched with small business owner/managers who need practical and strategic one to one advice and guidance. The mentor contributes independent, informed observations and advice to aid decision making over a period of time. A free, trusted confidante. A mentor may be provided by the Local Enterprise Office. | Bookkeeping: It involves recording on a daily basis the financial transactions of the business. Transactions (debits and credits) include purchases, sales, receipts, and payments by an individual person or an organisation/corporation. Bookkeeping is the term used to refer to the preparation of accounts for a business. It is part of the accounting process. | Sole trader: A sole trader is a person who owns and runs their own business. Sole trader refers to the legal structure of the business, rather than the number of employees. As such, while a business registered as a sole trader might only consist of the owner, it might also consist of the owner and additional employees. They keep all the profits (if any). They make all the decisions but have unlimited liability, which means they could lose everything they have invested in the business, including personal assets if the business fails to succeed. | Upskill: To learn new skills or to teach workers new skills. It focuses more on improving/updating worker’s skills so they can work within the same job. Upskilling requires an employee to enhance their value to his/her organisation by improving their current skill set.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]}] },
@@ -3676,13 +3676,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2020 Common Level — © State Examinations Commission.",
     id: "lcvp-2020-cl-c4ai", topicId: "lcvp-link-modules-0-2", conceptId: "career-chose-benefit-undertaking-investigation",
-    section: "C", questionRef: "2020 CL Section C Q4(a)(i)",
+    section: "C", questionRef: "2020 CL Section C Q4(a)(i) — Career name",
     stem: "You have been asked to complete an investigation on a career of your choice.",
     questionText: "Name the career you chose and outline one benefit to you from undertaking this investigation.",
-    tariffModel: {"kind":"fixed","notation":"Original 2020 allocation; conflicting quotas explicitly held"}, totalMarks: 2,
+    tariffModel: {"kind":"fixed","notation":"One valid career 1 mark | One valid benefit 1 mark"}, totalMarks: 1,
     rows: [
-    { id: "career", kind: "point", verbatim: "One valid career", marks: 1, contextNote: "Name the career investigated; the source prints no named career example and none is invented." },
-    { id: "benefit", kind: "point", verbatim: "One valid benefit", marks: 1, contextNote: "ONE benefit of investigating that SAME career. Full source pool: Get information on the work involved/duties of the career. | Find entry routes into the career/pathways. | Skills/Qualities necessary for the career. | Find out if you are suitable/if you would still like to pursue this career." },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 1, contextNote: "Practice scope: Career name. One valid career at one mark. Printed directions: One valid career 1 mark | One valid benefit 1 mark. Original guidance: Name the career investigated; the source prints no named career example and none is invented.", permittedMarks: [0,1], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -17693,6 +17692,30 @@ export const CARDS: SecCard[] = [
                 30
           ],
           "attribution": "SEC LCVP Link Modules 2019 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2020, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2020 Common Level — © State Examinations Commission.",
+    id: "lcvp-2020-cl-c4ai-2", topicId: "lcvp-link-modules-0-2", conceptId: "career-chose-benefit-undertaking-investigation-r7-part-2",
+    section: "C", questionRef: "2020 CL Section C Q4(a)(i) — Benefit of investigating it",
+    stem: "You have been asked to complete an investigation on a career of your choice.\n\nName the career you chose and outline one benefit to you from undertaking this investigation.",
+    questionText: "Name the career you chose and outline one benefit to you from undertaking this investigation.",
+    tariffModel: {"kind":"fixed","notation":"One valid career 1 mark | One valid benefit 1 mark"}, totalMarks: 1,
+    rows: [
+    { id: "benefit", kind: "point", verbatim: "One valid benefit", marks: 1, contextNote: "Practice scope: Benefit of investigating it. One valid benefit at one mark. ONE benefit of investigating that SAME career. Full source pool: Get information on the work involved/duties of the career. | Find entry routes into the career/pathways. | Skills/Qualities necessary for the career. | Find out if you are suitable/if you would still like to pursue this career." },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                25
+          ],
+          "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
           "presentationNote": "Read the complete original source and question in context."
     },
   } as SecCard,

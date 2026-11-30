@@ -17,4 +17,5 @@ export const LCVP_BATCH4_ADDED_IDS = [
   'lcvp-2019-cl-c1a-2',
   'lcvp-2019-cl-c4a-2',
   'lcvp-2019-cl-c5d-2',
+  'lcvp-2020-cl-c4ai-2',
 ] as const;

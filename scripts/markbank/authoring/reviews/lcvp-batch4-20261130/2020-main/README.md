@@ -1,0 +1,5 @@
+Link Modules 2020: all 47/47 independently counted asks are covered after the exact approved corrections. This sitting adds 1 cards and corrects 2 existing cards. Every existing ID and concept remains. Each approved group's combined marks are unchanged; the complete sitting still offers 210 marks. All other runtime cards and other subjects are unchanged.
+
+Original paper/scheme hashes and prior full visual readings were rechecked. Question and answer fields match the reviewed source candidate. Every ask joins its own source booklet question under the settled heading. Required application checks, preservation, card lint, source reconciliation and lint pass. The earlier test assertions and any failed wrapper attempt are retained.
+
+Branch source coverage is 541/905 asks, with 364 open. #455/#456 are separately submitted from overlapping main baselines; these overlapping totals must not be added. No whole-subject, live, scoring or recording completion claim is made. Shared confidence-only scoring and exact-booklet navigation remain with the coordinator.
