@@ -30,14 +30,14 @@ describe('Accounting original-source fallback', () => {
     const originalScope = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
     expect(originalScope).toHaveLength(130);
     const repaired = reconstructed.map(item => item.cardId);
-    expect(repaired).toHaveLength(12);
+    expect(repaired).toHaveLength(14);
     const remainingOriginal = originalScope.filter(id => !repaired.includes(id));
-    expect(remainingOriginal).toHaveLength(118);
+    expect(remainingOriginal).toHaveLength(116);
     const reviewedAdditional = additionalSourceReviews.cards.map(card => card.cardId);
     expect(reviewedAdditional).toHaveLength(17);
     expect(reviewedAdditional.some(id => originalScope.includes(id))).toBe(false);
     const expected = [...remainingOriginal, ...reviewedAdditional].sort();
-    expect(expected).toHaveLength(135);
+    expect(expected).toHaveLength(133);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
     expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
@@ -107,6 +107,59 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1.5 of 4 marks claimed/)).toBeInTheDocument();
     fireEvent.click(loan);
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
+  });
+
+  it('completes 2018 explanations and retains their unsplit published awards', () => {
+    const cases = [
+      ['2(d)', 'The reducing balance applies', 'percentage figure is often an approximation.', 8],
+      ['3(b)', 'It reduces fraud', 'preparation of financial statements.', 8],
+      ['4(c)', 'What security can she offer?', 'cover a loan of €150,000.', 6],
+      ['5(c)', 'Period of credit received from creditors', 'should invest in this business.', 10],
+      ['6(b)', 'thereby discouraging fraud.', 'responsible to them.', 10],
+      ['7(e)', 'The relevant errors are corrected', 'the balance is then eliminated.', 6],
+      ['8(a)(iii)', 'only realised profits', 'lower of cost or net realisable value.', 1],
+      ['8(b)(iv)', '7. The valuation of closing stock', 'preparation of financial statements.', 6],
+      ['9(c)', 'This allows corrective action to be taken.', 'costs at a different level of activity.', 5],
+    ] as const;
+    for (const [part, middle, end, marks] of cases) {
+      const card = byId(`acc-2018-hl-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows).toHaveLength(1);
+      expect(card.rubric.rows![0].text).toContain(middle);
+      expect(card.rubric.rows![0].text.endsWith(end)).toBe(true);
+      expect(card.rubric.rows![0].text).not.toContain('Workings');
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(card.rubric.rows![0].marks).toBe(marks);
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    }
+  });
+
+  it('retains the complete 2018 investment assessment and candidate-own-figure rule', () => {
+    const card = byId('acc-2018-hl-q5(b)');
+    expect(card.rubric.rows!.map(row => row.marks)).toEqual([4, 7, 4, 7, 7, 6, 5]);
+    expect(card.rubric.rows![0].text).toContain('would not be satisfied');
+    expect(card.rubric.rows![1].text).toContain('18.86 cent in 2017');
+    expect(card.rubric.rows![2].text).toContain('accept candidates own figure for dividend cover');
+    expect(card.rubric.rows![4].text).toContain('would concern debenture holders.');
+    expect(card.rubric.rows![5].text).toContain('poor investment decisions by management.');
+    expect(card.rubric.rows![6].text.endsWith('this may prove difficult.')).toBe(true);
+    expect(card.rubric.allocationNote).toContain('explicitly accepts candidates’ own dividend-cover figure');
+    expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1, [accountingRowScoreId('r3')]: 1 })).toBe(8);
+  });
+
+  it('replaces 2018 numbered-heading placeholders with complete published notes', () => {
+    const card = byId('acc-2018-hl-q6(a)-notes');
+    expect(card.rubric.rows!.map(row => row.marks)).toEqual([6, 5, 4, 2, 7]);
+    expect(card.rubric.rows![0].text).toContain('Stocks are valued on a first in first out basis');
+    expect(card.rubric.rows![1].text).toContain('Directors’ fees €22,000');
+    expect(card.rubric.rows![2].text).toContain('7.57 cent per share €45,400');
+    expect(card.rubric.rows![2].text).toContain('8 cent per share €9,600');
+    expect(card.rubric.rows![3].text).toContain('a cost of €120,000.');
+    expect(card.rubric.rows![4].text).toContain('Columns: Land and Buildings; Delivery Vans; Total (€).');
+    expect(card.rubric.rows![4].text.endsWith('850,000; 131,200; 981,200.')).toBe(true);
+    expect(card.rubric.allocationNote).toContain('€22,000 while the paper and administration working specify €32,000');
+    expect(rubricMarks(card, Object.fromEntries(['r2', 'r3', 'r4', 'r5'].map(id => [accountingRowScoreId(id), 1])))).toBe(0);
+    expect(rubricMarks(card, { [accountingRowScoreId('operating-profit-note')]: 1 })).toBe(5);
   });
 
   it('restores complete 2017 explanations without creating item tariffs', () => {

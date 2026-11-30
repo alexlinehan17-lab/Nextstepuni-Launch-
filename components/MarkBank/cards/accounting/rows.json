@@ -33530,15 +33530,14 @@
    ]
   },
   "acc-2018-hl-q2(d)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(d) (i) Deprecation is the measure of loss in value of a fixed asset over its useful economic life as a result of wear and tear, passage of time, obsolescence and extraction. The amount allocated in each accounting period is treated as an expense to be set against revenue in the calculation of profit. Depreciation is an example of the matching concept in practice. The value of the asset is used up",
+     "text": "(i) Deprecation is the measure of loss in value of a fixed asset over its useful economic life as a result of wear and tear, passage of time, obsolescence and extraction. The amount allocated in each accounting period is treated as an expense to be set against revenue in the calculation of profit. Depreciation is an example of the matching concept in practice. The value of the asset is used up in the business (its depreciable amount) is matched to those accounting periods that are expected to benefit from it. (ii) The straight line method is where the same amount of the cost of the asset is written off each year. It is appropriate in the case of an asset that remains in the business over a long period of time and loses value slowly, for example assets such as buildings that generate profit over many years. The straight‐line method involves spreading the depreciable amount evenly over the estimated useful life of the asset. Using this method, the depreciation is the same figure each year, which suggests that the asset is being used up at an even rate. The reducing balance applies a constant percentage to the gradually carrying amount balance so that the amount of depreciation expense diminishes over the useful life of the asset. The amount written off is high in early years and reduces each year until written off. This method is appropriate in the case of an asset which loses most of its value in the years immediately after purchase e.g. vehicles, computer, equipment etc., (assets that become obsolete quickly because of changes in technology). It should be noted that relatively few businesses use the reducing balance method and, where it is used, the percentage figure is often an approximation.",
      "marks": 8,
      "page": 8,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -33639,15 +33638,14 @@
    ]
   },
   "acc-2018-hl-q3(b)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(b) (i) If drawings are not treated correctly they may be entered in error as a business expense with the result that the profit figure will be reduced/understated. It is also essential to control/monitor how much is taken from the business in the form of drawings. (ii) Importance of double entry bookkeeping for Walsh: • It provides a more accurate look at the financial position of a business than",
+     "text": "(i) If drawings are not treated correctly they may be entered in error as a business expense with the result that the profit figure will be reduced/understated. It is also essential to control/monitor how much is taken from the business in the form of drawings. (ii) Importance of double entry bookkeeping for Walsh: • It provides a more accurate look at the financial position of a business than single entry bookkeeping due to the matching principle which uses accrual accounting rules to record revenue and expenses. • It reduces errors by providing checks and balances. • It reduces fraud because it allows transactions to be traced/audited. • It can be used in the preparation of financial statements.",
      "marks": 8,
      "page": 10,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -33907,15 +33905,14 @@
    ]
   },
   "acc-2018-hl-q4(c)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(c) Factors to be considered before granting loan of €150,000: • Gearing – The firm has no long term loans at the moment which would encourage a lender to grant a loan. • Ability to pay interest – The net profit is €44,745 with no interest charges at present. The acid test ratio is 1.92:1 meaning the firm is liquid and could easily meet future interest charges. • What is the purpose of the loan? T",
+     "text": "Factors to be considered before granting loan of €150,000: • Gearing – The firm has no long term loans at the moment which would encourage a lender to grant a loan. • Ability to pay interest – The net profit is €44,745 with no interest charges at present. The acid test ratio is 1.92:1 meaning the firm is liquid and could easily meet future interest charges. • What is the purpose of the loan? The purpose of the loan is to update the IT system making the company more efficient going into the future. • What security can she offer? Security is adequate with fixed assets of €174,800 and investments of €100,000 to cover a loan of €150,000.",
      "marks": 6,
      "page": 13,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -33980,62 +33977,68 @@
    ]
   },
   "acc-2018-hl-q5(b)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "of the company for the following reasons: Performance",
+     "text": "The debenture holders would not be satisfied with the performance, state of affairs and prospects of the company for the following reasons:",
      "marks": 4,
-     "page": 15
+     "page": 15,
+     "block": true
     },
     {
      "id": "r2",
-     "text": "Profitability The company is profitable earning a return on capital employed in 2017 of 10.75% which is well above the return from risk‐free investments of 2% and the cost of borrowing of 6%. Profitability, however, has disimproved (negative trend) by 1.65% compared to 2016 when the return was 12.4%. Born2Run plc is definitely making less efficient use of its resources this year and the debenture ",
+     "text": "Performance. Profitability The company is profitable earning a return on capital employed in 2017 of 10.75% which is well above the return from risk‐free investments of 2% and the cost of borrowing of 6%. Profitability, however, has disimproved (negative trend) by 1.65% compared to 2016 when the return was 12.4%. Born2Run plc is definitely making less efficient use of its resources this year and the debenture holders would not be pleased with the dip in performance in 2017. The earnings per share has fallen from 20 cent in 2016 to 18.86 cent in 2017. This is also a negative trend and cause for concern.",
      "marks": 7,
-     "page": 15
+     "page": 15,
+     "block": true
     },
     {
      "id": "r3",
-     "text": "Dividend Policy",
+     "text": "Dividend Policy The dividend cover is 2.28 times and this is an improvement on last year’s dividend cover of 1.3 times (2 times). Debenture holders would be happy that Born2Run plc is retaining more of its profits for expansion and future repayments of loans. The percentage of the profits distributed to shareholders is 43.96% which is an improvement on the 50% distributed in 2016. If there is any evidence that candidates’ dividend cover figure has been affected by the incorrect dividend cover figure in 2016 accept candidates own figure for dividend cover.",
      "marks": 4,
-     "page": 15
+     "page": 15,
+     "block": true
     },
     {
      "id": "r4",
-     "text": "Liquidity Born2Run plc has liquidity problems with an acid test ratio of 0.88:1, for every €1 of short‐term",
+     "text": "State of Affairs. Liquidity Born2Run plc has liquidity problems with an acid test ratio of 0.88:1, for every €1 of short‐term debt the firm has only 88 cent in liquid assets. This is also a disimproving trend compared to 2016 when the acid test ratio was 1.3:1. The worsening of the ratio is a major cause of concern to debenture holders because the company may have difficulty paying future interest. If this trend continues, the ability to pay interest would come under pressure and funds would not be available to invest for the purpose of repaying the loan.",
      "marks": 7,
-     "page": 15
+     "page": 15,
+     "block": true
     },
     {
      "id": "r5",
-     "text": "Gearing Born2Run plc is highly geared with a debt to capital employed of 53.76% and a debt to equity ratio of 116.28%. The company’s long‐term finance is sourced more by long‐term debt than by equity which means it is a higher risk and will have high interest payments. The gearing position has worsened from 2016 when it was lowly geared with a gearing percentage of 41%. Born2Run are now more depen",
+     "text": "Gearing Born2Run plc is highly geared with a debt to capital employed of 53.76% and a debt to equity ratio of 116.28%. The company’s long‐term finance is sourced more by long‐term debt than by equity which means it is a higher risk and will have high interest payments. The gearing position has worsened from 2016 when it was lowly geared with a gearing percentage of 41%. Born2Run are now more dependent on outside borrowing. Interest cover has worsened from 6.3 times in 2016 to 5.5 times in 2017. The company is still well able to meet its interest commitments, but the worsening trend combined with poor liquidity would concern debenture holders.",
      "marks": 7,
-     "page": 16
+     "page": 16,
+     "block": true
     },
     {
      "id": "r6",
-     "text": "Security Fixed assets are valued at €650,000. Debenture holders would like to know does this reflect their true value and has depreciation been accounted for. However, as the debentures are €300,000, it would appear that there is more than adequate security to cover the loans. Born2Runplc also has investments which cost €200,000 but the debenture holders would be disappointed at the fact that the ",
+     "text": "Security Fixed assets are valued at €650,000. Debenture holders would like to know does this reflect their true value and has depreciation been accounted for. However, as the debentures are €300,000, it would appear that there is more than adequate security to cover the loans. Born2Runplc also has investments which cost €200,000 but the debenture holders would be disappointed at the fact that the investments now have a market value of €150,000. This would indicate poor investment decisions by management.",
      "marks": 6,
-     "page": 16
+     "page": 16,
+     "block": true
     },
     {
      "id": "r7",
-     "text": "Sector Short‐term prospects are not that encouraging due to the fact that the company operates as a retailer in the sportswear industry, which is highly competitive, with leading brands dominating the industry. Long‐term prospects are better with rising incomes and a greater emphasis on keeping fit and buying new sportswear, on a regular basis. However to protect itself from the intense competitio",
+     "text": "Prospects. Sector Short‐term prospects are not that encouraging due to the fact that the company operates as a retailer in the sportswear industry, which is highly competitive, with leading brands dominating the industry. Long‐term prospects are better with rising incomes and a greater emphasis on keeping fit and buying new sportswear, on a regular basis. However to protect itself from the intense competition in the industry, Born2Run would need to spend large amounts of money on brand proliferation and advertising but considering their current liquidity situation, this may prove difficult.",
      "marks": 5,
-     "page": 16
+     "page": 16,
+     "block": true
     }
    ]
   },
   "acc-2018-hl-q5(c)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(c) Period of credit allowed to debtors The length of time it takes a debtor to settle their account has improved by 20 days (from 60 days to 40 days). This is a good trend. The liquidity position of the business is improving as it is collecting debts more efficiently/quickly. However, while its liquidity position has improved, the collection period from debtors is longer than the average credit p",
+     "text": "Period of credit allowed to debtors The length of time it takes a debtor to settle their account has improved by 20 days (from 60 days to 40 days). This is a good trend. The liquidity position of the business is improving as it is collecting debts more efficiently/quickly. However, while its liquidity position has improved, the collection period from debtors is longer than the average credit period of 34 days received from creditors. Period of credit received from creditors The length of time the business has to settle accounts with suppliers has improved by 14 days. (It has increased from 20 – 34 days.) This is improving the liquidity position as it is taking longer to settle its accounts with suppliers. However, the business may lose out on discounts for prompt payment which may have a negative effect on its liquidity. Stock Turnover Stock turnover has worsened. It has fallen from 12 times to 6 times. This is a negative trend. The liquidity position of the business has worsened as it is taking much longer to sell stock. This may mean it may have too much money tied up in stock, when it could have been used for other purposes. If the decrease in stock turnover is as a result of decreasing sales, this will also have a negative effect on liquidity as it will have less revenue. I would not recommend that Born2Run plc should invest in this business.",
      "marks": 10,
      "page": 16,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -34143,41 +34146,42 @@
    ]
   },
   "acc-2018-hl-q6(a)-notes": {
-   "how": "partition",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "Tangible Fixed Assets Buildings were revalued at the end of this year and have been included in the accounts at their revalued amount. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life, as follows: Buildings 2% per annum straight line basis Delivery vans 20% per annum reducing balance basis Stocks are valued on a f",
+     "text": "Accounting Policy Notes. Tangible Fixed Assets Buildings were revalued at the end of this year and have been included in the accounts at their revalued amount. Depreciation is calculated in order to write off the value or cost of tangible fixed assets over their estimated useful economic life, as follows: Buildings 2% per annum straight line basis Delivery vans 20% per annum reducing balance basis Stocks are valued on a first in first out basis at the lower of cost or net realisable value.",
      "marks": 6,
-     "page": 19
+     "page": 19,
+     "block": true
     },
     {
-     "id": "r2",
-     "text": "2. Operating Profit 2.",
+     "id": "operating-profit-note",
+     "text": "Operating Profit The operating profit is arrived at after charging: Depreciation on tangible fixed assets €48,000 Patent amortised €7,000 Directors’ fees €22,000 Auditors’ fees €16,000 Legal fees €5,000",
      "marks": 5,
      "page": 19,
-     "figure": "2."
+     "block": true
     },
     {
-     "id": "r3",
-     "text": "3. Dividends 3.",
+     "id": "dividends-note",
+     "text": "Dividends Ordinary Dividend Paid 7.57 cent per share €45,400 Preference Dividends Paid 8 cent per share €9,600",
      "marks": 4,
      "page": 19,
-     "figure": "3."
+     "block": true
     },
     {
-     "id": "r4",
-     "text": "4. Capital expenditure commitments note 4.",
+     "id": "capital-commitments-note",
+     "text": "Capital expenditure commitments note The company has entered into a preliminary contract with Stewart Ltd for the building of an extension to its premises for the sum of €400,000. They also intend to carry out further capital improvements to existing premises at a cost of €120,000.",
      "marks": 2,
      "page": 20,
-     "figure": "4."
+     "block": true
     },
     {
-     "id": "r5",
-     "text": "5. Tangible Fixed Assets 5.",
+     "id": "tangible-fixed-assets-note",
+     "text": "Tangible Fixed Assets. Columns: Land and Buildings; Delivery Vans; Total (€). Cost 01/01/2017: 840,000; 280,000; 1,120,000. Disposal: (80,000); —; (80,000). Revaluation surplus: 90,000; —; 90,000. Cost after disposal and revaluation: 850,000; 280,000; 1,130,000. Accumulated depreciation 01/01/2017: 81,300; 116,000; 197,300. Charge for year 31/12/2017: 15,200; 32,800; 48,000. Transfer to revaluation: (96,500); —; (96,500). Accumulated depreciation after transfer: —; 148,800; 148,800. Net book value 01/01/2017: 758,700; 164,000; 922,700. Net book value 31/12/2017: 850,000; 131,200; 981,200.",
      "marks": 7,
      "page": 20,
-     "figure": "5."
+     "block": true
     }
    ]
   },
@@ -34277,15 +34281,14 @@
    ]
   },
   "acc-2018-hl-q6(b)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(b) How does the auditor safeguard the interests of the shareholders? • By examining the financial statements and giving an assurance that they give a true and fair view. • By preparing an audit report and giving an assurance that the financial statements have been prepared in accordance with the Companies Acts and accounting standards and practices. • By being able to threaten a qualified audit r",
+     "text": "How does the auditor safeguard the interests of the shareholders? • By examining the financial statements and giving an assurance that they give a true and fair view. • By preparing an audit report and giving an assurance that the financial statements have been prepared in accordance with the Companies Acts and accounting standards and practices. • By being able to threaten a qualified audit report thereby discouraging fraud. • Being independent of the directors, the auditor is appointed by the shareholders and is responsible to them.",
      "marks": 10,
      "page": 20,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -34620,15 +34623,14 @@
    ]
   },
   "acc-2018-hl-q7(e)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(e) Purpose of a suspense a/c • A suspense a/c is used when there is a mistake in the accounts that prevents the trial balance from balancing. • The difference between the debit and the credit side of the trial balance is entered in the suspense a/c, until the errors are discovered, in order to allow the trial balance to balance. The relevant errors are corrected through the suspense account and t",
+     "text": "Purpose of a suspense a/c • A suspense a/c is used when there is a mistake in the accounts that prevents the trial balance from balancing. • The difference between the debit and the credit side of the trial balance is entered in the suspense a/c, until the errors are discovered, in order to allow the trial balance to balance. The relevant errors are corrected through the suspense account and the balance is then eliminated.",
      "marks": 6,
      "page": 23,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -34713,13 +34715,14 @@
    ]
   },
   "acc-2018-hl-q8(a)(iii)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Prudence concept and valuation of stock The prudence concept states caution should be exercised when preparing financial statements. Therefore, only realised profits should be included in the accounts. However, provision should be made for all expected expenses and losses. The prudence concept ensures that profits are not overstated and losses not understated. If closing stock was overvalued",
+     "text": "Prudence concept and valuation of stock The prudence concept states caution should be exercised when preparing financial statements. Therefore, only realised profits should be included in the accounts. However, provision should be made for all expected expenses and losses. The prudence concept ensures that profits are not overstated and losses not understated. If closing stock was overvalued then profits would be overstated. Therefore stocks should be valued at the lower of cost or net realisable value.",
      "marks": 1,
-     "page": 25
+     "page": 25,
+     "block": true
     }
    ]
   },
@@ -34904,15 +34907,14 @@
    ]
   },
   "acc-2018-hl-q8(b)(iv)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Role of the Management Accountant The management accountant is a key member of an organisation’s management team who makes a vital contribution to the managerial functions of planning, controlling and decision making. The management accountant is responsible for: 1. Preparing data/gathering information required for formulating plans. 2. Recording costs and providing details of the cost of pro",
+     "text": "Role of the Management Accountant The management accountant is a key member of an organisation’s management team who makes a vital contribution to the managerial functions of planning, controlling and decision making. The management accountant is responsible for: 1. Preparing data/gathering information required for formulating plans. 2. Recording costs and providing details of the cost of products and departments. 3. Participation in the creation and executing of budgets. 4. Assisting in the control of operations by comparing actual costs with budgeted costs. 5. Providing data for decisions that require managers to select between alternative courses of action. 6. Ensuring that relevant data is provided to managers on a timely basis and that the data is readily understandable. 7. The valuation of closing stock which is then used in the preparation of financial statements.",
      "marks": 6,
      "page": 27,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -35192,15 +35194,14 @@
    ]
   },
   "acc-2018-hl-q9(c)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(c) (i) Distinguish between contribution and profit Contribution is sales revenue less variable costs. This goes towards paying off the fixed costs. Once the fixed costs are paid off, any further contribution goes towards profit. Profit is sales revenue less total costs (fixed and variable). (ii) Outline why Conlon Ltd would prepare a flexible budget. 1. To show management the cost levels at diffe",
+     "text": "(i) Distinguish between contribution and profit Contribution is sales revenue less variable costs. This goes towards paying off the fixed costs. Once the fixed costs are paid off, any further contribution goes towards profit. Profit is sales revenue less total costs (fixed and variable). (ii) Outline why Conlon Ltd would prepare a flexible budget. 1. To show management the cost levels at different levels of production. 2. To compare actual costs and budgeted costs at the same level of activity. 3. To compare budgeted costs and actual costs in order to identify variances. This allows corrective action to be taken. 4. To help in controlling costs or planning production levels. It is misleading to compare the budgeted costs at one level of activity with the actual costs at a different level of activity.",
      "marks": 5,
      "page": 32,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },

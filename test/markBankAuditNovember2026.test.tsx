@@ -15,6 +15,7 @@ import { CARDS as dcg } from '../components/MarkBank/cards/dcg/ordinary';
 import { CARDS as lithuanian } from '../components/MarkBank/cards/lithuanian/higher';
 import { CARDS as physicsOL } from '../components/MarkBank/cards/physics/ordinary';
 import accounting from '../components/MarkBank/cards/accounting/rows.json';
+import { accountingCardsForLevel } from '../components/MarkBank/cards/accounting/factory';
 import { vaultPdf } from '../components/PaperTrail/vaultDocs';
 import { isPointCard, tariffReconciles, unpricedSectionLine, type SecCard } from '../types/markBank';
 
@@ -34,6 +35,24 @@ const show = (card: SecCard) => render(<SessionScreen cards={[card]} subjectLabe
   onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
 
 describe('source-confirmed audit repairs', () => {
+  it('keeps the original Accounting example answerable and prints a real apostrophe in scheme copy', async () => {
+    vi.mocked(vaultPdf).mockClear();
+    const card = accountingCardsForLevel('ordinary').find(card => card.id === 'acc-2015-ol-q6(a)')!;
+    expect(card.sourceMaterial?.pages).toEqual([7]);
+    show(card);
+    fireEvent.click(screen.getByRole('button', { name: /Open accounting data/i }));
+    expect(await screen.findByTestId('official-pdf')).toHaveTextContent(/^7$/);
+    expect(vi.mocked(vaultPdf).mock.calls.some(([url]) => decodeURIComponent(String(url)).includes('papers/lc/accounting/2015/paper/LC032GLP000EV.pdf'))).toBe(true);
+    fireEvent.click(screen.getByRole('button', { name: 'Close accounting data' }));
+    fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
+    expect(screen.getByText('The scheme’s own lines with their marks, as printed; 0 of 30 marks claimed.')).toBeInTheDocument();
+    expect(document.body.textContent).not.toContain('\\u2019');
+    for (const text of ['Operating Profit 83,000', 'Add Depreciation 7,000', 'Increase in Stock (5,000)',
+      'Increase in Debtors (4,000)', 'Decrease in Creditors (1,000)', 'Net Cash inflow from Operating Activities 80,000']) {
+      expect(screen.getByRole('button', { name: new RegExp(text.replace(/[()]/g, '\\$&')) })).toBeInTheDocument();
+    }
+  });
+
   it('shows Maths original print before answering, without a second retold question', async () => {
     const card = find(maths, 'maths-2026-hl-p2-q1-a');
     show(card);

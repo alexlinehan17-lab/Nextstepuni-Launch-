@@ -12,12 +12,12 @@
     {
       "id": "accounting",
       "status": "active",
-      "next": "Forty-eight original Accounting boundary candidates are source reviewed; continue the remaining 77, starting with 2018. Seventeen additional tasks are complete. Review new whole-source answers and seven complete priced multi-block answers in the agreed design."
+      "next": "Fifty-nine original Accounting boundary candidates are source reviewed; continue the remaining 66, starting with 2019. Seventeen additional tasks are complete. Review new whole-source answers and nine complete priced multi-block answers in the agreed design."
     },
     {
       "id": "original-issues",
       "status": "active",
-      "next": "Four original Mathematics, three Applied Maths and two Business issues have source/component evidence, with full visual acceptance still open. Continue reconciling all 203 issues against sources and subject PRs."
+      "next": "Four original Mathematics, three Applied Maths, two Business and the Accounting escape-code issue have source/component evidence, with full visual acceptance still open. Continue reconciling all 203 issues against sources and subject PRs."
     },
     {
       "id": "source-dependencies",

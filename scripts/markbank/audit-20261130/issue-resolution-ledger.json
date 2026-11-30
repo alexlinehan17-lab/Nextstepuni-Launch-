@@ -979,7 +979,7 @@
       "categories": [
         "O2"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "acc-2015-ol-q6(a)",
@@ -997,8 +997,29 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        {
+          "file": "accounting-original-issue.json",
+          "finding": "The shared AccountingAssessment copy contains a real apostrophe in “The scheme’s own lines”. The current card opens the complete original input accounts on paper page 7 before reveal, including operating profit 83,000 and both years’ balance sheets. Its six solution rows exactly match scheme page 10 and published 3/6/6/6/6/3 allocations. The historical proposed omission is absent from current source bindings.",
+          "sources": [
+            {
+              "source": "paper-trail-corpus/exampapers/2015/LC032GLP000EV.pdf",
+              "sha256": "216336c192ab6583d9f4dbc8cab9e7bb180725bc53a42a2ff152844569f7b5b3",
+              "visuallyReadPages": [
+                7
+              ]
+            },
+            {
+              "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+              "sha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+              "visuallyReadPages": [
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "remaining": "Actual device/theme review and final coordinator integration remain open; the source reader PDF canvas is mocked in component tests."
     },
     {
       "id": "accounting-issue-2",
