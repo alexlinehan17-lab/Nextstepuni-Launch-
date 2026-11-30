@@ -50,6 +50,11 @@ describe('module navigation sidebar', () => {
 
     const navigation = screen.getByLabelText('Module navigation');
     expect(screen.getByRole('button', { name: 'Back to modules' })).toHaveAttribute('type', 'button');
+    // On a laptop a module opens with its steps hidden (Alex, 29 Nov 2026); the same icon brings them out.
+    const open = screen.getByRole('button', { name: 'Expand module navigation' });
+    expect(open).toHaveAttribute('aria-expanded', 'false');
+    expect(navigation).toHaveAttribute('aria-hidden', 'true');
+    fireEvent.click(open);
     const collapse = screen.getByRole('button', { name: 'Collapse module navigation' });
     expect(collapse).toHaveAttribute('aria-expanded', 'true');
     expect(navigation).toHaveAttribute('aria-hidden', 'false');

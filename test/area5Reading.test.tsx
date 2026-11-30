@@ -137,6 +137,9 @@ describe('reading a module on a phone', () => {
     render(<Reader start={partway} />);
     expect(await screen.findByRole('heading', { name: 'Reading part 4' })).toBeInTheDocument();
     expect(screen.queryByRole('button', { name: 'Continue reading' })).not.toBeInTheDocument();
+    // The steps open hidden on a laptop (Alex, 29 Nov 2026) and come out with the icon in the bar.
+    expect(screen.queryByRole('complementary', { name: 'Module navigation' })).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Expand module navigation' }));
     const steps = screen.getByRole('complementary', { name: 'Module navigation' });
     expect(within(steps).getAllByRole('button', { name: /^Part \d\./ })).toHaveLength(5);
     expect(within(steps).getByRole('progressbar', { name: 'Reading progress' })).toHaveAttribute('aria-valuenow', '3');

@@ -155,18 +155,23 @@
 
 /* ── A laptop: today's bones in the system's look (board c-read-desk; Alex, 26 Nov 2026: "keep the txt in a
    box ... keep the bones") ─ beside sidebar B, one group centred in the space: the steps and progress down the
-   left, the step on the screen's one sheet; the bar and the footer line up with the group's edges. */
+   left, the step on the screen's one sheet; the bar and the footer line up with the group's edges.
+   It uses the room (Alex, 29 Nov 2026, choice A "Fill the room"): the group is the laptop page (--page-w: the
+   room less 48px at each side, up to 1280px), the words run the width of the box, and the steps open hidden;
+   brought out, they take the first third and the box the second and third, in one 320ms move. */
 .rd-desk { display: flex; min-height: 100dvh; flex-direction: column; background: var(--surface-canvas); }
-.rd-dgroup { width: min(936px, 100% - 2 * var(--space-6)); margin: 0 auto; }
+.rd-dgroup { width: var(--page-w); margin: 0 auto; }
 .rd-dbar { position: sticky; top: 0; z-index: var(--z-sticky); background: var(--surface-canvas); }
 .rd-dbar-row { display: flex; align-items: center; justify-content: space-between; height: 64px; border-bottom: 1px solid var(--hairline); }
 .rd-dbar .rd-dback { margin-left: -10px; }
 .rd-dbar-end { display: flex; align-items: center; gap: var(--space-2); }
 .rd-dnotes > span { display: inline-flex; align-items: center; gap: var(--space-2); font-size: 15px; line-height: 20px; }
-.rd-dbody { display: grid; flex: 1 0 auto; grid-template-columns: 224px minmax(0, 1fr); column-gap: 40px; align-items: start; padding-top: 28px; padding-bottom: var(--space-8); }
-.rd-desk[data-contents='false'] .rd-dbody { grid-template-columns: minmax(0, 1fr); }
-.rd-desk[data-contents='false'] .rd-dsteps { display: none; }
-.rd-dsteps { position: sticky; top: 92px; display: flex; flex-direction: column; gap: 20px; max-height: calc(100dvh - 190px); overflow-y: auto; scrollbar-width: none; }
+.rd-dbody { display: flex; flex: 1 0 auto; align-items: flex-start; padding-top: 28px; padding-bottom: var(--space-8); container-type: inline-size; }
+/* the steps' column grows from nothing to the first third less the gap; what is in it keeps its open width, so
+   it is uncovered, not squeezed; the box (the sheet) takes the rest and changes width in the same move */
+.rd-dsteps { position: sticky; top: 92px; display: flex; flex: none; flex-direction: column; gap: 20px; width: 0; max-height: calc(100dvh - 190px); margin-right: 0; overflow-x: hidden; overflow-y: auto; opacity: 0; visibility: hidden; scrollbar-width: none; transition: width var(--t-step) var(--ease-sheet), margin-right var(--t-step) var(--ease-sheet), opacity var(--t-ui) linear, visibility 0s linear var(--t-step); }
+.rd-dsteps > * { width: calc(100cqw / 3 - var(--space-12)); flex: none; }
+.rd-desk[data-contents='true'] .rd-dsteps { width: calc(100cqw / 3 - var(--space-12)); margin-right: var(--space-12); opacity: 1; visibility: visible; transition: width var(--t-step) var(--ease-sheet), margin-right var(--t-step) var(--ease-sheet), opacity var(--t-ui) linear, visibility 0s; }
 .rd-dsteps .rd-nb { align-items: flex-start; gap: var(--space-3); }
 .rd-dsteps .rd-nb-title { font-size: 19px; line-height: 24px; }
 .rd-dsteps .mr-reading-progress { margin: 0; color: var(--ink-primary); }
@@ -190,7 +195,7 @@
 .rd-dsteps .rd-more .ui-row-title { font-size: 15px; line-height: 21px; }
 .rd-dsteps .rd-more .ui-row-item:last-child .ui-row { border-bottom: 0; }
 /* the step on the screen's one sheet: white, a line, the soft lift, two sheets behind it (tilted less: it is tall) */
-.rd-dsheet { position: relative; isolation: isolate; min-width: 0; }
+.rd-dsheet { position: relative; isolation: isolate; flex: 1 1 0; min-width: 0; }
 .rd-dsheet::before, .rd-dsheet::after { content: ''; position: absolute; top: 0; right: 0; bottom: 0; left: 0; z-index: -1; border: 1px solid var(--outline-soft); border-radius: var(--r-card); background: var(--surface-paper); transform: rotate(-0.32deg); }
 .rd-dsheet::after { transform: rotate(0.32deg); }
 .rd-dsheet-face { position: relative; padding: 34px 44px 30px; border: 1px solid var(--outline-soft); border-radius: var(--r-card); background: var(--surface-paper); box-shadow: var(--lift); }
@@ -204,21 +209,25 @@
 /* on the sheet the exercise lies flat (no sheet on a sheet); its own boxes are what you press */
 .rd-reader--desk .wr-skin { margin: 36px 0 0; }
 .rd-reader--desk .wr-skin > div:first-child, .rd-reader--desk .wr-exercise { padding: 24px 0 0 !important; border: 0 !important; border-top: 1px solid var(--hairline) !important; border-radius: 0 !important; background: none !important; box-shadow: none; }
+/* a chart keeps today's widest size in the wide box (848px: today's 936px box less its padding), so it does not
+   grow taller and push its own controls below the fold; it stays at the left under its title and legend */
+.rd-reader--desk .wr-chart { max-width: 848px; }
 /* the footer: pinned; its hairline spans the group, the next step's name starts at the sheet's edge, Continue ends at it */
 .rd-desk .ui-foot.rd-dfoot { padding: 0; }
-.rd-dfoot-row { display: grid; grid-template-columns: 224px minmax(0, 1fr) auto; column-gap: 40px; align-items: center; padding: 14px 0 18px; border-top: 1px solid var(--hairline); }
-.rd-desk[data-contents='false'] .rd-dfoot-row { grid-template-columns: 0 minmax(0, 1fr) auto; column-gap: 0; }
-.rd-dneed { grid-column: 2; margin: 0; color: var(--ink-muted); font-size: 15px; line-height: 21px; }
-.rd-dfoot-row .rd-dgo { grid-column: 3; min-width: 280px; justify-content: space-between; }
+.rd-dfoot-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--space-4); align-items: center; padding: 14px 0 18px; border-top: 1px solid var(--hairline); container-type: inline-size; }
+.rd-dneed { grid-column: 1; margin: 0; padding-left: 0; color: var(--ink-muted); font-size: 15px; line-height: 21px; transition: padding-left var(--t-step) var(--ease-sheet); }
+.rd-desk[data-contents='true'] .rd-dneed { padding-left: calc(100cqw / 3); }
+.rd-dfoot-row .rd-dgo { grid-column: 2; min-width: 280px; justify-content: space-between; }
 /* where the window is too narrow for the steps beside the sheet, they move into Contents (as today below 980px) */
 .rd-dbar .rd-dcontents { display: none; }
 @media (max-width: 1099px) {
   .rd-dbar .rd-dcontents { display: inline-flex; }
   .rd-dbar .rd-dfold { display: none; }
-  .rd-dbody { grid-template-columns: minmax(0, 1fr); }
-  .rd-dsteps { display: none; }
-  .rd-dfoot-row { grid-template-columns: 0 minmax(0, 1fr) auto; column-gap: 0; }
-  .rd-dneed { padding-right: var(--space-4); }
+  .rd-dsteps, .rd-desk[data-contents='true'] .rd-dsteps { display: none; }
+  .rd-desk[data-contents='true'] .rd-dneed { padding-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rd-dsteps, .rd-desk[data-contents='true'] .rd-dsteps, .rd-dneed { transition: none; }
 }
 
 /* ── Finishing a module: Starguy steps in once, the ticks draw in ───────────────────────────────────── */

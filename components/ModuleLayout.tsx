@@ -109,7 +109,9 @@ export const ModuleLayout: React.FC<ModuleLayoutProps> = ({
   const resumeRequested = useRef(requestedModuleResume(moduleId));
   const [onCover, setOnCover] = useState(() => phone && requestedSection.current === undefined && !resumeRequested.current);
   const finish = React.useContext(ModuleFinishContext);
-  const [desktopSidebarOpen, setDesktopSidebarOpen] = useState(true);
+  // On a laptop a module opens with its steps hidden, every module, every time; the icon in the bar brings them
+  // out (Alex, 29 Nov 2026: "it should be auto toggled to not be there").
+  const [desktopSidebarOpen, setDesktopSidebarOpen] = useState(false);
   const [mobileSectionsOpen, setMobileSectionsOpen] = useState(false);
   const [referencesOpen, setReferencesOpen] = useState(false);
   const [notesOpen, setNotesOpen] = useState(false);

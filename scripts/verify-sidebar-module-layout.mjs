@@ -106,6 +106,27 @@ try {
     assert.ok(await frame.locator('.module-search-results').innerText(), 'Module search returns actual matching lessons');
     await capture('module-search', width, theme);
     await openModule('view=module&mod=implementation-protocol', width, theme);
+    if (width >= 1100) {
+      // A module on a laptop opens with its steps hidden and uses the room (Alex, 29 Nov 2026, choice A): the group
+      // is the room beside the sidebar less 48px at each side, up to 1280px (index.css --page-w). Brought out, the
+      // steps take the first third and the box the second and third.
+      const measure = () => frame.evaluate(() => {
+        const box = selector => document.querySelector(selector).getBoundingClientRect();
+        return { room: box('.rd-desk').width, group: box('.rd-dbody').width, bar: box('.rd-dbar-row').width, sheet: box('.rd-dsheet').width, sheetLeft: box('.rd-dsheet').left - box('.rd-dbody').left };
+      });
+      const unfold = frame.getByRole('button', { name: 'Expand module navigation', exact: true });
+      assert.equal(await unfold.getAttribute('aria-expanded'), 'false', 'A module opens with its steps hidden');
+      const hidden = await measure();
+      assert.ok(Math.abs(hidden.group - Math.min(1280, hidden.room - 96)) < 1.5, `The group is the laptop page (${JSON.stringify(hidden)})`);
+      assert.ok(Math.abs(hidden.bar - hidden.group) < 1.5 && Math.abs(hidden.sheet - hidden.group) < 1.5, `Bar and box span the group (${JSON.stringify(hidden)})`);
+      await unfold.click();
+      await page.waitForTimeout(500);
+      const out = await measure();
+      assert.ok(Math.abs(out.sheet - out.group * 2 / 3) < 1.5 && Math.abs(out.sheetLeft - out.group / 3) < 1.5, `The steps take the first third (${JSON.stringify(out)})`);
+      await capture('module-reader-steps', width, theme);
+      await frame.getByRole('button', { name: 'Collapse module navigation', exact: true }).click();
+      await page.waitForTimeout(500);
+    }
     await frame.getByRole('button', { name: 'Notes', exact: true }).click();
     // Notes is a sheet that saves as you type: no Done, Close only closes it (area 5).
     const notebook = frame.getByRole('dialog', { name: 'Notes', exact: true });
