@@ -1,0 +1,122 @@
+{
+  "id": "clas-2024-ol-q8c",
+  "sourceReviewCommit": "ab042fe25e5899d314b31c15b84eed8487697767",
+  "applicationBase": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "before": {
+    "id": "clas-2024-ol-q8c",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2024,
+    "section": "A",
+    "topicId": "classical-studies-3-3",
+    "conceptId": "opinion-socrates-key-message-plato-crito",
+    "questionRef": "2024 OL Q8(c)",
+    "questionText": "In your opinion, what is Socrates’ key message in Plato’s Crito? Explain your answer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "Key Message - duty to one’s-beliefs, duty of citizen to follow the law, good life means doing what is just",
+        "marks": 12
+      }
+    ],
+    "notes": "The scheme prints '12 marks, 2 marks for key message + 10 marks banded for explanation:' for this ask. Partial credit: 1-5: very basic/basic (general); 6-10: partial/full (specific points, quality of analysis/ use of",
+    "stem": "Read this extract from Horace’s Odes 1.11: Be truthful, strain the wine, and scale back your long hopes to a short period. While we speak, envious time will have already fled: seize the day, trusting as little as possible in the next day.",
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL EXTRACT",
+      "title": "The printed passage",
+      "pages": [
+        12
+      ],
+      "attribution": "SEC Classical Studies 2024 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+    }
+  },
+  "after": {
+    "id": "clas-2024-ol-q8c",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2024,
+    "section": "A",
+    "topicId": "classical-studies-3-3",
+    "conceptId": "opinion-socrates-key-message-plato-crito",
+    "questionRef": "2024 OL Q8(c)",
+    "questionText": "In your opinion, what is Socrates’ key message in Plato’s Crito? Explain your answer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "Key Message - duty to one’s-beliefs, duty of citizen to follow the law, good life means doing what is just",
+        "marks": 12
+      }
+    ],
+    "notes": "The scheme prints '12 marks, 2 marks for key message + 10 marks banded for explanation:' for this ask. Partial credit: 1-5: very basic/basic (general); 6-10: partial/full (specific points, quality of analysis/ use of",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "OFFICIAL QUESTION",
+      "title": "Original question",
+      "pages": [
+        12
+      ],
+      "attribution": "SEC Classical Studies 2024 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the original examination page to review this task in context."
+    }
+  },
+  "reason": "Paper page 12 introduces Horace’s Odes 1.11 for Q8(a) and the another-poem context in Q8(b). Q8(c) separately asks about Socrates in Plato’s Crito. Its current copied Horace passage is irrelevant and misleading.",
+  "method": "Same-reader manual comparison with the complete original paper and scheme page; independent review not claimed.",
+  "retained": [
+    "id",
+    "conceptId",
+    "questionText",
+    "questionRef",
+    "topicId",
+    "totalMarks",
+    "tariffModel",
+    "rows",
+    "notes",
+    "year",
+    "level",
+    "source PDF and page 12"
+  ],
+  "sourcePages": [
+    {
+      "sitting": "2024-ol",
+      "role": "paper",
+      "pdfPage": 12,
+      "image": "2024-ol-paper-12.png",
+      "imageSha256": "9ca0aa3d27a53ecbd67b5dff559bb5232853a049bf12794691836f00ecea4420",
+      "source": "paper-trail-corpus/exampapers/2024/LC008GLP000EV.pdf",
+      "sourceSha256": "2f107d01a679d65f490b3fccf5102b7a58c397e3d85b2109547eca758cb2ff5d",
+      "renderOrigin": {
+        "method": "PyMuPDF 108 dpi from hash-verified original PDF, 30 November 2026"
+      },
+      "visuallyInspected": true
+    },
+    {
+      "sitting": "2024-ol",
+      "role": "scheme",
+      "pdfPage": 8,
+      "image": "2024-ol-scheme-08.png",
+      "imageSha256": "6ff51ec11977ce79c31fec8bf22d4b0128942bc45425ac5cc99c4e6c763c5426",
+      "source": "paper-trail-corpus/markingschemes/2024/LC008GLP000EV.pdf",
+      "sourceSha256": "a09c6e182edea60b747a21f496d54889bc221b15ef17052482e1b5bf236d8e7d",
+      "renderOrigin": {
+        "method": "PyMuPDF 108 dpi from hash-verified original PDF, 30 November 2026"
+      },
+      "visuallyInspected": true
+    }
+  ],
+  "limitations": [
+    "The existing Q8(c) answer/scoring still needs the separately reviewed 2+10 rubric treatment; this correction makes no scoring claim.",
+    "This is a context correction, not subject completion or independent boundary approval."
+  ]
+}

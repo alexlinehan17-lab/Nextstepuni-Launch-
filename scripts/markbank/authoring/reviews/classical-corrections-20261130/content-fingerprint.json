@@ -1,6 +1,6 @@
 {
   "oldContentHash": "5329cf932e3d9e7c",
-  "reviewedContentHash": "2b32006008ef72ea",
+  "reviewedContentHash": "bd00ac45a662bb5d",
   "refsHashUnchanged": true,
   "preservationBaselineUnchanged": true,
   "coverageMeasurementsToPreserve": {
@@ -17,8 +17,9 @@
     },
     "refsHash": "d22e9502e212efb6"
   },
-  "reason": "Twenty-one source-verified passage restorations, including the existing Q10(a) marks/answer correction. All 516 IDs and references retained; other 495 card objects unchanged. Only the content fingerprint refreshed; no coverage measurement or paper scope changed.",
+  "reason": "Twenty-one complete passage restorations, the existing Q10(a) marks/answer correction and one Crito context correction. All516 IDs/references retained; other494 cards unchanged. Only the content fingerprint refreshed; no coverage measurements or paper scope changed.",
   "status": "Applied after authored/runtime preservation and generator comparison; existing historical coverage measurements retained, not remeasured.",
   "notACompletenessClaim": true,
-  "previousCorrectionContentHash": "cb16196bdea4645b"
+  "previousCorrectionContentHash": "cb16196bdea4645b",
+  "passageRestorationContentHash": "2b32006008ef72ea"
 }

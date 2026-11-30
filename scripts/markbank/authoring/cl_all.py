@@ -89,6 +89,7 @@ from cl_topics import legacy_topic, current_topic             # noqa: E402
 from hist_topics import concept_for                           # noqa: E402
 from cl_source_corrections import apply_source_corrections     # noqa: E402
 from cl_full_stems import restore_source_stems                 # noqa: E402
+from cl_context_corrections import apply_context_corrections   # noqa: E402
 
 YEARS = (2021, 2022, 2023, 2024, 2025)
 LEVELS = ('hl', 'ol')
@@ -702,7 +703,8 @@ def build():
                 card['coversAsks'] = len(asks)
                 cards.append(card)
                 stats['carded'] += 1
-    return restore_source_stems(apply_source_corrections(cards)), exclusions, refused, examples, stats, joins
+    cards = apply_context_corrections(restore_source_stems(apply_source_corrections(cards)))
+    return cards, exclusions, refused, examples, stats, joins
 
 
 def _joined_question(asks):

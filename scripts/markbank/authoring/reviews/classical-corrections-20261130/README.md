@@ -1,4 +1,4 @@
-# Classical Studies: complete passages and Q10(a) marks
+# Classical Studies: complete passages, question context and Q10(a) marks
 
 Twenty-one existing cards cut their source passage at 600 characters. Restore
 all ten complete source passages, including the second extract missing from
@@ -8,8 +8,10 @@ is four marks, not twenty, and its extra row and note belong to Q11(a).
 
 All 516 IDs, concepts, references, topic headings and source bindings remain.
 Twenty cards change only their stem. Q10(a) changes its stem and the answer and
-marks described below. The other 495 authored and runtime cards are unchanged.
-No card boundaries or shared presentation/scoring code change.
+marks described below. One further card, 2024 Ordinary Q8(c), loses an unrelated
+Horace stem and its attachment is correctly described as the original question
+page. The other 494 authored and runtime cards are unchanged. No card boundaries
+or shared presentation/scoring code change.
 
 ## Complete source passages
 
@@ -49,6 +51,15 @@ Both source pages were viewed again before applying the correction.
 the exact original object with the now-complete, reviewed passage, allowing the
 uncapped generator to apply the separately reviewed marks correction.
 
+## 2024 Ordinary Q8(c): Crito context
+
+The Crito question incorrectly carries the neighbouring Horace Odes 1.11
+passage. [The context review](crito-context/README.md) retains the full paper
+and scheme pages, exact before/after and source hashes. Remove that unrelated
+stem and use the existing original-question reader description for the same
+page-12 attachment. The card’s ID, concept, question, reference, marks and
+answer rows stay unchanged. Its separate 2+10 scoring repair remains open.
+
 ## Reproduction and integrity
 
 Do not regenerate the entire manifest from `cl_all.py`: five pre-existing manual
@@ -58,16 +69,17 @@ listed in [full-stems/integrity.json](full-stems/integrity.json).
 ```sh
 python3 scripts/markbank/authoring/cl_source_corrections.py scripts/markbank/authored/classical-studies.json
 python3 scripts/markbank/authoring/cl_full_stems.py scripts/markbank/authored/classical-studies.json
+python3 scripts/markbank/authoring/cl_context_corrections.py scripts/markbank/authored/classical-studies.json
 bash /Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/heavy.sh node scripts/markbank/build-deck.mjs scripts/markbank/authored/classical-studies.json
 ```
 
 The rebuild retains 516 cards and drops none. Authored objects, generated card
 blocks and before/after legacy-generator output independently agree on the same
-21 changed IDs. All ten source PDFs and page-image hashes match the review.
+22 changed IDs. All reviewed source PDFs and page-image hashes match the review.
 
 Only Classical's content fingerprint changes, from the main-base
 `5329cf932e3d9e7c` (one-card revision `cb16196bdea4645b`) to
-`2b32006008ef72ea`. [content-fingerprint.json](content-fingerprint.json)
+`bd00ac45a662bb5d` (passage-only revision `2b32006008ef72ea`). [content-fingerprint.json](content-fingerprint.json)
 records the narrow change. Coverage measurements, stored paper scope, reference
 hashes, preservation baseline and every other subject are unchanged.
 
@@ -79,10 +91,14 @@ independent denominator: PR #460 retains 2,750 first-reader candidate tasks in
 
 ## Validation and release
 
-All 439 required/targeted checks across six files pass. Lint, application and
-test type checking, and the production build also pass. The fresh full-suite
-GitHub gate is pending; no fresh local full-suite pass is claimed. Details and
-logs are recorded in [integrity.json](integrity.json). Tests cover
+The preceding 21-passage revision passed 439 required/targeted checks, lint,
+both type checks and the production build; all three GitHub workflows also
+passed at `0d7551960`. The Crito addition’s initial run
+passed 440 checks and failed one DOM text lookup because the app styles the
+follow-up instruction in a separate span. That assertion is corrected. Fresh
+verification is pending CI: local free disk fell to about 318 MiB, so no further
+heavy local checks or 2.5 GiB build were started. The lightweight context-helper
+checks pass. Details are in [integrity.json](integrity.json). Tests cover
 the actual session reveal and 0/4 or 4/4 scoring, obsolete saved row claims,
 complete long passages, correct extract-heading order, and guarded idempotent
 restoration which preserves manual scoring.

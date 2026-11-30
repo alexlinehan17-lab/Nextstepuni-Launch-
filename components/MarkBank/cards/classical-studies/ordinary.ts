@@ -5438,21 +5438,20 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
     id: "clas-2024-ol-q8c", topicId: "classical-studies-3-3", conceptId: "opinion-socrates-key-message-plato-crito",
     section: "A", questionRef: "2024 OL Q8(c)",
-    stem: "Read this extract from Horace’s Odes 1.11: Be truthful, strain the wine, and scale back your long hopes to a short period. While we speak, envious time will have already fled: seize the day, trusting as little as possible in the next day.",
     questionText: "In your opinion, what is Socrates’ key message in Plato’s Crito? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Key Message - duty to one’s-beliefs, duty of citizen to follow the law, good life means doing what is just", marks: 12 },
     ],
     sourceMaterial: {
-          "kind": "source-text",
-          "label": "OFFICIAL EXTRACT",
-          "title": "The printed passage",
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION",
+          "title": "Original question",
           "pages": [
                 12
           ],
           "attribution": "SEC Classical Studies 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+          "presentationNote": "Open the original examination page to review this task in context."
     },
   } as SecCard,
   {

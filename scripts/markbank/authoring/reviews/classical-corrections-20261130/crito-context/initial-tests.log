@@ -1,0 +1,325 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130
+
+ ❯ test/classicalStudiesSourceCorrection.test.tsx (7 tests | 1 failed) 356ms
+   × the Crito question no longer asks students to read the neighbouring Horace passage 9ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/classicalStudiesSourceCorrection.test.tsx > the Crito question no longer asks students to read the neighbouring Horace passage
+TestingLibraryElementError: Unable to find an element with the text: In your opinion, what is Socrates’ key message in Plato’s Crito? Explain your answer.. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div />[39m
+  [36m<div[39m
+    [33mclass[39m=[32m"mark-bank-theme "[39m
+    [33mstyle[39m=[32m"position: fixed; inset: 0px; z-index: 120; background: var(--mb-canvas); font-family: \"DM Sans\", system-ui, sans-serif; overflow-y: auto; overscroll-behavior: contain; padding-bottom: calc(132px + var(--sab, 0px));"[39m
+  [36m>[39m
+    [36m<div[39m
+      [33mstyle[39m=[32m"position: sticky; top: 0px; z-index: 3; background: var(--mb-paper); border-bottom: 1px solid var(--mb-border);"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"mb-session-bar"[39m
+        [33mstyle[39m=[32m"max-width: 664px; margin: 0px auto; padding: 0px 16px; height: 58px; display: flex; align-items: center; gap: 14px;"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33maria-label[39m=[32m"Leave review"[39m
+          [33mclass[39m=[32m"product-action product-action--secondary mb-session-leave"[39m
+          [33mtype[39m=[32m"button"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"lucide lucide-log-out"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"16"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"16"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m16 17 5-5-5-5"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M21 12H9"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"mb-session-leave-label"[39m
+          [36m>[39m
+            [0mLeave review[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<span[39m
+          [33mstyle[39m=[32m"font: 500 13px / 1.5 \"DM Sans\", system-ui, sans-serif; color: var(--mb-ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex-shrink: 1; min-width: 0px;"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mstyle[39m=[32m"display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: rgb(184, 74, 12); margin-right: 7px;"[39m
+          [36m/>[39m
+          [0mClassical Studies[0m
+          [0m · [0m
+          [0mOL[0m
+        [36m</span>[39m
+        [36m<span[39m
+          [33mstyle[39m=[32m"flex: 1 1 0%;"[39m
+        [36m/>[39m
+        [36m<span[39m
+          [33mstyle[39m=[32m"font: 700 11.5px / 1.5 \"Roboto Mono\", ui-monospace, monospace; color: var(--mb-muted); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right;"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"display: block;"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"mb-session-count-long"[39m
+            [36m>[39m
+              [0m1[0m
+              [0m of [0m
+              [0m1[0m
+              [0m this review[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"mb-session-count-short"[39m
+            [36m>[39m
+              [0m1[0m
+              [0m of [0m
+              [0m1[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33maria-hidden[39m=[32m"true"[39m
+        [33mstyle[39m=[32m"display: flex; gap: 4px; width: 100%; padding: 0px 16px 10px; max-width: 1092px; margin: 0px auto;"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mstyle[39m=[32m"height: 4px; flex: 1 1 0%; border-radius: 999px; background: rgb(235, 105, 42); transition: background 240ms;"[39m
+        [36m/>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"mb-card-in mb-session-workspace"[39m
+      [33mdata-focus[39m=[32m"false"[39m
+      [33mstyle[39m=[32m"max-width: 664px; margin: 0px auto; padding: 38px 16px 0px; display: flex; align-items: flex-start; gap: 0px; flex-direction: column;"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mdata-testid[39m=[32m"mark-bank-question-pane"[39m
+        [33mstyle[39m=[32m"width: 100%; max-width: 100%; flex: 0 0 auto; position: static; top: 96px; scroll-margin-top: 74px;"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mb-session-paper"[39m
+          [33mstyle[39m=[32m"position: relative;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mstyle[39m=[32m"position: absolute; inset: 8px -8px -8px 8px; background: transparent; pointer-events: none;"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mstyle[39m=[32m"position: absolute; background: transparent; pointer-events: none; top: -8px; left: -8px; right: 0px; height: 2px;"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mstyle[39m=[32m"position: absolute; background: transparent; pointer-events: none; top: -8px; right: 0px; width: 2px; height: 8px;"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mstyle[39m=[32m"position: absolute; background: transparent; pointer-events: none; top: -8px; left: -8px; bottom: 0px; width: 2px;"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mstyle[39m=[32m"position: absolute; background: transparent; pointer-events: none; bottom: 0px; left: -8px; width: 8px; height: 2px;"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mb-question-sheet"[39m
+            [33mstyle[39m=[32m"position: relative; background: var(--mb-paper); overflow: hidden; border: 1.5px solid var(--mb-border); border-radius: 16px; box-shadow: 0 12px 28px rgba(38, 32, 27, .055);"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mstyle[39m=[32m"padding: 16px 18px 18px;"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mstyle[39m=[32m"display: flex; justify-content: space-between; align-items: baseline; gap: 10px;"[39m
+              [36m>[39m
+                [36m<span[39m
+                  [33mstyle[39m=[32m"font: 700 9.5px / 1.5 \"DM Sans\", system-ui, sans-serif; letter-spacing: 0.11em; text-transform: uppercase; color: var(--mb-label);"[39m
+                [36m>[39m
+                  [0mClassical Studies[0m
+                  [0m · [0m
+                  [0mORDINARY LEVEL[0m
+                  [0m · [0m
+                  [0m2024[0m
+                  [0m · [0m
+                  [0mQ8(c)[0m
+                [36m</span>[39m
+                [36m<span[39m
+                  [33mstyle[39m=[32m"font: 700 11.5px / 1 \"Roboto Mono\", ui-monospace, monospace; background: var(--mb-ink); color: var(--mb-paper); border-radius: 6px; padding: 5px 8px; font-variant-numeric: tabular-nums; white-space: nowrap;"[39m
+                [36m>[39m
+                  [0m12m[0m
+                [36m</span>[39m
+              [36m</div>[39m
+              [36m<p[39m
+                [33mdata-testid[39m=[32m"mark-bank-question-text"[39m
+                [33mdir[39m=[32m"auto"[39m
+                [33mstyle[39m=[32m"margin: 9px 0px 0px; font: 500 20px / 1.5 \"Source Serif 4\", Georgia, serif; color: var(--mb-ink); white-space: pre-line;"[39m
+              [36m>[39m
+                [0mIn your opinion, what is Socrates’ key message in Plato’s Crito? [0m
+                [36m<span[39m
+                  [33mstyle[39m=[32m"text-decoration-line: underline; text-decoration-color: rgb(235, 105, 42); text-decoration-thickness: 2.5px; text-underline-offset: 0.28em; text-decoration-skip-ink: none;"[39m
+                [36m>[39m
+                  [0mExplain your answer.[0m
+                [36m</span>[39m
+              [36m</p>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"mb-source-material-trigger"[39m
+                [33mtype[39m=[32m"button"[39m
+              [36m>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"mb-source-material-icon"[39m
+                [36m>[39m
+                  [36m<svg[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mfill[39m=[32m"none"[39m
+                    [33mheight[39m=[32m"25"[39m
+                    [33mviewBox[39m=[32m"0 0 25 25"[39m
+                    [33mwidth[39m=[32m"25"[39m
+                  [36m>[39m
+                    [36m<rect[39m
+                      [33mheight[39m=[32m"17.5"[39m
+                      [33mrx[39m=[32m"2.25"[39m
+                      [33mstroke[39m=[32m"currentColor"[39m
+                      [33mstroke-width[39m=[32m"1.5"[39m
+                      [33mwidth[39m=[32m"13.5"[39m
+                      [33mx[39m=[32m"6.25"[39m
+                      [33my[39m=[32m"3.25"[39m
+                    [36m/>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M3.75 7.25v11.1a2.9 2.9 0 0 0 2.9 2.9H16"[39m
+                      [33mstroke[39m=[32m"currentColor"[39m
+                      [33mstroke-linecap[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"1.5"[39m
+                    [36m/>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M9.25 8h7.5M9.25 11.25h7.5M9.25 14.5h5"[39m
+                      [33mstroke[39m=[32m"currentColor"[39m
+                      [33mstroke-linecap[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"1.35"[39m
+                    [36m/>[39m
+                  [36m</svg>[39m
+                [36m</span>[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"mb-source-material-copy"[39m
+                [36m>[39m
+                  [36m<span>[39m
+                    [0mRead OFFICIAL QUESTION[0m
+                  [36m</span>[39m
+                  [36m<strong>[39m
+                    [0mOriginal question[0m
+                  [36m</strong>[39m
+                  [36m<small>[39m
+                    [0m1 printed page · exact examination text[0m
+                  [36m</small>[39m
+                [36m</span>[39m
+                [36m<span[39m
+                  [33maria-hidden[39m=[32m"true"[39m
+                  [33mclass[39m=[32m"mb-source-material-open"[39m
+                [36m>[39m
+                  [36m<svg[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mfill[39m=[32m"none"[39m
+                    [33mheight[39m=[32m"17"[39m
+                    [33mviewBox[39m=[32m"0 0 20 20"[39m
+                    [33mwidth[39m=[32m"17"[39m
+                  [36m>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M7.5 4.5 13 10l-5.5 5.5"[39m
+                      [33mstroke[39m=[32m"currentColor"[39m
+                      [33mstroke-linecap[39m=[32m"round"[39m
+                      [33mstroke-linejoin[39m=[32m"round"[39m
+                      [33mstroke-width[39m=[32m"1.9"[39m
+                    [36m/>[39m
+                  [36m</svg>[39m
+                [36m</span>[39m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"mb-scheme-pane"[39m
+        [33mstyle[39m=[32m"width: 100%; max-width: 100%; flex: 0 0 auto; margin-top: 22px;"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mb-scheme-sheet"[39m
+          [33mstyle[39m=[32m"background: var(--mb-paper); overflow: hidden; border: 1.5px solid rgb(56, 56, 56); border-radius: 16px; box-shadow: 0 12px 28px rgba(38, 32, 27, .045);"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mb-wi-entry"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0mBefore the scheme[0m
+            [36m</span>[39m
+            [36m<h2>[39m
+              [0mNeed a way into the question?[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0mFocus one line at a time, map the instruction and hold your plan beside the exact SEC wording.[0m
+            [36m</p>[39m
+            [36m<button[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0mOpen Ways In[0m
+            [36m</button>[39m
+            [36m<small>[39m
+              [0mUses the printed question only. No marking point is opened or inferred.[0m
+            [36m</small>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"mb-session-rail"[39m
+      [33mstyle[39m=[32m"position: fixed; left: 0px; right: 0px; bottom: 0px; z-index: 2; background: rgb(255, 255, 255); border-top: 1px solid var(--mb-border); box-shadow: 0 -10px 30px rgba(38, 32, 27, .045);"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mstyle[39m=[32m"padding: 16px 16px calc(16px + var(--sab, 0px));"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mstyle[39m=[32m"max-width: 664px; margin: 0px auto;"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mstyle[39m=[32m"width: 100%; padding: 15px 18px; border-radius: 12px; background: rgb(235, 105, 42); color: rgb(255, 255, 255); border: medium; box-shadow: 0 5px 14px rgba(181,77,20,.22); font: 650 15px / 1 \"DM Sans\", system-ui, sans-serif; cursor: pointer; opacity: 1;"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [0mReveal the marking scheme[0m
+          [36m</button>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ test/classicalStudiesSourceCorrection.test.tsx:138:17
+    136|   expect(crito.rows).toEqual(critoReview.before.rows);
+    137|   render(<SessionScreen cards={[crito]} subjectLabel="Classical Studie…
+    138|   expect(screen.getByText(critoReview.before.questionText)).toBeInTheD…
+       |                 ^
+    139|   expect(screen.queryByText(/Horace|strain the wine/)).not.toBeInTheDo…
+    140|   expect(screen.getByRole('button', { name: /Read OFFICIAL QUESTION.*O…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 5 passed (6)
+      Tests  1 failed | 440 passed (441)
+   Start at  22:32:26
+   Duration  66.96s (transform 18.64s, setup 195ms, import 20.08s, tests 44.55s, environment 1.74s)

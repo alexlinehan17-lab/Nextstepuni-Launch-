@@ -8,6 +8,7 @@ import { CARDS } from '../components/MarkBank/cards/classical-studies/ordinary';
 import { CARDS as HIGHER_CARDS } from '../components/MarkBank/cards/classical-studies/higher';
 import { isPointCard, tariffReconciles } from '../types/markBank';
 import review from '../scripts/markbank/authoring/reviews/classical-corrections-20261130/correction.json';
+import critoReview from '../scripts/markbank/authoring/reviews/classical-corrections-20261130/crito-context/correction.json';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new Promise(() => {})) }));
 
@@ -117,6 +118,52 @@ for invalid in (cards[1:], cards + [cards[0]], bad_stem, bad_identity):
     except ValueError:
         continue
     raise AssertionError('Unreviewed source input accepted')
+print('passed')
+`], { encoding: 'utf8' });
+  expect(output.trim()).toBe('passed');
+});
+
+test('the Crito question no longer asks students to read the neighbouring Horace passage', () => {
+  const crito = CARDS.find(candidate => candidate.id === 'clas-2024-ol-q8c')!;
+  expect(isPointCard(crito)).toBe(true);
+  if (!isPointCard(crito)) throw new Error('Expected the retained point card');
+  expect(crito.questionText).toBe(critoReview.before.questionText);
+  expect(crito.stem).toBeUndefined();
+  expect(crito.sourceMaterial).toEqual(critoReview.after.sourceMaterial);
+  expect(crito.sourceMaterial?.pages).toEqual([12]);
+  expect(crito.paperFileid).toBe('LC008GLP000EV');
+  expect(crito.totalMarks).toBe(critoReview.before.totalMarks);
+  expect(crito.rows).toEqual(critoReview.before.rows);
+  render(<SessionScreen cards={[crito]} subjectLabel="Classical Studies" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+  expect(screen.getByText('In your opinion, what is Socrates’ key message in Plato’s Crito?')).toBeInTheDocument();
+  expect(screen.getByText('Explain your answer.')).toBeInTheDocument();
+  expect(screen.queryByText(/Horace|strain the wine/)).not.toBeInTheDocument();
+  expect(screen.getByRole('button', { name: /Read OFFICIAL QUESTION.*Original question/ })).toBeInTheDocument();
+  // The neighbouring Horace task still needs its own original passage.
+  expect(CARDS.find(candidate => candidate.id === 'clas-2024-ol-q8b')!.stem).toContain('Horace’s Odes 1.11');
+});
+
+test('the context correction removes the stem without losing metadata and rejects drift', () => {
+  const output = execFileSync('python3', ['-c', `
+import copy, json, sys
+sys.path.insert(0, 'scripts/markbank/authoring')
+from cl_context_corrections import apply_context_corrections, REVIEW
+r = json.loads(REVIEW.read_text())
+before = dict(r['before'], coversAsks=2)
+expected = dict(r['after'], coversAsks=2)
+assert apply_context_corrections([before]) == [expected]
+assert apply_context_corrections([expected]) == [expected]
+assert before == dict(r['before'], coversAsks=2)
+bad_stem, bad_marks, bad_source = [copy.deepcopy(before) for _ in range(3)]
+bad_stem['stem'] += ' unreviewed source change'
+bad_marks['totalMarks'] = 99
+bad_source['sourceMaterial']['pages'] = [13]
+for invalid in ([], [before, before], [bad_stem], [bad_marks], [bad_source]):
+    try:
+        apply_context_corrections(invalid)
+    except ValueError:
+        continue
+    raise AssertionError('Unreviewed input accepted')
 print('passed')
 `], { encoding: 'utf8' });
   expect(output.trim()).toBe('passed');
