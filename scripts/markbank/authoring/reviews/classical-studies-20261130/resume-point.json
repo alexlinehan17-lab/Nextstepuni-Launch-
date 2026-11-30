@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:21:52.765130+00:00",
+  "updatedAt": "2026-11-30T18:32:57.396648+00:00",
   "goalStatus": "Active: confirmed by get_goal after Alex resumed on 30 November 2026.",
   "subject": {
     "branch": "codex/classical-studies-20261130",
@@ -193,6 +193,15 @@
         "level": "hl",
         "asks": 91,
         "record": "2015-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "2e4567010f70f1ee480b1c300379b22c8e8f6ab7",
+        "pushed": true
+      },
+      {
+        "year": 2015,
+        "level": "ol",
+        "asks": 106,
+        "record": "2015-ol/reading.json",
         "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push."
       }
     ],
@@ -204,13 +213,13 @@
     "questionPapersLocal": 33,
     "schemesLocal": 33,
     "missingIllustrations": 0,
-    "next": "Read/count 2015 Ordinary, then remaining available papers before authoring. Twenty-two readings / 1767 asks, 11 unread. Independent boundary/source review and current archive verification remain. Logged-in Studyclix and Paper Trail sources are available for gaps.",
-    "head": "166153c46c3f926ed1e30ff90134eee81d25ada2",
-    "asksCountedSoFar": 1767,
+    "next": "Read/count 2014 Higher, then remaining available papers before authoring. Twenty-three readings / 1873 asks, 10 unread. Independent boundary/source review and current archive verification remain. Logged-in Studyclix and Paper Trail sources are available for gaps.",
+    "head": "2e4567010f70f1ee480b1c300379b22c8e8f6ab7",
+    "asksCountedSoFar": 1873,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
-    "prHeadAtRecord": "166153c46c3f926ed1e30ff90134eee81d25ada2",
-    "papersStillUnread": 11,
+    "prHeadAtRecord": "2e4567010f70f1ee480b1c300379b22c8e8f6ab7",
+    "papersStillUnread": 10,
     "hostedSourceRecovery": "hosted-source-recovery.json"
   },
   "applicationDataChanged": false,

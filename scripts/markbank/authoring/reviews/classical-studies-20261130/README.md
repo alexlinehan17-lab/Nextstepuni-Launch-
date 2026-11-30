@@ -347,3 +347,27 @@ new cards**, **11 unread**. All 66 complete-reading source PDF hashes and questi
 totals pass. All twenty-one earlier ledgers and application/shared-reader bytes
 are unchanged. Next: 2015 Ordinary, then remaining readings before authoring.
 The full automatic goal remains active.
+
+## 2015 Ordinary source reading
+
+`2015-ol/` records 106 first-reader asks across 104 printed parts. All marks and
+paper pages match the unchanged reader. Temple identity/location and the two
+metope figures each have explicit five-plus-five awards. Whole narratives,
+supported identifications and multi-theme essays remain intact where the scheme
+provides generic points or a global rubric; no unequal named prices are invented.
+The retained Cacus and drama boundaries, Catullus essay and stele period/reasons
+require independent review alongside both explicit splits.
+
+The portrait judgment prints ten on the paper but fifteen in the scheme. A grave-
+marker function answers a location prompt. Other name, repetition and historical
+issues are preserved for review. The separate `SOURCE-VERIFICATION-2015.md`
+records museum and primary-text checks without altering SEC text or the frozen
+ledger. Five reader rows absorb footers, including the final blank-page labels;
+cross-part context must accompany the eventual cards, while titles restricted to
+one printed part must not be extended to unrelated parts.
+
+Current measurement: **1,873 asks from twenty-three of 33 available papers**, **zero
+new cards**, **10 unread**. All 69 complete-reading source PDF hashes and question
+totals pass. All twenty-two earlier ledgers and application/shared-reader bytes
+are unchanged. Next: 2014 Higher, then remaining readings before authoring.
+The full automatic goal remains active.
