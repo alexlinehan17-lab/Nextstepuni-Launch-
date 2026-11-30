@@ -1,7 +1,7 @@
 {
   "accounting": {
     "cards": 1442,
-    "contentHash": "d70537129a79e4be",
+    "contentHash": "922f732a8d4d6ec1",
     "coveragePct": 100.0,
     "covered": 1442,
     "excluded": 0,
@@ -16,7 +16,7 @@
   },
   "agricultural-science": {
     "cards": 2549,
-    "contentHash": "e66c6c9f2f9275d1",
+    "contentHash": "af832e9d6e6daf9f",
     "coveragePct": 100.0,
     "covered": 2927,
     "excluded": 0,
@@ -31,7 +31,7 @@
   },
   "ancient-greek": {
     "cards": 404,
-    "contentHash": "20c4392f54a33e25",
+    "contentHash": "9e00542315ed6d54",
     "coveragePct": 100.0,
     "covered": 408,
     "excluded": 350,
@@ -94,7 +94,7 @@
   },
   "biology": {
     "cards": 6597,
-    "contentHash": "4d960d74f6563f0f",
+    "contentHash": "d24704aebc5d2fc8",
     "coveragePct": 100.0,
     "covered": 5876,
     "excluded": 0,
@@ -139,7 +139,7 @@
   },
   "chemistry": {
     "cards": 3655,
-    "contentHash": "4568d7443ae4904f",
+    "contentHash": "95feecba8da23790",
     "coveragePct": 100.0,
     "covered": 3800,
     "excluded": 0,
@@ -244,7 +244,7 @@
   },
   "dcg": {
     "cards": 1284,
-    "contentHash": "5c9495ca47f289d4",
+    "contentHash": "630d5f2eb39c5ca3",
     "coveragePct": 100.0,
     "covered": 1083,
     "excluded": 0,
@@ -529,7 +529,7 @@
   },
   "lithuanian": {
     "cards": 775,
-    "contentHash": "227259acb8a171b5",
+    "contentHash": "5b108d658ce0d75a",
     "coveragePct": 100.0,
     "covered": 775,
     "excluded": 0,

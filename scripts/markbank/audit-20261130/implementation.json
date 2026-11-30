@@ -16,7 +16,7 @@
     "lt-2024-hl-a-1-c",
     "maths-2026-hl-p2-q1-a"
   ],
-  "status": "confirmed_batch_applied_local_validation_passed_CI_pending",
+  "status": "confirmed_batch_and_accounting_fallback_applied_local_checks_passed_final_UI_and_CI_pending",
   "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
   "categories": [
     {
@@ -177,7 +177,12 @@
     "cards": 125,
     "sourceVerifiedAndFixed": 3,
     "pendingBoundaryReview": 122,
-    "file": "accounting-restored.json"
+    "file": "accounting-restored.json",
+    "sourceOnlyFallbackCards": 130,
+    "additionalWrongTaskCards": 8,
+    "fallbackFile": "accounting-source-only.json",
+    "additionalSourceEvidence": "accounting-additional-mismatches.json",
+    "boundaryReviewMeaning": "Broken extracts are suppressed in all 130 scoped cards; full reconstruction of the 122 discovery candidates remains open."
   },
   "pullRequest": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/461",
   "validation": {
@@ -188,6 +193,38 @@
     "changedTypeScriptLint": "passed_no_warnings",
     "generatorReproduction": "passed_zero_differences",
     "requiredPreservationChecks": "passed_baseline_unchanged",
-    "remoteCI": "pending"
-  }
+    "remoteCI": "Prior head e5b8bfcc: 662 files passed, five files failed. All five failing files now pass locally in the seven-file / 507-test follow-up. Replacement-head CI pending.",
+    "accountingFallback": {
+      "files": 9,
+      "passed": 345,
+      "sourcePageReconciliation": "All ten cross-page mismatches in the Accounting deck disabled; eight new cases visually verified."
+    },
+    "followup": {
+      "accountingTests": {
+        "files": 9,
+        "passed": 345
+      },
+      "ciRepairTests": {
+        "files": 7,
+        "passed": 507
+      },
+      "testTypecheck": "passed",
+      "lint": "passed_no_warnings",
+      "finalAccountingBrowserCheck": "pending: macOS ScreenCaptureKit capture failure -3811; temporary QA window closed and owned Vite server stopped",
+      "fullLocalBuild": "not_run: less than 400MB free; use remote CI"
+    }
+  },
+  "contentFingerprints": "content-fingerprint-amendments.json",
+  "additionalSourceConfirmedCases": [
+    "acc-2011-hl-q8(f)(i)",
+    "acc-2019-hl-q5(a)(iii)",
+    "acc-2020-hl-q4(d)",
+    "acc-2022-hl-q7(b)",
+    "acc-2022-ol-q7(c)",
+    "acc-2023-hl-deferred-q9(a)",
+    "acc-2023-hl-q8(a)(iv)",
+    "acc-2024-hl-q8(b)(ii)",
+    "acc-2026-hl-q8(d)",
+    "acc-2026-ol-q9(c)"
+  ]
 }

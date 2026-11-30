@@ -28,6 +28,7 @@ import PdfRuler from './PdfRuler';
 import { paperStoragePath, paperUrl } from '../PaperTrail/storage';
 import { vaultPdf } from '../PaperTrail/vaultDocs';
 import { archiveSubjectId } from '../PaperTrail/atlasModel';
+import { Button } from '../ui/Button';
 
 interface SourceMaterialReaderProps {
   source: CardSourceMaterial;
@@ -578,10 +579,10 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
           {RECORDING_UNPUBLISHED}
         </p>
       )}
-      {embedded ? <button type="button" ref={triggerRef} className="mb-printed-source-enlarge"
-        aria-expanded={open} aria-haspopup="dialog" onClick={show}>
+      {embedded ? <Button ref={triggerRef} className="mb-printed-source-enlarge"
+        aria-expanded={open} onClick={show}>
         <PageStackIcon /> Enlarge printed pages
-      </button> : <button type="button" ref={triggerRef}
+      </Button> : <button type="button" ref={triggerRef}
         className={`mb-source-material-trigger${inline ? ' mb-source-material-trigger-inline' : ''}`}
         onClick={show}>
         <span className="mb-source-material-icon"><PageStackIcon /></span>

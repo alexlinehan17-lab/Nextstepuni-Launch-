@@ -1379,6 +1379,10 @@ export interface AccountingRubric {
    * the crop and the half-mark stepper.
    */
   rows?: AccountingRow[];
+  /** A reviewed fallback for incomplete or misassociated extracted rows. Show
+   * the original scheme inline and use manual task marks; old row claims must
+   * not contribute to the score. Retain row IDs for historical data integrity. */
+  sourceOnlyAssessment?: boolean;
   /**
    * Set only on a task its deferred scheme sets out no solution for (the SEC's page-2 note: a deferred scheme "will
    * only have been finalised for the questions attempted by the candidates"). The card shows UNPRINTED_ANSWER, then

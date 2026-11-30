@@ -15,6 +15,7 @@ import { CARDS as BIO_HIGHER } from '../components/MarkBank/cards/biology/higher
 import { CARDS as BIO_ORDINARY } from '../components/MarkBank/cards/biology/ordinary';
 import audit from '../scripts/markbank/authored/biology-review-audit.json';
 import exclusions from '../scripts/markbank/authoring/exclusions/biology.json';
+import auditNovember from '../scripts/markbank/audit-20261130/confirmed-changes.json';
 import { createHash } from 'node:crypto';
 import { tariffReconciles, UNPRINTED_ANSWER } from '../types/markBank';
 import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
@@ -38,6 +39,18 @@ type Sitting = { tasks: Task[]; cardCount: number; baseTaskCount: number;
     unprintedAnswers?: Array<{ leaf: string; id: string; evidence: string }> } };
 const sittings = (audit as unknown as { sittings: Record<string, Sitting> }).sittings;
 const sitting = sittings['2026-hl'];
+
+// Preserve the dated review ledger as history. The November PDF review found
+// these exact standalone shares unsupported by the shared published pools.
+const auditedPools = new Map(auditNovember.filter(change => change.pool)
+  .map(change => [change.cardId, change.pool!]));
+function expectReviewedTariff(card: { id: string; totalMarks: number; unpricedSection?: unknown }, task: Task) {
+  const pool = auditedPools.get(card.id);
+  if (pool) {
+    expect(card.totalMarks, task.id).toBe(0);
+    expect(card.unpricedSection, task.id).toEqual(pool);
+  } else expect(card.totalMarks, task.id).toBe(task.total);
+}
 
 type ReviewedCard = (typeof BIO_HIGHER)[number] & {
   rows: Array<{ contextNote?: string }>;
@@ -70,7 +83,7 @@ describe('Biology 2026 Higher — reviewed sitting', () => {
   it('carries each task at its published tariff, never a partial one', () => {
     for (const task of sitting.tasks) {
       const card = byId.get(task.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
@@ -166,7 +179,7 @@ describe('Biology 2026 Ordinary — reviewed sitting', () => {
   it('carries each task at its published tariff, never a partial one', () => {
     for (const task of ol.tasks.filter(t => t.status === 'carded')) {
       const card = olById.get(task.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
@@ -298,7 +311,7 @@ describe('Biology 2025 Higher — reviewed sitting, corrected in place', () => {
   it('carries each task at its published tariff, never a partial one', () => {
     for (const task of hl25.tasks) {
       const card = hl25ById.get(task.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
@@ -403,7 +416,7 @@ describe('Biology 2025 Ordinary — reviewed sitting, corrected in place', () =>
   it('carries each task at its published tariff, never a partial one', () => {
     for (const task of ol25.tasks) {
       const card = ol25ById.get(task.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
@@ -523,7 +536,7 @@ describe('Biology 2024 Higher — reviewed sitting, corrected in place', () => {
   it('carries each task at its published tariff, never a partial one', () => {
     for (const task of hl24.tasks) {
       const card = hl24ById.get(task.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
@@ -628,7 +641,7 @@ describe('Biology 2024 Ordinary — reviewed sitting, corrected in place', () =>
   it('carries each task at its published tariff, never a partial one', () => {
     for (const task of ol24.tasks) {
       const card = ol24ById.get(task.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
@@ -728,7 +741,7 @@ describe('Biology 2023 Higher — reviewed sitting, corrected in place', () => {
   it('carries each task at its published tariff, never a partial one', () => {
     for (const task of hl23.tasks) {
       const card = hl23ById.get(task.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
@@ -850,7 +863,7 @@ describe('Biology 2023 Ordinary — reviewed sitting, corrected in place', () =>
   it('carries each task at its published tariff, never a partial one', () => {
     for (const task of ol23.tasks) {
       const card = ol23ById.get(task.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
@@ -1007,7 +1020,7 @@ describe('Biology 2022 Higher — reviewed sitting, corrected in place', () => {
   it('carries each task at its published tariff, never a partial one', () => {
     for (const task of hl22.tasks) {
       const card = hl22ById.get(task.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
@@ -1124,7 +1137,7 @@ describe('Biology 2022 Ordinary — reviewed sitting, corrected in place', () =>
   it('carries each task at its published tariff, never a partial one', () => {
     for (const task of ol22.tasks) {
       const card = ol22ById.get(task.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
@@ -1257,7 +1270,7 @@ describe('Biology 2021 Higher — reviewed sitting, corrected in place', () => {
   it('carries each task at its published tariff, never a partial one', () => {
     for (const task of hl21.tasks) {
       const card = hl21ById.get(task.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
@@ -1374,7 +1387,7 @@ describe('Biology 2021 Ordinary — reviewed sitting, corrected in place', () =>
   it('carries each task at its published tariff, never a partial one', () => {
     for (const task of ol21.tasks) {
       const card = ol21ById.get(task.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
@@ -1478,7 +1491,7 @@ describe('Biology 2020 Higher — carded from a paper-by-paper review', () => {
   it('carries each task at its published tariff, never a partial one', () => {
     for (const task of hl20.tasks) {
       const card = hl20ById.get(task.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
@@ -1574,7 +1587,7 @@ describe('Biology 2020 Ordinary — carded from a paper-by-paper review', () => 
   it('carries each task at its published tariff, never a partial one', () => {
     for (const task of ol20.tasks) {
       const card = ol20ById.get(task.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
@@ -1676,7 +1689,7 @@ describe('Biology 2019 Higher — carded from a paper-by-paper review', () => {
   it('carries each task at its published tariff, never a partial one', () => {
     for (const card of higher2019) {
       const task = hl19.tasks.find(t => t.id === card.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
@@ -1785,7 +1798,7 @@ describe('Biology 2018 Higher — carded from a paper-by-paper review', () => {
   it('carries each task at its published tariff, never a partial one', () => {
     for (const card of higher2018) {
       const task = hl18.tasks.find(t => t.id === card.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
@@ -2018,13 +2031,13 @@ describe.each(Object.entries(FIRST_CARDED))('Biology %s — carded from a paper-
   it('carries each task at its published tariff, never a partial one', () => {
     for (const card of deck) {
       const task = s.tasks.find(t => t.id === card.id)!;
-      expect(card.totalMarks, task.id).toBe(task.total);
+      expectReviewedTariff(card, task);
       expect(tariffReconciles(card as never), task.id).toBe(true);
     }
   });
 
   it('cards a part with no fitting per-response tariff whole, at its printed total, every row unpriced', () => {
-    const whole = deck.filter(card => card.tariffModel.kind === 'questionTotal');
+    const whole = deck.filter(card => card.tariffModel.kind === 'questionTotal' && !auditedPools.has(card.id));
     expect(Object.fromEntries(whole.map(card => [card.questionRef, card.totalMarks]))).toEqual(pin.wholeParts);
     for (const card of whole) {
       expect(card.rows.every(row => (row as { marks?: number | null }).marks === null), card.id).toBe(true);

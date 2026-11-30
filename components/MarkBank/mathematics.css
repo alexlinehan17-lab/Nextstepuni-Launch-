@@ -175,21 +175,11 @@
 .mb-printed-source-transcript { margin-top: 8px; }
 .mb-printed-source-transcript summary { cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 
-.mb-printed-source-enlarge {
+.mb-printed-source-enlarge > span {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  min-height: 44px;
-  padding: 9px 12px;
-  border: 1px solid var(--mb-border);
-  border-radius: 8px;
-  background: var(--mb-paper);
-  color: var(--mb-ink);
-  font: inherit;
-  cursor: pointer;
-  box-shadow: none;
 }
-.mb-printed-source-enlarge:focus-visible { outline: 2px solid var(--mb-ink); outline-offset: 3px; }
 
 /* Source edges are content: rounded masks can trim symbols at a crop boundary. */
 .mb-printed-source canvas { border-radius: 0; box-shadow: none; }
