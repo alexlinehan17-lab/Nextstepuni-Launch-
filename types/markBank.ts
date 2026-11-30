@@ -169,6 +169,8 @@ export interface MarkRow {
    * scheme prices more answers than it prints (German 2011 Higher TEXT II
    * Q3(a), "(6 marks: 3 x 2 marks)" over two answers), it is the card's LAST
    * row, after the rows the scheme does print, priced at what is missing.
+   * A LAST row with no marks of its own (0, or none on a card priced as a
+   * whole) is a notice about the rows above it, not an answer: see isNoticeRow.
    */
   unprinted?: boolean;
   /**
@@ -2058,6 +2060,21 @@ export function isValidCardId(id: string): boolean {
 /** Stable id for a row, falling back to its index. */
 export function rowId(row: Pick<MarkRow, 'id'>, index: number): string {
   return row.id || `r${index}`;
+}
+
+/**
+ * An `unprinted` row (UNPRINTED_ANSWER) that is information, not an answer:
+ * it follows the rows the scheme prints and carries no marks of its own, 0 or
+ * none. "The scheme prints no answer for this part." then says what the
+ * printed rows above it leave out (Link Modules 2016 Q1(b): eight named
+ * characteristics, no outlines). It is shown as a notice, cannot be ticked,
+ * adds no marks and is not needed to complete the card. A notice row that
+ * carries the scheme's printed marks, or that is the card's only row (it is
+ * then the ask itself, Biology 2010 Ordinary Q11(c)(vii)), is claimed as
+ * every row is.
+ */
+export function isNoticeRow(row: MarkRow, rows: readonly MarkRow[]): boolean {
+  return row.unprinted === true && rows.length > 1 && !(typeof row.marks === 'number' && row.marks > 0);
 }
 
 /**

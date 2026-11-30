@@ -438,6 +438,20 @@ InnovationZone mounts `<MarkBank studio />`, so the deck, the student's memory o
   Mark Bank's `--mb-*` tokens, so it follows light and dark and an embedded scheme sits on it without a seam.
 - **Dev harness:** `/listening-studio-dev.html` (`?subject=French&level=higher&theme=dark`).
 
+## 10b. Topic Atlas — an older or duplicate row is a question alias
+
+Some Atlas papers list a printed question twice: an older whole-question or section row beside the part rows the
+cards are filed on (Russian 2010-2018), or part rows inside a whole-section card (Japanese `also`). Never credit such
+a row in the check alone and never file a card twice: name it as a question alias of the card, in the card's address
+(`aliases` in `scripts/atlas-model/cardAtlasAddress.ts`; Russian's reviewed list is
+`scripts/atlas-model/question-aliases/russian.json`), and rebuild the subject's record
+(`node scripts/atlas-model/build-ask-topics.mjs <subject>`). The record lists the row with card ids only; the Atlas
+then shows those cards and their headings on it (`atlasModel.asksForQuestion`, `isQuestionAlias`), each card keeps its
+one Atlas question and link, and the check counts the row only because the app shows a card there. An alias must be a
+row of the card's own booklet with no card of its own. The older `extraCredit` (Irish, Maths, Accounting, Agricultural
+Science, French) counts a row the app shows nothing on; `runAtlasModelChecks().creditOnly` lists those rows until they
+move.
+
 ---
 
 ## 11. Device alerts — notifications and the iOS Live Activity
