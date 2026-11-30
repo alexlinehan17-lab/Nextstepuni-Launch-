@@ -282,6 +282,8 @@
   "conceptId": "ara-grammar-11-a",
   "questionRef": "2021 HL Q11(a)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(أ) قابل المدير المدرّسات.",
+  "questionFigureKey": "ara-2021-hl-q11-a-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -307,6 +309,8 @@
   "conceptId": "ara-grammar-11-b",
   "questionRef": "2021 HL Q11(b)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(ب) لن تقرأ الطالبة هذا الكتاب.",
+  "questionFigureKey": "ara-2021-hl-q11-b-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -332,6 +336,8 @@
   "conceptId": "ara-grammar-11-c",
   "questionRef": "2021 HL Q11(c)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(ج) أصبح الوضع سيئ.",
+  "questionFigureKey": "ara-2021-hl-q11-c-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -357,6 +363,8 @@
   "conceptId": "ara-grammar-11-d",
   "questionRef": "2021 HL Q11(d)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(د) اشترت المدرّسة كتباً جديدة لتلاميذها.",
+  "questionFigureKey": "ara-2021-hl-q11-d-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -382,6 +390,8 @@
   "conceptId": "ara-grammar-11-e",
   "questionRef": "2021 HL Q11(e)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(ه) كان في مدينتنا قلعة من العهد الروماني.",
+  "questionFigureKey": "ara-2021-hl-q11-e-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -1101,6 +1111,8 @@
   "conceptId": "ara-grammar-12-a",
   "questionRef": "2021 OL Q12(a)",
   "questionText": "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(أ) لستُ تعبانة.",
+  "questionFigureKey": "ara-2021-ol-q12-a-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -1126,6 +1138,8 @@
   "conceptId": "ara-grammar-12-b",
   "questionRef": "2021 OL Q12(b)",
   "questionText": "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(ب) لم ينجح صديقي في الامتحان.",
+  "questionFigureKey": "ara-2021-ol-q12-b-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -1151,6 +1165,8 @@
   "conceptId": "ara-grammar-12-c",
   "questionRef": "2021 OL Q12(c)",
   "questionText": "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(ج) أعطاني الكتاب.",
+  "questionFigureKey": "ara-2021-ol-q12-c-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -1176,6 +1192,8 @@
   "conceptId": "ara-grammar-12-d",
   "questionRef": "2021 OL Q12(d)",
   "questionText": "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(د) من جد وجد.",
+  "questionFigureKey": "ara-2021-ol-q12-d-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -1201,6 +1219,8 @@
   "conceptId": "ara-grammar-12-e",
   "questionRef": "2021 OL Q12(e)",
   "questionText": "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(ه) لن يسافر أبي هذا الأسبوع.",
+  "questionFigureKey": "ara-2021-ol-q12-e-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -1670,6 +1690,8 @@
   "conceptId": "ara-grammar-11-a",
   "questionRef": "2022 HL Q11(a)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(أ) عملتُ جميع أيام الأسبوع.",
+  "questionFigureKey": "ara-2022-hl-q11-a-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -1695,6 +1717,8 @@
   "conceptId": "ara-grammar-11-b",
   "questionRef": "2022 HL Q11(b)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ب) إن ثابرتَ في العمل تحصل على راتب عال.",
+  "questionFigureKey": "ara-2022-hl-q11-b-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -1720,6 +1744,8 @@
   "conceptId": "ara-grammar-11-c",
   "questionRef": "2022 HL Q11(c)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ج) كم رواية قرأتِ في العطلة؟",
+  "questionFigureKey": "ara-2022-hl-q11-c-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -1745,6 +1771,8 @@
   "conceptId": "ara-grammar-11-d",
   "questionRef": "2022 HL Q11(d)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(د) خذ المفتاح من صاحب البيت.",
+  "questionFigureKey": "ara-2022-hl-q11-d-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -1770,6 +1798,8 @@
   "conceptId": "ara-grammar-11-e",
   "questionRef": "2022 HL Q11(e)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ه) الطبيبات يعالجن المرضى.",
+  "questionFigureKey": "ara-2022-hl-q11-e-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -2364,6 +2394,8 @@
   "conceptId": "ara-grammar-11-a",
   "questionRef": "2022 OL Q11(a)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(أ) إن تدرس تنجح.",
+  "questionFigureKey": "ara-2022-ol-q11-a-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -2389,6 +2421,8 @@
   "conceptId": "ara-grammar-11-b",
   "questionRef": "2022 OL Q11(b)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ب) ذهب أحمدًا إلى السوق قبل تناول الفطور.",
+  "questionFigureKey": "ara-2022-ol-q11-b-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -2414,6 +2448,8 @@
   "conceptId": "ara-grammar-11-c",
   "questionRef": "2022 OL Q11(c)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ج) من الواجب أن نطيع كلام الأستاذ.",
+  "questionFigureKey": "ara-2022-ol-q11-c-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -2439,6 +2475,8 @@
   "conceptId": "ara-grammar-11-d",
   "questionRef": "2022 OL Q11(d)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(د) هل هذا كلب أم ذئب؟",
+  "questionFigureKey": "ara-2022-ol-q11-d-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -2464,6 +2502,8 @@
   "conceptId": "ara-grammar-11-e",
   "questionRef": "2022 OL Q11(e)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ه) اشتريت جميع هدايا العيد.",
+  "questionFigureKey": "ara-2022-ol-q11-e-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -3058,6 +3098,8 @@
   "conceptId": "ara-grammar-11-a",
   "questionRef": "2023 HL Q11(a)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(أ) يا نادر أين كتابك؟",
+  "questionFigureKey": "ara-2023-hl-q11-a-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -3083,6 +3125,8 @@
   "conceptId": "ara-grammar-11-b",
   "questionRef": "2023 HL Q11(b)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ب) لن يأكل اللاعبون قبل التدريب.",
+  "questionFigureKey": "ara-2023-hl-q11-b-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -3108,6 +3152,8 @@
   "conceptId": "ara-grammar-11-c",
   "questionRef": "2023 HL Q11(c)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ج) ارجع إلى البيت قبل غروب الشمس.",
+  "questionFigureKey": "ara-2023-hl-q11-c-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -3133,6 +3179,8 @@
   "conceptId": "ara-grammar-11-d",
   "questionRef": "2023 HL Q11(d)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(د) لم يأت إلا تلميذ واحد.",
+  "questionFigureKey": "ara-2023-hl-q11-d-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -3158,6 +3206,8 @@
   "conceptId": "ara-grammar-11-e",
   "questionRef": "2023 HL Q11(e)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ه) رحب رؤساء الشركات بالموظفين الجدد.",
+  "questionFigureKey": "ara-2023-hl-q11-e-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -3877,6 +3927,8 @@
   "conceptId": "ara-grammar-12-a",
   "questionRef": "2023 OL Q12(a)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(أ) أريد من الطالب أن يدرس.",
+  "questionFigureKey": "ara-2023-ol-q12-a-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -3902,6 +3954,8 @@
   "conceptId": "ara-grammar-12-b",
   "questionRef": "2023 OL Q12(b)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ب) صار القمح خبز.",
+  "questionFigureKey": "ara-2023-ol-q12-b-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -3927,6 +3981,8 @@
   "conceptId": "ara-grammar-12-c",
   "questionRef": "2023 OL Q12(c)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ج) الإنسان المهذب محبوب.ٌ",
+  "questionFigureKey": "ara-2023-ol-q12-c-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -3952,6 +4008,8 @@
   "conceptId": "ara-grammar-12-d",
   "questionRef": "2023 OL Q12(d)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(د) تناولنا الطعام ساخنا.",
+  "questionFigureKey": "ara-2023-ol-q12-d-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -3977,6 +4035,8 @@
   "conceptId": "ara-grammar-12-e",
   "questionRef": "2023 OL Q12(e)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ه) فضلت القبعة الحمراء.",
+  "questionFigureKey": "ara-2023-ol-q12-e-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -4446,6 +4506,8 @@
   "conceptId": "ara-grammar-11-a",
   "questionRef": "2024 HL Q11(a)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(أ) هل عادت البنت سعيدة بعد زيارة جدتها؟",
+  "questionFigureKey": "ara-2024-hl-q11-a-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -4471,6 +4533,8 @@
   "conceptId": "ara-grammar-11-b",
   "questionRef": "2024 HL Q11(b)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ب) لم يأتِ إلاّ زائر واحد.",
+  "questionFigureKey": "ara-2024-hl-q11-b-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -4496,6 +4560,8 @@
   "conceptId": "ara-grammar-11-c",
   "questionRef": "2024 HL Q11(c)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ج) سعر الفستان الواحد أربعة عشر درهمًا.",
+  "questionFigureKey": "ara-2024-hl-q11-c-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -4521,6 +4587,8 @@
   "conceptId": "ara-grammar-11-d",
   "questionRef": "2024 HL Q11(d)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(د) الممرضات يتكلمن مع المريض.",
+  "questionFigureKey": "ara-2024-hl-q11-d-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -4546,6 +4614,8 @@
   "conceptId": "ara-grammar-11-e",
   "questionRef": "2024 HL Q11(e)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ه) ليس كلّ ما يُكتَب صحيح. Leaving Certificat Examination 2024 10",
+  "questionFigureKey": "ara-2024-hl-q11-e-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -5265,6 +5335,8 @@
   "conceptId": "ara-grammar-12-a",
   "questionRef": "2024 OL Q12(a)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(أ) ليس المحل مفتوح.",
+  "questionFigureKey": "ara-2024-ol-q12-a-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -5290,6 +5362,8 @@
   "conceptId": "ara-grammar-12-b",
   "questionRef": "2024 OL Q12(b)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ب) بالأخلاق يسود الإنسان.",
+  "questionFigureKey": "ara-2024-ol-q12-b-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -5315,6 +5389,8 @@
   "conceptId": "ara-grammar-12-c",
   "questionRef": "2024 OL Q12(c)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ج) يرضى الأستاذ عن باحث العلم.",
+  "questionFigureKey": "ara-2024-ol-q12-c-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -5340,6 +5416,8 @@
   "conceptId": "ara-grammar-12-d",
   "questionRef": "2024 OL Q12(d)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(د) ان تعليم الشباب أساس تقدّم المجتمع.",
+  "questionFigureKey": "ara-2024-ol-q12-d-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -5365,6 +5443,8 @@
   "conceptId": "ara-grammar-12-e",
   "questionRef": "2024 OL Q12(e)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ه) أبو فيصل رجل عادل.",
+  "questionFigureKey": "ara-2024-ol-q12-e-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -5834,6 +5914,8 @@
   "conceptId": "ara-grammar-11-a",
   "questionRef": "2025 HL Q11(a)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(أ) لن تسافر المدرسات قبل العطلة الصيفية.",
+  "questionFigureKey": "ara-2025-hl-q11-a-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -5859,6 +5941,8 @@
   "conceptId": "ara-grammar-11-b",
   "questionRef": "2025 HL Q11(b)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(ب) قل الحقيقة.",
+  "questionFigureKey": "ara-2025-hl-q11-b-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -5884,6 +5968,8 @@
   "conceptId": "ara-grammar-11-c",
   "questionRef": "2025 HL Q11(c)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(ج) أتذوق كل يوم مأكولات جديدة.",
+  "questionFigureKey": "ara-2025-hl-q11-c-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -5909,6 +5995,8 @@
   "conceptId": "ara-grammar-11-d",
   "questionRef": "2025 HL Q11(d)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(د) قابل الأستاذ الطالبات.",
+  "questionFigureKey": "ara-2025-hl-q11-d-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -5934,6 +6022,8 @@
   "conceptId": "ara-grammar-11-e",
   "questionRef": "2025 HL Q11(e)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(ه) يا أحمد٬ ماذا تفعل هنا؟",
+  "questionFigureKey": "ara-2025-hl-q11-e-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -6528,6 +6618,8 @@
   "conceptId": "ara-grammar-11-a",
   "questionRef": "2025 OL Q11(a)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(أ) صديقه شاب لطيف.",
+  "questionFigureKey": "ara-2025-ol-q11-a-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -6553,6 +6645,8 @@
   "conceptId": "ara-grammar-11-b",
   "questionRef": "2025 OL Q11(b)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(ب) زار جميع المدارس في المدينة.",
+  "questionFigureKey": "ara-2025-ol-q11-b-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -6578,6 +6672,8 @@
   "conceptId": "ara-grammar-11-c",
   "questionRef": "2025 OL Q11(c)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(ج) لن ينجح المكارون.",
+  "questionFigureKey": "ara-2025-ol-q11-c-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -6603,6 +6699,8 @@
   "conceptId": "ara-grammar-11-d",
   "questionRef": "2025 OL Q11(d)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(د) هل هذه نحلة أم ذبابة؟",
+  "questionFigureKey": "ara-2025-ol-q11-d-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -6628,6 +6726,8 @@
   "conceptId": "ara-grammar-11-e",
   "questionRef": "2025 OL Q11(e)",
   "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(ه) يا محمد أين كتابك؟",
+  "questionFigureKey": "ara-2025-ol-q11-e-line",
+  "questionFigureIncludesPrompt": false,
   "tariffModel": {
    "kind": "fixed"
   },

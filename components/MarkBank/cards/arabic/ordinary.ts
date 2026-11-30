@@ -275,6 +275,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "تعبانة: خبر ليس مرفوع وعلامة رفعه الضمة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
+    questionFigure: {
+          "candId": "ara-2021-ol-q12-a-line",
+          "src": "/exam-figures/arabic/ara-2021-ol-q12-a-line.png",
+          "srcHash": "c1e1ca01d6a718bde983267e5aa94586",
+          "alt": "The printed line of 2021 OL Q12(a), exactly as the examination set it: \"(أ) لستُ تعبانة.\". The paper underlines \"تعبانة\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2021 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -288,6 +297,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "ينجح: فعل مضارع مجزوم وعلامة جزمه السكون", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
+    questionFigure: {
+          "candId": "ara-2021-ol-q12-b-line",
+          "src": "/exam-figures/arabic/ara-2021-ol-q12-b-line.png",
+          "srcHash": "39acb55df7ba0d763ec30cdb3ba5c86f",
+          "alt": "The printed line of 2021 OL Q12(b), exactly as the examination set it: \"(ب) لم ينجح صديقي في الامتحان.\". The paper underlines \"ينجح\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2021 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -301,6 +319,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "الكتاب: مفعول به ثاني منصوب بالفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
+    questionFigure: {
+          "candId": "ara-2021-ol-q12-c-line",
+          "src": "/exam-figures/arabic/ara-2021-ol-q12-c-line.png",
+          "srcHash": "c5ec0194c374edd68917399f64badf74",
+          "alt": "The printed line of 2021 OL Q12(c), exactly as the examination set it: \"(ج) أعطاني الكتاب.\". The paper underlines \"الكتاب\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2021 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -314,6 +341,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "وجد: فعل ماضي مبني على الفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
+    questionFigure: {
+          "candId": "ara-2021-ol-q12-d-line",
+          "src": "/exam-figures/arabic/ara-2021-ol-q12-d-line.png",
+          "srcHash": "5421d0e91566bc5cc302a5c9a20728b8",
+          "alt": "The printed line of 2021 OL Q12(d), exactly as the examination set it: \"(د) من جد وجد.\". The paper underlines \"وجد\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2021 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -327,6 +363,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "يسافر: فعل مضارع منصوب وعلامة نصبه الفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
+    questionFigure: {
+          "candId": "ara-2021-ol-q12-e-line",
+          "src": "/exam-figures/arabic/ara-2021-ol-q12-e-line.png",
+          "srcHash": "02adc9702cad979030c14fce238dfe70",
+          "alt": "The printed line of 2021 OL Q12(e), exactly as the examination set it: \"(ه) لن يسافر أبي هذا الأسبوع.\". The paper underlines \"يسافر\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2021 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -586,6 +631,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "تنجح: فعل مضارع جواب الشرط مجزوم وعلامة جزمه السكون", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
+    questionFigure: {
+          "candId": "ara-2022-ol-q11-a-line",
+          "src": "/exam-figures/arabic/ara-2022-ol-q11-a-line.png",
+          "srcHash": "068db8454d682d60d50eeded1b427522",
+          "alt": "The printed line of 2022 OL Q11(a), exactly as the examination set it: \"(أ) إن تدرس تنجح.\". The paper underlines \"تنجح\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2022 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -599,6 +653,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "قبلَ: ظرف زمان منصوب وعلامة نصبه الفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
+    questionFigure: {
+          "candId": "ara-2022-ol-q11-b-line",
+          "src": "/exam-figures/arabic/ara-2022-ol-q11-b-line.png",
+          "srcHash": "5bcf64efe455897c19c4976a7b066937",
+          "alt": "The printed line of 2022 OL Q11(b), exactly as the examination set it: \"(ب) ذهب أحمدًا إلى السوق قبل تناول الفطور.\". The paper underlines \"قبل\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2022 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -612,6 +675,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "نطيعَ: فعل مضارع منصوب وعلامة نصبه الفتحة الظاهرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
+    questionFigure: {
+          "candId": "ara-2022-ol-q11-c-line",
+          "src": "/exam-figures/arabic/ara-2022-ol-q11-c-line.png",
+          "srcHash": "f6bd5d00a87eeeffb6cddaa5d351c401",
+          "alt": "The printed line of 2022 OL Q11(c), exactly as the examination set it: \"(ج) من الواجب أن نطيع كلام الأستاذ.\". The paper underlines \"نطيع\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2022 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -625,6 +697,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "ذئب: اسم معطوف مرفوع بالضمة الظاهرة على اخره", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
+    questionFigure: {
+          "candId": "ara-2022-ol-q11-d-line",
+          "src": "/exam-figures/arabic/ara-2022-ol-q11-d-line.png",
+          "srcHash": "6c68a99abb6c026e6db48b9d7f65b35c",
+          "alt": "The printed line of 2022 OL Q11(d), exactly as the examination set it: \"(د) هل هذا كلب أم ذئب؟\". The paper underlines \"ذئب\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2022 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -638,6 +719,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "جميع: مفعول به منصوب بالفتحة الظاهرة على آخره", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
+    questionFigure: {
+          "candId": "ara-2022-ol-q11-e-line",
+          "src": "/exam-figures/arabic/ara-2022-ol-q11-e-line.png",
+          "srcHash": "b1ee276a30f2097b177e040f957f3eed",
+          "alt": "The printed line of 2022 OL Q11(e), exactly as the examination set it: \"(ه) اشتريت جميع هدايا العيد.\". The paper underlines \"جميع\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2022 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1027,6 +1117,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "يدرسَ: فعل مضارع منصوب بأن", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
+    questionFigure: {
+          "candId": "ara-2023-ol-q12-a-line",
+          "src": "/exam-figures/arabic/ara-2023-ol-q12-a-line.png",
+          "srcHash": "41a79df0a66cbddfc653f47fc2ac1b72",
+          "alt": "The printed line of 2023 OL Q12(a), exactly as the examination set it: \"(أ) أريد من الطالب أن يدرس.\". The paper underlines \"يدرس\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2023 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1040,6 +1139,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "خبزاً: خبر صار منصوب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
+    questionFigure: {
+          "candId": "ara-2023-ol-q12-b-line",
+          "src": "/exam-figures/arabic/ara-2023-ol-q12-b-line.png",
+          "srcHash": "07114da835b54a173215d826fb38987e",
+          "alt": "The printed line of 2023 OL Q12(b), exactly as the examination set it: \"(ب) صار القمح خبز.\". The paper underlines \"خبز\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2023 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1053,6 +1161,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "المهذبُ: صفة للإنسان مرفوعة مثله", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
+    questionFigure: {
+          "candId": "ara-2023-ol-q12-c-line",
+          "src": "/exam-figures/arabic/ara-2023-ol-q12-c-line.png",
+          "srcHash": "6a51f33e1c3c5508bba45f7b8ab8c043",
+          "alt": "The printed line of 2023 OL Q12(c), exactly as the examination set it: \"(ج) الإنسان المهذب محبوب.ٌ\". The paper underlines \"المهذب\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2023 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1066,6 +1183,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "الطعامَ: مفعول به منصوب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
+    questionFigure: {
+          "candId": "ara-2023-ol-q12-d-line",
+          "src": "/exam-figures/arabic/ara-2023-ol-q12-d-line.png",
+          "srcHash": "886c551a9077fa36c83785d04222c357",
+          "alt": "The printed line of 2023 OL Q12(d), exactly as the examination set it: \"(د) تناولنا الطعام ساخنا.\". The paper underlines \"الطعام\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2023 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1079,6 +1205,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "الحمراءَ: صفة لل منصوبة مثله", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
+    questionFigure: {
+          "candId": "ara-2023-ol-q12-e-line",
+          "src": "/exam-figures/arabic/ara-2023-ol-q12-e-line.png",
+          "srcHash": "19eb8f943719a03d29ef3fed877f0676",
+          "alt": "The printed line of 2023 OL Q12(e), exactly as the examination set it: \"(ه) فضلت القبعة الحمراء.\". The paper underlines \"الحمراء\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2023 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1403,6 +1538,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "مفتوحًا: خبر ليس منصوب بالفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
+    questionFigure: {
+          "candId": "ara-2024-ol-q12-a-line",
+          "src": "/exam-figures/arabic/ara-2024-ol-q12-a-line.png",
+          "srcHash": "96021437e62f096b2a94ff1b9a4df5ec",
+          "alt": "The printed line of 2024 OL Q12(a), exactly as the examination set it: \"(أ) ليس المحل مفتوح.\". The paper underlines \"مفتوح\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1416,6 +1560,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "الإنسانُ: فاعل مرفوع", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
+    questionFigure: {
+          "candId": "ara-2024-ol-q12-b-line",
+          "src": "/exam-figures/arabic/ara-2024-ol-q12-b-line.png",
+          "srcHash": "acf1fa0ebedb8b4258361515b6086b56",
+          "alt": "The printed line of 2024 OL Q12(b), exactly as the examination set it: \"(ب) بالأخلاق يسود الإنسان.\". The paper underlines \"الإنسان\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1429,6 +1582,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "باحثِ: اسم مجرور", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
+    questionFigure: {
+          "candId": "ara-2024-ol-q12-c-line",
+          "src": "/exam-figures/arabic/ara-2024-ol-q12-c-line.png",
+          "srcHash": "2e04286246024a8ccf48aeb541fb15e0",
+          "alt": "The printed line of 2024 OL Q12(c), exactly as the examination set it: \"(ج) يرضى الأستاذ عن باحث العلم.\". The paper underlines \"باحث\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1442,6 +1604,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "تقدمِ: مضاف اليه مجرور", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
+    questionFigure: {
+          "candId": "ara-2024-ol-q12-d-line",
+          "src": "/exam-figures/arabic/ara-2024-ol-q12-d-line.png",
+          "srcHash": "745d320a57056a478d70f3bb81118b7c",
+          "alt": "The printed line of 2024 OL Q12(d), exactly as the examination set it: \"(د) ان تعليم الشباب أساس تقدّم المجتمع.\". The paper underlines \"تقدّم\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1455,6 +1626,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "عادلٌ: صفة مرفوعة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
+    questionFigure: {
+          "candId": "ara-2024-ol-q12-e-line",
+          "src": "/exam-figures/arabic/ara-2024-ol-q12-e-line.png",
+          "srcHash": "d31464b8e27c5a3513e602f3b3f98086",
+          "alt": "The printed line of 2024 OL Q12(e), exactly as the examination set it: \"(ه) أبو فيصل رجل عادل.\". The paper underlines \"عادل\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1714,6 +1894,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "لطيف- صفة مرفوعة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
+    questionFigure: {
+          "candId": "ara-2025-ol-q11-a-line",
+          "src": "/exam-figures/arabic/ara-2025-ol-q11-a-line.png",
+          "srcHash": "065099526f91a49816fc0ddcaef77a2c",
+          "alt": "The printed line of 2025 OL Q11(a), exactly as the examination set it: \"(أ) صديقه شاب لطيف.\". The paper underlines \"لطيف\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2025 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1727,6 +1916,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "المدارسِ- مضاف إليه", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
+    questionFigure: {
+          "candId": "ara-2025-ol-q11-b-line",
+          "src": "/exam-figures/arabic/ara-2025-ol-q11-b-line.png",
+          "srcHash": "fa3bd8ee376750a0acc714bcb848158f",
+          "alt": "The printed line of 2025 OL Q11(b), exactly as the examination set it: \"(ب) زار جميع المدارس في المدينة.\". The paper underlines \"المدارس\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2025 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1740,6 +1938,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "ينجحَ- مضارع منصوب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
+    questionFigure: {
+          "candId": "ara-2025-ol-q11-c-line",
+          "src": "/exam-figures/arabic/ara-2025-ol-q11-c-line.png",
+          "srcHash": "35c216c8787c77de53406a9e1dd2cbbc",
+          "alt": "The printed line of 2025 OL Q11(c), exactly as the examination set it: \"(ج) لن ينجح المكارون.\". The paper underlines \"ينجح\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2025 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1753,6 +1960,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "ذبابةٌ- معطوف", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
+    questionFigure: {
+          "candId": "ara-2025-ol-q11-d-line",
+          "src": "/exam-figures/arabic/ara-2025-ol-q11-d-line.png",
+          "srcHash": "dda9cb2f2b8ac2880b8de65db773ea9d",
+          "alt": "The printed line of 2025 OL Q11(d), exactly as the examination set it: \"(د) هل هذه نحلة أم ذبابة؟\". The paper underlines \"ذبابة\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2025 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1766,6 +1982,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "محمدُ- منادى", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
+    questionFigure: {
+          "candId": "ara-2025-ol-q11-e-line",
+          "src": "/exam-figures/arabic/ara-2025-ol-q11-e-line.png",
+          "srcHash": "001ef8eace060dd188520218c4723b53",
+          "alt": "The printed line of 2025 OL Q11(e), exactly as the examination set it: \"(ه) يا محمد أين كتابك؟\". The paper underlines \"محمد\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2025 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",

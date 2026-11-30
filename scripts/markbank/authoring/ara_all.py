@@ -72,8 +72,11 @@ from ara_paper import (AraPaper, LETTERS, MARKS, PART_HEAD, QHEAD,  # noqa: E402
 from ara_scheme import AraScheme, INDICATIVE                   # noqa: E402
 from ara_grid import AraGrid                                   # noqa: E402
 import ara_text                                                # noqa: E402
+import ara_crops                                               # noqa: E402
 
 SUBJECT = 'arabic'
+CROPS = (json.load(open(ara_crops.MANIFEST, encoding='utf-8'))
+         if os.path.exists(ara_crops.MANIFEST) else {})
 YEARS = (2021, 2022, 2023, 2024, 2025, 2026)
 # The ten sittings carded on 10 September 2026: their 250 cards are live and
 # are rebuilt here byte for byte (Q1-4, Q10-14), their grid asks excluded
@@ -322,6 +325,10 @@ class Author:
     def grammar(self, P, S, year, level, asks, pairs, topic):
         stem = next((a.text for a in P.asks
                      if a.question == asks[0].question and a.letter is None), '')
+        # A vowelling ask names an UNDERLINED word, which typed text cannot
+        # show: the card keeps its text and gains the printed line as a crop
+        # (ara_crops.py; coordinator ruling 29 Nov 2026).
+        underlined = any(u in stem for u in ara_crops.UNDERLINED)
         notes = ' '.join(S.notes.get(asks[0].question, []))
         by_letter = {a.letter: a for a in asks}
         for letter, row in pairs:
@@ -351,6 +358,10 @@ class Author:
                 'questionText': (f'{stem}\n({ask.arabic_letter}) {ask.text}'
                                  if stem else
                                  f'({ask.arabic_letter}) {ask.text}'),
+                **({'questionFigureKey': ara_crops.key_for(year, level, ask.question, letter),
+                    'questionFigureIncludesPrompt': False}
+                   if underlined and ara_crops.key_for(year, level, ask.question, letter) in CROPS
+                   else {}),
                 'tariffModel': {'kind': 'fixed'},
                 'totalMarks': marks,
                 'rows': [{'id': 'r-1', 'kind': 'point',
