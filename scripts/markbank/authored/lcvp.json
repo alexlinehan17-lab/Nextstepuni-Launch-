@@ -27813,6 +27813,14 @@
       ]
      }
     ]
+   },
+   {
+    "id": "unprinted-answer",
+    "kind": "criterion",
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 0,
+    "unprinted": true,
+    "contextNote": "Notice scope: Options 3, 5, 6, 7 and 8 name business-success factors or synonyms without developed descriptions. Keep all printed factors and expansions; the notice applies to these unprinted expansions."
    }
   ],
   "tariffModel": {
@@ -28072,6 +28080,14 @@
       ]
      }
     ]
+   },
+   {
+    "id": "unprinted-answer",
+    "kind": "criterion",
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 0,
+    "unprinted": true,
+    "contextNote": "Notice scope: Options 1–5 name stakeholder benefits or parallel alternatives without the required developed expansions. Keep all eight options and every printed detail."
    }
   ],
   "tariffModel": {
@@ -28336,14 +28352,14 @@
    {
     "id": "action-plan-content",
     "kind": "criterion",
-    "verbatim": "Construct an action plan",
+    "verbatim": "The scheme prints no answer for this part.",
     "marks": 2,
     "permittedMarks": [
      0,
      1,
      2
     ],
-    "contextNote": "The source allocates 2@1m to content and explicitly states NO MARKS FOR HEADINGS. Two valid content points are claimable; selecting a heading alone earns no mark. The complete original scaffold is: Aims/Objectives | Research methods | Analysis of research | Resources | Action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none has been invented.",
+    "contextNote": "Original printed criterion: Construct an action plan. The source allocates 2@1m to content and explicitly states NO MARKS FOR HEADINGS. Two valid content points are claimable; selecting a heading alone earns no mark. The complete original scaffold is: Aims/Objectives | Research methods | Analysis of research | Resources | Action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none has been invented.",
     "parts": [
      {
       "id": "response-1",
@@ -28363,7 +28379,8 @@
        1
       ]
      }
-    ]
+    ],
+    "unprinted": true
    }
   ],
   "tariffModel": {
@@ -28841,6 +28858,14 @@
       ]
      }
     ]
+   },
+   {
+    "id": "unprinted-answer",
+    "kind": "criterion",
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 0,
+    "unprinted": true,
+    "contextNote": "Notice scope: Options 1 and 3 do not explain how to understand enterprise skills or use a personal development plan. Keep every printed option and all actual methods or examples."
    }
   ],
   "tariffModel": {
@@ -28866,119 +28891,50 @@
   "level": "common",
   "year": 2026,
   "section": "C",
-  "questionRef": "2026 CL Section C Q2(c)",
+  "questionRef": "2026 CL Section C Q2(c) — Name three communication barriers",
   "questionText": "Name three barriers to good communication and describe how they might be overcome.",
   "stem": "Enterprise Skills.",
   "figureKey": "",
   "labelKey": [],
-  "totalMarks": 9,
+  "totalMarks": 3,
   "rows": [
    {
     "id": "barrier-1",
     "kind": "criterion",
     "verbatim": "Name of barrier",
-    "marks": 3,
+    "marks": 1,
     "permittedMarks": [
      0,
-     1,
-     2,
-     3
+     1
     ],
-    "contextNote": "Choose THREE different barriers. Each response requires the barrier name (1) and how to overcome THAT barrier (1+1). No repetition of descriptions. Complete original paired profiles: Language: the person giving the information uses terms that are too technical or difficult for the receiver to understand Overcome: Use simple language that everyone can understand | Authority: Too many people may be giving one-person instructions Overcome: Have a clear chain of command so that the receiver knows who is in charge. | Noise: People cannot hear the message that is being conveyed/interference Overcome: Give the message at a time when the receiver can hear/is not distracted | Time: The message may be relayed in a rush/the receiver does not have time to listen/understand/respond to the message Overcome: Ensure that the message is given at a time when it can be given slowly and clearly and received with time to ask question/seek clarification if questions arise | Information Overload: A person may be receiving too much information at one time, leading to confusion or communications being missed Overcome: Reduce the number of communications being directed at one time/to one person | No Record: Important messages are not given in writing, which may lead to disagreements later over what was relayed Overcome: Always make sure, if important, that written evidence of the message exists to avoid confusion later | Emotional state: stress/anger/conflict/lack of confidence/prejudice/doesn’t get on with the person/ not listening/ can affect how messages are sent, received or interpreted Overcome: stay calm and respectful, practice active listening, manage your own emotions, try create a supportive environment where people can express themselves | Cultural differences: people have different values, beliefs, body language/ways of expression, which can lead to misunderstandings Overcome: be respectful, open minded, learn about other cultures, avoid assumption and stereotypes / ask for clarification if unsure.",
-    "parts": [
-     {
-      "id": "name",
-      "verbatim": "Name of barrier",
-      "marks": 1,
-      "permittedMarks": [
-       0,
-       1
-      ]
-     },
-     {
-      "id": "overcome",
-      "verbatim": "Description of how to overcome",
-      "marks": 2,
-      "permittedMarks": [
-       0,
-       1,
-       2
-      ]
-     }
-    ]
+    "contextNote": "Practice scope: name three communication barriers. Three names at one mark each, one retained choice pool. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule. Complete original scheme guidance, including the matching other task for context: (c) Name three barriers to good communication and describe how they might be overcome. 9 marks 3@3m Name of barrier: 1m Description of how to overcome: 1+1 No repetition of descriptions 1. Language: the person giving the information uses terms that are too technical or difficult for the receiver to understand Overcome: Use simple language that everyone can understand 2. Authority: Too many people may be giving one-person instructions Overcome: Have a clear chain of command so that the receiver knows who is in charge. 11 3. Noise: People cannot hear the message that is being conveyed/interference Overcome: Give the message at a time when the receiver can hear/is not distracted 4. Time: The message may be relayed in a rush/the receiver does not have time to listen/understand/respond to the message Overcome: Ensure that the message is given at a time when it can be given slowly and clearly and received with time to ask question/seek clarification if questions arise 5. Information Overload: A person may be receiving too much information at one time, leading to confusion or communications being missed Overcome: Reduce the number of communications being directed at one time/to one person 6. No Record: Important messages are not given in writing, which may lead to disagreements later over what was relayed Overcome: Always make sure, if important, that written evidence of the message exists to avoid confusion later 7. Emotional state: stress/anger/conflict/lack of confidence/prejudice/doesn’t get on with the person/ not listening/ can affect how messages are sent, received or interpreted Overcome: stay calm and respectful, practice active listening, manage your own emotions, try create a supportive environment where people can express themselves 8. Cultural differences: people have different values, beliefs, body language/ways of expression, which can lead to misunderstandings Overcome: be respectful, open minded, learn about other cultures, avoid assumption and stereotypes / ask for clarification if unsure."
    },
    {
     "id": "barrier-2",
     "kind": "criterion",
     "verbatim": "Name of barrier",
-    "marks": 3,
+    "marks": 1,
     "permittedMarks": [
      0,
-     1,
-     2,
-     3
+     1
     ],
-    "contextNote": "Use a different barrier and its matching solution. Name 1; explanation 0–2 on the printed 1+1 allocation.",
-    "parts": [
-     {
-      "id": "name",
-      "verbatim": "Name of barrier",
-      "marks": 1,
-      "permittedMarks": [
-       0,
-       1
-      ]
-     },
-     {
-      "id": "overcome",
-      "verbatim": "Description of how to overcome",
-      "marks": 2,
-      "permittedMarks": [
-       0,
-       1,
-       2
-      ]
-     }
-    ]
+    "contextNote": "Practice scope: name three communication barriers. Three names at one mark each, one retained choice pool. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule."
    },
    {
     "id": "barrier-3",
     "kind": "criterion",
     "verbatim": "Name of barrier",
-    "marks": 3,
+    "marks": 1,
     "permittedMarks": [
      0,
-     1,
-     2,
-     3
+     1
     ],
-    "contextNote": "Use a different barrier and its matching solution. Name 1; explanation 0–2 on the printed 1+1 allocation.",
-    "parts": [
-     {
-      "id": "name",
-      "verbatim": "Name of barrier",
-      "marks": 1,
-      "permittedMarks": [
-       0,
-       1
-      ]
-     },
-     {
-      "id": "overcome",
-      "verbatim": "Description of how to overcome",
-      "marks": 2,
-      "permittedMarks": [
-       0,
-       1,
-       2
-      ]
-     }
-    ]
+    "contextNote": "Practice scope: name three communication barriers. Three names at one mark each, one retained choice pool. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule."
    }
   ],
   "tariffModel": {
    "kind": "fixed",
-   "notation": "Original 2026 allocation; complete source guidance retained"
+   "notation": "Name of barrier: 1m; 3@3m total"
   },
   "sourceMaterial": {
    "kind": "source-question",
@@ -29498,6 +29454,14 @@
       ]
      }
     ]
+   },
+   {
+    "id": "unprinted-answer",
+    "kind": "criterion",
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 0,
+    "unprinted": true,
+    "contextNote": "Notice scope: The description of source option 5, Feedback/review. The scheme supplies only this two-word situation label. Retain it as printed and add the scoped missing-description notice; do not invent a feedback scenario. This notice adds no marks; the original printed criteria remain."
    }
   ],
   "tariffModel": {
@@ -29578,6 +29542,14 @@
     "kind": "point",
     "verbatim": "Closing",
     "marks": 1
+   },
+   {
+    "id": "unprinted-answer",
+    "kind": "criterion",
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 0,
+    "unprinted": true,
+    "contextNote": "Notice scope: The scheme prints the required email components and their marks but no model email. Every original component row is retained; this final notice adds no marks."
    }
   ],
   "tariffModel": {
@@ -29613,7 +29585,7 @@
    {
     "id": "responses",
     "kind": "criterion",
-    "verbatim": "Outline the areas you would address as part of the evaluation of your work experience/shadowing diary. 9 mark 3@3m (1+1+1)",
+    "verbatim": "The scheme prints no answer for this part.",
     "marks": 9,
     "permittedMarks": [
      0,
@@ -29627,7 +29599,7 @@
      8,
      9
     ],
-    "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Outline the areas you would address as part of the evaluation of your work experience/shadowing diary. 9 mark 3@3m (1+1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Evaluation of key accomplishments/results/skills learnt/information gained | 2. Career aspiration/future studies - Do they still want/does not want to pursue the career and why. How are they going to achieve the career/career plan/course? | 3. How what is learnt can be applied at - home? | 4. How what is learnt can be applied at - school? | 5. How what is learnt can be applied in the - community?",
+    "contextNote": "Printed criterion: Outline the areas you would address as part of the evaluation of your work experience/shadowing diary. 9 mark 3@3m (1+1+1) Choose any 3 distinct responses across the full pool. Original allocation: Outline the areas you would address as part of the evaluation of your work experience/shadowing diary. 9 mark 3@3m (1+1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Evaluation of key accomplishments/results/skills learnt/information gained | 2. Career aspiration/future studies - Do they still want/does not want to pursue the career and why. How are they going to achieve the career/career plan/course? | 3. How what is learnt can be applied at - home? | 4. How what is learnt can be applied at - school? | 5. How what is learnt can be applied in the - community? The scheme gives marks for the response but supplies no model answer.",
     "parts": [
      {
       "id": "response-1",
@@ -29662,7 +29634,8 @@
        3
       ]
      }
-    ]
+    ],
+    "unprinted": true
    }
   ],
   "tariffModel": {
@@ -29688,39 +29661,29 @@
   "level": "common",
   "year": 2026,
   "section": "C",
-  "questionRef": "2026 CL Section C Q5(a)",
-  "questionText": "(i) What job would you like to do when you leave school? (ii) What qualification would help you to achieve this career?",
+  "questionRef": "2026 CL Section C Q5(a)(i)",
+  "questionText": "(i) What job would you like to do when you leave school?",
   "stem": "Career Investigation.",
   "figureKey": "",
   "labelKey": [],
-  "totalMarks": 4,
+  "totalMarks": 2,
   "rows": [
    {
-    "id": "career",
+    "id": "unprinted-answer",
     "kind": "criterion",
-    "verbatim": "Any career mentioned",
+    "verbatim": "The scheme prints no answer for this part.",
     "marks": 2,
     "permittedMarks": [
      0,
      2
     ],
-    "contextNote": "Choose your career. The next required row must name a valid qualification/training for THIS SAME career; no career combinations or invented models."
-   },
-   {
-    "id": "qualification",
-    "kind": "criterion",
-    "verbatim": "One valid qualification/training",
-    "marks": 2,
-    "permittedMarks": [
-     0,
-     2
-    ],
-    "contextNote": "Required qualification/training matching the career named above; 2 or 0 marks."
+    "unprinted": true,
+    "contextNote": "Printed criterion: Any career mentioned. Printed allocation: Any career mentioned     (0/2m). The source gives marking criteria but no personal answer. No personal example is supplied."
    }
   ],
   "tariffModel": {
    "kind": "fixed",
-   "notation": "Original 2026 allocation; complete source guidance retained"
+   "notation": "Original 2026 allocation for printed part (i)."
   },
   "sourceMaterial": {
    "kind": "source-question",
@@ -29808,12 +29771,12 @@
   "level": "common",
   "year": 2026,
   "section": "C",
-  "questionRef": "2026 CL Section C Q5(c)",
-  "questionText": "Explain an out of school activity you engaged in to investigate this career. Give two pieces of information that you learned from this activity.",
+  "questionRef": "2026 CL Section C Q5(c) — Out of school activity",
+  "questionText": "Explain an out of school activity you engaged in to investigate this career.",
   "stem": "Career Investigation. (i) What job would you like to do when you leave school? (ii) What qualification would help you to achieve this career?",
   "figureKey": "",
   "labelKey": [],
-  "totalMarks": 9,
+  "totalMarks": 3,
   "rows": [
    {
     "id": "experience-name",
@@ -29839,49 +29802,17 @@
     "contextNote": "Explain that SAME experience using the source’s 1m + 1m allocation."
    },
    {
-    "id": "information-learned",
+    "id": "unprinted-answer",
     "kind": "criterion",
-    "verbatim": "2 pieces of information",
-    "marks": 6,
-    "permittedMarks": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "contextNote": "Two pieces learned from that SAME experience, 3 marks each (1+1+1). The source does not print a personal experience or learned-information model; none is invented.",
-    "parts": [
-     {
-      "id": "response-1",
-      "verbatim": "Response 1",
-      "marks": 3,
-      "permittedMarks": [
-       0,
-       1,
-       2,
-       3
-      ]
-     },
-     {
-      "id": "response-2",
-      "verbatim": "Response 2",
-      "marks": 3,
-      "permittedMarks": [
-       0,
-       1,
-       2,
-       3
-      ]
-     }
-    ]
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 0,
+    "unprinted": true,
+    "contextNote": "This notice covers the two-mark personal explanation of the experience. The scheme prints seven activity names but no explanation of the chosen experience. The original 1 + 2 allocation remains above; this notice adds no marks."
    }
   ],
   "tariffModel": {
    "kind": "fixed",
-   "notation": "Original 2026 allocation; complete source guidance retained"
+   "notation": "1m – name the experience; 1m + 1m – Explain the experience"
   },
   "sourceMaterial": {
    "kind": "source-question",
@@ -44186,5 +44117,199 @@
    "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
    "presentationNote": "Read the complete original source and question in context."
   }
+ },
+ {
+  "id": "lcvp-2026-cl-c2c-2",
+  "subjectId": "lcvp",
+  "topicId": "lcvp-link-modules-1-0",
+  "conceptId": "c2c-2",
+  "level": "common",
+  "year": 2026,
+  "section": "C",
+  "questionRef": "2026 CL Section C Q2(c) — Describe how those barriers may be overcome",
+  "questionText": "Name three barriers to good communication and describe how they might be overcome.",
+  "stem": "Enterprise Skills.",
+  "figureKey": "",
+  "labelKey": [],
+  "totalMarks": 6,
+  "rows": [
+   {
+    "id": "barrier-1",
+    "kind": "criterion",
+    "verbatim": "Description of how to overcome",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Practice scope: describe how those barriers may be overcome. Three linked remedy descriptions at two each; No repetition of descriptions. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule. Complete original scheme guidance, including the matching other task for context: (c) Name three barriers to good communication and describe how they might be overcome. 9 marks 3@3m Name of barrier: 1m Description of how to overcome: 1+1 No repetition of descriptions 1. Language: the person giving the information uses terms that are too technical or difficult for the receiver to understand Overcome: Use simple language that everyone can understand 2. Authority: Too many people may be giving one-person instructions Overcome: Have a clear chain of command so that the receiver knows who is in charge. 11 3. Noise: People cannot hear the message that is being conveyed/interference Overcome: Give the message at a time when the receiver can hear/is not distracted 4. Time: The message may be relayed in a rush/the receiver does not have time to listen/understand/respond to the message Overcome: Ensure that the message is given at a time when it can be given slowly and clearly and received with time to ask question/seek clarification if questions arise 5. Information Overload: A person may be receiving too much information at one time, leading to confusion or communications being missed Overcome: Reduce the number of communications being directed at one time/to one person 6. No Record: Important messages are not given in writing, which may lead to disagreements later over what was relayed Overcome: Always make sure, if important, that written evidence of the message exists to avoid confusion later 7. Emotional state: stress/anger/conflict/lack of confidence/prejudice/doesn’t get on with the person/ not listening/ can affect how messages are sent, received or interpreted Overcome: stay calm and respectful, practice active listening, manage your own emotions, try create a supportive environment where people can express themselves 8. Cultural differences: people have different values, beliefs, body language/ways of expression, which can lead to misunderstandings Overcome: be respectful, open minded, learn about other cultures, avoid assumption and stereotypes / ask for clarification if unsure."
+   },
+   {
+    "id": "barrier-2",
+    "kind": "criterion",
+    "verbatim": "Description of how to overcome",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Practice scope: describe how those barriers may be overcome. Three linked remedy descriptions at two each; No repetition of descriptions. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule."
+   },
+   {
+    "id": "barrier-3",
+    "kind": "criterion",
+    "verbatim": "Description of how to overcome",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Practice scope: describe how those barriers may be overcome. Three linked remedy descriptions at two each; No repetition of descriptions. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule."
+   }
+  ],
+  "tariffModel": {
+   "kind": "fixed",
+   "notation": "Description of how to overcome: 1+1; three responses"
+  },
+  "sourceMaterial": {
+   "kind": "source-question",
+   "label": "OFFICIAL SOURCE",
+   "title": "Original question",
+   "pages": [
+    20
+   ],
+   "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+   "presentationNote": "Read the complete original source and question in context."
+  }
+ },
+ {
+  "id": "lcvp-2026-cl-c5aii",
+  "subjectId": "lcvp",
+  "topicId": "lcvp-link-modules-0-2",
+  "conceptId": "c5aii",
+  "level": "common",
+  "year": 2026,
+  "section": "C",
+  "questionRef": "2026 CL Section C Q5(a)(ii)",
+  "questionText": "(ii) What qualification would help you to achieve this career?",
+  "stem": "Career Investigation.\n(i) What job would you like to do when you leave school?",
+  "figureKey": "",
+  "labelKey": [],
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "unprinted-answer",
+    "kind": "criterion",
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     2
+    ],
+    "unprinted": true,
+    "contextNote": "Printed criterion: One valid qualification/training. Printed allocation: One valid qualification/training     (0/2m). The qualification/training in (ii) must help achieve the career/job selected in (i). The source gives marking criteria but no personal answer. No personal example is supplied."
+   }
+  ],
+  "tariffModel": {
+   "kind": "fixed",
+   "notation": "Original 2026 allocation for printed part (ii)."
+  },
+  "sourceMaterial": {
+   "kind": "source-question",
+   "label": "OFFICIAL SOURCE",
+   "title": "Original question",
+   "pages": [
+    28
+   ],
+   "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+   "presentationNote": "Read the complete original source and question in context."
+  }
+ },
+ {
+  "id": "lcvp-2026-cl-c5c-2",
+  "subjectId": "lcvp",
+  "topicId": "lcvp-link-modules-0-2",
+  "conceptId": "c5c-2",
+  "level": "common",
+  "year": 2026,
+  "section": "C",
+  "questionRef": "2026 CL Section C Q5(c) — Information learned",
+  "questionText": "Give two pieces of information that you learned from this activity.",
+  "stem": "Career Investigation. (i) What job would you like to do when you leave school? (ii) What qualification would help you to achieve this career?\n\nExplain an out of school activity you engaged in to investigate this career.",
+  "figureKey": "",
+  "labelKey": [],
+  "totalMarks": 6,
+  "rows": [
+   {
+    "id": "unprinted-answer",
+    "kind": "criterion",
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "unprinted": true,
+    "contextNote": "Printed criterion: 2 pieces of information. Printed allocation: 6 marks — 2@3m(1+1+1). Both pieces must come from the same career-investigation activity. The preceding activity prompt is retained as context; no learned-information model is supplied.",
+    "parts": [
+     {
+      "id": "response-1",
+      "verbatim": "Response 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "response-2",
+      "verbatim": "Response 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "tariffModel": {
+   "kind": "fixed",
+   "notation": "2 pieces of information = 6 marks – 2@3m(1+1+1)"
+  },
+  "sourceMaterial": {
+   "kind": "source-question",
+   "label": "OFFICIAL SOURCE",
+   "title": "Original question",
+   "pages": [
+    29
+   ],
+   "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+   "presentationNote": "Read the complete original source and question in context."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-question",
+    "label": "OFFICIAL SOURCE",
+    "title": "Original career and qualification context",
+    "pages": [
+     28
+    ],
+    "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+    "presentationNote": "Read the complete original source and question in context."
+   }
+  ]
  }
 ]

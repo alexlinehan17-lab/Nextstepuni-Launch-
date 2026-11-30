@@ -11106,6 +11106,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"Original 2026 allocation; complete source guidance retained"}, totalMarks: 6,
     rows: [
     { id: "responses", kind: "criterion", verbatim: "Describe the factors that contribute to the success of a business. 6 marks 3@2m (1+1) No repetition of expansions", marks: 6, contextNote: "Choose any 3 distinct responses across the full pool. Original allocation: Describe the factors that contribute to the success of a business. 6 marks 3@2m (1+1) No repetition of expansions Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Managing finance / not living outside your means, applies this to her business as well / money put aside to fall back on | 2. Good quality product/service / USP / good aftersales service | 3. Interest in your project / passions | 4. Good staff relations /staff wellbeing / investing in your people/staff, changing work practices before making people redundant / staff’s ability to work as a team | 5. Customer loyalty / support from the community | 6. Resilience / Ability to adapt / innovation | 7. Open communication | 8. Marketing/sales | 9. Proper planning / having a good business plan and reviewing it regularly | 10. Winning awards / getting recognition from the industry you operate in | 11. Good management / ability to motivate employees / to diversify if needed The source also prints “Etc.”.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: Options 3, 5, 6, 7 and 8 name business-success factors or synonyms without developed descriptions. Keep all printed factors and expansions; the notice applies to these unprinted expansions.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -11224,6 +11225,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"Original 2026 allocation; complete source guidance retained"}, totalMarks: 6,
     rows: [
     { id: "responses", kind: "criterion", verbatim: "Outline the benefits to any stakeholder of being involved in the Slí Abhaile Action Group. 3@ 2m (1+1) Valid expansion required/no repetition", marks: 6, contextNote: "Choose any 3 distinct responses across the full pool. Original allocation: Outline the benefits to any stakeholder of being involved in the Slí Abhaile Action Group. 3@ 2m (1+1) Valid expansion required/no repetition Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Ability to influence decisions / have a voice | 2. Builds trust and good will | 3. Builds their reputation / tax breaks / improves CV | 4. Give them a chance to network with other stakeholders | 5. Allow for skills development | 6. Personal fulfilment/ gives purpose and meaning to personal values / align with charities mission | 7. Can see change/ impact of contribution / donation / volunteering | 8. Sense of belonging / identity / improved mental health", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: Options 1–5 name stakeholder benefits or parallel alternatives without the required developed expansions. Keep all eight options and every printed detail.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11367,7 +11369,7 @@ export const CARDS: SecCard[] = [
     questionText: "Construct an action plan for Slí Abhaile to set up the hostel, using relevant headings.",
     tariffModel: {"kind":"fixed","notation":"Original 2026 allocation; complete source guidance retained"}, totalMarks: 2,
     rows: [
-    { id: "action-plan-content", kind: "criterion", verbatim: "Construct an action plan", marks: 2, contextNote: "The source allocates 2@1m to content and explicitly states NO MARKS FOR HEADINGS. Two valid content points are claimable; selecting a heading alone earns no mark. The complete original scaffold is: Aims/Objectives | Research methods | Analysis of research | Resources | Action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none has been invented.", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}] },
+    { id: "action-plan-content", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Original printed criterion: Construct an action plan. The source allocates 2@1m to content and explicitly states NO MARKS FOR HEADINGS. Two valid content points are claimable; selecting a heading alone earns no mark. The complete original scaffold is: Aims/Objectives | Research methods | Analysis of research | Resources | Action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none has been invented.", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -11572,6 +11574,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"Original 2026 allocation; complete source guidance retained"}, totalMarks: 4,
     rows: [
     { id: "responses", kind: "criterion", verbatim: "Explain the steps you might take to improve personal enterprise skills. 4 marks 2@2m (1+1)", marks: 4, contextNote: "Choose any 2 distinct responses across the full pool. Original allocation: Explain the steps you might take to improve personal enterprise skills. 4 marks 2@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Make sure to understand clearly what personal enterprise skills are | 2. Do research on what skills are good to have and how to improve them e.g. read books/websites/videos/follow on social media | 3. Develop a personal development plan | 4. Ask for feedback from a trusted person on skills needed to improve | 5. Do a training course/workshop/webinar/online course | 6. Practice the skill whenever you can/start a small project | 7. Network/peers/clients/partners/mentors/other entrepreneurs | 8. Get experience using the skill by volunteering / work shadowing", permittedMarks: [0,1,2,3,4], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: Options 1 and 3 do not explain how to understand enterprise skills or use a personal development plan. Keep every printed option and all actual methods or examples.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -11590,14 +11593,14 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2026 Common Level — © State Examinations Commission.",
     id: "lcvp-2026-cl-c2c", topicId: "lcvp-link-modules-1-0", conceptId: "c2c",
-    section: "C", questionRef: "2026 CL Section C Q2(c)",
+    section: "C", questionRef: "2026 CL Section C Q2(c) — Name three communication barriers",
     stem: "Enterprise Skills.",
     questionText: "Name three barriers to good communication and describe how they might be overcome.",
-    tariffModel: {"kind":"fixed","notation":"Original 2026 allocation; complete source guidance retained"}, totalMarks: 9,
+    tariffModel: {"kind":"fixed","notation":"Name of barrier: 1m; 3@3m total"}, totalMarks: 3,
     rows: [
-    { id: "barrier-1", kind: "criterion", verbatim: "Name of barrier", marks: 3, contextNote: "Choose THREE different barriers. Each response requires the barrier name (1) and how to overcome THAT barrier (1+1). No repetition of descriptions. Complete original paired profiles: Language: the person giving the information uses terms that are too technical or difficult for the receiver to understand Overcome: Use simple language that everyone can understand | Authority: Too many people may be giving one-person instructions Overcome: Have a clear chain of command so that the receiver knows who is in charge. | Noise: People cannot hear the message that is being conveyed/interference Overcome: Give the message at a time when the receiver can hear/is not distracted | Time: The message may be relayed in a rush/the receiver does not have time to listen/understand/respond to the message Overcome: Ensure that the message is given at a time when it can be given slowly and clearly and received with time to ask question/seek clarification if questions arise | Information Overload: A person may be receiving too much information at one time, leading to confusion or communications being missed Overcome: Reduce the number of communications being directed at one time/to one person | No Record: Important messages are not given in writing, which may lead to disagreements later over what was relayed Overcome: Always make sure, if important, that written evidence of the message exists to avoid confusion later | Emotional state: stress/anger/conflict/lack of confidence/prejudice/doesn’t get on with the person/ not listening/ can affect how messages are sent, received or interpreted Overcome: stay calm and respectful, practice active listening, manage your own emotions, try create a supportive environment where people can express themselves | Cultural differences: people have different values, beliefs, body language/ways of expression, which can lead to misunderstandings Overcome: be respectful, open minded, learn about other cultures, avoid assumption and stereotypes / ask for clarification if unsure.", permittedMarks: [0,1,2,3], parts: [{"id":"name","verbatim":"Name of barrier","marks":1,"permittedMarks":[0,1]},{"id":"overcome","verbatim":"Description of how to overcome","marks":2,"permittedMarks":[0,1,2]}] },
-    { id: "barrier-2", kind: "criterion", verbatim: "Name of barrier", marks: 3, contextNote: "Use a different barrier and its matching solution. Name 1; explanation 0–2 on the printed 1+1 allocation.", permittedMarks: [0,1,2,3], parts: [{"id":"name","verbatim":"Name of barrier","marks":1,"permittedMarks":[0,1]},{"id":"overcome","verbatim":"Description of how to overcome","marks":2,"permittedMarks":[0,1,2]}] },
-    { id: "barrier-3", kind: "criterion", verbatim: "Name of barrier", marks: 3, contextNote: "Use a different barrier and its matching solution. Name 1; explanation 0–2 on the printed 1+1 allocation.", permittedMarks: [0,1,2,3], parts: [{"id":"name","verbatim":"Name of barrier","marks":1,"permittedMarks":[0,1]},{"id":"overcome","verbatim":"Description of how to overcome","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "barrier-1", kind: "criterion", verbatim: "Name of barrier", marks: 1, contextNote: "Practice scope: name three communication barriers. Three names at one mark each, one retained choice pool. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule. Complete original scheme guidance, including the matching other task for context: (c) Name three barriers to good communication and describe how they might be overcome. 9 marks 3@3m Name of barrier: 1m Description of how to overcome: 1+1 No repetition of descriptions 1. Language: the person giving the information uses terms that are too technical or difficult for the receiver to understand Overcome: Use simple language that everyone can understand 2. Authority: Too many people may be giving one-person instructions Overcome: Have a clear chain of command so that the receiver knows who is in charge. 11 3. Noise: People cannot hear the message that is being conveyed/interference Overcome: Give the message at a time when the receiver can hear/is not distracted 4. Time: The message may be relayed in a rush/the receiver does not have time to listen/understand/respond to the message Overcome: Ensure that the message is given at a time when it can be given slowly and clearly and received with time to ask question/seek clarification if questions arise 5. Information Overload: A person may be receiving too much information at one time, leading to confusion or communications being missed Overcome: Reduce the number of communications being directed at one time/to one person 6. No Record: Important messages are not given in writing, which may lead to disagreements later over what was relayed Overcome: Always make sure, if important, that written evidence of the message exists to avoid confusion later 7. Emotional state: stress/anger/conflict/lack of confidence/prejudice/doesn’t get on with the person/ not listening/ can affect how messages are sent, received or interpreted Overcome: stay calm and respectful, practice active listening, manage your own emotions, try create a supportive environment where people can express themselves 8. Cultural differences: people have different values, beliefs, body language/ways of expression, which can lead to misunderstandings Overcome: be respectful, open minded, learn about other cultures, avoid assumption and stereotypes / ask for clarification if unsure.", permittedMarks: [0,1] },
+    { id: "barrier-2", kind: "criterion", verbatim: "Name of barrier", marks: 1, contextNote: "Practice scope: name three communication barriers. Three names at one mark each, one retained choice pool. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule.", permittedMarks: [0,1] },
+    { id: "barrier-3", kind: "criterion", verbatim: "Name of barrier", marks: 1, contextNote: "Practice scope: name three communication barriers. Three names at one mark each, one retained choice pool. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule.", permittedMarks: [0,1] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -11767,6 +11770,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"Original 2026 allocation; complete source guidance retained"}, totalMarks: 4,
     rows: [
     { id: "responses", kind: "criterion", verbatim: "Interpersonal skills are very important in the workplace. Describe two different situations where interpersonal skills could be demonstrated during work placement. 4 marks 2@2m (1+1)", marks: 4, contextNote: "Choose any 2 distinct responses across the full pool. Original allocation: Interpersonal skills are very important in the workplace. Describe two different situations where interpersonal skills could be demonstrated during work placement. 4 marks 2@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Dealing with customers/clients, answering queries/professionalism | 2. Asking others for help with a task/interacting with other staff/teamwork/ collaboration | 3. Interviewing a supervisor/owner about the type of work/preparing my career investigation | 4. Dealing with a difficult task/stressful situation/problem solving | 5. Feedback/review | 6. Active listening / participating in meetings / note taking / eye contact / clarifying duties The source also prints “Etc.”.", permittedMarks: [0,1,2,3,4], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: The description of source option 5, Feedback/review. The scheme supplies only this two-word situation label. Retain it as printed and add the scoped missing-description notice; do not invent a feedback scenario. This notice adds no marks; the original printed criteria remain.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -11798,6 +11802,7 @@ export const CARDS: SecCard[] = [
     { id: "email-6", kind: "point", verbatim: "Dates", marks: 1 },
     { id: "email-7", kind: "point", verbatim: "CV attached", marks: 1 },
     { id: "email-8", kind: "point", verbatim: "Closing", marks: 1 },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: The scheme prints the required email components and their marks but no model email. Every original component row is retained; this final notice adds no marks.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -11821,7 +11826,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline the areas you would address as part of the evaluation of your work experience/ shadowing diary.",
     tariffModel: {"kind":"fixed","notation":"Original 2026 allocation; complete source guidance retained"}, totalMarks: 9,
     rows: [
-    { id: "responses", kind: "criterion", verbatim: "Outline the areas you would address as part of the evaluation of your work experience/shadowing diary. 9 mark 3@3m (1+1+1)", marks: 9, contextNote: "Choose any 3 distinct responses across the full pool. Original allocation: Outline the areas you would address as part of the evaluation of your work experience/shadowing diary. 9 mark 3@3m (1+1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Evaluation of key accomplishments/results/skills learnt/information gained | 2. Career aspiration/future studies - Do they still want/does not want to pursue the career and why. How are they going to achieve the career/career plan/course? | 3. How what is learnt can be applied at - home? | 4. How what is learnt can be applied at - school? | 5. How what is learnt can be applied in the - community?", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"response-1","verbatim":"Response 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"response-2","verbatim":"Response 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"response-3","verbatim":"Response 3","marks":3,"permittedMarks":[0,1,2,3]}] },
+    { id: "responses", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 9, contextNote: "Printed criterion: Outline the areas you would address as part of the evaluation of your work experience/shadowing diary. 9 mark 3@3m (1+1+1) Choose any 3 distinct responses across the full pool. Original allocation: Outline the areas you would address as part of the evaluation of your work experience/shadowing diary. 9 mark 3@3m (1+1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Evaluation of key accomplishments/results/skills learnt/information gained | 2. Career aspiration/future studies - Do they still want/does not want to pursue the career and why. How are they going to achieve the career/career plan/course? | 3. How what is learnt can be applied at - home? | 4. How what is learnt can be applied at - school? | 5. How what is learnt can be applied in the - community? The scheme gives marks for the response but supplies no model answer.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"response-1","verbatim":"Response 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"response-2","verbatim":"Response 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"response-3","verbatim":"Response 3","marks":3,"permittedMarks":[0,1,2,3]}], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -11840,13 +11845,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2026 Common Level — © State Examinations Commission.",
     id: "lcvp-2026-cl-c5a", topicId: "lcvp-link-modules-0-2", conceptId: "c5a",
-    section: "C", questionRef: "2026 CL Section C Q5(a)",
+    section: "C", questionRef: "2026 CL Section C Q5(a)(i)",
     stem: "Career Investigation.",
-    questionText: "(i) What job would you like to do when you leave school? (ii) What qualification would help you to achieve this career?",
-    tariffModel: {"kind":"fixed","notation":"Original 2026 allocation; complete source guidance retained"}, totalMarks: 4,
+    questionText: "(i) What job would you like to do when you leave school?",
+    tariffModel: {"kind":"fixed","notation":"Original 2026 allocation for printed part (i)."}, totalMarks: 2,
     rows: [
-    { id: "career", kind: "criterion", verbatim: "Any career mentioned", marks: 2, contextNote: "Choose your career. The next required row must name a valid qualification/training for THIS SAME career; no career combinations or invented models.", permittedMarks: [0,2] },
-    { id: "qualification", kind: "criterion", verbatim: "One valid qualification/training", marks: 2, contextNote: "Required qualification/training matching the career named above; 2 or 0 marks.", permittedMarks: [0,2] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Printed criterion: Any career mentioned. Printed allocation: Any career mentioned     (0/2m). The source gives marking criteria but no personal answer. No personal example is supplied.", permittedMarks: [0,2], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -11889,14 +11893,14 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2026 Common Level — © State Examinations Commission.",
     id: "lcvp-2026-cl-c5c", topicId: "lcvp-link-modules-0-2", conceptId: "c5c",
-    section: "C", questionRef: "2026 CL Section C Q5(c)",
+    section: "C", questionRef: "2026 CL Section C Q5(c) — Out of school activity",
     stem: "Career Investigation. (i) What job would you like to do when you leave school? (ii) What qualification would help you to achieve this career?",
-    questionText: "Explain an out of school activity you engaged in to investigate this career. Give two pieces of information that you learned from this activity.",
-    tariffModel: {"kind":"fixed","notation":"Original 2026 allocation; complete source guidance retained"}, totalMarks: 9,
+    questionText: "Explain an out of school activity you engaged in to investigate this career.",
+    tariffModel: {"kind":"fixed","notation":"1m – name the experience; 1m + 1m – Explain the experience"}, totalMarks: 3,
     rows: [
     { id: "experience-name", kind: "criterion", verbatim: "name the experience", marks: 1, contextNote: "Choose ONE out-of-school experience you actually used to investigate the SAME career. All original activity models: Work experience/job | Work shadowing | Relevant taster course | Careers exhibition | Interview a person in your chosen career | College open days | Volunteering/internships.", permittedMarks: [0,1] },
     { id: "experience-explanation", kind: "criterion", verbatim: "Explain the experience", marks: 2, contextNote: "Explain that SAME experience using the source’s 1m + 1m allocation.", permittedMarks: [0,1,2] },
-    { id: "information-learned", kind: "criterion", verbatim: "2 pieces of information", marks: 6, contextNote: "Two pieces learned from that SAME experience, 3 marks each (1+1+1). The source does not print a personal experience or learned-information model; none is invented.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"response-2","verbatim":"Response 2","marks":3,"permittedMarks":[0,1,2,3]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "This notice covers the two-mark personal explanation of the experience. The scheme prints seven activity names but no explanation of the chosen experience. The original 1 + 2 allocation remains above; this notice adds no marks.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -17405,5 +17409,91 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
           "presentationNote": "Read the complete original source and question in context."
     },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2026 Common Level — © State Examinations Commission.",
+    id: "lcvp-2026-cl-c2c-2", topicId: "lcvp-link-modules-1-0", conceptId: "c2c-2",
+    section: "C", questionRef: "2026 CL Section C Q2(c) — Describe how those barriers may be overcome",
+    stem: "Enterprise Skills.",
+    questionText: "Name three barriers to good communication and describe how they might be overcome.",
+    tariffModel: {"kind":"fixed","notation":"Description of how to overcome: 1+1; three responses"}, totalMarks: 6,
+    rows: [
+    { id: "barrier-1", kind: "criterion", verbatim: "Description of how to overcome", marks: 2, contextNote: "Practice scope: describe how those barriers may be overcome. Three linked remedy descriptions at two each; No repetition of descriptions. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule. Complete original scheme guidance, including the matching other task for context: (c) Name three barriers to good communication and describe how they might be overcome. 9 marks 3@3m Name of barrier: 1m Description of how to overcome: 1+1 No repetition of descriptions 1. Language: the person giving the information uses terms that are too technical or difficult for the receiver to understand Overcome: Use simple language that everyone can understand 2. Authority: Too many people may be giving one-person instructions Overcome: Have a clear chain of command so that the receiver knows who is in charge. 11 3. Noise: People cannot hear the message that is being conveyed/interference Overcome: Give the message at a time when the receiver can hear/is not distracted 4. Time: The message may be relayed in a rush/the receiver does not have time to listen/understand/respond to the message Overcome: Ensure that the message is given at a time when it can be given slowly and clearly and received with time to ask question/seek clarification if questions arise 5. Information Overload: A person may be receiving too much information at one time, leading to confusion or communications being missed Overcome: Reduce the number of communications being directed at one time/to one person 6. No Record: Important messages are not given in writing, which may lead to disagreements later over what was relayed Overcome: Always make sure, if important, that written evidence of the message exists to avoid confusion later 7. Emotional state: stress/anger/conflict/lack of confidence/prejudice/doesn’t get on with the person/ not listening/ can affect how messages are sent, received or interpreted Overcome: stay calm and respectful, practice active listening, manage your own emotions, try create a supportive environment where people can express themselves 8. Cultural differences: people have different values, beliefs, body language/ways of expression, which can lead to misunderstandings Overcome: be respectful, open minded, learn about other cultures, avoid assumption and stereotypes / ask for clarification if unsure.", permittedMarks: [0,1,2] },
+    { id: "barrier-2", kind: "criterion", verbatim: "Description of how to overcome", marks: 2, contextNote: "Practice scope: describe how those barriers may be overcome. Three linked remedy descriptions at two each; No repetition of descriptions. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule.", permittedMarks: [0,1,2] },
+    { id: "barrier-3", kind: "criterion", verbatim: "Description of how to overcome", marks: 2, contextNote: "Practice scope: describe how those barriers may be overcome. Three linked remedy descriptions at two each; No repetition of descriptions. Use three different selected barriers for both asks; the second says they. Keep No repetition of descriptions. Preserve Language, Authority, Noise, Time, Information Overload, No Record, Emotional state and Cultural differences plus their exact matching remedies. No invented cross-card zero rule.", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                20
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2026 Common Level — © State Examinations Commission.",
+    id: "lcvp-2026-cl-c5aii", topicId: "lcvp-link-modules-0-2", conceptId: "c5aii",
+    section: "C", questionRef: "2026 CL Section C Q5(a)(ii)",
+    stem: "Career Investigation.\n(i) What job would you like to do when you leave school?",
+    questionText: "(ii) What qualification would help you to achieve this career?",
+    tariffModel: {"kind":"fixed","notation":"Original 2026 allocation for printed part (ii)."}, totalMarks: 2,
+    rows: [
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Printed criterion: One valid qualification/training. Printed allocation: One valid qualification/training     (0/2m). The qualification/training in (ii) must help achieve the career/job selected in (i). The source gives marking criteria but no personal answer. No personal example is supplied.", permittedMarks: [0,2], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                28
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2026 Common Level — © State Examinations Commission.",
+    id: "lcvp-2026-cl-c5c-2", topicId: "lcvp-link-modules-0-2", conceptId: "c5c-2",
+    section: "C", questionRef: "2026 CL Section C Q5(c) — Information learned",
+    stem: "Career Investigation. (i) What job would you like to do when you leave school? (ii) What qualification would help you to achieve this career?\n\nExplain an out of school activity you engaged in to investigate this career.",
+    questionText: "Give two pieces of information that you learned from this activity.",
+    tariffModel: {"kind":"fixed","notation":"2 pieces of information = 6 marks – 2@3m(1+1+1)"}, totalMarks: 6,
+    rows: [
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 6, contextNote: "Printed criterion: 2 pieces of information. Printed allocation: 6 marks — 2@3m(1+1+1). Both pieces must come from the same career-investigation activity. The preceding activity prompt is retained as context; no learned-information model is supplied.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"response-1","verbatim":"Response 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"response-2","verbatim":"Response 2","marks":3,"permittedMarks":[0,1,2,3]}], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                29
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "OFFICIAL SOURCE",
+                "title": "Original career and qualification context",
+                "pages": [
+                      28
+                ],
+                "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+                "presentationNote": "Read the complete original source and question in context."
+          }
+    ],
   } as SecCard,
 ];
