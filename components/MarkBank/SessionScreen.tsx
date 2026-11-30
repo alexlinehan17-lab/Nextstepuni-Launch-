@@ -529,6 +529,7 @@ export function suggestGrade(
   picks: Record<string, number[]> = {},
 ): MarkBankGrade {
   if (!isPointCard(card)) return 'shaky';
+  if (card.answerPresentation === 'reference') return 'shaky';
   const total = claimableTotal(card);
   const got = marksClaimed(card, claims, picks);
   if (!showsRowMarks(card)) {
@@ -2639,6 +2640,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const atlasLink = useMemo(() => (assessmentCard ? atlasLinkForCard(assessmentCard.id) : null), [assessmentCard]);
   const wholeResponseAssessment = Boolean(assessmentCard && isPointCard(assessmentCard)
     && assessmentCard.tariffModel.kind === 'questionTotal');
+  const referenceAnswer = wholeResponseAssessment && isPointCard(assessmentCard)
+    && assessmentCard.answerPresentation === 'reference';
   // A held task (isConfidenceReviewCard) is reviewed against its guidance with
   // no mark total: the reviewed sources do not settle one.
   const confidenceReview = Boolean(assessmentCard && isConfidenceReviewCard(assessmentCard));
@@ -2867,7 +2870,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const commit = useCallback((grade: MarkBankGrade) => {
     if (!card) return;
     if (studyReview) {
-      advanceStudy({ cardId: card.id, grade, marksClaimed: got, marksAvailable: total });
+      advanceStudy({ cardId: card.id, grade, marksClaimed: got, marksAvailable: referenceAnswer ? 0 : total });
       return;
     }
     const gradedCards: SecCard[] = hasCombinedListeningAssessment
@@ -2931,7 +2934,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     else setPosition(position + 1);
   }, [
     card, got, hasCombinedListeningAssessment, listeningAssessmentCards,
-    rubricScores, onGrade, results, queue, position, onFinish, studyReview, advanceStudy, total,
+    rubricScores, onGrade, results, queue, position, onFinish, studyReview, advanceStudy, total, referenceAnswer,
   ]);
 
   useEffect(() => {
@@ -3533,13 +3536,24 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                         </p>
                         <p style={{ margin: '5px 0 0', font: `400 12px/1.5 ${SANS}`, color: MUTED }}>
                           {wholeResponseAssessment
-                            ? 'Compare your answer with the guidance and examples below. Tick each part you completed, then choose your grade for the full response.'
+                            ? referenceAnswer
+                              ? 'Use the examples and the published scale to assess your complete response.'
+                              : 'Compare your answer with the guidance and examples below. Tick each part you completed, then choose your grade for the full response.'
                             : studyReview ? 'Tap every point that appeared in your answer, then continue to the next question.'
                             : 'Tap every point that appeared in your answer. This gives you a mark-based suggestion; you can still choose your own grade below.'}
                         </p>
                       </div>
 
-                      {routeDisplayOrder(assessmentCard.rows).map(i => {
+                      {referenceAnswer ? (
+                        <section aria-label="Published answer guidance">
+                          {assessmentCard.rows.map(row => (
+                            <p key={row.id} dir="auto" style={{ margin: '0 0 14px', font: `400 13.5px/1.5 ${SANS}`, color: INK_2, whiteSpace: 'pre-line', overflowWrap: 'anywhere' }}>
+                              {row.contextNote && <span style={{ display: 'block', marginBottom: 6, color: MUTED }}>{row.contextNote}</span>}
+                              {row.verbatim}{row.accepts?.length ? ` or ${row.accepts.join(' or ')}` : ''}
+                            </p>
+                          ))}
+                        </section>
+                      ) : routeDisplayOrder(assessmentCard.rows).map(i => {
                         const row = assessmentCard.rows[i];
                         const id = rowId(row, i);
                         const taskGroup = assessmentCard.taskGroups?.find(group => group.rowIds[0] === id);
@@ -3647,7 +3661,10 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                         </section>
                       ) : assessmentCard.tariffModel.kind === 'questionTotal' && (
                         <p style={{ margin: '2px 0 0', font: `400 12px/1.45 ${SANS}`, color: MUTED }}>
-                          {confidenceReview ? <>
+                          {referenceAnswer ? <>
+                            Assess your complete answer against the published {assessmentCard.totalMarks}-mark scale,
+                            then choose how securely you answered.
+                          </> : confidenceReview ? <>
                             Review your complete answer against the source guidance and required parts above,
                             then choose how securely you answered.
                           </> : <>
@@ -3826,6 +3843,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                   <p id="mark-bank-grade-guidance" style={{ margin: '0 0 9px', font: `400 12px/1.45 ${SANS}`, color: INK_2 }}>
                     {isNoSchemeCard(assessmentCard) || unpricedSection
                       ? <>Nothing on this card can be scored, so there is no suggestion. Choose how it went yourself.</>
+                      : referenceAnswer
+                      ? <>Compare your complete response with the published guidance and scale, then choose how securely you answered.</>
                       : mathematicsCard
                       ? !schemeInteracted
                         ? <>No credit selected yet. Use the SEC {mathematicsCard.mathematicsScale.methods ? 'step marks' : 'scale'} above for a mark-based suggestion, or choose your own grade now.</>
@@ -3853,7 +3872,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                       360px hit area and makes the rail read as a toolbar. */}
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 168px))', gap: 8 }}>
                     {(['missed', 'shaky', 'got'] as MarkBankGrade[]).map(g => {
-                      const isSuggested = schemeInteracted && !placementPending && !unpricedSection && g === suggested;
+                      const isSuggested = schemeInteracted && !placementPending && !unpricedSection && !referenceAnswer && g === suggested;
                       return (
                         <button
                           key={g}

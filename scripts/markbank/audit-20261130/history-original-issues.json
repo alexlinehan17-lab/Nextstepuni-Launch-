@@ -1,0 +1,695 @@
+{
+  "reviewedAt": "2026-11-30",
+  "authority": "Original SEC question papers and marking schemes, visually inspected; Claude agreed Mark Bank frame retained.",
+  "cards": [
+    {
+      "cardId": "hist-2010-ol-em-s3t2a-q2",
+      "before": {
+        "id": "hist-2010-ol-em-s3t2a-q2",
+        "subjectId": "history",
+        "level": "ordinary",
+        "year": 2010,
+        "section": "3",
+        "topicId": "hist-em-eur-2",
+        "conceptId": "novelties-shown-matteo-ricci-people-china",
+        "questionRef": "2010 OL Early Modern Section 3 Topic 2 A Q2",
+        "questionText": "Name three novelties shown by Matteo Ricci to people in China.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Venetian prisms / European books / Paintings and engravings / Sundials / Clocks / Maps",
+            "marks": 6,
+            "contextNote": "Any three 2M x 3"
+          }
+        ],
+        "notes": "Early Modern field of study. The scheme prints '6M' for this ask.",
+        "stem": "This is an edited account of the work of Matteo Ricci in China. Study it and answer the questions which follow.\n\nMatteo Ricci made his reputation in China as a scientist of great ability. He demonstrated novelties such as Venetian prisms, European books and paintings and engravings, sundials, clocks, and maps, and he attracted a steady audience. He designed and displayed for the first time his great World Map which brought about a revolution in traditional Chinese thinking.\nHe composed works in Chinese on such varied topics as mathematics, literature, and religion. He wrote more than twenty of these works. He gained prestige in the highest cultural circles by his wisdom and scientific knowledge.\nThis prestige won him a hearing when he spoke the gospel message. This enabled him to bring the Gospel to the highest non-Christian civilisation of his time.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The extract",
+          "pages": [
+            10
+          ],
+          "attribution": "SEC History 2010 Ordinary Level examination paper, Early Modern — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "sources": [
+        {
+          "kind": "paper",
+          "path": "paper-trail-corpus/exampapers/2010/LC096GLP000EV.pdf",
+          "sha256": "8c8654a2c6332e1748125c716936d56998ab2f86712b7561de9af396e1e08679"
+        },
+        {
+          "kind": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2010/LC004GLP000EV.pdf",
+          "sha256": "f13ae29a8f82ff94956f53fb8c2f2098d78f63a867251485a8be589d0c61eb8a"
+        }
+      ],
+      "crops": [],
+      "resolution": "Scheme PDF 21 explicitly awards any three at 2M each. Retire the conflated r-1 six-mark claim; keep all six printed alternatives, with paintings and engravings one option.",
+      "verifiedPages": {
+        "paper": [
+          10
+        ],
+        "scheme": [
+          21
+        ]
+      },
+      "after": {
+        "id": "hist-2010-ol-em-s3t2a-q2",
+        "subjectId": "history",
+        "level": "ordinary",
+        "year": 2010,
+        "section": "3",
+        "topicId": "hist-em-eur-2",
+        "conceptId": "novelties-shown-matteo-ricci-people-china",
+        "questionRef": "2010 OL Early Modern Section 3 Topic 2 A Q2",
+        "questionText": "Name three novelties shown by Matteo Ricci to people in China.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "novelties",
+            "kind": "anyN",
+            "verbatim": "Venetian prisms / European books / Paintings and engravings / Sundials / Clocks / Maps",
+            "marks": 6,
+            "contextNote": "Any three 2M x 3",
+            "group": {
+              "claimMax": 3,
+              "perOption": 2,
+              "options": [
+                "Venetian prisms",
+                "European books",
+                "Paintings and engravings",
+                "Sundials",
+                "Clocks",
+                "Maps"
+              ]
+            }
+          }
+        ],
+        "notes": "Early Modern field of study. The scheme prints '6M' for this ask.",
+        "stem": "This is an edited account of the work of Matteo Ricci in China. Study it and answer the questions which follow.\n\nMatteo Ricci made his reputation in China as a scientist of great ability. He demonstrated novelties such as Venetian prisms, European books and paintings and engravings, sundials, clocks, and maps, and he attracted a steady audience. He designed and displayed for the first time his great World Map which brought about a revolution in traditional Chinese thinking.\nHe composed works in Chinese on such varied topics as mathematics, literature, and religion. He wrote more than twenty of these works. He gained prestige in the highest cultural circles by his wisdom and scientific knowledge.\nThis prestige won him a hearing when he spoke the gospel message. This enabled him to bring the Gospel to the highest non-Christian civilisation of his time.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The extract",
+          "pages": [
+            10
+          ],
+          "attribution": "SEC History 2010 Ordinary Level examination paper, Early Modern — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      }
+    },
+    {
+      "cardId": "hist-2013-ol-lm-s3t6a-q4",
+      "before": {
+        "id": "hist-2013-ol-lm-s3t6a-q4",
+        "subjectId": "history",
+        "level": "ordinary",
+        "year": 2013,
+        "section": "3",
+        "topicId": "hist-lm-eur-6",
+        "conceptId": "evidence-its-cover-does-life-take",
+        "questionRef": "2013 OL Later Modern Section 3 Topic 6 A Q4",
+        "questionText": "From the evidence of its cover, does Life take a positive or negative view of the American war effort? Briefly explain your answer.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Positive: Praises the “brave crew” of the helicopter Negative: Suggests that helicopters are “vulnerable” and losing a “deadly fight”",
+            "marks": 6
+          }
+        ],
+        "notes": "Later Modern field of study. The scheme prints '6M' for this ask.",
+        "stem": "Picture Y on page 15 is the cover of the U.S. magazine Life (16/4/1965). It shows a helicopter crew in action during the Vietnam War. Study it and answer the following questions.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The extract",
+          "pages": [
+            14,
+            15
+          ],
+          "attribution": "SEC History 2013 Ordinary Level examination paper, Later Modern — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "sources": [
+        {
+          "kind": "paper",
+          "path": "paper-trail-corpus/exampapers/2013/LC004GLP000EV.pdf",
+          "sha256": "358cf495fee3931256253fdd525f1e35a0455fd0cf60b2cb92e09a37c7f91cc6"
+        },
+        {
+          "kind": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2013/LC004GLP000EV.pdf",
+          "sha256": "dd70743364ad0f99b7d978b4d2a8c6198b888c0fdd324cc6709291dc41f880fd"
+        }
+      ],
+      "crops": [
+        {
+          "kind": "paper",
+          "pdfPage": 15,
+          "rect": [
+            143,
+            345,
+            456,
+            768
+          ],
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "region": [
+            0.24024732,
+            0.40973872,
+            0.76610333,
+            0.91211401
+          ],
+          "sourceText": "Picture Y \n"
+        }
+      ],
+      "resolution": "Picture Y alone is shown inline and enlarged in the reader, without Picture X or the unrelated questions on page 14. Positive and negative alternatives retain their full text and one six-mark response award.",
+      "verifiedPages": {
+        "paper": [
+          14,
+          15
+        ],
+        "scheme": [
+          13
+        ]
+      },
+      "after": {
+        "id": "hist-2013-ol-lm-s3t6a-q4",
+        "subjectId": "history",
+        "level": "ordinary",
+        "year": 2013,
+        "section": "3",
+        "topicId": "hist-lm-eur-6",
+        "conceptId": "evidence-its-cover-does-life-take",
+        "questionRef": "2013 OL Later Modern Section 3 Topic 6 A Q4",
+        "questionText": "From the evidence of its cover, does Life take a positive or negative view of the American war effort? Briefly explain your answer.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Positive: Praises the “brave crew” of the helicopter\n\nNegative: Suggests that helicopters are “vulnerable” and losing a “deadly fight”",
+            "marks": 6
+          }
+        ],
+        "notes": "Later Modern field of study. The scheme prints '6M' for this ask.",
+        "stem": "Picture Y on page 15 is the cover of the U.S. magazine Life (16/4/1965). It shows a helicopter crew in action during the Vietnam War. Study it and answer the following questions.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "Original magazine cover",
+          "title": "Picture Y · Life magazine",
+          "pages": [
+            15
+          ],
+          "attribution": "SEC History 2013 Ordinary Level examination paper, Later Modern — © State Examinations Commission.",
+          "presentationNote": "Use Picture Y to answer the question above.",
+          "regions": [
+            {
+              "p": 15,
+              "r": [
+                0.24024732,
+                0.40973872,
+                0.76610333,
+                0.91211401
+              ]
+            }
+          ],
+          "displayInline": true
+        }
+      }
+    },
+    {
+      "cardId": "hist-2016-hl-em-s1-q3a",
+      "before": {
+        "id": "hist-2016-hl-em-s1-q3a",
+        "subjectId": "history",
+        "level": "higher",
+        "year": 2016,
+        "section": "1",
+        "topicId": "hist-em-eur-1",
+        "conceptId": "evidence-there-calvin-not-seeking-sole",
+        "questionRef": "2016 HL Early Modern Section 1 Q3(a)",
+        "questionText": "What evidence is there in the documents that Calvin was not seeking sole authority in Geneva? Refer to both documents in your answer.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Although both documents are extracts from The Ecclesiastical Ordinances written by Calvin himself, there is no direct reference to him in either one",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Instead, the documents mostly deal with the duties of the elders and pastors in the administration of the church in Geneva",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "The elders and pastors exercised the authority of the church and they reported to various layers such as the Company of Pastors, the Small Council and the Council of Two Hundred",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "It seems that power and authority were delegated by Calvin and that he was not directly wielding or claiming to have sole authority",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "OR, These rules, written by Calvin himself, seek to control every aspect of life in Geneva including those who enforce these rules",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "Anybody who goes against the rules will be admonished, all areas of the city will be supervised, the pastors must uphold Calvin’s teachings and those who are found unsuitable will be removed",
+            "marks": null
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "These rules allow Calvin to have the final say over everything and, in effect, give him sole authority.",
+            "marks": null
+          }
+        ],
+        "notes": "Early Modern field of study. The scheme prints '10M' for this ask and divides it between no marking point, so the rows carry no marks of their own.",
+        "stem": "Case study: Calvin’s Geneva",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL DOCUMENTS",
+          "title": "The documents",
+          "pages": [
+            3
+          ],
+          "attribution": "SEC History 2016 Higher Level examination paper, Early Modern — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "sources": [
+        {
+          "kind": "paper",
+          "path": "paper-trail-corpus/exampapers/2016/LC096ALP000EV.pdf",
+          "sha256": "5f5c50740c53237738a640e93a079d53dd7f6e0b6628d1a48b63183fbccf929d"
+        },
+        {
+          "kind": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2016/LC004ALP000EV.pdf",
+          "sha256": "6e9aa10cd2d4cf22f86712e311f5d75ec804623fba132e097ec1614cc3abe437"
+        }
+      ],
+      "crops": [
+        {
+          "kind": "scheme",
+          "pdfPage": 22,
+          "rect": [
+            156,
+            303,
+            510,
+            364
+          ],
+          "pageSize": [
+            595.3200073242188,
+            841.9199829101562
+          ],
+          "region": [
+            0.26204394,
+            0.35989168,
+            0.85668211,
+            0.43234512
+          ],
+          "sourceText": " \nMark answer on a sliding scale out of 10: \nExcellent = 9-10 mks Very good = 7-8 mks Good = 5-6 mks \n \nFair = 3-4 mks \nWeak = 0-2 mks \n                \n         10M \nAnswer referring to one document only = 5M max \n"
+        }
+      ],
+      "resolution": "The existing Early Modern archive alias already repairs the reported reader route. Preserve both original documents on PDF 3. Additionally present all seven model-answer paragraphs as read-only guidance and restore the printed quality scale, including the five-mark cap for referring to only one document.",
+      "verifiedPages": {
+        "paper": [
+          2,
+          3
+        ],
+        "scheme": [
+          22
+        ]
+      },
+      "after": {
+        "id": "hist-2016-hl-em-s1-q3a",
+        "subjectId": "history",
+        "level": "higher",
+        "year": 2016,
+        "section": "1",
+        "topicId": "hist-em-eur-1",
+        "conceptId": "evidence-there-calvin-not-seeking-sole",
+        "questionRef": "2016 HL Early Modern Section 1 Q3(a)",
+        "questionText": "What evidence is there in the documents that Calvin was not seeking sole authority in Geneva? Refer to both documents in your answer.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Although both documents are extracts from The Ecclesiastical Ordinances written by Calvin himself, there is no direct reference to him in either one",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Instead, the documents mostly deal with the duties of the elders and pastors in the administration of the church in Geneva",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "The elders and pastors exercised the authority of the church and they reported to various layers such as the Company of Pastors, the Small Council and the Council of Two Hundred",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "It seems that power and authority were delegated by Calvin and that he was not directly wielding or claiming to have sole authority",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "OR, These rules, written by Calvin himself, seek to control every aspect of life in Geneva including those who enforce these rules",
+            "marks": null
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "Anybody who goes against the rules will be admonished, all areas of the city will be supervised, the pastors must uphold Calvin’s teachings and those who are found unsuitable will be removed",
+            "marks": null
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "These rules allow Calvin to have the final say over everything and, in effect, give him sole authority.",
+            "marks": null
+          }
+        ],
+        "notes": "Early Modern field of study. The scheme prints '10M' for this ask and divides it between no marking point, so the rows carry no marks of their own.",
+        "stem": "Case study: Calvin’s Geneva",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL DOCUMENTS",
+          "title": "The documents",
+          "pages": [
+            3
+          ],
+          "attribution": "SEC History 2016 Higher Level examination paper, Early Modern — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        },
+        "answerPresentation": "reference",
+        "additionalSourceMaterials": [
+          {
+            "kind": "marking-scheme",
+            "label": "Published marking scale",
+            "title": "Quality scale for the complete response",
+            "pages": [
+              22
+            ],
+            "regions": [
+              {
+                "p": 22,
+                "r": [
+                  0.26204394,
+                  0.35989168,
+                  0.85668211,
+                  0.43234512
+                ]
+              }
+            ],
+            "sourceFileid": "LC004ALP000EV",
+            "documentKind": "scheme",
+            "displayInline": true,
+            "attribution": "SEC History 2016 Higher Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "Assess the complete response using the printed scale and any stated limit."
+          }
+        ]
+      }
+    },
+    {
+      "cardId": "hist-2022-hl-deferred-lm-s1-q3b",
+      "before": {
+        "id": "hist-2022-hl-deferred-lm-s1-q3b",
+        "subjectId": "history",
+        "level": "higher",
+        "year": 2022,
+        "section": "1",
+        "topicId": "hist-lm-irl-5",
+        "conceptId": "consider-objective-source-reasons",
+        "questionRef": "2022 HL Later Modern Section 1 Q3(b) — Deferred sitting",
+        "questionText": "Do you consider document B to be an objective source? Give reasons for your answer, referring to the document.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Candidates may argue for and/or against the view that doc B is objective. Evaluate the answer on the quality of the points made to support the given opinion.",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "The candidate may attempt to define what he/she understands by objectivity, e.g. to give a fair account of events/ to try to take all sides into consideration/ freedom from bias/ not one-sided or personal/ exclusion of personal feelings or beliefs, etc.",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "The document is not an objective source. The writer clearly identifies with one side of the community, the Catholic, Nationalist people of the Bogside. He uses the pronouns “we” and “they” to describe the two communities in Derry.",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "McCann says he was “never taught to hate Protestants” but he makes repeated use of the term “resented” in relation to them.",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "The language he uses to describe the Apprentice Boys parade is derogatory. He says they went “jigging” through the city centre rather than marching through the city centre. They “bellow” their loyalty to the “glorious William of Orange” and regard the city walls as having “mystical significance”. This gives the extract a tone of mockery in relation to the Apprentice Boys.",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "Even though he clearly sides with one side of the community, McCann provides factual statements about the discrimination experienced by Catholics/Nationalists in Derry, e.g., “they controlled the Corporation of Derry even though Catholics were in a majority in the city”. He also refers to housing and job allocations which were, objectively, very real issues for Catholics/Nationalists in Derry.",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "A document does not have to be objective to be of interest to historians or other readers. It is difficult for any Derry native to be objective when describing their own lived experience of the city in the 1960s/70s. This document gives us a valuable insight into events at a critical time in Derry’s history from the perspective of a local resident.",
+            "marks": null,
+            "openList": true
+          }
+        ],
+        "notes": "Later Modern field of study. The scheme prints '10M' for this ask and divides it between no marking point, so the rows carry no marks of their own.",
+        "stem": "Case study: The Apprentice Boys of Derry",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL DOCUMENTS",
+          "title": "The documents",
+          "pages": [
+            3
+          ],
+          "attribution": "SEC History 2022 Higher Level deferred examination paper, Later Modern — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "sources": [
+        {
+          "kind": "paper",
+          "path": "paper-trail-corpus/deferredexams/2022/LC004ALP000EV.pdf",
+          "sha256": "ca09beb38519759140472b7c9751dac99d426e84a5c0b10d0900504ff8f70349"
+        },
+        {
+          "kind": "scheme",
+          "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC004ALP000EV.pdf",
+          "sha256": "9bd364dbca2b52d9f12de38d8f43c02e45567bcef94c9d62d85635db4c96e2b2"
+        }
+      ],
+      "crops": [
+        {
+          "kind": "scheme",
+          "pdfPage": 9,
+          "rect": [
+            139,
+            557,
+            518,
+            608
+          ],
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "region": [
+            0.23352711,
+            0.66152019,
+            0.8702665,
+            0.72209026
+          ],
+          "sourceText": "Mark quality of answer on a sliding scale out of 10: \nExcellent = 9‐10 mks   \nVery good = 7‐8 mks \nGood = 5‐6 mks \nFair = 3‐4 mks  \n \nWeak = 0‐2 mks \n            10M \n"
+        }
+      ],
+      "resolution": "Keep the examiner guidance and six indicative examples as read-only source text. The original scale assesses the complete ten-mark response; no example earns a separate price or must be ticked.",
+      "verifiedPages": {
+        "paper": [
+          2,
+          3
+        ],
+        "scheme": [
+          9
+        ]
+      },
+      "after": {
+        "id": "hist-2022-hl-deferred-lm-s1-q3b",
+        "subjectId": "history",
+        "level": "higher",
+        "year": 2022,
+        "section": "1",
+        "topicId": "hist-lm-irl-5",
+        "conceptId": "consider-objective-source-reasons",
+        "questionRef": "2022 HL Later Modern Section 1 Q3(b) — Deferred sitting",
+        "questionText": "Do you consider document B to be an objective source? Give reasons for your answer, referring to the document.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Candidates may argue for and/or against the view that doc B is objective. Evaluate the answer on the quality of the points made to support the given opinion.",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "The candidate may attempt to define what he/she understands by objectivity, e.g. to give a fair account of events/ to try to take all sides into consideration/ freedom from bias/ not one-sided or personal/ exclusion of personal feelings or beliefs, etc.",
+            "marks": null,
+            "openList": true,
+            "contextNote": "Answers may include points such as the following:"
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "The document is not an objective source. The writer clearly identifies with one side of the community, the Catholic, Nationalist people of the Bogside. He uses the pronouns “we” and “they” to describe the two communities in Derry.",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "McCann says he was “never taught to hate Protestants” but he makes repeated use of the term “resented” in relation to them.",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "The language he uses to describe the Apprentice Boys parade is derogatory. He says they went “jigging” through the city centre rather than marching through the city centre. They “bellow” their loyalty to the “glorious William of Orange” and regard the city walls as having “mystical significance”. This gives the extract a tone of mockery in relation to the Apprentice Boys.",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-6",
+            "kind": "point",
+            "verbatim": "Even though he clearly sides with one side of the community, McCann provides factual statements about the discrimination experienced by Catholics/Nationalists in Derry, e.g., “they controlled the Corporation of Derry even though Catholics were in a majority in the city”. He also refers to housing and job allocations which were, objectively, very real issues for Catholics/Nationalists in Derry.",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-7",
+            "kind": "point",
+            "verbatim": "A document does not have to be objective to be of interest to historians or other readers. It is difficult for any Derry native to be objective when describing their own lived experience of the city in the 1960s/70s. This document gives us a valuable insight into events at a critical time in Derry’s history from the perspective of a local resident.",
+            "marks": null,
+            "openList": true
+          }
+        ],
+        "notes": "Later Modern field of study. The scheme prints '10M' for this ask and divides it between no marking point, so the rows carry no marks of their own.",
+        "stem": "Case study: The Apprentice Boys of Derry",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL DOCUMENTS",
+          "title": "The documents",
+          "pages": [
+            3
+          ],
+          "attribution": "SEC History 2022 Higher Level deferred examination paper, Later Modern — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        },
+        "answerPresentation": "reference",
+        "additionalSourceMaterials": [
+          {
+            "kind": "marking-scheme",
+            "label": "Published marking scale",
+            "title": "Quality scale for the complete response",
+            "pages": [
+              9
+            ],
+            "regions": [
+              {
+                "p": 9,
+                "r": [
+                  0.23352711,
+                  0.66152019,
+                  0.8702665,
+                  0.72209026
+                ]
+              }
+            ],
+            "sourceFileid": "LC004ALP000EV-deferred",
+            "documentKind": "scheme",
+            "displayInline": true,
+            "attribution": "SEC History 2022 Higher Level deferred marking scheme — © State Examinations Commission.",
+            "presentationNote": "Assess the complete response using the printed scale and any stated limit."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -14912,6 +14912,7 @@ export const CARDS: SecCard[] = [
     section: "1", questionRef: "2016 HL Early Modern Section 1 Q3(a)",
     stem: "Case study: Calvin’s Geneva",
     questionText: "What evidence is there in the documents that Calvin was not seeking sole authority in Geneva? Refer to both documents in your answer.",
+    answerPresentation: "reference",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Although both documents are extracts from The Ecclesiastical Ordinances written by Calvin himself, there is no direct reference to him in either one", marks: null },
@@ -14932,6 +14933,32 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC History 2016 Higher Level examination paper, Early Modern — © State Examinations Commission.",
           "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "label": "Published marking scale",
+                "title": "Quality scale for the complete response",
+                "pages": [
+                      22
+                ],
+                "regions": [
+                      {
+                            "p": 22,
+                            "r": [
+                                  0.26204394,
+                                  0.35989168,
+                                  0.85668211,
+                                  0.43234512
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC004ALP000EV",
+                "documentKind": "scheme",
+                "displayInline": true,
+                "attribution": "SEC History 2016 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "Assess the complete response using the printed scale and any stated limit."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -30033,10 +30060,11 @@ export const CARDS: SecCard[] = [
     section: "1", questionRef: "2022 HL Later Modern Section 1 Q3(b) — Deferred sitting",
     stem: "Case study: The Apprentice Boys of Derry",
     questionText: "Do you consider document B to be an objective source? Give reasons for your answer, referring to the document.",
+    answerPresentation: "reference",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Candidates may argue for and/or against the view that doc B is objective. Evaluate the answer on the quality of the points made to support the given opinion.", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "The candidate may attempt to define what he/she understands by objectivity, e.g. to give a fair account of events/ to try to take all sides into consideration/ freedom from bias/ not one-sided or personal/ exclusion of personal feelings or beliefs, etc.", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "The candidate may attempt to define what he/she understands by objectivity, e.g. to give a fair account of events/ to try to take all sides into consideration/ freedom from bias/ not one-sided or personal/ exclusion of personal feelings or beliefs, etc.", marks: null, contextNote: "Answers may include points such as the following:", openList: true },
     { id: "r-3", kind: "point", verbatim: "The document is not an objective source. The writer clearly identifies with one side of the community, the Catholic, Nationalist people of the Bogside. He uses the pronouns “we” and “they” to describe the two communities in Derry.", marks: null, openList: true },
     { id: "r-4", kind: "point", verbatim: "McCann says he was “never taught to hate Protestants” but he makes repeated use of the term “resented” in relation to them.", marks: null, openList: true },
     { id: "r-5", kind: "point", verbatim: "The language he uses to describe the Apprentice Boys parade is derogatory. He says they went “jigging” through the city centre rather than marching through the city centre. They “bellow” their loyalty to the “glorious William of Orange” and regard the city walls as having “mystical significance”. This gives the extract a tone of mockery in relation to the Apprentice Boys.", marks: null, openList: true },
@@ -30053,6 +30081,32 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC History 2022 Higher Level deferred examination paper, Later Modern — © State Examinations Commission.",
           "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "label": "Published marking scale",
+                "title": "Quality scale for the complete response",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.23352711,
+                                  0.66152019,
+                                  0.8702665,
+                                  0.72209026
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC004ALP000EV-deferred",
+                "documentKind": "scheme",
+                "displayInline": true,
+                "attribution": "SEC History 2022 Higher Level deferred marking scheme — © State Examinations Commission.",
+                "presentationNote": "Assess the complete response using the printed scale and any stated limit."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "rubric",
