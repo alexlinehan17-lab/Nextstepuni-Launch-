@@ -1,0 +1,745 @@
+{
+  "at": "2026-11-30T12:08:45.073363+00:00",
+  "approvedCandidateComparison": {
+    "candidateSha256": "8a081ca7dec242405589a5e489611ce92cbd1e9dcccc1d05e72341a29471eac0",
+    "cardsCompared": 905,
+    "fieldsCompared": [
+      "id",
+      "subjectId",
+      "year",
+      "level",
+      "topicId",
+      "conceptId",
+      "questionRef",
+      "questionText",
+      "totalMarks",
+      "rows",
+      "tariffModel",
+      "sourceMaterial",
+      "stem",
+      "videoMaterial",
+      "additionalSourceMaterials"
+    ],
+    "differences": [
+      {
+        "cardId": "lcvp-2023-cl-deferred-a1",
+        "field": "videoMaterial"
+      },
+      {
+        "cardId": "lcvp-2023-cl-deferred-a2",
+        "field": "videoMaterial"
+      },
+      {
+        "cardId": "lcvp-2023-cl-deferred-a3",
+        "field": "videoMaterial"
+      },
+      {
+        "cardId": "lcvp-2023-cl-deferred-a4",
+        "field": "videoMaterial"
+      },
+      {
+        "cardId": "lcvp-2023-cl-deferred-a5",
+        "field": "videoMaterial"
+      },
+      {
+        "cardId": "lcvp-2023-cl-deferred-a6",
+        "field": "videoMaterial"
+      },
+      {
+        "cardId": "lcvp-2023-cl-deferred-a7",
+        "field": "videoMaterial"
+      },
+      {
+        "cardId": "lcvp-2023-cl-deferred-a8",
+        "field": "videoMaterial"
+      }
+    ],
+    "documentedMediaMetadataChanges": [
+      {
+        "cardId": "lcvp-2023-cl-deferred-a1",
+        "changedFields": [
+          "presentationNote",
+          "title"
+        ],
+        "before": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 deferred LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+          "presentationNote": "Watch the original deferred sequence with sound before answering. Follow the printed viewing instructions."
+        },
+        "after": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 LCVP deferred audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+          "presentationNote": "Watch the original Career Investigation sequence with its sound before answering. Follow the original printed viewing instructions. Use the original source link if embedded playback is unavailable."
+        },
+        "recordingIdentityUnchanged": true,
+        "evidence": {
+          "year": 2023,
+          "sitting": "deferred",
+          "fileid": "LC462CLP031EV.mov",
+          "requestUrl": "https://www.examinations.ie/exammaterialarchive/index.php?fp=91.108.93.98.99.112.95.41.94.95.96.95.108.108.95.94.95.114.91.103.109.41.44.42.44.45.41.70.61.46.48.44.61.70.74.42.45.43.63.80.40.103.105.112.104",
+          "checkedAt": "2026-11-10T11:33:48.655733+00:00",
+          "officialDownloadUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "status": 206,
+          "headers": {
+            "date": "Tue, 10 Nov 2026 11:33:50 GMT",
+            "content-type": "video/quicktime",
+            "content-length": "4096",
+            "connection": "close",
+            "server": "cloudflare",
+            "last-modified": "Mon, 13 Mar 2023 23:50:48 GMT",
+            "etag": "\"1bdaa7f7-5f6d0c7b96600\"",
+            "referrer-policy": "no-referrer",
+            "strict-transport-security": "max-age=31536000; includeSubDomains;",
+            "x-xss-protection": "1; mode=block",
+            "x-content-type-options": "nosniff",
+            "content-range": "bytes 0-4095/467314679",
+            "cf-cache-status": "REVALIDATED",
+            "cf-ray": "a584bea1587e79ea-DUB"
+          },
+          "sampleBytes": 4096,
+          "sampleSha256": "6529a8a007bdc514e666edd57e954b351dda60380be94e099b2bc017869df8a3",
+          "prefixHex": "000000146674797071742020000000007174202000000008776964651bd8ef346d646174000000000000000000000000",
+          "sampleOnly": true,
+          "fullFileHash": null,
+          "verificationScope": "Listing, response headers and first 4096 bytes only; no whole-file hash or playback claim"
+        },
+        "hostingAndPlaybackVerified": false
+      },
+      {
+        "cardId": "lcvp-2023-cl-deferred-a2",
+        "changedFields": [
+          "presentationNote",
+          "title"
+        ],
+        "before": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 deferred LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+          "presentationNote": "Watch the original deferred sequence with sound before answering. Follow the printed viewing instructions."
+        },
+        "after": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 LCVP deferred audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+          "presentationNote": "Watch the original Career Investigation sequence with its sound before answering. Follow the original printed viewing instructions. Use the original source link if embedded playback is unavailable."
+        },
+        "recordingIdentityUnchanged": true,
+        "evidence": {
+          "year": 2023,
+          "sitting": "deferred",
+          "fileid": "LC462CLP031EV.mov",
+          "requestUrl": "https://www.examinations.ie/exammaterialarchive/index.php?fp=91.108.93.98.99.112.95.41.94.95.96.95.108.108.95.94.95.114.91.103.109.41.44.42.44.45.41.70.61.46.48.44.61.70.74.42.45.43.63.80.40.103.105.112.104",
+          "checkedAt": "2026-11-10T11:33:48.655733+00:00",
+          "officialDownloadUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "status": 206,
+          "headers": {
+            "date": "Tue, 10 Nov 2026 11:33:50 GMT",
+            "content-type": "video/quicktime",
+            "content-length": "4096",
+            "connection": "close",
+            "server": "cloudflare",
+            "last-modified": "Mon, 13 Mar 2023 23:50:48 GMT",
+            "etag": "\"1bdaa7f7-5f6d0c7b96600\"",
+            "referrer-policy": "no-referrer",
+            "strict-transport-security": "max-age=31536000; includeSubDomains;",
+            "x-xss-protection": "1; mode=block",
+            "x-content-type-options": "nosniff",
+            "content-range": "bytes 0-4095/467314679",
+            "cf-cache-status": "REVALIDATED",
+            "cf-ray": "a584bea1587e79ea-DUB"
+          },
+          "sampleBytes": 4096,
+          "sampleSha256": "6529a8a007bdc514e666edd57e954b351dda60380be94e099b2bc017869df8a3",
+          "prefixHex": "000000146674797071742020000000007174202000000008776964651bd8ef346d646174000000000000000000000000",
+          "sampleOnly": true,
+          "fullFileHash": null,
+          "verificationScope": "Listing, response headers and first 4096 bytes only; no whole-file hash or playback claim"
+        },
+        "hostingAndPlaybackVerified": false
+      },
+      {
+        "cardId": "lcvp-2023-cl-deferred-a3",
+        "changedFields": [
+          "presentationNote",
+          "title"
+        ],
+        "before": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 deferred LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+          "presentationNote": "Watch the original deferred sequence with sound before answering. Follow the printed viewing instructions."
+        },
+        "after": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 LCVP deferred audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+          "presentationNote": "Watch the original Career Investigation sequence with its sound before answering. Follow the original printed viewing instructions. Use the original source link if embedded playback is unavailable."
+        },
+        "recordingIdentityUnchanged": true,
+        "evidence": {
+          "year": 2023,
+          "sitting": "deferred",
+          "fileid": "LC462CLP031EV.mov",
+          "requestUrl": "https://www.examinations.ie/exammaterialarchive/index.php?fp=91.108.93.98.99.112.95.41.94.95.96.95.108.108.95.94.95.114.91.103.109.41.44.42.44.45.41.70.61.46.48.44.61.70.74.42.45.43.63.80.40.103.105.112.104",
+          "checkedAt": "2026-11-10T11:33:48.655733+00:00",
+          "officialDownloadUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "status": 206,
+          "headers": {
+            "date": "Tue, 10 Nov 2026 11:33:50 GMT",
+            "content-type": "video/quicktime",
+            "content-length": "4096",
+            "connection": "close",
+            "server": "cloudflare",
+            "last-modified": "Mon, 13 Mar 2023 23:50:48 GMT",
+            "etag": "\"1bdaa7f7-5f6d0c7b96600\"",
+            "referrer-policy": "no-referrer",
+            "strict-transport-security": "max-age=31536000; includeSubDomains;",
+            "x-xss-protection": "1; mode=block",
+            "x-content-type-options": "nosniff",
+            "content-range": "bytes 0-4095/467314679",
+            "cf-cache-status": "REVALIDATED",
+            "cf-ray": "a584bea1587e79ea-DUB"
+          },
+          "sampleBytes": 4096,
+          "sampleSha256": "6529a8a007bdc514e666edd57e954b351dda60380be94e099b2bc017869df8a3",
+          "prefixHex": "000000146674797071742020000000007174202000000008776964651bd8ef346d646174000000000000000000000000",
+          "sampleOnly": true,
+          "fullFileHash": null,
+          "verificationScope": "Listing, response headers and first 4096 bytes only; no whole-file hash or playback claim"
+        },
+        "hostingAndPlaybackVerified": false
+      },
+      {
+        "cardId": "lcvp-2023-cl-deferred-a4",
+        "changedFields": [
+          "presentationNote",
+          "title"
+        ],
+        "before": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 deferred LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+          "presentationNote": "Watch the original deferred sequence with sound before answering. Follow the printed viewing instructions."
+        },
+        "after": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 LCVP deferred audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+          "presentationNote": "Watch the original Career Investigation sequence with its sound before answering. Follow the original printed viewing instructions. Use the original source link if embedded playback is unavailable."
+        },
+        "recordingIdentityUnchanged": true,
+        "evidence": {
+          "year": 2023,
+          "sitting": "deferred",
+          "fileid": "LC462CLP031EV.mov",
+          "requestUrl": "https://www.examinations.ie/exammaterialarchive/index.php?fp=91.108.93.98.99.112.95.41.94.95.96.95.108.108.95.94.95.114.91.103.109.41.44.42.44.45.41.70.61.46.48.44.61.70.74.42.45.43.63.80.40.103.105.112.104",
+          "checkedAt": "2026-11-10T11:33:48.655733+00:00",
+          "officialDownloadUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "status": 206,
+          "headers": {
+            "date": "Tue, 10 Nov 2026 11:33:50 GMT",
+            "content-type": "video/quicktime",
+            "content-length": "4096",
+            "connection": "close",
+            "server": "cloudflare",
+            "last-modified": "Mon, 13 Mar 2023 23:50:48 GMT",
+            "etag": "\"1bdaa7f7-5f6d0c7b96600\"",
+            "referrer-policy": "no-referrer",
+            "strict-transport-security": "max-age=31536000; includeSubDomains;",
+            "x-xss-protection": "1; mode=block",
+            "x-content-type-options": "nosniff",
+            "content-range": "bytes 0-4095/467314679",
+            "cf-cache-status": "REVALIDATED",
+            "cf-ray": "a584bea1587e79ea-DUB"
+          },
+          "sampleBytes": 4096,
+          "sampleSha256": "6529a8a007bdc514e666edd57e954b351dda60380be94e099b2bc017869df8a3",
+          "prefixHex": "000000146674797071742020000000007174202000000008776964651bd8ef346d646174000000000000000000000000",
+          "sampleOnly": true,
+          "fullFileHash": null,
+          "verificationScope": "Listing, response headers and first 4096 bytes only; no whole-file hash or playback claim"
+        },
+        "hostingAndPlaybackVerified": false
+      },
+      {
+        "cardId": "lcvp-2023-cl-deferred-a5",
+        "changedFields": [
+          "presentationNote",
+          "title"
+        ],
+        "before": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 deferred LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+          "presentationNote": "Watch the original deferred sequence with sound before answering. Follow the printed viewing instructions."
+        },
+        "after": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 LCVP deferred audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+          "presentationNote": "Watch the original Career Investigation sequence with its sound before answering. Follow the original printed viewing instructions. Use the original source link if embedded playback is unavailable."
+        },
+        "recordingIdentityUnchanged": true,
+        "evidence": {
+          "year": 2023,
+          "sitting": "deferred",
+          "fileid": "LC462CLP031EV.mov",
+          "requestUrl": "https://www.examinations.ie/exammaterialarchive/index.php?fp=91.108.93.98.99.112.95.41.94.95.96.95.108.108.95.94.95.114.91.103.109.41.44.42.44.45.41.70.61.46.48.44.61.70.74.42.45.43.63.80.40.103.105.112.104",
+          "checkedAt": "2026-11-10T11:33:48.655733+00:00",
+          "officialDownloadUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "status": 206,
+          "headers": {
+            "date": "Tue, 10 Nov 2026 11:33:50 GMT",
+            "content-type": "video/quicktime",
+            "content-length": "4096",
+            "connection": "close",
+            "server": "cloudflare",
+            "last-modified": "Mon, 13 Mar 2023 23:50:48 GMT",
+            "etag": "\"1bdaa7f7-5f6d0c7b96600\"",
+            "referrer-policy": "no-referrer",
+            "strict-transport-security": "max-age=31536000; includeSubDomains;",
+            "x-xss-protection": "1; mode=block",
+            "x-content-type-options": "nosniff",
+            "content-range": "bytes 0-4095/467314679",
+            "cf-cache-status": "REVALIDATED",
+            "cf-ray": "a584bea1587e79ea-DUB"
+          },
+          "sampleBytes": 4096,
+          "sampleSha256": "6529a8a007bdc514e666edd57e954b351dda60380be94e099b2bc017869df8a3",
+          "prefixHex": "000000146674797071742020000000007174202000000008776964651bd8ef346d646174000000000000000000000000",
+          "sampleOnly": true,
+          "fullFileHash": null,
+          "verificationScope": "Listing, response headers and first 4096 bytes only; no whole-file hash or playback claim"
+        },
+        "hostingAndPlaybackVerified": false
+      },
+      {
+        "cardId": "lcvp-2023-cl-deferred-a6",
+        "changedFields": [
+          "presentationNote",
+          "title"
+        ],
+        "before": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 deferred LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+          "presentationNote": "Watch the original deferred sequence with sound before answering. Follow the printed viewing instructions."
+        },
+        "after": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 LCVP deferred audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+          "presentationNote": "Watch the original Career Investigation sequence with its sound before answering. Follow the original printed viewing instructions. Use the original source link if embedded playback is unavailable."
+        },
+        "recordingIdentityUnchanged": true,
+        "evidence": {
+          "year": 2023,
+          "sitting": "deferred",
+          "fileid": "LC462CLP031EV.mov",
+          "requestUrl": "https://www.examinations.ie/exammaterialarchive/index.php?fp=91.108.93.98.99.112.95.41.94.95.96.95.108.108.95.94.95.114.91.103.109.41.44.42.44.45.41.70.61.46.48.44.61.70.74.42.45.43.63.80.40.103.105.112.104",
+          "checkedAt": "2026-11-10T11:33:48.655733+00:00",
+          "officialDownloadUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "status": 206,
+          "headers": {
+            "date": "Tue, 10 Nov 2026 11:33:50 GMT",
+            "content-type": "video/quicktime",
+            "content-length": "4096",
+            "connection": "close",
+            "server": "cloudflare",
+            "last-modified": "Mon, 13 Mar 2023 23:50:48 GMT",
+            "etag": "\"1bdaa7f7-5f6d0c7b96600\"",
+            "referrer-policy": "no-referrer",
+            "strict-transport-security": "max-age=31536000; includeSubDomains;",
+            "x-xss-protection": "1; mode=block",
+            "x-content-type-options": "nosniff",
+            "content-range": "bytes 0-4095/467314679",
+            "cf-cache-status": "REVALIDATED",
+            "cf-ray": "a584bea1587e79ea-DUB"
+          },
+          "sampleBytes": 4096,
+          "sampleSha256": "6529a8a007bdc514e666edd57e954b351dda60380be94e099b2bc017869df8a3",
+          "prefixHex": "000000146674797071742020000000007174202000000008776964651bd8ef346d646174000000000000000000000000",
+          "sampleOnly": true,
+          "fullFileHash": null,
+          "verificationScope": "Listing, response headers and first 4096 bytes only; no whole-file hash or playback claim"
+        },
+        "hostingAndPlaybackVerified": false
+      },
+      {
+        "cardId": "lcvp-2023-cl-deferred-a7",
+        "changedFields": [
+          "presentationNote",
+          "title"
+        ],
+        "before": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 deferred LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+          "presentationNote": "Watch the original deferred sequence with sound before answering. Follow the printed viewing instructions."
+        },
+        "after": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 LCVP deferred audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+          "presentationNote": "Watch the original Career Investigation sequence with its sound before answering. Follow the original printed viewing instructions. Use the original source link if embedded playback is unavailable."
+        },
+        "recordingIdentityUnchanged": true,
+        "evidence": {
+          "year": 2023,
+          "sitting": "deferred",
+          "fileid": "LC462CLP031EV.mov",
+          "requestUrl": "https://www.examinations.ie/exammaterialarchive/index.php?fp=91.108.93.98.99.112.95.41.94.95.96.95.108.108.95.94.95.114.91.103.109.41.44.42.44.45.41.70.61.46.48.44.61.70.74.42.45.43.63.80.40.103.105.112.104",
+          "checkedAt": "2026-11-10T11:33:48.655733+00:00",
+          "officialDownloadUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "status": 206,
+          "headers": {
+            "date": "Tue, 10 Nov 2026 11:33:50 GMT",
+            "content-type": "video/quicktime",
+            "content-length": "4096",
+            "connection": "close",
+            "server": "cloudflare",
+            "last-modified": "Mon, 13 Mar 2023 23:50:48 GMT",
+            "etag": "\"1bdaa7f7-5f6d0c7b96600\"",
+            "referrer-policy": "no-referrer",
+            "strict-transport-security": "max-age=31536000; includeSubDomains;",
+            "x-xss-protection": "1; mode=block",
+            "x-content-type-options": "nosniff",
+            "content-range": "bytes 0-4095/467314679",
+            "cf-cache-status": "REVALIDATED",
+            "cf-ray": "a584bea1587e79ea-DUB"
+          },
+          "sampleBytes": 4096,
+          "sampleSha256": "6529a8a007bdc514e666edd57e954b351dda60380be94e099b2bc017869df8a3",
+          "prefixHex": "000000146674797071742020000000007174202000000008776964651bd8ef346d646174000000000000000000000000",
+          "sampleOnly": true,
+          "fullFileHash": null,
+          "verificationScope": "Listing, response headers and first 4096 bytes only; no whole-file hash or playback claim"
+        },
+        "hostingAndPlaybackVerified": false
+      },
+      {
+        "cardId": "lcvp-2023-cl-deferred-a8",
+        "changedFields": [
+          "presentationNote",
+          "title"
+        ],
+        "before": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 deferred LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+          "presentationNote": "Watch the original deferred sequence with sound before answering. Follow the printed viewing instructions."
+        },
+        "after": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 LCVP deferred audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English deferred audiovisual recording.",
+          "presentationNote": "Watch the original Career Investigation sequence with its sound before answering. Follow the original printed viewing instructions. Use the original source link if embedded playback is unavailable."
+        },
+        "recordingIdentityUnchanged": true,
+        "evidence": {
+          "year": 2023,
+          "sitting": "deferred",
+          "fileid": "LC462CLP031EV.mov",
+          "requestUrl": "https://www.examinations.ie/exammaterialarchive/index.php?fp=91.108.93.98.99.112.95.41.94.95.96.95.108.108.95.94.95.114.91.103.109.41.44.42.44.45.41.70.61.46.48.44.61.70.74.42.45.43.63.80.40.103.105.112.104",
+          "checkedAt": "2026-11-10T11:33:48.655733+00:00",
+          "officialDownloadUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov",
+          "status": 206,
+          "headers": {
+            "date": "Tue, 10 Nov 2026 11:33:50 GMT",
+            "content-type": "video/quicktime",
+            "content-length": "4096",
+            "connection": "close",
+            "server": "cloudflare",
+            "last-modified": "Mon, 13 Mar 2023 23:50:48 GMT",
+            "etag": "\"1bdaa7f7-5f6d0c7b96600\"",
+            "referrer-policy": "no-referrer",
+            "strict-transport-security": "max-age=31536000; includeSubDomains;",
+            "x-xss-protection": "1; mode=block",
+            "x-content-type-options": "nosniff",
+            "content-range": "bytes 0-4095/467314679",
+            "cf-cache-status": "REVALIDATED",
+            "cf-ray": "a584bea1587e79ea-DUB"
+          },
+          "sampleBytes": 4096,
+          "sampleSha256": "6529a8a007bdc514e666edd57e954b351dda60380be94e099b2bc017869df8a3",
+          "prefixHex": "000000146674797071742020000000007174202000000008776964651bd8ef346d646174000000000000000000000000",
+          "sampleOnly": true,
+          "fullFileHash": null,
+          "verificationScope": "Listing, response headers and first 4096 bytes only; no whole-file hash or playback claim"
+        },
+        "hostingAndPlaybackVerified": false
+      }
+    ],
+    "unexplainedDifferences": [],
+    "scope": "Exact equality to the previously approved source candidate, including answers and marking rows. This is not proof of live scoring, navigation or recordings."
+  },
+  "scope": "Read-only combination of exact submitted runtime exports. Task fields only; not merged/live/answer/scoring/navigation/media completion.",
+  "inputs": [
+    {
+      "head": "0592e4084cf156c11f24e26f4bf4b6c42e0a43c6",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch6-20261130/2025-main/checks-20261130T115446Z/runtime-before.json",
+      "sha256": "dedb36beea538cb04ab93626d03886a6cec43d4e16e29a3b3d4217daf3f601a5"
+    },
+    {
+      "head": "5b79022883079ecb32c80c5f1aaa456e6f2aa78a",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch2-20261129/late-main-refresh/runtime.json",
+      "sha256": "c0fdc82dbe0281238b6e85d6113573adad9ac97181cccac0664df281566cdaf6"
+    },
+    {
+      "head": "22a0cf8cf9aee7307b1b2b9198f09e613c904da5",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch3-20261130/2016-main/checks-20261130T104433Z/runtime-after.json",
+      "sha256": "2b5b8242bdb581cf4dcaec52081a10735a123a58247a181af34c95ea6744a6aa"
+    },
+    {
+      "head": "bd7ebfbfcbe63a25718fbd524429c747e9058603",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch4-20261130/2020-main/checks-20261130T111107Z/runtime-after.json",
+      "sha256": "fdfe1423079bba7a896d35a0b011ab6944c66823e0a91383e9a2866fe9716262"
+    },
+    {
+      "head": "61c747362ae2afcee3a16cba9dd65c63b21bee52",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch5-20261130/2024-main/checks-20261130T113824Z/runtime-after.json",
+      "sha256": "7657c2c4375d55a54a43ddcaf25f0381251c286da1b42c65718d80c685e39a64"
+    },
+    {
+      "head": "0592e4084cf156c11f24e26f4bf4b6c42e0a43c6",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch6-20261130/2026-main/checks-20261130T115708Z/runtime-after.json",
+      "sha256": "1a1cc88b8b6e1d6f564d8a8f2ddab93346c5177544a58cc390988b26d4a4857d"
+    },
+    {
+      "head": "22a0cf8cf9aee7307b1b2b9198f09e613c904da5",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch3-20261130/2023-deferred/media-status.json",
+      "sha256": "0b990f91968ac70be254362d9797e3f20f38fc4b5b6cde3c06788a86bc3f8cf7"
+    }
+  ],
+  "nonOverlappingDeltas": [
+    {
+      "batch": "455",
+      "newCards": 181,
+      "changedExisting": 0
+    },
+    {
+      "batch": "456",
+      "newCards": 109,
+      "changedExisting": 14
+    },
+    {
+      "batch": "457",
+      "newCards": 18,
+      "changedExisting": 25
+    },
+    {
+      "batch": "458",
+      "newCards": 24,
+      "changedExisting": 33
+    },
+    {
+      "batch": "batch6",
+      "newCards": 10,
+      "changedExisting": 22
+    }
+  ],
+  "runtimeCards": 905,
+  "sourceAskAudit": {
+    "sourceAsks": 905,
+    "observedCards": 905,
+    "coveredAsks": 905,
+    "openAsks": 0,
+    "excluded": 0,
+    "orphans": 0,
+    "duplicateIdentities": 0,
+    "unreadSourceRecords": 0,
+    "papers": [
+      {
+        "sitting": "2010-main",
+        "asks": 48,
+        "covered": 48,
+        "open": 0
+      },
+      {
+        "sitting": "2011-main",
+        "asks": 45,
+        "covered": 45,
+        "open": 0
+      },
+      {
+        "sitting": "2012-main",
+        "asks": 47,
+        "covered": 47,
+        "open": 0
+      },
+      {
+        "sitting": "2013-main",
+        "asks": 41,
+        "covered": 41,
+        "open": 0
+      },
+      {
+        "sitting": "2014-main",
+        "asks": 45,
+        "covered": 45,
+        "open": 0
+      },
+      {
+        "sitting": "2015-main",
+        "asks": 47,
+        "covered": 47,
+        "open": 0
+      },
+      {
+        "sitting": "2016-main",
+        "asks": 44,
+        "covered": 44,
+        "open": 0
+      },
+      {
+        "sitting": "2017-main",
+        "asks": 43,
+        "covered": 43,
+        "open": 0
+      },
+      {
+        "sitting": "2018-main",
+        "asks": 48,
+        "covered": 48,
+        "open": 0
+      },
+      {
+        "sitting": "2019-main",
+        "asks": 49,
+        "covered": 49,
+        "open": 0
+      },
+      {
+        "sitting": "2020-main",
+        "asks": 47,
+        "covered": 47,
+        "open": 0
+      },
+      {
+        "sitting": "2021-main",
+        "asks": 49,
+        "covered": 49,
+        "open": 0
+      },
+      {
+        "sitting": "2022-main",
+        "asks": 49,
+        "covered": 49,
+        "open": 0
+      },
+      {
+        "sitting": "2022-deferred",
+        "asks": 48,
+        "covered": 48,
+        "open": 0
+      },
+      {
+        "sitting": "2023-main",
+        "asks": 52,
+        "covered": 52,
+        "open": 0
+      },
+      {
+        "sitting": "2023-deferred",
+        "asks": 52,
+        "covered": 52,
+        "open": 0
+      },
+      {
+        "sitting": "2024-main",
+        "asks": 52,
+        "covered": 52,
+        "open": 0
+      },
+      {
+        "sitting": "2025-main",
+        "asks": 52,
+        "covered": 52,
+        "open": 0
+      },
+      {
+        "sitting": "2026-main",
+        "asks": 47,
+        "covered": 47,
+        "open": 0
+      }
+    ],
+    "open": [],
+    "orphanIds": [],
+    "duplicateIds": [],
+    "exclusions": [],
+    "sourceErrors": [],
+    "limits": [
+      "Coverage of explicit written-paper asks, not an answer, Atlas, audio, video, deployment or browser check.",
+      "The archived absence records for 2024/2025 deferred papers remain separate; zero unread here describes the 19 available written papers.",
+      "The shared printed-part ledger is unchanged and must also be run."
+    ],
+    "passed": true
+  }
+}

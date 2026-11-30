@@ -33,6 +33,33 @@ for label,commit,path in snapshots:
 spec=importlib.util.spec_from_file_location('audit',source/'ask-coverage-review/check_lcvp_source_asks.py');audit=importlib.util.module_from_spec(spec);spec.loader.exec_module(audit)
 result=audit.audit(list(union.values()),json.loads((root/'scripts/markbank/authoring/exclusions/lcvp.json').read_text()),source/'ledger-source-census',source/'answer-source-review/2011-question-labels/bindings-with-source-label-repairs.json')
 assert not any(result[k] for k in ['orphans','duplicateIdentities','unreadSourceRecords','excluded'])
-report={'at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'scope':'Read-only combination of exact submitted runtime exports. Task fields only; not merged/live/answer/scoring/navigation/media completion.','inputs':inputs,'nonOverlappingDeltas':deltas,'runtimeCards':len(union),'sourceAskAudit':result}
+candidatePath=source/'answer-source-review/2011-paper-scheme-differences/candidate-905.json'
+candidate=json.loads(candidatePath.read_text());assert len(candidate)==905
+candidateFields=['id','subjectId','year','level','topicId','conceptId','questionRef','questionText','totalMarks','rows','tariffModel','sourceMaterial','stem','videoMaterial','additionalSourceMaterials']
+fieldDifferences=[]
+for card in candidate:
+ actual=union.get(card['id']);assert actual is not None,card['id']
+ for key in candidateFields:
+  expected=card.get(key,'')
+  if key=='rows':expected=[{k:v for k,v in row.items() if not (k=='contextNote' and v=='')} for row in expected]
+  if actual.get(key,'')!=expected:fieldDifferences.append({'cardId':card['id'],'field':key})
+mediaEvidence=read_at('22a0cf8cf9aee7307b1b2b9198f09e613c904da5','scripts/markbank/authoring/reviews/lcvp-batch3-20261130/2023-deferred/media-status.json')
+mediaIds=set(mediaEvidence['attachedCardIds']);assert len(mediaIds)==8
+assert mediaEvidence['inventoryRecord']['sitting']=='deferred' and mediaEvidence['inventoryRecord']['year']==2023
+assert mediaEvidence['recordingDownloaded'] is False and mediaEvidence['playbackVerified'] is False
+attachments=[]
+candidateById={c['id']:c for c in candidate}
+for cid in sorted(mediaIds):
+ actual=union[cid]['videoMaterial'];assert actual['kind']=='source-video'
+ assert actual['canonicalUrl']==actual['playbackUrl']==mediaEvidence['inventoryRecord']['officialDownloadUrl']
+ assert actual['secFileid']==mediaEvidence['inventoryRecord']['fileid']
+ previous=candidateById[cid]['videoMaterial']
+ changedFields=sorted(k for k in set(previous)|set(actual) if previous.get(k)!=actual.get(k))
+ assert changedFields==['presentationNote','title'],(cid,changedFields)
+ attachments.append({'cardId':cid,'changedFields':changedFields,'before':previous,'after':actual,'recordingIdentityUnchanged':True,'evidence':mediaEvidence['inventoryRecord'],'hostingAndPlaybackVerified':False})
+unexplained=[d for d in fieldDifferences if not (d['field']=='videoMaterial' and d['cardId'] in mediaIds)]
+assert not unexplained,unexplained
+candidateVerification={'candidateSha256':hashlib.sha256(candidatePath.read_bytes()).hexdigest(),'cardsCompared':len(candidate),'fieldsCompared':candidateFields,'differences':fieldDifferences,'documentedMediaMetadataChanges':attachments,'unexplainedDifferences':unexplained,'scope':'Exact equality to the previously approved source candidate, including answers and marking rows. This is not proof of live scoring, navigation or recordings.'}
+report={'at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'approvedCandidateComparison':candidateVerification,'scope':'Read-only combination of exact submitted runtime exports. Task fields only; not merged/live/answer/scoring/navigation/media completion.','inputs':inputs,'nonOverlappingDeltas':deltas,'runtimeCards':len(union),'sourceAskAudit':result}
 (root/folder/'combined-submitted-source-task-check.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
-print(json.dumps({'runtimeCards':len(union),'coveredAsks':result['coveredAsks'],'sourceAsks':result['sourceAsks'],'openAsks':result['openAsks'],'deltas':deltas}))
+print(json.dumps({'runtimeCards':len(union),'coveredAsks':result['coveredAsks'],'sourceAsks':result['sourceAsks'],'openAsks':result['openAsks'],'deltas':deltas,'candidateFieldDifferences':fieldDifferences}))
