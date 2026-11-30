@@ -1948,12 +1948,12 @@
         "S7",
         "S9"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "fr-2025-ol-writing-b2a",
           "snapshotFingerprint": "18cda65e5dccb5b41aa9c31bad65eb6d360189d2caf4850376ca79abd54b09e6",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -1984,8 +1984,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "french-original-issues.json",
+        "test/frenchAuditSources.test.tsx",
+        "test/frenchWriting.test.ts",
+        "design-review.md"
+      ],
+      "remaining": "Complete phone/laptop and light/dark visual checks in Claude’s frame; native Chrome timed out during this batch. The remaining subject-wide candidates, including repeated guidance on other writing cards, still require review."
     },
     {
       "id": "french-issue-2",
@@ -1994,12 +1999,12 @@
       "categories": [
         "S6"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "fr-2023-ol-b-1-a",
           "snapshotFingerprint": "2510df2db1e9d04b6dfcaccc734b314c45a06931d1d4ca5a27cb8abe76df9d40",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -2018,8 +2023,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "french-original-issues.json",
+        "test/frenchAuditSources.test.tsx",
+        "test/frenchWriting.test.ts",
+        "design-review.md"
+      ],
+      "remaining": "Complete phone/laptop and light/dark visual checks in Claude’s frame; native Chrome timed out during this batch. The remaining subject-wide candidates, including repeated guidance on other writing cards, still require review."
     },
     {
       "id": "french-issue-3",
@@ -2028,12 +2038,12 @@
       "categories": [
         "S6"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "fr-2010-ol-cloze-b1a-gap-5",
           "snapshotFingerprint": "7b9031311f3e17fe7de202271ca4d4dda6597333562091bc1881c267983472f3",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -2044,8 +2054,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "french-original-issues.json",
+        "test/frenchAuditSources.test.tsx",
+        "test/frenchWriting.test.ts",
+        "design-review.md"
+      ],
+      "remaining": "Complete phone/laptop and light/dark visual checks in Claude’s frame; native Chrome timed out during this batch. The remaining subject-wide candidates, including repeated guidance on other writing cards, still require review."
     },
     {
       "id": "french-issue-4",
@@ -2054,23 +2069,28 @@
       "categories": [
         "S2"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "fr-2022-hl-writing-b5",
           "snapshotFingerprint": "fc2ee810fd8028a91132542ebcebeb1a776b3740a809f463398b28459a7a41cc",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         },
         {
           "cardId": "fr-2024-hl-writing-b3",
           "snapshotFingerprint": "cd64c3aa2b2f98c1a10657e65316777cfb57d3f23594ec192e44a6b0de0a8e81",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "french-original-issues.json",
+        "test/frenchAuditSources.test.tsx",
+        "test/frenchWriting.test.ts",
+        "design-review.md"
+      ],
+      "remaining": "Complete phone/laptop and light/dark visual checks in Claude’s frame; native Chrome timed out during this batch. The remaining subject-wide candidates, including repeated guidance on other writing cards, still require review."
     },
     {
       "id": "german-issue-1",

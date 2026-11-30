@@ -105,6 +105,15 @@
       "after": "e0ba39675f198b90",
       "sourceEvidence": "history-original-issues.json",
       "change": "Exactly four original-source cards change: isolate Picture Y, price any three novelties at two marks each, present two whole-response models as reference guidance and restore their original quality scales. All question identities, complete stems, task totals and reference fingerprints remain."
+    },
+    {
+      "subject": "french",
+      "cardsUnchanged": 2286,
+      "refsHashUnchanged": "a0bb78da2a557c0e",
+      "before": "b97f0df69723b1e5",
+      "after": "0646e705641395c8",
+      "sourceEvidence": "french-original-issues.json",
+      "change": "Exactly eight records: four complete ten-gap letters with source 0/2/3 scoring, one shared message guide, one identified single gap and two exact writing-task source regions. All identities and totals retained."
     }
   ]
 }

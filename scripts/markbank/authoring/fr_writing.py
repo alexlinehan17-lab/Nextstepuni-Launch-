@@ -585,6 +585,9 @@ def build(sitting=None):
         cards.extend(new_cards)
         mappings.extend(new_mappings)
         audit.extend(new_audit)
+    if not sitting:
+        from fr_audit_20261130 import apply
+        apply(cards, 'writing')
     (DEFERRED_OUT if sitting else OUT).write_text(json.dumps(cards, ensure_ascii=False, indent=2) + '\n')
     write_tasks('writing', mappings, sitting=sitting or 'main')
     (DEFERRED_REVIEW if sitting else ROOT / 'scripts/markbank/authoring/french-writing-review.json').write_text(json.dumps(dict(

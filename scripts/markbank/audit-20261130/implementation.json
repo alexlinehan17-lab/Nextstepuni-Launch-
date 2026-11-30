@@ -16,7 +16,7 @@
     "lt-2024-hl-a-1-c",
     "maths-2026-hl-p2-q1-a"
   ],
-  "status": "persistent_goal_active_history_source_verified_full_audit_open",
+  "status": "persistent_goal_active_french_source_verified_full_audit_open",
   "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
   "categories": [
     {
@@ -661,6 +661,21 @@
       "visualReview": "Picture Y appears complete, without Picture X or neighbouring questions, in both 390 × 844 phone themes. The 2022 deferred model paragraphs are plain reading material in both themes; its published scale opens in the light reader, and the corrected whole-response footer is visible in both themes. Final Calvin-reader, Ricci scoring, laptop and signed-in checks remain open after ScreenCaptureKit failure -3811.",
       "testTypecheck": "passed",
       "changedTypeScriptLint": "passed_no_warnings"
+    },
+    "frenchOriginalIssues": {
+      "cards": 8,
+      "originalIssues": 4,
+      "tests": 250,
+      "testFiles": 5,
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "authoring": "Original authoring reproduces all 260 legacy, 306 writing and 170 cloze records exactly. No Atlas or review ledgers rewritten. Fourteen source PDF hashes, seven exact crops and conflict rejection pass.",
+      "preservation": "Exactly four legacy, three writing and one cloze record change. All 2286 runtime IDs/references and task totals remain; no claim migrates from the retired r-1 whole-letter menu to a gap.",
+      "sourceEvidence": "french-original-issues.json",
+      "agreedFrameTests": 83,
+      "agreedFrameTestFiles": 4,
+      "visualReview": "Pending: native Chrome control timed out twice. No French device/theme visual acceptance is claimed.",
+      "reconciliation": "2012/2097 paper asks covered, 2286 cards, zero orphans or unparsed tasks. The 85 pre-existing open asks and 208 census flags remain; no coverage claim is expanded."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",
@@ -689,14 +704,13 @@
     "testFiles": 8,
     "testsPassed": 341,
     "testTypecheck": "passed",
-    "latestLocalReviewCommit": "452a05ff4ef32c0abe41ca01fbef30ffdc963078",
+    "latestLocalReviewCommit": "ab8e9b911bebfc4cfad90fd75f3520cbdf6193db",
     "latestChecks": {
-      "auditDataCommit": "dcabee219a703ffa1679b5d0f91572b2613a52c9 plus four source-reviewed History repairs",
+      "auditDataCommit": "64a95323c6cca85e226a9831be81a46b97cd64d6 plus eight source-reviewed French repairs",
       "files": 4,
-      "passed": 75,
-      "finalFooterFollowup": 30,
-      "designChange": "Opt-in read-only whole-response guidance and matching footer wording; existing shared styles and source reader unchanged.",
-      "visualAcceptance": "Picture Y appears complete, without Picture X or neighbouring questions, in both 390 × 844 phone themes. The 2022 deferred model paragraphs are plain reading material in both themes; its published scale opens in the light reader, and the corrected whole-response footer is visible in both themes. Final Calvin-reader, Ricci scoring, laptop and signed-in checks remain open after ScreenCaptureKit failure -3811."
+      "passed": 83,
+      "designChange": "No shared component or stylesheet changes. Existing source reader, task groups, criterion controls and French guide render the repaired data.",
+      "visualAcceptance": "French device/theme review pending after native Chrome timeouts; prior verified visual checks remain recorded separately."
     },
     "printedOutputPatch": "printed-output-integration.patch",
     "answerReaderPatch": "answer-reader-integration.patch",

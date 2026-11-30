@@ -154,6 +154,9 @@ def build(sitting=None):
             tasks.append(dict(cardId=cid, subjectId='french', level='ordinary', year=year, sitting=sitting or 'main', paperKey='single', lang='ev', fileid=doc['doc']['f'],
                               n=n, parent='B1A', topicIds=topic_ids, topicId=tag['primary'], pages=[page], label=f'Section B · Q1(a) · gap {gap}'))
     assert len(cards) == review['expectedCards']
+    if not sitting:
+        from fr_audit_20261130 import apply
+        apply(cards, 'cloze')
     (DEFERRED_OUT if sitting else ROOT / 'components/MarkBank/cards/french/cloze.json').write_text(
         json.dumps(cards, ensure_ascii=False, indent=2) + '\n')
     write_tasks('cloze', tasks, sitting=sitting or 'main')
