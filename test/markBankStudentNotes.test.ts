@@ -14,13 +14,14 @@
  *      never lost;
  *  (e) in the question (the stem) the function changes builder sentences only: the twelve Japanese
  *      2010/2013 stems and nothing else.
+ * The session screen takes its card through studentCard, so these are the strings it draws.
  * Pure string checks over every deck; nothing is rendered.
  */
 
 import { describe, test, expect } from 'vitest';
 import { LEVELS, SUBJECTS, loadCards } from '@/components/MarkBank/deck';
 import {
-  LANGUAGE_RULE_SPAN, MATHS_LABEL_SPAN, NOTE_SHAPES, studentNote, studentRows,
+  LANGUAGE_RULE_SPAN, MATHS_LABEL_SPAN, NOTE_SHAPES, studentCard, studentNote,
 } from '@/components/MarkBank/studentNotes';
 import type { MarkRow, SecCard } from '@/types/markBank';
 
@@ -30,7 +31,7 @@ const EXAMPLES: Array<[string, string, string, string | null]> = [
     "One meal in the SAME balanced day for a teenage girl, with the original calcium requirement. The scheme’s list: Breakfast Orange Juice Wheetabix and Milk Scrambled Egg on Toast Tea/Coffee/Milk/Water"],
   ["hide Irish complete printed question", "irish-2018-hl-p2-reading-b-q5 rubric.markingGuideNote",
     "Complete printed question. Score each published part separately using these SEC allocations.",
-    null],
+    "Score each part separately, using the marks the scheme gives it."],
   ["hide Irish complete printed question (keeps the scheme quote)", "irish-2020-ol-p2-reading-a-q1 rubric.markingGuideNote",
     "Complete printed question: (a) 5 + (b) 5, each scored separately at its SEC allocation. Scheme: “[Gaeilge lochtach: 0 - 5 a bhaint den iomlán a gnóthaíodh]” — one deduction from each passage total (50), never inside a single part.",
     "Scheme: “[Gaeilge lochtach: 0 - 5 a bhaint den iomlán a gnóthaíodh]” — one deduction from each passage total (50), never inside a single part."],
@@ -120,25 +121,30 @@ describe('studentNote: one real string per shape', () => {
   });
 });
 
-type Seen = { id: string; field: string; text: string };
+type Seen = { field: string; text: string };
 
-/** Every string a student can read at a routed render site, by field path. */
+/** Every note a student can read on the session screen, by field path, in a fixed order. */
 function* routedFields(card: SecCard): Generator<Seen> {
   const c = card as unknown as Record<string, any>;
   const rubric = (c.rubric ?? {}) as Record<string, any>;
-  if (c.rubric?.markingGuideNote) yield { id: card.id, field: 'rubric.markingGuideNote', text: rubric.markingGuideNote };
-  if (rubric.allocationNote) yield { id: card.id, field: 'rubric.allocationNote', text: rubric.allocationNote };
+  if ('markingGuideNote' in rubric) yield { field: 'rubric.markingGuideNote', text: rubric.markingGuideNote ?? '' };
+  if ('allocationNote' in rubric) yield { field: 'rubric.allocationNote', text: rubric.allocationNote ?? '' };
   for (const key of ['taskRequirements', 'practiceNotes', 'guidance']) {
-    for (const text of Array.isArray(rubric[key]) ? rubric[key] : []) if (typeof text === 'string') yield { id: card.id, field: `rubric.${key}[]`, text };
+    for (const [i, text] of (Array.isArray(rubric[key]) ? rubric[key] : []).entries()) if (typeof text === 'string') yield { field: `rubric.${key}[${i}]`, text };
   }
-  for (const criterion of Array.isArray(rubric.criteria) ? rubric.criteria : []) {
-    for (const text of Array.isArray(criterion?.guidance) ? criterion.guidance : []) if (typeof text === 'string') yield { id: card.id, field: 'rubric.criteria[].guidance[]', text };
+  for (const [ci, criterion] of (Array.isArray(rubric.criteria) ? rubric.criteria : []).entries()) {
+    for (const [i, text] of (Array.isArray(criterion?.guidance) ? criterion.guidance : []).entries()) if (typeof text === 'string') yield { field: `rubric.criteria[${ci}].guidance[${i}]`, text };
   }
-  if (c.sourceMaterial?.presentationNote) yield { id: card.id, field: 'sourceMaterial.presentationNote', text: c.sourceMaterial.presentationNote };
-  for (const source of c.additionalSourceMaterials ?? []) if (source?.presentationNote) yield { id: card.id, field: 'additionalSourceMaterials[].presentationNote', text: source.presentationNote };
-  if (c.mathematicsScale?.markingNote) yield { id: card.id, field: 'mathematicsScale.markingNote', text: c.mathematicsScale.markingNote };
-  if (c.figure?.sourceNote) yield { id: card.id, field: 'figure.sourceNote', text: c.figure.sourceNote };
-  if (c.questionBonus?.contextNote) yield { id: card.id, field: 'questionBonus.contextNote', text: c.questionBonus.contextNote };
+  if (typeof c.sourceMaterial?.presentationNote === 'string') yield { field: 'sourceMaterial.presentationNote', text: c.sourceMaterial.presentationNote };
+  for (const [i, source] of (c.additionalSourceMaterials ?? []).entries()) if (typeof source?.presentationNote === 'string') yield { field: `additionalSourceMaterials[${i}].presentationNote`, text: source.presentationNote };
+  if (c.mathematicsScale && 'markingNote' in c.mathematicsScale) yield { field: 'mathematicsScale.markingNote', text: c.mathematicsScale.markingNote ?? '' };
+  if (c.figure && 'sourceNote' in c.figure) yield { field: 'figure.sourceNote', text: c.figure.sourceNote ?? '' };
+  if (typeof c.questionBonus?.contextNote === 'string') yield { field: 'questionBonus.contextNote', text: c.questionBonus.contextNote };
+  if (typeof c.stem === 'string') yield { field: 'stem', text: c.stem };
+  for (const [i, row] of (Array.isArray(c.rows) ? c.rows : []).entries()) yield { field: `rows[${i}].contextNote`, text: row.contextNote ?? '' };
+  for (const [v, variant] of (c.answerVariants ?? []).entries()) {
+    for (const [i, row] of (variant.rows ?? []).entries()) yield { field: `answerVariants[${v}].rows[${i}].contextNote`, text: row.contextNote ?? '' };
+  }
 }
 
 const rowSets = (card: SecCard): Array<readonly MarkRow[]> => {
@@ -155,66 +161,68 @@ const STEMS_WITH_BUILDER_WORDS = [
   'ja-2010-hl-2c-1', 'ja-2010-hl-2c-2', 'ja-2010-hl-2c-3', 'ja-2010-hl-2d-1', 'ja-2010-hl-2d-2', 'ja-2013-hl-la',
 ];
 
-describe('studentNote over every deck', () => {
-  test('nothing a student sees still reads as a builder note; the approved line and the question stay', async () => {
+describe('the card as a student sees it (studentCard), over every deck', () => {
+  test('nothing a student sees still reads as a builder note; the approved line, the question and the rows stay', async () => {
     const left: string[] = [];
     const keepBroken: string[] = [];
     const stemsChanged: string[] = [];
     const onceLost: string[] = [];
     const onceTwice: string[] = [];
-    let strings = 0, changed = 0, keep = 0, repeatedRowSets = 0;
-    const check = (seen: Seen, shown: string | null) => {
-      strings++;
-      if (shown !== seen.text) changed++;
-      if (KEEP.test(seen.text)) {
-        keep++;
-        const line = seen.text.match(KEEP_LINE)?.[0];
-        if (!line || !shown?.includes(line)) keepBroken.push(`${seen.id} ${seen.field}`);
-      }
-      if (!shown) return;
-      for (const shape of SHOWN_SHAPES) if (shape.find.test(shown)) left.push(`${seen.id} ${seen.field} [${shape.shape}]: ${shown.slice(0, 160)}`);
-    };
+    const listItemsDropped: string[] = [];
+    let strings = 0, changed = 0, keep = 0, repeatedRowSets = 0, cardsSeen = 0;
     for (const subject of SUBJECTS) {
       for (const level of LEVELS) {
         const cards: SecCard[] = await loadCards(subject.id, level);
         for (const card of cards) {
-          for (const seen of routedFields(card)) check(seen, studentNote(seen.text));
-          const stem = (card as { stem?: string }).stem;
-          if (stem) {
-            const shown = studentNote(stem);
-            if (shown !== stem) stemsChanged.push(card.id);
-            check({ id: card.id, field: 'stem', text: stem }, shown);
-          }
-          for (const rows of rowSets(card)) {
-            const shownRows = studentRows({ rows, answerLanguageRule: (card as { answerLanguageRule?: { sourceText?: string } }).answerLanguageRule });
-            expect(shownRows.map(row => row.id)).toEqual(rows.map(row => row.id));
-            rows.forEach((row, i) => {
-              if (row.contextNote) check({ id: card.id, field: `rows[${i}].contextNote`, text: row.contextNote }, shownRows[i].contextNote ?? null);
-            });
+          cardsSeen++;
+          const shown = studentCard(card);
+          expect(studentCard(card)).toBe(shown); // one object per card
+          const before = [...routedFields(card)];
+          const after = [...routedFields(shown)];
+          if (before.length !== after.length) listItemsDropped.push(card.id);
+          before.forEach((seen, i) => {
+            if (!seen.text) return;
+            const text = after[i]?.field === seen.field ? after[i].text : null;
+            strings++;
+            if (text !== seen.text) changed++;
+            if (seen.field === 'stem' && text !== seen.text) stemsChanged.push(card.id);
+            if (KEEP.test(seen.text)) {
+              keep++;
+              const line = seen.text.match(KEEP_LINE)?.[0];
+              if (!line || !text?.includes(line)) keepBroken.push(`${card.id} ${seen.field}`);
+            }
+            if (!text) return;
+            for (const shape of SHOWN_SHAPES) if (shape.find.test(text)) left.push(`${card.id} ${seen.field} [${shape.shape}]: ${text.slice(0, 160)}`);
+          });
+          const shownSets = rowSets(shown);
+          rowSets(card).forEach((rows, s) => {
+            expect(shownSets[s].map(row => [row.id, row.marks])).toEqual(rows.map(row => [row.id, row.marks]));
             const languageShownBelow = Boolean((card as { answerLanguageRule?: { sourceText?: string } }).answerLanguageRule?.sourceText);
             for (const span of [LANGUAGE_RULE_SPAN, MATHS_LABEL_SPAN]) {
-              const before = rows.flatMap(row => row.contextNote?.match(span) ?? []);
-              if (before.length > 1) repeatedRowSets++;
-              const after = shownRows.flatMap(row => row.contextNote?.match(span) ?? []);
-              for (const words of new Set(before)) {
-                const times = after.filter(text => text === words).length;
+              const was = rows.flatMap(row => row.contextNote?.match(span) ?? []);
+              if (was.length > 1) repeatedRowSets++;
+              const now = shownSets[s].flatMap(row => row.contextNote?.match(span) ?? []);
+              for (const words of new Set(was)) {
+                const times = now.filter(text => text === words).length;
                 if (times === 0 && !(span === LANGUAGE_RULE_SPAN && languageShownBelow)) onceLost.push(`${card.id}: ${words.slice(0, 80)}`);
                 if (times > 1) onceTwice.push(`${card.id}: ${words.slice(0, 80)}`);
               }
             }
-          }
+          });
         }
       }
     }
+    expect(listItemsDropped, 'no note list loses an item (requirement checks are kept by index)').toEqual([]);
     expect(left, `${left.length} strings still read as builder notes`).toEqual([]);
     expect(keepBroken, 'the approved "no answer" line must show unchanged').toEqual([]);
     expect(onceLost, 'a repeated line must still show once').toEqual([]);
     expect(onceTwice, 'a repeated line shows once').toEqual([]);
     expect(stemsChanged.sort()).toEqual([...STEMS_WITH_BUILDER_WORDS].sort());
-    // Floors on the export of main 08ebc2413: 273,540 strings, 4,384 changed, 1,325 approved lines.
+    // Floors on the export of main 08ebc2413 (80,356 cards).
+    expect(cardsSeen).toBeGreaterThan(75_000);
     expect(strings).toBeGreaterThan(250_000);
     expect(changed).toBeGreaterThan(4_000);
     expect(keep).toBeGreaterThan(1_300);
     expect(repeatedRowSets).toBeGreaterThan(0);
-  }, 600_000);
+  }, 900_000);
 });
