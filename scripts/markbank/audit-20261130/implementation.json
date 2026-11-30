@@ -16,7 +16,7 @@
     "lt-2024-hl-a-1-c",
     "maths-2026-hl-p2-q1-a"
   ],
-  "status": "persistent_goal_active_accounting_2018_verified_full_audit_open",
+  "status": "persistent_goal_active_accounting_2019_verified_full_audit_open",
   "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
   "categories": [
     {
@@ -187,20 +187,20 @@
   "directClaims": "direct-claim-card-ids.json",
   "accountingDiscovery": {
     "cards": 125,
-    "sourceVerifiedAndFixed": 59,
-    "pendingBoundaryReview": 66,
+    "sourceVerifiedAndFixed": 65,
+    "pendingBoundaryReview": 60,
     "file": "accounting-restored.json",
-    "sourceOnlyFallbackCards": 133,
+    "sourceOnlyFallbackCards": 132,
     "additionalWrongTaskCards": 8,
     "fallbackFile": "accounting-source-only.json",
     "additionalSourceEvidence": "accounting-additional-mismatches.json",
-    "boundaryReviewMeaning": "The frozen 125 incomplete-extract candidates now contain 59 reviewed boundaries and 66 pending. Five of eight additional wrong-task cards have reconstructed priced rows; three retain manual assessment. Nine completed multi-block answers now use their explicit printed prices. Sixty-seven reviewed whole-task allocations retain manual marking, including seventeen additional completed answers outside the original discovery.",
+    "boundaryReviewMeaning": "The frozen 125 incomplete-extract candidates now contain 65 reviewed boundaries and 60 pending. Five of eight additional wrong-task cards have reconstructed priced rows; three retain manual assessment. Ten completed multi-block answers now use their explicit printed prices. Seventy-two reviewed whole-task allocations retain manual marking, including seventeen additional completed answers outside the original discovery. The 2019 dividend-cover task within the original 125 now has its own complete calculation; its unsplit ten-mark allocation remains manual.",
     "sourceReconstructedWrongTaskCards": 5,
     "remainingWrongTaskCards": 3,
     "reconstructionFile": "accounting-confirmed.json",
-    "sourceReviewedRetainedManualCards": 67,
+    "sourceReviewedRetainedManualCards": 72,
     "retainedSourceEvidence": "accounting-retained-source.json",
-    "sourceCompletedPricedBlockCards": 9,
+    "sourceCompletedPricedBlockCards": 10,
     "additionalCompletedWholeTaskCards": 17,
     "additionalCompletedWholeTaskEvidence": "accounting-additional-source-reviews.json"
   },
@@ -213,7 +213,7 @@
     "changedTypeScriptLint": "passed_no_warnings",
     "generatorReproduction": "passed_zero_differences",
     "requiredPreservationChecks": "passed_baseline_unchanged",
-    "remoteCI": "All three GitHub workflows passed for 20b7e000 (Verify run 46490646397). Browser review passed through 121f1621. Newer heads need their own results.",
+    "remoteCI": "All three GitHub workflows passed for 9c2b4307. Verify at 4cb0bb44 failed only the global ligature scan: a PDF fi presentation form in the 2016 errors explanation. That source-faithful glyph normalization is corrected in the current follow-up; its own remote result is still pending. Browser review passed through de14c197.",
     "accountingFallback": {
       "files": 9,
       "passed": 345,
@@ -455,6 +455,26 @@
       "testTypecheck": "passed",
       "changedFileLint": "passed_no_warnings",
       "visualReview": "Original paper 7 and scheme 10 visually read. Working in-card source reader and real-apostrophe copy verified by component test. Actual device/theme acceptance remains open."
+    },
+    "accounting2019BoundaryReview": {
+      "cards": 6,
+      "originalBoundaryReviewsCompleted": 65,
+      "remainingBoundaryReviews": 60,
+      "sourceRegeneration": "passed; exactly six 2019 row records, one 2016 fi-ligature normalization and one authored unpriced guidance field changed",
+      "tests": 518,
+      "testFiles": 8,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 132,
+      "reviewedManualAssessments": 72,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "authoredBuild": "passed; English-review correspondence fingerprint updated only after checking that the unpriced source-note field is the sole amendment, with source hashes, tasks and bindings unchanged",
+      "visualReview": "Original papers and marking schemes visually reviewed at recorded pages. Shareholder advice retains 2/7/7/7/7/5/5 prices. Unpriced investment guidance has no claim; dividend cover retains manual whole-task scoring. New agreed-frame answer-screen checks remain open.",
+      "glyphAndFingerprintFollowup": {
+        "files": 2,
+        "passed": 171,
+        "reason": "After expanding the single 2016 PDF fi ligature; global glyph scan and content fingerprints now pass."
+      }
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",

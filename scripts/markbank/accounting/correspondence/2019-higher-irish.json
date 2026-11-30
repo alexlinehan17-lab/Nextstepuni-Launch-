@@ -3,7 +3,7 @@
   "level": "higher",
   "fileid": "LC032ALP000IV.pdf",
   "englishReview": "2019-higher.json",
-  "englishReviewSha256": "de5bfefdfe9127cd9ea46afd513024c44dd6ff25a18b9db87750c36aa12a809d",
+  "englishReviewSha256": "ec0e04c423358474ea6877a26f075579b5a3996ec3fcf47aaafa38baa53c19d0",
   "reviewedAt": "2026-10-07",
   "reviewedBy": "Codex visual PDF audit",
   "paperSha256": "9e940f36066cc03322085ca96e15737fb26fa19682ecae6e7bda7670b26695b3",
@@ -1479,5 +1479,6 @@
     }
   ],
   "uniqueAdditionalTasks": [],
-  "decision": "The visually reviewed Irish paper and marking scheme contain the same selectable tasks as the reviewed English edition. Differences and source issues are recorded per question. No additional logical task was found."
+  "decision": "The visually reviewed Irish paper and marking scheme contain the same selectable tasks as the reviewed English edition. Differences and source issues are recorded per question. No additional logical task was found.",
+  "englishReviewAmendment20261130": "Only the English 5(b) allocation-evidence note changed to preserve the unpriced Investment Policy paragraph. All task boundaries, prompts, marks, source bindings and translated-source hashes remain unchanged; existing correspondence remains applicable."
 }

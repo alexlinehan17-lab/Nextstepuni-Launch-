@@ -547,6 +547,8 @@ for item in json.load(open('scripts/markbank/audit-20261130/accounting-confirmed
     if sidecar.get(cid)!=item['before']:
         raise ValueError(f'{cid}: parser changed; reconcile the reviewed completion')
     rows=item['after']['rows']
+    if any(any(0xfb00 <= ord(ch) <= 0xfb06 for ch in r['text']) for r in rows):
+        raise ValueError(f'{cid}: expand source presentation-form ligatures in reviewed text')
     if not rows or sum(r['marks'] for r in rows)!=c['totalMarks']:
         raise ValueError(f'{cid}: confirmed rows do not sum to the task total')
     if len({r['id'] for r in rows})!=len(rows) or any(

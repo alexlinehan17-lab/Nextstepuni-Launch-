@@ -1146,6 +1146,95 @@
       "observation": "Restore both definitions and all four flexible-budget reasons, including the final warning about comparisons between different activity levels. Five marks price the two-part task as a whole.",
       "totalMarks": 5,
       "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2019-hl-q3(b)",
+      "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+      "sourceSha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+      "paperSource": "paper-trail-corpus/exampapers/2019/LC032ALP000EV.pdf",
+      "paperSha256": "b91a341b25c50ea34838cd9cbdc25012920607e0c2db1b3a97dcae8f71e67190",
+      "paperPages": [
+        5
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete capital/revenue expenditure definitions and examples, revenue reserve and revaluation reserve explanation through the restriction on distribution before sale. Remove the terminal tariff token; eight marks price the whole task.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2019-hl-q5(a)(iii)",
+      "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+      "sourceSha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+      "paperSource": "paper-trail-corpus/exampapers/2019/LC032ALP000EV.pdf",
+      "paperSha256": "b91a341b25c50ea34838cd9cbdc25012920607e0c2db1b3a97dcae8f71e67190",
+      "paperPages": [
+        8,
+        9
+      ],
+      "reviewedPages": [
+        11
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Replace the wrong-task liquidity paragraph from page 13 with the full dividend-cover formula, figures and result from bound page 11. The original source prices the whole calculation at ten marks without step prices; retain manual task assessment and retire the wrong-task r1 claim.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2019-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+      "sourceSha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+      "paperSource": "paper-trail-corpus/exampapers/2019/LC032ALP000EV.pdf",
+      "paperSha256": "b91a341b25c50ea34838cd9cbdc25012920607e0c2db1b3a97dcae8f71e67190",
+      "paperPages": [
+        8,
+        9
+      ],
+      "reviewedPages": [
+        13
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore both current and acid-test ratios with their interpretations and the complete liquidity advice through whether Shannon should buy Gener8. Exclude the terminal tariff token; the whole two-part task remains ten marks.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2019-hl-q6(d)",
+      "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+      "sourceSha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+      "paperSource": "paper-trail-corpus/exampapers/2019/LC032ALP000EV.pdf",
+      "paperSha256": "b91a341b25c50ea34838cd9cbdc25012920607e0c2db1b3a97dcae8f71e67190",
+      "paperPages": [
+        10,
+        11
+      ],
+      "reviewedPages": [
+        16
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete funding table and all four arguments, including 259,200 borrowing, cash flow 83,630, prior repayments and the final warning about non-guaranteed income. The whole response remains ten marks.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2019-hl-q8(e)",
+      "source": "paper-trail-corpus/markingschemes/2019/LC032ALP000EV.pdf",
+      "sourceSha256": "16d788b7351d92dee57d4367b5d7ee3284e56c5c9b9da09a5d7110f27b8de3fd",
+      "paperSource": "paper-trail-corpus/exampapers/2019/LC032ALP000EV.pdf",
+      "paperSha256": "b91a341b25c50ea34838cd9cbdc25012920607e0c2db1b3a97dcae8f71e67190",
+      "paperPages": [
+        14,
+        15
+      ],
+      "reviewedPages": [
+        24
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete service-department explanation and definitions of allocation, apportionment and absorption through all rate bases. Twelve marks price the entire response; remove the false inferred flag and terminal tariff token.",
+      "totalMarks": 12,
+      "disposition": "retain-original-source-with-manual-task-marks"
     }
   ]
 }

@@ -30,14 +30,14 @@ describe('Accounting original-source fallback', () => {
     const originalScope = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
     expect(originalScope).toHaveLength(130);
     const repaired = reconstructed.map(item => item.cardId);
-    expect(repaired).toHaveLength(14);
+    expect(repaired).toHaveLength(15);
     const remainingOriginal = originalScope.filter(id => !repaired.includes(id));
-    expect(remainingOriginal).toHaveLength(116);
+    expect(remainingOriginal).toHaveLength(115);
     const reviewedAdditional = additionalSourceReviews.cards.map(card => card.cardId);
     expect(reviewedAdditional).toHaveLength(17);
     expect(reviewedAdditional.some(id => originalScope.includes(id))).toBe(false);
     const expected = [...remainingOriginal, ...reviewedAdditional].sort();
-    expect(expected).toHaveLength(133);
+    expect(expected).toHaveLength(132);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
     expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
@@ -107,6 +107,47 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1.5 of 4 marks claimed/)).toBeInTheDocument();
     fireEvent.click(loan);
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
+  });
+
+  it('replaces the 2019 dividend-cover mismatch with its own complete calculation', () => {
+    const card = byId('acc-2019-hl-q5(a)(iii)');
+    expect(card.rubric.rows).toEqual([{
+      id: 'dividend-cover-source', text: 'Dividend cover = (net profit − preference dividend) / Ordinary dividend = (90,000 − 20,000) / 35,000 = 2 times.',
+      marks: 10, page: 11, block: true,
+    }]);
+    expect(card.rubric.sourceOnlyAssessment).toBe(true);
+    expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    expect(rubricMarks(card, { [accountingScoreId]: 7.5 })).toBe(7.5);
+  });
+
+  it('completes all 2019 theory and funding explanations at the source boundaries', () => {
+    const cases = [
+      ['3(b)', 'A revaluation reserve arises', 'profit cannot be distributed to the owners.', 8],
+      ['5(c)', 'The acid test ratio is 0.68:1.', 'decides to buy this company or not.', 10],
+      ['6(d)', 'borrowing the remainder of €259,200', 'not guaranteed as a source of income.', 10],
+      ['8(e)', 'Apportionment is where overheads', 'per labour hour and per machine hour.', 12],
+    ] as const;
+    for (const [part, middle, end, marks] of cases) {
+      const card = byId(`acc-2019-hl-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows![0].text).toContain(middle);
+      expect(card.rubric.rows![0].text.endsWith(end)).toBe(true);
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(card.rubric.rows![0].marks).toBe(marks);
+    }
+  });
+
+  it('keeps the unpriced 2019 investment-policy note visible outside the seven awards', () => {
+    const card = byId('acc-2019-hl-q5(b)');
+    expect(card.rubric.rows!.map(row => row.marks)).toEqual([2, 7, 7, 7, 7, 5, 5]);
+    expect(card.rubric.rows![0].text).toContain('would be very satisfied');
+    expect(card.rubric.rows![4].text.endsWith('payment of interest easier.')).toBe(true);
+    expect(card.rubric.rows![5].text).toContain('renewable sources of energy.');
+    expect(card.rubric.rows![6].text.endsWith('one ordinary share.')).toBe(true);
+    render(<AccountingAssessment card={card} score={0} onScore={vi.fn()} onClaim={vi.fn()} />);
+    expect(screen.getByText(/Investment Policy note without a separate printed allocation:/)).toHaveTextContent('increase of €40,000 (19%)');
+    expect(screen.queryByRole('button', { name: /Investments which cost/ })).toBeNull();
+    expect(rubricMarks(card, Object.fromEntries(card.rubric.rows!.map(row => [accountingRowScoreId(row.id), 1])))).toBe(40);
   });
 
   it('completes 2018 explanations and retains their unsplit published awards', () => {

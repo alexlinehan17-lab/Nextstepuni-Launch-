@@ -25659,7 +25659,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "Compensating errors: This is where an error on the debit side of one account is compensated by another error of an equal amount on the credit side of another account. For example, a cash payment of €550 for repairs entered as €55 on the debit of the repairs account and on the credit side of the cash account. Errors of original entry: These are errors made in the books of ﬁrst entry which are then, subsequently, posted to the appropriate ledger accounts. For example, credit purchases from T. Long €223 entered as €322 in the purchases book and posted accordingly to both the purchases account and to Long’s account.",
+     "text": "Compensating errors: This is where an error on the debit side of one account is compensated by another error of an equal amount on the credit side of another account. For example, a cash payment of €550 for repairs entered as €55 on the debit of the repairs account and on the credit side of the cash account. Errors of original entry: These are errors made in the books of first entry which are then, subsequently, posted to the appropriate ledger accounts. For example, credit purchases from T. Long €223 entered as €322 in the purchases book and posted accordingly to both the purchases account and to Long’s account.",
      "marks": 6,
      "page": 14,
      "block": true
@@ -37871,15 +37871,14 @@
    ]
   },
   "acc-2019-hl-q3(b)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(b) (i) Capital Expenditure – refers to expenditure on items where the benefit derived is expected to last a long time (for more than one year). E.g. Purchase of land, erection of buildings, purchase of machinery etc. Revenue Expenditure – refers to expenditure where the benefit derived is of a temporary nature (less than one year). E.g. Annual rates, light and heat, repairs, etc. (ii) Revenue res",
+     "text": "(i) Capital Expenditure – refers to expenditure on items where the benefit derived is expected to last a long time (for more than one year). E.g. Purchase of land, erection of buildings, purchase of machinery etc. Revenue Expenditure – refers to expenditure where the benefit derived is of a temporary nature (less than one year). E.g. Annual rates, light and heat, repairs, etc. (ii) Revenue reserve is undistributed profit not paid out to the owners in dividends, it is profit retained by the business. A revaluation reserve arises when land and buildings are increased in value but the profit made on these revalued fixed assets isn’t transferred to the revenue reserve until the fixed asset is sold off. Up until the sale of the fixed asset this profit cannot be distributed to the owners.",
      "marks": 8,
      "page": 9,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -38172,13 +38171,13 @@
    ]
   },
   "acc-2019-hl-q5(a)(iii)": {
-   "how": "partition",
+   "how": "visual-review-20261130",
    "rows": [
     {
-     "id": "r1",
-     "text": "(c) (i) The current ratio is 1.29:1. This is below the ideal ratio of 2:1. The acid test ratio is 0.68:1. This is also below the ideal of 1:1. (ii) Gener8 Ltd is not liquid which is very serious, as a company that is not liquid may be forced into bankruptcy. Therefore Shannon plc will want to know can the company take any positive action to improve its liquidity position. The poor liquidity of Gen",
+     "id": "dividend-cover-source",
+     "text": "Dividend cover = (net profit − preference dividend) / Ordinary dividend = (90,000 − 20,000) / 35,000 = 2 times.",
      "marks": 10,
-     "page": 13,
+     "page": 11,
      "block": true
     }
    ]
@@ -38208,62 +38207,68 @@
    ]
   },
   "acc-2019-hl-q5(b)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "prospects of the company for the following reasons: Performance",
+     "text": "The shareholders would be very satisfied with the performance, state of affairs and prospects of the company for the following reasons:",
      "marks": 2,
-     "page": 12
+     "page": 12,
+     "block": true
     },
     {
      "id": "r2",
-     "text": "Profitability",
+     "text": "Performance. Profitability The return on capital employed for 2018 is 9.66%. In 2017 the return was 5.8%. It has increased by 3.86%, this indicates a healthy trend. Shannon plc is a profitable company as the return of 9.66% is better than the return from risk free investments of 1 ‐ 2% and is better than the debenture rate of 6%. They are making more efficient use of their resources this year.",
      "marks": 7,
-     "page": 12
+     "page": 12,
+     "block": true
     },
     {
      "id": "r3",
-     "text": "Dividend Policy",
+     "text": "Dividend Policy The dividend cover is 2 times. Last year’s dividend cover was also 2 times. Shareholders would like to see slightly more profits being retained for expansion purposes and the repayment of loans. The dividend per share has risen from 5c in 2017 to 7c in 2018. Shareholders would be happy with this improvement, based on current performance this trend is likely to continue. Dividend yield has improved from 4% to 5.19%. Shareholders would be happy that the dividend yield is above the return from risk free investments of 1 – 2%.",
      "marks": 7,
-     "page": 12
+     "page": 12,
+     "block": true
     },
     {
      "id": "r4",
-     "text": "Liquidity The quick ratio has improved from 0.86:1 to 1.07:1. This is a positive trend and would please shareholders. Shannon plc does not have a liquidity problem. This ratio is above the ideal ratio of 1:1. For every euro Shannon plc owes in the short term it has €1.07 available in liquid assets. This improvement indicates Shannon plc will have no difficulty in paying shareholders a reasonable d",
+     "text": "State of Affairs. Liquidity The quick ratio has improved from 0.86:1 to 1.07:1. This is a positive trend and would please shareholders. Shannon plc does not have a liquidity problem. This ratio is above the ideal ratio of 1:1. For every euro Shannon plc owes in the short term it has €1.07 available in liquid assets. This improvement indicates Shannon plc will have no difficulty in paying shareholders a reasonable dividend.",
      "marks": 7,
-     "page": 12
+     "page": 12,
+     "block": true
     },
     {
      "id": "r5",
-     "text": "Gearing The gearing has improved. It has gone from being highly geared in 2017 at 56% to being lowly geared in 2018 at 46%/85.18%. The firm is now financed more by equity than debt.",
+     "text": "Gearing The gearing has improved. It has gone from being highly geared in 2017 at 56% to being lowly geared in 2018 at 46%/85.18%. The firm is now financed more by equity than debt. Interest cover has improved from 4.3 times in 2017 to 7 times in 2018. This improving trend would please shareholders as it will make the payment of interest easier.",
      "marks": 7,
-     "page": 12
+     "page": 12,
+     "block": true
     },
     {
      "id": "r6",
-     "text": "Sector Short term prospects are encouraging as the company operates in the renewable energy industry which is a growing industry as more people are becoming environmentally aware e.g. households can receive grant aid for the insulation of solar panels. Long term prospects are even more encouraging as oil supplies are anticipated to be depleted in approximately forty five years. People are actively",
+     "text": "Prospects. Sector Short term prospects are encouraging as the company operates in the renewable energy industry which is a growing industry as more people are becoming environmentally aware e.g. households can receive grant aid for the insulation of solar panels. Long term prospects are even more encouraging as oil supplies are anticipated to be depleted in approximately forty five years. People are actively looking to employ renewable sources of energy.",
      "marks": 5,
-     "page": 13
+     "page": 13,
+     "block": true
     },
     {
      "id": "r7",
-     "text": "Market Value of Shares",
+     "text": "Market Value of Shares The share price has risen from €1.25 to €1.35 (10c/8%) since 2017 and this trend is likely to continue based on this year’s performance. This will please shareholders as it indicates stock market confidence in the company. Based on current earnings, the time it takes to recover its value is 9.6 years which is also an improvement from 2017 of 12.5 years. This means the share is becoming relatively less expensive to buy as it will take a shorter time period for a shareholder to recover his/her investment in one ordinary share.",
      "marks": 5,
-     "page": 13
+     "page": 13,
+     "block": true
     }
    ]
   },
   "acc-2019-hl-q5(c)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(c) (i) The current ratio is 1.29:1. This is below the ideal ratio of 2:1. The acid test ratio is 0.68:1. This is also below the ideal of 1:1. (ii) Gener8 Ltd is not liquid which is very serious, as a company that is not liquid may be forced into bankruptcy. Therefore Shannon plc will want to know can the company take any positive action to improve its liquidity position. The poor liquidity of Gen",
+     "text": "(i) The current ratio is 1.29:1. This is below the ideal ratio of 2:1. The acid test ratio is 0.68:1. This is also below the ideal of 1:1. (ii) Gener8 Ltd is not liquid which is very serious, as a company that is not liquid may be forced into bankruptcy. Therefore Shannon plc will want to know can the company take any positive action to improve its liquidity position. The poor liquidity of Gener8 Ltd could be a significant factor in whether Shannon plc decides to buy this company or not.",
      "marks": 10,
      "page": 13,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -38619,15 +38624,14 @@
    ]
   },
   "acc-2019-hl-q6(d)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(d) The club would like to build a new driving range at a cost of €350,000. Outline the options available to the club in funding this project with reference to the accounts. They could fund it as follows: Sales of investments €67,500 Bank balance €83,300 Total €150,800 Less levy (€60,000) Net available €90,800 1. Investments can be sold which would realise €67,500. 2. They have a very healthy bank",
+     "text": "They could fund it as follows: Sales of investments €67,500 Bank balance €83,300 Total €150,800 Less levy (€60,000) Net available €90,800 1. Investments can be sold which would realise €67,500. 2. They have a very healthy bank balance of €83,300 and would have no problem meeting interest repayment. They could fund this extension by borrowing the remainder of €259,200 without having to touch their levy reserve fund. A loan could be obtained as the club is a profitable concern with more than adequate security in the form of its clubhouse and course. 3. Based on the financial results for the year 2018, the club had a surplus of income of €65,180 when this is added to the depreciation of €18,450, a non‐cash item. It would indicate a cash inflow from operating activities in the region of €83,630. This shows that the club, based on existing performance is very capable of repaying a loan. They have also repaid a loan with interest of €20,900 and bought equipment of €15,000, and transferred €10,000 from their building society. 4. A sizeable part of their surplus, €34,900 of the income is coming from annual sponsorship, entrance fees and lottery funding. These are not guaranteed as a source of income.",
      "marks": 10,
      "page": 16,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -39206,15 +39210,14 @@
    ]
   },
   "acc-2019-hl-q8(e)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(e) (i) Service departments cannot recover costs because no production takes place in these departments. Service departments are secondary to production departments and as a result, service department costs must be transferred to production departments on an equitable basis e.g. machine hours. Overheads can only be recovered through production i.e. they are included as a cost of production. (ii) A",
+     "text": "(i) Service departments cannot recover costs because no production takes place in these departments. Service departments are secondary to production departments and as a result, service department costs must be transferred to production departments on an equitable basis e.g. machine hours. Overheads can only be recovered through production i.e. they are included as a cost of production. (ii) Allocation is where overhead costs can be specifically identified and charged to a particular department or cost centre. These overheads are allocated to that department. Apportionment is where overheads cannot be specifically identified but are shared or divided between departments using an appropriate basis of apportionment. Absorption is the method by which costs are charged to cost units/units of products in order to be recovered. An overhead absorption rate for each department can be calculated using a suitable basis such as rate per unit, per labour hour and per machine hour.",
      "marks": 12,
      "page": 24,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
