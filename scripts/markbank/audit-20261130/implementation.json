@@ -160,13 +160,20 @@
     {
       "id": "T3",
       "cardsInAuditScope": 612,
-      "disposition": "four_source_reviews; three_keyword_triggers_resolved; one_published_conflict_and_608_unreviewed_candidates_remain_open",
+      "disposition": "all_612_triggers_reviewed; 548_keyword_triggers_resolved; 63_existing_user_approved_inferences_retained; one_Japanese_published_conflict_open",
       "candidateScopeIsNotErrorCount": true,
-      "sourceReviewedCards": 4,
-      "triggersResolved": 3,
+      "sourceReviewedCards": 612,
+      "triggersResolved": 548,
       "publishedConflictOpen": 1,
-      "unreviewedCards": 608,
-      "separateSourceRepair": "Physics 2013 OL Q3(ii): published six-mark partial alternative restored."
+      "unreviewedCards": 0,
+      "separateSourceRepair": "Physics 2013 OL Q3(ii): published six-mark partial alternative restored.",
+      "evidenceMethods": "Four initial visual reviews; 219 complete original-PDF direction matches; 192 whole-question tariff/source-review reconciliations; 63 exact approved-proposal matches; 41 further visual Russian source reviews; 93 LCVP current/source-generated tariff matches with all twelve original-source validation scripts passed.",
+      "retainedApprovedInference": 63,
+      "existingSourceLimitationsRetained": [
+        "ru-2011-ol-ir1-i",
+        "ru-2016-hl-l4-2-ii",
+        "lcvp-2026-cl-c5d"
+      ]
     },
     {
       "id": "T4",
@@ -311,6 +318,23 @@
       "changedTypeScriptLint": "passed_no_warnings",
       "testTypecheck": "passed",
       "visualReview": "Original papers and marking schemes visually reviewed at the recorded pages. Six full loan-advice paragraphs retain their printed 6/6/6/6/6/5 prices. New agreed-frame answer-screen checks remain open."
+    },
+    "t3CompleteTriggerReview": {
+      "candidateIds": 612,
+      "keywordTriggersResolved": 548,
+      "explicitExistingApprovedInferencesRetained": 63,
+      "unresolvedJapanesePublishedConflict": 1,
+      "otherExistingNumericLimitsRetained": 3,
+      "lcvpSourceValidatorsPassed": 12,
+      "replay": "verify-t3-evidence.py passed for every frozen T3 ID, current snapshot, source hash and approved proposal hash",
+      "unchangedRuntimeSubjects": [
+        "geography",
+        "home-economics",
+        "russian",
+        "lcvp"
+      ],
+      "runtimeContentChanges": 0,
+      "validatorRepair": "Correct the stale 2024 LCVP concept expectation to the existing canonical brief-overview-role-activity identity."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",

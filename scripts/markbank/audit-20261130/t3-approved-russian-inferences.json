@@ -1,0 +1,1928 @@
+{
+  "scope": "Existing explicit user-approved exceptions only. These remain labelled as inferred, not printed SEC allocations. No new approval, no mark change and no claim that the source contradiction is corrected.",
+  "cards": [
+    {
+      "cardId": "ru-2017-ol-l1-1",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 5,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            12
+          ]
+        }
+      ],
+      "currentCardSha256": "df02fbeb9cf1c1cc07b0eeeddd38cc5f62c27fd38d1ae9a0cac8a5eac0a561dc"
+    },
+    {
+      "cardId": "ru-2017-ol-l1-2",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 5,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            12
+          ]
+        }
+      ],
+      "currentCardSha256": "920fbc0a21d6761556d0d77d28c4be26cc5c4dcafcdb375b4446bc5df23ffcbf"
+    },
+    {
+      "cardId": "ru-2017-ol-l1-3-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 5,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            12
+          ]
+        }
+      ],
+      "currentCardSha256": "d87de79e71937175074cec7c151536aabe76df519ea8fb8d6072056ba306621a"
+    },
+    {
+      "cardId": "ru-2017-ol-l1-3-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 5,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            12
+          ]
+        }
+      ],
+      "currentCardSha256": "e6a8a6be5b793189214322c1bc8e01d4772f4d8c500fdafe5838f963332a5fbb"
+    },
+    {
+      "cardId": "ru-2017-ol-l1-4",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 5,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            12
+          ]
+        }
+      ],
+      "currentCardSha256": "24074f7b660d2f668272b2e039b514641191d18282083fc3cb73ccdada5e810b"
+    },
+    {
+      "cardId": "ru-2017-ol-l2-1",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 10,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            12,
+            13
+          ]
+        }
+      ],
+      "currentCardSha256": "01752813c3deba3f4978844becd8e8af6bd2d7b9ed16e375c74a78d75b7e4e30"
+    },
+    {
+      "cardId": "ru-2017-ol-l2-2",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 5,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            12,
+            13
+          ]
+        }
+      ],
+      "currentCardSha256": "e16897713e034c0636d3f4145a1f10d56fa07964d0849f0eb06a7d3b65018fea"
+    },
+    {
+      "cardId": "ru-2017-ol-l2-3-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 5,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            12,
+            13
+          ]
+        }
+      ],
+      "currentCardSha256": "80caab4e5ab79bb76926960edf206e16fcfc75bb4bfce1328d8f8b3f9e4f37ef"
+    },
+    {
+      "cardId": "ru-2017-ol-l2-3-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 5,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            12,
+            13
+          ]
+        }
+      ],
+      "currentCardSha256": "859af76d9b9cb14f52907aa22e5218527f73ca7abbe344305df99fd067a6b12f"
+    },
+    {
+      "cardId": "ru-2017-ol-l3-1-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 5,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "currentCardSha256": "e82c1543d77359364eaf3bbf0afa93f6c64ddcdfab294618a82a917b620c7a4e"
+    },
+    {
+      "cardId": "ru-2017-ol-l3-1-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 5,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "currentCardSha256": "536053218aca1fb2484950158cbaa81c1339bf373ef09e6a5ce8e67b2045ceb3"
+    },
+    {
+      "cardId": "ru-2017-ol-l3-2",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 10,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "currentCardSha256": "eb119a3b5c0abb6876bc4442525fd545a8a9555c4f9cf85b62fa5d90515ea5e6"
+    },
+    {
+      "cardId": "ru-2017-ol-l3-3",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 5,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "currentCardSha256": "9186ad97ca08d91e43802cc65a7d74b01b914f388c11e683c93936cfd5c7e865"
+    },
+    {
+      "cardId": "ru-2017-ol-l4-1-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 5,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "currentCardSha256": "89d4e909bf62b0e3338758f6b3a49b094526024b62bd0a048c4319ea13c2a357"
+    },
+    {
+      "cardId": "ru-2017-ol-l4-1-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 5,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "currentCardSha256": "56bbbb9629bfb7d5455813d5f341e76404dd5b6890e28d9f378e6609b95d0876"
+    },
+    {
+      "cardId": "ru-2017-ol-l4-2",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 5,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "currentCardSha256": "fcd081070fd7036ccca10345ffb0d0dfd886deaccc994f5361c21ae7b8c56247"
+    },
+    {
+      "cardId": "ru-2017-ol-l4-3",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 5,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "currentCardSha256": "01c0efdbb8da512c4ad29df7a7c36e8a8d13579b95372a5981e0a4ae57de06a7"
+    },
+    {
+      "cardId": "ru-2017-ol-l4-4",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "approvedTotal": 5,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 5,
+      "currentMarkingGuideNoteSha256": "8e04b897403276f7a35bde7b13723c0f9cf2dde5b126b9444da0f428e388dd43",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC099GLPA00EV.pdf",
+          "sha256": "98fbb84beb3eb52c85dc18ccca198dfb964a2b7727444aa42634a041f3bcdd61",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC099GLP000EV.pdf",
+          "sha256": "27ccb0243cfcc6e793f3abfff15dab61fe0d7b2a575a624629770bf1d1fa447f",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "currentCardSha256": "808ac970b08594949d20cc4e9669554109adb29c9261831e8cec5da702cb4221"
+    },
+    {
+      "cardId": "ru-2019-hl-l1",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            14
+          ]
+        }
+      ],
+      "currentCardSha256": "590236061657719bb35a036f06e3e089752f791015bfd2526ebab5ea176d1762"
+    },
+    {
+      "cardId": "ru-2019-hl-l1-2-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 2,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            14
+          ]
+        }
+      ],
+      "currentCardSha256": "268a39d2318627ea7f74304f48de1a25bbfa98c4fbf0ded00ca6589aba6874be"
+    },
+    {
+      "cardId": "ru-2019-hl-l1-2-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 2,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            14
+          ]
+        }
+      ],
+      "currentCardSha256": "542da1d583dcaf2fa97632f23a5bd8618b96ee7965d83d81ad93b5b09e51ebe6"
+    },
+    {
+      "cardId": "ru-2019-hl-l1-3",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            14
+          ]
+        }
+      ],
+      "currentCardSha256": "11f37de454f949bedd5711b4b683e2dd11e0b83f3591ecdc02b77111da488854"
+    },
+    {
+      "cardId": "ru-2019-hl-l1-4",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            14
+          ]
+        }
+      ],
+      "currentCardSha256": "7a3735b2fc1d2f4a3a4f656b5ddfa710dd9e3ea9cdc06e8e260b2b767ba53b49"
+    },
+    {
+      "cardId": "ru-2019-hl-l1-5-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 2,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "e0737915df3cbf798a9a28754ade2b2192088cbe1fa19596cffb601a18d64805",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            14
+          ]
+        }
+      ],
+      "currentCardSha256": "999387ba1170458de04fca7ffbe7fdff4b8d8ff5c7ef96272f9d1b8101661922"
+    },
+    {
+      "cardId": "ru-2019-hl-l1-5-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 2,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            14
+          ]
+        }
+      ],
+      "currentCardSha256": "6224472bf99980af5a59a9588ccd04d83112fb1c2404e29561e2f2b81af33512"
+    },
+    {
+      "cardId": "ru-2019-hl-l2",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "0005f451422bb92a13e14d45e23e2d259379bbd34ca244e72f8240a1d24f2b5c",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            15
+          ]
+        }
+      ],
+      "currentCardSha256": "86d4d8f6578460e31750a5a6dadfd160d2f248333d06ba4103e9633307c9bc8b"
+    },
+    {
+      "cardId": "ru-2019-hl-l2-2-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            15
+          ]
+        }
+      ],
+      "currentCardSha256": "914a76149ecef25ea1386063fe66f9cf85da893ebc384e1bb44a0d1755b8fbca"
+    },
+    {
+      "cardId": "ru-2019-hl-l2-2-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 2,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            15
+          ]
+        }
+      ],
+      "currentCardSha256": "77ff884a5fe0440b5b77543c5f49a2ee0da4b8e6d81a3aa2c77f256cdb593cc6"
+    },
+    {
+      "cardId": "ru-2019-hl-l2-3-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            15
+          ]
+        }
+      ],
+      "currentCardSha256": "6e96247a97ef9e51cb1bd65120d028159e94e0a4e4252d1621a3c848b08bf156"
+    },
+    {
+      "cardId": "ru-2019-hl-l2-3-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 2,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            15
+          ]
+        }
+      ],
+      "currentCardSha256": "124b1a7a0e8e10d120fd1e572661b657d3bc57dd8e88e177837b2f4a1d571ac4"
+    },
+    {
+      "cardId": "ru-2019-hl-l2-4",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            15
+          ]
+        }
+      ],
+      "currentCardSha256": "c38c8a7c35b36474359163cd988f441970485a4ac1ddf3646a22545e1f567260"
+    },
+    {
+      "cardId": "ru-2019-hl-l3",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "currentCardSha256": "7511d6c1ff4bb9424c715f0ef95adc3bda316af0cee298281532a5907c3cbfb9"
+    },
+    {
+      "cardId": "ru-2019-hl-l3-1-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "currentCardSha256": "1c9e34573fe58bde09ccda13765201468b9e4286c9bfc5dc18ef963e3c414d79"
+    },
+    {
+      "cardId": "ru-2019-hl-l3-2-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "currentCardSha256": "fcfcc9b021ed35d1d3763ee9cd9dec601927a6eefa964e07315c52c01a739770"
+    },
+    {
+      "cardId": "ru-2019-hl-l3-2-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 2,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "currentCardSha256": "24f7bc2b41277d0ee8b24a7fa33f78d90c8c63489545679c2f413f1f2a8ca018"
+    },
+    {
+      "cardId": "ru-2019-hl-l3-3",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 6,
+      "requestedDetails": 3,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "currentCardSha256": "941ff165aa6482ed53d6a5e45c4f791315389b914ab3ee3c728b12a2bb56d615"
+    },
+    {
+      "cardId": "ru-2019-hl-l4",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            17
+          ]
+        }
+      ],
+      "currentCardSha256": "53b337eac1b9c19345ed0b377f4ae4795ffa2000742631d5ba368ce205fc08f5"
+    },
+    {
+      "cardId": "ru-2019-hl-l4-1-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "5d14f19525de40d23294cb3f8380a7e8d9459e3f6e82a6849f2bb6a26bfc8405",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            17
+          ]
+        }
+      ],
+      "currentCardSha256": "22bbf1d3bbd4be83a8ec3cba840277b43f00538a18a4edfc6d4742a65afb78fa"
+    },
+    {
+      "cardId": "ru-2019-hl-l4-2-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 2,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            17
+          ]
+        }
+      ],
+      "currentCardSha256": "0e5b9c7707570adc3bfa6a0d723331e93ab3d3ecac23713c34a953231c4458e2"
+    },
+    {
+      "cardId": "ru-2019-hl-l4-2-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            17
+          ]
+        }
+      ],
+      "currentCardSha256": "35e7d85a7d60b9c3e5cd0393c7f3779d198cf463da9ec38dd79c821998c67832"
+    },
+    {
+      "cardId": "ru-2019-hl-l4-3-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            17
+          ]
+        }
+      ],
+      "currentCardSha256": "f4f52f5b7fdb635b096604810621014c07b64bcd3cefa84267f4b6c737454be0"
+    },
+    {
+      "cardId": "ru-2019-hl-l4-3-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 2,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "d59e5f0dafabdf9ce925abd15a5c24d8eb7c9b35bb52953b7330e9016e00e1b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2019/LC099ALPA00BV.pdf",
+          "sha256": "b2353a68203d0fd57e2e1d1f78ece5b024db3f251308502c599100b990e2662e",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2019/LC099ALP000EV.pdf",
+          "sha256": "ea686213de8d50b2b3d44fbb18b9d95226b181d01602e6540f09331f74eb5216",
+          "pages": [
+            17
+          ]
+        }
+      ],
+      "currentCardSha256": "a9682026a6389dea26222a5b25d030eb46ae09fd47e1975ba73a9af8011af15f"
+    },
+    {
+      "cardId": "ru-2020-hl-l1",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            17
+          ]
+        }
+      ],
+      "currentCardSha256": "53f29b1e1ab5730b19e89486e4f8502d75bb6f201e768d5e2a0a95f7ee367faf"
+    },
+    {
+      "cardId": "ru-2020-hl-l1-3",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            17
+          ]
+        }
+      ],
+      "currentCardSha256": "74bb78dbeca6a041eb5b06e2ae0dba7ab47844b88385e7a26f2f17c27b7fbf9a"
+    },
+    {
+      "cardId": "ru-2020-hl-l1-4",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            17
+          ]
+        }
+      ],
+      "currentCardSha256": "a26a1fb38039897f73dd9287866b815e8df2f661e8c267eb673433cd458767d0"
+    },
+    {
+      "cardId": "ru-2020-hl-l1-5-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            17
+          ]
+        }
+      ],
+      "currentCardSha256": "eecb8f83513ab63dd4f60c1627fc16808c47f570f0fc63ef40c960bdaba07349"
+    },
+    {
+      "cardId": "ru-2020-hl-l1-5-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 2,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            17
+          ]
+        }
+      ],
+      "currentCardSha256": "7f2a64cb7b6e05eb2fe5b136a1201f09871e31c6ae45861cbc251dda0bb370cb"
+    },
+    {
+      "cardId": "ru-2020-hl-l2",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "7384b0028b31350107a54c728d08e9168c9ae7e67ebb7bd6017c12de8def8beb",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            18
+          ]
+        }
+      ],
+      "currentCardSha256": "1891a570067d1d5b9d84151ae043c185fb2a09346bab9ba792e0a9b3f2f82f7b"
+    },
+    {
+      "cardId": "ru-2020-hl-l2-2-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 2,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            18
+          ]
+        }
+      ],
+      "currentCardSha256": "7db70bc859e590db4df75b90d32ecdd211549793412e5b665221276e9da50fcc"
+    },
+    {
+      "cardId": "ru-2020-hl-l2-2-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            18
+          ]
+        }
+      ],
+      "currentCardSha256": "922a2673e48dd7435e980b26d3e3e02674415a820e58db16ddf17f5c4299be54"
+    },
+    {
+      "cardId": "ru-2020-hl-l2-3",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "0e4f9522c8aa69aad2e436ef2f5cc58b0e4e0f4b423e53c289e7dd7af20e6036",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            18
+          ]
+        }
+      ],
+      "currentCardSha256": "5767fbe4ac11a52915387f76067089db9704990c9f4f82504dfd75f0d2894b3b"
+    },
+    {
+      "cardId": "ru-2020-hl-l2-4",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            18
+          ]
+        }
+      ],
+      "currentCardSha256": "3bd7742da782c420062239b48e60386c330136d27c4dc0068c7e8bdf65a46346"
+    },
+    {
+      "cardId": "ru-2020-hl-l2-5",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 2,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            18
+          ]
+        }
+      ],
+      "currentCardSha256": "f2eea4e1a625e8c327644c4887ea06009278fab1b0aee19e9268f59849b02892"
+    },
+    {
+      "cardId": "ru-2020-hl-l3",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            19
+          ]
+        }
+      ],
+      "currentCardSha256": "92c70fb15a374fae0c6c0ba1cf5786a87f5cc22c01f8d241254188077361a5f6"
+    },
+    {
+      "cardId": "ru-2020-hl-l3-2-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            19
+          ]
+        }
+      ],
+      "currentCardSha256": "56c54d326b10c617c1c97ba78408e4551d8ec77f40c8326793b20c88e830f358"
+    },
+    {
+      "cardId": "ru-2020-hl-l3-2-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            19
+          ]
+        }
+      ],
+      "currentCardSha256": "6a464d906726abb4a372c2cf8f545fa422a413967ebe2a105bdf4e7738df881c"
+    },
+    {
+      "cardId": "ru-2020-hl-l3-3-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            19
+          ]
+        }
+      ],
+      "currentCardSha256": "f474f68adafd99f20d9861263fd0ce94ebd007887a52a14cd41d2a943d733acc"
+    },
+    {
+      "cardId": "ru-2020-hl-l3-3-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            19
+          ]
+        }
+      ],
+      "currentCardSha256": "3dd65250d260d4f1d1f080c5c7207c2f03f2f04b06bd697f708467bc374ceedd"
+    },
+    {
+      "cardId": "ru-2020-hl-l4",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 6,
+      "requestedDetails": 3,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            20
+          ]
+        }
+      ],
+      "currentCardSha256": "a6756e51d495548b5fe6d877d0e4baf1f39e5eabed12fb18129d32fb46536b0f"
+    },
+    {
+      "cardId": "ru-2020-hl-l4-1-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            20
+          ]
+        }
+      ],
+      "currentCardSha256": "06112b9f7554928afea5a02e40558921eed8fd922e8248fff10c619e01a94afd"
+    },
+    {
+      "cardId": "ru-2020-hl-l4-2",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            20
+          ]
+        }
+      ],
+      "currentCardSha256": "8d2dfb89d8ae717ad80fcaa8d847fa57cb87812705db9e73646e7cdd8e47b5e0"
+    },
+    {
+      "cardId": "ru-2020-hl-l4-3-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 4,
+      "requestedDetails": 2,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            20
+          ]
+        }
+      ],
+      "currentCardSha256": "d7ea1d4898ce7f0d21de455c2aba9e73663f12c472f306a50b9d3421262308f8"
+    },
+    {
+      "cardId": "ru-2020-hl-l4-3-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "retained_explicit_user_approved_inference",
+      "finding": "The inferred allocation is real and explicitly approved by Alex on 18 November. The current task total and response quota match the approved proposal. The visible note continues to distinguish the inferred price from the printed source and preserves explicit partial/zero guidance. Retain the approved exception; do not silently relabel it as a published per-detail price.",
+      "approvalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "approvedTotal": 2,
+      "requestedDetails": 1,
+      "inferredMarksPerDetail": 2,
+      "currentMarkingGuideNoteSha256": "de79411ade4fd298fc19ef840bf993b10f898512e29db78520095f5266db2325",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2020/LC099ALPA00BV.pdf",
+          "sha256": "d9394291088173c4590d88db20bb6c5380dec243a2c50cebc37ea12c4d53e3a8",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            20
+          ]
+        }
+      ],
+      "currentCardSha256": "4fd08f2b790b7c85438e14d81ab06389ee399cb588a21bba6a05d3498c56820c"
+    }
+  ],
+  "approvals": [
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-approval.json",
+      "sha256": "5cfb239cc46d2b92d4162b41df077f980e45b6f54ebe12134bc787ce21d9a6fa",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2017-ol-sec-20261118/listening-allocation-proposal.json",
+      "proposalSha256": "9b004a30a38234a8e18643a559cbc8da4c9cee75147c516acdd6aea849cd955a",
+      "approvedAt": "2026-11-18T22:29:31.809381+00:00",
+      "approvedBy": "Alex",
+      "scope": "18 Russian 2017 Ordinary listening cards: infer five marks per requested detail from the four section totals of25; retain the explicitly printed three-mark answers and show the conflicting source figures. No live ID or conceptId changes."
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-approval.json",
+      "sha256": "d13ae650ace95476b1fe4a22ae3338b89bbac8979ad47d9a7a0661946fea71cc",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2019-hl-sec-20261118/allocation-proposal.json",
+      "proposalSha256": "5f935d064e796fb22cedeb254068d786466ed549ec39d0f8ea03a26861b80d3c",
+      "approvedAt": "2026-11-18T22:54:00.467012+00:00",
+      "approvedBy": "Alex",
+      "scope": "Russian2019/2020 Higher:46 listening asks with the review’s inferred allocations and all explicit partial/zero marks retained; two short essays interpret1/2 as one or two. Preserve original source wording and existing essay IDs/concept IDs."
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-approval.json",
+      "sha256": "d13ae650ace95476b1fe4a22ae3338b89bbac8979ad47d9a7a0661946fea71cc",
+      "proposalPath": "scripts/markbank/authoring/reviews/russian-2020-hl-sec-20261118/allocation-proposal.json",
+      "proposalSha256": "5f935d064e796fb22cedeb254068d786466ed549ec39d0f8ea03a26861b80d3c",
+      "approvedAt": "2026-11-18T22:54:00.467012+00:00",
+      "approvedBy": "Alex",
+      "scope": "Russian2019/2020 Higher:46 listening asks with the review’s inferred allocations and all explicit partial/zero marks retained; two short essays interpret1/2 as one or two. Preserve original source wording and existing essay IDs/concept IDs."
+    }
+  ]
+}
