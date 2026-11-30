@@ -122,4 +122,12 @@ At the eight-paper checkpoint, measurement was **354 asks from eight of 33 avail
 
 2022 Higher adds 99 asks across 88 printed parts. All forty 50-mark question groups and all 88 printed-part marks/pages check against the manually saved ledger. The eight fixed-response splits, the shared potter-related cap and the fifteen/twenty-mark frieze conflict are documented in `2022-hl/`. The review-only integrity helper now supports explicit topic/question total checks; all eight previous reading ledgers are byte-identical.
 
-Current measurement: **453 asks from nine of 33 available papers**, zero new cards, **24 unread**. All 27 complete-reading source PDF hashes and both paper structures’ mark-total checks pass. Next: 2022 Ordinary. All 99 listed source PDFs remain local.
+At that checkpoint: **453 asks from nine of 33 available papers**, zero new cards, **24 unread**. All 27 complete-reading source PDF hashes and both paper structures’ mark-total checks passed.
+
+## 2022 Ordinary source reading
+
+`2022-ol/` records 115 independently counted asks across 110 printed parts. The unchanged reader finds all 110 parts with matching totals/pages; five fixed-response boundaries add five asks. Keep the explicit independent-review notes for those boundaries, the Propertius request/recipient task and Plato class lists. The Oedipus/Jocasta pair shares fifteen with the printed 8+7 left unassigned to either named person. The review-only helper counts that shared group once. No earlier reading ledger changes.
+
+The source’s Pharsalus components total nineteen beside twenty, and its music answer gives 10+10 followed by ten while the paper prints twenty. Both conflicts are retained. The scheme references an appendix which is absent from the provided PDF. Source page renders and full text are pushed; no card or shared reader changes.
+
+Current measurement: **568 asks from ten of 33 available papers**, **zero new cards**, **23 unread**. All thirty complete-reading source PDF hashes, source addresses, count differences and question totals pass. All 99 listed source PDFs are local. Next: 2021 Higher, then Ordinary and the remaining papers before authoring. Current archive verification, independent second review and Russian/LCVP release/shared repairs remain.

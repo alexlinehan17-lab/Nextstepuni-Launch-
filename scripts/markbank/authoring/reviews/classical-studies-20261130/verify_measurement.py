@@ -51,6 +51,17 @@ def main():
         if "markTotalChecks" in ledger:
             # Older papers use topic/question addresses, not the new course's
             # Section A. Check each source-recorded question total separately.
+            shared_groups = {g["id"]: g for g in ledger.get("sharedMarkingGroups", [])}
+            assert len(shared_groups) == len(ledger.get("sharedMarkingGroups", []))
+            for group_id, shared in shared_groups.items():
+                members = [a for a in asks if a.get("sharedMarkingGroup") == group_id]
+                assert len(members) >= 2
+                assert {a["address"] for a in members} == set(shared["addresses"])
+                assert all(a["marks"] is None for a in members)
+                assert all((a["topic"], a["question"]) == (shared["topic"], shared["question"]) for a in members)
+                if "unassignedPointMarks" in shared:
+                    assert sum(shared["unassignedPointMarks"]) == shared["totalMarks"]
+            assert all(a.get("sharedMarkingGroup") in shared_groups for a in asks if a["marks"] is None)
             checked = set()
             for check in ledger["markTotalChecks"]:
                 group = (check["topic"], check["question"])
@@ -58,7 +69,10 @@ def main():
                 checked.add(group)
                 group_asks = [ask for ask in asks if (ask["topic"], ask["question"]) == group]
                 assert group_asks
-                assert sum(ask["marks"] for ask in group_asks) == check["expectedMarks"]
+                assigned = sum(a["marks"] for a in group_asks if a["marks"] is not None)
+                shared_ids = {a["sharedMarkingGroup"] for a in group_asks if a["marks"] is None}
+                shared_total = sum(shared_groups[group_id]["totalMarks"] for group_id in shared_ids)
+                assert assigned + shared_total == check["expectedMarks"]
             assert checked == {(ask["topic"], ask["question"]) for ask in asks}
         else:
             assert int(ledger["sitting"][:4]) >= 2023
