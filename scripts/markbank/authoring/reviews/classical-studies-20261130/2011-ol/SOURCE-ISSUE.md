@@ -113,3 +113,21 @@ in `stikleaf-recovery-check-20261130.json`; no byte-identity claim is made for
 that mirror. The direct HTML request returned 403 and was stopped. The
 mirror's missing 2020 Ordinary/deferred entries do not establish the SEC's
 publication position. The actual scheme remains unresolved.
+
+## Authenticated Studyclix check
+
+Native Chrome reached Alex's existing logged-in Studyclix session. The 2011
+Ordinary archive has only an exam-paper attachment: sixteen pages combining
+the actual eight-page question paper and eight-page Paper X. There is no
+marking-scheme link. Its World of Heroes entry for 2011 Question 6 explicitly
+says “No marking scheme currently available”. The Higher scheme attachment
+is byte-identical to the twenty-page Higher scheme already read; it is not
+a recovered Ordinary scheme. URLs, UI observations and the matching hash are
+retained in `studyclix-authenticated-check-20261130.json`.
+
+This supersedes the earlier inability to access the logged-in Studyclix
+listing, but not the missing-source conclusion. These third-party findings
+do not establish SEC nonpublication. The 2011 Ordinary count remains unset
+and no ask reader or authoring has run. The later browser inspection was
+stopped by automatic approval review because the current browser URL was
+not allowed; no bypass or further browser action was attempted.
