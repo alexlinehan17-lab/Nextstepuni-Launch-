@@ -603,3 +603,11 @@ scheme is a question paper. Actual scheme recovery, current official archive
 verification, independent review, whole-subject reconciliation, card authoring,
 Atlas coverage and coordinator release remain. The saved listing still cannot
 establish nonpublication of 2020 Ordinary or deferred sittings.
+
+The later `2011-ol/paper-only-reading.json` completes that paper's visual and
+illustration sweep: 91 printed parts, three any-two pools, all eleven content
+images retained. This does not add a completed reading or scheme-supported
+ask count. Further public-source attempts are recorded in
+`additional-recovery-checks-20261130.json`; Studyclix's frontend endpoint
+requires authentication (HTTP 401) and the logged-in browser host is unavailable.
+No actual scheme or current official nonpublication evidence was recovered.

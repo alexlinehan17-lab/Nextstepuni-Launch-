@@ -1,9 +1,10 @@
 # 2011 Ordinary: the nominal scheme is a question paper
 
 Checked 30 November 2026. **This sitting remains unread for completion/counting
-purposes. No independent ask ledger or existing-reader comparison has been
-made.** The full paper, illustration text and nominal scheme text were read,
-but the figure sweep and the actual marking-scheme reading remain incomplete.
+purposes. No scheme-supported ask ledger or existing-reader comparison has
+been made.** The full paper, illustration text and nominal scheme text were
+read. The subsequent paper/figure sweep is complete and recorded below; the
+actual marking-scheme reading remains incomplete.
 
 The saved archive points its scheme entry to
 `paper-trail-corpus/markingschemes/2011/LC008GLP000EV.pdf`. Its eight pages
@@ -55,8 +56,52 @@ R4 still requires a current official archive check. The earlier request to
 accept the archive's terms remains unanswered; the terms were not accepted,
 and no scripted SEC requests were made during these recovery attempts.
 
-Keep this source issue open while reading 2010 Higher and Ordinary. Recover
+The 2010 Higher and Ordinary readings are now complete. Recover
 and verify the actual scheme (including year, level and question matching),
 or establish the official publication position under R4, before finalising
 2011 Ordinary's count and scoring treatment. Do not silently exclude its
 questions or copy the misleading file into answer guidance.
+
+## Subsequent paper and illustration sweep
+
+`paper-only-reading.json` records the completed paper/figure inspection, with
+eleven retained images in `paper-only-images/`. The paper has 91 printed parts
+across forty fifty-mark questions; candidates answer six questions from four
+topics spanning the three groups for 300 marks. This is a paper-only count,
+not an ask count, and contributes nothing to `measurement-progress.json`.
+The two blank question pages and three blank Paper X pages are inspected in
+the overviews. No ask reader was run.
+
+The three any-two-of-three pools are T1(ii), T2(iii) and T4(i). The paper's
+compound requests, including Cicero's exile duration/end, Drusus/Germanicus,
+favourable/unfavourable Augustus views, Glauce/Creon deaths, oracle/prevention
+and temple identity/location, await the actual scheme's boundary evidence.
+No equal or unequal component marks have been invented. T10(i)(b) is the
+thirty-mark exterior description and (c) the five-mark interior feature in
+the actual paper, as already documented above.
+
+Paper X A is the nude female statue with drapery/vessel; B the pedimental
+sculpture from the named Temple of Artemis; C the small building; D the
+wounded reclining figure; E the temple exterior; F the named Basilica Nova
+interior reconstruction; G the emperor with Herculean attributes; and H the
+Pompeian wall painting. Preserve full images and named source context; avoid
+inserting identification answers into prompts. The actual scheme must still
+be matched against these figures, especially E and the paper variant.
+
+## Further recovery checks
+
+`additional-recovery-checks-20261130.json` records the next attempts. The
+leaving-cert-grinds.com public page and Safari UI list a 158 KB scheme, but
+the download control produced no file before a native-window error. The
+owned source tab was closed and the pre-existing audit tab restored. The
+theleavingcert.com index links back to examinations.ie; that link was not
+followed while the terms confirmation remains pending. The StikLeaf Ordinary
+page was unavailable through the web tool.
+
+Studyclix's public papers page contains no PDF URL. Its publicly shipped
+frontend code identifies the paper-list endpoint; an unauthenticated request
+for the Ordinary subject returned HTTP 401. No authentication data was read,
+no alternate backend was tried and no bypass was attempted. The browser
+access host remains unavailable, so Alex's logged-in session has not yielded
+the scheme. These checks do not prove nonpublication. The cumulative total
+remains 32 complete readings / 2,750 asks, with this saved-paper reading open.

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:20:29.583268+00:00",
+  "updatedAt": "2026-11-30T20:27:48.516887+00:00",
   "goalStatus": "Active: confirmed by get_goal after Alex resumed on 30 November 2026.",
   "subject": {
     "branch": "codex/classical-studies-20261130",
@@ -284,7 +284,9 @@
         "level": "ol",
         "asks": 101,
         "record": "2010-ol/reading.json",
-        "commit": "This sitting commit; exact pushed head recorded in plans checkpoint after push."
+        "commit": "This sitting commit; exact pushed head recorded in plans checkpoint after push.",
+        "head": "ba54bde5b3ec091047cbca2929906c3434e58aa1",
+        "pushed": true
       }
     ],
     "newCards": 0,
@@ -295,11 +297,11 @@
     "questionPapersLocal": 33,
     "missingIllustrations": 0,
     "next": "Recover 2011 Ordinary actual scheme and complete its reading; thirty-two complete first readings / 2750 asks, one incomplete among saved papers. Current archive checks for 2020 Ordinary/deferred sittings and sparse scheme guidance, independent review and whole-subject reconciliation precede authoring. No absence-of-scheme claim.",
-    "head": "ef5cfe6d202acf51e69052d600adc628135acce8",
+    "head": "ba54bde5b3ec091047cbca2929906c3434e58aa1",
     "asksCountedSoFar": 2750,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
-    "prHeadAtRecord": "ef5cfe6d202acf51e69052d600adc628135acce8",
+    "prHeadAtRecord": "ba54bde5b3ec091047cbca2929906c3434e58aa1",
     "papersStillUnread": 1,
     "hostedSourceRecovery": "hosted-source-recovery.json",
     "nominalSchemesLocal": 33,
@@ -307,10 +309,12 @@
       {
         "sitting": "2011-ol",
         "record": "2011-ol/SOURCE-ISSUE.md",
-        "status": "Actual scheme unresolved; no ask count or completion claim."
+        "status": "Actual scheme unresolved. Paper and illustrations fully inspected; 91 printed parts only, no scheme-supported ask count or reader run."
       }
     ],
-    "sourceIssueHead": "6792fc66d1843130846192cad76550343e165189"
+    "sourceIssueHead": "6792fc66d1843130846192cad76550343e165189",
+    "paperOnlyIncompleteReading": "2011-ol/paper-only-reading.json",
+    "additionalRecoveryChecks": "2011-ol/additional-recovery-checks-20261130.json"
   },
   "applicationDataChanged": false,
   "sourceOnly": true,
