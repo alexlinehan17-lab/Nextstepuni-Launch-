@@ -1,0 +1,55 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 37,
+  "readerUniqueKeys": 37,
+  "independentAsks": 39,
+  "difference": 2,
+  "changes": [
+    {
+      "address": "Q1(a)",
+      "delta": -1,
+      "paperPage": 3,
+      "schemePage": 6,
+      "reason": "One printed choice between two matching tables; retain both tables."
+    },
+    {
+      "address": "Q3(a)",
+      "delta": 2,
+      "paperPage": 5,
+      "illustrationPage": 2,
+      "schemePage": 7,
+      "reason": "Three fixed numbered targets, separately marked one each; retain full diagram/key for every target."
+    },
+    {
+      "address": "Q4(a)",
+      "delta": 3,
+      "paperPage": 6,
+      "schemePage": 7,
+      "reason": "Four distinct fixed facts: each temple name 1 and each patron 2."
+    },
+    {
+      "address": "Q11(b)",
+      "delta": -2,
+      "paperPage": 15,
+      "schemePage": 13,
+      "reason": "One printed power/leadership choice retaining all three prompts."
+    }
+  ],
+  "pageFaults": [
+    "Q10(b) is tagged 12 but printed on 13.",
+    "Q11(b) is tagged 14 but printed on 15."
+  ],
+  "textFaults": [
+    "Optional answer-space instructions are appended to Q11(b)(iii) and Q16(b)."
+  ],
+  "printedDiscrepancies": [
+    {
+      "address": "Q7(a)",
+      "paperPage": 9,
+      "schemePage": 9,
+      "reason": "Paper says three deities and god/goddess; scheme refers to each goddess and prints no actual names or identifying details."
+    }
+  ],
+  "sharedReaderChanged": false
+}

@@ -59,3 +59,13 @@ source-evidence pull request.
 `first-four-integrity.json` verifies all 12 source PDF hashes, the extracted
 page sequences, unique source addresses, the exact reader-count bridges and
 Section A totals. It does not prove authoring, Atlas coverage or live status.
+
+## Further source reading
+
+2024 Higher is read: 39 asks versus 37 reader rows. The three fixed numbered
+architectural targets and four temple/patron facts have separate printed
+marks; the two matching-table alternatives and three leadership prompts
+remain choices. Full source evidence and the exact count difference are in
+`2024-hl/`. Q14/Q16 each share 80 marks between two printed parts without
+an allocation. This brings measurement to five of 33 papers, 193 asks,
+zero new cards, with 28 papers still unread. Next: 2024 Ordinary.
