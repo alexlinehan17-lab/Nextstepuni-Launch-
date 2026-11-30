@@ -20375,7 +20375,7 @@
         }
       ],
       "taskFocus": null,
-      "allocationNote": "The SEC scheme allocates 6 marks to this task.",
+      "allocationNote": "The SEC scheme allocates 6 marks to this task. Its example under “Compensating errors” uses one wrong amount (€55 instead of €550) on both sides. This conflicts with the distinction from original-entry errors; the original wording is retained.",
       "reviewedAt": "2026-10-07"
     },
     {

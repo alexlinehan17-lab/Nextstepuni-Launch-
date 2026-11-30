@@ -782,6 +782,108 @@
       "observation": "Keep the full return comparison and profitability interpretation, remove the printed page number incorrectly included as answer text, and remove the false inferred flag. The printed allocation is ten for the whole comment.",
       "totalMarks": 10,
       "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2016-hl-q2(c)",
+      "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+      "sourceSha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+      "paperSource": "paper-trail-corpus/exampapers/2016/LC032ALP000EV.pdf",
+      "paperSha256": "8ed92e94b26717cff0adce4c270362b3e3e8eed9fe80c3cc1b83b093a147fff7",
+      "paperPages": [
+        3
+      ],
+      "reviewedPages": [
+        6
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four purposes and both limitations of control accounts. The paper requests two reasons and one limitation; eight marks price the whole response without individual prices.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2016-hl-q3(c)",
+      "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+      "sourceSha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+      "paperSource": "paper-trail-corpus/exampapers/2016/LC032ALP000EV.pdf",
+      "paperSha256": "8ed92e94b26717cff0adce4c270362b3e3e8eed9fe80c3cc1b83b093a147fff7",
+      "paperPages": [
+        4
+      ],
+      "reviewedPages": [
+        8
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete levy and life-membership definitions and their accounting treatment. Stop before Workings. Eight marks price the whole response; remove the false inferred flag.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2016-hl-q4(b)",
+      "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+      "sourceSha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+      "paperSource": "paper-trail-corpus/exampapers/2016/LC032ALP000EV.pdf",
+      "paperSha256": "8ed92e94b26717cff0adce4c270362b3e3e8eed9fe80c3cc1b83b093a147fff7",
+      "paperPages": [
+        5
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Keep the full record-keeping advice through ascertaining profit. Remove the page footer and all next-page goodwill workings incorrectly included in the answer. The allocation remains eight for the complete advice.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2016-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+      "sourceSha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+      "paperSource": "paper-trail-corpus/exampapers/2016/LC032ALP000EV.pdf",
+      "paperSha256": "8ed92e94b26717cff0adce4c270362b3e3e8eed9fe80c3cc1b83b093a147fff7",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        12
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full definition, four low-gearing benefits and four possible reductions through conversion of long-term debt to ordinary shares. Fifteen marks price the whole task; the paper requests two reductions and no separate item tariffs are printed.",
+      "totalMarks": 15,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2016-hl-q6(e)",
+      "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+      "sourceSha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+      "paperSource": "paper-trail-corpus/exampapers/2016/LC032ALP000EV.pdf",
+      "paperSha256": "8ed92e94b26717cff0adce4c270362b3e3e8eed9fe80c3cc1b83b093a147fff7",
+      "paperPages": [
+        7
+      ],
+      "reviewedPages": [
+        14
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore both complete definitions and printed examples through the T. Long posting. Retain the source wording but disclose its conflicting compensating-error example in the allocation note. Six marks price the whole explanation; remove the false inferred flag.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2016-hl-q7(b)",
+      "source": "paper-trail-corpus/markingschemes/2016/LC032ALP000EV.pdf",
+      "sourceSha256": "d41d629cfdb0997478995591872687f888c184d67736cae5c9fa14e13691a681",
+      "paperSource": "paper-trail-corpus/exampapers/2016/LC032ALP000EV.pdf",
+      "paperSha256": "8ed92e94b26717cff0adce4c270362b3e3e8eed9fe80c3cc1b83b093a147fff7",
+      "paperPages": [
+        8
+      ],
+      "reviewedPages": [
+        17
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all five reasons and the complete European Union/directives explanation through the fourth-directive example. Twelve marks price the whole response with no subpart prices; remove the false inferred flag.",
+      "totalMarks": 12,
+      "disposition": "retain-original-source-with-manual-task-marks"
     }
   ]
 }

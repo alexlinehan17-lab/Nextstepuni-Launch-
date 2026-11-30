@@ -555,6 +555,9 @@ for item in json.load(open('scripts/markbank/audit-20261130/accounting-confirmed
     ):
         raise ValueError(f'{cid}: invalid confirmed row')
     if item.get('kind') in {'wrong-task-row-reconstruction', 'complete-priced-blocks', 'complete-source-block'}:
+        note_correction=item.get('allocationNoteCorrection')
+        if note_correction and c['allocationNote']!=note_correction['after']:
+            raise ValueError(f'{cid}: reviewed source-discrepancy disclosure changed')
         deferred=c['paperFileid'].endswith('-deferred.pdf')
         paper_dir='deferredexams' if deferred else 'exampapers'
         paper_id=c['paperFileid'].replace('-deferred.pdf', '.pdf')

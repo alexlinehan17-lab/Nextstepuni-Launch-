@@ -109,6 +109,39 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
   });
 
+  it('restores all 2016 Higher explanations at their whole-task boundaries', () => {
+    const cases = [
+      ['2(c)', 'Limitations of control accounts', 'errors of original entry.', 8],
+      ['3(c)', 'Life Membership', 'income over a stated number of years.', 8],
+      ['4(b)', 'a detailed cash book and general ledger', 'net worth to ascertain profit.', 8],
+      ['5(c)', 'Benefits of low gearing', 'Convert long-term debt to ordinary shares.', 15],
+      ['6(e)', 'Errors of original entry:', 'to Long’s account.', 6],
+      ['7(b)', 'Good regulation makes fraud less likely', 'An example would be the fourth directive.', 12],
+    ] as const;
+    for (const [part, middle, end, marks] of cases) {
+      const card = byId(`acc-2016-hl-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows).toHaveLength(1);
+      expect(card.rubric.rows![0].text).toContain(middle);
+      expect(card.rubric.rows![0].text.endsWith(end)).toBe(true);
+      expect(card.rubric.rows![0].text).not.toContain('Workings');
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(card.rubric.rows![0].marks).toBe(marks);
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    }
+    expect(byId('acc-2016-hl-q4(b)').rubric.rows![0].text).not.toContain('Goodwill');
+  });
+
+  it('discloses the inconsistent 2016 error example alongside the unchanged original source', () => {
+    const card = byId('acc-2016-hl-q6(e)');
+    expect(card.rubric.rows![0].text).toContain('a cash payment of €550');
+    expect(card.rubric.rows![0].text).toContain('repairs entered as €55');
+    expect(card.rubric.allocationNote).toContain('This conflicts with the distinction from original-entry errors');
+    render(<AccountingAssessment card={card} score={0} onScore={vi.fn()} onClaim={vi.fn()} />);
+    expect(screen.getByText(/Its example under “Compensating errors” uses one wrong amount/)).toBeInTheDocument();
+    expect(screen.getByRole('spinbutton', { name: 'Your marks out of 6' })).toHaveAttribute('max', '6');
+  });
+
   it('restores all four 2015 interpretation calculations under the one published forty-mark award', () => {
     const card = byId('acc-2015-ol-q5(a)');
     expect(card.rubric.sourceOnlyAssessment).toBe(true);
