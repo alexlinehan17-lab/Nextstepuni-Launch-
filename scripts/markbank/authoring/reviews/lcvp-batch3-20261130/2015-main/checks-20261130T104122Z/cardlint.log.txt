@@ -1,0 +1,2 @@
+read 667 cards: lcvp 667
+clean

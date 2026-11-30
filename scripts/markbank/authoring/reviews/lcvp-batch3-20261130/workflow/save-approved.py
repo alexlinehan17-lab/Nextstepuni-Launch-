@@ -1,0 +1,36 @@
+"""Commit one fully checked, approved correction sitting."""
+from pathlib import Path
+import json,shutil,subprocess,sys
+root=Path.cwd();year=int(sys.argv[1]);assert year in [2015,2016]
+git=lambda *a:subprocess.check_output(['git',*a],text=True).strip()
+assert git('branch','--show-current')=='codex/lcvp-batch3-20261130'
+folder=root/f'scripts/markbank/authoring/reviews/lcvp-batch3-20261130/{year}-main'
+check=json.loads((folder/'latest-check.json').read_text());head=git('rev-parse','HEAD')
+assert check['base']==head and check['year']==year
+assert check['coveredAsks']==check['sourceAsks']=={2015:47,2016:44}[year] and check['sourceAskOpen']==0
+assert check['allExistingIdsConceptsPreserved'] and check['approvedGroupTotalMarksPreserved'] and check['otherSubjectFilesByteIdentical']
+patch=json.loads((folder/'patch.json').read_text());changes={c['id']:c for c in patch['after']}
+before=json.loads(git('show',head+':scripts/markbank/authored/lcvp.json'))
+after=json.loads((root/'scripts/markbank/authored/lcvp.json').read_text());by={c['id']:c for c in after}
+assert all(by[c['id']]==changes.get(c['id'],c) for c in before)
+assert all(by[cid]==c for cid,c in changes.items()) and len(after)-len(before)==check['newCards']
+bf=json.loads(git('show',head+':scripts/atlas-model/filings/lcvp.json'))['asks'];af=json.loads((root/'scripts/atlas-model/filings/lcvp.json').read_text())['asks']
+assert all(af[cid]==v for cid,v in bf.items() if cid not in changes)
+(folder/'README.md').write_text(f'''Link Modules {year}: all {check['coveredAsks']}/{check['sourceAsks']} independently counted asks are covered after the exact approved corrections. This sitting adds {check['newCards']} cards and corrects {check['retainedCorrections']} existing cards. Every existing ID and concept remains. Each approved group's combined marks are unchanged; the complete sitting still offers 210 marks. All other runtime cards and other subjects are unchanged.
+
+Original paper/scheme hashes and prior full visual readings were rechecked. Question and answer fields match the reviewed source candidate. Every ask joins its own source booklet question under the settled heading. Required application checks, preservation, card lint, source reconciliation and lint pass. The earlier test assertions and any failed wrapper attempt are retained.
+
+Branch source coverage is {check['sourceAskAudit']}/905 asks, with {check['remainingWholeSubjectSourceAsks']} open. #455 is separately submitted from the same main baseline; these overlapping totals must not be added. No whole-subject, live, scoring or recording completion claim is made. Shared confidence-only scoring and exact-booklet navigation remain with the coordinator.
+''')
+helpers=folder.parent/'workflow';source=Path('/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/codex-resume-20261129/lcvp-batch3')
+for p in source.glob('*.py'):shutil.copyfile(p,helpers/p.name)
+paths=['components/MarkBank/cards/lcvp/common.ts','components/MarkBank/cards/sizes.json','components/landing/subjectShowcase.json',
+    'data/atlasModel/lcvp.json','scripts/atlas-model/filings/lcvp.json','scripts/markbank/authored/lcvp.json','scripts/markbank/coverage-baseline.json',
+    'test/fixtures/atlasModelKnownMisses.json','test/fixtures/lcvpApprovedAdded.ts','test/markBankCardPreservation.test.ts',
+    'test/markBankLcvpApprovedReviewed.test.ts',f'test/markBankLcvp{year}.test.ts','scripts/markbank/authoring/reviews/lcvp-batch3-20261130']
+changed=set(git('diff','--name-only').splitlines());unexpected={n for n in changed if not any(n==p or n.startswith(p+'/') for p in paths)}
+assert not unexpected,unexpected
+subprocess.run(['git','add',*paths],check=True)
+subprocess.run(['git','diff','--cached','--check','--','.',':(exclude)**/*.log.txt'],check=True)
+subprocess.run(['git','commit','-m',f'Apply approved Link Modules {year} corrections and cover {check["sourceAsks"]} asks'],check=True)
+print(git('rev-parse','HEAD'))

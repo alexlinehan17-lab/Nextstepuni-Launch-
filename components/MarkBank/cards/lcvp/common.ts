@@ -14694,12 +14694,11 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2015 Common Level — © State Examinations Commission.",
     id: "lcvp-2015-cl-a3", topicId: "lcvp-link-modules-1-1", conceptId: "wedding-band-niche-market",
-    section: "A", questionRef: "2015 CL Section A Q3",
-    questionText: "State the niche market identified by Sylvia as a result of her feasibility study. Outline why this market might be successful for Sylvia.",
-    tariffModel: {"kind":"fixed","notation":"Original 2015 marking scheme allocation."}, totalMarks: 3,
+    section: "A", questionRef: "2015 CL Section A Q3 — Niche market",
+    questionText: "State the niche market identified by Sylvia as a result of her feasibility study.",
+    tariffModel: {"kind":"fixed","notation":"1m | 2m (0/2)"}, totalMarks: 1,
     rows: [
-    { id: "market", kind: "point", verbatim: "To record professional wedding bands playing live at a wedding.", marks: 1 },
-    { id: "reason", kind: "anyN", verbatim: "State the niche market identified by Sylvia as a result of her feasibility study. Outline why this market might be successful for Sylvia.", marks: 2, contextNote: "One complete compound task: niche market 1m plus reason 2m (0/2). All four reason models remain; no 1-mark partial for the reason.", openList: true, group: {"claimMax":1,"perOption":2,"options":["There are not many bands which have a good professional recording of themselves playing at a wedding.","Sylvia and her friend already have the equipment to record the wedding bands.","Bands would be willing to pay for a good professional recording of themselves.","It saves time and money to record bands at a wedding and remaster the recording in the studio later."]} },
+    { id: "market", kind: "point", verbatim: "To record professional wedding bands playing live at a wedding.", marks: 1, contextNote: "Practice scope: Niche market. One mark for the printed wedding-band recording answer. " },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -14876,12 +14875,11 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2015 Common Level — © State Examinations Commission.",
     id: "lcvp-2015-cl-a7", topicId: "lcvp-link-modules-1-1", conceptId: "business-plan-importance-improvements",
-    section: "A", questionRef: "2015 CL Section A Q7",
-    questionText: "Seán was critical of some aspects of Sylvia’s business plan. Explain the importance of a business plan. Suggest how Sylvia could improve her business plan for the next meeting with Seán.",
-    tariffModel: {"kind":"fixed","notation":"Original 2015 marking scheme allocation."}, totalMarks: 6,
+    section: "A", questionRef: "2015 CL Section A Q7 — Business plan importance",
+    questionText: "Explain the importance of a business plan.",
+    tariffModel: {"kind":"fixed","notation":"1 @ 2m (0/2) | 2 @ 2m (0/2)"}, totalMarks: 2,
     rows: [
-    { id: "importance", kind: "anyN", verbatim: "Explain the importance of a business plan.", marks: 2, contextNote: "Original importance 1@2m (0/2); retain all four models.", openList: true, group: {"claimMax":1,"perOption":2,"options":["A business plan is important to show the viability of the business/highlights problems/weaknesses.","It is an important document to encourage investors.","It is a good guide to managing a business/staffing/resources.","Setting aims/objectives/can be used to check progress."]} },
-    { id: "improvements", kind: "anyN", verbatim: "Suggest how Sylvia could improve her business plan for the next meeting with Seán.", marks: 4, contextNote: "Original improvements 2@2m (0/2); retain all five models. The complete two-part paper question remains one 6-mark task.", openList: true, group: {"claimMax":2,"perOption":2,"options":["Sylvia needs to demonstrate that there is a demand for professional live performance and that there is repeat business/write down the names of actual bands/how much they are willing to pay.","She needs to show how income will be earned/their website could sell advertisement space to other wedding services/there is a click per view option on YouTube.","They need to emphasis their profile on Facebook and Twitter.","The product, finance and marketing sections of the plan require more development.","Record the band before the next meeting to show a sample of their work."]} },
+    { id: "importance", kind: "anyN", verbatim: "Explain the importance of a business plan.", marks: 2, contextNote: "Practice scope: Business plan importance. One explanation at two or zero marks. Original importance 1@2m (0/2); retain all four models.", openList: true, group: {"claimMax":1,"perOption":2,"options":["A business plan is important to show the viability of the business/highlights problems/weaknesses.","It is an important document to encourage investors.","It is a good guide to managing a business/staffing/resources.","Setting aims/objectives/can be used to check progress."]} },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -15158,6 +15156,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"Original 2015 marking scheme allocation."}, totalMarks: 8,
     rows: [
     { id: "responses", kind: "criterion", verbatim: "Discuss the reasons why it is important for a business to diversify.", marks: 8, contextNote: "Original 4 responses, each 2 marks in printed 1-mark components.  Keep each response distinct and credit it only once. Complete original guidance: To protect the company in an economic downturn + valid expansion. | Spread the risk of the company by not relying on one or two products/depending on just one or two sources of income/e.g. if one supplier goes out of business they still have enough business to remain profitable. | To avoid relying on products which have seasonal fluctuations by producing goods/services which have different demand cycles. | To enable the company to expand so that greater profits are earned. | To provide protection from competing firms e.g. Tesco and Dunnes Stores expanded into offers on electrical goods to compete with the special offers made by Aldi/Lidl/competition. | To make better use of the existing resources of the firm. The firm may not be using all its staff and equipment to the full potential.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]},{"id":"response-4","verbatim":"Response 4","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: the first printed model requires a valid expansion of the economic-downturn answer, but that expansion is not printed. Keep all six printed models and the original eight marks. This notice adds no marks.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -15189,13 +15188,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2015 Common Level — © State Examinations Commission.",
     id: "lcvp-2015-cl-c1a", topicId: "lcvp-link-modules-1-3", conceptId: "planned-lcvp-activity",
-    section: "C", questionRef: "2015 CL Section C Q1(a)",
+    section: "C", questionRef: "2015 CL Section C Q1(a) — Activity name",
     stem: "Planning is an essential element to the success of any activity.",
     questionText: "Name and give a brief outline of an LCVP activity that involved planning.",
-    tariffModel: {"kind":"fixed","notation":"Original 2015 marking scheme allocation."}, totalMarks: 4,
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: Activity name."}, totalMarks: 2,
     rows: [
-    { id: "name", kind: "point", verbatim: "Name", marks: 2, contextNote: "Name 2m has no internal 1-mark split." },
-    { id: "outline", kind: "criterion", verbatim: "Outline of activity", marks: 2, contextNote: "Original Outline of activity 2m (1+1). Use the same named activity; no personal example is invented.", permittedMarks: [0,1,2] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Practice scope: Activity name. Original criterion: Name. Name 2m has no internal 1-mark split.", permittedMarks: [0,2], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -15294,7 +15292,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a local voluntary body in your area.",
     tariffModel: {"kind":"fixed","notation":"Original 2015 marking scheme allocation."}, totalMarks: 1,
     rows: [
-    { id: "name", kind: "point", verbatim: "Name of voluntary body", marks: 1 },
+    { id: "name", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 1, contextNote: "Printed criterion: Name of voluntary body.  The scheme gives marks for the response but supplies no model answer.", permittedMarks: [0,1], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -15683,7 +15681,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a career you investigated.",
     tariffModel: {"kind":"fixed","notation":"Original 2015 marking scheme allocation."}, totalMarks: 1,
     rows: [
-    { id: "career", kind: "point", verbatim: "Name of career.", marks: 1 },
+    { id: "career", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 1, contextNote: "Printed criterion: Name of career..  The scheme gives marks for the response but supplies no model answer.", permittedMarks: [0,1], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -15726,13 +15724,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2015 Common Level — © State Examinations Commission.",
     id: "lcvp-2015-cl-c5c", topicId: "lcvp-link-modules-0-2", conceptId: "career-subjects-relevance",
-    section: "C", questionRef: "2015 CL Section C Q5(c)",
+    section: "C", questionRef: "2015 CL Section C Q5(c) — Two subjects",
     stem: "You have been asked to complete an investigation on a career of your choice. Name a career you investigated.",
-    questionText: "State two Leaving Certificate subjects required for this career. Explain the relevance of these subjects to your career choice.",
-    tariffModel: {"kind":"fixed","notation":"Original 2015 marking scheme allocation."}, totalMarks: 6,
+    questionText: "State two Leaving Certificate subjects required for this career.",
+    tariffModel: {"kind":"fixed","notation":"State the two subjects 2 @ 1m | Explain the relevance of the subjects 2 @ 2m (1 + 1)"}, totalMarks: 2,
     rows: [
-    { id: "subject-1", kind: "criterion", verbatim: "State two Leaving Certificate subjects required for this career. Explain the relevance of these subjects to your career choice.", marks: 3, contextNote: "Subject/relevance profile 1 of 2 for the SAME named career. Source: State the two subjects 2@1m; Explain the relevance of the subjects 2@2m (1+1). Keep both complete profiles; no specific subjects are invented.", permittedMarks: [0,1,2,3], parts: [{"id":"subject","verbatim":"Subject","marks":1,"permittedMarks":[0,1]},{"id":"relevance","verbatim":"Relevance","marks":2,"permittedMarks":[0,1,2]}] },
-    { id: "subject-2", kind: "criterion", verbatim: "State two Leaving Certificate subjects required for this career. Explain the relevance of these subjects to your career choice.", marks: 3, contextNote: "Subject/relevance profile 2 of 2 for the SAME named career. Source: State the two subjects 2@1m; Explain the relevance of the subjects 2@2m (1+1). Keep both complete profiles; no specific subjects are invented.", permittedMarks: [0,1,2,3], parts: [{"id":"subject","verbatim":"Subject","marks":1,"permittedMarks":[0,1]},{"id":"relevance","verbatim":"Relevance","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Practice scope: Two subjects. Two subject names at one mark each. Printed criterion: State the two subjects2@1m. Use the same two subjects for the same chosen career across both asks.", permittedMarks: [0,1,2], parts: [{"id":"subject-1","verbatim":"Subject 1","marks":1,"permittedMarks":[0,1]},{"id":"subject-2","verbatim":"Subject 2","marks":1,"permittedMarks":[0,1]}], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -15758,6 +15755,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "pathway-1", kind: "criterion", verbatim: "Describe two pathways into your chosen career, using suitable headings.", marks: 6, contextNote: "Pathway 1 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"heading-1","verbatim":"Course Title","marks":1,"permittedMarks":[0,1]},{"id":"heading-2","verbatim":"Duration","marks":1,"permittedMarks":[0,1]},{"id":"heading-3","verbatim":"College name/location","marks":1,"permittedMarks":[0,1]},{"id":"heading-4","verbatim":"Entry points/requirements","marks":1,"permittedMarks":[0,1]},{"id":"heading-5","verbatim":"Details of course","marks":1,"permittedMarks":[0,1]},{"id":"heading-6","verbatim":"End qualification/name of qualification","marks":1,"permittedMarks":[0,1]}] },
     { id: "pathway-2", kind: "criterion", verbatim: "Describe two pathways into your chosen career, using suitable headings.", marks: 6, contextNote: "Pathway 2 of TWO complete pathways to the same chosen career. Original [6@1m]x2; every one of the six named headings receives one mark in each pathway. No choose-some rule or invented course is introduced.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"heading-1","verbatim":"Course Title","marks":1,"permittedMarks":[0,1]},{"id":"heading-2","verbatim":"Duration","marks":1,"permittedMarks":[0,1]},{"id":"heading-3","verbatim":"College name/location","marks":1,"permittedMarks":[0,1]},{"id":"heading-4","verbatim":"Entry points/requirements","marks":1,"permittedMarks":[0,1]},{"id":"heading-5","verbatim":"Details of course","marks":1,"permittedMarks":[0,1]},{"id":"heading-6","verbatim":"End qualification/name of qualification","marks":1,"permittedMarks":[0,1]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "The scheme prints the headings and marking criteria but no completed career pathway. All original scoring rows remain unchanged; this final notice adds no marks.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -20076,6 +20074,146 @@ export const CARDS: SecCard[] = [
                 36
           ],
           "attribution": "SEC LCVP Link Modules 2023 Common Level, deferred examination — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2015 Common Level — © State Examinations Commission.",
+    id: "lcvp-2015-cl-a3-2", topicId: "lcvp-link-modules-1-1", conceptId: "wedding-band-niche-market-r7-part-2",
+    section: "A", questionRef: "2015 CL Section A Q3 — Why it could succeed",
+    stem: "\n\nState the niche market identified by Sylvia as a result of her feasibility study. Outline why this market might be successful for Sylvia.",
+    questionText: "Outline why this market might be successful for Sylvia.",
+    tariffModel: {"kind":"fixed","notation":"1m | 2m (0/2)"}, totalMarks: 2,
+    rows: [
+    { id: "reason", kind: "anyN", verbatim: "State the niche market identified by Sylvia as a result of her feasibility study. Outline why this market might be successful for Sylvia.", marks: 2, contextNote: "Practice scope: Why it could succeed. One explanation at two or zero marks. One reason for the same niche market,2marks(0/2). All four printed models remain; no1mark step.", openList: true, group: {"claimMax":1,"perOption":2,"options":["There are not many bands which have a good professional recording of themselves playing at a wedding.","Sylvia and her friend already have the equipment to record the wedding bands.","Bands would be willing to pay for a good professional recording of themselves.","It saves time and money to record bands at a wedding and remaster the recording in the studio later."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+    videoMaterial: {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2015 LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+          "secFileid": "LC462CLPO31EV.mp4",
+          "attribution": "State Examinations Commission — original 2015 Common Level English audiovisual recording.",
+          "presentationNote": "Watch the original enterprise sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "OFFICIAL SOURCE",
+                "title": "Original audiovisual instructions",
+                "pages": [
+                      2
+                ],
+                "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+                "presentationNote": "Read the complete original source and question in context."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2015 Common Level — © State Examinations Commission.",
+    id: "lcvp-2015-cl-a7-2", topicId: "lcvp-link-modules-1-1", conceptId: "business-plan-importance-improvements-r7-part-2",
+    section: "A", questionRef: "2015 CL Section A Q7 — Sylvia improvements",
+    stem: "\n\nSeán was critical of some aspects of Sylvia’s business plan. Explain the importance of a business plan. Suggest how Sylvia could improve her business plan for the next meeting with Seán.",
+    questionText: "Suggest how Sylvia could improve her business plan for the next meeting with Seán.",
+    tariffModel: {"kind":"fixed","notation":"1 @ 2m (0/2) | 2 @ 2m (0/2)"}, totalMarks: 4,
+    rows: [
+    { id: "improvements", kind: "anyN", verbatim: "Suggest how Sylvia could improve her business plan for the next meeting with Seán.", marks: 4, contextNote: "Practice scope: Sylvia improvements. Two improvements at two or zero marks each. Two improvements,2marks(0/2)each. Retain all five printed models.", openList: true, group: {"claimMax":2,"perOption":2,"options":["Sylvia needs to demonstrate that there is a demand for professional live performance and that there is repeat business/write down the names of actual bands/how much they are willing to pay.","She needs to show how income will be earned/their website could sell advertisement space to other wedding services/there is a click per view option on YouTube.","They need to emphasis their profile on Facebook and Twitter.","The product, finance and marketing sections of the plan require more development.","Record the band before the next meeting to show a sample of their work."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+    videoMaterial: {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2015 LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4",
+          "secFileid": "LC462CLPO31EV.mp4",
+          "attribution": "State Examinations Commission — original 2015 Common Level English audiovisual recording.",
+          "presentationNote": "Watch the original enterprise sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "OFFICIAL SOURCE",
+                "title": "Original audiovisual instructions",
+                "pages": [
+                      2
+                ],
+                "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+                "presentationNote": "Read the complete original source and question in context."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2015 Common Level — © State Examinations Commission.",
+    id: "lcvp-2015-cl-c1a-2", topicId: "lcvp-link-modules-1-3", conceptId: "planned-lcvp-activity-r7-part-2",
+    section: "C", questionRef: "2015 CL Section C Q1(a) — Activity outline",
+    stem: "Planning is an essential element to the success of any activity.",
+    questionText: "Name and give a brief outline of an LCVP activity that involved planning.",
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: Activity outline."}, totalMarks: 2,
+    rows: [
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Practice scope: Activity outline. Original criterion: Outline of activity. Original Outline of activity 2m (1+1). Use the same named activity; no personal example is invented.", permittedMarks: [0,1,2], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2015 Common Level — © State Examinations Commission.",
+    id: "lcvp-2015-cl-c5c-2", topicId: "lcvp-link-modules-0-2", conceptId: "career-subjects-relevance-r7-part-2",
+    section: "C", questionRef: "2015 CL Section C Q5(c) — Relevance to the career",
+    stem: "You have been asked to complete an investigation on a career of your choice. Name a career you investigated.\n\nState two Leaving Certificate subjects required for this career. Explain the relevance of these subjects to your career choice.",
+    questionText: "Explain the relevance of these subjects to your career choice.",
+    tariffModel: {"kind":"fixed","notation":"State the two subjects 2 @ 1m | Explain the relevance of the subjects 2 @ 2m (1 + 1)"}, totalMarks: 4,
+    rows: [
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 4, contextNote: "Practice scope: Relevance to the career. Two relevance explanations at two marks each, 1+1. Printed criterion: Explain the relevance of the subjects2@2m(1+1). Use the same two subjects for the same chosen career across both asks.", permittedMarks: [0,1,2,3,4], parts: [{"id":"subject-1","verbatim":"Relevance of subject 1","marks":2,"permittedMarks":[0,1,2]},{"id":"subject-2","verbatim":"Relevance of subject 2","marks":2,"permittedMarks":[0,1,2]}], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                27
+          ],
+          "attribution": "SEC LCVP Link Modules 2015 Common Level — © State Examinations Commission.",
           "presentationNote": "Read the complete original source and question in context."
     },
   } as SecCard,
