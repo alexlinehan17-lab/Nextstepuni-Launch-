@@ -46,7 +46,7 @@ try {
     }
     await frame.getByRole('tab', { name:labels[deck.level], exact:true }).click();
     await frame.locator('.mb-start:not([disabled])').waitFor();
-    assert.match(await frame.locator('.mb-practice .mb-kicker').innerText(), new RegExp(labels[deck.level], 'i'));
+    assert.match(await frame.locator('.mb-practice-paper > .mb-kicker').innerText(), new RegExp(labels[deck.level], 'i'));
     assert.ok(await frame.locator('.mb-sample').count(), `${deck.subjectId}/${deck.level} opens a populated topic`);
     assert.ok((await frame.locator('.mb-index-note').innerText()).includes(deck.writtenCount.toLocaleString('en-US')), `${deck.subjectId}/${deck.level} reports the actual written count`);
   }
