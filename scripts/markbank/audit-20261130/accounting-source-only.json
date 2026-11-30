@@ -1831,5 +1831,36 @@
       "bindingCheck": "Original task scheme page and published task total visually checked on 30 November 2026. Existing source bindings retained.",
       "sourceReview": "The official benefits-of-cash-budget block on PDF page 20 carries 5 marks. The extract instead repeats Rent 6000 for five one-mark rows from page 19. The scheme labels the benefits block (b); the original paper task remains (c)."
     }
-  ]
+  ],
+  "reconstructed": {
+    "reviewedAt": "2026-11-30",
+    "cardIds": [
+      "acc-2011-hl-q5(b)",
+      "acc-2012-hl-q5(b)",
+      "acc-2020-hl-q4(d)",
+      "acc-2022-hl-q7(b)",
+      "acc-2022-ol-q7(c)",
+      "acc-2023-hl-deferred-q9(a)",
+      "acc-2024-hl-q8(b)(ii)"
+    ],
+    "sourceEvidence": "accounting-confirmed.json",
+    "activeFallbackCards": 133,
+    "note": "The frozen 130-card discovery remains: seven source-priced resolutions, 109 pending boundaries and fourteen reviewed manual allocations. Ten additional reviewed whole-task allocations bring the complete-source assessments to 133, including 24 reviewed manual tasks."
+  },
+  "expandedReviewedScope": {
+    "sourceEvidence": "accounting-additional-source-reviews.json",
+    "cardIds": [
+      "acc-2016-ol-q5(a)(i)",
+      "acc-2016-ol-q5(a)(ii)",
+      "acc-2016-ol-q5(a)(iii)",
+      "acc-2016-ol-q5(a)(iv)",
+      "acc-2016-ol-q5(b)(i)",
+      "acc-2016-ol-q5(b)(ii)",
+      "acc-2016-ol-q5(b)(iii)",
+      "acc-2016-ol-q5(b)(iv)",
+      "acc-2016-ol-q5(c)",
+      "acc-2016-ol-q5(d)"
+    ],
+    "reason": "Complete original calculations and explanations, each printed as one unsplit ten-mark allocation. Original 130-card discovery evidence remains frozen."
+  }
 }

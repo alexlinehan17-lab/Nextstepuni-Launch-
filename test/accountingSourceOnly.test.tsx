@@ -7,6 +7,9 @@ import sourceOnlyIds from '../components/MarkBank/cards/accounting/source-only.j
 import discovery from '../scripts/markbank/audit-20261130/accounting-restored.json';
 import evidence from '../scripts/markbank/audit-20261130/accounting-source-only.json';
 import additional from '../scripts/markbank/audit-20261130/accounting-additional-mismatches.json';
+import confirmed from '../scripts/markbank/audit-20261130/accounting-confirmed.json';
+import retainedSource from '../scripts/markbank/audit-20261130/accounting-retained-source.json';
+import additionalSourceReviews from '../scripts/markbank/audit-20261130/accounting-additional-source-reviews.json';
 import AccountingAssessment, { accountingMarks, accountingRowScoreId, accountingScoreId } from '../components/MarkBank/AccountingAssessment';
 import SessionScreen, { rubricMarks } from '../components/MarkBank/SessionScreen';
 import type { AccountingRubric, SecRubricCard } from '../types/markBank';
@@ -17,24 +20,37 @@ type Card = SecRubricCard & { rubric: AccountingRubric };
 const cards = [...accountingCardsForLevel('higher'), ...accountingCardsForLevel('ordinary')] as Card[];
 const byId = (id: string) => cards.find(card => card.id === id)!;
 const completed = ['acc-2010-hl-q6(e)', 'acc-2011-hl-q2(c)', 'acc-2019-hl-q2(c)'];
+const reconstructed = confirmed.filter(item => item.kind === 'wrong-task-row-reconstruction' || item.kind === 'complete-priced-blocks');
 
 describe('Accounting original-source fallback', () => {
   it('covers the complete remaining discovery scope without changing card identities or task totals', () => {
     const truncated = [...new Set(discovery.rows.map(row => row.cardId))].filter(id => !completed.includes(id));
     expect(truncated).toHaveLength(122);
     expect(additional.cards).toHaveLength(8);
-    const expected = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
-    expect(expected).toHaveLength(130);
+    const originalScope = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
+    expect(originalScope).toHaveLength(130);
+    const repaired = reconstructed.map(item => item.cardId);
+    expect(repaired).toHaveLength(7);
+    const remainingOriginal = originalScope.filter(id => !repaired.includes(id));
+    expect(remainingOriginal).toHaveLength(123);
+    const reviewedAdditional = additionalSourceReviews.cards.map(card => card.cardId);
+    expect(reviewedAdditional).toHaveLength(10);
+    expect(reviewedAdditional.some(id => originalScope.includes(id))).toBe(false);
+    const expected = [...remainingOriginal, ...reviewedAdditional].sort();
+    expect(expected).toHaveLength(133);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
-    expect(evidence.cards.map(card => card.cardId)).toEqual(expected);
+    expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
+    expect(evidence.reconstructed.cardIds.sort()).toEqual(repaired.sort());
+    expect(evidence.reconstructed.activeFallbackCards).toBe(expected.length);
+    expect(evidence.expandedReviewedScope.cardIds).toEqual(reviewedAdditional.sort());
     expect(cards).toHaveLength(authored.cards.length);
     for (const task of authored.cards) {
       const card = byId(task.id);
       expect(card.totalMarks, task.id).toBe(task.totalMarks);
       expect(card.rubric.solution.pages, task.id).toEqual([...new Set(task.schemeRegions.map(region => region.p))]);
     }
-    for (const id of completed) expect(byId(id).rubric.sourceOnlyAssessment).toBeUndefined();
+    for (const id of [...completed, ...repaired]) expect(byId(id).rubric.sourceOnlyAssessment).toBeUndefined();
   });
 
   it('does not let any active Accounting row claim marks from outside its bound solution pages', () => {
@@ -43,6 +59,195 @@ describe('Accounting original-source fallback', () => {
         expect(card.rubric.solution.pages, `${card.id}: ${row.id}`).toContain(row.page);
       }
     }
+  });
+
+  it.each(retainedSource.cards)('keeps unsplit published allocations on original-source task assessment: $cardId', review => {
+    const card = byId(review.cardId);
+    expect(card.totalMarks).toBe(review.totalMarks);
+    expect(card.rubric.sourceOnlyAssessment).toBe(true);
+    expect(card.rubric.solution.pages).toEqual(expect.arrayContaining(review.reviewedPages));
+    render(<AccountingAssessment card={card} score={0} onScore={vi.fn()} onClaim={vi.fn()} />);
+    expect(screen.getByRole('region', { name: 'Worked solution and mark allocation — original print' })).toBeInTheDocument();
+    expect(screen.queryByRole('list', { name: 'Scheme rows' })).not.toBeInTheDocument();
+    expect(screen.getByRole('spinbutton', { name: `Your marks out of ${review.totalMarks}` })).toHaveAttribute('max', String(review.totalMarks));
+  });
+
+  it.each(reconstructed)('preserves valid saved claims and retires wrong-task claims: $cardId', review => {
+    const card = byId(review.cardId);
+    expect(card.rubric.rows).toEqual(review.after.rows);
+    const allClaims = Object.fromEntries(review.after.rows.map(row => [accountingRowScoreId(row.id), 1]));
+    expect(rubricMarks(card, allClaims)).toBe(card.totalMarks);
+    for (const id of review.retiredRowIds!) {
+      expect(rubricMarks(card, { [accountingRowScoreId(id)]: 1 })).toBe(0);
+    }
+    for (const id of review.preservedRowIds!) {
+      const before = review.before.rows.find(row => row.id === id)!;
+      expect(rubricMarks(card, { [accountingRowScoreId(id)]: 1 })).toBe(before.marks);
+      expect(card.rubric.rows!.find(row => row.id === id)?.figure).toBe('figure' in before ? before.figure : undefined);
+    }
+    expect(rubricMarks(card, { [accountingScoreId]: 1.5 })).toBe(1.5);
+  });
+
+  it('keeps the printed joint allocations and four half marks in the drawings account', () => {
+    const card = byId('acc-2020-hl-q4(d)');
+    expect(card.rubric.rows!.map(row => [row.text, row.marks])).toEqual([
+      ['Milk 650; Lamb 470', 1],
+      ['Loan interest 175', 0.5],
+      ['Light and heat 468', 0.5],
+      ['Health insurance 1,260', 0.5],
+      ['Repairs 460', 0.5],
+      ['Depreciation – machinery 3,400; Depreciation - buildings 520', 1],
+    ]);
+    render(<SessionScreen cards={[card]} subjectLabel="Accounting" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: /Reveal/ }));
+    const loan = screen.getByRole('button', { name: /Loan interest 175/ });
+    fireEvent.click(loan);
+    expect(screen.getByText(/0.5 of 4 marks claimed/)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Milk 650; Lamb 470/ }));
+    expect(screen.getByText(/1.5 of 4 marks claimed/)).toBeInTheDocument();
+    fireEvent.click(loan);
+    expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
+  });
+
+  it('keeps both loan-advice alternatives within the one published five-mark allocation', () => {
+    const card = byId('acc-2011-hl-q5(b)');
+    const rows = card.rubric.rows!;
+    expect(rows.map(row => row.marks)).toEqual([7, 7, 6, 6, 5, 5, 4]);
+    expect(rows[0].text).toContain('This is less than the 8% interest');
+    expect(rows[2].text).toContain('56%');
+    expect(rows[3].text).toContain('The security is not adequate.');
+    expect(rows[4].text).toContain('jeopardise the repayment of the loan.');
+    expect(rows[5].text).toContain('OR Purpose for which loan is required');
+    expect(rows[5].text).toContain('extra income to service the loan.');
+    expect(rows[6].text).toBe('Conclusion');
+    expect(rubricMarks(card, { [accountingRowScoreId(rows[5].id)]: 1 })).toBe(5);
+    render(<SessionScreen cards={[card]} subjectLabel="Accounting" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: /Reveal/ }));
+    expect(screen.getAllByRole('button', { name: /Purpose for which loan is required/ })).toHaveLength(1);
+    fireEvent.click(screen.getByRole('button', { name: /Purpose for which loan is required/ }));
+    expect(screen.getByText(/5 of 40 marks claimed/)).toBeInTheDocument();
+  });
+
+  it('stops completed theory blocks before other-task workings and retains unsplit marks', () => {
+    const recordKeeping = byId('acc-2011-hl-q4(b)');
+    expect(recordKeeping.rubric.rows![0].text).toMatch(/avoid reliance on estimates\.$/);
+    expect(recordKeeping.rubric.rows![0].text).not.toContain('Workings');
+    const advice = byId('acc-2011-hl-q6(d)(ii)');
+    expect(advice.rubric.rows![0].text).toContain('Net available 59,580');
+    expect(advice.rubric.rows![0].text).toMatch(/regular income sources\.$/);
+    expect(advice.rubric.rows![0].text).not.toContain('Bar Trading account');
+    expect(byId('acc-2011-hl-q6(d)(i)').rubric.rows![0].text).toMatch(/current year and other years$/);
+    for (const card of [recordKeeping, advice]) {
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+      expect(rubricMarks(card, { [accountingScoreId]: 2.5 })).toBe(2.5);
+    }
+  });
+
+  it('restores complete 2016 interpretation answers without inventing substep allocations', () => {
+    const cases = [
+      ['(a)(i)', '680,000 − 300,000 = 380,000', '396,000'],
+      ['(a)(ii)', '300,000 / 380,000', '78.95%'],
+      ['(a)(iii)', '80,000 / 680,000', '11.76%'],
+      ['(a)(iv)', '20,000 / 680,000', '10.73 days'],
+      ['(b)(i)', 'wear and tear or the passage of time', '€50,000'],
+      ['(b)(ii)', 'real value and can be seen', '€450,000'],
+      ['(b)(iii)', 'Issued share capital 342,000', 'Retained profit 80,000'],
+      ['(b)(iv)', 'The amount of shares that McBreen Ltd can issue', '€600,000'],
+      ['(c)', '(210,000 − 58,000) : 88,000 = 1.73 : 1', 'recommended ratio of 1 : 1'],
+      ['(d)', '(80,000 + 9,000) / 572,000', '15.56%'],
+    ];
+    for (const [part, first, last] of cases) {
+      const card = byId(`acc-2016-ol-q5${part}`);
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(card.rubric.rows).toHaveLength(1);
+      expect(card.rubric.rows![0].text).toContain(first);
+      expect(card.rubric.rows![0].text).toContain(last);
+      expect(card.rubric.rows![0].marks).toBe(10);
+      expect(card.rubric.rows![0].inferred).toBeUndefined();
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+      expect(rubricMarks(card, { [accountingScoreId]: 4.5 })).toBe(4.5);
+    }
+    expect(byId('acc-2016-ol-q5(c)').rubric.rows![0].text).not.toContain('Authorised Share Capital');
+    expect(byId('acc-2016-ol-q5(c)').rubric.rows![0].id).toBe('acid-test-source');
+    expect(byId('acc-2016-ol-q5(d)').rubric.rows![0].text).toMatch(/risk free investment\.$/);
+  });
+
+  it('restores the six individually priced investment-advice paragraphs and retires the old combined claim', () => {
+    const card = byId('acc-2012-hl-q5(b)');
+    expect(card.rubric.sourceOnlyAssessment).toBeUndefined();
+    expect(card.rubric.rows!.map(row => [row.id, row.marks, row.page])).toEqual([
+      ['profitability', 6, 13], ['dividend-policy', 6, 13], ['liquidity', 6, 14],
+      ['market-price', 6, 14], ['gearing', 6, 14], ['sector', 5, 14],
+    ]);
+    expect(card.rubric.rows![0].text).toMatch(/resources in 2011\.$/);
+    expect(card.rubric.rows![1].text).toMatch(/rise to 16 to 1 in 2012$/);
+    expect(card.rubric.rows![5].text).toMatch(/rising oil prices$/);
+    expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+    expect(rubricMarks(card, { [accountingRowScoreId('profitability')]: 1, [accountingRowScoreId('sector')]: 1 })).toBe(11);
+  });
+
+  it('completes the remaining 2012 theory blocks at their printed boundaries', () => {
+    const endings = [
+      ['2(c)', 'credit entry is on the debit'],
+      ['4(e)', 'amount owed by and owed to the farmer'],
+      ['5(c)(ii)', 'without corresponding drop in cost of sales'],
+      ['6(e)', 'non-recurring and non-trading items.'],
+      ['7(b)', 'Directors’ report Auditor’s Report Financial Statements'],
+      ['8(b)(iii)', 'rates to the local authority are uncontrollable.'],
+    ];
+    for (const [part, ending] of endings) {
+      const card = byId(`acc-2012-hl-q${part}`);
+      expect(card.rubric.rows![0].text.endsWith(ending), card.id).toBe(true);
+      expect(card.rubric.rows![0].text, card.id).not.toContain('Workings');
+      expect(card.rubric.sourceOnlyAssessment, card.id).toBe(true);
+    }
+    expect(byId('acc-2012-hl-q2(c)').rubric.rows![0].text).toContain('Errors of commission');
+    expect(byId('acc-2012-hl-q6(e)').rubric.rows![0].text).toContain('Sell remaining shares 50,000 Borrow 60,000 150,000');
+    expect(byId('acc-2012-hl-q7(b)').rubric.rows![0].text).toContain('Responsibility of Directors');
+  });
+
+  it('restores the missing income and trading figures without pricing account subtotals', () => {
+    expect(byId('acc-2022-ol-q7(c)').rubric.rows!.map(row => [row.figure, row.marks])).toEqual([
+      ['19,400', 2], ['62,700', 7], ['1,200', 3], ['18,000', 3], ['17,000', 4],
+      ['26,200', 2], ['3,600', 4], ['13,600', 4], ['8,000', 4], ['66,900', 1],
+    ]);
+    expect(byId('acc-2022-ol-q7(c)').rubric.rows![1].text).toBe('Subscriptions (64,200+2,100-3,600) 62,700');
+    expect(byId('acc-2024-hl-q8(b)(ii)').rubric.rows!.map(row => [row.figure, row.marks])).toEqual([
+      ['179,800', 3], ['40,000', 2], ['131,000', 3], ['(51,600)', 2], ['60,400', 3],
+    ]);
+  });
+
+  it('restores the Higher club expenses and surplus instead of balance-sheet liabilities', () => {
+    const card = byId('acc-2022-hl-q7(b)');
+    expect(card.rubric.rows).toHaveLength(14);
+    expect(card.rubric.rows!.slice(-5).map(row => [row.figure, row.marks])).toEqual([
+      ['64,360', 1], ['11,750', 3], ['7,375', 1], ['19,000', 1], ['329,845', 2],
+    ]);
+    expect(card.rubric.rows!.every(row => row.page === 30)).toBe(true);
+    expect(card.totalMarks).toBe(35);
+  });
+
+  it('keeps each deferred cash-budget claim attached to its printed month and allocation', () => {
+    const card = byId('acc-2023-hl-deferred-q9(a)');
+    const rows = card.rubric.rows!;
+    expect(rows).toHaveLength(54);
+    expect(rows.every(row => /^(January|February|March|April|May|June) — /.test(row.text))).toBe(true);
+    expect(rows.filter(row => row.id.startsWith('credit-receipts-one-month')).map(row => [row.text, row.marks])).toEqual([
+      ['February — Credit Sales Receipts (1 month) 36,000', 2],
+      ['March — Credit Sales Receipts (1 month) 54,000', 1],
+      ['April — Credit Sales Receipts (1 month) 72,000', 1],
+      ['May — Credit Sales Receipts (1 month) 50,400', 1],
+      ['June — Credit Sales Receipts (1 month) 45,000', 1],
+    ]);
+    expect(rows.filter(row => row.id.startsWith('credit-receipts-two-months')).map(row => [row.figure, row.marks])).toEqual([
+      ['36,000', 1], ['54,000', 1], ['72,000', 1], ['50,400', 1],
+    ]);
+    expect(rows.filter(row => row.text.includes('Fixed O/Hs')).map(row => row.text)).toEqual(['January — Fixed O/Hs (-depr) 21,000']);
+    expect(rows.some(row => row.text === 'February — Variable O/Hs 30,000')).toBe(false);
+    expect(rows.every(row => row.page === 19)).toBe(true);
+    expect(card.totalMarks).toBe(58);
+    expect(card.rubric.allocationNote).toContain('Its heading says July to December 2023');
   });
 
   it.each(['acc-2019-hl-q5(a)(iii)', 'acc-2026-hl-q8(d)'])(

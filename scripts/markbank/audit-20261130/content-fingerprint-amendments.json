@@ -1,6 +1,6 @@
 {
   "reason": "Fingerprints of source-reviewed content repairs. No coverage, identity, preservation, count or exclusion baseline changed.",
-  "verification": "All eight changed subjects retain their original ID/reference hashes and counts. Source evidence is pinned in this audit directory; the Physics follow-up changes exactly one authored card by appending one published partial-credit row.",
+  "verification": "All nine changed subjects retain their original ID/reference hashes and counts. Source evidence is pinned in this audit directory; authored data changes are constrained to the reviewed cards and fields.",
   "remeasurement": "Accounting full reconciliation passed 20820 checks, 70 editions, 1442 tasks. Full Agricultural Science paper census could not be reproduced from the mounted partial local corpus (1039 of the baseline 2927 asks); its denominator, coverage and orphan baseline were deliberately not overwritten. No new whole-corpus completeness claim is made.",
   "subjects": [
     {
@@ -8,7 +8,8 @@
       "cardsUnchanged": 1442,
       "refsHashUnchanged": "0c04e43bb9cfd03e",
       "before": "d70537129a79e4be",
-      "after": "922f732a8d4d6ec1"
+      "after": "c4247c221f92f2f5",
+      "followup": "Five wrong-task answers rebuilt, six 2011 boundaries reviewed and three previously restored footer tokens removed. Six source-priced tasks released from the frozen 130-card fallback; eight reviewed unsplit allocations intentionally retain manual assessment. IDs, task totals and source bindings unchanged. Ten further 2016 Ordinary Q5 tasks have complete source answers and whole-task manual scoring; they are outside the frozen discovery scope. No task totals, identities or source bindings changed. Seven 2012 boundaries completed, including six explicitly priced investment-advice paragraphs. Six unsplit blocks retain manual assessment. No other generated cards changed in this follow-up."
     },
     {
       "subject": "agricultural-science",
@@ -60,6 +61,15 @@
       "after": "305fa339fe1ab434",
       "sourceEvidence": "source-followup.json",
       "change": "One original six-mark partial-credit alternative restored; existing rows, card fields and all other Physics cards byte-equivalent in authored data."
+    },
+    {
+      "subject": "business",
+      "cardsUnchanged": 2163,
+      "refsHashUnchanged": "fe3ddea26ba3fb3e",
+      "before": "4baf895f016eba4a",
+      "after": "69495b40f49060b2",
+      "sourceEvidence": "business-confirmed.json",
+      "change": "Three expected-answer objects corrected against task boundaries, including the missing fifth 2013 True/False answer. Published responses and allocations remain unchanged. The separate renderer rule preserves cumulative totals on 209 existing cards."
     }
   ]
 }

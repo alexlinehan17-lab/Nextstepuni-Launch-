@@ -8601,11 +8601,11 @@
    ]
   },
   "acc-2012-hl-q2(c)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(i) A Trial Balance is prepared in order to test the accuracy of double entry bookkeeping before preparing Final Accounts. A Trial Balance should have the same total of debits and credits and have the same amounts because under double entry bookkeeping every debit entry should have a corresponding credit entry. (ii) Errors not revealed by a trial balance: Errors of original entry – errors made in ",
+     "text": "(i) A Trial Balance is prepared in order to test the accuracy of double entry bookkeeping before preparing Final Accounts. A Trial Balance should have the same total of debits and credits and have the same amounts because under double entry bookkeeping every debit entry should have a corresponding credit entry. (ii) Errors not revealed by a trial balance: Errors of original entry – errors made in books of first entry Errors of principle – incorrect class of account – entering an asset in an expense account Errors of complete omission – where both debit and credit are omitted Errors of commission – posting to wrong account but to the correct side of correct type of account Compensating errors – where errors of equal value cancel each other out Reversal of entries – where the debit entry is on the credit side and the credit entry is on the debit",
      "marks": 6,
      "page": 8,
      "block": true
@@ -9259,15 +9259,14 @@
    ]
   },
   "acc-2012-hl-q4(e)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(e) Purpose of farm accounts To establish the performance of each section of the farm for comparative purposes To back up applications for bank loans and specific grants To ascertain tax liability To facilitate planning/budgeting To find out the net worth of the farm To find out the amount owed by and owed to the farmer Workings 1. Interest -18 months interest = 4% x 1.5 = 6% 106% = 19,080 → 6% = ",
+     "text": "Purpose of farm accounts To establish the performance of each section of the farm for comparative purposes To back up applications for bank loans and specific grants To ascertain tax liability To facilitate planning/budgeting To find out the net worth of the farm To find out the amount owed by and owed to the farmer",
      "marks": 3,
      "page": 12,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -9332,15 +9331,49 @@
    ]
   },
   "acc-2012-hl-q5(b)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
-     "id": "r1",
-     "text": "(b) 5 points at 6 marks each 1 point at 5 marks 6 Profitability The ROCE was 7.35% in 2011. The ROCE is expected to rise to 8.1% in 2012 Glass plc is a profitable company. This return is above the return from risk free investments of 3% to 5%. This is satisfactory in the current economic climate and next year is expected to be better. However the ROCE of 7.35% is lower than the company’s cost of b",
-     "marks": 35,
+     "id": "profitability",
+     "text": "Profitability The ROCE was 7.35% in 2011. The ROCE is expected to rise to 8.1% in 2012 Glass plc is a profitable company. This return is above the return from risk free investments of 3% to 5%. This is satisfactory in the current economic climate and next year is expected to be better. However the ROCE of 7.35% is lower than the company’s cost of borrowing of 8%. Why borrow at 8% to finance a return of 7.35%. The company did not make efficient use of resources in 2011.",
+     "marks": 6,
      "page": 13,
-     "block": true,
-     "inferred": true
+     "block": true
+    },
+    {
+     "id": "dividend-policy",
+     "text": "Dividend Policy The Dividend Cover is 2.8 times. The expected cover will be down in 2012 to 1.67 times Not enough of earnings are retained particularly in 2012 Dividend per share in 2011 is 3.33 cent and expected to be 4.2 cent in 2012. Shareholders would be happy with this trend. The dividend yield is 2.90%. The dividend yield in 2012 will be 3.75%. Not enough return for taking a risk – only around the same as risk free investments of 3 to 5% Period to recoup price at current dividend per share is 34.50 years Price earnings ratio is 12.3 to 1 and expected to rise to 16 to 1 in 2012",
+     "marks": 6,
+     "page": 13,
+     "block": true
+    },
+    {
+     "id": "liquidity",
+     "text": "Liquidity The Quick Ratio is 0.56 to 1 in 2011. Glas plc has a liquidity problem. There is only 56c available for every €1 owed in the short term. This would be a cause for concern. Liquidity is expected to improve in 2012 to 0.85 to 1. This will make 85c available for every €1 owed in the short term. The improving of this ratio indicates an ability to pay dividends, if declared in 2012.",
+     "marks": 6,
+     "page": 14,
+     "block": true
+    },
+    {
+     "id": "market-price",
+     "text": "Market Price of Share Market price of share in 2011 was 115c. Market price of share in 2012 is expected to fall to 112c. This indicates a reduced value over the next year. Shareholders would be concerned by this trend as it indicates a lack of market confidence in the company. Price earnings ratio in 2011 was 12.3 years. However PER in 2012 is expected to be 16 to 1. Based on Div Pay Out rate the price recoup period is 34.5 years and 26.7 years in 2011 and 2012 respectively",
+     "marks": 6,
+     "page": 14,
+     "block": true
+    },
+    {
+     "id": "gearing",
+     "text": "Gearing The company is highly geared. Gearing in 2011 is 58.34% and is expected to improve to 51% in 2012. This is still high but the trend is good. This indicates that the company is dependent on outside borrowing and therefore at risk from outside investors. Interest Cover was 3.15 times in 2011. Interest cover is expected to be 3 times in 2012 This worsening trend could make the payment of both interest and dividends more difficult.",
+     "marks": 6,
+     "page": 14,
+     "block": true
+    },
+    {
+     "id": "sector",
+     "text": "Sector The company is in the renewable energy sector. This is a growing market with emphasis on the environment. The prospects are average in the short term – Government grants for insulation and water heating. Its prospects are good in the long term particularly because of oil shortages and rising oil prices",
+     "marks": 5,
+     "page": 14,
+     "block": true
     }
    ]
   },
@@ -9356,13 +9389,14 @@
    ]
   },
   "acc-2012-hl-q5(c)(ii)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Cash losses cash sales not recorded Stock losses pilferage of stock or obsolescent stock Change in sales mix more sales of low markup goods Mark downs during sales to get rid of out-of-date stock Incorrect valuation of stock overvalue of opening stock, undervalue of closing stock Increased cost of sales without an increase in sales price Falling sales price without corresponding drop in cost ",
+     "text": "Cash losses cash sales not recorded Stock losses pilferage of stock or obsolescent stock Change in sales mix more sales of low markup goods Mark downs during sales to get rid of out-of-date stock Incorrect valuation of stock overvalue of opening stock, undervalue of closing stock Increased cost of sales without an increase in sales price Falling sales price without corresponding drop in cost of sales",
      "marks": 10,
-     "page": 14
+     "page": 14,
+     "block": true
     }
    ]
   },
@@ -9772,11 +9806,11 @@
    ]
   },
   "acc-2012-hl-q6(e)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "Funding options for new equipment My advice to the company would be: € Sell investments 40,000 Sell remaining shares 50,000 Borrow 60,000 150,000 The company would be well able to pay back the loan quickly as the accounts show that it had a surplus €151,760 in 2011 and the company is generating enough cash. Although it owes the bank €108,600 it has paid out amounts up to €310,000 on non-recurring ",
+     "text": "Funding options for new equipment My advice to the company would be: € Sell investments 40,000 Sell remaining shares 50,000 Borrow 60,000 150,000 The company would be well able to pay back the loan quickly as the accounts show that it had a surplus €151,760 in 2011 and the company is generating enough cash. Although it owes the bank €108,600 it has paid out amounts up to €310,000 on non-recurring and non-trading items.",
      "marks": 6,
      "page": 17,
      "block": true
@@ -10050,11 +10084,11 @@
    ]
   },
   "acc-2012-hl-q7(b)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(i) Danton plc’s Profit and Loss a/c and Cash Flow Statement show that an operating profit of €337,000 was made but the increase in cash for the year was €53,000. Reasons: Credit sales earn profit but do not increase cash. Debtors increased by €200,000 Non-cash gains/losses increase/decrease profit but not cash. Profit on sale of buildings/ depreciation €13,000/€72,000. Sale/Purchase of fixed asse",
+     "text": "Danton plc’s Profit and Loss a/c and Cash Flow Statement show that an operating profit of €337,000 was made but the increase in cash for the year was €53,000. Reasons: Credit sales earn profit but do not increase cash. Debtors increased by €200,000 Non-cash gains/losses increase/decrease profit but not cash. Profit on sale of buildings/ depreciation €13,000/€72,000. Sale/Purchase of fixed assets Increase/decrease cash but not profit. Receipts €101,000, Payments €160,000 and €119,000 Introduction/withdrawal of capital increases/decreases cash but not profit. Receipts €220,000, payments €50,000 (ii) Responsibility of Directors To comply with the Companies Acts To keep proper accounting records enabling financial statements to be prepared Prepare annual financial statements Select suitable accounting policies Sign financial statements Safeguard the assets of the company Publish Final Accounts and Cash Flow Statement at least once a year Present an Annual Report to shareholders at AGM to include: Directors’ report Auditor’s Report Financial Statements",
      "marks": 12,
      "page": 19,
      "block": true
@@ -10427,13 +10461,14 @@
    ]
   },
   "acc-2012-hl-q8(b)(iii)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Controllable Costs: Are costs that can be controlled by the manager of a cost centre. She/he will make the decision about the amount of the cost or if the cost should be incurred and can be held responsible for variances in these costs. E.g.- all variable costs are controllable. Commission to sales personnel can be controlled by the sales manager. Uncontrollable Costs: Are costs over which t",
+     "text": "Controllable Costs: Are costs that can be controlled by the manager of a cost centre. She/he will make the decision about the amount of the cost or if the cost should be incurred and can be held responsible for variances in these costs. E.g.- all variable costs are controllable. Commission to sales personnel can be controlled by the sales manager. Uncontrollable Costs: Are costs over which the manager of a cost centre has no control and therefore cannot be held responsible for variances in these costs. E.g.- rates to the local authority are uncontrollable.",
      "marks": 6,
-     "page": 21
+     "page": 21,
+     "block": true
     }
    ]
   },
@@ -27508,118 +27543,122 @@
    ]
   },
   "acc-2016-ol-q5(a)(i)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(a) (i) Purchases",
+     "text": "Purchases\n680,000 − 300,000 = 380,000\nAdd closing stock 58,000\n438,000\nLess opening stock (42,000)\n396,000",
      "marks": 10,
-     "page": 9
+     "page": 9,
+     "block": true
     }
    ]
   },
   "acc-2016-ol-q5(a)(ii)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Percentage Mark up on cost Gross profit 100 Cost of sales 1",
+     "text": "Percentage Mark up on cost\nGross profit / Cost of sales × 100 / 1\n300,000 / 380,000 × 100 / 1 = 78.95%",
      "marks": 10,
-     "page": 9
+     "page": 9,
+     "block": true
     }
    ]
   },
   "acc-2016-ol-q5(a)(iii)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(iii) Net Profit Margin Net profit 100 Sales 1",
+     "text": "Net Profit Margin\nNet profit / Sales × 100 / 1\n80,000 / 680,000 × 100 / 1 = 11.76%",
      "marks": 10,
-     "page": 9
+     "page": 9,
+     "block": true
     }
    ]
   },
   "acc-2016-ol-q5(a)(iv)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(iv) Period of credit given to debtors Debtors 365 Credit sales 1 × = 10.73 days",
+     "text": "Period of credit given to debtors\nDebtors / Credit sales × 365 / 1\n20,000 / 680,000 × 365 / 1 = 10.73 days",
      "marks": 10,
-     "page": 9
+     "page": 9,
+     "block": true
     }
    ]
   },
   "acc-2016-ol-q5(b)(i)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "Depreciation in the above balance sheet is €50,000.",
+     "text": "Depreciation: This is the loss in value of a fixed asset during the year due to wear and tear or the passage of time. A business will decide a suitable percentage for the yearly charge. Depreciation in the above balance sheet is €50,000.",
      "marks": 10,
      "page": 9,
-     "figure": "€50,000."
+     "block": true
     }
    ]
   },
   "acc-2016-ol-q5(b)(ii)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "McBreen has fixed assets worth €450,000.",
+     "text": "Tangible Assets: These are assets that have real value and can be seen. McBreen has fixed assets worth €450,000.",
      "marks": 10,
      "page": 9,
-     "figure": "€450,000."
+     "block": true
     }
    ]
   },
   "acc-2016-ol-q5(b)(iii)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "the 422,000",
+     "text": "Shareholders’ Funds: The amount of money that belongs to the shareholders in the business made up of:\nIssued share capital 342,000\nRetained profit 80,000\n422,000",
      "marks": 10,
      "page": 9,
-     "figure": "422,000"
+     "block": true
     }
    ]
   },
   "acc-2016-ol-q5(b)(iv)": {
-   "how": "partition",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "issue €1",
+     "text": "Authorised Share Capital: The amount of shares that McBreen Ltd can issue e.g. €600,000 €1 ordinary shares.",
      "marks": 10,
      "page": 9,
-     "figure": "€1"
+     "block": true
     }
    ]
   },
   "acc-2016-ol-q5(c)": {
-   "how": "partition",
+   "how": "visual-review-20261130",
    "rows": [
     {
-     "id": "r1",
-     "text": "Authorised Share Capital: The amount shares that McBreen Ltd can issue",
+     "id": "acid-test-source",
+     "text": "Acid Test Ratio:\n(210,000 − 58,000) : 88,000 = 1.73 : 1\nThis ratio tells us that for every €1 they owe they have liquid assets of €1.73. This is better than the recommended ratio of 1 : 1.",
      "marks": 10,
-     "page": 9
+     "page": 9,
+     "block": true
     }
    ]
   },
   "acc-2016-ol-q5(d)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(d) Return on Capital Employed: Net profit + interest 100 80,000 + 9,000 100 × = × = 15.56% Capital employed 1 572,000 1 Return on capital employed has decreased from 18% in 2014 to 15.56% in 2015. This is a decrease of 2.44%. This is a good return, the business is profitable, and you would only get a return of about 2/3% from a bank or risk free investment. 7",
+     "text": "Return on Capital Employed:\n(Net profit + interest) / Capital employed × 100 / 1 = (80,000 + 9,000) / 572,000 × 100 / 1 = 15.56%\nReturn on capital employed has decreased from 18% in 2014 to 15.56% in 2015. This is a decrease of 2.44%. This is a good return, the business is profitable, and you would only get a return of about 2/3% from a bank or risk free investment.",
      "marks": 10,
      "page": 9,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },

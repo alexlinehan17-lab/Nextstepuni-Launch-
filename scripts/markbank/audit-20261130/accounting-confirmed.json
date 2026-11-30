@@ -20,13 +20,14 @@
       "rows": [
         {
           "id": "r1",
-          "text": "A 10% increase in clients’ fees would increase income by €33,950. There is no need to increase fees for viability or profitability purposes. The company is profitable as its return on capital employed is 18.4% particularly in the current climate. The company is generating ample cash. It has repaid a loan of €40,000, purchased equipment €15,000, contributed €35,000 towards a new mini bus and has financed about 58% of a €200,000 extension from cash receipts. In the current climate costs are dropping, there is increased competition and consequently charges should not be increasing. 17",
+          "text": "A 10% increase in clients’ fees would increase income by €33,950. There is no need to increase fees for viability or profitability purposes. The company is profitable as its return on capital employed is 18.4% particularly in the current climate. The company is generating ample cash. It has repaid a loan of €40,000, purchased equipment €15,000, contributed €35,000 towards a new mini bus and has financed about 58% of a €200,000 extension from cash receipts. In the current climate costs are dropping, there is increased competition and consequently charges should not be increasing.",
           "marks": 6,
           "page": 18,
           "block": true
         }
       ]
-    }
+    },
+    "boundaryFollowup": "Visually rechecked on 30 November: terminal 17 is the printed page footer, removed from the completed answer. No award or identity changes."
   },
   {
     "cardId": "acc-2011-hl-q2(c)",
@@ -50,14 +51,15 @@
       "rows": [
         {
           "id": "r1",
-          "text": "(c) Books of first entry (i) Sales Sales Returns General Journal Cash Book – Receipts and Payments (ii) They act as a check on the accuracy of the ledgers by comparing the balance of the control account with the total as per the schedule. They locate errors quickly and narrow searching for errors to confined areas They are useful when a firm needs to find credit sales or credit purchases from incomplete records. They allow amounts owed by Debtors and amounts owed to Creditors to be ascertained quickly by simply balancing the control accounts. 5",
+          "text": "(c) Books of first entry (i) Sales Sales Returns General Journal Cash Book – Receipts and Payments (ii) They act as a check on the accuracy of the ledgers by comparing the balance of the control account with the total as per the schedule. They locate errors quickly and narrow searching for errors to confined areas They are useful when a firm needs to find credit sales or credit purchases from incomplete records. They allow amounts owed by Debtors and amounts owed to Creditors to be ascertained quickly by simply balancing the control accounts.",
           "marks": 8,
           "page": 7,
           "block": true,
           "inferred": true
         }
       ]
-    }
+    },
+    "boundaryFollowup": "Visually rechecked on 30 November: terminal 5 is the printed page footer, removed from the completed answer. No award or identity changes."
   },
   {
     "cardId": "acc-2019-hl-q2(c)",
@@ -80,9 +82,2596 @@
       "rows": [
         {
           "id": "r1",
-          "text": "(i) • They are prepared to check the accuracy of the ledgers by comparing the balance in the control account to the balance in the list of creditors. • Mistakes are noticed more easily and more quickly when using a creditor control account system because it narrows searching for errors to confined areas. • When preparing final accounts from incomplete records, creditor control accounts are used to find the amount of credit purchases. • The amount owed by the company to the creditors can be easily found. (ii) A contra entry can arise when a customer is also a supplier of the business instead of the customer paying us for goods supplied their balance is offset against the amount owing to them for goods or services supplied. 6",
+          "text": "(i) • They are prepared to check the accuracy of the ledgers by comparing the balance in the control account to the balance in the list of creditors. • Mistakes are noticed more easily and more quickly when using a creditor control account system because it narrows searching for errors to confined areas. • When preparing final accounts from incomplete records, creditor control accounts are used to find the amount of credit purchases. • The amount owed by the company to the creditors can be easily found. (ii) A contra entry can arise when a customer is also a supplier of the business instead of the customer paying us for goods supplied their balance is offset against the amount owing to them for goods or services supplied.",
           "marks": 8,
           "page": 6,
+          "block": true
+        }
+      ]
+    },
+    "boundaryFollowup": "Visually rechecked on 30 November: terminal 6 is the printed page footer, removed from the completed answer. No award or identity changes."
+  },
+  {
+    "cardId": "acc-2020-hl-q4(d)",
+    "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+    "sourceSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+    "paperSource": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+    "paperSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+    "paperPages": [
+      7
+    ],
+    "reviewedPages": [
+      13
+    ],
+    "reviewedAt": "2026-11-30",
+    "kind": "wrong-task-row-reconstruction",
+    "observation": "PDF page 13, part (d): each of Milk 650 and Lamb 470 shares one merged [1] cell; the two depreciation entries share another [1] cell. Loan interest, light and heat, health insurance and repairs each carry [.5]. Keep each shared allocation together. Balance c/d 7,403 and the account totals are unpriced; the boxed 6 belongs to part (e). Retire all three page-11 journal rows.",
+    "preservedRowIds": [],
+    "retiredRowIds": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "before": {
+      "how": "grid",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Drawings milk Capital 650",
+          "marks": 1,
+          "page": 11,
+          "figure": "650"
+        },
+        {
+          "id": "r2",
+          "text": "Drawings milk Capital 650",
+          "marks": 2,
+          "page": 11,
+          "figure": "650"
+        },
+        {
+          "id": "r3",
+          "text": "Drawings milk Capital 650",
+          "marks": 1,
+          "page": 11,
+          "figure": "650"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "drawings-milk-lamb",
+          "text": "Milk 650; Lamb 470",
+          "marks": 1,
+          "page": 13,
+          "block": true
+        },
+        {
+          "id": "drawings-loan-interest",
+          "text": "Loan interest 175",
+          "marks": 0.5,
+          "page": 13,
+          "figure": "175"
+        },
+        {
+          "id": "drawings-light-heat",
+          "text": "Light and heat 468",
+          "marks": 0.5,
+          "page": 13,
+          "figure": "468"
+        },
+        {
+          "id": "drawings-health-insurance",
+          "text": "Health insurance 1,260",
+          "marks": 0.5,
+          "page": 13,
+          "figure": "1,260"
+        },
+        {
+          "id": "drawings-repairs",
+          "text": "Repairs 460",
+          "marks": 0.5,
+          "page": 13,
+          "figure": "460"
+        },
+        {
+          "id": "drawings-depreciation",
+          "text": "Depreciation – machinery 3,400; Depreciation - buildings 520",
+          "marks": 1,
+          "page": 13,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2022-ol-q7(c)",
+    "source": "paper-trail-corpus/markingschemes/2022/LC032GLP000EV.pdf",
+    "sourceSha256": "f4c863c68cd49c798e4df73d0c0afd6c38c104784885657f37cf3a146bd822f6",
+    "paperSource": "paper-trail-corpus/exampapers/2022/LC032GLP000EV.pdf",
+    "paperSha256": "23d8863fcc958ea2d7ad02ebbe47386c300e215d0687150e9b69bc7dc2b67aeb",
+    "paperPages": [
+      14
+    ],
+    "reviewedPages": [
+      14
+    ],
+    "reviewedAt": "2026-11-30",
+    "kind": "wrong-task-row-reconstruction",
+    "observation": "PDF page 14, part (c): restore Bar profit 19,400 [2] and Excess Income over Expenditure 66,900 [1]; remove Boathouse 680,000 [3], which belongs to the next task on page 15. The eight correct priced entries retain their row IDs. Visually correct the subscription calculation plus sign decoded as Cyrillic н. Unpriced totals 118,300 and (51,400) gain no claim.",
+    "preservedRowIds": [
+      "r1",
+      "r2",
+      "r3",
+      "r4",
+      "r5",
+      "r6",
+      "r7",
+      "r8"
+    ],
+    "retiredRowIds": [
+      "r9"
+    ],
+    "before": {
+      "how": "partition",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Subscriptions (64,200н2,100-3,600) 62,700",
+          "marks": 7,
+          "page": 14,
+          "figure": "62,700"
+        },
+        {
+          "id": "r2",
+          "text": "Investment interest 1,200",
+          "marks": 3,
+          "page": 14,
+          "figure": "1,200"
+        },
+        {
+          "id": "r3",
+          "text": "Annual sponsorship 18,000",
+          "marks": 3,
+          "page": 14,
+          "figure": "18,000"
+        },
+        {
+          "id": "r4",
+          "text": "Lotto (42,000 – 25,000) 17,000",
+          "marks": 4,
+          "page": 14,
+          "figure": "17,000"
+        },
+        {
+          "id": "r5",
+          "text": "General expense 26,200",
+          "marks": 2,
+          "page": 14,
+          "figure": "26,200"
+        },
+        {
+          "id": "r6",
+          "text": "Insurance (4,800 - 1,200) 3,600",
+          "marks": 4,
+          "page": 14,
+          "figure": "3,600"
+        },
+        {
+          "id": "r7",
+          "text": "Depreciation of boathouse 13,600",
+          "marks": 4,
+          "page": 14,
+          "figure": "13,600"
+        },
+        {
+          "id": "r8",
+          "text": "Depreciation of equipment 8,000",
+          "marks": 4,
+          "page": 14,
+          "figure": "8,000"
+        },
+        {
+          "id": "r9",
+          "text": "Boathouse 680,000",
+          "marks": 3,
+          "page": 15,
+          "figure": "680,000"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "income-bar-profit",
+          "text": "Bar profit 19,400",
+          "marks": 2,
+          "page": 14,
+          "figure": "19,400"
+        },
+        {
+          "id": "r1",
+          "text": "Subscriptions (64,200+2,100-3,600) 62,700",
+          "marks": 7,
+          "page": 14,
+          "figure": "62,700"
+        },
+        {
+          "id": "r2",
+          "text": "Investment interest 1,200",
+          "marks": 3,
+          "page": 14,
+          "figure": "1,200"
+        },
+        {
+          "id": "r3",
+          "text": "Annual sponsorship 18,000",
+          "marks": 3,
+          "page": 14,
+          "figure": "18,000"
+        },
+        {
+          "id": "r4",
+          "text": "Lotto (42,000 – 25,000) 17,000",
+          "marks": 4,
+          "page": 14,
+          "figure": "17,000"
+        },
+        {
+          "id": "r5",
+          "text": "General expense 26,200",
+          "marks": 2,
+          "page": 14,
+          "figure": "26,200"
+        },
+        {
+          "id": "r6",
+          "text": "Insurance (4,800 - 1,200) 3,600",
+          "marks": 4,
+          "page": 14,
+          "figure": "3,600"
+        },
+        {
+          "id": "r7",
+          "text": "Depreciation of boathouse 13,600",
+          "marks": 4,
+          "page": 14,
+          "figure": "13,600"
+        },
+        {
+          "id": "r8",
+          "text": "Depreciation of equipment 8,000",
+          "marks": 4,
+          "page": 14,
+          "figure": "8,000"
+        },
+        {
+          "id": "excess-income-expenditure",
+          "text": "Excess Income over Expenditure 66,900",
+          "marks": 1,
+          "page": 14,
+          "figure": "66,900"
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2024-hl-q8(b)(ii)",
+    "source": "paper-trail-corpus/markingschemes/2024/LC032ALP000EV.pdf",
+    "sourceSha256": "0a37ff4e3f89a02681473d4fab5d5d9e0f91c08b871ea7f82710221e40a21816",
+    "paperSource": "paper-trail-corpus/exampapers/2024/LC032ALP000EV.pdf",
+    "paperSha256": "b330b8ee2a25018b803072b1d8e33d8c19afde3feac5e13328d7f1290de2c625",
+    "paperPages": [
+      18
+    ],
+    "reviewedPages": [
+      30
+    ],
+    "reviewedAt": "2026-11-30",
+    "kind": "wrong-task-row-reconstruction",
+    "observation": "PDF page 30, part (b)(ii): five priced entries are Sales [3], Opening Stock [2], Purchases [3], Closing Stock [2] and Gross Profit [3]. Retain the existing Sales row ID. Retire the page-28 unit cost and page-29 heading. The cost of sales subtotal (119,400) is unpriced; closing-stock workings above and FIFO explanation below belong to adjacent tasks.",
+    "preservedRowIds": [
+      "r3"
+    ],
+    "retiredRowIds": [
+      "r1",
+      "r2"
+    ],
+    "before": {
+      "how": "partition",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "per unit €7.80",
+          "marks": 6,
+          "page": 28,
+          "figure": "€7.80"
+        },
+        {
+          "id": "r2",
+          "text": "the sales manager. (b) (i) Stock Valuation",
+          "marks": 4,
+          "page": 29
+        },
+        {
+          "id": "r3",
+          "text": "Sales 179,800",
+          "marks": 3,
+          "page": 30,
+          "figure": "179,800"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r3",
+          "text": "Sales 179,800",
+          "marks": 3,
+          "page": 30,
+          "figure": "179,800"
+        },
+        {
+          "id": "trading-opening-stock",
+          "text": "Opening Stock 40,000",
+          "marks": 2,
+          "page": 30,
+          "figure": "40,000"
+        },
+        {
+          "id": "trading-purchases",
+          "text": "Purchases 131,000",
+          "marks": 3,
+          "page": 30,
+          "figure": "131,000"
+        },
+        {
+          "id": "trading-closing-stock",
+          "text": "Closing Stock (51,600)",
+          "marks": 2,
+          "page": 30,
+          "figure": "(51,600)"
+        },
+        {
+          "id": "trading-gross-profit",
+          "text": "Gross Profit 60,400",
+          "marks": 3,
+          "page": 30,
+          "figure": "60,400"
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2022-hl-q7(b)",
+    "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+    "sourceSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+    "paperSource": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+    "paperSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+    "paperPages": [
+      14,
+      15
+    ],
+    "reviewedPages": [
+      30
+    ],
+    "reviewedAt": "2026-11-30",
+    "kind": "wrong-task-row-reconstruction",
+    "observation": "PDF page 30, part (b): retain nine correct income/expense entries, remove six page-28 balance-sheet entries totalling eight marks, and restore Sundry Expenses [1], loss on equipment [3], two depreciation entries [1] each and excess income [2]. Unpriced income 458,500 and expense (128,655) subtotals are not claims.",
+    "preservedRowIds": [
+      "r7",
+      "r8",
+      "r9",
+      "r10",
+      "r11",
+      "r12",
+      "r13",
+      "r14",
+      "r15"
+    ],
+    "retiredRowIds": [
+      "r1",
+      "r2",
+      "r3",
+      "r4",
+      "r5",
+      "r6"
+    ],
+    "before": {
+      "how": "partition",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Loan due W8 258,000",
+          "marks": 2,
+          "page": 28,
+          "figure": "258,000"
+        },
+        {
+          "id": "r2",
+          "text": "Loan Interest due W8 5,160",
+          "marks": 2,
+          "page": 28,
+          "figure": "5,160"
+        },
+        {
+          "id": "r3",
+          "text": "Subscriptions prepaid 1,000",
+          "marks": 1,
+          "page": 28,
+          "figure": "1,000"
+        },
+        {
+          "id": "r4",
+          "text": "Expenses due 440",
+          "marks": 1,
+          "page": 28,
+          "figure": "440"
+        },
+        {
+          "id": "r5",
+          "text": "Bar Creditors 700",
+          "marks": 1,
+          "page": 28,
+          "figure": "700"
+        },
+        {
+          "id": "r6",
+          "text": "Accumulated Fund 01/01/2021 596,750",
+          "marks": 1,
+          "page": 28,
+          "figure": "596,750"
+        },
+        {
+          "id": "r7",
+          "text": "Catering Profit W7 40,860",
+          "marks": 3,
+          "page": 30,
+          "figure": "40,860"
+        },
+        {
+          "id": "r8",
+          "text": "Bar Profit W9 38,040",
+          "marks": 6,
+          "page": 30,
+          "figure": "38,040"
+        },
+        {
+          "id": "r9",
+          "text": "Subscriptions W6 355,340",
+          "marks": 6,
+          "page": 30,
+          "figure": "355,340"
+        },
+        {
+          "id": "r10",
+          "text": "Life Memberships written off W11 6,000",
+          "marks": 2,
+          "page": 30,
+          "figure": "6,000"
+        },
+        {
+          "id": "r11",
+          "text": "Hockey Ireland Grant 13,500",
+          "marks": 1,
+          "page": 30,
+          "figure": "13,500"
+        },
+        {
+          "id": "r12",
+          "text": "Investment Income W5 1,260",
+          "marks": 3,
+          "page": 30,
+          "figure": "1,260"
+        },
+        {
+          "id": "r13",
+          "text": "Competition profit 3,500",
+          "marks": 1,
+          "page": 30,
+          "figure": "3,500"
+        },
+        {
+          "id": "r14",
+          "text": "Loan Interest W8 10,320",
+          "marks": 3,
+          "page": 30,
+          "figure": "10,320"
+        },
+        {
+          "id": "r15",
+          "text": "Coaching W10 15,850",
+          "marks": 2,
+          "page": 30,
+          "figure": "15,850"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r7",
+          "text": "Catering Profit W7 40,860",
+          "marks": 3,
+          "page": 30,
+          "figure": "40,860"
+        },
+        {
+          "id": "r8",
+          "text": "Bar Profit W9 38,040",
+          "marks": 6,
+          "page": 30,
+          "figure": "38,040"
+        },
+        {
+          "id": "r9",
+          "text": "Subscriptions W6 355,340",
+          "marks": 6,
+          "page": 30,
+          "figure": "355,340"
+        },
+        {
+          "id": "r10",
+          "text": "Life Memberships written off W11 6,000",
+          "marks": 2,
+          "page": 30,
+          "figure": "6,000"
+        },
+        {
+          "id": "r11",
+          "text": "Hockey Ireland Grant 13,500",
+          "marks": 1,
+          "page": 30,
+          "figure": "13,500"
+        },
+        {
+          "id": "r12",
+          "text": "Investment Income W5 1,260",
+          "marks": 3,
+          "page": 30,
+          "figure": "1,260"
+        },
+        {
+          "id": "r13",
+          "text": "Competition profit 3,500",
+          "marks": 1,
+          "page": 30,
+          "figure": "3,500"
+        },
+        {
+          "id": "r14",
+          "text": "Loan Interest W8 10,320",
+          "marks": 3,
+          "page": 30,
+          "figure": "10,320"
+        },
+        {
+          "id": "r15",
+          "text": "Coaching W10 15,850",
+          "marks": 2,
+          "page": 30,
+          "figure": "15,850"
+        },
+        {
+          "id": "income-sundry-expenses",
+          "text": "Sundry Expenses 64,360",
+          "marks": 1,
+          "page": 30,
+          "figure": "64,360"
+        },
+        {
+          "id": "income-loss-equipment",
+          "text": "Loss on sale of equipment W3 11,750",
+          "marks": 3,
+          "page": 30,
+          "figure": "11,750"
+        },
+        {
+          "id": "income-depreciation-equipment",
+          "text": "Depreciation equipment W1 7,375",
+          "marks": 1,
+          "page": 30,
+          "figure": "7,375"
+        },
+        {
+          "id": "income-depreciation-clubhouse",
+          "text": "Depreciation clubhouse W1 19,000",
+          "marks": 1,
+          "page": 30,
+          "figure": "19,000"
+        },
+        {
+          "id": "income-excess",
+          "text": "Excess of Income over Expenditure 329,845",
+          "marks": 2,
+          "page": 30,
+          "figure": "329,845"
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2023-hl-deferred-q9(a)",
+    "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+    "sourceSha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+    "paperSource": "paper-trail-corpus/deferredexams/2023/LC032ALP000EV.pdf",
+    "paperSha256": "ebbabf5da1d4d5d19a497acedde06446b88d369276dd2b61d74cccb90a964c29",
+    "paperPages": [
+      20
+    ],
+    "reviewedPages": [
+      19
+    ],
+    "reviewedAt": "2026-11-30",
+    "kind": "wrong-task-row-reconstruction",
+    "observation": "PDF page 19, part (a): reconstruct all 54 explicitly priced month cells, preserving the January–June columns from the original paper. The published heading says July–December 2023; retain the existing discrepancy note. Retire r7, which conflated the five one-month credit receipts under only the first two-mark allocation; restore those five cells (2+1+1+1+1) and the four two-month credit receipts (1 each). Retire the seven page-20 profit-and-loss rows. Preserve the other 45 priced cells and add their month/row labels. Do not price unmarked repeated amounts, totals or intermediate opening/closing balances. Printed marks sum to 58.",
+    "preservedRowIds": [
+      "r1",
+      "r2",
+      "r3",
+      "r4",
+      "r5",
+      "r6",
+      "r8",
+      "r9",
+      "r10",
+      "r11",
+      "r12",
+      "r13",
+      "r14",
+      "r15",
+      "r16",
+      "r17",
+      "r18",
+      "r19",
+      "r20",
+      "r21",
+      "r22",
+      "r23",
+      "r24",
+      "r25",
+      "r26",
+      "r27",
+      "r28",
+      "r29",
+      "r30",
+      "r31",
+      "r32",
+      "r33",
+      "r34",
+      "r35",
+      "r36",
+      "r37",
+      "r38",
+      "r39",
+      "r40",
+      "r41",
+      "r42",
+      "r43",
+      "r44",
+      "r45",
+      "r46"
+    ],
+    "retiredRowIds": [
+      "r7",
+      "r47",
+      "r48",
+      "r49",
+      "r50",
+      "r51",
+      "r52",
+      "r53"
+    ],
+    "before": {
+      "how": "partition",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Cash Sales Receipts 47,040",
+          "marks": 1,
+          "page": 19,
+          "figure": "47,040"
+        },
+        {
+          "id": "r2",
+          "text": "Cash Sales Receipts 70,560",
+          "marks": 1,
+          "page": 19,
+          "figure": "70,560"
+        },
+        {
+          "id": "r3",
+          "text": "Cash Sales Receipts 94,080",
+          "marks": 1,
+          "page": 19,
+          "figure": "94,080"
+        },
+        {
+          "id": "r4",
+          "text": "Cash Sales Receipts 65,856",
+          "marks": 1,
+          "page": 19,
+          "figure": "65,856"
+        },
+        {
+          "id": "r5",
+          "text": "Cash Sales Receipts 58,800",
+          "marks": 1,
+          "page": 19,
+          "figure": "58,800"
+        },
+        {
+          "id": "r6",
+          "text": "Cash Sales Receipts 49,392",
+          "marks": 1,
+          "page": 19,
+          "figure": "49,392"
+        },
+        {
+          "id": "r7",
+          "text": "- 36,000 54,000 72,000 50,400 45,000 (1 month) Credit Sales",
+          "marks": 2,
+          "page": 19,
+          "block": true
+        },
+        {
+          "id": "r8",
+          "text": "Credit pur (1 month) - 32,300",
+          "marks": 2,
+          "page": 19,
+          "figure": "32,300"
+        },
+        {
+          "id": "r9",
+          "text": "Credit pur (1 month) - 40,850",
+          "marks": 1,
+          "page": 19,
+          "figure": "40,850"
+        },
+        {
+          "id": "r10",
+          "text": "Credit pur (1 month) - 55,100",
+          "marks": 1,
+          "page": 19,
+          "figure": "55,100"
+        },
+        {
+          "id": "r11",
+          "text": "Credit pur (1 month) - 38,950",
+          "marks": 1,
+          "page": 19,
+          "figure": "38,950"
+        },
+        {
+          "id": "r12",
+          "text": "Credit pur (1 month) - 32,300",
+          "marks": 1,
+          "page": 19,
+          "figure": "32,300"
+        },
+        {
+          "id": "r13",
+          "text": "- - 34,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "34,000"
+        },
+        {
+          "id": "r14",
+          "text": "- - 43,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "43,000"
+        },
+        {
+          "id": "r15",
+          "text": "- - 58,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "58,000"
+        },
+        {
+          "id": "r16",
+          "text": "- - 41,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "41,000"
+        },
+        {
+          "id": "r17",
+          "text": "Wages 18,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "18,000"
+        },
+        {
+          "id": "r18",
+          "text": "Wages 21,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "21,000"
+        },
+        {
+          "id": "r19",
+          "text": "Wages 24,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "24,000"
+        },
+        {
+          "id": "r20",
+          "text": "Wages 20,400",
+          "marks": 1,
+          "page": 19,
+          "figure": "20,400"
+        },
+        {
+          "id": "r21",
+          "text": "Wages 19,500",
+          "marks": 1,
+          "page": 19,
+          "figure": "19,500"
+        },
+        {
+          "id": "r22",
+          "text": "Wages 18,300",
+          "marks": 1,
+          "page": 19,
+          "figure": "18,300"
+        },
+        {
+          "id": "r23",
+          "text": "Variable O/Hs 20,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "20,000"
+        },
+        {
+          "id": "r24",
+          "text": "Variable O/Hs 40,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "40,000"
+        },
+        {
+          "id": "r25",
+          "text": "Variable O/Hs 28,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "28,000"
+        },
+        {
+          "id": "r26",
+          "text": "Variable O/Hs 25,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "25,000"
+        },
+        {
+          "id": "r27",
+          "text": "Variable O/Hs 21,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "21,000"
+        },
+        {
+          "id": "r28",
+          "text": "Fixed O/Hs (-depr) 21,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "21,000"
+        },
+        {
+          "id": "r29",
+          "text": "Equipment 144,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "144,000"
+        },
+        {
+          "id": "r30",
+          "text": "Loan instalments - 6,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "6,000"
+        },
+        {
+          "id": "r31",
+          "text": "Loan Interest 600",
+          "marks": 1,
+          "page": 19,
+          "figure": "600"
+        },
+        {
+          "id": "r32",
+          "text": "Loan Interest 570",
+          "marks": 1,
+          "page": 19,
+          "figure": "570"
+        },
+        {
+          "id": "r33",
+          "text": "Loan Interest 540",
+          "marks": 1,
+          "page": 19,
+          "figure": "540"
+        },
+        {
+          "id": "r34",
+          "text": "Loan Interest 510",
+          "marks": 1,
+          "page": 19,
+          "figure": "510"
+        },
+        {
+          "id": "r35",
+          "text": "Loan Interest 480",
+          "marks": 1,
+          "page": 19,
+          "figure": "480"
+        },
+        {
+          "id": "r36",
+          "text": "Loan Interest 450",
+          "marks": 1,
+          "page": 19,
+          "figure": "450"
+        },
+        {
+          "id": "r37",
+          "text": "Net Cash (150,560)",
+          "marks": 1,
+          "page": 19,
+          "figure": "(150,560)"
+        },
+        {
+          "id": "r38",
+          "text": "Net Cash (4310)",
+          "marks": 1,
+          "page": 19,
+          "figure": "(4310)"
+        },
+        {
+          "id": "r39",
+          "text": "Net Cash 17,690",
+          "marks": 1,
+          "page": 19,
+          "figure": "17,690"
+        },
+        {
+          "id": "r40",
+          "text": "Net Cash 17,846",
+          "marks": 1,
+          "page": 19,
+          "figure": "17,846"
+        },
+        {
+          "id": "r41",
+          "text": "Net Cash 12,270",
+          "marks": 1,
+          "page": 19,
+          "figure": "12,270"
+        },
+        {
+          "id": "r42",
+          "text": "Net Cash 4,742",
+          "marks": 1,
+          "page": 19,
+          "figure": "4,742"
+        },
+        {
+          "id": "r43",
+          "text": "Bank Loan 120,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "120,000"
+        },
+        {
+          "id": "r44",
+          "text": "Opening Balance 30,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "30,000"
+        },
+        {
+          "id": "r45",
+          "text": "Opening Balance 36,936",
+          "marks": 1,
+          "page": 19,
+          "figure": "36,936"
+        },
+        {
+          "id": "r46",
+          "text": "Closing Balance 41,678",
+          "marks": 3,
+          "page": 19,
+          "figure": "41,678"
+        },
+        {
+          "id": "r47",
+          "text": "Sales 984,000",
+          "marks": 1,
+          "page": 20,
+          "figure": "984,000"
+        },
+        {
+          "id": "r48",
+          "text": "+Purchases 480,000",
+          "marks": 1,
+          "page": 20,
+          "figure": "480,000"
+        },
+        {
+          "id": "r49",
+          "text": "Wages 121,200",
+          "marks": 1,
+          "page": 20,
+          "figure": "121,200"
+        },
+        {
+          "id": "r50",
+          "text": "Variable Overheads 164,000",
+          "marks": 1,
+          "page": 20,
+          "figure": "164,000"
+        },
+        {
+          "id": "r51",
+          "text": "Fixed Overheads 126,000",
+          "marks": 1,
+          "page": 20,
+          "figure": "126,000"
+        },
+        {
+          "id": "r52",
+          "text": "months) 12,000",
+          "marks": 1,
+          "page": 20,
+          "figure": "12,000"
+        },
+        {
+          "id": "r53",
+          "text": "Discount allowed (984,000 x 40% x 2%) 7,872",
+          "marks": 2,
+          "page": 20,
+          "figure": "7,872"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "January — Cash Sales Receipts 47,040",
+          "marks": 1,
+          "page": 19,
+          "figure": "47,040"
+        },
+        {
+          "id": "r2",
+          "text": "February — Cash Sales Receipts 70,560",
+          "marks": 1,
+          "page": 19,
+          "figure": "70,560"
+        },
+        {
+          "id": "r3",
+          "text": "March — Cash Sales Receipts 94,080",
+          "marks": 1,
+          "page": 19,
+          "figure": "94,080"
+        },
+        {
+          "id": "r4",
+          "text": "April — Cash Sales Receipts 65,856",
+          "marks": 1,
+          "page": 19,
+          "figure": "65,856"
+        },
+        {
+          "id": "r5",
+          "text": "May — Cash Sales Receipts 58,800",
+          "marks": 1,
+          "page": 19,
+          "figure": "58,800"
+        },
+        {
+          "id": "r6",
+          "text": "June — Cash Sales Receipts 49,392",
+          "marks": 1,
+          "page": 19,
+          "figure": "49,392"
+        },
+        {
+          "id": "credit-receipts-one-month-february",
+          "text": "February — Credit Sales Receipts (1 month) 36,000",
+          "marks": 2,
+          "page": 19,
+          "figure": "36,000"
+        },
+        {
+          "id": "credit-receipts-one-month-march",
+          "text": "March — Credit Sales Receipts (1 month) 54,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "54,000"
+        },
+        {
+          "id": "credit-receipts-one-month-april",
+          "text": "April — Credit Sales Receipts (1 month) 72,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "72,000"
+        },
+        {
+          "id": "credit-receipts-one-month-may",
+          "text": "May — Credit Sales Receipts (1 month) 50,400",
+          "marks": 1,
+          "page": 19,
+          "figure": "50,400"
+        },
+        {
+          "id": "credit-receipts-one-month-june",
+          "text": "June — Credit Sales Receipts (1 month) 45,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "45,000"
+        },
+        {
+          "id": "credit-receipts-two-months-march",
+          "text": "March — Credit Sales Receipts (2 month) 36,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "36,000"
+        },
+        {
+          "id": "credit-receipts-two-months-april",
+          "text": "April — Credit Sales Receipts (2 month) 54,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "54,000"
+        },
+        {
+          "id": "credit-receipts-two-months-may",
+          "text": "May — Credit Sales Receipts (2 month) 72,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "72,000"
+        },
+        {
+          "id": "credit-receipts-two-months-june",
+          "text": "June — Credit Sales Receipts (2 month) 50,400",
+          "marks": 1,
+          "page": 19,
+          "figure": "50,400"
+        },
+        {
+          "id": "r8",
+          "text": "February — Credit pur (1 month) 32,300",
+          "marks": 2,
+          "page": 19,
+          "figure": "32,300"
+        },
+        {
+          "id": "r9",
+          "text": "March — Credit pur (1 month) 40,850",
+          "marks": 1,
+          "page": 19,
+          "figure": "40,850"
+        },
+        {
+          "id": "r10",
+          "text": "April — Credit pur (1 month) 55,100",
+          "marks": 1,
+          "page": 19,
+          "figure": "55,100"
+        },
+        {
+          "id": "r11",
+          "text": "May — Credit pur (1 month) 38,950",
+          "marks": 1,
+          "page": 19,
+          "figure": "38,950"
+        },
+        {
+          "id": "r12",
+          "text": "June — Credit pur (1 month) 32,300",
+          "marks": 1,
+          "page": 19,
+          "figure": "32,300"
+        },
+        {
+          "id": "r13",
+          "text": "March — Credit purchases (2 month) 34,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "34,000"
+        },
+        {
+          "id": "r14",
+          "text": "April — Credit purchases (2 month) 43,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "43,000"
+        },
+        {
+          "id": "r15",
+          "text": "May — Credit purchases (2 month) 58,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "58,000"
+        },
+        {
+          "id": "r16",
+          "text": "June — Credit purchases (2 month) 41,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "41,000"
+        },
+        {
+          "id": "r17",
+          "text": "January — Wages 18,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "18,000"
+        },
+        {
+          "id": "r18",
+          "text": "February — Wages 21,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "21,000"
+        },
+        {
+          "id": "r19",
+          "text": "March — Wages 24,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "24,000"
+        },
+        {
+          "id": "r20",
+          "text": "April — Wages 20,400",
+          "marks": 1,
+          "page": 19,
+          "figure": "20,400"
+        },
+        {
+          "id": "r21",
+          "text": "May — Wages 19,500",
+          "marks": 1,
+          "page": 19,
+          "figure": "19,500"
+        },
+        {
+          "id": "r22",
+          "text": "June — Wages 18,300",
+          "marks": 1,
+          "page": 19,
+          "figure": "18,300"
+        },
+        {
+          "id": "r23",
+          "text": "January — Variable O/Hs 20,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "20,000"
+        },
+        {
+          "id": "r24",
+          "text": "March — Variable O/Hs 40,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "40,000"
+        },
+        {
+          "id": "r25",
+          "text": "April — Variable O/Hs 28,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "28,000"
+        },
+        {
+          "id": "r26",
+          "text": "May — Variable O/Hs 25,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "25,000"
+        },
+        {
+          "id": "r27",
+          "text": "June — Variable O/Hs 21,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "21,000"
+        },
+        {
+          "id": "r28",
+          "text": "January — Fixed O/Hs (-depr) 21,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "21,000"
+        },
+        {
+          "id": "r29",
+          "text": "January — Equipment 144,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "144,000"
+        },
+        {
+          "id": "r30",
+          "text": "February — Loan instalments 6,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "6,000"
+        },
+        {
+          "id": "r31",
+          "text": "January — Loan Interest 600",
+          "marks": 1,
+          "page": 19,
+          "figure": "600"
+        },
+        {
+          "id": "r32",
+          "text": "February — Loan Interest 570",
+          "marks": 1,
+          "page": 19,
+          "figure": "570"
+        },
+        {
+          "id": "r33",
+          "text": "March — Loan Interest 540",
+          "marks": 1,
+          "page": 19,
+          "figure": "540"
+        },
+        {
+          "id": "r34",
+          "text": "April — Loan Interest 510",
+          "marks": 1,
+          "page": 19,
+          "figure": "510"
+        },
+        {
+          "id": "r35",
+          "text": "May — Loan Interest 480",
+          "marks": 1,
+          "page": 19,
+          "figure": "480"
+        },
+        {
+          "id": "r36",
+          "text": "June — Loan Interest 450",
+          "marks": 1,
+          "page": 19,
+          "figure": "450"
+        },
+        {
+          "id": "r37",
+          "text": "January — Net Cash (150,560)",
+          "marks": 1,
+          "page": 19,
+          "figure": "(150,560)"
+        },
+        {
+          "id": "r38",
+          "text": "February — Net Cash (4310)",
+          "marks": 1,
+          "page": 19,
+          "figure": "(4310)"
+        },
+        {
+          "id": "r39",
+          "text": "March — Net Cash 17,690",
+          "marks": 1,
+          "page": 19,
+          "figure": "17,690"
+        },
+        {
+          "id": "r40",
+          "text": "April — Net Cash 17,846",
+          "marks": 1,
+          "page": 19,
+          "figure": "17,846"
+        },
+        {
+          "id": "r41",
+          "text": "May — Net Cash 12,270",
+          "marks": 1,
+          "page": 19,
+          "figure": "12,270"
+        },
+        {
+          "id": "r42",
+          "text": "June — Net Cash 4,742",
+          "marks": 1,
+          "page": 19,
+          "figure": "4,742"
+        },
+        {
+          "id": "r43",
+          "text": "January — Bank Loan 120,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "120,000"
+        },
+        {
+          "id": "r44",
+          "text": "January — Opening Balance 30,000",
+          "marks": 1,
+          "page": 19,
+          "figure": "30,000"
+        },
+        {
+          "id": "r45",
+          "text": "June — Opening Balance 36,936",
+          "marks": 1,
+          "page": 19,
+          "figure": "36,936"
+        },
+        {
+          "id": "r46",
+          "text": "June — Closing Balance 41,678",
+          "marks": 3,
+          "page": 19,
+          "figure": "41,678"
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2011-hl-q3(b)(ii)",
+    "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+    "sourceSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+    "paperSource": "paper-trail-corpus/exampapers/2011/LC032ALP000EV.pdf",
+    "paperSha256": "fb721679b161776114ea84209ee167b4b172c6c00a652782d018cec2db29a1a3",
+    "paperPages": [
+      4
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The complete qualified/unqualified report explanation runs to the final sentence about unsatisfactory accounts or director’s report. The printed [8] is one block allocation, with no prices on the five listed conditions. Restore the full block; retain original-source manual scoring.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(ii) Unqualified and Qualified Auditor’s Report An unqualified auditor’s report is often referred to as a clean report. A report is unqualified when the auditor in his/her opinion is satisfied that the following apply: x the financial statements give a true and fair view of the state of affairs of the company at the end of the year and of it’s profit and loss account for the year. x the financial ",
+          "marks": 8,
+          "page": 9
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Unqualified and Qualified Auditor’s Report An unqualified auditor’s report is often referred to as a clean report. A report is unqualified when the auditor in his/her opinion is satisfied that the following apply: • the financial statements give a true and fair view of the state of affairs of the company at the end of the year and of it’s profit and loss account for the year. • the financial statements are prepared in accordance with the Companies Acts. • all the information necessary for the audit was available • the information given by the directors is consistent with the financial statements • the net assets are more than 50% of the called up capital A qualified auditor’s report is when an auditor in his/her opinion is not satisfied or is unable to conclude that all or any of the above apply: The report will state the elements of the accounts or of the director’s report that are unsatisfactory.",
+          "marks": 8,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2011-hl-q4(b)",
+    "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+    "sourceSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+    "paperSource": "paper-trail-corpus/exampapers/2011/LC032ALP000EV.pdf",
+    "paperSha256": "fb721679b161776114ea84209ee167b4b172c6c00a652782d018cec2db29a1a3",
+    "paperPages": [
+      5
+    ],
+    "reviewedPages": [
+      10
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The record-keeping advice ends at reliance on estimates. The subsequent Workings section belongs to part (a); remove the light-and-heat calculation spill. The advice has one unsplit eight-mark allocation; retain original-source manual scoring.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(b) O’Hagan should keep a detailed cash book and general ledger supported by appropriate subsidiary day books. This would enable O’Hagan to prepare an accurate trading and profit and loss account and therefore would avoid reliance on estimates. Workings Light and heat - amount paid 8,100 Add electricity due 31/12/2010 620 Less drawings (1,744) Rates - amount paid 8,400 Add rates prepaid 1/1/2010 1",
+          "marks": 8,
+          "page": 10,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "O’Hagan should keep a detailed cash book and general ledger supported by appropriate subsidiary day books. This would enable O’Hagan to prepare an accurate trading and profit and loss account and therefore would avoid reliance on estimates.",
+          "marks": 8,
+          "page": 10,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2011-hl-q5(c)",
+    "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+    "sourceSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+    "paperSource": "paper-trail-corpus/exampapers/2011/LC032ALP000EV.pdf",
+    "paperSha256": "fb721679b161776114ea84209ee167b4b172c6c00a652782d018cec2db29a1a3",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      13
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The four listed limitations continue through monopoly position, economic climate, staff morale and management/staff relationships. The scheme gives ten marks for the whole task without per-limitation prices; retain original-source manual scoring.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(c) Limitations of ratio analysis x It analyses past figures only and these figures are quickly out of date (historical). It merely gives us clues to the future. x Ratios do not show seasonal fluctuations x Firms use different accounting bases and therefore company comparisons are not accurate x Financial Statements give limited pictures of a business. Other important aspects of a company are not ",
+          "marks": 10,
+          "page": 13,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Limitations of ratio analysis • It analyses past figures only and these figures are quickly out of date (historical). It merely gives us clues to the future. • Ratios do not show seasonal fluctuations • Firms use different accounting bases and therefore company comparisons are not accurate • Financial Statements give limited pictures of a business. Other important aspects of a company are not revealed in the Financial Statements. Accounts alone cannot measure aspects which may be extremely significant such as monopoly position, economic climate, staff morale and management/staff relationships.",
+          "marks": 10,
+          "page": 13,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2011-hl-q6(d)(i)",
+    "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+    "sourceSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+    "paperSource": "paper-trail-corpus/exampapers/2011/LC032ALP000EV.pdf",
+    "paperSha256": "fb721679b161776114ea84209ee167b4b172c6c00a652782d018cec2db29a1a3",
+    "paperPages": [
+      7
+    ],
+    "reviewedPages": [
+      15
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The paper requests two limitations; the scheme lists six acceptable limitations under one [6] allocation. Restore all six alternatives through receipts for the current year and other years. Do not invent a three-mark price or require all alternatives; retain manual task marks.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Limitations of a Receipts and Payments Account. x does not show whether the club is raising enough funds to cover its running costs x amounts due but unpaid at the end of the accounting period are not included x only shows an increase or decrease in cash although there could be outstanding bills x does not take into account losses such as depreciation x does not show whether the club bar or restau",
+          "marks": 6,
+          "page": 15
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Limitations of a Receipts and Payments Account. • does not show whether the club is raising enough funds to cover its running costs • amounts due but unpaid at the end of the accounting period are not included • only shows an increase or decrease in cash although there could be outstanding bills • does not take into account losses such as depreciation • does not show whether the club bar or restaurant are profitable • does not distinguish between receipts for the current year and other years",
+          "marks": 6,
+          "page": 15,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2011-hl-q6(d)(ii)",
+    "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+    "sourceSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+    "paperSource": "paper-trail-corpus/exampapers/2011/LC032ALP000EV.pdf",
+    "paperSha256": "fb721679b161776114ea84209ee167b4b172c6c00a652782d018cec2db29a1a3",
+    "paperPages": [
+      7
+    ],
+    "reviewedPages": [
+      16
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The nine-mark advice continues through the funding alternatives, exclusion of the levy reserve, funds available table and short-term borrowing conclusion. Stop before Question 6 - Workings. This is one unsplit allocation with no individual step prices; retain the original table and complete advice in the inline source with manual task marks.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "partition",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(d) (ii) Yes I would advise the treasurer to go ahead and install the floodlights. The improved facilities would allow longer use of club courts resulting in added income from usage. This could enable the club to increase its membership and thereby increase the annual surplus of income as well as greater usage of restaurant and bar. The club is in a strong financial position: It has a surplus of i",
+          "marks": 9,
+          "page": 16
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Yes I would advise the treasurer to go ahead and install the floodlights. The improved facilities would allow longer use of club courts resulting in added income from usage. This could enable the club to increase its membership and thereby increase the annual surplus of income as well as greater usage of restaurant and bar. The club is in a strong financial position: It has a surplus of income over expenditure of €34,894 in the current year. At this rate of surplus enough funds would be generated in little over two years. The club has increased its bank balance to €45,180 after paying off a loan of €30,000 during the year. [includes levy €20,000] To fund the expenditure of €70,000 the club could use the cash balance of €45,180, the prize bonds of €4,400 and withdraw €20,420 from the investment fund. The club should avoid using any of the funds raised through the levy as this is more than likely earmarked for other purposes and these funds may be needed for future capital expenditure. Funds available without Reserve Fund Investments 50,000 Prize bonds 4,400 Bank balance 45,180 99,580 Less Levy (40,000) Net available 59,580 Borrow the remainder in the short term as the club is capable of paying back quickly through its regular income sources.",
+          "marks": 9,
+          "page": 16,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2011-hl-q5(b)",
+    "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+    "sourceSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+    "paperSource": "paper-trail-corpus/exampapers/2011/LC032ALP000EV.pdf",
+    "paperSha256": "fb721679b161776114ea84209ee167b4b172c6c00a652782d018cec2db29a1a3",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      12,
+      13
+    ],
+    "reviewedAt": "2026-11-30",
+    "kind": "complete-priced-blocks",
+    "assessmentMode": "rows",
+    "observation": "Restore all seven source-priced blocks, including the paragraphs missing behind three headings. Sector OR Purpose for which loan is required share one five-mark allocation, kept in one row. Conclusion carries [4] with no sample conclusion supplied; retain that label and price without inventing wording. The scheme total is 7+7+6+6+5+5+4=40. All existing row IDs retain the same source allocation.",
+    "preservedRowIds": [
+      "r1",
+      "r2",
+      "r3",
+      "r4",
+      "r5",
+      "r6",
+      "r7"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Return on Capital Employed",
+          "marks": 7,
+          "page": 12
+        },
+        {
+          "id": "r2",
+          "text": "Liquidity",
+          "marks": 7,
+          "page": 12
+        },
+        {
+          "id": "r3",
+          "text": "Gearing The company is lowly geared but gearing has become less favourable after rising from 32% to 36.45%. The gearing will get worse with a further loan of €400,000. The gearing with the loan will be",
+          "marks": 6,
+          "page": 13
+        },
+        {
+          "id": "r4",
+          "text": "Security The Fixed Assets are valued at cost at €942,800 but one should question the depreciation policy to ascertain the real value of the tangible assets. One should also question the value of intangible assets",
+          "marks": 6,
+          "page": 13
+        },
+        {
+          "id": "r5",
+          "text": "Dividend Cover/policy",
+          "marks": 5,
+          "page": 13
+        },
+        {
+          "id": "r6",
+          "text": "Sector Sully plc is involved in the construction industry. There is grave concern about the industry in the current climate and prospects in not encouraging in medium term Further questions about current value of fixed assets and serious question about the ability of Sully plc to generate any/enough profits to pay back/service loan as the construction industry has declined significantly in recent ",
+          "marks": 5,
+          "page": 13
+        },
+        {
+          "id": "r7",
+          "text": "Conclusion",
+          "marks": 4,
+          "page": 13
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Return on Capital Employed The company is profitable but less profitable in 2010 than in 2009. The ROCE has disimproved from 8.1% to 7.0%. This is less than the 8% interest to be charged on the loan. Why borrow/ loan at 8% if the return is only 7%.",
+          "marks": 7,
+          "page": 12,
+          "block": true
+        },
+        {
+          "id": "r2",
+          "text": "Liquidity The acid test ratio of 0.43 to 1 is very poor. It has worsened from 0.7 to 1 since 2009. Sully plc has a serious liquidity problem. It has only 43c of liquid assets available for each €1 owed. The Liquidity problem will worsen if loan is granted. The company will/may not be able to pay extra interest",
+          "marks": 7,
+          "page": 12,
+          "block": true
+        },
+        {
+          "id": "r3",
+          "text": "Gearing The company is lowly geared but gearing has become less favourable after rising from 32% to 36.45%. The gearing will get worse with a further loan of €400,000. The gearing with the loan will be 56%. The Interest Cover has disimproved from 5 times in 2009 to 3.3 times in 2010. This cover will get much worse if a loan of €400,000 is granted",
+          "marks": 6,
+          "page": 13,
+          "block": true
+        },
+        {
+          "id": "r4",
+          "text": "Security The Fixed Assets are valued at cost at €942,800 but one should question the depreciation policy to ascertain the real value of the tangible assets. One should also question the value of intangible assets The Investments have a market value of €90,000 but cost €150,800. Already €240,000 is committed to securing debenture. The balance sheet value of tangible fixed assets is €642,000 leaving €402,000 after security committed to debentures. The security is not adequate.",
+          "marks": 6,
+          "page": 13,
+          "block": true
+        },
+        {
+          "id": "r5",
+          "text": "Dividend Cover/policy The Dividend Cover is 1.6 times. This has worsened from 1.9 times in 2009. The Dividend Cover is low. Not enough of earnings are retained. This would jeopardise the repayment of the loan.",
+          "marks": 5,
+          "page": 13,
+          "block": true
+        },
+        {
+          "id": "r6",
+          "text": "Sector Sully plc is involved in the construction industry. There is grave concern about the industry in the current climate and prospects in not encouraging in medium term Further questions about current value of fixed assets and serious question about the ability of Sully plc to generate any/enough profits to pay back/service loan as the construction industry has declined significantly in recent times due to the slow down in economic growth. Property developers are finding it hard to sell properties and this in turn has a knock on effect for companies in the construction industry as building has almost come to a standstill. The overall worsening state of the economy is having a very negative effect on the construction industry. OR Purpose for which loan is required The loan is required for future expansion. Future expansion should be more specific. It is questionable whether Sully plc could generate extra income to service the loan.",
+          "marks": 5,
+          "page": 13,
+          "block": true
+        },
+        {
+          "id": "r7",
+          "text": "Conclusion",
+          "marks": 4,
+          "page": 13,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(a)(i)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current row is only the Purchases heading. Restore the complete derivation ending at 396,000. The original [10] prices the calculation as one block, with no printed step prices. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(a) (i) Purchases",
+          "marks": 10,
+          "page": 9
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Purchases\n680,000 − 300,000 = 380,000\nAdd closing stock 58,000\n438,000\nLess opening stock (42,000)\n396,000",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(a)(ii)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current extract keeps formula labels but loses the figures and 78.95% result. Restore both the ratio and the substitution. One [10] prices the complete calculation. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(ii) Percentage Mark up on cost Gross profit 100 Cost of sales 1",
+          "marks": 10,
+          "page": 9
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Percentage Mark up on cost\nGross profit / Cost of sales × 100 / 1\n300,000 / 380,000 × 100 / 1 = 78.95%",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(a)(iii)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current extract loses the figures and 11.76% result. Restore the full net-profit-margin calculation under its single [10]. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(iii) Net Profit Margin Net profit 100 Sales 1",
+          "marks": 10,
+          "page": 9
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Net Profit Margin\nNet profit / Sales × 100 / 1\n80,000 / 680,000 × 100 / 1 = 11.76%",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(a)(iv)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current extract retains 10.73 days but omits the 20,000 and 680,000 substitution. Restore the full calculation under its single [10]. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(iv) Period of credit given to debtors Debtors 365 Credit sales 1 × = 10.73 days",
+          "marks": 10,
+          "page": 9
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Period of credit given to debtors\nDebtors / Credit sales × 365 / 1\n20,000 / 680,000 × 365 / 1 = 10.73 days",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(b)(i)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current extract keeps only the €50,000 application and omits the requested definition. Restore the definition and its application under one [10]; do not assign separate prices. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Depreciation in the above balance sheet is €50,000.",
+          "marks": 10,
+          "page": 9,
+          "figure": "€50,000."
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Depreciation: This is the loss in value of a fixed asset during the year due to wear and tear or the passage of time. A business will decide a suitable percentage for the yearly charge. Depreciation in the above balance sheet is €50,000.",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(b)(ii)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current extract keeps the fixed-assets amount but omits the definition. Restore both under the one [10] allocation. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "McBreen has fixed assets worth €450,000.",
+          "marks": 10,
+          "page": 9,
+          "figure": "€450,000."
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Tangible Assets: These are assets that have real value and can be seen. McBreen has fixed assets worth €450,000.",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(b)(iii)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current extract is only the final 422,000 fragment. Restore the definition and both components, without inventing subprices for the table. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "the 422,000",
+          "marks": 10,
+          "page": 9,
+          "figure": "422,000"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Shareholders’ Funds: The amount of money that belongs to the shareholders in the business made up of:\nIssued share capital 342,000\nRetained profit 80,000\n422,000",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(b)(iv)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current extract is only issue €1. Restore the complete definition and the authorised-capital example under one [10]. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "partition",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "issue €1",
+          "marks": 10,
+          "page": 9,
+          "figure": "€1"
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Authorised Share Capital: The amount of shares that McBreen Ltd can issue e.g. €600,000 €1 ordinary shares.",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(c)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The current row repeats Authorised Share Capital from part (b)(iv), not the acid-test calculation and interpretation requested by part (c). Retire that wrong-task row identity; show the correct complete calculation and interpretation under one [10]. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [],
+    "retiredRowIds": [
+      "r1"
+    ],
+    "before": {
+      "how": "partition",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Authorised Share Capital: The amount shares that McBreen Ltd can issue",
+          "marks": 10,
+          "page": 9
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "acid-test-source",
+          "text": "Acid Test Ratio:\n(210,000 − 58,000) : 88,000 = 1.73 : 1\nThis ratio tells us that for every €1 they owe they have liquid assets of €1.73. This is better than the recommended ratio of 1 : 1.",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2016-ol-q5(d)",
+    "source": "paper-trail-corpus/markingschemes/2016/LC032GLP000EV.pdf",
+    "sourceSha256": "4c58907dbef0d6e1bddd85cbb1c826dd71fa1b334e6a34fe1a8670983468e736",
+    "paperSource": "paper-trail-corpus/exampapers/2016/LC032GLP000EV.pdf",
+    "paperSha256": "66539dbae778e2705f8e35dc9138388d3df1b299345bc3aae7ae41e4eb04d74a",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      9
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The full return-on-capital calculation and interpretation are printed under an explicit [10]. Remove the page-footer 7 and the false inferred flag. The published block contains no independently priced substeps. Keep the complete original page and bounded manual task marking, allowing partial credit without invented prices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(d) Return on Capital Employed: Net profit + interest 100 80,000 + 9,000 100 × = × = 15.56% Capital employed 1 572,000 1 Return on capital employed has decreased from 18% in 2014 to 15.56% in 2015. This is a decrease of 2.44%. This is a good return, the business is profitable, and you would only get a return of about 2/3% from a bank or risk free investment. 7",
+          "marks": 10,
+          "page": 9,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Return on Capital Employed:\n(Net profit + interest) / Capital employed × 100 / 1 = (80,000 + 9,000) / 572,000 × 100 / 1 = 15.56%\nReturn on capital employed has decreased from 18% in 2014 to 15.56% in 2015. This is a decrease of 2.44%. This is a good return, the business is profitable, and you would only get a return of about 2/3% from a bank or risk free investment.",
+          "marks": 10,
+          "page": 9,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2012-hl-q2(c)",
+    "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+    "sourceSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+    "paperSource": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+    "paperSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+    "paperPages": [
+      3
+    ],
+    "reviewedPages": [
+      8
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The complete trial-balance purpose and all six accepted error alternatives are printed under a single six-mark allocation. The paper requires the purpose plus two error types; do not require all alternatives or invent subprices.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) A Trial Balance is prepared in order to test the accuracy of double entry bookkeeping before preparing Final Accounts. A Trial Balance should have the same total of debits and credits and have the same amounts because under double entry bookkeeping every debit entry should have a corresponding credit entry. (ii) Errors not revealed by a trial balance: Errors of original entry – errors made in ",
+          "marks": 6,
+          "page": 8,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) A Trial Balance is prepared in order to test the accuracy of double entry bookkeeping before preparing Final Accounts. A Trial Balance should have the same total of debits and credits and have the same amounts because under double entry bookkeeping every debit entry should have a corresponding credit entry. (ii) Errors not revealed by a trial balance: Errors of original entry – errors made in books of first entry Errors of principle – incorrect class of account – entering an asset in an expense account Errors of complete omission – where both debit and credit are omitted Errors of commission – posting to wrong account but to the correct side of correct type of account Compensating errors – where errors of equal value cancel each other out Reversal of entries – where the debit entry is on the credit side and the credit entry is on the debit",
+          "marks": 6,
+          "page": 8,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2012-hl-q4(e)",
+    "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+    "sourceSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+    "paperSource": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+    "paperSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+    "paperPages": [
+      5
+    ],
+    "reviewedPages": [
+      12
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The six purposes end before Workings. The three-mark allocation is explicit, so remove the false inferred flag and the subsequent interest calculation.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(e) Purpose of farm accounts To establish the performance of each section of the farm for comparative purposes To back up applications for bank loans and specific grants To ascertain tax liability To facilitate planning/budgeting To find out the net worth of the farm To find out the amount owed by and owed to the farmer Workings 1. Interest -18 months interest = 4% x 1.5 = 6% 106% = 19,080 → 6% = ",
+          "marks": 3,
+          "page": 12,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Purpose of farm accounts To establish the performance of each section of the farm for comparative purposes To back up applications for bank loans and specific grants To ascertain tax liability To facilitate planning/budgeting To find out the net worth of the farm To find out the amount owed by and owed to the farmer",
+          "marks": 3,
+          "page": 12,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2012-hl-q5(b)",
+    "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+    "sourceSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+    "paperSource": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+    "paperSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      13,
+      14
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The source explicitly prices Profitability, Dividend Policy, Liquidity, Market Price of Share and Gearing at six marks each, and Sector at five. Restore all six full paragraphs across both pages. Retire the old whole-task r1 identity so a stale 35-mark block claim cannot become a six-mark profitability claim.",
+    "kind": "complete-priced-blocks",
+    "assessmentMode": "rows",
+    "preservedRowIds": [],
+    "retiredRowIds": [
+      "r1"
+    ],
+    "before": {
+      "how": "inferred",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(b) 5 points at 6 marks each 1 point at 5 marks 6 Profitability The ROCE was 7.35% in 2011. The ROCE is expected to rise to 8.1% in 2012 Glass plc is a profitable company. This return is above the return from risk free investments of 3% to 5%. This is satisfactory in the current economic climate and next year is expected to be better. However the ROCE of 7.35% is lower than the company’s cost of b",
+          "marks": 35,
+          "page": 13,
+          "block": true,
+          "inferred": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "profitability",
+          "text": "Profitability The ROCE was 7.35% in 2011. The ROCE is expected to rise to 8.1% in 2012 Glass plc is a profitable company. This return is above the return from risk free investments of 3% to 5%. This is satisfactory in the current economic climate and next year is expected to be better. However the ROCE of 7.35% is lower than the company’s cost of borrowing of 8%. Why borrow at 8% to finance a return of 7.35%. The company did not make efficient use of resources in 2011.",
+          "marks": 6,
+          "page": 13,
+          "block": true
+        },
+        {
+          "id": "dividend-policy",
+          "text": "Dividend Policy The Dividend Cover is 2.8 times. The expected cover will be down in 2012 to 1.67 times Not enough of earnings are retained particularly in 2012 Dividend per share in 2011 is 3.33 cent and expected to be 4.2 cent in 2012. Shareholders would be happy with this trend. The dividend yield is 2.90%. The dividend yield in 2012 will be 3.75%. Not enough return for taking a risk – only around the same as risk free investments of 3 to 5% Period to recoup price at current dividend per share is 34.50 years Price earnings ratio is 12.3 to 1 and expected to rise to 16 to 1 in 2012",
+          "marks": 6,
+          "page": 13,
+          "block": true
+        },
+        {
+          "id": "liquidity",
+          "text": "Liquidity The Quick Ratio is 0.56 to 1 in 2011. Glas plc has a liquidity problem. There is only 56c available for every €1 owed in the short term. This would be a cause for concern. Liquidity is expected to improve in 2012 to 0.85 to 1. This will make 85c available for every €1 owed in the short term. The improving of this ratio indicates an ability to pay dividends, if declared in 2012.",
+          "marks": 6,
+          "page": 14,
+          "block": true
+        },
+        {
+          "id": "market-price",
+          "text": "Market Price of Share Market price of share in 2011 was 115c. Market price of share in 2012 is expected to fall to 112c. This indicates a reduced value over the next year. Shareholders would be concerned by this trend as it indicates a lack of market confidence in the company. Price earnings ratio in 2011 was 12.3 years. However PER in 2012 is expected to be 16 to 1. Based on Div Pay Out rate the price recoup period is 34.5 years and 26.7 years in 2011 and 2012 respectively",
+          "marks": 6,
+          "page": 14,
+          "block": true
+        },
+        {
+          "id": "gearing",
+          "text": "Gearing The company is highly geared. Gearing in 2011 is 58.34% and is expected to improve to 51% in 2012. This is still high but the trend is good. This indicates that the company is dependent on outside borrowing and therefore at risk from outside investors. Interest Cover was 3.15 times in 2011. Interest cover is expected to be 3 times in 2012 This worsening trend could make the payment of both interest and dividends more difficult.",
+          "marks": 6,
+          "page": 14,
+          "block": true
+        },
+        {
+          "id": "sector",
+          "text": "Sector The company is in the renewable energy sector. This is a growing market with emphasis on the environment. The prospects are average in the short term – Government grants for insulation and water heating. Its prospects are good in the long term particularly because of oil shortages and rising oil prices",
+          "marks": 5,
+          "page": 14,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2012-hl-q5(c)(ii)",
+    "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+    "sourceSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+    "paperSource": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+    "paperSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      14
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "All seven accepted explanations end at without corresponding drop in cost of sales. The paper asks for five explanations under one ten-mark allocation; retain manual task marking, not a price invented for each alternative.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(ii) Cash losses cash sales not recorded Stock losses pilferage of stock or obsolescent stock Change in sales mix more sales of low markup goods Mark downs during sales to get rid of out-of-date stock Incorrect valuation of stock overvalue of opening stock, undervalue of closing stock Increased cost of sales without an increase in sales price Falling sales price without corresponding drop in cost ",
+          "marks": 10,
+          "page": 14
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Cash losses cash sales not recorded Stock losses pilferage of stock or obsolescent stock Change in sales mix more sales of low markup goods Mark downs during sales to get rid of out-of-date stock Incorrect valuation of stock overvalue of opening stock, undervalue of closing stock Increased cost of sales without an increase in sales price Falling sales price without corresponding drop in cost of sales",
+          "marks": 10,
+          "page": 14,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2012-hl-q6(e)",
+    "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+    "sourceSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+    "paperSource": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+    "paperSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+    "paperPages": [
+      7
+    ],
+    "reviewedPages": [
+      17
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Keep the full 40,000/50,000/60,000 funding table, total 150,000 and advice through non-recurring and non-trading items. The following Workings answer other tasks; exclude them. One six-mark block prices this advice.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Funding options for new equipment My advice to the company would be: € Sell investments 40,000 Sell remaining shares 50,000 Borrow 60,000 150,000 The company would be well able to pay back the loan quickly as the accounts show that it had a surplus €151,760 in 2011 and the company is generating enough cash. Although it owes the bank €108,600 it has paid out amounts up to €310,000 on non-recurring ",
+          "marks": 6,
+          "page": 17,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Funding options for new equipment My advice to the company would be: € Sell investments 40,000 Sell remaining shares 50,000 Borrow 60,000 150,000 The company would be well able to pay back the loan quickly as the accounts show that it had a surplus €151,760 in 2011 and the company is generating enough cash. Although it owes the bank €108,600 it has paid out amounts up to €310,000 on non-recurring and non-trading items.",
+          "marks": 6,
+          "page": 17,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2012-hl-q7(b)",
+    "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+    "sourceSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+    "paperSource": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+    "paperSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+    "paperPages": [
+      8
+    ],
+    "reviewedPages": [
+      19
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "The twelve-mark task includes both (i) profit-versus-cash reasons and (ii) directors’ responsibilities. Restore all content through the Annual Report components and Financial Statements. No separate subpart prices are printed.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) Danton plc’s Profit and Loss a/c and Cash Flow Statement show that an operating profit of €337,000 was made but the increase in cash for the year was €53,000. Reasons: Credit sales earn profit but do not increase cash. Debtors increased by €200,000 Non-cash gains/losses increase/decrease profit but not cash. Profit on sale of buildings/ depreciation €13,000/€72,000. Sale/Purchase of fixed asse",
+          "marks": 12,
+          "page": 19,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Danton plc’s Profit and Loss a/c and Cash Flow Statement show that an operating profit of €337,000 was made but the increase in cash for the year was €53,000. Reasons: Credit sales earn profit but do not increase cash. Debtors increased by €200,000 Non-cash gains/losses increase/decrease profit but not cash. Profit on sale of buildings/ depreciation €13,000/€72,000. Sale/Purchase of fixed assets Increase/decrease cash but not profit. Receipts €101,000, Payments €160,000 and €119,000 Introduction/withdrawal of capital increases/decreases cash but not profit. Receipts €220,000, payments €50,000 (ii) Responsibility of Directors To comply with the Companies Acts To keep proper accounting records enabling financial statements to be prepared Prepare annual financial statements Select suitable accounting policies Sign financial statements Safeguard the assets of the company Publish Final Accounts and Cash Flow Statement at least once a year Present an Annual Report to shareholders at AGM to include: Directors’ report Auditor’s Report Financial Statements",
+          "marks": 12,
+          "page": 19,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2012-hl-q8(b)(iii)",
+    "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+    "sourceSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+    "paperSource": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+    "paperSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+    "paperPages": [
+      9
+    ],
+    "reviewedPages": [
+      21
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore both controllable and uncontrollable cost definitions, with the sales-commission and local-authority-rates examples, under the single six-mark allocation.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(iii) Controllable Costs: Are costs that can be controlled by the manager of a cost centre. She/he will make the decision about the amount of the cost or if the cost should be incurred and can be held responsible for variances in these costs. E.g.- all variable costs are controllable. Commission to sales personnel can be controlled by the sales manager. Uncontrollable Costs: Are costs over which t",
+          "marks": 6,
+          "page": 21
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Controllable Costs: Are costs that can be controlled by the manager of a cost centre. She/he will make the decision about the amount of the cost or if the cost should be incurred and can be held responsible for variances in these costs. E.g.- all variable costs are controllable. Commission to sales personnel can be controlled by the sales manager. Uncontrollable Costs: Are costs over which the manager of a cost centre has no control and therefore cannot be held responsible for variances in these costs. E.g.- rates to the local authority are uncontrollable.",
+          "marks": 6,
+          "page": 21,
           "block": true
         }
       ]
