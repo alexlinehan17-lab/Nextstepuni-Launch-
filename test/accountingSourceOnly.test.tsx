@@ -109,6 +109,29 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
   });
 
+  it('completes 2025 explanations and preserves the original opening-credit-balance question', () => {
+    const endings = [
+      ['2(c)', 'balancing the control accounts.'],
+      ['3(b)', 'on a straight-line basis each year at 2% per annum.'],
+      ['4(c)', 'branches of the business.'],
+      ['5(c)', 'as they are already highly geared.'],
+      ['9(e)', 'rates to the local authority are uncontrollable.'],
+    ];
+    for (const [part, ending] of endings) {
+      const card = byId(`acc-2025-hl-q${part}`);
+      expect(card.rubric.sourceOnlyAssessment, part).toBe(true);
+      expect(card.rubric.rows![0].text.endsWith(ending), part).toBe(true);
+      expect(card.rubric.rows![0].text, part).not.toContain('Workings');
+      expect(card.rubric.rows![0].text, part).not.toMatch(/[\uFB00-\uFB06ƟƩ]/);
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 }), part).toBe(0);
+    }
+    expect(byId('acc-2025-hl-q2(c)').questionText).toContain('an opening credit balance');
+    expect(byId('acc-2025-hl-q2(c)').questionText).not.toContain('an ongoing credit balance');
+    expect(byId('acc-2025-hl-q4(c)').rubric.rows![0].text).toContain('a sports shop attached to a gym');
+    expect(byId('acc-2025-hl-q5(c)').rubric.rows![0].text).toContain('additional dividend of €24,725');
+    expect(byId('acc-2025-hl-q5(c)').rubric.rows![0].text).toContain('interest in this case would be €28,000');
+  });
+
   it('restores 2024 loan advice while preserving eight prices and retiring a heading-only claim', () => {
     const card = byId('acc-2024-hl-q5(b)');
     const rows = card.rubric.rows!;

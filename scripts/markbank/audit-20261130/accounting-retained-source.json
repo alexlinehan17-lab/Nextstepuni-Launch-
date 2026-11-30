@@ -1931,6 +1931,93 @@
       "observation": "Restore the complete variance-analysis explanation and both favourable-variance examples, including commission under 10%. Exclude the earlier budgeted profit-and-loss account and its 12-mark box.",
       "totalMarks": 10,
       "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2025-hl-q2(c)",
+      "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+      "sourceSha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+      "paperSource": "paper-trail-corpus/exampapers/2025/LC032ALP000EV.pdf",
+      "paperSha256": "47c932c611e7adb76bedee836491de0fe6da9fea6fb809e9a815a667ac583b78",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        10
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all three reasons for a credit balance and all four control-account benefits. The enlarged original-paper crop confirms the existing opening-credit-balance question wording. Preserve the whole-task eight-mark allocation. Expand source-font fi/ff/ffi/ti/tt glyphs to ordinary letters, as visually printed; preserve the wording.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2025-hl-q3(b)",
+      "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+      "sourceSha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+      "paperSource": "paper-trail-corpus/exampapers/2025/LC032ALP000EV.pdf",
+      "paperSha256": "47c932c611e7adb76bedee836491de0fe6da9fea6fb809e9a815a667ac583b78",
+      "paperPages": [
+        7
+      ],
+      "reviewedPages": [
+        14
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore all four revaluation reasons and the full consistency explanation, including disclosure of a changed policy and the question-specific two-percent straight-line example. Eight marks price both parts together. Expand source-font fi/ff/ffi/ti/tt glyphs to ordinary letters, as visually printed; preserve the wording.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2025-hl-q4(c)",
+      "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+      "sourceSha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+      "paperSource": "paper-trail-corpus/exampapers/2025/LC032ALP000EV.pdf",
+      "paperSha256": "47c932c611e7adb76bedee836491de0fe6da9fea6fb809e9a815a667ac583b78",
+      "paperPages": [
+        8,
+        9
+      ],
+      "reviewedPages": [
+        17
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete reserves explanation and special-purpose account treatment, including contract/project and branch examples. Exclude the following account workings. Eight marks price both parts together. Expand source-font fi/ff/ffi/ti/tt glyphs to ordinary letters, as visually printed; preserve the wording.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2025-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+      "sourceSha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+      "paperSource": "paper-trail-corpus/exampapers/2025/LC032ALP000EV.pdf",
+      "paperSha256": "47c932c611e7adb76bedee836491de0fe6da9fea6fb809e9a815a667ac583b78",
+      "paperPages": [
+        10,
+        11
+      ],
+      "reviewedPages": [
+        20
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the full share-versus-debenture comparison, all printed gearing alternatives and the second-part voting, dividend, interest-priority and future-finance implications. Preserve the single ten-mark award. Expand source-font fi/ff/ffi/ti/tt glyphs to ordinary letters, as visually printed; preserve the wording.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2025-hl-q9(e)",
+      "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+      "sourceSha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+      "paperSource": "paper-trail-corpus/exampapers/2025/LC032ALP000EV.pdf",
+      "paperSha256": "47c932c611e7adb76bedee836491de0fe6da9fea6fb809e9a815a667ac583b78",
+      "paperPages": [
+        17
+      ],
+      "reviewedPages": [
+        30
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "Restore the complete principal-budget-factor definition, all three production constraints and the uncontrollable-cost explanation with local-authority rates. Exclude the preceding trading account and its separate nine-mark allocation. Expand source-font fi/ff/ffi/ti/tt glyphs to ordinary letters, as visually printed; preserve the wording.",
+      "totalMarks": 12,
+      "disposition": "retain-original-source-with-manual-task-marks"
     }
   ]
 }

@@ -90,3 +90,9 @@ This remains component evidence: the PDF canvas is mocked in these tests, and so
 Local integration `a55347a8` contains the data/evidence/test update through audit `3c6219f6`; SessionScreen, AccountingAssessment, SourceMaterialReader and BusinessRubricPanel hashes remain unchanged. All 153 checks across Accounting source-only, November audit and Applied Maths source files pass.
 
 The 2020 Higher Q5(b) shareholder answer was revealed at 390 × 844 in both light and dark. Its be/not-be opening judgment retains the two-mark award; selecting it gives 2/40 in both themes. The screenshot confirms readable text, neutral borders and the agreed selected outline. The accessibility tree exposes all seven complete blocks and separate unpriced Investment Policy guidance. Later-block visual/scroll acceptance was not completed: Chrome changed to another active task between observations. No additional visual success is claimed. The owned Vite process was stopped without closing the other task's window.
+
+### 2021–2024 source batches in the retained agreed frame
+
+Local integration `48959954b9dd881ac6bb30921df100f750281d3b` contains the data/evidence/tests through audit `cc546e34`. All 199 checks across Accounting source-only assessment, November audit and Applied Maths source files pass. The four shared design-component hashes remain unchanged.
+
+Native Chrome exposed the retained Mark Bank review tab, but selecting it did not change the active page, and the next screenshot call timed out. No new visual acceptance is claimed. The owned Vite process was stopped without closing or navigating other tabs. New priced headings, long explanations and source reader/device acceptance remain open.

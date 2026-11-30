@@ -8421,5 +8421,231 @@
       "after": "The SEC scheme allocates 65 marks to this task. The scheme heading names Rush Ltd; the paper names Davy Ltd. Five section headings receive two marks each; Financing has no separate heading award. The source also shows net cash outflow before liquid resources and financing of (71,000), without a separate allocation. The debentures (30,000) and net financing 80,000 share the single printed six-mark row.",
       "reason": "Disclose the printed source-name discrepancy and preserve published allocation boundaries."
     }
+  },
+  {
+    "cardId": "acc-2025-hl-q2(c)",
+    "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+    "sourceSha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+    "paperSource": "paper-trail-corpus/exampapers/2025/LC032ALP000EV.pdf",
+    "paperSha256": "47c932c611e7adb76bedee836491de0fe6da9fea6fb809e9a815a667ac583b78",
+    "paperPages": [
+      6
+    ],
+    "reviewedPages": [
+      10
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all three reasons for a credit balance and all four control-account benefits. The enlarged original-paper crop confirms the existing opening-credit-balance question wording. Preserve the whole-task eight-mark allocation. Expand source-font fi/ff/ffi/ti/tt glyphs to ordinary letters, as visually printed; preserve the wording.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) This can happen for a number of reasons: • Where a payment has been received, and later goods have been returned to the firm and hence a refund is now necessary. • An error of some kind had been made involving the overpayment of a debt. • Full payment was received and then a discount was granted – for example early payment. (ii) • They act as a check on the accuracy of the ledgers by comparing ",
+          "marks": 8,
+          "page": 10,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) This can happen for a number of reasons: • Where a payment has been received, and later goods have been returned to the firm and hence a refund is now necessary. • An error of some kind had been made involving the overpayment of a debt. • Full payment was received and then a discount was granted – for example early payment. (ii) • They act as a check on the accuracy of the ledgers by comparing the balance of the control account with the total as per the schedule. • They locate errors quickly and narrow the search to confined areas. • They are useful when a firm needs to find the credit sales from incomplete records. • They allow amounts owed by Debtors to be ascertained quickly by simply balancing the control accounts.",
+          "marks": 8,
+          "page": 10,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2025-hl-q3(b)",
+    "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+    "sourceSha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+    "paperSource": "paper-trail-corpus/exampapers/2025/LC032ALP000EV.pdf",
+    "paperSha256": "47c932c611e7adb76bedee836491de0fe6da9fea6fb809e9a815a667ac583b78",
+    "paperPages": [
+      7
+    ],
+    "reviewedPages": [
+      14
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore all four revaluation reasons and the full consistency explanation, including disclosure of a changed policy and the question-specific two-percent straight-line example. Eight marks price both parts together. Expand source-font fi/ff/ffi/ti/tt glyphs to ordinary letters, as visually printed; preserve the wording.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "1. The accounts will show fixed assets at their true market value hence show a true and fair view of the financial position of the company. 2. It provides useful information to users of the accounts. 3. It enables ratios to be calculated more accurately. 4. Depreciation will not be understated and therefore profits will not be overstated. (ii) The Consistency concept states that accounting items must be t",
+          "marks": 8,
+          "page": 14,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(b) (i) 1. The accounts will show fixed assets at their true market value hence show a true and fair view of the financial position of the company. 2. It provides useful information to users of the accounts. 3. It enables ratios to be calculated more accurately. 4. Depreciation will not be understated and therefore profits will not be overstated. (ii) The Consistency concept states that accounting items must be treated exactly the same way from one accounting period to the next and if you change a policy, you must give the reason for this change, and the effect of the change on profit. In this question the buildings are being depreciated on a straight-line basis each year at 2% per annum.",
+          "marks": 8,
+          "page": 14,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2025-hl-q4(c)",
+    "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+    "sourceSha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+    "paperSource": "paper-trail-corpus/exampapers/2025/LC032ALP000EV.pdf",
+    "paperSha256": "47c932c611e7adb76bedee836491de0fe6da9fea6fb809e9a815a667ac583b78",
+    "paperPages": [
+      8,
+      9
+    ],
+    "reviewedPages": [
+      17
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the complete reserves explanation and special-purpose account treatment, including contract/project and branch examples. Exclude the following account workings. Eight marks price both parts together. Expand source-font fi/ff/ffi/ti/tt glyphs to ordinary letters, as visually printed; preserve the wording.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) A statement of reserves is prepared to find the net worth of a service firm. It lists the assets and liabilities of the firm at the beginning of the year. It is included in the Profit and loss account of the business at the end of the year as the opening profit and loss balance for the year. (ii) Some service firms run extra activities to increase the profit of the organisation. This would include activiti",
+          "marks": 8,
+          "page": 17,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) A statement of reserves is prepared to find the net worth of a service firm. It lists the assets and liabilities of the firm at the beginning of the year. It is included in the Profit and loss account of the business at the end of the year as the opening profit and loss balance for the year. (ii) Some service firms run extra activities to increase the profit of the organisation. This would include activities such as a sports shop attached to a gym or a paper/sweet shop attached to a nursing home. The expenses and revenues relating to that particular activity are entered in a special purpose profit and loss account and the profit is then transferred to the overall profit and loss account. While not usual, a service firm would sometimes prepare a special purposes profit and loss account for a specific contract or project or for evaluating the profit of different branches of the business.",
+          "marks": 8,
+          "page": 17,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2025-hl-q5(c)",
+    "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+    "sourceSha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+    "paperSource": "paper-trail-corpus/exampapers/2025/LC032ALP000EV.pdf",
+    "paperSha256": "47c932c611e7adb76bedee836491de0fe6da9fea6fb809e9a815a667ac583b78",
+    "paperPages": [
+      10,
+      11
+    ],
+    "reviewedPages": [
+      20
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the full share-versus-debenture comparison, all printed gearing alternatives and the second-part voting, dividend, interest-priority and future-finance implications. Preserve the single ten-mark award. Expand source-font fi/ff/ffi/ti/tt glyphs to ordinary letters, as visually printed; preserve the wording.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Option 1: Option 1 would mean that the company remains lowly geared at 32.82% or 48.86% and its gearing position would have improved from 39.79% or 66.08%. This means the company is financed more by equity than debt. Option 2: Option 2 would mean that the company would become highly geared at 50.33% or 101.35% and its gearing position would have disimproved from 39.79%/66.08%. This means the company woul",
+          "marks": 10,
+          "page": 20,
+          "block": true
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(c) (i) Option 1: Option 1 would mean that the company remains lowly geared at 32.82% or 48.86% and its gearing position would have improved from 39.79% or 66.08%. This means the company is financed more by equity than debt. Option 2: Option 2 would mean that the company would become highly geared at 50.33% or 101.35% and its gearing position would have disimproved from 39.79%/66.08%. This means the company would be financed more by debt than equity. (ii) Option 1: As a result of issuing the additional ordinary shares the shareholders will receive voting rights in the company. In this case the shareholders are being paid a dividend of 9.89 cent a share. This would mean an additional dividend of €24,725 to be paid out to the ordinary shareholders. Option 2: The debenture holders are entitled to be paid interest ahead of payments to ordinary shareholders. The interest in this case would be €28,000. The debenture holders have no control over the running of the business. The company may find it hard to raise additional finance in the future as they are already highly geared.",
+          "marks": 10,
+          "page": 20,
+          "block": true
+        }
+      ]
+    }
+  },
+  {
+    "cardId": "acc-2025-hl-q9(e)",
+    "source": "paper-trail-corpus/markingschemes/2025/LC032ALP000EV.pdf",
+    "sourceSha256": "fd38427485d093c767ef2891feed8dcaa1d115d0402ec8c95eb940e4db39abc6",
+    "paperSource": "paper-trail-corpus/exampapers/2025/LC032ALP000EV.pdf",
+    "paperSha256": "47c932c611e7adb76bedee836491de0fe6da9fea6fb809e9a815a667ac583b78",
+    "paperPages": [
+      17
+    ],
+    "reviewedPages": [
+      30
+    ],
+    "reviewedAt": "2026-11-30",
+    "observation": "Restore the complete principal-budget-factor definition, all three production constraints and the uncontrollable-cost explanation with local-authority rates. Exclude the preceding trading account and its separate nine-mark allocation. Expand source-font fi/ff/ffi/ti/tt glyphs to ordinary letters, as visually printed; preserve the wording.",
+    "kind": "complete-source-block",
+    "assessmentMode": "original-source",
+    "preservedRowIds": [
+      "r1"
+    ],
+    "retiredRowIds": [],
+    "before": {
+      "how": "heading",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(e) (i) The principal budget factor is that aspect of the business that limits or constrains the activity of the firm and prevents the continuous growth of the business. Sales volume is the most common principal budget factor and is usually the starting point in the budgeting process. Other examples include: The output capacity of the machinery – if the machinery is limited in its output this can limit",
+          "marks": 12,
+          "page": 30
+        }
+      ]
+    },
+    "after": {
+      "how": "visual-review-20261130",
+      "rows": [
+        {
+          "id": "r1",
+          "text": "(i) The principal budget factor is that aspect of the business that limits or constrains the activity of the firm and prevents the continuous growth of the business. Sales volume is the most common principal budget factor and is usually the starting point in the budgeting process. Other examples include: The output capacity of the machinery – if the machinery is limited in its output this can limit the amount of production that can take place in the business. The amount of raw materials available- if a firm has difficulty sourcing raw materials this can affect the firm’s ability to produce goods. The availability of skilled labour. This can affect the firm’s ability to produce goods. (ii) Uncontrollable costs are costs over which the manager of a cost centre has no control and therefore, cannot be held responsible for variances in these costs e.g. rates to the local authority are uncontrollable.",
+          "marks": 12,
+          "page": 30,
+          "block": true
+        }
+      ]
+    }
   }
 ]
