@@ -388,7 +388,9 @@ describe('Russian source directions visible in the practice session',()=>{
   it('shows the 2011 unresolved festival allocation and the complete accepted answer',async()=>{
     reveal('ir1-i','ol',2011);
     await waitFor(()=>expect(screen.getByText(/Source allocation conflict: the scheme gives 6 marks/)).toBeVisible());
-    expect(screen.getByText(/numeric self-scoring is unavailable/)).toHaveTextContent('No one-mark allocation or choose-three rule is inferred');
+    const guidance=screen.getByText(/Assess the complete response out of\s*6 using all six printed entries/);
+    expect(guidance).toHaveTextContent('No one-mark allocation or choose-three rule is inferred');
+    expect(screen.queryByText(/numeric self-scoring is unavailable/)).not.toBeInTheDocument();
     expect(screen.getByText("20.00o'clock")).toBeVisible();
     await waitFor(()=>expect(screen.getByText("18.00o'clock")).toBeVisible());
     await waitFor(()=>expect(screen.getByText('27th of August')).toBeVisible());
