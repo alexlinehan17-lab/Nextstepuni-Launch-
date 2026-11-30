@@ -1,3 +1,4 @@
+import { LCVP_BATCH6_ADDED_IDS } from './fixtures/lcvpBatch6Added';
 import mathsLaunchBaseline from '../scripts/markbank/mathematics/launch-baseline.json';
 import mathsLaunchReview from '../scripts/markbank/mathematics/launch-reconciliation.json';
 import mathsChoicePolicy from '../scripts/markbank/mathematics/choice-policy.json';
@@ -2879,7 +2880,7 @@ const japaneseAliasIds = Object.keys(japaneseAliases);
 // 2010 Ordinary adds61 independently censused whole tasks; original600 identities/hashes and391 aliases stay frozen.
 const japaneseAdditionIds = new Set([japanese2010OrdinaryCensus, japanese2010HigherCensus, japanese2011OrdinaryCensus, japanese2011HigherCensus, japanese2012OrdinaryCensus, japanese2012HigherCensus, japanese2013OrdinaryCensus, japanese2013HigherCensus, japanese2014OrdinaryCensus, japanese2014HigherCensus, japanese2015OrdinaryCensus, japanese2015HigherCensus, japanese2016OrdinaryCensus, japanese2016HigherCensus, japanese2017OrdinaryCensus, japanese2017HigherCensus, japanese2018OrdinaryCensus, japanese2018HigherCensus, japanese2019OrdinaryCensus, japanese2019HigherCensus, japanese2020HigherCensus, japanese2021OrdinaryCensus, japanese2021HigherCensus, japanese2022OrdinaryCensus, japanese2022HigherCensus, japanese2026HigherCensus, japanese2026OrdinaryCensus, japanese2025HigherCensus, japanese2025OrdinaryCensus, japanese2024HigherCensus, japanese2024OrdinaryCensus, japanese2023HigherCensus, japanese2023OrdinaryCensus].flatMap(census => census.tasks.map(task =>
   `ja-${census.year}-${census.level}-${task.key.filter(part => part !== null).join('-').toLowerCase()}`)).filter(id => !japaneseLiteralIds.has(id)));
-const lcvpAdditionIds = new Set<string>([...LCVP_2014_ADDED_IDS, ...LCVP_2015_ADDED_IDS, ...LCVP_2016_ADDED_IDS, ...LCVP_2017_ADDED_IDS, ...LCVP_2018_ADDED_IDS, ...LCVP_2019_ADDED_IDS, ...LCVP_2020_ADDED_IDS, ...LCVP_2021_ADDED_IDS, ...LCVP_2022_ADDED_IDS, ...LCVP_2023_ADDED_IDS, ...LCVP_2024_ADDED_IDS, ...LCVP_2025_ADDED_IDS, ...LCVP_2026_ADDED_IDS]);
+const lcvpAdditionIds = new Set<string>([...LCVP_BATCH6_ADDED_IDS, ...LCVP_2014_ADDED_IDS, ...LCVP_2015_ADDED_IDS, ...LCVP_2016_ADDED_IDS, ...LCVP_2017_ADDED_IDS, ...LCVP_2018_ADDED_IDS, ...LCVP_2019_ADDED_IDS, ...LCVP_2020_ADDED_IDS, ...LCVP_2021_ADDED_IDS, ...LCVP_2022_ADDED_IDS, ...LCVP_2023_ADDED_IDS, ...LCVP_2024_ADDED_IDS, ...LCVP_2025_ADDED_IDS, ...LCVP_2026_ADDED_IDS]);
 /* Review pack 1 prototypes (treatments lane, 18 Nov 2026), counted on top of
  * the frozen bank as the History essays are: Latin 2023 Higher Q2's four
  * unseen passages, carded with the translation panel, and the 21 asks of
@@ -3014,9 +3015,9 @@ const peAdditions = {
 describe('Mark Bank card preservation', () => {
   it('retains all 249 reviewed LCVP additions beside the unchanged original 314 identities', () => {
     const added = LCVP_COMMON.filter(card => lcvpAdditionIds.has(card.id));
-    expect(added.map(card => card.id).sort()).toEqual([...LCVP_2014_ADDED_IDS, ...LCVP_2015_ADDED_IDS, ...LCVP_2016_ADDED_IDS, ...LCVP_2017_ADDED_IDS, ...LCVP_2018_ADDED_IDS, ...LCVP_2019_ADDED_IDS, ...LCVP_2020_ADDED_IDS, ...LCVP_2021_ADDED_IDS, ...LCVP_2022_ADDED_IDS, ...LCVP_2023_ADDED_IDS, ...LCVP_2024_ADDED_IDS, ...LCVP_2025_ADDED_IDS, ...LCVP_2026_ADDED_IDS].sort());
-    expect(lcvpAdditionIds.size).toBe(249);
-    expect(LCVP_COMMON).toHaveLength(563);
+    expect(added.map(card => card.id).sort()).toEqual([...LCVP_BATCH6_ADDED_IDS, ...LCVP_2014_ADDED_IDS, ...LCVP_2015_ADDED_IDS, ...LCVP_2016_ADDED_IDS, ...LCVP_2017_ADDED_IDS, ...LCVP_2018_ADDED_IDS, ...LCVP_2019_ADDED_IDS, ...LCVP_2020_ADDED_IDS, ...LCVP_2021_ADDED_IDS, ...LCVP_2022_ADDED_IDS, ...LCVP_2023_ADDED_IDS, ...LCVP_2024_ADDED_IDS, ...LCVP_2025_ADDED_IDS, ...LCVP_2026_ADDED_IDS].sort());
+    expect(lcvpAdditionIds.size).toBe(249 + LCVP_BATCH6_ADDED_IDS.length);
+    expect(LCVP_COMMON).toHaveLength(563 + LCVP_BATCH6_ADDED_IDS.length);
   });
   it('retains reviewed Russian additions beside the original frozen identities', () => {
     const additions = [...RUSSIAN_HIGHER, ...RUSSIAN_ORDINARY].filter(card => !russianFrozen.has(card.id));

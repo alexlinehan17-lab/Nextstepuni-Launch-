@@ -24742,6 +24742,14 @@
       ]
      }
     ]
+   },
+   {
+    "id": "unprinted-answer",
+    "kind": "criterion",
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 0,
+    "unprinted": true,
+    "contextNote": "Notice scope: All six consultation methods are names or equivalent names, without the required valid expansions. All six printed methods remain."
    }
   ],
   "tariffModel": {
@@ -24924,12 +24932,12 @@
   "level": "common",
   "year": 2025,
   "section": "B",
-  "questionRef": "2025 CL Section B Q3(ii)",
+  "questionRef": "2025 CL Section B Q3(ii) — Suggestion",
   "questionText": "Locals put forward suggestions to improve their town centre. Identify one specific suggestion that may have been put forward by the locals and develop an action plan for your suggestion.",
   "stem": "Glenhale Glenhale, a market town, is located in the midlands of Ireland with easy access to a motorway offering connectivity to two large cities. It is steeped in architectural and historical heritage with a castle and gardens attracting tourists during the summer months. The town has a very active historical society who have identified a number of sites which, if developed, could increase the town's tourism potential. Glenhale has a business and innovation park on the outskirts of the town. There is potential for growth in the pharmaceutical and food sectors. Enterprise Ireland and the IDA are actively seeking appropriate enterprises to occupy the last remaining business units to ensure there are adequate job opportunities for local people. The local education and training centres are offering courses relevant to the pharmaceutical and food sectors, attracting students from outside the town. The town has five primary schools and one large co-educational secondary school. Three of the primary schools are located in the town centre. During school drop off and collection times there is major traffic congestion and the town is inaccessible to the local people trying to get to work or use the businesses in the town. Business owners have complained that it is affecting footfall, sales and ability to recruit staff. Fewer businesses are setting up in the town centre due to issues with traffic congestion, including major international retailers who chose alternative towns. To maintain the vibrancy and vitality of the town centre, the Glenhale Improvement Team was formed which consisted of all local major stakeholders. At its inaugural meeting many issues were identified including the areas of traffic congestion in the town. Developing tourism potential and securing suitable industry for the area were also discussed. The Glenhale Improvement Team set about undertaking a public consultation process to identify the concerns and suggestions of the local community in relation to the development of the town centre. Locals were surveyed for their thoughts. After analysing the suggestions put forward the Glenhale Improvement Team have prioritised and costed some of the suggestions made and created a number of action plans to put these projects in place. They communicate with the local townspeople about their progress via an email mailing list, a dedicated website and social media accounts. They also use these channels to appeal for volunteers to assist with certain aspects of the projects. They have appealed to local businesses to stay open while the traffic congestion solutions are being put in place. The Glenhale Improvement Team model is a collaborative approach which has promoted genuine solutions to sustain and revive the town centre.",
   "figureKey": "",
   "labelKey": [],
-  "totalMarks": 6,
+  "totalMarks": 1,
   "rows": [
    {
     "id": "suggestion",
@@ -24940,74 +24948,12 @@
      0,
      1
     ],
-    "contextNote": "Choose ONE specific suggestion and develop the same suggestion in the action plan. Original models: Reduction in traffic congestion | Becoming an age friendly town | Organising events/festivals | Active Travel promotion/ pedestrian/cycle friendly/infrastructure improvements | Promotes local businesses-Introducing a town voucher scheme | Enhanced public places | Attracting businesses/residents to vacant properties | Relocate the schools outside the town | Etc."
-   },
-   {
-    "id": "action-plan-content",
-    "kind": "criterion",
-    "verbatim": "Action Plan",
-    "marks": 5,
-    "permittedMarks": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5
-    ],
-    "contextNote": "Five CONTENT points, 5 @ 1m; NO MARKS FOR HEADINGS. Original scaffold: Aims/Objectives | Research methods | Analysis of research | Resources/action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none is invented.",
-    "parts": [
-     {
-      "id": "response-1",
-      "verbatim": "Response 1",
-      "marks": 1,
-      "permittedMarks": [
-       0,
-       1
-      ]
-     },
-     {
-      "id": "response-2",
-      "verbatim": "Response 2",
-      "marks": 1,
-      "permittedMarks": [
-       0,
-       1
-      ]
-     },
-     {
-      "id": "response-3",
-      "verbatim": "Response 3",
-      "marks": 1,
-      "permittedMarks": [
-       0,
-       1
-      ]
-     },
-     {
-      "id": "response-4",
-      "verbatim": "Response 4",
-      "marks": 1,
-      "permittedMarks": [
-       0,
-       1
-      ]
-     },
-     {
-      "id": "response-5",
-      "verbatim": "Response 5",
-      "marks": 1,
-      "permittedMarks": [
-       0,
-       1
-      ]
-     }
-    ]
+    "contextNote": "Practice scope: Suggestion. Choose ONE specific suggestion and develop the same suggestion in the action plan. Original models: Reduction in traffic congestion | Becoming an age friendly town | Organising events/festivals | Active Travel promotion/ pedestrian/cycle friendly/infrastructure improvements | Promotes local businesses-Introducing a town voucher scheme | Enhanced public places | Attracting businesses/residents to vacant properties | Relocate the schools outside the town | Etc."
    }
   ],
   "tariffModel": {
    "kind": "fixed",
-   "notation": "Original 2025 allocation; complete source guidance retained"
+   "notation": "Original scheme allocation; practice scope: Suggestion."
   },
   "sourceMaterial": {
    "kind": "source-text",
@@ -25193,6 +25139,14 @@
       ]
      }
     ]
+   },
+   {
+    "id": "unprinted-answer",
+    "kind": "criterion",
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 0,
+    "unprinted": true,
+    "contextNote": "Notice scope: Option 6 (Personal skills/qualities developed or learned) has no specific skill example or expansion. Keep every printed option and all explanations supplied elsewhere."
    }
   ],
   "tariffModel": {
@@ -25226,42 +25180,27 @@
   "totalMarks": 8,
   "rows": [
    {
-    "id": "layout-1",
-    "kind": "point",
-    "verbatim": "Heading",
-    "marks": 1,
-    "contextNote": "Required questionnaire layout component, 1 or 0. The source prints a grid, not a model questionnaire; no model is invented."
-   },
-   {
-    "id": "layout-2",
-    "kind": "point",
-    "verbatim": "variety of question styles",
-    "marks": 1
-   },
-   {
-    "id": "layout-3",
-    "kind": "point",
-    "verbatim": "instructions",
-    "marks": 1
-   },
-   {
-    "id": "questions",
+    "id": "questionnaire",
     "kind": "criterion",
-    "verbatim": "5 questions required",
-    "marks": 5,
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 8,
+    "unprinted": true,
     "permittedMarks": [
      0,
      1,
      2,
      3,
      4,
-     5
+     5,
+     6,
+     7,
+     8
     ],
-    "contextNote": "Five questions for the SAME local youth-facilities questionnaire, 1 mark each, in addition to all three layout components.",
+    "contextNote": "Printed criteria: Layout — Heading / variety of question styles / instructions, 3 @ 1 mark. Questions — 5 questions required, 5 @ 1 mark. The scheme supplies no model questionnaire. Keep this as one complete eight-mark response for the same local youth-facilities investigation.",
     "parts": [
      {
-      "id": "response-1",
-      "verbatim": "Response 1",
+      "id": "layout-1",
+      "verbatim": "Heading",
       "marks": 1,
       "permittedMarks": [
        0,
@@ -25269,8 +25208,8 @@
       ]
      },
      {
-      "id": "response-2",
-      "verbatim": "Response 2",
+      "id": "layout-2",
+      "verbatim": "variety of question styles",
       "marks": 1,
       "permittedMarks": [
        0,
@@ -25278,8 +25217,8 @@
       ]
      },
      {
-      "id": "response-3",
-      "verbatim": "Response 3",
+      "id": "layout-3",
+      "verbatim": "instructions",
       "marks": 1,
       "permittedMarks": [
        0,
@@ -25287,8 +25226,8 @@
       ]
      },
      {
-      "id": "response-4",
-      "verbatim": "Response 4",
+      "id": "question-1",
+      "verbatim": "Question 1",
       "marks": 1,
       "permittedMarks": [
        0,
@@ -25296,8 +25235,35 @@
       ]
      },
      {
-      "id": "response-5",
-      "verbatim": "Response 5",
+      "id": "question-2",
+      "verbatim": "Question 2",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "question-3",
+      "verbatim": "Question 3",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "question-4",
+      "verbatim": "Question 4",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "question-5",
+      "verbatim": "Question 5",
       "marks": 1,
       "permittedMarks": [
        0,
@@ -25427,28 +25393,29 @@
   "level": "common",
   "year": 2025,
   "section": "C",
-  "questionRef": "2025 CL Section C Q2(a)",
-  "questionText": "(i) Name two Leaving Certificate subjects you are studying. (ii) Outline how these subjects have helped in completing your work experience.",
+  "questionRef": "2025 CL Section C Q2(a)(i)",
+  "questionText": "(i) Name two Leaving Certificate subjects you are studying.",
   "stem": "You have been asked to complete an investigation on a career of your choice.",
   "figureKey": "",
   "labelKey": [],
-  "totalMarks": 4,
+  "totalMarks": 2,
   "rows": [
    {
-    "id": "profile-1",
+    "id": "unprinted-answer",
     "kind": "criterion",
-    "verbatim": "Subject",
+    "verbatim": "The scheme prints no answer for this part.",
     "marks": 2,
     "permittedMarks": [
      0,
      1,
      2
     ],
-    "contextNote": "Two different Leaving Certificate subjects you study; each subject name earns 1 mark and its matching outline of how it helped YOUR work experience earns 1 mark. Original allocation: (i) Two subjects 2 marks 2@1m (ii) Outline 2 marks 2@1m. No prescribed subject pair or model personal response is printed.",
+    "unprinted": true,
+    "contextNote": "Printed criterion: Two subjects. Printed allocation: (i) Two subjects     2 marks     2@1m. The source gives marking criteria but no personal answer. No personal example is supplied.",
     "parts": [
      {
-      "id": "component-1",
-      "verbatim": "Subject",
+      "id": "response-1",
+      "verbatim": "Response 1",
       "marks": 1,
       "permittedMarks": [
        0,
@@ -25456,40 +25423,8 @@
       ]
      },
      {
-      "id": "component-2",
-      "verbatim": "Outline for this subject",
-      "marks": 1,
-      "permittedMarks": [
-       0,
-       1
-      ]
-     }
-    ]
-   },
-   {
-    "id": "profile-2",
-    "kind": "criterion",
-    "verbatim": "Subject",
-    "marks": 2,
-    "permittedMarks": [
-     0,
-     1,
-     2
-    ],
-    "contextNote": "Use a different complete profile with its matching components.",
-    "parts": [
-     {
-      "id": "component-1",
-      "verbatim": "Subject",
-      "marks": 1,
-      "permittedMarks": [
-       0,
-       1
-      ]
-     },
-     {
-      "id": "component-2",
-      "verbatim": "Outline for this subject",
+      "id": "response-2",
+      "verbatim": "Response 2",
       "marks": 1,
       "permittedMarks": [
        0,
@@ -25501,7 +25436,7 @@
   ],
   "tariffModel": {
    "kind": "fixed",
-   "notation": "Original 2025 allocation; complete source guidance retained"
+   "notation": "Original 2025 allocation for printed part (i)."
   },
   "sourceMaterial": {
    "kind": "source-question",
@@ -25522,57 +25457,51 @@
   "level": "common",
   "year": 2025,
   "section": "C",
-  "questionRef": "2025 CL Section C Q2(b)",
+  "questionRef": "2025 CL Section C Q2(b) — Characteristics",
   "questionText": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
   "stem": "You have been asked to complete an investigation on a career of your choice.",
   "figureKey": "",
   "labelKey": [],
-  "totalMarks": 6,
+  "totalMarks": 3,
   "rows": [
    {
     "id": "responses",
     "kind": "criterion",
-    "verbatim": "List three characteristics that employers look for in potential employees. Explain why you think each is important. 6 marks 3@2m (1+1)",
-    "marks": 6,
+    "verbatim": "List three characteristics that employers look for in potential employees.",
+    "marks": 3,
     "permittedMarks": [
      0,
      1,
      2,
-     3,
-     4,
-     5,
-     6
+     3
     ],
-    "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: List three characteristics that employers look for in potential employees. Explain why you think each is important. 6 marks 3@2m (1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not steal from employer/loyal | 3. A good communicator/ individual need to be able to communicate with managers/ other workers and customers | 4. Adaptability | 5. Reliable/punctual | 6. Shows initiative: employers need workers who can work on their own and do not need constant direction/positive attitude | 7. Problem solving abilities/how they handle challenges | 8. A team player/major feature of a workplace/perform assigned tasks within a team/ Willing to do their share The source also prints “Etc.”.",
+    "contextNote": "Practice scope: Characteristics. The scheme gives marks for three characteristic/explanation pairs at 3@2m (1+1). This ask scores the three named characteristics, one each. Keep the same choices for the explanation ask. Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not steal from employer/loyal | 3. A good communicator/ individual need to be able to communicate with managers/ other workers and customers | 4. Adaptability | 5. Reliable/punctual | 6. Shows initiative: employers need workers who can work on their own and do not need constant direction/positive attitude | 7. Problem solving abilities/how they handle challenges | 8. A team player/major feature of a workplace/perform assigned tasks within a team/ Willing to do their share The source also prints “Etc.”.",
     "parts": [
      {
       "id": "response-1",
       "verbatim": "Response 1",
-      "marks": 2,
+      "marks": 1,
       "permittedMarks": [
        0,
-       1,
-       2
+       1
       ]
      },
      {
       "id": "response-2",
       "verbatim": "Response 2",
-      "marks": 2,
+      "marks": 1,
       "permittedMarks": [
        0,
-       1,
-       2
+       1
       ]
      },
      {
       "id": "response-3",
       "verbatim": "Response 3",
-      "marks": 2,
+      "marks": 1,
       "permittedMarks": [
        0,
-       1,
-       2
+       1
       ]
      }
     ]
@@ -25580,7 +25509,7 @@
   ],
   "tariffModel": {
    "kind": "fixed",
-   "notation": "Original 2025 allocation; complete source guidance retained"
+   "notation": "Original scheme allocation; practice scope: Characteristics."
   },
   "sourceMaterial": {
    "kind": "source-question",
@@ -25680,25 +25609,24 @@
   "level": "common",
   "year": 2025,
   "section": "C",
-  "questionRef": "2025 CL Section C Q2(d)",
-  "questionText": "Describe three sources of information you used when investigating your chosen career. Give a reason for choosing each source.",
+  "questionRef": "2025 CL Section C Q2(d) — Describe three career-information sources",
+  "questionText": "Describe three sources of information you used when investigating your chosen career.",
   "stem": "You have been asked to complete an investigation on a career of your choice.",
   "figureKey": "",
   "labelKey": [],
-  "totalMarks": 9,
+  "totalMarks": 6,
   "rows": [
    {
     "id": "profile-1",
     "kind": "criterion",
-    "verbatim": "Source",
-    "marks": 3,
+    "verbatim": "Source + Description",
+    "marks": 2,
     "permittedMarks": [
      0,
      1,
-     2,
-     3
+     2
     ],
-    "contextNote": "THREE complete source + description + reason profiles. Original allocation: 3@3m (1+1+1). Keep the description and reason matched to the SAME source. Full original guidance: Career Guidance Teacher: this is where the student will book an appointment to review test results/suitability for career/course options | Internet/websites e.g. Careers Portal/Qualifax/CAO/college websites | Open Day/Career fairs: organised day to talk to lecturers/students/ attend lectures/get to see facilities/speak to students/lecturers/careers exhibition e.g. His /her options variety of third level institutions in one place | Work Experience/shadowing: this is where a student will get to experience the day to day duties involved in the career | Interview: talking to someone doing this job allows you to ask questions e.g. salary, advantages and disadvantages of the job | College prospectus/brochures/newspaper articles/pamphlets/library | Self-assessment/aptitude tests: These are tests students can take to show their abilities/aptitude towards a particular career/highlights personal attributes",
+    "contextNote": "Practice scope: describe three career-information sources. Three sources, each name plus description. Both remain inside this first ask. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists. Complete original scheme guidance, including the matching other task for context: (d) Describe three sources of information you used when investigating your chosen career. Give a reason for choosing each source. 9 marks Source + Description + Reason 3@3m (1+1+1) 1. Career Guidance Teacher: this is where the student will book an appointment to review test results/suitability for career/course options 2. Internet/websites e.g. Careers Portal/Qualifax/CAO/college websites 3. Open Day/Career fairs: organised day to talk to lecturers/students/ attend lectures/get to see facilities/speak to students/lecturers/careers exhibition e.g. His /her options variety of third level institutions in one place 4. Work Experience/shadowing: this is where a student will get to experience the day to day duties involved in the career 5. Interview: talking to someone doing this job allows you to ask questions e.g. salary, advantages and disadvantages of the job 6. College prospectus/brochures/newspaper articles/pamphlets/library 7. Self-assessment/aptitude tests: These are tests students can take to show their abilities/aptitude towards a particular career/highlights personal attributes",
     "parts": [
      {
       "id": "component-1",
@@ -25712,15 +25640,6 @@
      {
       "id": "component-2",
       "verbatim": "Description",
-      "marks": 1,
-      "permittedMarks": [
-       0,
-       1
-      ]
-     },
-     {
-      "id": "component-3",
-      "verbatim": "Reason",
       "marks": 1,
       "permittedMarks": [
        0,
@@ -25732,15 +25651,14 @@
    {
     "id": "profile-2",
     "kind": "criterion",
-    "verbatim": "Source",
-    "marks": 3,
+    "verbatim": "Source + Description",
+    "marks": 2,
     "permittedMarks": [
      0,
      1,
-     2,
-     3
+     2
     ],
-    "contextNote": "Use a different complete profile with its matching components.",
+    "contextNote": "Practice scope: describe three career-information sources. Three sources, each name plus description. Both remain inside this first ask. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists.",
     "parts": [
      {
       "id": "component-1",
@@ -25754,15 +25672,6 @@
      {
       "id": "component-2",
       "verbatim": "Description",
-      "marks": 1,
-      "permittedMarks": [
-       0,
-       1
-      ]
-     },
-     {
-      "id": "component-3",
-      "verbatim": "Reason",
       "marks": 1,
       "permittedMarks": [
        0,
@@ -25774,15 +25683,14 @@
    {
     "id": "profile-3",
     "kind": "criterion",
-    "verbatim": "Source",
-    "marks": 3,
+    "verbatim": "Source + Description",
+    "marks": 2,
     "permittedMarks": [
      0,
      1,
-     2,
-     3
+     2
     ],
-    "contextNote": "Use a different complete profile with its matching components.",
+    "contextNote": "Practice scope: describe three career-information sources. Three sources, each name plus description. Both remain inside this first ask. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists.",
     "parts": [
      {
       "id": "component-1",
@@ -25801,22 +25709,21 @@
        0,
        1
       ]
-     },
-     {
-      "id": "component-3",
-      "verbatim": "Reason",
-      "marks": 1,
-      "permittedMarks": [
-       0,
-       1
-      ]
      }
     ]
+   },
+   {
+    "id": "unprinted-answer",
+    "kind": "criterion",
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 0,
+    "unprinted": true,
+    "contextNote": "Notice scope: Descriptions for source options 2 and 6. Internet/websites with site examples, and prospectus/brochures/newspaper/pamphlets/library, are supplied as names only; no description of using those sources is printed. This notice adds no marks; the original printed criteria remain."
    }
   ],
   "tariffModel": {
    "kind": "fixed",
-   "notation": "Original 2025 allocation; complete source guidance retained"
+   "notation": "Source + Description within 3@3m (1+1+1): 3 × (1+1) = 6"
   },
   "sourceMaterial": {
    "kind": "source-question",
@@ -26133,39 +26040,29 @@
   "level": "common",
   "year": 2025,
   "section": "C",
-  "questionRef": "2025 CL Section C Q4(a)",
-  "questionText": "Name a business enterprise that you visited. Identify the product/service it provides.",
+  "questionRef": "2025 CL Section C Q4(a) — Name of the business",
+  "questionText": "Name a business enterprise that you visited.",
   "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
   "figureKey": "",
   "labelKey": [],
-  "totalMarks": 4,
+  "totalMarks": 2,
   "rows": [
    {
-    "id": "business",
+    "id": "unprinted-answer",
     "kind": "criterion",
-    "verbatim": "Name of the business",
+    "verbatim": "The scheme prints no answer for this part.",
     "marks": 2,
     "permittedMarks": [
      0,
      2
     ],
-    "contextNote": "Name the business YOU visited, 2 or 0. The next required component must match this same business; no model business is invented."
-   },
-   {
-    "id": "product-service",
-    "kind": "criterion",
-    "verbatim": "Product/Service it provides",
-    "marks": 2,
-    "permittedMarks": [
-     0,
-     2
-    ],
-    "contextNote": "Required product or service of that SAME business, 2 or 0. No internal 1-mark step is printed."
+    "unprinted": true,
+    "contextNote": "Printed criterion: Name of the business. Printed allocation: 2 marks. Name the visited business. The scheme supplies no personal model and no internal one-mark step."
    }
   ],
   "tariffModel": {
    "kind": "fixed",
-   "notation": "Original 2025 allocation; complete source guidance retained"
+   "notation": "Name of the business — 2 marks"
   },
   "sourceMaterial": {
    "kind": "source-question",
@@ -26196,7 +26093,7 @@
    {
     "id": "visit-content",
     "kind": "criterion",
-    "verbatim": "Outline four key areas",
+    "verbatim": "The scheme prints no answer for this part.",
     "marks": 4,
     "permittedMarks": [
      0,
@@ -26205,7 +26102,7 @@
      3,
      4
     ],
-    "contextNote": "Four CONTENT points from YOUR visit, 4 x 1 mark. The source explicitly states No marks for headings. These are the complete original scaffold areas, not paid label selections: Background/history of entrepreneur | Description of Product/Service | Marketing | Health & Safety | Staffing | Finance | Challenges faced | Future plans | Environment/CSR/Sustainability | Production/Manufacturing process | Etc",
+    "contextNote": "Printed criterion: Outline four key areas Four CONTENT points from YOUR visit, 4 x 1 mark. The source explicitly states No marks for headings. These are the complete original scaffold areas, not paid label selections: Background/history of entrepreneur | Description of Product/Service | Marketing | Health & Safety | Staffing | Finance | Challenges faced | Future plans | Environment/CSR/Sustainability | Production/Manufacturing process | Etc The scheme gives marks for the response but supplies no model answer.",
     "parts": [
      {
       "id": "response-1",
@@ -26243,7 +26140,8 @@
        1
       ]
      }
-    ]
+    ],
+    "unprinted": true
    }
   ],
   "tariffModel": {
@@ -26360,119 +26258,50 @@
   "level": "common",
   "year": 2025,
   "section": "C",
-  "questionRef": "2025 CL Section C Q4(d)",
+  "questionRef": "2025 CL Section C Q4(d) — Describe challenges facing the visited business",
   "questionText": "Describe the challenges facing this business enterprise and how they can be overcome.",
   "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
   "figureKey": "",
   "labelKey": [],
-  "totalMarks": 9,
+  "totalMarks": 3,
   "rows": [
    {
     "id": "profile-1",
     "kind": "criterion",
     "verbatim": "Challenge description",
-    "marks": 3,
+    "marks": 1,
     "permittedMarks": [
      0,
-     1,
-     2,
-     3
+     1
     ],
-    "contextNote": "THREE different complete challenge/solution profiles. Original allocation: Challenge description 1m; Way(s) to overcome 2m (1+1). Solutions must match the SAME challenge. Full original table, each cell kept intact: 1. Funding cashflow/securing funding/managing debt Proper budgeting/monitor expenses/look at all alternative funding sources/options/develop a repayment schedule/strategy How to over come keeping costs as low as possible/ negotiate with suppliers/negotiate with landlords on rent/negotiate with banks on interest rates/restructure repayments /make workers redundant | 2. Staffing retaining staff/finding new staff/filling skills gap in a business How to over come Offer good wages/bonus options/good work environment/partner with universities/colleges/invest in employee training/consider temporary hire of individuals with necessary skills | 3. Location May be a located in an area with no parking/poor transport links/poor broadband/too remote How to over come Enhance its online presence, offer delivery, facilities for parking or transport solutions. Flexible work options and low- band width tech can address poor broadband or transport links. Clear communication about access and services option | 4. Competition Staying competitive/adapting to a new market How to over come Do market research and analysis/ have a unique product/service/flexible and responsive to customers’ needs Introduce new product lines/diversify/expand into other countries | 5. Brexit/ U.S. Tariffs Disrupts trade flow, increasing costs and creating regulatory uncertainty How to over come Diversify into other export markets/source locally where possible | 6. Increasing Business Costs It has become more expensive to run a business due to increased cost of raw materials, labour costs, rent electricity costs etc. How to over come Shop around to get cheaper prices Reduce waste in the business by turning off electrical appliances/negotiate with banks to get the best rates/train staff to be more efficient | 7. Customer relations Poor communication with customers/slow response times, poor service/ negative feedback or reviews online/complaints How to over come Flexible responsive to customer needs/ know what the customer wants/give clear information about a product/service/address customer inquiries/complaint/ provide good customer service | 8. Technology staying current/adopting new technologies How to over come Purchase/upgrade/ invest in new technology equipment/ train staff on new technologies/stay informed",
-    "parts": [
-     {
-      "id": "component-1",
-      "verbatim": "Challenge description",
-      "marks": 1,
-      "permittedMarks": [
-       0,
-       1
-      ]
-     },
-     {
-      "id": "component-2",
-      "verbatim": "Way(s) to overcome",
-      "marks": 2,
-      "permittedMarks": [
-       0,
-       1,
-       2
-      ]
-     }
-    ]
+    "contextNote": "Practice scope: describe challenges facing the visited business. Three challenge descriptions at one each; number derived explicitly from 9/(1+2). The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed. Complete original scheme guidance, including the matching other task for context: (d) Describe the challenges facing this organisation and how they can be overcome. (9 mark) Challenge description 1m Way(s) to overcome 2m (1+1) 1. Funding cashflow/securing funding/managing debt Proper budgeting/monitor expenses/look at all alternative funding sources/options/develop a repayment schedule/strategy How to over come keeping costs as low as possible/ negotiate with suppliers/negotiate with landlords on rent/negotiate with banks on interest rates/restructure repayments /make workers redundant 2. Staffing retaining staff/finding new staff/filling skills gap in a business How to over come Offer good wages/bonus options/good work environment/partner with universities/colleges/invest in employee training/consider temporary hire of individuals with necessary skills 3. Location May be a located in an area with no parking/poor transport links/poor broadband/too remote How to over come Enhance its online presence, offer delivery, facilities for parking or transport solutions. Flexible work options and low- band width tech can address poor broadband or transport links. Clear communication about access and services option 4. Competition Staying competitive/adapting to a new market How to over come Do market research and analysis/ have a unique product/service/flexible and responsive to customers’ needs Introduce new product lines/diversify/expand into other countries 5. Brexit/ U.S. Tariffs Disrupts trade flow, increasing costs and creating regulatory uncertainty How to over come Diversify into other export markets/source locally where possible 6. Increasing Business Costs It has become more expensive to run a business due to increased cost of raw materials, labour costs, rent electricity costs etc. How to over come Shop around to get cheaper prices Reduce waste in the business by turning off electrical appliances/negotiate with banks to get the best rates/train staff to be more efficient 7. Customer relations Poor communication with customers/slow response times, poor service/ negative feedback or reviews online/complaints How to over come Flexible responsive to customer needs/ know what the customer wants/give clear information about a product/service/address customer inquiries/complaint/ provide good customer service 8. Technology staying current/adopting new technologies How to over come Purchase/upgrade/ invest in new technology equipment/ train staff on new technologies/stay informed"
    },
    {
     "id": "profile-2",
     "kind": "criterion",
     "verbatim": "Challenge description",
-    "marks": 3,
+    "marks": 1,
     "permittedMarks": [
      0,
-     1,
-     2,
-     3
+     1
     ],
-    "contextNote": "Use a different complete profile with its matching components.",
-    "parts": [
-     {
-      "id": "component-1",
-      "verbatim": "Challenge description",
-      "marks": 1,
-      "permittedMarks": [
-       0,
-       1
-      ]
-     },
-     {
-      "id": "component-2",
-      "verbatim": "Way(s) to overcome",
-      "marks": 2,
-      "permittedMarks": [
-       0,
-       1,
-       2
-      ]
-     }
-    ]
+    "contextNote": "Practice scope: describe challenges facing the visited business. Three challenge descriptions at one each; number derived explicitly from 9/(1+2). The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed."
    },
    {
     "id": "profile-3",
     "kind": "criterion",
     "verbatim": "Challenge description",
-    "marks": 3,
+    "marks": 1,
     "permittedMarks": [
      0,
-     1,
-     2,
-     3
+     1
     ],
-    "contextNote": "Use a different complete profile with its matching components.",
-    "parts": [
-     {
-      "id": "component-1",
-      "verbatim": "Challenge description",
-      "marks": 1,
-      "permittedMarks": [
-       0,
-       1
-      ]
-     },
-     {
-      "id": "component-2",
-      "verbatim": "Way(s) to overcome",
-      "marks": 2,
-      "permittedMarks": [
-       0,
-       1,
-       2
-      ]
-     }
-    ]
+    "contextNote": "Practice scope: describe challenges facing the visited business. Three challenge descriptions at one each; number derived explicitly from 9/(1+2). The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed."
    }
   ],
   "tariffModel": {
    "kind": "fixed",
-   "notation": "Original 2025 allocation; complete source guidance retained"
+   "notation": "Challenge description 1m; overall 9 mark with Way(s) to overcome 2m (1+1)"
   },
   "sourceMaterial": {
    "kind": "source-question",
@@ -26773,6 +26602,14 @@
       ]
      }
     ]
+   },
+   {
+    "id": "unprinted-answer",
+    "kind": "criterion",
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 0,
+    "unprinted": true,
+    "contextNote": "Notice scope: The scheme names seven report areas and their components but gives no developed description of the actual fundraising activity. All areas, components, examples and marking instructions remain."
    }
   ],
   "tariffModel": {
@@ -26913,12 +26750,12 @@
   "level": "common",
   "year": 2025,
   "section": "C",
-  "questionRef": "2025 CL Section C Q6(c)",
+  "questionRef": "2025 CL Section C Q6(c) — Advantages",
   "questionText": "Discuss two advantages and two disadvantages of using technology by an employee who is working from home.",
   "stem": "Technology is keeping people connected in today’s business world.",
   "figureKey": "",
   "labelKey": [],
-  "totalMarks": 8,
+  "totalMarks": 4,
   "rows": [
    {
     "id": "advantages",
@@ -26932,43 +26769,7 @@
      3,
      4
     ],
-    "contextNote": "TWO advantages are required, each 2 marks (1+1); they cannot replace either required disadvantage. Complete original pool: Work life balance/flexible work schedules/time with family/increased employee satisfaction/reducing commute times/distractions of a busy work place | Easy to communicate with the office/customers/suppliers/video conferencing tools/regardless of location | Ease of collaboration remotely/online collaboration platforms/google docs/everyone stays informed and connected | Fewer sick days/not interacting with people | Saving money/fuel cost/childcare cost/lunch costs",
-    "parts": [
-     {
-      "id": "response-1",
-      "verbatim": "Response 1",
-      "marks": 2,
-      "permittedMarks": [
-       0,
-       1,
-       2
-      ]
-     },
-     {
-      "id": "response-2",
-      "verbatim": "Response 2",
-      "marks": 2,
-      "permittedMarks": [
-       0,
-       1,
-       2
-      ]
-     }
-    ]
-   },
-   {
-    "id": "disadvantages",
-    "kind": "criterion",
-    "verbatim": "Disadvantages",
-    "marks": 4,
-    "permittedMarks": [
-     0,
-     1,
-     2,
-     3,
-     4
-    ],
-    "contextNote": "TWO disadvantages are required, each 2 marks (1+1); they cannot replace either required advantage. Complete original pool: Reliance on internet stability/glitches | Reliance on equipment e.g. laptop/printer/workstation | Cybersecurity risks e.g. hacking | Always available leading to inability to switch off/overworked employee/lead to burn out/stress | Distractions and lack of focus/other household activities compete for attention/difficult to maintain productivity | Bad for health – too much screentime/eye strain | Isolation/low morale/loneliness/not building relationships/connections | Cost of equipment and infrastructure/potential energy bill",
+    "contextNote": "Practice scope: Advantages. TWO advantages are required, each 2 marks (1+1); they cannot replace either required disadvantage. Complete original pool: Work life balance/flexible work schedules/time with family/increased employee satisfaction/reducing commute times/distractions of a busy work place | Easy to communicate with the office/customers/suppliers/video conferencing tools/regardless of location | Ease of collaboration remotely/online collaboration platforms/google docs/everyone stays informed and connected | Fewer sick days/not interacting with people | Saving money/fuel cost/childcare cost/lunch costs",
     "parts": [
      {
       "id": "response-1",
@@ -26995,7 +26796,7 @@
   ],
   "tariffModel": {
    "kind": "fixed",
-   "notation": "Original 2025 allocation; complete source guidance retained"
+   "notation": "Original scheme allocation; practice scope: Advantages."
   },
   "sourceMaterial": {
    "kind": "source-question",
@@ -43883,6 +43684,506 @@
     31
    ],
    "attribution": "SEC LCVP Link Modules 2014 Common Level — © State Examinations Commission.",
+   "presentationNote": "Read the complete original source and question in context."
+  }
+ },
+ {
+  "id": "lcvp-2025-cl-b3ii-2",
+  "subjectId": "lcvp",
+  "topicId": "lcvp-link-modules-1-3",
+  "conceptId": "locals-put-forward-suggestions-improve-their-2",
+  "level": "common",
+  "year": 2025,
+  "section": "B",
+  "questionRef": "2025 CL Section B Q3(ii) — Action Plan",
+  "questionText": "Locals put forward suggestions to improve their town centre. Identify one specific suggestion that may have been put forward by the locals and develop an action plan for your suggestion.",
+  "stem": "Glenhale Glenhale, a market town, is located in the midlands of Ireland with easy access to a motorway offering connectivity to two large cities. It is steeped in architectural and historical heritage with a castle and gardens attracting tourists during the summer months. The town has a very active historical society who have identified a number of sites which, if developed, could increase the town's tourism potential. Glenhale has a business and innovation park on the outskirts of the town. There is potential for growth in the pharmaceutical and food sectors. Enterprise Ireland and the IDA are actively seeking appropriate enterprises to occupy the last remaining business units to ensure there are adequate job opportunities for local people. The local education and training centres are offering courses relevant to the pharmaceutical and food sectors, attracting students from outside the town. The town has five primary schools and one large co-educational secondary school. Three of the primary schools are located in the town centre. During school drop off and collection times there is major traffic congestion and the town is inaccessible to the local people trying to get to work or use the businesses in the town. Business owners have complained that it is affecting footfall, sales and ability to recruit staff. Fewer businesses are setting up in the town centre due to issues with traffic congestion, including major international retailers who chose alternative towns. To maintain the vibrancy and vitality of the town centre, the Glenhale Improvement Team was formed which consisted of all local major stakeholders. At its inaugural meeting many issues were identified including the areas of traffic congestion in the town. Developing tourism potential and securing suitable industry for the area were also discussed. The Glenhale Improvement Team set about undertaking a public consultation process to identify the concerns and suggestions of the local community in relation to the development of the town centre. Locals were surveyed for their thoughts. After analysing the suggestions put forward the Glenhale Improvement Team have prioritised and costed some of the suggestions made and created a number of action plans to put these projects in place. They communicate with the local townspeople about their progress via an email mailing list, a dedicated website and social media accounts. They also use these channels to appeal for volunteers to assist with certain aspects of the projects. They have appealed to local businesses to stay open while the traffic congestion solutions are being put in place. The Glenhale Improvement Team model is a collaborative approach which has promoted genuine solutions to sustain and revive the town centre.",
+  "figureKey": "",
+  "labelKey": [],
+  "totalMarks": 5,
+  "rows": [
+   {
+    "id": "unprinted-answer",
+    "kind": "criterion",
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 5,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "contextNote": "Practice scope: Action Plan. Original criterion: Action Plan. Five CONTENT points, 5 @ 1m; NO MARKS FOR HEADINGS. Original scaffold: Aims/Objectives | Research methods | Analysis of research | Resources/action steps | Schedule of time | Costings/finance | Evaluation methods. No completed model action plan is printed; none is invented.",
+    "parts": [
+     {
+      "id": "response-1",
+      "verbatim": "Response 1",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "response-2",
+      "verbatim": "Response 2",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "response-3",
+      "verbatim": "Response 3",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "response-4",
+      "verbatim": "Response 4",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "response-5",
+      "verbatim": "Response 5",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ],
+    "unprinted": true
+   }
+  ],
+  "tariffModel": {
+   "kind": "fixed",
+   "notation": "Original scheme allocation; practice scope: Action Plan."
+  },
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "OFFICIAL SOURCE",
+   "title": "Glenhale — complete case study",
+   "pages": [
+    9
+   ],
+   "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+   "presentationNote": "Read the complete original source and question in context."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-question",
+    "label": "OFFICIAL SOURCE",
+    "title": "Original question",
+    "pages": [
+     12
+    ],
+    "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+    "presentationNote": "Read the complete original source and question in context."
+   }
+  ]
+ },
+ {
+  "id": "lcvp-2025-cl-c2aii",
+  "subjectId": "lcvp",
+  "topicId": "lcvp-link-modules-0-3",
+  "conceptId": "c2aii",
+  "level": "common",
+  "year": 2025,
+  "section": "C",
+  "questionRef": "2025 CL Section C Q2(a)(ii)",
+  "questionText": "(ii) Outline how these subjects have helped in completing your work experience.",
+  "stem": "You have been asked to complete an investigation on a career of your choice.\n(i) Name two Leaving Certificate subjects you are studying.",
+  "figureKey": "",
+  "labelKey": [],
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "unprinted-answer",
+    "kind": "criterion",
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "unprinted": true,
+    "contextNote": "Printed criterion: Outline. Printed allocation: (ii) Outline     2 marks     2@1m. The two one-mark outlines refer to the two Leaving Certificate subjects named in (i), in relation to the student’s work experience. The source gives marking criteria but no personal answer. No personal example is supplied.",
+    "parts": [
+     {
+      "id": "response-1",
+      "verbatim": "Response 1",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "response-2",
+      "verbatim": "Response 2",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ]
+   }
+  ],
+  "tariffModel": {
+   "kind": "fixed",
+   "notation": "Original 2025 allocation for printed part (ii)."
+  },
+  "sourceMaterial": {
+   "kind": "source-question",
+   "label": "OFFICIAL SOURCE",
+   "title": "Original question",
+   "pages": [
+    19
+   ],
+   "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+   "presentationNote": "Read the complete original source and question in context."
+  }
+ },
+ {
+  "id": "lcvp-2025-cl-c2b-2",
+  "subjectId": "lcvp",
+  "topicId": "lcvp-link-modules-0-1",
+  "conceptId": "characteristics-employers-look-potential-employees-think-r7-part-2",
+  "level": "common",
+  "year": 2025,
+  "section": "C",
+  "questionRef": "2025 CL Section C Q2(b) — Importance",
+  "questionText": "List three characteristics that employers look for in potential employees. Explain why you think each is important.",
+  "stem": "You have been asked to complete an investigation on a career of your choice.",
+  "figureKey": "",
+  "labelKey": [],
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "responses",
+    "kind": "criterion",
+    "verbatim": "Explain why you think each is important.",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "contextNote": "Practice scope: Importance. The scheme gives marks for three characteristic/explanation pairs at 3@2m (1+1). This ask scores the importance explanations for the same three choices, one each. All printed names and explanations remain as context. Complete original guidance: 1. A hard worker/ productive, hardworking people are better for a business | 2. Honest/trustworthy: it is essential that workers do an honest day’s work for their pay. Do not steal from employer/loyal | 3. A good communicator/ individual need to be able to communicate with managers/ other workers and customers | 4. Adaptability | 5. Reliable/punctual | 6. Shows initiative: employers need workers who can work on their own and do not need constant direction/positive attitude | 7. Problem solving abilities/how they handle challenges | 8. A team player/major feature of a workplace/perform assigned tasks within a team/ Willing to do their share The source also prints “Etc.”.",
+    "parts": [
+     {
+      "id": "response-1",
+      "verbatim": "Response 1",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "response-2",
+      "verbatim": "Response 2",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "response-3",
+      "verbatim": "Response 3",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "id": "unprinted-answer",
+    "kind": "criterion",
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 0,
+    "unprinted": true,
+    "contextNote": "Notice scope: No importance explanation is printed for Adaptability or Reliable/punctual; Problem solving abilities/how they handle challenges describes the skill without an importance reason. The printed explanations for the other choices remain."
+   }
+  ],
+  "tariffModel": {
+   "kind": "fixed",
+   "notation": "Original scheme allocation; practice scope: Importance."
+  },
+  "sourceMaterial": {
+   "kind": "source-question",
+   "label": "OFFICIAL SOURCE",
+   "title": "Original question",
+   "pages": [
+    19
+   ],
+   "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+   "presentationNote": "Read the complete original source and question in context."
+  }
+ },
+ {
+  "id": "lcvp-2025-cl-c2d-2",
+  "subjectId": "lcvp",
+  "topicId": "lcvp-link-modules-0-2",
+  "conceptId": "sources-information-used-when-investigating-chosen-2",
+  "level": "common",
+  "year": 2025,
+  "section": "C",
+  "questionRef": "2025 CL Section C Q2(d) — Reasons for choosing those sources",
+  "questionText": "Give a reason for choosing each source.",
+  "stem": "You have been asked to complete an investigation on a career of your choice.\n\nDescribe three sources of information you used when investigating your chosen career.",
+  "figureKey": "",
+  "labelKey": [],
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "profile-1",
+    "kind": "criterion",
+    "verbatim": "Reason",
+    "marks": 1,
+    "permittedMarks": [
+     0,
+     1
+    ],
+    "contextNote": "Practice scope: reasons for choosing those sources. One reason for each of the same three sources; no extra invented models. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists. Complete original scheme guidance, including the matching other task for context: (d) Describe three sources of information you used when investigating your chosen career. Give a reason for choosing each source. 9 marks Source + Description + Reason 3@3m (1+1+1) 1. Career Guidance Teacher: this is where the student will book an appointment to review test results/suitability for career/course options 2. Internet/websites e.g. Careers Portal/Qualifax/CAO/college websites 3. Open Day/Career fairs: organised day to talk to lecturers/students/ attend lectures/get to see facilities/speak to students/lecturers/careers exhibition e.g. His /her options variety of third level institutions in one place 4. Work Experience/shadowing: this is where a student will get to experience the day to day duties involved in the career 5. Interview: talking to someone doing this job allows you to ask questions e.g. salary, advantages and disadvantages of the job 6. College prospectus/brochures/newspaper articles/pamphlets/library 7. Self-assessment/aptitude tests: These are tests students can take to show their abilities/aptitude towards a particular career/highlights personal attributes"
+   },
+   {
+    "id": "profile-2",
+    "kind": "criterion",
+    "verbatim": "Reason",
+    "marks": 1,
+    "permittedMarks": [
+     0,
+     1
+    ],
+    "contextNote": "Practice scope: reasons for choosing those sources. One reason for each of the same three sources; no extra invented models. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists."
+   },
+   {
+    "id": "profile-3",
+    "kind": "criterion",
+    "verbatim": "Reason",
+    "marks": 1,
+    "permittedMarks": [
+     0,
+     1
+    ],
+    "contextNote": "Practice scope: reasons for choosing those sources. One reason for each of the same three sources; no extra invented models. Use the SAME three career-information sources for both cards. Retain the chosen-career context and all seven source models. The first card has three two-component responses; the second has three reasons. No printed cross-card deduction exists."
+   },
+   {
+    "id": "unprinted-answer",
+    "kind": "criterion",
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 0,
+    "unprinted": true,
+    "contextNote": "Notice scope: Reasons for choosing source options 2 and 6. These two entries supply only source names. Retain the functional information printed for the other five entries, which can support a reason (for example direct experience of day-to-day duties); do not invent extra reasons. This notice adds no marks; the original printed criteria remain."
+   }
+  ],
+  "tariffModel": {
+   "kind": "fixed",
+   "notation": "Reason within 3@3m (1+1+1): 3 × 1 = 3"
+  },
+  "sourceMaterial": {
+   "kind": "source-question",
+   "label": "OFFICIAL SOURCE",
+   "title": "Original question",
+   "pages": [
+    21
+   ],
+   "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+   "presentationNote": "Read the complete original source and question in context."
+  }
+ },
+ {
+  "id": "lcvp-2025-cl-c4a-2",
+  "subjectId": "lcvp",
+  "topicId": "lcvp-link-modules-1-1",
+  "conceptId": "business-enterprise-visited-product-service-provides-2",
+  "level": "common",
+  "year": 2025,
+  "section": "C",
+  "questionRef": "2025 CL Section C Q4(a) — Product/Service it provides",
+  "questionText": "Identify the product/service it provides.",
+  "stem": "Your Link Modules class took part in a visit out to a local business enterprise.\n\nName a business enterprise that you visited.",
+  "figureKey": "",
+  "labelKey": [],
+  "totalMarks": 2,
+  "rows": [
+   {
+    "id": "unprinted-answer",
+    "kind": "criterion",
+    "verbatim": "The scheme prints no answer for this part.",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     2
+    ],
+    "unprinted": true,
+    "contextNote": "Printed criterion: Product/Service it provides. Printed allocation: 2 marks. Identify the product/service of the same visited business; the preceding printed prompt is retained as context. The scheme supplies no personal model and no internal one-mark step."
+   }
+  ],
+  "tariffModel": {
+   "kind": "fixed",
+   "notation": "Product/Service it provides — 2 marks"
+  },
+  "sourceMaterial": {
+   "kind": "source-question",
+   "label": "OFFICIAL SOURCE",
+   "title": "Original question",
+   "pages": [
+    25
+   ],
+   "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+   "presentationNote": "Read the complete original source and question in context."
+  }
+ },
+ {
+  "id": "lcvp-2025-cl-c4d-2",
+  "subjectId": "lcvp",
+  "topicId": "lcvp-link-modules-1-1",
+  "conceptId": "c4d-2",
+  "level": "common",
+  "year": 2025,
+  "section": "C",
+  "questionRef": "2025 CL Section C Q4(d) — Ways to overcome those challenges",
+  "questionText": "Describe the challenges facing this business enterprise and how they can be overcome.",
+  "stem": "Your Link Modules class took part in a visit out to a local business enterprise.",
+  "figureKey": "",
+  "labelKey": [],
+  "totalMarks": 6,
+  "rows": [
+   {
+    "id": "profile-1",
+    "kind": "criterion",
+    "verbatim": "Way(s) to overcome",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Practice scope: ways to overcome those challenges. Three matching remedies, two marks each (1+1). Keep chosen challenges visible. The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed. Complete original scheme guidance, including the matching other task for context: (d) Describe the challenges facing this organisation and how they can be overcome. (9 mark) Challenge description 1m Way(s) to overcome 2m (1+1) 1. Funding cashflow/securing funding/managing debt Proper budgeting/monitor expenses/look at all alternative funding sources/options/develop a repayment schedule/strategy How to over come keeping costs as low as possible/ negotiate with suppliers/negotiate with landlords on rent/negotiate with banks on interest rates/restructure repayments /make workers redundant 2. Staffing retaining staff/finding new staff/filling skills gap in a business How to over come Offer good wages/bonus options/good work environment/partner with universities/colleges/invest in employee training/consider temporary hire of individuals with necessary skills 3. Location May be a located in an area with no parking/poor transport links/poor broadband/too remote How to over come Enhance its online presence, offer delivery, facilities for parking or transport solutions. Flexible work options and low- band width tech can address poor broadband or transport links. Clear communication about access and services option 4. Competition Staying competitive/adapting to a new market How to over come Do market research and analysis/ have a unique product/service/flexible and responsive to customers’ needs Introduce new product lines/diversify/expand into other countries 5. Brexit/ U.S. Tariffs Disrupts trade flow, increasing costs and creating regulatory uncertainty How to over come Diversify into other export markets/source locally where possible 6. Increasing Business Costs It has become more expensive to run a business due to increased cost of raw materials, labour costs, rent electricity costs etc. How to over come Shop around to get cheaper prices Reduce waste in the business by turning off electrical appliances/negotiate with banks to get the best rates/train staff to be more efficient 7. Customer relations Poor communication with customers/slow response times, poor service/ negative feedback or reviews online/complaints How to over come Flexible responsive to customer needs/ know what the customer wants/give clear information about a product/service/address customer inquiries/complaint/ provide good customer service 8. Technology staying current/adopting new technologies How to over come Purchase/upgrade/ invest in new technology equipment/ train staff on new technologies/stay informed"
+   },
+   {
+    "id": "profile-2",
+    "kind": "criterion",
+    "verbatim": "Way(s) to overcome",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Practice scope: ways to overcome those challenges. Three matching remedies, two marks each (1+1). Keep chosen challenges visible. The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed."
+   },
+   {
+    "id": "profile-3",
+    "kind": "criterion",
+    "verbatim": "Way(s) to overcome",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Practice scope: ways to overcome those challenges. Three matching remedies, two marks each (1+1). Keep chosen challenges visible. The source does not print the word three in this part: three complete profiles follow arithmetically from 9 divided by (1+2), not from an invented verb or an arbitrary selection. Retain all eight table profiles in the full guidance, including the unusual placement of budgeting text in the funding cell. Same visited business and same selected challenges apply to both; no automatic zero linkage is printed."
+   }
+  ],
+  "tariffModel": {
+   "kind": "fixed",
+   "notation": "Way(s) to overcome 2m (1+1); overall 9 mark with Challenge description 1m"
+  },
+  "sourceMaterial": {
+   "kind": "source-question",
+   "label": "OFFICIAL SOURCE",
+   "title": "Original question",
+   "pages": [
+    27
+   ],
+   "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
+   "presentationNote": "Read the complete original source and question in context."
+  }
+ },
+ {
+  "id": "lcvp-2025-cl-c6c-2",
+  "subjectId": "lcvp",
+  "topicId": "lcvp-link-modules-1-1",
+  "conceptId": "advantages-disadvantages-using-technology-employee-who-2",
+  "level": "common",
+  "year": 2025,
+  "section": "C",
+  "questionRef": "2025 CL Section C Q6(c) — Disadvantages",
+  "questionText": "Discuss two advantages and two disadvantages of using technology by an employee who is working from home.",
+  "stem": "Technology is keeping people connected in today’s business world.",
+  "figureKey": "",
+  "labelKey": [],
+  "totalMarks": 4,
+  "rows": [
+   {
+    "id": "disadvantages",
+    "kind": "criterion",
+    "verbatim": "Disadvantages",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "contextNote": "Practice scope: Disadvantages. TWO disadvantages are required, each 2 marks (1+1); they cannot replace either required advantage. Complete original pool: Reliance on internet stability/glitches | Reliance on equipment e.g. laptop/printer/workstation | Cybersecurity risks e.g. hacking | Always available leading to inability to switch off/overworked employee/lead to burn out/stress | Distractions and lack of focus/other household activities compete for attention/difficult to maintain productivity | Bad for health – too much screentime/eye strain | Isolation/low morale/loneliness/not building relationships/connections | Cost of equipment and infrastructure/potential energy bill",
+    "parts": [
+     {
+      "id": "response-1",
+      "verbatim": "Response 1",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "response-2",
+      "verbatim": "Response 2",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     }
+    ]
+   }
+  ],
+  "tariffModel": {
+   "kind": "fixed",
+   "notation": "Original scheme allocation; practice scope: Disadvantages."
+  },
+  "sourceMaterial": {
+   "kind": "source-question",
+   "label": "OFFICIAL SOURCE",
+   "title": "Original question",
+   "pages": [
+    32
+   ],
+   "attribution": "SEC LCVP Link Modules 2025 Common Level — © State Examinations Commission.",
    "presentationNote": "Read the complete original source and question in context."
   }
  }
