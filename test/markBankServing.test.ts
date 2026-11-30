@@ -1,6 +1,6 @@
 import { beforeAll, expect, it } from 'vitest';
 import { builtDecks, deckSize, levelsFor, loadCards } from '../components/MarkBank/deck';
-import { loadAtlasModel, modelHeadingGroups } from '../components/PaperTrail/atlasModel';
+import { askRecord, atlasLinkForCard, loadAtlasModel, modelHeadingGroups } from '../components/PaperTrail/atlasModel';
 import { markBankCurriculumMenu, menuTopicIds } from '../components/MarkBank/curriculumMenu';
 import { LISTENING_SUBJECT_IDS, listeningSittings } from '../components/ListeningStudio/model';
 
@@ -33,6 +33,12 @@ it('every shipped card has a route through its actual Mark Bank menu or Listenin
     const topics = new Set(menu.strands.flatMap(group => group.topics.map(topic => topic.id)));
     for (const card of written) {
       if (!menuTopicIds(card, menu).some(id => topics.has(id))) missing.push(`${subjectId}/${level}: ${card.id}`);
+      const ask = askRecord(card.id);
+      if (ask?.fileid && ask.n && ask.topics.length) {
+        const link = atlasLinkForCard(card.id);
+        const params = new URL(link!.href, 'https://app.example').searchParams;
+        if (params.get('fileid') !== ask.fileid || params.get('q') !== ask.n) missing.push(`Atlas booklet: ${card.id}`);
+      }
     }
     const audio = cards.filter(card => card.audioMaterial);
     const studioIds = new Set(listeningSittings(cards).flatMap(sitting => sitting.sections.flatMap(section => section.cards.map(card => card.id))));

@@ -242,6 +242,9 @@ export function atlasLinkForCard(cardId: string): { href: string; heading: Model
   if (!ask || !ask.topics.length || !ask.n) return null;
   const heading = ask.topics[0];
   const p = new URLSearchParams({ view: 'innovation-zone', tool: 'paper-trail', subject: ask.atlasSubjectId, topic: heading.id, year: String(ask.year), level: ask.level, q: ask.n });
+  // June and deferred papers can reuse the same year, level and question
+  // number. Carry the exact booklet so the Atlas can open the right one.
+  if (ask.fileid) p.set('fileid', ask.fileid);
   // Some Atlas lists number a paper's questions or parts in their own way (Agricultural Science 1001, 1002…;
   // Russian c1-1-i): name the printed question only when the Atlas number is one, the card shows its own citation.
   // A 2010-2019 Geography booklet files Part One as 1000 + its printed number (topics.ts questionLabel).

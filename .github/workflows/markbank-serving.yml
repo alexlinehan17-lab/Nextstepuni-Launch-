@@ -20,7 +20,7 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Verify every card route and asynchronous library opening
-        run: npx --no-install vitest run test/markBankServing.test.ts test/markBankLibraryArrival.test.tsx test/studyQuizPlan.test.ts test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts --maxWorkers=1
+        run: npx --no-install vitest run test/markBankServing.test.ts test/markBankLibraryArrival.test.tsx test/studyQuizPlan.test.ts test/vaultDeepLink.test.ts test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts --maxWorkers=1
       - name: Compare actual source loaders with production
         run: |
           mkdir -p "$RUNNER_TEMP/serving-review"
