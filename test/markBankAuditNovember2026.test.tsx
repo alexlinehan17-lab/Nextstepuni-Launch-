@@ -13,6 +13,7 @@ import { CARDS as biology } from '../components/MarkBank/cards/biology/higher';
 import { CARDS as biologyOL } from '../components/MarkBank/cards/biology/ordinary';
 import { CARDS as dcg } from '../components/MarkBank/cards/dcg/ordinary';
 import { CARDS as lithuanian } from '../components/MarkBank/cards/lithuanian/higher';
+import { CARDS as physicsOL } from '../components/MarkBank/cards/physics/ordinary';
 import accounting from '../components/MarkBank/cards/accounting/rows.json';
 import { isPointCard, tariffReconciles, unpricedSectionLine, type SecCard } from '../types/markBank';
 
@@ -101,6 +102,39 @@ describe('source-confirmed audit repairs', () => {
     expect(card.totalMarks).toBe(15);
     expect(card.rows.some(row => row.verbatim === 'Presentation')).toBe(false);
     expect(tariffReconciles(card)).toBe(true);
+  });
+
+  it('offers the published Physics partial answer without adding alternative methods', () => {
+    // SEC 2013 Ordinary scheme, PDF p6: angles / height (6); a complete
+    // angle/depth pair or critical angle (12). The partial was only a note.
+    const card = find(physicsOL, 'phys-2013-ol-q3-ii');
+    expect(tariffReconciles(card)).toBe(true);
+    expect(card.totalMarks).toBe(12);
+    expect(card.rows.find(row => row.id === 'r6')).toMatchObject({
+      verbatim: 'partial answer e.g. angles / height', marks: 6, route: 'partial', alone: true,
+    });
+    expect(marksClaimed(card, {})).toBe(0);
+    expect(marksClaimed(card, { r6: 'yes' })).toBe(6);
+    expect(marksClaimed(card, { r1: 'yes', r2: 'yes' })).toBe(12);
+    expect(marksClaimed(card, { r3: 'yes', r4: 'yes' })).toBe(12);
+    expect(marksClaimed(card, { r5: 'yes' })).toBe(12);
+    expect(marksClaimed(card, { r1: 'yes', r6: 'yes' })).toBe(6);
+    expect(marksClaimed(card, Object.fromEntries(card.rows.map(row => [row.id, 'yes'])))).toBe(12);
+  });
+
+  it('lets the student select and clear the six-mark Physics partial response', () => {
+    show(find(physicsOL, 'phys-2013-ol-q3-ii'));
+    fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
+    const partial = screen.getByRole('button', { name: /partial answer e.g. angles \/ height/ });
+    fireEvent.click(partial);
+    expect(partial).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByText(/You claimed 6 of 12 marks/)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /^critical angle / })).toBeDisabled();
+    fireEvent.click(partial);
+    expect(screen.getByRole('button', { name: /^critical angle / })).toBeEnabled();
+    fireEvent.click(screen.getByRole('button', { name: /^critical angle / }));
+    expect(screen.getByText(/You claimed 12 of 12 marks/)).toBeInTheDocument();
+    expect(partial).toBeDisabled();
   });
 
   it('does not price each Lithuanian profession at an invented two marks', () => {

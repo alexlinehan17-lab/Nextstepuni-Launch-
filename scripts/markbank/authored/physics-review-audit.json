@@ -173807,7 +173807,7 @@
      "topic": "phys-2-3",
      "concept": "3ii",
      "route": null,
-     "rows": 5,
+     "rows": 6,
      "figure": null,
      "questionFigure": null,
      "sourcePages": null,
@@ -173816,7 +173816,10 @@
       "printed": [
        "(2 × 6)"
       ],
-      "sum": 12
+      "sum": 12,
+      "partial": [
+       "(6)"
+      ]
      },
      "decision": null,
      "notes": null

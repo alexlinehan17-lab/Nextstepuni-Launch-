@@ -1,6 +1,6 @@
 {
-  "reason": "Fingerprints of the reviewed content repairs and Accounting source-only assessment scope. No coverage, identity, preservation, count or exclusion baseline changed.",
-  "verification": "All seven shipped ID/reference hashes and counts still match the original coverage baseline. Required runtime preservation tests pass. Official sources for the amended content are pinned in this audit directory.",
+  "reason": "Fingerprints of source-reviewed content repairs. No coverage, identity, preservation, count or exclusion baseline changed.",
+  "verification": "All eight changed subjects retain their original ID/reference hashes and counts. Source evidence is pinned in this audit directory; the Physics follow-up changes exactly one authored card by appending one published partial-credit row.",
   "remeasurement": "Accounting full reconciliation passed 20820 checks, 70 editions, 1442 tasks. Full Agricultural Science paper census could not be reproduced from the mounted partial local corpus (1039 of the baseline 2927 asks); its denominator, coverage and orphan baseline were deliberately not overwritten. No new whole-corpus completeness claim is made.",
   "subjects": [
     {
@@ -51,6 +51,15 @@
       "refsHashUnchanged": "6a4935cdbbd3952d",
       "before": "227259acb8a171b5",
       "after": "5b108d658ce0d75a"
+    },
+    {
+      "subject": "physics",
+      "cardsUnchanged": 4059,
+      "refsHashUnchanged": "c8412e48ab29b939",
+      "before": "70f52ffc394db870",
+      "after": "305fa339fe1ab434",
+      "sourceEvidence": "source-followup.json",
+      "change": "One original six-mark partial-credit alternative restored; existing rows, card fields and all other Physics cards byte-equivalent in authored data."
     }
   ]
 }

@@ -16,7 +16,7 @@
     "lt-2024-hl-a-1-c",
     "maths-2026-hl-p2-q1-a"
   ],
-  "status": "confirmed_batch_and_accounting_fallback_applied_local_checks_passed_final_UI_and_CI_pending",
+  "status": "confirmed_batch_accounting_fallback_and_physics_partial_applied_final_checks_pending",
   "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
   "categories": [
     {
@@ -160,8 +160,13 @@
     {
       "id": "T3",
       "cardsInAuditScope": 612,
-      "disposition": "review_pending; no_inferred_allocation_claimed_fixed_in_this_batch",
-      "candidateScopeIsNotErrorCount": true
+      "disposition": "four_source_reviews; three_keyword_triggers_resolved; one_published_conflict_and_608_unreviewed_candidates_remain_open",
+      "candidateScopeIsNotErrorCount": true,
+      "sourceReviewedCards": 4,
+      "triggersResolved": 3,
+      "publishedConflictOpen": 1,
+      "unreviewedCards": 608,
+      "separateSourceRepair": "Physics 2013 OL Q3(ii): published six-mark partial alternative restored."
     },
     {
       "id": "T4",
@@ -193,7 +198,7 @@
     "changedTypeScriptLint": "passed_no_warnings",
     "generatorReproduction": "passed_zero_differences",
     "requiredPreservationChecks": "passed_baseline_unchanged",
-    "remoteCI": "Prior head e5b8bfcc: 662 files passed, five files failed. All five failing files now pass locally in the seven-file / 507-test follow-up. Replacement-head CI pending.",
+    "remoteCI": "Recovered head 4883f68e: functions, lint, both type checks, tests, web and Android builds passed (run 46450042493); browser review and CodeQL passed. Production deploy jobs skipped. Physics follow-up awaits its own remote checks.",
     "accountingFallback": {
       "files": 9,
       "passed": 345,
@@ -212,6 +217,15 @@
       "lint": "passed_no_warnings",
       "finalAccountingBrowserCheck": "pending: macOS ScreenCaptureKit capture failure -3811; temporary QA window closed and owned Vite server stopped",
       "fullLocalBuild": "not_run: less than 400MB free; use remote CI"
+    },
+    "resume": {
+      "recoveredHead": "4883f68efccb9ca2e7d2675ebea414281e596156",
+      "sourceFollowup": "Four candidates independently read in original PDFs; hashes pinned.",
+      "physicsSourceReplay": "100 source-derived cards; repaired rows reproduced; three invalid partial-credit route variants refused.",
+      "visualCheck": "Chrome recovered after stopping its orphaned temporary headless capture process. Accounting 2019 Q5(a)(iii) source and manual score inspected on laptop in the older audit frame. Approved laptop/phone boards identified and laptop board shown to Alex; final visual acceptance in design/screens remains pending, including phone/dark.",
+      "browserWorkflowAtRecoveredHead": "passed: run 46450042446",
+      "checks": "passed: 607 tests across six files after targeted 14-test rerun; test typecheck; two changed-test ESLint check; source replay and three invalid-route checks; git diff --check",
+      "approvedDesignReference": "README.md#approved-design-reference; design PR #432 supplies the frame; audit-branch screenshots are not design acceptance."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",
@@ -225,6 +239,9 @@
     "acc-2023-hl-q8(a)(iv)",
     "acc-2024-hl-q8(b)(ii)",
     "acc-2026-hl-q8(d)",
-    "acc-2026-ol-q9(c)"
-  ]
+    "acc-2026-ol-q9(c)",
+    "phys-2013-ol-q3-ii"
+  ],
+  "sourceFollowup": "source-followup.json",
+  "progressPage": "https://mark-bank-fix-progress.nextstepuniinfo.chatgpt.site"
 }
