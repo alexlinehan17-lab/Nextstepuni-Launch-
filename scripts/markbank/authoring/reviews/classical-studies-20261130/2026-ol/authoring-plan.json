@@ -1,0 +1,623 @@
+{
+  "sitting": "2026-ol",
+  "status": "source-based scoring requirements; no cards authored or boundaries approved by this plan",
+  "sourceReviewCommit": "89a7e20c46d377939d2f37fc9c805800afa455d9",
+  "frozenReadingSha256": "876a64417fc24327c04ad568e67027a2167813be760b0accb8f0bbc8ef47fa05",
+  "sourceSchemeTextSha256": "bd46f9fd3a1a36340fc5cee51b1b2ecad437b645ffb3e7754eda9ee854a0f62d",
+  "candidateTasks": 41,
+  "classificationCounts": {
+    "pointOrBoundedAnswer": 12,
+    "discreteScoreSteps": 21,
+    "orderIndependentAllocationWithPartialCredit": 2,
+    "compositeEssayGrid": 6
+  },
+  "globalZeroRule": {
+    "pdfPage": 7,
+    "verbatim": "0 marks given if an answer is not attempted or not valid according to marking scheme."
+  },
+  "pointOrBoundedAnswer": [
+    {
+      "address": "Q1(a)",
+      "question": 1,
+      "part": "a",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 4
+    },
+    {
+      "address": "Q1(b)",
+      "question": 1,
+      "part": "b",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 8
+    },
+    {
+      "address": "Q1(c)",
+      "question": 1,
+      "part": "c",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 4
+    },
+    {
+      "address": "Q3(a-name)",
+      "question": 3,
+      "part": "a-name",
+      "paperPage": 5,
+      "schemePage": 8,
+      "marks": 2
+    },
+    {
+      "address": "Q3(a-domain)",
+      "question": 3,
+      "part": "a-domain",
+      "paperPage": 5,
+      "schemePage": 8,
+      "marks": 2
+    },
+    {
+      "address": "Q3(a-symbol)",
+      "question": 3,
+      "part": "a-symbol",
+      "paperPage": 5,
+      "schemePage": 8,
+      "marks": 2
+    },
+    {
+      "address": "Q3(b)",
+      "question": 3,
+      "part": "b",
+      "paperPage": 5,
+      "schemePage": 8,
+      "marks": 9
+    },
+    {
+      "address": "Q4(b)",
+      "question": 4,
+      "part": "b",
+      "paperPage": 6,
+      "schemePage": 8,
+      "marks": 12,
+      "trueFalseRows": 3
+    },
+    {
+      "address": "Q6(a)",
+      "question": 6,
+      "part": "a",
+      "paperPage": 8,
+      "schemePage": 9,
+      "marks": 10,
+      "printedSplit": [
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "address": "Q7(a)",
+      "question": 7,
+      "part": "a",
+      "paperPage": 9,
+      "schemePage": 9,
+      "marks": 4
+    },
+    {
+      "address": "Q7(b)",
+      "question": 7,
+      "part": "b",
+      "paperPage": 9,
+      "schemePage": 9,
+      "marks": 8
+    },
+    {
+      "address": "Q8(c)",
+      "question": 8,
+      "part": "c",
+      "paperPage": 10,
+      "schemePage": 10,
+      "marks": 12
+    }
+  ],
+  "discreteScoreSteps": [
+    {
+      "address": "Q1(d)",
+      "question": 1,
+      "part": "d",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 14,
+      "permittedMarks": [
+        0,
+        6,
+        11,
+        14
+      ]
+    },
+    {
+      "address": "Q2(a)",
+      "question": 2,
+      "part": "a",
+      "paperPage": 4,
+      "schemePage": 7,
+      "marks": 10,
+      "permittedMarks": [
+        0,
+        5,
+        10
+      ]
+    },
+    {
+      "address": "Q2(b)",
+      "question": 2,
+      "part": "b",
+      "paperPage": 4,
+      "schemePage": 7,
+      "marks": 12,
+      "permittedMarks": [
+        0,
+        6,
+        10,
+        12
+      ]
+    },
+    {
+      "address": "Q2(c)",
+      "question": 2,
+      "part": "c",
+      "paperPage": 4,
+      "schemePage": 7,
+      "marks": 8,
+      "permittedMarks": [
+        0,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "address": "Q3(c)",
+      "question": 3,
+      "part": "c",
+      "paperPage": 5,
+      "schemePage": 8,
+      "marks": 15,
+      "permittedMarks": [
+        0,
+        3,
+        7,
+        12,
+        15
+      ]
+    },
+    {
+      "address": "Q4(a)",
+      "question": 4,
+      "part": "a",
+      "paperPage": 6,
+      "schemePage": 8,
+      "marks": 10,
+      "permittedMarks": [
+        0,
+        5,
+        10
+      ]
+    },
+    {
+      "address": "Q4(c)",
+      "question": 4,
+      "part": "c",
+      "paperPage": 6,
+      "schemePage": 8,
+      "marks": 8,
+      "permittedMarks": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "address": "Q5(c)",
+      "question": 5,
+      "part": "c",
+      "paperPage": 7,
+      "schemePage": 8,
+      "marks": 10,
+      "permittedMarks": [
+        0,
+        1,
+        5,
+        10
+      ]
+    },
+    {
+      "address": "Q6(b)",
+      "question": 6,
+      "part": "b",
+      "paperPage": 8,
+      "schemePage": 9,
+      "marks": 12,
+      "permittedMarks": [
+        0,
+        6,
+        10,
+        12
+      ]
+    },
+    {
+      "address": "Q6(c)",
+      "question": 6,
+      "part": "c",
+      "paperPage": 8,
+      "schemePage": 9,
+      "marks": 8,
+      "permittedMarks": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "address": "Q7(c)",
+      "question": 7,
+      "part": "c",
+      "paperPage": 9,
+      "schemePage": 9,
+      "marks": 10,
+      "permittedMarks": [
+        0,
+        5,
+        10
+      ]
+    },
+    {
+      "address": "Q7(d)",
+      "question": 7,
+      "part": "d",
+      "paperPage": 9,
+      "schemePage": 9,
+      "marks": 8,
+      "permittedMarks": [
+        0,
+        1,
+        4,
+        8
+      ]
+    },
+    {
+      "address": "Q8(a)",
+      "question": 8,
+      "part": "a",
+      "paperPage": 10,
+      "schemePage": 10,
+      "marks": 10,
+      "permittedMarks": [
+        0,
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "address": "Q8(b)",
+      "question": 8,
+      "part": "b",
+      "paperPage": 10,
+      "schemePage": 10,
+      "marks": 8,
+      "permittedMarks": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "address": "Q9(a)",
+      "question": 9,
+      "part": "a",
+      "paperPage": 11,
+      "schemePage": 10,
+      "marks": 16,
+      "permittedMarks": [
+        0,
+        2,
+        6,
+        10,
+        12,
+        16
+      ]
+    },
+    {
+      "address": "Q9(b)",
+      "question": 9,
+      "part": "b",
+      "paperPage": 11,
+      "schemePage": 10,
+      "marks": 14,
+      "choice": {
+        "answer": 1,
+        "options": [
+          "i",
+          "ii"
+        ],
+        "keepTogether": true
+      },
+      "permittedMarks": [
+        0,
+        6,
+        11,
+        14
+      ]
+    },
+    {
+      "address": "Q10(a)",
+      "question": 10,
+      "part": "a",
+      "paperPage": 12,
+      "schemePage": 10,
+      "marks": 10,
+      "permittedMarks": [
+        0,
+        5,
+        10
+      ]
+    },
+    {
+      "address": "Q10(b)",
+      "question": 10,
+      "part": "b",
+      "paperPage": 12,
+      "schemePage": 10,
+      "marks": 10,
+      "permittedMarks": [
+        0,
+        1,
+        5,
+        10
+      ]
+    },
+    {
+      "address": "Q10(c)",
+      "question": 10,
+      "part": "c",
+      "paperPage": 13,
+      "schemePage": 10,
+      "marks": 10,
+      "permittedMarks": [
+        0,
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "address": "Q11(a-i)",
+      "question": 11,
+      "part": "a-i",
+      "paperPage": 15,
+      "schemePage": 11,
+      "marks": 12,
+      "permittedMarks": [
+        0,
+        6,
+        10,
+        12
+      ]
+    },
+    {
+      "address": "Q11(a-ii)",
+      "question": 11,
+      "part": "a-ii",
+      "paperPage": 15,
+      "schemePage": 11,
+      "marks": 8,
+      "permittedMarks": [
+        0,
+        4,
+        8
+      ]
+    }
+  ],
+  "orderIndependentAllocationWithPartialCredit": [
+    {
+      "address": "Q5(a)",
+      "question": 5,
+      "part": "a",
+      "paperPage": 7,
+      "schemePage": 8,
+      "marks": 10,
+      "printedSplit": [
+        6,
+        4
+      ],
+      "fullAllocations": [
+        6,
+        4
+      ],
+      "basicPartialMarks": 2,
+      "doNotAssignByNamedItem": true,
+      "remainingReview": "Preserve order-independent full allocations and the published partial price; confirm mixed-full/basic handling against the scheme before implementing."
+    },
+    {
+      "address": "Q5(b)",
+      "question": 5,
+      "part": "b",
+      "paperPage": 7,
+      "schemePage": 8,
+      "marks": 10,
+      "printedSplit": [
+        6,
+        4
+      ],
+      "fullAllocations": [
+        6,
+        4
+      ],
+      "basicPartialMarks": 2,
+      "doNotAssignByNamedItem": true,
+      "remainingReview": "Preserve order-independent full allocations and the published partial price; confirm mixed-full/basic handling against the scheme before implementing."
+    }
+  ],
+  "compositeEssayGrid": {
+    "Q11(b)": {
+      "address": "Q11(b)",
+      "question": 11,
+      "part": "b",
+      "paperPage": 16,
+      "schemePage": 11,
+      "marks": 30,
+      "choice": {
+        "answer": 1,
+        "options": [
+          "i",
+          "ii",
+          "iii"
+        ],
+        "keepTogether": true
+      },
+      "development": {
+        "units": 2,
+        "permittedMarksPerUnit": [
+          0,
+          4,
+          7,
+          10
+        ],
+        "maximum": 20
+      },
+      "overallQuality": {
+        "maximum": 10,
+        "bands": [
+          {
+            "marks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "label": "Low Quality"
+          },
+          {
+            "marks": [
+              8,
+              9,
+              10
+            ],
+            "label": "Good Quality"
+          }
+        ],
+        "zeroRulePdfPage": 7
+      },
+      "printedChoiceRemainsOneCard": true
+    },
+    "Q12-Q16": {
+      "addresses": [
+        "Q12",
+        "Q13",
+        "Q14",
+        "Q15",
+        "Q16"
+      ],
+      "schemePdfPage": 12,
+      "developmentMaximum": 30,
+      "indicativeStructures": [
+        [
+          15,
+          15
+        ],
+        [
+          10,
+          10,
+          10
+        ],
+        [
+          8,
+          8,
+          7,
+          7
+        ]
+      ],
+      "developmentUnitBands": [
+        {
+          "marks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "verbatim": "1-7 marks for a basic point"
+        },
+        {
+          "marks": [
+            8,
+            9,
+            10
+          ],
+          "verbatim": "8-10 marks for a developed point"
+        },
+        {
+          "marks": [
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "verbatim": "11-15 marks for a well-developed point"
+        }
+      ],
+      "overallQualityMaximum": 20,
+      "overallQualityBands": [
+        {
+          "marks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "label": "Low Quality"
+        },
+        {
+          "marks": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "label": "Good Quality"
+        }
+      ],
+      "zeroRulePdfPage": 7,
+      "doNotForceTwoFifteenMarkUnits": true
+    }
+  },
+  "implementationConstraints": [
+    "Every published discrete score step remains discrete; do not fill the gaps with invented marks.",
+    "Keep indicative material as guidance, not claimable answer rows.",
+    "Q4(b) is one true/false card with all three four-mark statements.",
+    "Q6(a) awards 4+3+3 in any order; do not bind the larger award to a named architectural feature.",
+    "Q9(b) and Q11(b) retain their complete printed choice pools, subject to independent boundary/topic review.",
+    "Q9 requires both illustration pages 8 and 9.",
+    "Existing generic grid generation rejects Classical Studies, requires a continuous 0..max ladder, and rejects answerGuide/allocation. Its panel currently defaults unknown subjects to French. Shared changes belong to Claude.",
+    "R4 answer-content/source checks remain for open-name, relationship and factual prompts where the scheme gives no explicit named answers.",
+    "All frozen readings remain unchanged; this classification is not final coverage, independent category review or a completion claim."
+  ]
+}
