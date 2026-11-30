@@ -1665,6 +1665,14 @@ const ITALIAN_ADDED_READING = new Set(['it-2025-hl-a-3-b', 'it-2024-hl-b2b-1-a',
 const isItalianAdded = (id: string) => /^it-(?:201\d|2020|2026)-/.test(id)
   || /^it-202[1-5]-(?:hl|ol)-(?:la|lb\d|c|b3[ab])-/.test(id)
   || ITALIAN_ADDED_READING.has(id);
+/* Arabic (Arabic lane, from 2026-11-29): every new card is an addition on top of
+ * the 250 frozen 2021-2025 cards (Q1-4 and the grammar Q10-14), never a
+ * replacement. New sittings (2010-2020, 2026) are added whole; in 2021-2025 the
+ * additions are the grid asks those cards left out: Q5, Q6, the literature
+ * alternatives Q7-9 (a)-(c) and the composition Q15. Pinned per level, count and
+ * id hash, beside the frozen set (arabicAdditions below). */
+const isArabicAdded = (id: string) => /^ara-(?:201\d|2020|2026)-/.test(id)
+  || /^ara-202[1-5]-(?:hl|ol)-q(?:5|6|[789]-[a-c]|15)$/.test(id);
 /* Design & Communication Graphics (the 2010-2018 lane, from 2026-11-05):
  * every 2010-2018 card is an addition on top of the frozen 2019-2026 set,
  * never a replacement -- those sittings had no card at all before. So is
@@ -2923,6 +2931,7 @@ const frozenIds = (name: string, cards: readonly { id: string }[]) => {
   if (name.startsWith('applied-maths:')) return ids.filter(id => !isAppliedMathsDeferred(id));
   if (name.startsWith('dcg:')) return ids.filter(id => !isDcgAdded(id));
   if (name.startsWith('italian:')) return ids.filter(id => !isItalianAdded(id));
+  if (name.startsWith('arabic:')) return ids.filter(id => !isArabicAdded(id));
   if (name.startsWith('home-economics:')) return [...ids.filter(id => !homeEconomicsAdditionIds.has(id)), ...homeEconomicsAliasIds.filter(id => id.includes(name.endsWith(':higher') ? '-hl-' : '-ol-'))];
   if (name.startsWith('economics:')) {
     const level = name.endsWith(':higher') ? '-hl-' : '-ol-';
@@ -3007,6 +3016,10 @@ const technologyAdditions = {
 const italianAdditions = {
   higher: [ITALIAN_HIGHER, 973, 'f120fad8b5c9e3f0aa1b0c5ecad3628a93b8b4f54be3e90ed8accf4f6fb07452'],
   ordinary: [ITALIAN_ORDINARY, 858, '4a2020f09110a27759f86c3ed29234e369a879fb0411a57ff67bd7f98dfd46ea'],
+} as const;
+const arabicAdditions = {
+  higher: [ARABIC_HIGHER, 61, '98e64c3729ff5e689dabaf810890ff28bfd3f9afcaf060f3bee5fd14b5a6763b'],
+  ordinary: [ARABIC_ORDINARY, 49, 'dd085c0d50b50bfd60e7900a65198d8d3376bbda9075da20a73cde4f8b6c9186'],
 } as const;
 const dcgAdditions = {
   higher: [DCG_HIGHER, 460, 'f3f80dccc2dbf842c64db715d43b83169290d4cb7315d9eb2087ad8b29c0a4c1'],
@@ -3154,6 +3167,20 @@ describe('Mark Bank card preservation', () => {
     // asks; 2015 Ordinary added whole, 62 cards for its 62 asks; 2014 Higher
     // added whole, 68 cards for its 68 asks.
     const additions = cards.map(card => card.id).filter(isItalianAdded);
+    expect(additions).toHaveLength(count);
+    expect(additions.filter(id => id in CARD_ID_ALIASES)).toEqual([]);
+    expect(idHash(additions)).toBe(hash);
+  });
+
+  it.each(Object.entries(arabicAdditions))('pins the Arabic %s additions beside the frozen set', (_, [cards, count, hash]) => {
+    // Added sitting by sitting, newest first, one card per printed ask the census
+    // reads (reconcile.py arabic), a printed choice one card: 2026 Higher added
+    // whole, 37 cards for its 37 asks (the composition's six titles are one card);
+    // 2026 Ordinary added whole, 37 cards for its 37 asks; 2025 Higher 12 cards for
+    // the 12 grid asks its 25 live cards left out (Q5, Q6, Q7-9's nine alternatives, Q15);
+    // 2025 Ordinary 12 cards for the 12 its 25 live cards left out; 2024 Higher 12 for
+    // the 12 its 25 live cards left out.
+    const additions = cards.map(card => card.id).filter(isArabicAdded);
     expect(additions).toHaveLength(count);
     expect(additions.filter(id => id in CARD_ID_ALIASES)).toEqual([]);
     expect(idHash(additions)).toBe(hash);
@@ -3811,9 +3838,11 @@ describe('Mark Bank card preservation', () => {
         : name.startsWith('dcg:') ? cards.filter(card => isDcgAdded(card.id)).length
         : name === 'latin:higher' || name === 'ancient-greek:ordinary' ? cards.filter(card => treatmentAdditionIds.has(card.id)).length
         : name.startsWith('italian:') ? cards.filter(card => isItalianAdded(card.id)).length
+        : name.startsWith('arabic:') ? cards.filter(card => isArabicAdded(card.id)).length
         // The small languages (Claude queue 5): sl_additions.json, on top of each frozen deck.
         : name.split(':')[0] in smallLanguageAdditions ? cards.filter(card => smallLanguageAddedIds.has(card.id)).length : 0;
     const italianAddedCount = [...ITALIAN_HIGHER, ...ITALIAN_ORDINARY].filter(card => isItalianAdded(card.id)).length;
+    const arabicAddedCount = [...ARABIC_HIGHER, ...ARABIC_ORDINARY].filter(card => isArabicAdded(card.id)).length;
     const technologyAddedCount = [...TECHNOLOGY_HIGHER, ...TECHNOLOGY_ORDINARY]
       .filter(card => isTechnologyAdded(card.id)).length;
     const dcgAddedCount = [...DCG_HIGHER, ...DCG_ORDINARY].filter(card => isDcgAdded(card.id)).length;
@@ -3855,6 +3884,8 @@ describe('Mark Bank card preservation', () => {
         + treatmentAdditionIds.size
         // Italian (classics-italian lane): every card on top of the frozen 350.
         + italianAddedCount
+        // Arabic (Arabic lane): every card on top of the frozen 250.
+        + arabicAddedCount
         // Polish, Portuguese and Lithuanian additions (languages-q3 lane).
         + polishAddedTotal + portugueseAddedTotal + lithuanianAddedTotal
         // Accounting's and Applied Mathematics' carded deferred sittings (deferred lane), on top of their frozen decks.

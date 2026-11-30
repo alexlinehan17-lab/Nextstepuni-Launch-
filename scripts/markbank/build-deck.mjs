@@ -804,7 +804,12 @@ function historyEssayFault(c, scheme) {
 // Lithuanian joins the same way (languages-q3, 20 Nov 2026): its Dalis B
 // tasks are marked on a Content and Communication / Language grid (Higher)
 // and on its printed Communication lines and Language bands (Ordinary).
-const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian']);
+// Arabic joins the same way (Arabic lane, 29 Nov 2026): Q5, Q6, the nine
+// literature alternatives of Q7-9 and the composition Q15 are marked on the
+// scheme's three printed rows (Communication and Content, Knowledge and
+// Application of Language, Accuracy of Language), under a list it heads
+// "تجدر الإشارة إلى:" ("it should be noted").
+const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic']);
 /** Music is sat in separate booklets; a card's section names the booklet it is
  *  printed in, by the Paper Trail index's own label. */
 const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elective' };
@@ -825,7 +830,7 @@ const bandNameTraces = (scheme, label) => {
 };
 function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
   const r = c.rubric;
-  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese or Lithuanian marking grid';
+  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian or Arabic marking grid';
   if (r.allocation || r.answerGuide) return 'a marking grid carries no answer rows';
   const criteria = r.criteria ?? [];
   if (!criteria.length || new Set(criteria.map(k => k.id)).size !== criteria.length) return 'no criteria, or two with one id';

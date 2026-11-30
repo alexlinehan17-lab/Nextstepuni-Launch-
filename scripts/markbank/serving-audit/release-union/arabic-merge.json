@@ -1,0 +1,13 @@
+{
+  "ours": "83ec92da49fc2299c18436d90793025d96cfaf29",
+  "arabic": "59a4f8973a21328aee3e8f6e2bede36d3f936be7",
+  "base": "a7ff7d6b1eb90b0247e5a1313cfbcce2dae5dcf8",
+  "resolutions": {
+    "components/MarkBank/cards/sizes.json": "disjoint reviewed changes against actual common ancestor",
+    "data/paperTrail/paperTopicTags-runtime.json": "temporary index; regenerate from merged source before release",
+    "data/paperTrail/paperTopicTags.json": "disjoint reviewed changes against actual common ancestor",
+    "data/paperTrail/topicLabels.json": "disjoint reviewed changes against actual common ancestor",
+    "data/paperTrail/topicTags.ts": "temporary index; regenerate from merged source before release",
+    "test/fixtures/atlasModelKnownMisses.json": "disjoint reviewed changes against actual common ancestor"
+  }
+}
