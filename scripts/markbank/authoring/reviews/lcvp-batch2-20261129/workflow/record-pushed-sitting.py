@@ -28,10 +28,10 @@ path.write_text(json.dumps(state, ensure_ascii=False, indent=2) + '\n')
 next_step = f'Apply {year+1} ({ {2011:45,2012:47,2013:41}[year+1]} asks)' if year < 2013 else 'Open the four-sitting PR and complete batch checks'
 entry = (f'{now:%Y-%m-%d %H:%M} UTC — Codex: Link Modules {year} committed and pushed at {head}; remote verified.\n'
     f'Moved: {check["sourceAsks"]}/{check["sourceAsks"]} paper-counted asks, {check["newCards"]} new cards and filings; all {check["existingRuntimeCardsByteIdentical"]} earlier runtime cards are byte-identical. Source, generation, preservation, Atlas data links, card lint and required checks pass. The submitted source-ask coverage is {check["sourceAskAudit"]}/905; {check["remainingWholeSubjectSourceAsks"]} asks remain. Not merged or live coverage.\n'
-    f'Next: {next_step}; one sitting per commit, PR after 2013. Russian branches await LATE MERGES LANDED for their next main refresh. Shared scoring, visible same-heading links and recordings remain separate. Goal active.\n\n')
+    f'Next: {next_step}; one sitting per commit, PR after 2013. LATE MERGES LANDED is posted; refresh the remaining branches once and regenerate. Shared scoring, visible same-heading links and recordings remain separate. Goal active.\n\n')
 path = plans / 'STATUS.md'; path.write_text(entry + path.read_text())
 path = plans / 'SCOREBOARD.md'; text = path.read_text(); marker = 'Link Modules batch two: '
-line = (f'{marker}{len(batch["sittings"])} of the four older sittings is pushed on {branch}, adding {batch["newCards"]} cards with their headings. '
+line = (f'{marker}{len(batch["sittings"])} of the four older sittings are pushed on {branch}, adding {batch["newCards"]} cards with their headings. '
     f'The submitted deck covers {check["sourceAskAudit"]}/905 source asks, with {check["remainingWholeSubjectSourceAsks"]} still open. '
     'Every earlier runtime card remains unchanged; per-sitting source, preservation and Atlas data checks pass. This branch is not merged or live.\n\n')
 if marker in text:

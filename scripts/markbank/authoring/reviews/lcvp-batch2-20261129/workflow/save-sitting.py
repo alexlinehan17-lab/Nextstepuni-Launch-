@@ -30,12 +30,13 @@ folder.joinpath('README.md').write_text(
     'Shared whole-question scoring, the visible canonical same-heading link, recordings and production checks remain separate.\n')
 helpers = folder.parent / 'workflow'
 source = Path('/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/codex-resume-20261129/lcvp-batch2')
-for name in ['prepare-sitting.py','check-sitting.py','save-sitting.py','record-pushed-sitting.py','check-batch.py']:
+for name in ['prepare-sitting.py','check-sitting.py','save-sitting.py','record-pushed-sitting.py','check-batch.py','refresh-main.py']:
     shutil.copyfile(source / name, helpers / name)
 paths = ['components/MarkBank/cards/lcvp/common.ts','components/MarkBank/cards/sizes.json',
     'components/landing/subjectShowcase.json','data/atlasModel/lcvp.json','scripts/atlas-model/filings/lcvp.json',
     'scripts/markbank/authored/lcvp.json','scripts/markbank/coverage-baseline.json',
     'test/fixtures/atlasModelKnownMisses.json','test/fixtures/lcvpOlderReviewed.ts',
+    'test/fixtures/hostedAudioMissing.ts',
     'test/markBankCardPreservation.test.ts','test/markBankLcvpOlderReviewed.test.ts',
     f'examiner-reports/lcvp/schemes/{year}-cl.md','scripts/markbank/authoring/reviews/lcvp-batch2-20261129']
 subprocess.run(['git','add',*paths],check=True)

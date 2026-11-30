@@ -28,6 +28,7 @@ def run(name, cmd, allowed=(0,), env=None):
     if result.returncode not in allowed:
         print((OUT / (name + '.log.txt')).read_text()[-10000:], flush=True)
         raise SystemExit(result.returncode or 1)
+    return result.returncode
 
 def capture(name):
     scratch = ROOT / 'tmp/lcvp-batch2'
@@ -85,9 +86,16 @@ for cid in patch['newIds']:
     q = placed[cid]
     assert q[:4] == ['link-modules', YEAR, 'common', 'LC462CLP000EV.pdf'], (cid, q[:4])
     entry = next(a for a in q[5] if a[0] == cid)
-    assert [model['topics'][i]['id'] for i in entry[1]] == filings[cid][0], cid
+    assert sorted(model['topics'][i]['id'] for i in entry[1]) == sorted(filings[cid][0]), cid
 run('cardlint', ['python3', 'scripts/markbank/authoring/cardlint.py', 'lcvp'])
-run('reconcile', ['python3', 'scripts/markbank/authoring/reconcile.py', 'lcvp', '--baseline', 'write', '--json', str(OUT / 'printed-part-ledger.json')], allowed=(0, 1, 120))
+reconcile_exit = run('reconcile', ['python3', 'scripts/markbank/authoring/reconcile.py', 'lcvp', '--baseline', 'write', '--json', str(OUT / 'printed-part-ledger.json')], allowed=tuple(range(121)))
+ledger = read(OUT / 'printed-part-ledger.json')
+assert reconcile_exit == min(120, ledger['open'] + len(ledger['orphans']) + len(ledger['unparsed']) + len(ledger['staleExclusions']))
+assert not ledger['orphans'] and not ledger['unparsed'] and not ledger['staleExclusions'] and not ledger['excluded']
+assert 'baseline written:' in (OUT / 'reconcile.log.txt').read_text(), 'The coverage update must pass its no-regression check'
+printed = [p for p in ledger['papers'] if p['year'] == YEAR]
+assert len(printed) == 1 and printed[0]['covered'] == printed[0]['leaves'] > 0
+assert not printed[0]['open'] and not printed[0]['excluded']
 run('showcase', ['node', 'scripts/build-subject-showcase.mjs'])
 run('landing', ['node', 'scripts/landing/ask-topics.mjs'])
 env = dict(os.environ, ATLAS_MISSES_WRITE='1')

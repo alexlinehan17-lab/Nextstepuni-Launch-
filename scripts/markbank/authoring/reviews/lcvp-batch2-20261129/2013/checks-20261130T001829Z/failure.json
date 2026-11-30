@@ -1,0 +1,13 @@
+{
+  "failure": "Wrapper expected only the previous capped reconciliation exit 120; remaining printed-part gaps fell to 90, so the documented CLI exit became 90.",
+  "reconcileReported": {
+    "covered": 730,
+    "printedParts": 820,
+    "open": 90,
+    "cards": 744,
+    "orphans": 0,
+    "unparsed": 0
+  },
+  "meaning": "Other, not-yet-applied sittings remain open. Not a complete-subject pass.",
+  "repair": "Validate the CLI exit against its emitted problem count and require zero open/excluded/orphans for this sitting; retain all subject gaps."
+}
