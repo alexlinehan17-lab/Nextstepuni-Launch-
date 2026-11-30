@@ -1376,7 +1376,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "A 10% increase in clients’ fees would increase income by €33,950. There is no need to increase fees for viability or profitability purposes. The company is profitable as its return on capital employed is 18.4% particularly in the current climate. The company is generating ample cash. It has repaid a loan of €40,000, purchased equipment €15,000, contributed €35,000 towards a new mini bus and has financed about 58% of a €200,000 extension from cash receipts. In the current climate costs are dropping, there is increased competition and consequently charges should not be increasing. 17",
+     "text": "A 10% increase in clients’ fees would increase income by €33,950. There is no need to increase fees for viability or profitability purposes. The company is profitable as its return on capital employed is 18.4% particularly in the current climate. The company is generating ample cash. It has repaid a loan of €40,000, purchased equipment €15,000, contributed €35,000 towards a new mini bus and has financed about 58% of a €200,000 extension from cash receipts. In the current climate costs are dropping, there is increased competition and consequently charges should not be increasing.",
      "marks": 6,
      "page": 18,
      "block": true
@@ -4642,7 +4642,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(c) Books of first entry (i) Sales Sales Returns General Journal Cash Book – Receipts and Payments (ii) They act as a check on the accuracy of the ledgers by comparing the balance of the control account with the total as per the schedule. They locate errors quickly and narrow searching for errors to confined areas They are useful when a firm needs to find credit sales or credit purchases from incomplete records. They allow amounts owed by Debtors and amounts owed to Creditors to be ascertained quickly by simply balancing the control accounts. 5",
+     "text": "(c) Books of first entry (i) Sales Sales Returns General Journal Cash Book – Receipts and Payments (ii) They act as a check on the accuracy of the ledgers by comparing the balance of the control account with the total as per the schedule. They locate errors quickly and narrow searching for errors to confined areas They are useful when a firm needs to find credit sales or credit purchases from incomplete records. They allow amounts owed by Debtors and amounts owed to Creditors to be ascertained quickly by simply balancing the control accounts.",
      "marks": 8,
      "page": 7,
      "block": true,
@@ -4791,13 +4791,14 @@
    ]
   },
   "acc-2011-hl-q3(b)(ii)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(ii) Unqualified and Qualified Auditor’s Report An unqualified auditor’s report is often referred to as a clean report. A report is unqualified when the auditor in his/her opinion is satisfied that the following apply: x the financial statements give a true and fair view of the state of affairs of the company at the end of the year and of it’s profit and loss account for the year. x the financial ",
+     "text": "Unqualified and Qualified Auditor’s Report An unqualified auditor’s report is often referred to as a clean report. A report is unqualified when the auditor in his/her opinion is satisfied that the following apply: • the financial statements give a true and fair view of the state of affairs of the company at the end of the year and of it’s profit and loss account for the year. • the financial statements are prepared in accordance with the Companies Acts. • all the information necessary for the audit was available • the information given by the directors is consistent with the financial statements • the net assets are more than 50% of the called up capital A qualified auditor’s report is when an auditor in his/her opinion is not satisfied or is unable to conclude that all or any of the above apply: The report will state the elements of the accounts or of the director’s report that are unsatisfactory.",
      "marks": 8,
-     "page": 9
+     "page": 9,
+     "block": true
     }
    ]
   },
@@ -4919,15 +4920,14 @@
    ]
   },
   "acc-2011-hl-q4(b)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(b) O’Hagan should keep a detailed cash book and general ledger supported by appropriate subsidiary day books. This would enable O’Hagan to prepare an accurate trading and profit and loss account and therefore would avoid reliance on estimates. Workings Light and heat - amount paid 8,100 Add electricity due 31/12/2010 620 Less drawings (1,744) Rates - amount paid 8,400 Add rates prepaid 1/1/2010 1",
+     "text": "O’Hagan should keep a detailed cash book and general ledger supported by appropriate subsidiary day books. This would enable O’Hagan to prepare an accurate trading and profit and loss account and therefore would avoid reliance on estimates.",
      "marks": 8,
      "page": 10,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -4992,62 +4992,68 @@
    ]
   },
   "acc-2011-hl-q5(b)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "Return on Capital Employed",
+     "text": "Return on Capital Employed The company is profitable but less profitable in 2010 than in 2009. The ROCE has disimproved from 8.1% to 7.0%. This is less than the 8% interest to be charged on the loan. Why borrow/ loan at 8% if the return is only 7%.",
      "marks": 7,
-     "page": 12
+     "page": 12,
+     "block": true
     },
     {
      "id": "r2",
-     "text": "Liquidity",
+     "text": "Liquidity The acid test ratio of 0.43 to 1 is very poor. It has worsened from 0.7 to 1 since 2009. Sully plc has a serious liquidity problem. It has only 43c of liquid assets available for each €1 owed. The Liquidity problem will worsen if loan is granted. The company will/may not be able to pay extra interest",
      "marks": 7,
-     "page": 12
+     "page": 12,
+     "block": true
     },
     {
      "id": "r3",
-     "text": "Gearing The company is lowly geared but gearing has become less favourable after rising from 32% to 36.45%. The gearing will get worse with a further loan of €400,000. The gearing with the loan will be",
+     "text": "Gearing The company is lowly geared but gearing has become less favourable after rising from 32% to 36.45%. The gearing will get worse with a further loan of €400,000. The gearing with the loan will be 56%. The Interest Cover has disimproved from 5 times in 2009 to 3.3 times in 2010. This cover will get much worse if a loan of €400,000 is granted",
      "marks": 6,
-     "page": 13
+     "page": 13,
+     "block": true
     },
     {
      "id": "r4",
-     "text": "Security The Fixed Assets are valued at cost at €942,800 but one should question the depreciation policy to ascertain the real value of the tangible assets. One should also question the value of intangible assets",
+     "text": "Security The Fixed Assets are valued at cost at €942,800 but one should question the depreciation policy to ascertain the real value of the tangible assets. One should also question the value of intangible assets The Investments have a market value of €90,000 but cost €150,800. Already €240,000 is committed to securing debenture. The balance sheet value of tangible fixed assets is €642,000 leaving €402,000 after security committed to debentures. The security is not adequate.",
      "marks": 6,
-     "page": 13
+     "page": 13,
+     "block": true
     },
     {
      "id": "r5",
-     "text": "Dividend Cover/policy",
+     "text": "Dividend Cover/policy The Dividend Cover is 1.6 times. This has worsened from 1.9 times in 2009. The Dividend Cover is low. Not enough of earnings are retained. This would jeopardise the repayment of the loan.",
      "marks": 5,
-     "page": 13
+     "page": 13,
+     "block": true
     },
     {
      "id": "r6",
-     "text": "Sector Sully plc is involved in the construction industry. There is grave concern about the industry in the current climate and prospects in not encouraging in medium term Further questions about current value of fixed assets and serious question about the ability of Sully plc to generate any/enough profits to pay back/service loan as the construction industry has declined significantly in recent ",
+     "text": "Sector Sully plc is involved in the construction industry. There is grave concern about the industry in the current climate and prospects in not encouraging in medium term Further questions about current value of fixed assets and serious question about the ability of Sully plc to generate any/enough profits to pay back/service loan as the construction industry has declined significantly in recent times due to the slow down in economic growth. Property developers are finding it hard to sell properties and this in turn has a knock on effect for companies in the construction industry as building has almost come to a standstill. The overall worsening state of the economy is having a very negative effect on the construction industry. OR Purpose for which loan is required The loan is required for future expansion. Future expansion should be more specific. It is questionable whether Sully plc could generate extra income to service the loan.",
      "marks": 5,
-     "page": 13
+     "page": 13,
+     "block": true
     },
     {
      "id": "r7",
      "text": "Conclusion",
      "marks": 4,
-     "page": 13
+     "page": 13,
+     "block": true
     }
    ]
   },
   "acc-2011-hl-q5(c)": {
-   "how": "inferred",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(c) Limitations of ratio analysis x It analyses past figures only and these figures are quickly out of date (historical). It merely gives us clues to the future. x Ratios do not show seasonal fluctuations x Firms use different accounting bases and therefore company comparisons are not accurate x Financial Statements give limited pictures of a business. Other important aspects of a company are not ",
+     "text": "Limitations of ratio analysis • It analyses past figures only and these figures are quickly out of date (historical). It merely gives us clues to the future. • Ratios do not show seasonal fluctuations • Firms use different accounting bases and therefore company comparisons are not accurate • Financial Statements give limited pictures of a business. Other important aspects of a company are not revealed in the Financial Statements. Accounts alone cannot measure aspects which may be extremely significant such as monopoly position, economic climate, staff morale and management/staff relationships.",
      "marks": 10,
      "page": 13,
-     "block": true,
-     "inferred": true
+     "block": true
     }
    ]
   },
@@ -5382,24 +5388,26 @@
    ]
   },
   "acc-2011-hl-q6(d)(i)": {
-   "how": "heading",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "Limitations of a Receipts and Payments Account. x does not show whether the club is raising enough funds to cover its running costs x amounts due but unpaid at the end of the accounting period are not included x only shows an increase or decrease in cash although there could be outstanding bills x does not take into account losses such as depreciation x does not show whether the club bar or restau",
+     "text": "Limitations of a Receipts and Payments Account. • does not show whether the club is raising enough funds to cover its running costs • amounts due but unpaid at the end of the accounting period are not included • only shows an increase or decrease in cash although there could be outstanding bills • does not take into account losses such as depreciation • does not show whether the club bar or restaurant are profitable • does not distinguish between receipts for the current year and other years",
      "marks": 6,
-     "page": 15
+     "page": 15,
+     "block": true
     }
    ]
   },
   "acc-2011-hl-q6(d)(ii)": {
-   "how": "partition",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "(d) (ii) Yes I would advise the treasurer to go ahead and install the floodlights. The improved facilities would allow longer use of club courts resulting in added income from usage. This could enable the club to increase its membership and thereby increase the annual surplus of income as well as greater usage of restaurant and bar. The club is in a strong financial position: It has a surplus of i",
+     "text": "Yes I would advise the treasurer to go ahead and install the floodlights. The improved facilities would allow longer use of club courts resulting in added income from usage. This could enable the club to increase its membership and thereby increase the annual surplus of income as well as greater usage of restaurant and bar. The club is in a strong financial position: It has a surplus of income over expenditure of €34,894 in the current year. At this rate of surplus enough funds would be generated in little over two years. The club has increased its bank balance to €45,180 after paying off a loan of €30,000 during the year. [includes levy €20,000] To fund the expenditure of €70,000 the club could use the cash balance of €45,180, the prize bonds of €4,400 and withdraw €20,420 from the investment fund. The club should avoid using any of the funds raised through the levy as this is more than likely earmarked for other purposes and these funds may be needed for future capital expenditure. Funds available without Reserve Fund Investments 50,000 Prize bonds 4,400 Bank balance 45,180 99,580 Less Levy (40,000) Net available 59,580 Borrow the remainder in the short term as the club is capable of paying back quickly through its regular income sources.",
      "marks": 9,
-     "page": 16
+     "page": 16,
+     "block": true
     }
    ]
   },
@@ -37455,7 +37463,7 @@
    "rows": [
     {
      "id": "r1",
-     "text": "(i) • They are prepared to check the accuracy of the ledgers by comparing the balance in the control account to the balance in the list of creditors. • Mistakes are noticed more easily and more quickly when using a creditor control account system because it narrows searching for errors to confined areas. • When preparing final accounts from incomplete records, creditor control accounts are used to find the amount of credit purchases. • The amount owed by the company to the creditors can be easily found. (ii) A contra entry can arise when a customer is also a supplier of the business instead of the customer paying us for goods supplied their balance is offset against the amount owing to them for goods or services supplied. 6",
+     "text": "(i) • They are prepared to check the accuracy of the ledgers by comparing the balance in the control account to the balance in the list of creditors. • Mistakes are noticed more easily and more quickly when using a creditor control account system because it narrows searching for errors to confined areas. • When preparing final accounts from incomplete records, creditor control accounts are used to find the amount of credit purchases. • The amount owed by the company to the creditors can be easily found. (ii) A contra entry can arise when a customer is also a supplier of the business instead of the customer paying us for goods supplied their balance is offset against the amount owing to them for goods or services supplied.",
      "marks": 8,
      "page": 6,
      "block": true

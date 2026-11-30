@@ -1,5 +1,5 @@
 {
-  "scope": "Three of the eight additional wrong-task extracts. The source-only repair is retained after task-level visual review; the suppressed parser rows are not approved. No runtime change or new individual card repair is claimed for this disposition review.",
+  "scope": "Source-reviewed tasks whose published allocations remain whole-task manual assessments. Each entry pins the original paper and marking scheme. Suppressed parser rows are not approved; completed extracts are recorded separately in accounting-confirmed.json.",
   "cards": [
     {
       "cardId": "acc-2011-hl-q8(f)(i)",
@@ -51,6 +51,91 @@
       "reviewedAt": "2026-11-30",
       "disposition": "retain-original-source-with-manual-task-marks",
       "observation": "The paper asks for two benefits. The scheme prints four accepted benefits under one [5] allocation and labels this block (b), whereas the original paper is part (c). Keep the existing discrepancy note, complete source and bounded whole-task manual scoring; do not invent 2.5 marks per benefit or require all four alternatives."
+    },
+    {
+      "cardId": "acc-2011-hl-q3(b)(ii)",
+      "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+      "sourceSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+      "paperSource": "paper-trail-corpus/exampapers/2011/LC032ALP000EV.pdf",
+      "paperSha256": "fb721679b161776114ea84209ee167b4b172c6c00a652782d018cec2db29a1a3",
+      "paperPages": [
+        4
+      ],
+      "reviewedPages": [
+        9
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "The complete qualified/unqualified report explanation runs to the final sentence about unsatisfactory accounts or director’s report. The printed [8] is one block allocation, with no prices on the five listed conditions. Restore the full block; retain original-source manual scoring.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2011-hl-q4(b)",
+      "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+      "sourceSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+      "paperSource": "paper-trail-corpus/exampapers/2011/LC032ALP000EV.pdf",
+      "paperSha256": "fb721679b161776114ea84209ee167b4b172c6c00a652782d018cec2db29a1a3",
+      "paperPages": [
+        5
+      ],
+      "reviewedPages": [
+        10
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "The record-keeping advice ends at reliance on estimates. The subsequent Workings section belongs to part (a); remove the light-and-heat calculation spill. The advice has one unsplit eight-mark allocation; retain original-source manual scoring.",
+      "totalMarks": 8,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2011-hl-q5(c)",
+      "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+      "sourceSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+      "paperSource": "paper-trail-corpus/exampapers/2011/LC032ALP000EV.pdf",
+      "paperSha256": "fb721679b161776114ea84209ee167b4b172c6c00a652782d018cec2db29a1a3",
+      "paperPages": [
+        6
+      ],
+      "reviewedPages": [
+        13
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "The four listed limitations continue through monopoly position, economic climate, staff morale and management/staff relationships. The scheme gives ten marks for the whole task without per-limitation prices; retain original-source manual scoring.",
+      "totalMarks": 10,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2011-hl-q6(d)(i)",
+      "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+      "sourceSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+      "paperSource": "paper-trail-corpus/exampapers/2011/LC032ALP000EV.pdf",
+      "paperSha256": "fb721679b161776114ea84209ee167b4b172c6c00a652782d018cec2db29a1a3",
+      "paperPages": [
+        7
+      ],
+      "reviewedPages": [
+        15
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "The paper requests two limitations; the scheme lists six acceptable limitations under one [6] allocation. Restore all six alternatives through receipts for the current year and other years. Do not invent a three-mark price or require all alternatives; retain manual task marks.",
+      "totalMarks": 6,
+      "disposition": "retain-original-source-with-manual-task-marks"
+    },
+    {
+      "cardId": "acc-2011-hl-q6(d)(ii)",
+      "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+      "sourceSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+      "paperSource": "paper-trail-corpus/exampapers/2011/LC032ALP000EV.pdf",
+      "paperSha256": "fb721679b161776114ea84209ee167b4b172c6c00a652782d018cec2db29a1a3",
+      "paperPages": [
+        7
+      ],
+      "reviewedPages": [
+        16
+      ],
+      "reviewedAt": "2026-11-30",
+      "observation": "The nine-mark advice continues through the funding alternatives, exclusion of the levy reserve, funds available table and short-term borrowing conclusion. Stop before Question 6 - Workings. This is one unsplit allocation with no individual step prices; retain the original table and complete advice in the inline source with manual task marks.",
+      "totalMarks": 9,
+      "disposition": "retain-original-source-with-manual-task-marks"
     }
   ]
 }

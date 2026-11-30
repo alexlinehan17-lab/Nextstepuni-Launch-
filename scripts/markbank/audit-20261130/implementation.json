@@ -16,7 +16,7 @@
     "lt-2024-hl-a-1-c",
     "maths-2026-hl-p2-q1-a"
   ],
-  "status": "five_accounting_reconstructions_verified_source_and_scoring_last_two_visual_checks_pending",
+  "status": "persistent_goal_active_2011_accounting_source_and_scoring_checks_passed_visual_review_open",
   "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
   "categories": [
     {
@@ -180,19 +180,20 @@
   "directClaims": "direct-claim-card-ids.json",
   "accountingDiscovery": {
     "cards": 125,
-    "sourceVerifiedAndFixed": 3,
-    "pendingBoundaryReview": 122,
+    "sourceVerifiedAndFixed": 9,
+    "pendingBoundaryReview": 116,
     "file": "accounting-restored.json",
-    "sourceOnlyFallbackCards": 125,
+    "sourceOnlyFallbackCards": 124,
     "additionalWrongTaskCards": 8,
     "fallbackFile": "accounting-source-only.json",
     "additionalSourceEvidence": "accounting-additional-mismatches.json",
-    "boundaryReviewMeaning": "The original 130-card discovery inventory is retained. Five of eight additional wrong-task cards have reconstructed source-priced rows; three retain full-source manual task scoring after visual review because the scheme has unsplit whole-task allocations. The 122 truncated-extract candidates still require boundary review.",
+    "boundaryReviewMeaning": "The frozen discovery inventory remains unchanged. Nine of the original 125 incomplete extracts have source-reviewed boundaries. Five of eight additional wrong-task cards have reconstructed source-priced rows; three retain manual task scoring. Five newly completed blocks also retain manual task scoring because their schemes give whole-task allocations. One completed seven-block answer restores the published independent prices and keeps its OR alternatives in one five-mark row. The remaining 116 incomplete extracts still require review.",
     "sourceReconstructedWrongTaskCards": 5,
     "remainingWrongTaskCards": 3,
     "reconstructionFile": "accounting-confirmed.json",
-    "sourceReviewedRetainedManualCards": 3,
-    "retainedSourceEvidence": "accounting-retained-source.json"
+    "sourceReviewedRetainedManualCards": 8,
+    "retainedSourceEvidence": "accounting-retained-source.json",
+    "sourceCompletedPricedBlockCards": 1
   },
   "pullRequest": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/461",
   "validation": {
@@ -256,6 +257,19 @@
       "sourceRegeneration": "passed; exactly the two newly reviewed generated cards changed",
       "retainedManualSourceHashes": "three papers and three schemes verified",
       "visualReview": "Deferred cash-budget question inspected at 390x844 in both themes; final answer interaction review for it and 2022 HL Q7(b) remains pending. Chrome switched to other active work during attempted reveal; isolated browser host is unavailable. No answer-screen success is claimed for this batch. Owned Vite stopped to release heavy slot; the temporary QA window was left open rather than closing a different active window."
+    },
+    "accounting2011BoundaryReview": {
+      "reviewedCards": 6,
+      "footerCorrections": 3,
+      "regressionFiles": 8,
+      "testsPassed": 525,
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "sourceRegeneration": "passed; exactly six newly reviewed cards and three confirmed footer corrections changed",
+      "remainingBoundaryReviews": 116,
+      "activeSourceAssessments": 124,
+      "reviewedManualAssessments": 8,
+      "visualReview": "Original papers and marking schemes visually reviewed. New answer-screen checks in the agreed design remain open."
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",

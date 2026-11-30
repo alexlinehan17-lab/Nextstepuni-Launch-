@@ -1835,6 +1835,7 @@
   "reconstructed": {
     "reviewedAt": "2026-11-30",
     "cardIds": [
+      "acc-2011-hl-q5(b)",
       "acc-2020-hl-q4(d)",
       "acc-2022-hl-q7(b)",
       "acc-2022-ol-q7(c)",
@@ -1842,7 +1843,7 @@
       "acc-2024-hl-q8(b)(ii)"
     ],
     "sourceEvidence": "accounting-confirmed.json",
-    "activeFallbackCards": 125,
-    "note": "The original 130-card inventory below is retained as discovery evidence. Five tasks now use visually reconstructed, source-priced rows; all other scoped tasks remain on the original-source fallback."
+    "activeFallbackCards": 124,
+    "note": "The frozen 130-card discovery inventory is retained. Five wrong-task reconstructions and one completed set of priced blocks now use verified source-priced rows. Eight reviewed whole-task allocations intentionally retain manual source assessment; 116 truncated-extract candidates remain unreviewed."
   }
 }

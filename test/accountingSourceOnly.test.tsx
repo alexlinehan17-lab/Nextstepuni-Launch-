@@ -19,7 +19,7 @@ type Card = SecRubricCard & { rubric: AccountingRubric };
 const cards = [...accountingCardsForLevel('higher'), ...accountingCardsForLevel('ordinary')] as Card[];
 const byId = (id: string) => cards.find(card => card.id === id)!;
 const completed = ['acc-2010-hl-q6(e)', 'acc-2011-hl-q2(c)', 'acc-2019-hl-q2(c)'];
-const reconstructed = confirmed.filter(item => item.kind === 'wrong-task-row-reconstruction');
+const reconstructed = confirmed.filter(item => item.kind === 'wrong-task-row-reconstruction' || item.kind === 'complete-priced-blocks');
 
 describe('Accounting original-source fallback', () => {
   it('covers the complete remaining discovery scope without changing card identities or task totals', () => {
@@ -29,9 +29,9 @@ describe('Accounting original-source fallback', () => {
     const originalScope = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
     expect(originalScope).toHaveLength(130);
     const repaired = reconstructed.map(item => item.cardId);
-    expect(repaired).toHaveLength(5);
+    expect(repaired).toHaveLength(6);
     const expected = originalScope.filter(id => !repaired.includes(id));
-    expect(expected).toHaveLength(125);
+    expect(expected).toHaveLength(124);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
     expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
@@ -100,6 +100,41 @@ describe('Accounting original-source fallback', () => {
     expect(screen.getByText(/1.5 of 4 marks claimed/)).toBeInTheDocument();
     fireEvent.click(loan);
     expect(screen.getByText(/1 of 4 marks claimed/)).toBeInTheDocument();
+  });
+
+  it('keeps both loan-advice alternatives within the one published five-mark allocation', () => {
+    const card = byId('acc-2011-hl-q5(b)');
+    const rows = card.rubric.rows!;
+    expect(rows.map(row => row.marks)).toEqual([7, 7, 6, 6, 5, 5, 4]);
+    expect(rows[0].text).toContain('This is less than the 8% interest');
+    expect(rows[2].text).toContain('56%');
+    expect(rows[3].text).toContain('The security is not adequate.');
+    expect(rows[4].text).toContain('jeopardise the repayment of the loan.');
+    expect(rows[5].text).toContain('OR Purpose for which loan is required');
+    expect(rows[5].text).toContain('extra income to service the loan.');
+    expect(rows[6].text).toBe('Conclusion');
+    expect(rubricMarks(card, { [accountingRowScoreId(rows[5].id)]: 1 })).toBe(5);
+    render(<SessionScreen cards={[card]} subjectLabel="Accounting" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: /Reveal/ }));
+    expect(screen.getAllByRole('button', { name: /Purpose for which loan is required/ })).toHaveLength(1);
+    fireEvent.click(screen.getByRole('button', { name: /Purpose for which loan is required/ }));
+    expect(screen.getByText(/5 of 40 marks claimed/)).toBeInTheDocument();
+  });
+
+  it('stops completed theory blocks before other-task workings and retains unsplit marks', () => {
+    const recordKeeping = byId('acc-2011-hl-q4(b)');
+    expect(recordKeeping.rubric.rows![0].text).toMatch(/avoid reliance on estimates\.$/);
+    expect(recordKeeping.rubric.rows![0].text).not.toContain('Workings');
+    const advice = byId('acc-2011-hl-q6(d)(ii)');
+    expect(advice.rubric.rows![0].text).toContain('Net available 59,580');
+    expect(advice.rubric.rows![0].text).toMatch(/regular income sources\.$/);
+    expect(advice.rubric.rows![0].text).not.toContain('Bar Trading account');
+    expect(byId('acc-2011-hl-q6(d)(i)').rubric.rows![0].text).toMatch(/current year and other years$/);
+    for (const card of [recordKeeping, advice]) {
+      expect(card.rubric.sourceOnlyAssessment).toBe(true);
+      expect(rubricMarks(card, { [accountingRowScoreId('r1')]: 1 })).toBe(0);
+      expect(rubricMarks(card, { [accountingScoreId]: 2.5 })).toBe(2.5);
+    }
   });
 
   it('restores the missing income and trading figures without pricing account subtotals', () => {

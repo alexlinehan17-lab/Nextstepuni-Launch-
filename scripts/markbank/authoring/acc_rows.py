@@ -554,7 +554,7 @@ for item in json.load(open('scripts/markbank/audit-20261130/accounting-confirmed
         for r in rows
     ):
         raise ValueError(f'{cid}: invalid confirmed row')
-    if item.get('kind')=='wrong-task-row-reconstruction':
+    if item.get('kind') in {'wrong-task-row-reconstruction', 'complete-priced-blocks', 'complete-source-block'}:
         deferred=c['paperFileid'].endswith('-deferred.pdf')
         paper_dir='deferredexams' if deferred else 'exampapers'
         paper_id=c['paperFileid'].replace('-deferred.pdf', '.pdf')
@@ -570,6 +570,14 @@ for item in json.load(open('scripts/markbank/audit-20261130/accounting-confirmed
         after_ids={r['id'] for r in rows}
         if (before_ids & after_ids)!=set(item['preservedRowIds']) or before_ids-after_ids!=set(item['retiredRowIds']):
             raise ValueError(f'{cid}: saved row claims must preserve meaning or be retired')
+        if item.get('assessmentMode')=='original-source':
+            source_only=json.load(open('components/MarkBank/cards/accounting/source-only.json'))
+            if cid not in source_only:
+                raise ValueError(f'{cid}: unsplit source allocation must retain manual task assessment')
+        if item.get('assessmentMode')=='rows':
+            source_only=json.load(open('components/MarkBank/cards/accounting/source-only.json'))
+            if cid in source_only:
+                raise ValueError(f'{cid}: reviewed priced rows still suppressed by fallback')
     sidecar[cid]=item['after']
 sidecar=dict(sorted(sidecar.items()))
 residue=[{'id':cid,'reason':reasons[cid]} for cid in sorted(reasons)]
