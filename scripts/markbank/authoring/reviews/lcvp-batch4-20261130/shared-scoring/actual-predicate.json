@@ -1,0 +1,26 @@
+[
+  {
+    "id": "lcvp-2018-cl-c6c",
+    "marks": 8,
+    "confidenceOnly": true,
+    "requiredConfidenceOnly": false
+  },
+  {
+    "id": "lcvp-2019-cl-c6b",
+    "marks": 4,
+    "confidenceOnly": true,
+    "requiredConfidenceOnly": false
+  },
+  {
+    "id": "lcvp-2020-cl-c3a",
+    "marks": 4,
+    "confidenceOnly": true,
+    "requiredConfidenceOnly": false
+  },
+  {
+    "id": "lcvp-2020-cl-c5ai",
+    "marks": 2,
+    "confidenceOnly": true,
+    "requiredConfidenceOnly": false
+  }
+]
