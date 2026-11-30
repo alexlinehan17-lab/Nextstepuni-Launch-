@@ -74,7 +74,8 @@ export const NOTE_SHAPES: readonly NoteShape[] = [
     action: 'hide',
     find: /Complete printed question/,
     edits: [
-      [/Complete printed question(?:: [^.]*)?\./g, ''],
+      // Also its lower-case form after "Retained" (cards that carry the approved line, so not in the hit list).
+      [/(?:Retained c|C)omplete printed question(?:: [^.]*)?\./g, ''],
       // The instruction after it stays, in plain words: on 176 cards it is the whole of the note the
       // Irish panel draws under "How to use this guide", which would otherwise be an empty box.
       [/Score each published (?:part|term) separately using these SEC allocations\./g, 'Score each part separately, using the marks the scheme gives it.'],
