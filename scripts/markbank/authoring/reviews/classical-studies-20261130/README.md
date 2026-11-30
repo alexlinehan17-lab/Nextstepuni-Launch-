@@ -552,3 +552,28 @@ three incomplete papers / zero new cards**. The previously reported 33 local
 schemes are nominal archive entries, not proof of 33 valid marking schemes.
 Continue with 2010 Higher and Ordinary while recovering this source and
 completing current official archive verification under R4.
+
+## 2010 Higher source reading
+
+`2010-hl/` records 92 first-reader asks across 82 printed parts. All 82 pages
+match the unchanged reader. Seventy-nine allocations match; T2(iv)(c) has no
+printed paper tariff and uses the scheme's explicit twenty, while the reader
+misreads Propertius' printed 25/25 as null/fifty. Six boundaries add ten asks.
+The figure/sculptor pair shares fifteen with 8/7 unassigned, and the temple
+description/unusual-features split preserves inclusive, overlapping marking.
+Two caps, ambiguous Classical partial credit, five footer captures and
+cross-part/Photograph C/G contexts are saved for independent review.
+
+`SOURCE-VERIFICATION-2010.md` confirms that Plutarch supports the Calanus
+attribution and qualifies the Plato class/family generalisations without
+claiming unrestricted adult occupational mobility. Other source flags remain.
+The thirty earlier ledgers and application/shared-reader bytes are unchanged.
+The required three-file 259-pass evidence is retained unchanged.
+
+Measurement is **31 complete first readings / 2,649 asks / 93 verified PDF
+hashes / zero new cards**. Two readings remain incomplete: 2010 Ordinary and
+2011 Ordinary, whose nominal marking scheme is a question paper. Read 2010
+Ordinary while recovering the actual 2011 scheme. Current official archive
+verification, independent review, authoring, card/Atlas coverage and live
+release remain. Neither the source counts nor passing integrity establish
+subject completion.
