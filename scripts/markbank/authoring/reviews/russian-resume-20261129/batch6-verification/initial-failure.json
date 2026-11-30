@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-29T21:44:59.892837+00:00",
+  "failed": 1,
+  "passed": 4852,
+  "filesPassed": 53,
+  "fileFailed": "test/russianVisibleGuidance.test.tsx",
+  "cause": "The old assertion expects retired numeric-unavailable guidance on ru-2014-ol-la2; the card now exactly matches Alex\u2019s approved whole-response wording.",
+  "fix": "Update the existing assertion to require the approved whole-response guidance and reject the retired wording. No application code or card content changes.",
+  "typesPassed": true
+}

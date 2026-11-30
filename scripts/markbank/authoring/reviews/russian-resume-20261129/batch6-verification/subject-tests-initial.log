@@ -1,0 +1,309 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119
+
+ ❯ test/russianVisibleGuidance.test.tsx (59 tests | 1 failed) 4571ms
+     × shows the 2014 paper handwriting split and total-only classification limit 1050ms
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/russianVisibleGuidance.test.tsx > Russian source directions visible in the practice session > shows the 2014 paper handwriting split and total-only classification limit
+TestingLibraryElementError: Unable to find an element with the text: /numeric self-scoring is unavailable/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div />[39m
+  [36m<div[39m
+    [33mclass[39m=[32m"mark-bank-theme "[39m
+    [33mstyle[39m=[32m"position: fixed; inset: 0px; z-index: 120; background: var(--mb-canvas); font-family: \"DM Sans\", system-ui, sans-serif; overflow-y: auto; overscroll-behavior: contain; padding-bottom: calc(132px + var(--sab, 0px));"[39m
+  [36m>[39m
+    [36m<div[39m
+      [33mstyle[39m=[32m"position: sticky; top: 0px; z-index: 3; background: var(--mb-paper); border-bottom: 1px solid var(--mb-border);"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"mb-session-bar"[39m
+        [33mstyle[39m=[32m"max-width: 664px; margin: 0px auto; padding: 0px 16px; height: 58px; display: flex; align-items: center; gap: 14px;"[39m
+      [36m>[39m
+        [36m<button[39m
+          [33maria-label[39m=[32m"Leave review"[39m
+          [33mclass[39m=[32m"product-action product-action--secondary mb-session-leave"[39m
+          [33mtype[39m=[32m"button"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"lucide lucide-log-out"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"16"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"16"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"m16 17 5-5-5-5"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M21 12H9"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"mb-session-leave-label"[39m
+          [36m>[39m
+            [0mLeave review[0m
+          [36m</span>[39m
+        [36m</button>[39m
+        [36m<span[39m
+          [33mstyle[39m=[32m"font: 500 13px / 1.5 \"DM Sans\", system-ui, sans-serif; color: var(--mb-ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex-shrink: 1; min-width: 0px;"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mstyle[39m=[32m"display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: rgb(138, 59, 122); margin-right: 7px;"[39m
+          [36m/>[39m
+          [0mRussian[0m
+          [0m · [0m
+          [0mOL[0m
+        [36m</span>[39m
+        [36m<span[39m
+          [33mstyle[39m=[32m"flex: 1 1 0%;"[39m
+        [36m/>[39m
+        [36m<span[39m
+          [33mstyle[39m=[32m"font: 700 11.5px / 1.5 \"Roboto Mono\", ui-monospace, monospace; color: var(--mb-muted); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right;"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"display: block;"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"mb-session-count-long"[39m
+            [36m>[39m
+              [0m1[0m
+              [0m of [0m
+              [0m1[0m
+              [0m this review[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"mb-session-count-short"[39m
+            [36m>[39m
+              [0m1[0m
+              [0m of [0m
+              [0m1[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33maria-hidden[39m=[32m"true"[39m
+        [33mstyle[39m=[32m"display: flex; gap: 4px; width: 100%; padding: 0px 16px 10px; max-width: 1092px; margin: 0px auto;"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mstyle[39m=[32m"height: 4px; flex: 1 1 0%; border-radius: 999px; background: rgb(235, 105, 42); transition: background 240ms;"[39m
+        [36m/>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"mb-card-in mb-session-workspace"[39m
+      [33mdata-focus[39m=[32m"false"[39m
+      [33mstyle[39m=[32m"max-width: 664px; margin: 0px auto; padding: 38px 16px 0px; display: flex; align-items: flex-start; gap: 0px; flex-direction: column;"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mdata-testid[39m=[32m"mark-bank-question-pane"[39m
+        [33mstyle[39m=[32m"width: 100%; max-width: 100%; flex: 0 0 auto; position: static; top: 96px; scroll-margin-top: 74px;"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mb-session-paper"[39m
+          [33mstyle[39m=[32m"position: relative;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mstyle[39m=[32m"position: absolute; inset: 8px -8px -8px 8px; background: transparent; pointer-events: none;"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mstyle[39m=[32m"position: absolute; background: transparent; pointer-events: none; top: -8px; left: -8px; right: 0px; height: 2px;"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mstyle[39m=[32m"position: absolute; background: transparent; pointer-events: none; top: -8px; right: 0px; width: 2px; height: 8px;"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mstyle[39m=[32m"position: absolute; background: transparent; pointer-events: none; top: -8px; left: -8px; bottom: 0px; width: 2px;"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mstyle[39m=[32m"position: absolute; background: transparent; pointer-events: none; bottom: 0px; left: -8px; width: 8px; height: 2px;"[39m
+          [36m/>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mb-question-sheet"[39m
+            [33mstyle[39m=[32m"position: relative; background: var(--mb-paper); overflow: hidden; border: 1.5px solid var(--mb-border); border-radius: 16px; box-shadow: 0 12px 28px rgba(38, 32, 27, .055);"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mstyle[39m=[32m"padding: 16px 18px 18px;"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mstyle[39m=[32m"display: flex; justify-content: space-between; align-items: baseline; gap: 10px;"[39m
+              [36m>[39m
+                [36m<span[39m
+                  [33mstyle[39m=[32m"font: 700 9.5px / 1.5 \"DM Sans\", system-ui, sans-serif; l...
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div />[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"mark-bank-theme "[39m
+      [33mstyle[39m=[32m"position: fixed; inset: 0px; z-index: 120; background: var(--mb-canvas); font-family: \"DM Sans\", system-ui, sans-serif; overflow-y: auto; overscroll-behavior: contain; padding-bottom: calc(132px + var(--sab, 0px));"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mstyle[39m=[32m"position: sticky; top: 0px; z-index: 3; background: var(--mb-paper); border-bottom: 1px solid var(--mb-border);"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"mb-session-bar"[39m
+          [33mstyle[39m=[32m"max-width: 664px; margin: 0px auto; padding: 0px 16px; height: 58px; display: flex; align-items: center; gap: 14px;"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Leave review"[39m
+            [33mclass[39m=[32m"product-action product-action--secondary mb-session-leave"[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-log-out"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"16"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"16"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m16 17 5-5-5-5"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 12H9"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"mb-session-leave-label"[39m
+            [36m>[39m
+              [0mLeave review[0m
+            [36m</span>[39m
+          [36m</button>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"font: 500 13px / 1.5 \"DM Sans\", system-ui, sans-serif; color: var(--mb-ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex-shrink: 1; min-width: 0px;"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mstyle[39m=[32m"display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: rgb(138, 59, 122); margin-right: 7px;"[39m
+            [36m/>[39m
+            [0mRussian[0m
+            [0m · [0m
+            [0mOL[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"flex: 1 1 0%;"[39m
+          [36m/>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"font: 700 11.5px / 1.5 \"Roboto Mono\", ui-monospace, monospace; color: var(--mb-muted); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right;"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"display: block;"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mb-session-count-long"[39m
+              [36m>[39m
+                [0m1[0m
+                [0m of [0m
+                [0m1[0m
+                [0m this review[0m
+              [36m</span>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"mb-session-count-short"[39m
+              [36m>[39m
+                [0m1[0m
+                [0m of [0m
+                [0m1[0m
+              [36m</span>[39m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mstyle[39m=[32m"display: flex; gap: 4px; width: 100%; padding: 0px 16px 10px; max-width: 1092px; margin: 0px auto;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mstyle[39m=[32m"height: 4px; flex: 1 1 0%; border-radius: 999px; background: rgb(235, 105, 42); transition: background 240ms;"[39m
+          [36m/>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"mb-card-in mb-session-workspace"[39m
+        [33mdata-focus[39m=[32m"false"[39m
+        [33mstyle[39m=[32m"max-width: 664px; margin: 0px auto; padding: 38px 16px 0px; display: flex; align-items: flex-start; gap: 0px; flex-direction: column;"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mdata-testid[39m=[32m"mark-bank-question-pane"[39m
+          [33mstyle[39m=[32m"width: 100%; max-width: 100%; flex: 0 0 auto; position: static; top: 96px; scroll-margin-top: 74px;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mb-session-paper"[39m
+            [33mstyle[39m=[32m"position: relative;"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mstyle[39m=[32m"position: absolute; inset: 8px -8px -8px 8px; background: transparent; pointer-events: none;"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mstyle[39m=[32m"position: absolute; background: transparent; pointer-events: none; top: -8px; left: -8px; right: 0px; height: 2px;"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mstyle[39m=[32m"position: absolute; background: transparent; pointer-events: none; top: -8px; right: 0px; width: 2px; height: 8px;"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mstyle[39m=[32m"position: absolute; background: transparent; pointer-events: none; top: -8px; left: -8px; bottom: 0px; width: 2px;"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mstyle[39m=[32m"position: absolute; background: transparent; pointer-events: none; bottom: 0px; left: -8px; width: 8px; height: 2px;"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"mb-question-sheet"[39m
+              [33mstyle[39m=[32m"position: relative; background: var(--mb-paper); overflow: hidden; border: 1.5px solid var(--mb-border); border-radius: 16px; box-shadow: 0 12px 28px rgba(38, 32, 27, .055);"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mstyle[39m=[32m"padding: 16px 18px 18px;"[39m
+              [36m>[39m
+     ...
+ ❯ waitForWrapper ../NextStepUni-MarkBank-Lanes-20261104/shared/node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ test/russianVisibleGuidance.test.tsx:455:11
+    453|     expect(screen.getByText('Accurate transcription')).toBeVisible();
+    454|     cleanup();reveal('la2','ol',2014);
+    455|     await waitFor(()=>expect(screen.getByText(/numeric self-scoring is…
+       |           ^
+    456|     expect(screen.getByText(/The scheme gives 10 marks/)).toHaveTextCo…
+    457|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 53 passed (54)
+      Tests  1 failed | 4852 passed (4853)
+   Start at  21:39:58
+   Duration  125.13s (transform 18.82s, setup 1.01s, import 28.51s, tests 82.66s, environment 10.72s)
+
