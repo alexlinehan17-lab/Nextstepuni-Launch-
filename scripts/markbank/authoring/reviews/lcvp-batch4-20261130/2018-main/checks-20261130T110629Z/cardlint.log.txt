@@ -1,0 +1,2 @@
+read 576 cards: lcvp 576
+clean

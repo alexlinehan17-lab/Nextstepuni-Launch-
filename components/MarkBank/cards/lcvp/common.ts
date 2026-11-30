@@ -349,12 +349,11 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2018 Common Level — © State Examinations Commission.",
     id: "lcvp-2018-cl-a8", topicId: "lcvp-link-modules-1-1", conceptId: "evidence-there-evan-aware-positive-impact",
-    section: "A", questionRef: "2018 CL Section A Q8",
-    questionText: "What evidence is there that Evan is aware of the positive impact of IT on a business. How can he ensure that IT development continues to be beneficial?",
-    tariffModel: {"kind":"fixed","notation":"Original 2018 marking scheme allocation."}, totalMarks: 6,
+    section: "A", questionRef: "2018 CL Section A Q8 — Evidence about IT",
+    questionText: "What evidence is there that Evan is aware of the positive impact of IT on a business.",
+    tariffModel: {"kind":"fixed","notation":"Question 1 | (2@1) | Question 2 | 2@2(1+1))"}, totalMarks: 2,
     rows: [
-    { id: "question-1", kind: "anyN", verbatim: "Question 1", marks: 2, contextNote: "Both original questions are required. First question: two answers at 1 mark each.", openList: true, group: {"claimMax":2,"perOption":1,"options":["Aware of the importance of a website.","Must have effective social media presence of their product."]} },
-    { id: "question-2", kind: "criterion", verbatim: "Question 2", marks: 4, contextNote: "Second question: two responses at 2 marks (1+1); retain the separate first-question allocation. Keep each response distinct and credit it only once. Complete original guidance: Continue to up-date their website, online sales, photographs. | Advertise the business on various platforms- use social media – blog/instagram/twitter to market the product. | Agree with other businesses to promote each other’s business by creating hyperlinks. | Keep up-to-date with changing IT developments. Complete a course on the use of IT in business to make sure he is making the most of the IT available to him.", permittedMarks: [0,1,2,3,4], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "question-1", kind: "anyN", verbatim: "Question 1", marks: 2, contextNote: "Practice scope: Evidence about IT. Two answers at one mark each. Both original questions are required. First question: two answers at 1 mark each.", openList: true, group: {"claimMax":2,"perOption":1,"options":["Aware of the importance of a website.","Must have effective social media presence of their product."]} },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -431,13 +430,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2018 Common Level — © State Examinations Commission.",
     id: "lcvp-2018-cl-b2i", topicId: "lcvp-link-modules-1-2", conceptId: "might-have-influenced-tommy-when-choosing",
-    section: "B", questionRef: "2018 CL Section B Q2(i)",
+    section: "B", questionRef: "2018 CL Section B Q2(i) — Influences on volunteering",
     stem: "VOLUNTEERING Many communities rely on volunteers to help deliver services and programmes that enhance the life of the people living in the area. Local Volunteer Centres were set up to help match those who needed volunteer workers with individuals offering their services. The Volunteer Centres offer advice, placement and support services to individuals and organisations who are interested in volunteering in Ireland. Opportunities also exist for those who wish to have the experience of volunteering abroad. Tailored volunteer projects are offered by many agencies. People volunteer for a variety of reasons. In Tommy’s case, having spent most of his working life in the construction industry, he found himself unemployed for a long period of time after his employer went out of business. He was becoming increasingly concerned about the challenges of gaining new employment. During a visit to his local Intreo Office he learned that he could volunteer and his jobseekers allowance would not be affected. Tommy decided to contact his local Volunteer Centre to explore some volunteering opportunities. This would give him the opportunity to develop new skills and gain valuable experience for his CV. Sarah is a Placement Officer in the Volunteer Centre; she matches organisations that need help with people who wish to volunteer. Tommy had a face‐to‐face meeting with Sarah during which she pointed out a number of things Tommy should consider if he wishes to volunteer while searching for a job. Volunteering is a great way to improve his chances of finding work but it is important not to let it interfere with his job search. Tommy discovered there are a number of aspects he should consider before committing to volunteering if his experience of being a volunteer is to be a positive one. Having registered with the Volunteer Centre, Tommy applied for work and secured a placement volunteering at a local care home for the elderly. His decision to accept this placement is due to his personal engagement with care homes. His elderly father has been living in a state‐of‐the‐art facility for the last 6 months. Through his experience in the care home Tommy realised that this type of work really suited him. He researched the qualifications that are required for this career and he applied to do a course in Care Skills at a Further Education College. Many organisations depend greatly on the positive impact of volunteering. Companies give back to society through their Corporate Social Responsibility strategy. Given the differences between commercial and volunteer organisations, it is important to ensure effective structures exist. Larger companies appoint Volunteer Co‐ordinators who play a vital and varied role for both the individual and the organisation. Experience has shown that involving all parties in decision‐making is vital to the success of volunteer agencies in Ireland.",
-    questionText: "What might have influenced Tommy when choosing where to volunteer? What might Tommy gain from volunteering?",
-    tariffModel: {"kind":"fixed","notation":"Original 2018 marking scheme allocation."}, totalMarks: 8,
+    questionText: "What might have influenced Tommy when choosing where to volunteer?",
+    tariffModel: {"kind":"fixed","notation":"Influences on where to volunteer. | 4 @ 1m each | What might Tommy gain from volunteering. | 4@1m each"}, totalMarks: 4,
     rows: [
-    { id: "influences", kind: "anyN", verbatim: "Influences on where to volunteer.", marks: 4, contextNote: "FOUR influences, 1 mark each, and FOUR gains, 1 mark each. Both components are required; retain the whole Tommy/Sarah case.", openList: true, group: {"claimMax":4,"perOption":1,"options":["Personal interest/father is a client of the care home/hobbies and interests","Opportunities to gain particular skills.","Potential for future employment – Career they are interested in, that they want to get experience in.","Convenience of location.","Times may suit him. Whether the volunteer has the time available that the voluntary organisation needs.","Volunteer somewhere where they can make a difference and contribute to the community or society/provide better amenities and services for a group of people/placement officer."]} },
-    { id: "gains", kind: "anyN", verbatim: "What might Tommy gain from volunteering.", marks: 4, contextNote: "FOUR distinct gains, 1 mark each; keep the separately required influences above.", openList: true, group: {"claimMax":4,"perOption":1,"options":["Social contact with new people. Meeting new people/something to do in their spare time/unemployed/similar interests.","He can develop new skills/improve existing skills.","Improves his CV – Reference/work experience.","Self esteem improved by giving back/confidence/active citizenship/feeling of connection to the community.","Training and experience may lead to paid employment/improve his chances of finding work/build networks/contact/help with job search.","Find out more about work you would consider as a future career/lets you know what the career involves."]} },
+    { id: "influences", kind: "anyN", verbatim: "Influences on where to volunteer.", marks: 4, contextNote: "Practice scope: Influences on volunteering. Four influences at one mark each. FOUR influences, 1 mark each, and FOUR gains, 1 mark each. Both components are required; retain the whole Tommy/Sarah case.", openList: true, group: {"claimMax":4,"perOption":1,"options":["Personal interest/father is a client of the care home/hobbies and interests","Opportunities to gain particular skills.","Potential for future employment – Career they are interested in, that they want to get experience in.","Convenience of location.","Times may suit him. Whether the volunteer has the time available that the voluntary organisation needs.","Volunteer somewhere where they can make a difference and contribute to the community or society/provide better amenities and services for a group of people/placement officer."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -650,13 +648,13 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2018 Common Level — © State Examinations Commission.",
     id: "lcvp-2018-cl-c1c", topicId: "lcvp-link-modules-1-1", conceptId: "c1c",
-    section: "C", questionRef: "2018 CL Section C Q1(c)",
+    section: "C", questionRef: "2018 CL Section C Q1(c) — Two agencies",
     stem: "Enterprise is essential for growth in the economy.",
-    questionText: "Identify two agencies which provide support for business start‐ups. Outline the type of support offered by each of these agencies.",
-    tariffModel: {"kind":"fixed","notation":"Original 2018 marking scheme allocation."}, totalMarks: 8,
+    questionText: "Identify two agencies which provide support for business start‐ups.",
+    tariffModel: {"kind":"fixed","notation":"Name of agency 2@1m | Type of support 2@3m(1+1+1)"}, totalMarks: 2,
     rows: [
-    { id: "profile-1", kind: "criterion", verbatim: "Name of agency", marks: 4, contextNote: "TWO distinct agencies: each name 1, its matching support 3 (1+1+1). Keep each support linked to the SAME agency. All twelve source profiles, including agencies for which no detailed support model is printed: Local Enterprise Office/LEO/CEB Mentoring services Gives advice Start your own business course/training Grants for feasibility studies Capital grants for equipment | Enterprise Ireland Offers grants Gives advice on export markets Networking Mentoring services | Local Area Partnerships companies/APC’s Grants Advice for new business in certain urban/rural/certain types of business Provide premises Workshops/training | ETB’s/SOLAS/FAS Provide training in certain areas Work with local colleges providing courses Employers can advertise jobs in their offices | Leader Plus | Teagasc | Udaras Na Gaeltacha | Failte Ireland | IDA Ireland | Intertrade Ireland | Bord Bia | Glas", permittedMarks: [0,1,2,3,4], parts: [{"id":"component-1","verbatim":"Name of agency","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Type of support","marks":3,"permittedMarks":[0,1,2,3]}] },
-    { id: "profile-2", kind: "criterion", verbatim: "Name of agency", marks: 4, contextNote: "Use a different complete profile with its matching components.", permittedMarks: [0,1,2,3,4], parts: [{"id":"component-1","verbatim":"Name of agency","marks":1,"permittedMarks":[0,1]},{"id":"component-2","verbatim":"Type of support","marks":3,"permittedMarks":[0,1,2,3]}] },
+    { id: "profile-1", kind: "criterion", verbatim: "Name of agency", marks: 1, contextNote: "Practice scope: Two agencies. Two agency names at one mark each. Keep the same two chosen agencies and their matching support across both asks. All twelve original agency profiles, including names without support models: Local Enterprise Office/LEO/CEB Mentoring services Gives advice Start your own business course/training Grants for feasibility studies Capital grants for equipment | Enterprise Ireland Offers grants Gives advice on export markets Networking Mentoring services | Local Area Partnerships companies/APC’s Grants Advice for new business in certain urban/rural/certain types of business Provide premises Workshops/training | ETB’s/SOLAS/FAS Provide training in certain areas Work with local colleges providing courses Employers can advertise jobs in their offices | Leader Plus | Teagasc | Udaras Na Gaeltacha | Failte Ireland | IDA Ireland | Intertrade Ireland | Bord Bia | Glas", permittedMarks: [0,1] },
+    { id: "profile-2", kind: "criterion", verbatim: "Name of agency", marks: 1, contextNote: "Practice scope: Two agencies. Two agency names at one mark each. Keep the same two chosen agencies and their matching support across both asks. ", permittedMarks: [0,1] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -675,14 +673,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2018 Common Level — © State Examinations Commission.",
     id: "lcvp-2018-cl-c1d", topicId: "lcvp-link-modules-1-0", conceptId: "planning-good-managerial-skills-product-development",
-    section: "C", questionRef: "2018 CL Section C Q1(d)",
+    section: "C", questionRef: "2018 CL Section C Q1(d) — Planning",
     stem: "Enterprise is essential for growth in the economy.",
     questionText: "Planning, good managerial skills and product development are among the essential factors to ensuring continued success for any enterprise. Outline the importance of each.",
-    tariffModel: {"kind":"fixed","notation":"Original 2018 marking scheme allocation."}, totalMarks: 9,
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: Planning."}, totalMarks: 3,
     rows: [
-    { id: "planning", kind: "anyN", verbatim: "Planning:", marks: 3, contextNote: "All THREE printed headings are required. Give three relevant points under this heading, 1 each; keep every original model.", openList: true, group: {"claimMax":3,"perOption":1,"options":["Financial planning-keeps an eye on cash flow problems/budgeting properly.","Planning identifies the goals/aims and objectives of the business so people within the business know what they are working towards.","Planning allows weaknesses to be identified and addressed/SWOT.","Planning brings order and clarity to the business/allows for time frames and deadlines and can keep all employees on track.","The needs and resources required can be anticipated e.g. finances, staff, premises, materials, etc.","The roles and duties of each employee are defined; everyone knows what they are working towards.","Planning provides a basis for monitoring results/measuring success/ check the progress of the company against the plan to see if any changes need to be made.","Provides the necessary information to investors when finance is required."]} },
-    { id: "good-managerial-skills", kind: "anyN", verbatim: "Good managerial skills:", marks: 3, contextNote: "All THREE printed headings are required. Give three relevant points under this heading, 1 each; keep every original model.", openList: true, group: {"claimMax":3,"perOption":1,"options":["Financial management: Oversee short term day to day budgets and long term issues such as capital investment, bank borrowing.","Business runs effectively, cover all aspects of business and in good time.","Managing employees: Have suitably trained employees. Recruit right employees with relevant experience/qualifications/H.R.","Better industrial relations/ less disputes/less absenteeism/staff turnover encourages loyalty to business which can lead to improved industrial relations within the business.","Capable of communicating well with all the different stakeholders- investors, employees etc.","Plan for economic factors such as a recession in the economy or increases in taxation.","Leading: capable of leading the organisation to achieve its goals/delegating tasks etc.","Motivating staff so they give their best for the firm."]} },
-    { id: "product-development", kind: "anyN", verbatim: "Product development:", marks: 3, contextNote: "All THREE printed headings are required. Give three relevant points under this heading, 1 each; keep every original model.", openList: true, group: {"claimMax":3,"perOption":1,"options":["Having the right product so you do not waste money producing the incorrect product that will not sell.","Market research so that business stays ahead of competitors by always having upgraded product to meet consumer needs. This helps the business survive in the long term by having new products to sell to their customers.","This builds the reputation of the business as always being up to date is a form of constant advertising, this builds customer loyalty.","Good product development increases the sales and therefore the profit potential of the business."]} },
+    { id: "planning", kind: "anyN", verbatim: "Planning:", marks: 3, contextNote: "Practice scope: Planning. All THREE printed headings are required. Give three relevant points under this heading, 1 each; keep every original model.", openList: true, group: {"claimMax":3,"perOption":1,"options":["Financial planning-keeps an eye on cash flow problems/budgeting properly.","Planning identifies the goals/aims and objectives of the business so people within the business know what they are working towards.","Planning allows weaknesses to be identified and addressed/SWOT.","Planning brings order and clarity to the business/allows for time frames and deadlines and can keep all employees on track.","The needs and resources required can be anticipated e.g. finances, staff, premises, materials, etc.","The roles and duties of each employee are defined; everyone knows what they are working towards.","Planning provides a basis for monitoring results/measuring success/ check the progress of the company against the plan to see if any changes need to be made.","Provides the necessary information to investors when finance is required."]} },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -701,13 +697,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2018 Common Level — © State Examinations Commission.",
     id: "lcvp-2018-cl-c2a", topicId: "lcvp-link-modules-0-2", conceptId: "c2a",
-    section: "C", questionRef: "2018 CL Section C Q2(a)",
+    section: "C", questionRef: "2018 CL Section C Q2(a) — Career name",
     stem: "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.",
     questionText: "Name one career you might be interested in and identify two skills/qualities required to pursue it.",
-    tariffModel: {"kind":"fixed","notation":"Original 2018 marking scheme allocation."}, totalMarks: 3,
+    tariffModel: {"kind":"fixed","notation":"Name of career 1 marks | Skills/qualities appropriate to the career 2@1 mark each"}, totalMarks: 1,
     rows: [
-    { id: "career", kind: "point", verbatim: "Name of career", marks: 1 },
-    { id: "skills", kind: "criterion", verbatim: "Skills/qualities appropriate to the career", marks: 2, contextNote: "TWO skills/qualities appropriate to the SAME named career, 1 each. The original scheme supplies criteria, not a personal model; none is invented.", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 1, contextNote: "Practice scope: Career name. Name of career, one mark. Printed directions: Name of career 1 marks | Skills/qualities appropriate to the career 2@1 mark each. Original criterion: Name of career. ", permittedMarks: [0,1], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -798,13 +793,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2018 Common Level — © State Examinations Commission.",
     id: "lcvp-2018-cl-c2d", topicId: "lcvp-link-modules-0-2", conceptId: "c2d",
-    section: "C", questionRef: "2018 CL Section C Q2(d)",
+    section: "C", questionRef: "2018 CL Section C Q2(d) — Influence of work experience",
     stem: "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.",
-    questionText: "Describe how your work experience/shadowing has influenced you in your choice of career. Refer to two possible career paths evaluating each.",
-    tariffModel: {"kind":"fixed","notation":"Original 2018 marking scheme allocation."}, totalMarks: 8,
+    questionText: "Describe how your work experience/shadowing has influenced you in your choice of career.",
+    tariffModel: {"kind":"fixed","notation":"2@ 2m (1+1) | Two Career Paths-2 routes to same profession | 2@2m (1+1)"}, totalMarks: 4,
     rows: [
-    { id: "evaluation", kind: "criterion", verbatim: "Describe how the work experience/shadowing has influenced you in your choice of career. Refer to two possible career paths evaluating each.", marks: 4, contextNote: "The original scheme explicitly prices this task at 8 although the actual paper page omits its individual tariff. Two influence/evaluation responses, 2 marks (1+1) each. Keep each response distinct and credit it only once. Complete original guidance: Helped to make a decision regarding their career choice/does or does not want to pursue it after they leave school. | Experienced the type of work involved in the career/enjoyed it or did not enjoy what was involved in this particular job. | Realised what skills are required for this career/have or do not have these skills. | Motivated the student to work harder in school to get the necessary points/entry requirements to study a course in college. | Found out about the job prospects/good/poor/salary.", permittedMarks: [0,1,2,3,4], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]}] },
-    { id: "career-paths", kind: "criterion", verbatim: "Two Career Paths-2 routes to same profession", marks: 4, contextNote: "The separately printed two career-path responses receive 2 (1+1) each. Preserve the source allowance for two routes to the SAME profession; do not require two different professions.", permittedMarks: [0,1,2,3,4], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "evaluation", kind: "criterion", verbatim: "Describe how the work experience/shadowing has influenced you in your choice of career.", marks: 4, contextNote: "Practice scope: Influence of work experience. Two influence responses at two marks each, 1+1. Both the original paper page21 and scheme give8marks for the complete question. This ask carries the separate4marks for influence on career choice, two responses at2 (1+1). Complete original guidance: Helped to make a decision regarding their career choice/does or does not want to pursue it after they leave school. | Experienced the type of work involved in the career/enjoyed it or did not enjoy what was involved in this particular job. | Realised what skills are required for this career/have or do not have these skills. | Motivated the student to work harder in school to get the necessary points/entry requirements to study a course in college. | Found out about the job prospects/good/poor/salary.", permittedMarks: [0,1,2,3,4], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]}] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -856,6 +850,7 @@ export const CARDS: SecCard[] = [
     { id: "weaknesses", kind: "criterion", verbatim: "Weaknesses:", marks: 2, contextNote: "Two relevant points under this heading, 1 each. No repeated points or marks for writing the heading.  Keep each response distinct and credit it only once. Complete original guidance: Parking and traffic management/infrastructure | Lack of accommodation for tourists | Lack of volunteers", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}] },
     { id: "opportunities", kind: "criterion", verbatim: "Opportunities:", marks: 2, contextNote: "Two relevant points under this heading, 1 each. No repeated points or marks for writing the heading.  Keep each response distinct and credit it only once. Complete original guidance: Develop tourism industry | Exploit the areas natural resources | New business opportunities | Provide more employment to local people", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}] },
     { id: "threats", kind: "criterion", verbatim: "Threats:", marks: 2, contextNote: "Two relevant points under this heading, 1 each. No repeated points or marks for writing the heading.  Keep each response distinct and credit it only once. Complete original guidance: Competition from other similar towns/villages | Securing financial support | Other communities applying for the same grants | Seasonal activities and weather dependent | Lack of community interest", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: the first four strengths are named as Location, Historical points of interest, Amenities and Infrastructure, without the required relevant statements. Keep all printed SWOT models, all four headings and the original eight marks. This notice adds no marks.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -994,13 +989,12 @@ export const CARDS: SecCard[] = [
     paperFileid: "LC462CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2018 Common Level — © State Examinations Commission.",
     id: "lcvp-2018-cl-c4c", topicId: "lcvp-link-modules-0-0", conceptId: "benefits-business-good-industrial-relations-climate",
-    section: "C", questionRef: "2018 CL Section C Q4(c)",
+    section: "C", questionRef: "2018 CL Section C Q4(c) — Good relations benefits",
     stem: "A positive workplace atmosphere is of benefit to all.",
-    questionText: "Explain the benefits to a business of a good industrial relations climate. How might poor industrial relations affect the business?",
-    tariffModel: {"kind":"fixed","notation":"Original 2018 marking scheme allocation."}, totalMarks: 6,
+    questionText: "Explain the benefits to a business of a good industrial relations climate.",
+    tariffModel: {"kind":"fixed","notation":"Benefits: | Affect of poor Industrial relations. | 3@1m"}, totalMarks: 3,
     rows: [
-    { id: "benefits", kind: "anyN", verbatim: "Benefits:", marks: 3, contextNote: "Both questions are required: three benefits of good relations, 1 each, and three effects of poor relations, 1 each.", openList: true, group: {"claimMax":3,"perOption":1,"options":["Good quality work is done.","Employees are flexible/willing to help out when needed.","Low staff turnover, so less training of new staff needed","Greater productivity/Profits should be up as sales will increase, avoids closure/loss of revenue due to strikes.","Public image won’t be affected. Public will continue to support the company in the future/affects share price/ sales/Good customer service","Good place to work - Lower absenteeism/better morale/better communication/motivation"]} },
-    { id: "poor-effects", kind: "anyN", verbatim: "Affect of poor Industrial relations.", marks: 3, contextNote: "THREE distinct effects of poor relations, 1 each, beside the separately required benefits.", openList: true, group: {"claimMax":3,"perOption":1,"options":["Loss of customers who may never return.","High staff turnover – employees are unhappy. Leave the company to work elsewhere/must hire and train new staff/losing experienced staff. Not able to recruit workers.","Quality of work – employee morale will be low/employees lack enthusiasm/high absenteeism/","Loss of sales/reduction in profits.","Damages public image/relations.","Decreased innovation – people don’t feel motivated to help the business.","Causes disputes."]} },
+    { id: "benefits", kind: "anyN", verbatim: "Benefits:", marks: 3, contextNote: "Practice scope: Good relations benefits. Three benefits at one mark each. Both questions are required: three benefits of good relations, 1 each, and three effects of poor relations, 1 each.", openList: true, group: {"claimMax":3,"perOption":1,"options":["Good quality work is done.","Employees are flexible/willing to help out when needed.","Low staff turnover, so less training of new staff needed","Greater productivity/Profits should be up as sales will increase, avoids closure/loss of revenue due to strikes.","Public image won’t be affected. Public will continue to support the company in the future/affects share price/ sales/Good customer service","Good place to work - Lower absenteeism/better morale/better communication/motivation"]} },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -1197,11 +1191,12 @@ export const CARDS: SecCard[] = [
     questionText: "Draft the marketing section you would have included in your report on this activity.",
     tariffModel: {"kind":"questionTotal","notation":"Original 2018 marking scheme allocation."}, totalMarks: 8,
     rows: [
-    { id: "model-1", kind: "point", verbatim: "Market research/target market", marks: null, contextNote: "Numeric scoring held. Original source lists FIVE headings, then “2 points under each heading”, “No marks for headings” and “4@2(1+1)”, with total 8. All five headings and the full task remain; confidence review only pending authoritative clarification. No choose-four rule, removed research heading, repaired total or partial allocation is inferred." },
+    { id: "model-1", kind: "point", verbatim: "Market research/target market", marks: null, contextNote: "Assess the complete response against the printed total of 8 marks. The scheme lists five headings and prints “2 points under each heading”, “No marks for headings” and “4@2(1+1)”. These instructions conflict. All five headings remain as guidance; the scheme gives no unambiguous allocation across them." },
     { id: "model-2", kind: "point", verbatim: "Product/Packaging/USP/design", marks: null },
     { id: "model-3", kind: "point", verbatim: "Price", marks: null },
     { id: "model-4", kind: "point", verbatim: "Place", marks: null },
     { id: "model-5", kind: "point", verbatim: "Promotion", marks: null },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: null, contextNote: "The scheme prints assessment headings and marking directions but no completed response. The printed total and all marking directions above remain.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -1226,6 +1221,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"Original 2018 marking scheme allocation."}, totalMarks: 8,
     rows: [
     { id: "responses", kind: "criterion", verbatim: "Outline four ways your participation in this activity will benefit you in future employment.", marks: 8, contextNote: "Original allocation: 4 responses at 2 marks, with each printed 1-mark component retained. Keep each response distinct and credit it only once. Complete original guidance: Personal skills/qualities learned or developed. | Teamwork skills learned. | Planning skills developed. | Problem solving/flexibility/adaptability | Knowledge of different aspects of running an activity, finance, advertising etc. | Awareness of broader issues | Gain networking contacts which may be useful in the future.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"response-3","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]},{"id":"response-4","verbatim":"Response 4","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: models 1–6 name skills, knowledge or awareness without outlining their use in future employment. Keep all seven printed models, including model 7’s explicit future-use statement, and the original eight marks. This notice adds no marks.", unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -17363,6 +17359,234 @@ export const CARDS: SecCard[] = [
                 23
           ],
           "attribution": "SEC LCVP Link Modules 2017 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2018 Common Level — © State Examinations Commission.",
+    id: "lcvp-2018-cl-a8-2", topicId: "lcvp-link-modules-1-1", conceptId: "evidence-there-evan-aware-positive-impact-r7-part-2",
+    section: "A", questionRef: "2018 CL Section A Q8 — Future IT actions",
+    stem: "\n\nWhat evidence is there that Evan is aware of the positive impact of IT on a business. How can he ensure that IT development continues to be beneficial?",
+    questionText: "How can he ensure that IT development continues to be beneficial?",
+    tariffModel: {"kind":"fixed","notation":"Question 1 | (2@1) | Question 2 | 2@2(1+1))"}, totalMarks: 4,
+    rows: [
+    { id: "question-2", kind: "criterion", verbatim: "Question 2", marks: 4, contextNote: "Practice scope: Future IT actions. Two responses at two marks each, 1+1. Second question: two responses at 2 marks (1+1); retain the separate first-question allocation. Keep each response distinct and credit it only once. Complete original guidance: Continue to up-date their website, online sales, photographs. | Advertise the business on various platforms- use social media – blog/instagram/twitter to market the product. | Agree with other businesses to promote each other’s business by creating hyperlinks. | Keep up-to-date with changing IT developments. Complete a course on the use of IT in business to make sure he is making the most of the IT available to him.", permittedMarks: [0,1,2,3,4], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+    videoMaterial: {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2018 LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2018/LC462CLP031EV.mp4",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2018/LC462CLP031EV.mp4",
+          "secFileid": "LC462CLP031EV.mp4",
+          "attribution": "State Examinations Commission — original 2018 Common Level English audiovisual recording.",
+          "presentationNote": "Watch the original Business Location sequence with its sound before answering. Follow the printed viewing instructions. Use the original source link if embedded playback is unavailable."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "OFFICIAL SOURCE",
+                "title": "Original audiovisual instructions",
+                "pages": [
+                      3
+                ],
+                "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+                "presentationNote": "Read the complete original source and question in context."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2018 Common Level — © State Examinations Commission.",
+    id: "lcvp-2018-cl-b2i-2", topicId: "lcvp-link-modules-1-2", conceptId: "might-have-influenced-tommy-when-choosing-r7-part-2",
+    section: "B", questionRef: "2018 CL Section B Q2(i) — Gains from volunteering",
+    stem: "VOLUNTEERING Many communities rely on volunteers to help deliver services and programmes that enhance the life of the people living in the area. Local Volunteer Centres were set up to help match those who needed volunteer workers with individuals offering their services. The Volunteer Centres offer advice, placement and support services to individuals and organisations who are interested in volunteering in Ireland. Opportunities also exist for those who wish to have the experience of volunteering abroad. Tailored volunteer projects are offered by many agencies. People volunteer for a variety of reasons. In Tommy’s case, having spent most of his working life in the construction industry, he found himself unemployed for a long period of time after his employer went out of business. He was becoming increasingly concerned about the challenges of gaining new employment. During a visit to his local Intreo Office he learned that he could volunteer and his jobseekers allowance would not be affected. Tommy decided to contact his local Volunteer Centre to explore some volunteering opportunities. This would give him the opportunity to develop new skills and gain valuable experience for his CV. Sarah is a Placement Officer in the Volunteer Centre; she matches organisations that need help with people who wish to volunteer. Tommy had a face‐to‐face meeting with Sarah during which she pointed out a number of things Tommy should consider if he wishes to volunteer while searching for a job. Volunteering is a great way to improve his chances of finding work but it is important not to let it interfere with his job search. Tommy discovered there are a number of aspects he should consider before committing to volunteering if his experience of being a volunteer is to be a positive one. Having registered with the Volunteer Centre, Tommy applied for work and secured a placement volunteering at a local care home for the elderly. His decision to accept this placement is due to his personal engagement with care homes. His elderly father has been living in a state‐of‐the‐art facility for the last 6 months. Through his experience in the care home Tommy realised that this type of work really suited him. He researched the qualifications that are required for this career and he applied to do a course in Care Skills at a Further Education College. Many organisations depend greatly on the positive impact of volunteering. Companies give back to society through their Corporate Social Responsibility strategy. Given the differences between commercial and volunteer organisations, it is important to ensure effective structures exist. Larger companies appoint Volunteer Co‐ordinators who play a vital and varied role for both the individual and the organisation. Experience has shown that involving all parties in decision‐making is vital to the success of volunteer agencies in Ireland.\n\nWhat might have influenced Tommy when choosing where to volunteer? What might Tommy gain from volunteering?",
+    questionText: "What might Tommy gain from volunteering?",
+    tariffModel: {"kind":"fixed","notation":"Influences on where to volunteer. | 4 @ 1m each | What might Tommy gain from volunteering. | 4@1m each"}, totalMarks: 4,
+    rows: [
+    { id: "gains", kind: "anyN", verbatim: "What might Tommy gain from volunteering.", marks: 4, contextNote: "Practice scope: Gains from volunteering. Four gains at one mark each. FOUR distinct gains, 1 mark each; keep the separately required influences above.", openList: true, group: {"claimMax":4,"perOption":1,"options":["Social contact with new people. Meeting new people/something to do in their spare time/unemployed/similar interests.","He can develop new skills/improve existing skills.","Improves his CV – Reference/work experience.","Self esteem improved by giving back/confidence/active citizenship/feeling of connection to the community.","Training and experience may lead to paid employment/improve his chances of finding work/build networks/contact/help with job search.","Find out more about work you would consider as a future career/lets you know what the career involves."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Volunteering — complete case study",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "OFFICIAL SOURCE",
+                "title": "Original question",
+                "pages": [
+                      11
+                ],
+                "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+                "presentationNote": "Read the complete original source and question in context."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2018 Common Level — © State Examinations Commission.",
+    id: "lcvp-2018-cl-c1c-2", topicId: "lcvp-link-modules-1-1", conceptId: "c1c-r7-part-2",
+    section: "C", questionRef: "2018 CL Section C Q1(c) — Support from those agencies",
+    stem: "Enterprise is essential for growth in the economy.\n\nIdentify two agencies which provide support for business start‐ups. Outline the type of support offered by each of these agencies.",
+    questionText: "Outline the type of support offered by each of these agencies.",
+    tariffModel: {"kind":"fixed","notation":"Name of agency 2@1m | Type of support 2@3m(1+1+1)"}, totalMarks: 6,
+    rows: [
+    { id: "profile-1", kind: "criterion", verbatim: "Type of support", marks: 3, contextNote: "Practice scope: Support from those agencies. Two support accounts at three marks each, 1+1+1. Keep the same two chosen agencies and their matching support across both asks. All twelve original agency profiles, including names without support models: Local Enterprise Office/LEO/CEB Mentoring services Gives advice Start your own business course/training Grants for feasibility studies Capital grants for equipment | Enterprise Ireland Offers grants Gives advice on export markets Networking Mentoring services | Local Area Partnerships companies/APC’s Grants Advice for new business in certain urban/rural/certain types of business Provide premises Workshops/training | ETB’s/SOLAS/FAS Provide training in certain areas Work with local colleges providing courses Employers can advertise jobs in their offices | Leader Plus | Teagasc | Udaras Na Gaeltacha | Failte Ireland | IDA Ireland | Intertrade Ireland | Bord Bia | Glas", permittedMarks: [0,1,2,3] },
+    { id: "profile-2", kind: "criterion", verbatim: "Type of support", marks: 3, contextNote: "Practice scope: Support from those agencies. Two support accounts at three marks each, 1+1+1. Keep the same two chosen agencies and their matching support across both asks. ", permittedMarks: [0,1,2,3] },
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 0, contextNote: "Notice scope: The scheme lists Leader Plus, Teagasc, Udaras Na Gaeltacha, Failte Ireland, IDA Ireland, Intertrade Ireland, Bord Bia and Glas (agencies5–12) but supplies no support models for them. Scope the fixed notice to their support while retaining all models for agencies1–4. The existing printed criteria carry the marks; this notice adds no marks.", unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                17
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2018 Common Level — © State Examinations Commission.",
+    id: "lcvp-2018-cl-c1d-2", topicId: "lcvp-link-modules-1-0", conceptId: "planning-good-managerial-skills-product-development-r7-part-2",
+    section: "C", questionRef: "2018 CL Section C Q1(d) — Good managerial skills",
+    stem: "Enterprise is essential for growth in the economy.",
+    questionText: "Planning, good managerial skills and product development are among the essential factors to ensuring continued success for any enterprise. Outline the importance of each.",
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: Good managerial skills."}, totalMarks: 3,
+    rows: [
+    { id: "good-managerial-skills", kind: "anyN", verbatim: "Good managerial skills:", marks: 3, contextNote: "Practice scope: Good managerial skills. All THREE printed headings are required. Give three relevant points under this heading, 1 each; keep every original model.", openList: true, group: {"claimMax":3,"perOption":1,"options":["Financial management: Oversee short term day to day budgets and long term issues such as capital investment, bank borrowing.","Business runs effectively, cover all aspects of business and in good time.","Managing employees: Have suitably trained employees. Recruit right employees with relevant experience/qualifications/H.R.","Better industrial relations/ less disputes/less absenteeism/staff turnover encourages loyalty to business which can lead to improved industrial relations within the business.","Capable of communicating well with all the different stakeholders- investors, employees etc.","Plan for economic factors such as a recession in the economy or increases in taxation.","Leading: capable of leading the organisation to achieve its goals/delegating tasks etc.","Motivating staff so they give their best for the firm."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                18
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2018 Common Level — © State Examinations Commission.",
+    id: "lcvp-2018-cl-c1d-3", topicId: "lcvp-link-modules-1-0", conceptId: "planning-good-managerial-skills-product-development-r7-part-3",
+    section: "C", questionRef: "2018 CL Section C Q1(d) — Product development",
+    stem: "Enterprise is essential for growth in the economy.",
+    questionText: "Planning, good managerial skills and product development are among the essential factors to ensuring continued success for any enterprise. Outline the importance of each.",
+    tariffModel: {"kind":"fixed","notation":"Original scheme allocation; practice scope: Product development."}, totalMarks: 3,
+    rows: [
+    { id: "product-development", kind: "anyN", verbatim: "Product development:", marks: 3, contextNote: "Practice scope: Product development. All THREE printed headings are required. Give three relevant points under this heading, 1 each; keep every original model.", openList: true, group: {"claimMax":3,"perOption":1,"options":["Having the right product so you do not waste money producing the incorrect product that will not sell.","Market research so that business stays ahead of competitors by always having upgraded product to meet consumer needs. This helps the business survive in the long term by having new products to sell to their customers.","This builds the reputation of the business as always being up to date is a form of constant advertising, this builds customer loyalty.","Good product development increases the sales and therefore the profit potential of the business."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                18
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2018 Common Level — © State Examinations Commission.",
+    id: "lcvp-2018-cl-c2a-2", topicId: "lcvp-link-modules-0-2", conceptId: "c2a-r7-part-2",
+    section: "C", questionRef: "2018 CL Section C Q2(a) — Two relevant skills or qualities",
+    stem: "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.\n\nName one career you might be interested in and identify two skills/qualities required to pursue it.",
+    questionText: "Name one career you might be interested in and identify two skills/qualities required to pursue it.",
+    tariffModel: {"kind":"fixed","notation":"Name of career 1 marks | Skills/qualities appropriate to the career 2@1 mark each"}, totalMarks: 2,
+    rows: [
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "Practice scope: Two relevant skills or qualities. Two appropriate skills or qualities at one mark each. Printed directions: Name of career 1 marks | Skills/qualities appropriate to the career 2@1 mark each. Original criterion: Skills/qualities appropriate to the career. TWO skills/qualities appropriate to the SAME named career, 1 each. The original scheme supplies criteria, not a personal model; none is invented.", permittedMarks: [0,1,2], parts: [{"id":"response-1","verbatim":"Response 1","marks":1,"permittedMarks":[0,1]},{"id":"response-2","verbatim":"Response 2","marks":1,"permittedMarks":[0,1]}], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                19
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2018 Common Level — © State Examinations Commission.",
+    id: "lcvp-2018-cl-c2d-2", topicId: "lcvp-link-modules-0-2", conceptId: "c2d-r7-part-2",
+    section: "C", questionRef: "2018 CL Section C Q2(d) — Two career paths evaluated",
+    stem: "As part of your LCVP course you are required to undertake work experience/work shadowing which will help you make informed career choices.\n\nDescribe how your work experience/shadowing has influenced you in your choice of career. Refer to two possible career paths evaluating each.",
+    questionText: "Refer to two possible career paths evaluating each.",
+    tariffModel: {"kind":"fixed","notation":"2@ 2m (1+1) | Two Career Paths-2 routes to same profession | 2@2m (1+1)"}, totalMarks: 4,
+    rows: [
+    { id: "unprinted-answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 4, contextNote: "Practice scope: Two career paths evaluated. Two career paths at two marks each, 1+1. Printed directions: 2@ 2m (1+1) | Two Career Paths-2 routes to same profession | 2@2m (1+1). Original criterion: Two Career Paths-2 routes to same profession. The separately printed two career-path responses receive 2 (1+1) each. Preserve the source allowance for two routes to the SAME profession; do not require two different professions.", permittedMarks: [0,1,2,3,4], parts: [{"id":"response-1","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"response-2","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]}], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                21
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LC462CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Link Modules 2018 Common Level — © State Examinations Commission.",
+    id: "lcvp-2018-cl-c4c-2", topicId: "lcvp-link-modules-0-0", conceptId: "benefits-business-good-industrial-relations-climate-r7-part-2",
+    section: "C", questionRef: "2018 CL Section C Q4(c) — Poor relations effects",
+    stem: "A positive workplace atmosphere is of benefit to all.\n\nExplain the benefits to a business of a good industrial relations climate. How might poor industrial relations affect the business?",
+    questionText: "How might poor industrial relations affect the business?",
+    tariffModel: {"kind":"fixed","notation":"Benefits: | Affect of poor Industrial relations. | 3@1m"}, totalMarks: 3,
+    rows: [
+    { id: "poor-effects", kind: "anyN", verbatim: "Affect of poor Industrial relations.", marks: 3, contextNote: "Practice scope: Poor relations effects. Three effects at one mark each. THREE distinct effects of poor relations, 1 each, beside the separately required benefits.", openList: true, group: {"claimMax":3,"perOption":1,"options":["Loss of customers who may never return.","High staff turnover – employees are unhappy. Leave the company to work elsewhere/must hire and train new staff/losing experienced staff. Not able to recruit workers.","Quality of work – employee morale will be low/employees lack enthusiasm/high absenteeism/","Loss of sales/reduction in profits.","Damages public image/relations.","Decreased innovation – people don’t feel motivated to help the business.","Causes disputes."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+                26
+          ],
+          "attribution": "SEC LCVP Link Modules 2018 Common Level — © State Examinations Commission.",
           "presentationNote": "Read the complete original source and question in context."
     },
   } as SecCard,

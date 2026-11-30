@@ -7,6 +7,7 @@ changes={
 "toEqual([6, 8, 3, 3, 8, 3, 6, 8]);":"toEqual([6, 2, 1, 3, 4, 3, 6, 8]);",
 "expect(get('a8').rows.map(r => r.marks)).toEqual([2, 4]);":"expect(['a8', 'a8-2'].map(s => get(s).totalMarks)).toEqual([2, 4]);",
 "get('a8').rows[1]":"get('a8-2').rows[0]",
+"expect(get('a8').questionText).toContain('How can he ensure that IT development continues to be beneficial?');":"expect(get('a8-2').questionText).toBe('How can he ensure that IT development continues to be beneficial?');",
 "expect(get('b2i').rows.map(r => r.marks)).toEqual([4, 4]);":"expect(['b2i', 'b2i-2'].map(s => get(s).totalMarks)).toEqual([4, 4]);",
 "expect(get('b2i').rows.map(r => r.group?.options.length)).toEqual([6, 6]);":"expect(['b2i', 'b2i-2'].map(s => get(s).rows[0].group?.options.length)).toEqual([6, 6]);",
 "for (const row of get('c1c').rows) expect(row.parts?.map(p => p.marks)).toEqual([1, 3]);":"expect(get('c1c').rows.map(r => r.marks)).toEqual([1, 1]);\n    expect(get('c1c-2').rows.filter(r => !r.unprinted).map(r => r.marks)).toEqual([3, 3]);\n    expect(get('c1c-2').rows.at(-1)).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 0, unprinted: true });",
