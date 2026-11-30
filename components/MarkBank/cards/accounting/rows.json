@@ -53991,50 +53991,8 @@
    ]
   },
   "acc-2022-hl-q7(b)": {
-   "how": "partition",
+   "how": "visual-review-20261130",
    "rows": [
-    {
-     "id": "r1",
-     "text": "Loan due W8 258,000",
-     "marks": 2,
-     "page": 28,
-     "figure": "258,000"
-    },
-    {
-     "id": "r2",
-     "text": "Loan Interest due W8 5,160",
-     "marks": 2,
-     "page": 28,
-     "figure": "5,160"
-    },
-    {
-     "id": "r3",
-     "text": "Subscriptions prepaid 1,000",
-     "marks": 1,
-     "page": 28,
-     "figure": "1,000"
-    },
-    {
-     "id": "r4",
-     "text": "Expenses due 440",
-     "marks": 1,
-     "page": 28,
-     "figure": "440"
-    },
-    {
-     "id": "r5",
-     "text": "Bar Creditors 700",
-     "marks": 1,
-     "page": 28,
-     "figure": "700"
-    },
-    {
-     "id": "r6",
-     "text": "Accumulated Fund 01/01/2021 596,750",
-     "marks": 1,
-     "page": 28,
-     "figure": "596,750"
-    },
     {
      "id": "r7",
      "text": "Catering Profit W7 40,860",
@@ -54097,6 +54055,41 @@
      "marks": 2,
      "page": 30,
      "figure": "15,850"
+    },
+    {
+     "id": "income-sundry-expenses",
+     "text": "Sundry Expenses 64,360",
+     "marks": 1,
+     "page": 30,
+     "figure": "64,360"
+    },
+    {
+     "id": "income-loss-equipment",
+     "text": "Loss on sale of equipment W3 11,750",
+     "marks": 3,
+     "page": 30,
+     "figure": "11,750"
+    },
+    {
+     "id": "income-depreciation-equipment",
+     "text": "Depreciation equipment W1 7,375",
+     "marks": 1,
+     "page": 30,
+     "figure": "7,375"
+    },
+    {
+     "id": "income-depreciation-clubhouse",
+     "text": "Depreciation clubhouse W1 19,000",
+     "marks": 1,
+     "page": 30,
+     "figure": "19,000"
+    },
+    {
+     "id": "income-excess",
+     "text": "Excess of Income over Expenditure 329,845",
+     "marks": 2,
+     "page": 30,
+     "figure": "329,845"
     }
    ]
   },
@@ -56894,378 +56887,385 @@
    ]
   },
   "acc-2023-hl-deferred-q9(a)": {
-   "how": "partition",
+   "how": "visual-review-20261130",
    "rows": [
     {
      "id": "r1",
-     "text": "Cash Sales Receipts 47,040",
+     "text": "January — Cash Sales Receipts 47,040",
      "marks": 1,
      "page": 19,
      "figure": "47,040"
     },
     {
      "id": "r2",
-     "text": "Cash Sales Receipts 70,560",
+     "text": "February — Cash Sales Receipts 70,560",
      "marks": 1,
      "page": 19,
      "figure": "70,560"
     },
     {
      "id": "r3",
-     "text": "Cash Sales Receipts 94,080",
+     "text": "March — Cash Sales Receipts 94,080",
      "marks": 1,
      "page": 19,
      "figure": "94,080"
     },
     {
      "id": "r4",
-     "text": "Cash Sales Receipts 65,856",
+     "text": "April — Cash Sales Receipts 65,856",
      "marks": 1,
      "page": 19,
      "figure": "65,856"
     },
     {
      "id": "r5",
-     "text": "Cash Sales Receipts 58,800",
+     "text": "May — Cash Sales Receipts 58,800",
      "marks": 1,
      "page": 19,
      "figure": "58,800"
     },
     {
      "id": "r6",
-     "text": "Cash Sales Receipts 49,392",
+     "text": "June — Cash Sales Receipts 49,392",
      "marks": 1,
      "page": 19,
      "figure": "49,392"
     },
     {
-     "id": "r7",
-     "text": "- 36,000 54,000 72,000 50,400 45,000 (1 month) Credit Sales",
+     "id": "credit-receipts-one-month-february",
+     "text": "February — Credit Sales Receipts (1 month) 36,000",
      "marks": 2,
      "page": 19,
-     "block": true
+     "figure": "36,000"
+    },
+    {
+     "id": "credit-receipts-one-month-march",
+     "text": "March — Credit Sales Receipts (1 month) 54,000",
+     "marks": 1,
+     "page": 19,
+     "figure": "54,000"
+    },
+    {
+     "id": "credit-receipts-one-month-april",
+     "text": "April — Credit Sales Receipts (1 month) 72,000",
+     "marks": 1,
+     "page": 19,
+     "figure": "72,000"
+    },
+    {
+     "id": "credit-receipts-one-month-may",
+     "text": "May — Credit Sales Receipts (1 month) 50,400",
+     "marks": 1,
+     "page": 19,
+     "figure": "50,400"
+    },
+    {
+     "id": "credit-receipts-one-month-june",
+     "text": "June — Credit Sales Receipts (1 month) 45,000",
+     "marks": 1,
+     "page": 19,
+     "figure": "45,000"
+    },
+    {
+     "id": "credit-receipts-two-months-march",
+     "text": "March — Credit Sales Receipts (2 month) 36,000",
+     "marks": 1,
+     "page": 19,
+     "figure": "36,000"
+    },
+    {
+     "id": "credit-receipts-two-months-april",
+     "text": "April — Credit Sales Receipts (2 month) 54,000",
+     "marks": 1,
+     "page": 19,
+     "figure": "54,000"
+    },
+    {
+     "id": "credit-receipts-two-months-may",
+     "text": "May — Credit Sales Receipts (2 month) 72,000",
+     "marks": 1,
+     "page": 19,
+     "figure": "72,000"
+    },
+    {
+     "id": "credit-receipts-two-months-june",
+     "text": "June — Credit Sales Receipts (2 month) 50,400",
+     "marks": 1,
+     "page": 19,
+     "figure": "50,400"
     },
     {
      "id": "r8",
-     "text": "Credit pur (1 month) - 32,300",
+     "text": "February — Credit pur (1 month) 32,300",
      "marks": 2,
      "page": 19,
      "figure": "32,300"
     },
     {
      "id": "r9",
-     "text": "Credit pur (1 month) - 40,850",
+     "text": "March — Credit pur (1 month) 40,850",
      "marks": 1,
      "page": 19,
      "figure": "40,850"
     },
     {
      "id": "r10",
-     "text": "Credit pur (1 month) - 55,100",
+     "text": "April — Credit pur (1 month) 55,100",
      "marks": 1,
      "page": 19,
      "figure": "55,100"
     },
     {
      "id": "r11",
-     "text": "Credit pur (1 month) - 38,950",
+     "text": "May — Credit pur (1 month) 38,950",
      "marks": 1,
      "page": 19,
      "figure": "38,950"
     },
     {
      "id": "r12",
-     "text": "Credit pur (1 month) - 32,300",
+     "text": "June — Credit pur (1 month) 32,300",
      "marks": 1,
      "page": 19,
      "figure": "32,300"
     },
     {
      "id": "r13",
-     "text": "- - 34,000",
+     "text": "March — Credit purchases (2 month) 34,000",
      "marks": 1,
      "page": 19,
      "figure": "34,000"
     },
     {
      "id": "r14",
-     "text": "- - 43,000",
+     "text": "April — Credit purchases (2 month) 43,000",
      "marks": 1,
      "page": 19,
      "figure": "43,000"
     },
     {
      "id": "r15",
-     "text": "- - 58,000",
+     "text": "May — Credit purchases (2 month) 58,000",
      "marks": 1,
      "page": 19,
      "figure": "58,000"
     },
     {
      "id": "r16",
-     "text": "- - 41,000",
+     "text": "June — Credit purchases (2 month) 41,000",
      "marks": 1,
      "page": 19,
      "figure": "41,000"
     },
     {
      "id": "r17",
-     "text": "Wages 18,000",
+     "text": "January — Wages 18,000",
      "marks": 1,
      "page": 19,
      "figure": "18,000"
     },
     {
      "id": "r18",
-     "text": "Wages 21,000",
+     "text": "February — Wages 21,000",
      "marks": 1,
      "page": 19,
      "figure": "21,000"
     },
     {
      "id": "r19",
-     "text": "Wages 24,000",
+     "text": "March — Wages 24,000",
      "marks": 1,
      "page": 19,
      "figure": "24,000"
     },
     {
      "id": "r20",
-     "text": "Wages 20,400",
+     "text": "April — Wages 20,400",
      "marks": 1,
      "page": 19,
      "figure": "20,400"
     },
     {
      "id": "r21",
-     "text": "Wages 19,500",
+     "text": "May — Wages 19,500",
      "marks": 1,
      "page": 19,
      "figure": "19,500"
     },
     {
      "id": "r22",
-     "text": "Wages 18,300",
+     "text": "June — Wages 18,300",
      "marks": 1,
      "page": 19,
      "figure": "18,300"
     },
     {
      "id": "r23",
-     "text": "Variable O/Hs 20,000",
+     "text": "January — Variable O/Hs 20,000",
      "marks": 1,
      "page": 19,
      "figure": "20,000"
     },
     {
      "id": "r24",
-     "text": "Variable O/Hs 40,000",
+     "text": "March — Variable O/Hs 40,000",
      "marks": 1,
      "page": 19,
      "figure": "40,000"
     },
     {
      "id": "r25",
-     "text": "Variable O/Hs 28,000",
+     "text": "April — Variable O/Hs 28,000",
      "marks": 1,
      "page": 19,
      "figure": "28,000"
     },
     {
      "id": "r26",
-     "text": "Variable O/Hs 25,000",
+     "text": "May — Variable O/Hs 25,000",
      "marks": 1,
      "page": 19,
      "figure": "25,000"
     },
     {
      "id": "r27",
-     "text": "Variable O/Hs 21,000",
+     "text": "June — Variable O/Hs 21,000",
      "marks": 1,
      "page": 19,
      "figure": "21,000"
     },
     {
      "id": "r28",
-     "text": "Fixed O/Hs (-depr) 21,000",
+     "text": "January — Fixed O/Hs (-depr) 21,000",
      "marks": 1,
      "page": 19,
      "figure": "21,000"
     },
     {
      "id": "r29",
-     "text": "Equipment 144,000",
+     "text": "January — Equipment 144,000",
      "marks": 1,
      "page": 19,
      "figure": "144,000"
     },
     {
      "id": "r30",
-     "text": "Loan instalments - 6,000",
+     "text": "February — Loan instalments 6,000",
      "marks": 1,
      "page": 19,
      "figure": "6,000"
     },
     {
      "id": "r31",
-     "text": "Loan Interest 600",
+     "text": "January — Loan Interest 600",
      "marks": 1,
      "page": 19,
      "figure": "600"
     },
     {
      "id": "r32",
-     "text": "Loan Interest 570",
+     "text": "February — Loan Interest 570",
      "marks": 1,
      "page": 19,
      "figure": "570"
     },
     {
      "id": "r33",
-     "text": "Loan Interest 540",
+     "text": "March — Loan Interest 540",
      "marks": 1,
      "page": 19,
      "figure": "540"
     },
     {
      "id": "r34",
-     "text": "Loan Interest 510",
+     "text": "April — Loan Interest 510",
      "marks": 1,
      "page": 19,
      "figure": "510"
     },
     {
      "id": "r35",
-     "text": "Loan Interest 480",
+     "text": "May — Loan Interest 480",
      "marks": 1,
      "page": 19,
      "figure": "480"
     },
     {
      "id": "r36",
-     "text": "Loan Interest 450",
+     "text": "June — Loan Interest 450",
      "marks": 1,
      "page": 19,
      "figure": "450"
     },
     {
      "id": "r37",
-     "text": "Net Cash (150,560)",
+     "text": "January — Net Cash (150,560)",
      "marks": 1,
      "page": 19,
      "figure": "(150,560)"
     },
     {
      "id": "r38",
-     "text": "Net Cash (4310)",
+     "text": "February — Net Cash (4310)",
      "marks": 1,
      "page": 19,
      "figure": "(4310)"
     },
     {
      "id": "r39",
-     "text": "Net Cash 17,690",
+     "text": "March — Net Cash 17,690",
      "marks": 1,
      "page": 19,
      "figure": "17,690"
     },
     {
      "id": "r40",
-     "text": "Net Cash 17,846",
+     "text": "April — Net Cash 17,846",
      "marks": 1,
      "page": 19,
      "figure": "17,846"
     },
     {
      "id": "r41",
-     "text": "Net Cash 12,270",
+     "text": "May — Net Cash 12,270",
      "marks": 1,
      "page": 19,
      "figure": "12,270"
     },
     {
      "id": "r42",
-     "text": "Net Cash 4,742",
+     "text": "June — Net Cash 4,742",
      "marks": 1,
      "page": 19,
      "figure": "4,742"
     },
     {
      "id": "r43",
-     "text": "Bank Loan 120,000",
+     "text": "January — Bank Loan 120,000",
      "marks": 1,
      "page": 19,
      "figure": "120,000"
     },
     {
      "id": "r44",
-     "text": "Opening Balance 30,000",
+     "text": "January — Opening Balance 30,000",
      "marks": 1,
      "page": 19,
      "figure": "30,000"
     },
     {
      "id": "r45",
-     "text": "Opening Balance 36,936",
+     "text": "June — Opening Balance 36,936",
      "marks": 1,
      "page": 19,
      "figure": "36,936"
     },
     {
      "id": "r46",
-     "text": "Closing Balance 41,678",
+     "text": "June — Closing Balance 41,678",
      "marks": 3,
      "page": 19,
      "figure": "41,678"
-    },
-    {
-     "id": "r47",
-     "text": "Sales 984,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "984,000"
-    },
-    {
-     "id": "r48",
-     "text": "+Purchases 480,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "480,000"
-    },
-    {
-     "id": "r49",
-     "text": "Wages 121,200",
-     "marks": 1,
-     "page": 20,
-     "figure": "121,200"
-    },
-    {
-     "id": "r50",
-     "text": "Variable Overheads 164,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "164,000"
-    },
-    {
-     "id": "r51",
-     "text": "Fixed Overheads 126,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "126,000"
-    },
-    {
-     "id": "r52",
-     "text": "months) 12,000",
-     "marks": 1,
-     "page": 20,
-     "figure": "12,000"
-    },
-    {
-     "id": "r53",
-     "text": "Discount allowed (984,000 x 40% x 2%) 7,872",
-     "marks": 2,
-     "page": 20,
-     "figure": "7,872"
     }
    ]
   },

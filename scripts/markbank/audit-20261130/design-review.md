@@ -46,3 +46,7 @@ The same combined frame, with only the reviewed Accounting `rows.json` and `sour
 - 2024 Higher Q8(b)(ii): the five claims produce exactly 13/13 in both themes; closing stock retains its parentheses and the unpriced subtotal has no claim.
 
 The follow-up passes 510 tests across eight files, test type checking and changed-test lint. Accounting source reconciliation passes all 20,820 checks for 70 editions and 1,442 tasks. The type check first caught an optional-property access in the new evidence-based test; the test now narrows that field explicitly. No production merge or full-app acceptance is claimed.
+
+## Second Accounting source batch — visual review pending
+
+2022 Higher Q7(b) and 2023 Higher deferred Q9(a) have now been copied into that same approved-frame harness. Their source regeneration, 517 tests across eight files, test type checking and changed-test lint pass. The deferred cash-budget question and January–June wording were visually inspected at 390 × 844 in both themes. Chrome switched to other active work during the attempted reveal, and the isolated browser host is unavailable; neither answer screen nor its interactions are claimed as reviewed. The owned Vite server was stopped to release the shared heavy slot. The temporary review window was left open rather than risking closure of a different active window. Resume these two answer checks in the retained sparse checkout before final visual acceptance.

@@ -1836,11 +1836,13 @@
     "reviewedAt": "2026-11-30",
     "cardIds": [
       "acc-2020-hl-q4(d)",
+      "acc-2022-hl-q7(b)",
       "acc-2022-ol-q7(c)",
+      "acc-2023-hl-deferred-q9(a)",
       "acc-2024-hl-q8(b)(ii)"
     ],
     "sourceEvidence": "accounting-confirmed.json",
-    "activeFallbackCards": 127,
-    "note": "The original 130-card inventory below is retained as discovery evidence. These three tasks now use visually reconstructed, source-priced rows; all other scoped tasks remain on the original-source fallback."
+    "activeFallbackCards": 125,
+    "note": "The original 130-card inventory below is retained as discovery evidence. Five tasks now use visually reconstructed, source-priced rows; all other scoped tasks remain on the original-source fallback."
   }
 }

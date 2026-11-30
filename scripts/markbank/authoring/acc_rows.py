@@ -555,7 +555,10 @@ for item in json.load(open('scripts/markbank/audit-20261130/accounting-confirmed
     ):
         raise ValueError(f'{cid}: invalid confirmed row')
     if item.get('kind')=='wrong-task-row-reconstruction':
-        expected_paper=f"paper-trail-corpus/exampapers/{c['year']}/{c['paperFileid']}"
+        deferred=c['paperFileid'].endswith('-deferred.pdf')
+        paper_dir='deferredexams' if deferred else 'exampapers'
+        paper_id=c['paperFileid'].replace('-deferred.pdf', '.pdf')
+        expected_paper=f"paper-trail-corpus/{paper_dir}/{c['year']}/{paper_id}"
         if item['paperSource']!=expected_paper or item['paperPages']!=c['paperPages']:
             raise ValueError(f'{cid}: wrong reviewed question source')
         with open(expected_paper, 'rb') as paper:

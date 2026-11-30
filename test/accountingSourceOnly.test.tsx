@@ -8,6 +8,7 @@ import discovery from '../scripts/markbank/audit-20261130/accounting-restored.js
 import evidence from '../scripts/markbank/audit-20261130/accounting-source-only.json';
 import additional from '../scripts/markbank/audit-20261130/accounting-additional-mismatches.json';
 import confirmed from '../scripts/markbank/audit-20261130/accounting-confirmed.json';
+import retainedSource from '../scripts/markbank/audit-20261130/accounting-retained-source.json';
 import AccountingAssessment, { accountingMarks, accountingRowScoreId, accountingScoreId } from '../components/MarkBank/AccountingAssessment';
 import SessionScreen, { rubricMarks } from '../components/MarkBank/SessionScreen';
 import type { AccountingRubric, SecRubricCard } from '../types/markBank';
@@ -28,9 +29,9 @@ describe('Accounting original-source fallback', () => {
     const originalScope = [...truncated, ...additional.cards.map(card => card.cardId)].sort();
     expect(originalScope).toHaveLength(130);
     const repaired = reconstructed.map(item => item.cardId);
-    expect(repaired).toHaveLength(3);
+    expect(repaired).toHaveLength(5);
     const expected = originalScope.filter(id => !repaired.includes(id));
-    expect(expected).toHaveLength(127);
+    expect(expected).toHaveLength(125);
     expect(sourceOnlyIds).toEqual(expected);
     expect(cards.filter(card => card.rubric.sourceOnlyAssessment).map(card => card.id).sort()).toEqual(expected);
     expect(evidence.cards.map(card => card.cardId)).toEqual(originalScope);
@@ -51,6 +52,17 @@ describe('Accounting original-source fallback', () => {
         expect(card.rubric.solution.pages, `${card.id}: ${row.id}`).toContain(row.page);
       }
     }
+  });
+
+  it.each(retainedSource.cards)('keeps unsplit published allocations on original-source task assessment: $cardId', review => {
+    const card = byId(review.cardId);
+    expect(card.totalMarks).toBe(review.totalMarks);
+    expect(card.rubric.sourceOnlyAssessment).toBe(true);
+    expect(card.rubric.solution.pages).toEqual(expect.arrayContaining(review.reviewedPages));
+    render(<AccountingAssessment card={card} score={0} onScore={vi.fn()} onClaim={vi.fn()} />);
+    expect(screen.getByRole('region', { name: 'Worked solution and mark allocation — original print' })).toBeInTheDocument();
+    expect(screen.queryByRole('list', { name: 'Scheme rows' })).not.toBeInTheDocument();
+    expect(screen.getByRole('spinbutton', { name: `Your marks out of ${review.totalMarks}` })).toHaveAttribute('max', String(review.totalMarks));
   });
 
   it.each(reconstructed)('preserves valid saved claims and retires wrong-task claims: $cardId', review => {
@@ -99,6 +111,38 @@ describe('Accounting original-source fallback', () => {
     expect(byId('acc-2024-hl-q8(b)(ii)').rubric.rows!.map(row => [row.figure, row.marks])).toEqual([
       ['179,800', 3], ['40,000', 2], ['131,000', 3], ['(51,600)', 2], ['60,400', 3],
     ]);
+  });
+
+  it('restores the Higher club expenses and surplus instead of balance-sheet liabilities', () => {
+    const card = byId('acc-2022-hl-q7(b)');
+    expect(card.rubric.rows).toHaveLength(14);
+    expect(card.rubric.rows!.slice(-5).map(row => [row.figure, row.marks])).toEqual([
+      ['64,360', 1], ['11,750', 3], ['7,375', 1], ['19,000', 1], ['329,845', 2],
+    ]);
+    expect(card.rubric.rows!.every(row => row.page === 30)).toBe(true);
+    expect(card.totalMarks).toBe(35);
+  });
+
+  it('keeps each deferred cash-budget claim attached to its printed month and allocation', () => {
+    const card = byId('acc-2023-hl-deferred-q9(a)');
+    const rows = card.rubric.rows!;
+    expect(rows).toHaveLength(54);
+    expect(rows.every(row => /^(January|February|March|April|May|June) — /.test(row.text))).toBe(true);
+    expect(rows.filter(row => row.id.startsWith('credit-receipts-one-month')).map(row => [row.text, row.marks])).toEqual([
+      ['February — Credit Sales Receipts (1 month) 36,000', 2],
+      ['March — Credit Sales Receipts (1 month) 54,000', 1],
+      ['April — Credit Sales Receipts (1 month) 72,000', 1],
+      ['May — Credit Sales Receipts (1 month) 50,400', 1],
+      ['June — Credit Sales Receipts (1 month) 45,000', 1],
+    ]);
+    expect(rows.filter(row => row.id.startsWith('credit-receipts-two-months')).map(row => [row.figure, row.marks])).toEqual([
+      ['36,000', 1], ['54,000', 1], ['72,000', 1], ['50,400', 1],
+    ]);
+    expect(rows.filter(row => row.text.includes('Fixed O/Hs')).map(row => row.text)).toEqual(['January — Fixed O/Hs (-depr) 21,000']);
+    expect(rows.some(row => row.text === 'February — Variable O/Hs 30,000')).toBe(false);
+    expect(rows.every(row => row.page === 19)).toBe(true);
+    expect(card.totalMarks).toBe(58);
+    expect(card.rubric.allocationNote).toContain('Its heading says July to December 2023');
   });
 
   it.each(['acc-2019-hl-q5(a)(iii)', 'acc-2026-hl-q8(d)'])(
