@@ -19,7 +19,7 @@ def run(name, command):
     if result.returncode: print((out / (name + '.log.txt')).read_text()[-10000:],flush=True)
 
 tests = sorted(set(str(p) for pattern in ['markBankLcvp*.test.*','lcvp*.test.*','linkModules*.test.*'] for p in (root/'test').glob(pattern)))
-tests += ['test/markBankVideoMaterial.test.tsx','test/atlasModelChecks.test.ts','test/atlasModelLink.test.ts',
+tests += ['test/markBankVideoMaterial.test.tsx','test/markBankHostedAudio.test.tsx','test/atlasModelChecks.test.ts','test/atlasModelLink.test.ts',
     'test/studyclixQuestionParity.test.ts','test/markBankCardPreservation.test.ts','test/markBankDeck.test.ts',
     'test/markBankCoverage.test.ts','test/curriculumRegistry.test.ts','test/paperTrailAnswers.test.ts',
     'test/paperTrailTopics.test.ts','test/subjectShowcase.test.ts','test/askThePapers.test.tsx']
