@@ -24,7 +24,7 @@ sys.path.insert(0, HERE)
 AUTHORED = os.path.join(ROOT, 'scripts', 'markbank', 'authored', 'lithuanian.json')
 FILINGS = '/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/languages-q3/filings-pending.json'
 LEVEL_WORD = {'hl': 'higher', 'ol': 'ordinary'}
-KINDS = ('listening', 'reading', 'writing')
+KINDS = ('listening', 'reading', 'writing', 'old')
 
 
 def new_cards(year, level, kinds):
@@ -41,6 +41,13 @@ def new_cards(year, level, kinds):
         if refused:
             raise ValueError(f'{year} {level}: reading asks refused {refused}')
         out += cards
+    if 'old' in kinds:
+        import lt_old
+        cards, refused, _ = lt_old.old_cards(year)
+        refused = [r for r in refused if r[0] not in LIVE_OLD_KEYS.get(year, ())]
+        if refused:
+            raise ValueError(f'{year} {level}: old-exam asks refused {refused}')
+        out += cards
     if 'writing' in kinds:
         import lt_writing
         cards, refused = lt_writing.writing_cards(year, level)
@@ -51,16 +58,21 @@ def new_cards(year, level, kinds):
 
 
 ROMAN_ORDER = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii']
+# Section I asks whose cards are live (lt_all), read by lt_old only as
+# boundaries: 2011 prints its Q2 as (a) and (b), which the scheme does not
+# reprint as a numbered question.
+LIVE_OLD_KEYS = {2011: (('I', 2, 'a', None), ('I', 2, 'b', None))}
 
 
 def paper_order(card):
     """Where a card's ask sits in the booklet: its section, question, letter
     and row, read from its own questionRef ("2026 OL Section A Q1(e)(ii)")."""
     import re
-    m = re.match(r'^\d{4} [HO]L Section (\w+) Q(\d+)(?:\(([a-z])\))?(?:\(([ivx]+|\d+)\))?', card['questionRef'])
+    m = re.match(r'^\d{4} [HO]L Section (\w+)(?: Q(\d+))?(?:\(([a-z])\))?(?:\(([ivx]+|\d+)\))?', card['questionRef'])
     if not m:
         raise ValueError(f'{card["id"]}: unreadable questionRef {card["questionRef"]!r}')
     sec, q, letter, row = m.groups()
+    q = q or 0     # "Section II": the old examination's one-ask part
     rank = (ROMAN_ORDER.index(row) + 1 if row in ROMAN_ORDER else int(row)) if row else 0
     return (sec.startswith('L'), sec, int(q), letter or '', rank)
 

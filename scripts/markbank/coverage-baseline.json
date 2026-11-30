@@ -453,19 +453,19 @@
     "refsHash": "55377fc06aab0b52"
   },
   "italian": {
-    "cards": 1652,
-    "contentHash": "81b571786fc8f58d",
-    "coveragePct": 76.2,
-    "covered": 1730,
+    "cards": 2181,
+    "contentHash": "c913833caa8ec13f",
+    "coveragePct": 100.0,
+    "covered": 2270,
     "excluded": 0,
     "leaves": 2270,
-    "open": 540,
+    "open": 0,
     "orphans": 0,
     "papers": {
       "count": 66,
       "hash": "4f7a342aa9e434bd"
     },
-    "refsHash": "216b36dd070d3528"
+    "refsHash": "511c8ca9c85e90cd"
   },
   "japanese": {
     "cards": 1941,
@@ -528,11 +528,11 @@
     "refsHash": "1c562edeb4cd0c1d"
   },
   "lithuanian": {
-    "cards": 681,
-    "contentHash": "1726eadec4900635",
+    "cards": 775,
+    "contentHash": "227259acb8a171b5",
     "coveragePct": 100.0,
-    "covered": 681,
-    "excluded": 94,
+    "covered": 775,
+    "excluded": 0,
     "leaves": 775,
     "open": 0,
     "orphans": 0,
@@ -540,7 +540,7 @@
       "count": 32,
       "hash": "a95df1b95d3c2107"
     },
-    "refsHash": "7a073dbc538cce07"
+    "refsHash": "6a4935cdbbd3952d"
   },
   "maltese": {
     "cards": 77,
@@ -724,7 +724,7 @@
   },
   "russian": {
     "cards": 1485,
-    "contentHash": "ff08c4103b5eb0a9",
+    "contentHash": "da46046492cc2129",
     "coveragePct": 100.0,
     "covered": 1489,
     "excluded": 0,

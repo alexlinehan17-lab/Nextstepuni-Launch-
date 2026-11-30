@@ -2,44 +2,8 @@
   "status": "active",
   "branch": "codex/russian-batch7-20261129",
   "base": "15ef7d378ce8261a8a869e23a6329f357c5c4dfe",
-  "currentSitting": "Batch seven four sitting replays complete; PR and batch checks next",
-  "remainingSittings": [
-    {
-      "year": 2012,
-      "level": "hl",
-      "asksCountedFromPapers": 42,
-      "candidateCards": 42,
-      "note": ""
-    },
-    {
-      "year": 2011,
-      "level": "ol",
-      "asksCountedFromPapers": 42,
-      "candidateCards": 42,
-      "note": ""
-    },
-    {
-      "year": 2011,
-      "level": "hl",
-      "asksCountedFromPapers": 39,
-      "candidateCards": 39,
-      "note": ""
-    },
-    {
-      "year": 2010,
-      "level": "ol",
-      "asksCountedFromPapers": 42,
-      "candidateCards": 42,
-      "note": ""
-    },
-    {
-      "year": 2010,
-      "level": "hl",
-      "asksCountedFromPapers": 43,
-      "candidateCards": 43,
-      "note": ""
-    }
-  ],
+  "currentSitting": "Refreshing submitted batch seven after #446 landed; no new sitting authoring",
+  "remainingSittings": [],
   "mainMeasuredAsks": 1489,
   "mainMeasuredCovered": 1489,
   "mainCardCount": 1485,
@@ -59,8 +23,8 @@
       "sourceReview": 43
     }
   ],
-  "next": "Open the four-sitting PR; complete batch checks. Five unsubmitted sittings remain (208 asks), next 2012 Higher. #446 remains separate and pending main.",
-  "otherActiveWork": "LCVP complete 905-card draft/source coverage verified and pushed at 074a89fd7; actual main coverage 505/905. Russian task-boundary evidence pushed at 61f7731da.",
+  "next": "Commit/push this verified refresh and post its head for the coordinator. Keep all Russian/LCVP release, scoring, visible navigation, archive and recording requirements open; continue Classical Studies paper measurement.",
+  "otherActiveWork": "LCVP #455–#459 submitted: 905 paper-counted asks in the combined source candidate; shared repairs and coordinator release remain. Classical Studies measurement is ongoing in #460.",
   "constraints": [
     "No main merge or deploy",
     "One worker; every heavy command uses tools/heavy.sh",
@@ -105,6 +69,42 @@
       "checksPassed": 4433
     },
     {
+      "year": 2016,
+      "level": "hl",
+      "asksCarded": 40,
+      "asksCountedFromPapers": 40,
+      "changedCards": 1,
+      "newCards": 0,
+      "checksPassed": 4444
+    },
+    {
+      "year": 2015,
+      "level": "ol",
+      "asksCarded": 54,
+      "asksCountedFromPapers": 54,
+      "changedCards": 3,
+      "newCards": 0,
+      "checksPassed": 4440
+    },
+    {
+      "year": 2015,
+      "level": "hl",
+      "asksCarded": 44,
+      "asksCountedFromPapers": 44,
+      "changedCards": 2,
+      "newCards": 0,
+      "checksPassed": 4444
+    },
+    {
+      "year": 2014,
+      "level": "ol",
+      "asksCarded": 50,
+      "asksCountedFromPapers": 50,
+      "changedCards": 4,
+      "newCards": 0,
+      "checksPassed": 4441
+    },
+    {
       "year": 2014,
       "level": "hl",
       "asksCarded": 40,
@@ -141,13 +141,13 @@
       "checksPassed": 4442
     }
   ],
-  "updatedAt": "2026-11-29T22:57:19.122041+00:00",
+  "updatedAt": "2026-11-30T14:43:31.602449+00:00",
   "pullRequest": {
     "number": 447,
     "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/447",
-    "status": "Refreshed on evening main; local verification complete, commit/push next."
+    "status": "Draft pending GitHub production build after local ENOSPC; source checks passed."
   },
-  "verification": "batch-5-checks/summary.json",
+  "verification": "../russian-release-refresh-batch7-20261130/local-check-status.json",
   "nextSourceOnlyRecounts": {
     "sittings": 13,
     "asksCounted": 560,
@@ -163,48 +163,10 @@
     "noAnswerRegister": "no-answer-register.json",
     "appliedToRuntime": false
   },
-  "submittedPendingMainSittings": [
-    {
-      "year": 2016,
-      "level": "hl",
-      "asksCarded": 40,
-      "asksCountedFromPapers": 40,
-      "changedCards": 1,
-      "newCards": 0,
-      "checksPassed": 4444
-    },
-    {
-      "year": 2015,
-      "level": "ol",
-      "asksCarded": 54,
-      "asksCountedFromPapers": 54,
-      "changedCards": 3,
-      "newCards": 0,
-      "checksPassed": 4440
-    },
-    {
-      "year": 2015,
-      "level": "hl",
-      "asksCarded": 44,
-      "asksCountedFromPapers": 44,
-      "changedCards": 2,
-      "newCards": 0,
-      "checksPassed": 4444
-    },
-    {
-      "year": 2014,
-      "level": "ol",
-      "asksCarded": 50,
-      "asksCountedFromPapers": 50,
-      "changedCards": 4,
-      "newCards": 0,
-      "checksPassed": 4441
-    }
-  ],
+  "submittedPendingMainSittings": [],
   "submittedPendingMainPullRequest": {
     "number": 446,
-    "head": "62465e123a49ffa4e0b12db605f3d7caee047a64",
-    "state": "ready; not merged when batch seven started"
+    "state": "Merged into incoming main cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d"
   },
   "eveningMainRefresh": {
     "main": "08a85f916420d1e4b6c7c9588e29c1e9cc0623de",
@@ -213,5 +175,58 @@
     "testFiles": 54,
     "verifiedAt": "2026-11-29T22:56:40.112462+00:00",
     "reviewPath": "scripts/markbank/authoring/reviews/russian-evening-refresh-batch7-20261129"
+  },
+  "submittedInOtherBranches": [
+    {
+      "year": 2012,
+      "level": "hl",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": "",
+      "pullRequest": 451
+    },
+    {
+      "year": 2011,
+      "level": "ol",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": "",
+      "pullRequest": 451
+    },
+    {
+      "year": 2011,
+      "level": "hl",
+      "asksCountedFromPapers": 39,
+      "candidateCards": 39,
+      "note": "",
+      "pullRequest": 451
+    },
+    {
+      "year": 2010,
+      "level": "ol",
+      "asksCountedFromPapers": 42,
+      "candidateCards": 42,
+      "note": "",
+      "pullRequest": 451
+    },
+    {
+      "year": 2010,
+      "level": "hl",
+      "asksCountedFromPapers": 43,
+      "candidateCards": 43,
+      "note": "",
+      "pullRequest": 452
+    }
+  ],
+  "releaseRefresh": {
+    "main": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+    "preMergeHead": "a2fcfca015c8461a672245ae12e104b20488b9e0",
+    "checksPassed": 0,
+    "testFiles": 0,
+    "verifiedAt": "2026-11-30T14:43:31.163349+00:00",
+    "reviewPath": "scripts/markbank/authoring/reviews/russian-release-refresh-batch7-20261130",
+    "phase": "Local source checks complete; push draft for exact-head GitHub checks",
+    "productionBuildPendingGitHub": true,
+    "fullChecksPendingGitHub": true
   }
 }
