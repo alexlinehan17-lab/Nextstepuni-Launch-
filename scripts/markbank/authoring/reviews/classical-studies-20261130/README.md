@@ -215,3 +215,24 @@ Current measurement: **1,162 asks from sixteen of 33 available papers**, **zero
 new cards**, **17 unread**. All 48 complete-reading PDF hashes and question totals
 pass. All fifteen earlier ledgers and application/shared-reader bytes are unchanged.
 Next: 2018 Ordinary, then the remaining source readings before authoring.
+
+## 2018 Ordinary source reading
+
+`2018-ol/` records 108 first-reader asks across 101 printed parts. All marks and
+paper pages match the unchanged reader. Seven boundaries add seven asks. Three
+any-two pools remain single tasks. The two leaders, figure-name/scene and
+food/housing groups retain unequal shared point awards without assigning them
+to particular responses. Independent boundary and mapping review remains.
+
+The four named qualities remain one thirty-five-mark response because the
+scheme prints three points, not four separate awards or an any-three choice.
+The explained change in attitude, Horace's advice across three poems and the
+general features of two busts also stay together pending independent review.
+Hephaestus/Hephaestion, the unallocated two-point twenty and the Charioteer's
+two-point five are retained as source wording/allocation issues. Two reader
+rows absorb footers. Full source texts and selected renders are saved.
+
+Current measurement: **1,270 asks from seventeen of 33 available papers**, **zero
+new cards**, **16 unread**. All 51 complete-reading source PDF hashes and question
+totals pass. All sixteen earlier ledgers and application/shared-reader bytes are
+unchanged. Next: 2017 Higher, then the remaining source readings before authoring.

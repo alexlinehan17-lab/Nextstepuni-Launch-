@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:13:21.593931+00:00",
+  "updatedAt": "2026-11-30T17:22:41.312421+00:00",
   "goalStatus": "Work resumed by Alex; goal controller still reports blocked and must not be claimed active without confirmation.",
   "subject": {
     "branch": "codex/classical-studies-20261130",
@@ -139,6 +139,15 @@
         "level": "hl",
         "asks": 93,
         "record": "2018-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "118cf5c8e9ea9f4ef601ec310698c637a8f4d811",
+        "pushed": true
+      },
+      {
+        "year": 2018,
+        "level": "ol",
+        "asks": 108,
+        "record": "2018-ol/reading.json",
         "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push."
       }
     ],
@@ -150,13 +159,13 @@
     "questionPapersLocal": 33,
     "schemesLocal": 33,
     "missingIllustrations": 0,
-    "next": "Read/count 2018 Ordinary, then remaining available papers before authoring. Sixteen readings / 1162 asks, 17 unread. Independent boundary/source-conflict review and current archive verification remain. Logged-in Studyclix and existing Paper Trail sources are available for gaps.",
-    "head": "69023b4b4ca85b90881daed6e9def4d7184c1886",
-    "asksCountedSoFar": 1162,
+    "next": "Read/count 2017 Higher, then remaining available papers before authoring. Seventeen readings / 1270 asks, 16 unread. Independent boundary/source review and current archive verification remain. Logged-in Studyclix and Paper Trail sources are available for gaps.",
+    "head": "118cf5c8e9ea9f4ef601ec310698c637a8f4d811",
+    "asksCountedSoFar": 1270,
     "pr": 460,
     "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
-    "prHeadAtRecord": "69023b4b4ca85b90881daed6e9def4d7184c1886",
-    "papersStillUnread": 17,
+    "prHeadAtRecord": "118cf5c8e9ea9f4ef601ec310698c637a8f4d811",
+    "papersStillUnread": 16,
     "hostedSourceRecovery": "hosted-source-recovery.json"
   },
   "applicationDataChanged": false,
